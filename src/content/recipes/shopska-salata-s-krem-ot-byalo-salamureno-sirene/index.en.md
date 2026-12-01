@@ -150,7 +150,7 @@ storage: Assemble just before serving. The cheese cream keeps in the refrigerato
 allergens:
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: f509a477afd26f72
   reviewed: false
   translator: AI-assisted translation

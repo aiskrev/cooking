@@ -157,7 +157,7 @@ storage: The confit legs keep covered in their fat in the refrigerator for up to
 allergens:
   - Sulphites (wine)
 translation:
-  status: needs-review
+  status: published
   sourceHash: 637691279b8f95d4
   reviewed: false
   translator: AI-assisted translation

@@ -152,7 +152,7 @@ serving: Warm, with fresh bread.
 storage: Keeps in the refrigerator for up to 3 days. Reheat gently with a spoonful of water.
 allergens: []
 translation:
-  status: needs-review
+  status: published
   sourceHash: 1d851c7c9e88308f
   reviewed: false
   translator: AI-assisted translation

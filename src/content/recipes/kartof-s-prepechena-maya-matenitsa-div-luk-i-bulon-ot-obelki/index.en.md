@@ -146,7 +146,7 @@ storage: The broth keeps in the refrigerator for up to 3 days. Make the fondant 
 allergens:
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: ce028be3e985901d
   reviewed: false
   translator: AI-assisted translation

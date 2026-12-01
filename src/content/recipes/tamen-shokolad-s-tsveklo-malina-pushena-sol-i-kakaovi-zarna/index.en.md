@@ -150,7 +150,7 @@ storage: The cream and gel keep in the refrigerator for up to 2 days, the sorbet
 allergens:
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: 32433cd68f7414f6
   reviewed: false
   translator: AI-assisted translation

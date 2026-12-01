@@ -155,7 +155,7 @@ allergens:
   - Fish
   - Sulphites (wine)
 translation:
-  status: needs-review
+  status: published
   sourceHash: 06e8cf0d8e04fb9a
   reviewed: false
   translator: AI-assisted translation

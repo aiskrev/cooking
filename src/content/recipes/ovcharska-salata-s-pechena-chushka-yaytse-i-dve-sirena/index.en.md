@@ -164,7 +164,7 @@ allergens:
   - Eggs
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: ea8e78e4bddcad9d
   reviewed: false
   translator: AI-assisted translation

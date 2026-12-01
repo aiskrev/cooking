@@ -136,7 +136,7 @@ storage: The tomato water keeps in the refrigerator for up to 2 days, the olive 
 allergens:
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: 1d0726a9f0cf4864
   reviewed: false
   translator: AI-assisted translation
