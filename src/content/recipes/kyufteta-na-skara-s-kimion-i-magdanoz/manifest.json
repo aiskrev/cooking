@@ -1,0 +1,107 @@
+{
+  "slug": "kyufteta-na-skara-s-kimion-i-magdanoz",
+  "photos": {
+    "01-kyufteta-stapka-1.webp": {
+      "sourceName": "Bulgarian Kyufte Ingredients Still Life-2.webp",
+      "sourceSha256": "6e827908a0c0ed74b502f2c4dd416948fac9557e91b80061a1ebb1b1bd60b6c2",
+      "sourceIdx": 8029,
+      "sourceBytes": 1975954,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kyufteta-stapka-2.webp": {
+      "sourceName": "Bulgarian Kyufte Ingredients Still Life-3.webp",
+      "sourceSha256": "ae08d6e1301acebf601865961cf60bd895c11e5702f881cf8ecc89028ecceb2c",
+      "sourceIdx": 8030,
+      "sourceBytes": 1973242,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kyufteta-stapka-3.webp": {
+      "sourceName": "Seasoned Meat Mise en Place-4.webp",
+      "sourceSha256": "ba24459822649882bb399f16d4135b2087de94b824771d470db3dc4ab4192e22",
+      "sourceIdx": 8949,
+      "sourceBytes": 1914802,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kyufteta-stapka-4.webp": {
+      "sourceName": "Rustic Herb-Flecked Meat Mixture Setup-6.webp",
+      "sourceSha256": "d0bca33d5e0fcf58dbbe4874fc64f2b87e294977ce79f15d171c998786575a47",
+      "sourceIdx": 8861,
+      "sourceBytes": 1894996,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kyufteta-stapka-5.webp": {
+      "sourceName": "Hands Mixing Herb-Seasoned Ground Meat-8.webp",
+      "sourceSha256": "3c2a7ce7c2788347a18a6e754ea558def4aef3001dc2257b112bb8de6836b44b",
+      "sourceIdx": 8725,
+      "sourceBytes": 1882746,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kyufteta-stapka-6.webp": {
+      "sourceName": "Fresh Herb Meat Patty Preparation-10.webp",
+      "sourceSha256": "f11b332693ab35c6252ec09175cff27968cafcc2be62b9d197035c3926083e9f",
+      "sourceIdx": 8603,
+      "sourceBytes": 1704624,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kyufteta-stapka-7.webp": {
+      "sourceName": "Rustic Kyufte Patty Making-11.webp",
+      "sourceSha256": "df7877c394edf884d66d542082f7e3bf76aeaa96db7152d44e63e91e2ad00bdb",
+      "sourceIdx": 8863,
+      "sourceBytes": 1769760,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kyufteta-stapka-8.webp": {
+      "sourceName": "Chef Grilling Herb-Studded Meat Patties-14.webp",
+      "sourceSha256": "162af0c9ed3ecd1dd2d921835f9f7fd00b67470067e89648a5d0693f4754b5f3",
+      "sourceIdx": 8516,
+      "sourceBytes": 1739316,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Smoky Charcoal-Grilled Köfte Patties-13.webp",
+      "sourceSha256": "0814ea203812f203f457b869e2e2006319ca707a02217d4e1ead5ef58a65f805",
+      "sourceIdx": 8982,
+      "sourceBytes": 1930956,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "942e631b668cebd5f685c9c0f146feb1fc5e3dd85615b603948b2f8044419933",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T21:58:46.853Z"
+}
