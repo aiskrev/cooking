@@ -1,6 +1,6 @@
 {
  "source": {
-  "facebook": null,
+  "facebook": "https://www.facebook.com/profile.php?id=61590916282328",
   "photos": "D:Cooking\new pics (файлове, добавени на 01.12.2026)",
   "text": "редакционен текст по искане на собственика (01.12.2026); няма изходна публикация във Facebook"
  },
@@ -8,7 +8,7 @@
  "recipes": [
   {
    "slug": "kyufteta-na-skara-s-kimion-i-magdanoz",
-   "facebook": null,
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137999917363876&id=61590916282328",
    "titleBg": "Кюфтета на скара с кимион и магданоз",
    "titleEn": "Grilled Bulgarian Kyufte with Cumin and Parsley",
    "status": "OWNER_REQUESTED_EDITORIAL",
@@ -72,11 +72,12 @@
      "role": "hero",
      "sha256": "0814ea203812f203f457b869e2e2006319ca707a02217d4e1ead5ef58a65f805"
     }
-   ]
+   ],
+   "facebookPostedAt": "2026-12-02"
   },
   {
    "slug": "meshana-skara-s-kyufte-kebapche-parzhola-i-nadenitsa",
-   "facebook": null,
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122138000973363876&id=61590916282328",
    "titleBg": "Мешана скара с кюфте, кебапче, свинска пържола и наденица",
    "titleEn": "Bulgarian Mixed Grill with Kyufte, Kebapche, Pork Steak and Sausage",
    "status": "OWNER_REQUESTED_EDITORIAL",
@@ -146,11 +147,12 @@
      "role": "hero",
      "sha256": "7be38645d534d8d69153daf409f171d876d1e34d0eed3012069802369cae6f1b"
     }
-   ]
+   ],
+   "facebookPostedAt": "2026-12-02"
   },
   {
    "slug": "agneshko-butche-na-shish-nad-zhar-s-morska-sol",
-   "facebook": null,
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122138002059363876&id=61590916282328",
    "titleBg": "Агнешко бутче на шиш над жар с морска сол",
    "titleEn": "Spit-Roasted Leg of Lamb over Embers with Sea Salt",
    "status": "OWNER_REQUESTED_EDITORIAL",
@@ -220,11 +222,12 @@
      "role": "hero",
      "sha256": "77a410e7bd31bf20c2d3859ca8d04c1a20eda3d152bceb0dff6cbc14c9df8ad5"
     }
-   ]
+   ],
+   "facebookPostedAt": "2026-12-02"
   },
   {
    "slug": "pile-s-oriz-na-furna-s-morkov-i-cherven-piper",
-   "facebook": null,
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122138002917363876&id=61590916282328",
    "titleBg": "Пиле с ориз на фурна с морков и червен пипер",
    "titleEn": "Oven-Baked Chicken with Rice, Carrot and Paprika",
    "status": "OWNER_REQUESTED_EDITORIAL",
@@ -294,11 +297,12 @@
      "role": "hero",
      "sha256": "881d18c09c3c83b9b2d215b60b55803cbfba1c0d5325ea855b45b1a3abecdc82"
     }
-   ]
+   ],
+   "facebookPostedAt": "2026-12-02"
   },
   {
    "slug": "pileshka-supa-sas-zastroyka-i-fide",
-   "facebook": null,
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122138003889363876&id=61590916282328",
    "titleBg": "Пилешка супа със застройка и фиде",
    "titleEn": "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison",
    "status": "OWNER_REQUESTED_EDITORIAL",
@@ -368,11 +372,12 @@
      "role": "hero",
      "sha256": "e5467e71f676823344fdc1d3eb94903c98dc95e391491518b00a57599c724ded"
     }
-   ]
+   ],
+   "facebookPostedAt": "2026-12-02"
   },
   {
    "slug": "ribena-chorba-sas-skumriya-i-barbunya",
-   "facebook": null,
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122138004771363876&id=61590916282328",
    "titleBg": "Рибена чорба със скумрия и барбуня",
    "titleEn": "Bulgarian Fish Soup with Mackerel and Red Mullet",
    "status": "OWNER_REQUESTED_EDITORIAL",
@@ -442,7 +447,8 @@
      "role": "hero",
      "sha256": "0c36e2e104c333d28a2a9467bf54bec630c13cde04cb71c5265dcd926c5fa64c"
     }
-   ]
+   ],
+   "facebookPostedAt": "2026-12-02"
   }
  ]
 }
