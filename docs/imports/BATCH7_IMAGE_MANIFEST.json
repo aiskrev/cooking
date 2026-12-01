@@ -2225,7 +2225,7 @@
    "titleBg": "Дюля с лайка, лешник, култивиран йогурт и мед",
    "titleEn": "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey",
    "status": "NEW_AND_ELIGIBLE",
-   "imageCount": 11,
+   "imageCount": 10,
    "urls": {
     "bg": "https://recipes.ai-commercestudio.com/bg/recepti/dyulya-s-layka-leshnik-kultiviran-yogurt-i-med/",
     "en": "https://recipes.ai-commercestudio.com/en/recipes/dyulya-s-layka-leshnik-kultiviran-yogurt-i-med/"
@@ -2281,23 +2281,22 @@
     },
     {
      "file": "09-dopalnitelen-1.webp",
-     "source": "Quince and Hazelnut Dessert Mise en Place-13.webp",
-     "role": "extra",
-     "sha256": "1d4f120d58c838fa9d88f8f43fad71f80509f1368b838e2fef675d68fc7f4e89"
-    },
-    {
-     "file": "10-dopalnitelen-2.webp",
      "source": "Quince, Honey, and Chamomile Granita-7.webp",
      "role": "extra",
      "sha256": "e1460b10d4dd3264b28722b19b3e562e4a4ba429a1a061d45dd0462c82b54ec3"
     },
     {
-     "file": "11-gotovo-yastie.webp",
+     "file": "10-gotovo-yastie.webp",
      "source": "Quince, Honey, and Hazelnut Granita-3.webp",
      "role": "hero",
      "sha256": "9b8455f396ac50676266a7726921f1d0dc38369ce2891631a570d9cec7307a8b"
     }
-   ]
+   ],
+   "correction": {
+    "date": "2026-12-01",
+    "removedSource": "Quince and Hazelnut Dessert Mise en Place-13.webp",
+    "reason": "Публикувана с 11 снимки при лимит 10. Премахнат е вторият кадър с компонентите преди подреждане (повтаря 06-dyulya-stapka-6, не е свързан със стъпка). Корицата вече е 10-gotovo-yastie.webp."
+   }
   },
   {
    "slug": "nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda",

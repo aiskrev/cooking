@@ -82,16 +82,6 @@
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
     "09-dopalnitelen-1.webp": {
-      "sourceName": "Quince and Hazelnut Dessert Mise en Place-13.webp",
-      "sourceSha256": "1d4f120d58c838fa9d88f8f43fad71f80509f1368b838e2fef675d68fc7f4e89",
-      "sourceIdx": 7705,
-      "sourceBytes": 1756438,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "confidence": "HIGH",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "10-dopalnitelen-2.webp": {
       "sourceName": "Quince, Honey, and Chamomile Granita-7.webp",
       "sourceSha256": "e1460b10d4dd3264b28722b19b3e562e4a4ba429a1a061d45dd0462c82b54ec3",
       "sourceIdx": 7710,
@@ -101,7 +91,7 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "11-gotovo-yastie.webp": {
+    "10-gotovo-yastie.webp": {
       "sourceName": "Quince, Honey, and Hazelnut Granita-3.webp",
       "sourceSha256": "9b8455f396ac50676266a7726921f1d0dc38369ce2891631a570d9cec7307a8b",
       "sourceIdx": 7711,
@@ -112,7 +102,7 @@
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
-  "generatedHash": "e123660b669b138377a868ac9dfd58ecc2a8ae0d186ff72a9a9d7c462e17c9ba",
+  "generatedHash": "c76804dc668c9564a20bf466a43b9281461b92c171366024d7f225e47f77413b",
   "excludedSources": [],
-  "importedAt": "2026-12-01T06:50:04.390Z"
+  "importedAt": "2026-12-01T20:34:28.704Z"
 }
