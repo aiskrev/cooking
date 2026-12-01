@@ -344,7 +344,7 @@ await mod.locator('.comment').filter({ hasText: 'Хакер' }).getByRole('butto
 await mod.goto(BASE + `/admin/comments?status=rejected&slug=${state.slug}`); await settle(mod, 500);
 expect((await mod.locator('.comment').count()) === 1, 'E13 администраторът отхвърля коментар');
 // докладване и блокиране
-await vp.locator('#komentari .comment').first().locator(':scope > .cm-actions').getByRole('button', { name: 'Докладвай' }).click(); await settle(vp, 300);
+await vp.locator('#komentari .comment').first().locator(':scope > .cm-actions').getByRole('button', { name: 'Подай сигнал' }).click(); await settle(vp, 300);
 await vp.locator('#komentari .report-form').first().getByRole('button', { name: 'Изпрати сигнала' }).click(); await settle(vp, 700);
 await mod.goto(BASE + `/admin/comments?status=reported`); await settle(mod, 500);
 expect((await mod.locator('.comment').filter({ hasText: 'Много вкусна рецепта' }).count()) === 1, 'E14 докладван коментар се вижда в „Докладвани“');

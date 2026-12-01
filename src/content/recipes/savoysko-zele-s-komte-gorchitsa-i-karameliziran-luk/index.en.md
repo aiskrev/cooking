@@ -149,7 +149,7 @@ allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: 181d3dfec6c7bbe5
+  sourceHash: "a8c2ee10b894e044"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

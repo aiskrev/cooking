@@ -20,7 +20,7 @@ tags:
   - "бриош"
   - "кафяво масло"
   - "билки"
-  - "фино ресторантско"
+  - "висша кухня"
 prepTime: 30
 cookTime: 50
 restTime: 0
@@ -101,7 +101,7 @@ ingredients:
         amount: 1
         unit: "с. л."
         scale: true
-      - name: "сметана 35%"
+      - name: "сметана 35 %"
         amount: 100
         unit: "мл"
         scale: true

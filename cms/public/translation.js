@@ -138,7 +138,7 @@ function render() {
   if (chefKeys.length) root.append(section('Техника и контрол', ...chefKeys.map(([k, l]) => row(l, src[k], bind(pay, k, { rows: rowsFor(src[k]) })))));
 
   // --- mise en place ---
-  if (src.mise?.length) root.append(section('Mise en place', ...src.mise.map((s, i) => row(`Ред ${i + 1}`, s, bind(pay.mise, i, { rows: rowsFor(s) })))));
+  if (src.mise?.length) root.append(section('Предварителна подготовка', ...src.mise.map((s, i) => row(`Ред ${i + 1}`, s, bind(pay.mise, i, { rows: rowsFor(s) })))));
 
   // --- съставки ---
   const ing = section('Съставки', el('p', { class: 'muted' }, 'Количествата и мерните единици (напр. г → g, с. л. → tbsp) се пренасят автоматично.'));

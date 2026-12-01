@@ -165,7 +165,7 @@ function ingredients() {
     wrap.append(unitDl, gList, el('button', { type: 'button', class: 'btn secondary', onclick: () => { groups.push({ title: '', items: [{ name: '', amount: '', unit: '', note: '', scale: true }] }); markDirty(); draw(); } }, '+ Нова група съставки'));
   };
   draw();
-  return section('ingredients', 'Съставки', el('p', { class: 'muted small' }, 'Отметката „Преоразм.“ означава, че количеството се променя при смяна на порциите. Не я слагайте при „на вкус“, мазнина за пържене и други неточни количества.'), wrap, lines('Mise en place (подготовка преди готвене)', 'mise'));
+  return section('ingredients', 'Съставки', el('p', { class: 'muted small' }, 'Отметката „Преоразм.“ означава, че количеството се променя при смяна на порциите. Не я слагайте при „на вкус“, мазнина за пържене и други неточни количества.'), wrap, lines('Предварителна подготовка (mise en place)', 'mise'));
 }
 
 // ---------- Стъпки ----------

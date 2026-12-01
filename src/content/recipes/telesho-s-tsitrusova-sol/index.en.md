@@ -106,7 +106,7 @@ storage: Eaten immediately.
 allergens: []
 translation:
   status: published
-  sourceHash: b914c2f1781f00dd
+  sourceHash: "779927434d72c6b0"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

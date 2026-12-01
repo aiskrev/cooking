@@ -135,7 +135,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: b04e81462ab591ac
+  sourceHash: "0072bc3735f0ff01"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-24

@@ -142,7 +142,7 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: ca508add0863ee8f
+  sourceHash: "680b9203016b4d46"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

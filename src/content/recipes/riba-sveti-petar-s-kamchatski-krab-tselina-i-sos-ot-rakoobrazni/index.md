@@ -22,7 +22,7 @@ tags:
   - "биск"
   - "риба"
   - "морски дарове"
-  - "фино ресторантско"
+  - "висша кухня"
 prepTime: 40
 cookTime: 60
 restTime: 0
@@ -169,7 +169,7 @@ ingredients:
         amount: 400
         unit: "мл"
         scale: true
-      - name: "сметана 35%"
+      - name: "сметана 35 %"
         amount: 100
         unit: "мл"
         scale: true
