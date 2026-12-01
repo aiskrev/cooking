@@ -154,7 +154,7 @@ allergens:
   - Sesame
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: ba7966bd6bd78c82
   reviewed: false
   translator: AI-assisted translation

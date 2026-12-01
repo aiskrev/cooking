@@ -160,7 +160,7 @@ storage: The braised meat keeps in its jus in the refrigerator for up to 3 days.
 allergens:
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: abe3719766b2ba6a
   reviewed: false
   translator: AI-assisted translation

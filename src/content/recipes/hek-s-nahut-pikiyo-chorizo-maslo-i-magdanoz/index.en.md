@@ -150,7 +150,7 @@ storage: The chickpea cream and the oils keep in the refrigerator for up to 2 da
 allergens:
   - Fish
 translation:
-  status: needs-review
+  status: published
   sourceHash: 15584bc9790ef687
   reviewed: false
   translator: AI-assisted translation

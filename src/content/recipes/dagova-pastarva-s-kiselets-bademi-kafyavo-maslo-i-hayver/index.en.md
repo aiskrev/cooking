@@ -149,7 +149,7 @@ allergens:
   - Milk and dairy
   - Tree nuts
 translation:
-  status: needs-review
+  status: published
   sourceHash: 1153acf28640217c
   reviewed: false
   translator: AI-assisted translation

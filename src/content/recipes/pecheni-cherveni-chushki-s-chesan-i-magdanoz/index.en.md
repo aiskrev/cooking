@@ -136,7 +136,7 @@ serving: Cooled to room temperature, as a meze or a salad.
 storage: Keeps in the refrigerator, covered with the dressing, for up to 3 days.
 allergens: []
 translation:
-  status: needs-review
+  status: published
   sourceHash: ec4efc3d49ae99c8
   reviewed: false
   translator: AI-assisted translation

@@ -154,7 +154,7 @@ allergens:
   - Molluscs
   - Sulphites (wine)
 translation:
-  status: needs-review
+  status: published
   sourceHash: 7ddc38b54c35fcc4
   reviewed: false
   translator: AI-assisted translation

@@ -150,7 +150,7 @@ allergens:
   - Milk and dairy
   - Celery
 translation:
-  status: needs-review
+  status: published
   sourceHash: 53b9470c857caba3
   reviewed: false
   translator: AI-assisted translation

@@ -140,7 +140,7 @@ storage: The purée and the nut cream keep in the refrigerator for up to 2 days.
 allergens:
   - Tree nuts
 translation:
-  status: needs-review
+  status: published
   sourceHash: 23dd4825e114ec04
   reviewed: false
   translator: AI-assisted translation

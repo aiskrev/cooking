@@ -155,7 +155,7 @@ allergens:
   - Soy
   - Peanuts
 translation:
-  status: needs-review
+  status: published
   sourceHash: 55c44931d47188db
   reviewed: false
   translator: AI-assisted translation

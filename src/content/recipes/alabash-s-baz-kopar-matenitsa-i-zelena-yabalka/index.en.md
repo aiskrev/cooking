@@ -147,7 +147,7 @@ storage: Prepare just before serving. The dill oil keeps in the refrigerator for
 allergens:
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: 223a84e9589366d8
   reviewed: false
   translator: AI-assisted translation

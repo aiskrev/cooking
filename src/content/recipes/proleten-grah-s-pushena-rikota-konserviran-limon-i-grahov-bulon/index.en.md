@@ -146,7 +146,7 @@ storage: The broth keeps in the refrigerator for up to 2 days; the purée loses 
 allergens:
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: aece76663bcdd93e
   reviewed: false
   translator: AI-assisted translation

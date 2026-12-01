@@ -141,7 +141,7 @@ storage: The tomato water and the purée keep in the refrigerator for up to 2 da
 allergens:
   - Fish
 translation:
-  status: needs-review
+  status: published
   sourceHash: ca508add0863ee8f
   reviewed: false
   translator: AI-assisted translation

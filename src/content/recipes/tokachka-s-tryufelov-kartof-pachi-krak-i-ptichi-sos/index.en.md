@@ -147,7 +147,7 @@ storage: Cook just before serving. The jus keeps in the refrigerator for up to 2
 allergens:
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: 8ebe8c0cce1f3b3e
   reviewed: false
   translator: AI-assisted translation

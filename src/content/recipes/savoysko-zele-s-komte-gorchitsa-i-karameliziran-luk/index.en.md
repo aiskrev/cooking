@@ -148,7 +148,7 @@ allergens:
   - Milk and dairy
   - Mustard
 translation:
-  status: needs-review
+  status: published
   sourceHash: 181d3dfec6c7bbe5
   reviewed: false
   translator: AI-assisted translation
