@@ -150,7 +150,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 1153acf28640217c
+  sourceHash: "f3881b62a463c0ea"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

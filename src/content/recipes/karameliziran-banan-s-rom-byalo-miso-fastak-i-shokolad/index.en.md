@@ -156,7 +156,7 @@ allergens:
   - Peanuts
 translation:
   status: published
-  sourceHash: 55c44931d47188db
+  sourceHash: "272738a1c3edd6e8"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01
