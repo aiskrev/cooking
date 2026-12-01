@@ -1,0 +1,108 @@
+{
+  "slug": "ovcharska-salata-s-pechena-chushka-yaytse-i-dve-sirena",
+  "photos": {
+    "01-ovcharska-stapka-1.webp": {
+      "sourceName": "Rustic Salad Ingredients Still Life-1.webp",
+      "sourceSha256": "17f9dc23d760c84abc1b9cd09e0dfea0e072ece85ce2c53dc3d3a00326969088",
+      "sourceIdx": 7804,
+      "sourceBytes": 1915446,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-ovcharska-stapka-2.webp": {
+      "sourceName": "Rustic Salad Mise en Place-8.webp",
+      "sourceSha256": "d6a911e39b733475bf941727a1bc7c2de685351cd7e92600f0423e64098fe3a0",
+      "sourceIdx": 7805,
+      "sourceBytes": 1998540,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-ovcharska-stapka-3.webp": {
+      "sourceName": "Fresh Bulgarian Salad Ingredients-10.webp",
+      "sourceSha256": "12dddc200dcbe905bc1ba0c900dfa293272b7a406426b682df693f7d9b73cf15",
+      "sourceIdx": 7532,
+      "sourceBytes": 1861460,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-ovcharska-stapka-4.webp": {
+      "sourceName": "Peeling Charred Peppers in the Kitchen-11.webp",
+      "sourceSha256": "96191beb15719da5c1aa599df851711cd68046c2574e71ce8851b163e58e896e",
+      "sourceIdx": 7691,
+      "sourceBytes": 1635714,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-ovcharska-stapka-5.webp": {
+      "sourceName": "Rustic Cheese, Ham, and Egg Platter-13.webp",
+      "sourceSha256": "6ecdc6f7f8b1dce91ddfb4c6ab96718e877c4fa37954a22da59263f9c91a5b81",
+      "sourceIdx": 7742,
+      "sourceBytes": 1621352,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-ovcharska-stapka-6.webp": {
+      "sourceName": "Whisked Tomato Vinaigrette with Fresh Garnishes-15.webp",
+      "sourceSha256": "627d9e9f62142f27676a1ce226fc12099c90d63e7dd01c905265ad957a9d294c",
+      "sourceIdx": 7895,
+      "sourceBytes": 1856020,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-ovcharska-stapka-7.webp": {
+      "sourceName": "Bulgarian Shepherd’s Salad Feast-3.webp",
+      "sourceSha256": "76e5733aa00cc7ba101c5d11c0858d25ddfc3b70345ce0e38f124be0551f2893",
+      "sourceIdx": 7031,
+      "sourceBytes": 1950640,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-1.webp": {
+      "sourceName": "Freshly Chopped Salad Ingredients-9.webp",
+      "sourceSha256": "893b2310ede45557641383950c46e73745e59c4d9805fa6e5b8e746749176740",
+      "sourceIdx": 7537,
+      "sourceBytes": 1591324,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-2.webp": {
+      "sourceName": "Rustic Charcuterie Board with Eggs and Cheese-14.webp",
+      "sourceSha256": "3d2d4c7b0bda9952e295588dac2cbd367a24d8ea94f86e56230fee6473f0871a",
+      "sourceIdx": 7741,
+      "sourceBytes": 1598284,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Rustic Bulgarian Salad with Cheese and Ham-5.webp",
+      "sourceSha256": "06ea69794f3793e6385efeb357e100b135cf69a14508aaf070e8caae06d2afcf",
+      "sourceIdx": 7737,
+      "sourceBytes": 1933232,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "55dfe9a45d116d71a1a0fa2d28929c6cd122e1bd1ee0b70d652841283449e21b",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:49:56.596Z"
+}

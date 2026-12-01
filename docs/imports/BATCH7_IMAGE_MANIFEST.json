@@ -2070,6 +2070,1030 @@
      "sha256": "231cf53768271d0d57f77bb4cff99d316588b862aca8880683b0501797675b0b"
     }
    ]
+  },
+  {
+   "slug": "ovcharska-salata-s-pechena-chushka-yaytse-i-dve-sirena",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137459611363876&id=61590916282328",
+   "titleBg": "Овчарска салата с печена чушка, яйце и две български сирена",
+   "titleEn": "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/ovcharska-salata-s-pechena-chushka-yaytse-i-dve-sirena/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/ovcharska-salata-s-pechena-chushka-yaytse-i-dve-sirena/"
+   },
+   "photos": [
+    {
+     "file": "01-ovcharska-stapka-1.webp",
+     "source": "Rustic Salad Ingredients Still Life-1.webp",
+     "role": "step",
+     "sha256": "17f9dc23d760c84abc1b9cd09e0dfea0e072ece85ce2c53dc3d3a00326969088"
+    },
+    {
+     "file": "02-ovcharska-stapka-2.webp",
+     "source": "Rustic Salad Mise en Place-8.webp",
+     "role": "step",
+     "sha256": "d6a911e39b733475bf941727a1bc7c2de685351cd7e92600f0423e64098fe3a0"
+    },
+    {
+     "file": "03-ovcharska-stapka-3.webp",
+     "source": "Fresh Bulgarian Salad Ingredients-10.webp",
+     "role": "step",
+     "sha256": "12dddc200dcbe905bc1ba0c900dfa293272b7a406426b682df693f7d9b73cf15"
+    },
+    {
+     "file": "04-ovcharska-stapka-4.webp",
+     "source": "Peeling Charred Peppers in the Kitchen-11.webp",
+     "role": "step",
+     "sha256": "96191beb15719da5c1aa599df851711cd68046c2574e71ce8851b163e58e896e"
+    },
+    {
+     "file": "05-ovcharska-stapka-5.webp",
+     "source": "Rustic Cheese, Ham, and Egg Platter-13.webp",
+     "role": "step",
+     "sha256": "6ecdc6f7f8b1dce91ddfb4c6ab96718e877c4fa37954a22da59263f9c91a5b81"
+    },
+    {
+     "file": "06-ovcharska-stapka-6.webp",
+     "source": "Whisked Tomato Vinaigrette with Fresh Garnishes-15.webp",
+     "role": "step",
+     "sha256": "627d9e9f62142f27676a1ce226fc12099c90d63e7dd01c905265ad957a9d294c"
+    },
+    {
+     "file": "07-ovcharska-stapka-7.webp",
+     "source": "Bulgarian Shepherd’s Salad Feast-3.webp",
+     "role": "step",
+     "sha256": "76e5733aa00cc7ba101c5d11c0858d25ddfc3b70345ce0e38f124be0551f2893"
+    },
+    {
+     "file": "08-dopalnitelen-1.webp",
+     "source": "Freshly Chopped Salad Ingredients-9.webp",
+     "role": "extra",
+     "sha256": "893b2310ede45557641383950c46e73745e59c4d9805fa6e5b8e746749176740"
+    },
+    {
+     "file": "09-dopalnitelen-2.webp",
+     "source": "Rustic Charcuterie Board with Eggs and Cheese-14.webp",
+     "role": "extra",
+     "sha256": "3d2d4c7b0bda9952e295588dac2cbd367a24d8ea94f86e56230fee6473f0871a"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Rustic Bulgarian Salad with Cheese and Ham-5.webp",
+     "role": "hero",
+     "sha256": "06ea69794f3793e6385efeb357e100b135cf69a14508aaf070e8caae06d2afcf"
+    }
+   ]
+  },
+  {
+   "slug": "kokos-s-pandan-makrut-laym-i-kashu",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137449081363876&id=61590916282328",
+   "titleBg": "Кокос с пандан, макрут лайм и кашу",
+   "titleEn": "Coconut with Pandan, Makrut Lime and Cashew",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/kokos-s-pandan-makrut-laym-i-kashu/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/kokos-s-pandan-makrut-laym-i-kashu/"
+   },
+   "photos": [
+    {
+     "file": "01-kokos-stapka-1.webp",
+     "source": "Tropical Coconut and Lime Still Life-1.webp",
+     "role": "step",
+     "sha256": "cd026225202e868d2689a3e1937042cf3e4d293aa63199ae020a18d63b4bcf24"
+    },
+    {
+     "file": "02-kokos-stapka-2.webp",
+     "source": "Coconut Pandan Dessert Mise en Place-11.webp",
+     "role": "step",
+     "sha256": "7a72272a9092d3dfbfb32b98b3ed10b6cafc3c559ec4b5a80b002819acdfc445"
+    },
+    {
+     "file": "03-kokos-stapka-3.webp",
+     "source": "Fresh Coconut Preparation in a Professional Kitchen-12.webp",
+     "role": "step",
+     "sha256": "eb8eccd67a9d8af9be36ee9efe49cf95377265051818135eac7868e3f43c01eb"
+    },
+    {
+     "file": "04-kokos-stapka-5.webp",
+     "source": "Thai-Inspired Coconut Dessert Mise en Place-10.webp",
+     "role": "step",
+     "sha256": "6e14c8bff9faab8617521d7398045c3ef8ac5b59e7509771f5bb1ae6f2b4d778"
+    },
+    {
+     "file": "05-kokos-stapka-6.webp",
+     "source": "Whisking Pandan Custard in a Saucepan-19.webp",
+     "role": "step",
+     "sha256": "14cc607a8025913f28463d30d1ec02779192224acd96ded39aef15ee76051dfb"
+    },
+    {
+     "file": "06-kokos-stapka-7.webp",
+     "source": "Cinematic Cashew Praline Preparation-22.webp",
+     "role": "step",
+     "sha256": "5a7552a19ea3d6d60d2c2db597ac889a8bd77a0f9d2991e17b50d666308f3208"
+    },
+    {
+     "file": "07-kokos-stapka-8.webp",
+     "source": "Frosty Citrus Zest Still Life-24.webp",
+     "role": "step",
+     "sha256": "00ececd9ef5e92a9f9c5b0c0b688f03570c999db8a50b841f25e27bd177f7df1"
+    },
+    {
+     "file": "08-kokos-stapka-9.webp",
+     "source": "Scraping Citrus Granita on Marble-25.webp",
+     "role": "step",
+     "sha256": "8423afa723da06d30fc0878528d4d2e9f4898047528dcf01fa44ffd96e5f443d"
+    },
+    {
+     "file": "09-dopalnitelen-1.webp",
+     "source": "Pandan Custard in the Making-20.webp",
+     "role": "extra",
+     "sha256": "6588cc2e4fe2025e23a2805a9b0fe7bbcd161d47b2fdaba54b0ea272c9dc0bed"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Coconut Granita with Pandan and Cashew Brittle.webp",
+     "role": "hero",
+     "sha256": "1baebebe0170d4b7d8f32c67c8f61db1bc978931e7c2eb02a5ca8da97f5309ce"
+    }
+   ]
+  },
+  {
+   "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137446003363876&id=61590916282328",
+   "titleBg": "Дюля с лайка, лешник, култивиран йогурт и мед",
+   "titleEn": "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 11,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/dyulya-s-layka-leshnik-kultiviran-yogurt-i-med/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/dyulya-s-layka-leshnik-kultiviran-yogurt-i-med/"
+   },
+   "photos": [
+    {
+     "file": "01-dyulya-stapka-1.webp",
+     "source": "Quinces, Honey, and Chamomile Still Life-1.webp",
+     "role": "step",
+     "sha256": "51d883872f136b5c62b09b19156546689dfdf82321345936fb21ff4fef828dde"
+    },
+    {
+     "file": "02-dyulya-stapka-2.webp",
+     "source": "Quince and Chamomile Mise en Place-6.webp",
+     "role": "step",
+     "sha256": "2e787698da750e4ceb15f8d36bf9526658554d8dcfa54d6b2193d3e45ec61990"
+    },
+    {
+     "file": "03-dyulya-stapka-3.webp",
+     "source": "Quince Prep on Marble Countertop-8.webp",
+     "role": "step",
+     "sha256": "f11e1266f5367a611a90e8f9988499377ae0eb0f3802a98dc3e0157c2903d3c3"
+    },
+    {
+     "file": "04-dyulya-stapka-4.webp",
+     "source": "Poached Quince in Amber Syrup-10.webp",
+     "role": "step",
+     "sha256": "487fbaa949e88c351387c96d09aa3c477b74c2da149e2f279e564a62ef049021"
+    },
+    {
+     "file": "05-dyulya-stapka-5.webp",
+     "source": "Ruby Quince Poached with Vanilla-11.webp",
+     "role": "step",
+     "sha256": "4e18d2bcd5543c4e8a8b4433a22569a74b386b1bfb1bfd5a639b7251f431cb19"
+    },
+    {
+     "file": "06-dyulya-stapka-6.webp",
+     "source": "Quince and Hazelnut Dessert Mise en Place-12.webp",
+     "role": "step",
+     "sha256": "1bbd58b07ae8bb8649363d1343f94b7545f17cd3c49ca8155692b1ffebb802ee"
+    },
+    {
+     "file": "07-dyulya-stapka-7.webp",
+     "source": "Chamomile Granita with Honey Drizzle-15.webp",
+     "role": "step",
+     "sha256": "1d709de0e4fb37f144335a3b1f3895329f8fd8187e02b54f2910386aa8d8e046"
+    },
+    {
+     "file": "08-dyulya-stapka-8.webp",
+     "source": "Golden Quince Granita Dessert-14.webp",
+     "role": "step",
+     "sha256": "d9b6f64d4d08ba09248f55b86b20f428c1df99551dbb1f72d521a70f6ac34b34"
+    },
+    {
+     "file": "09-dopalnitelen-1.webp",
+     "source": "Quince and Hazelnut Dessert Mise en Place-13.webp",
+     "role": "extra",
+     "sha256": "1d4f120d58c838fa9d88f8f43fad71f80509f1368b838e2fef675d68fc7f4e89"
+    },
+    {
+     "file": "10-dopalnitelen-2.webp",
+     "source": "Quince, Honey, and Chamomile Granita-7.webp",
+     "role": "extra",
+     "sha256": "e1460b10d4dd3264b28722b19b3e562e4a4ba429a1a061d45dd0462c82b54ec3"
+    },
+    {
+     "file": "11-gotovo-yastie.webp",
+     "source": "Quince, Honey, and Hazelnut Granita-3.webp",
+     "role": "hero",
+     "sha256": "9b8455f396ac50676266a7726921f1d0dc38369ce2891631a570d9cec7307a8b"
+    }
+   ]
+  },
+  {
+   "slug": "nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137435161363876&id=61590916282328",
+   "titleBg": "Наследствени домати с диня, зряло фета сирене, черна маслина и доматена вода",
+   "titleEn": "Heirloom Tomato with Watermelon, Aged Feta, Black Olive and Tomato Water",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 9,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda/"
+   },
+   "photos": [
+    {
+     "file": "01-nasledstveni-stapka-1.webp",
+     "source": "Mediterranean Tomato and Feta Still Life-1.webp",
+     "role": "step",
+     "sha256": "74299625f6465e2ec26c48a5e512a1c525c9350fff1d2dc11b553c60a8c36f17"
+    },
+    {
+     "file": "02-nasledstveni-stapka-2.webp",
+     "source": "Mediterranean Tomato Water Mise en Place-3.webp",
+     "role": "step",
+     "sha256": "5dd7bae6af80537ffde343cabb6bfd038dc30e42085ad10bb565a72585c01612"
+    },
+    {
+     "file": "03-nasledstveni-stapka-3.webp",
+     "source": "Clarified Tomato Water Draining-11.webp",
+     "role": "step",
+     "sha256": "f2e88b05d5653b72968738074e6d595bfbf194edcc3013c427941b1caf109733"
+    },
+    {
+     "file": "04-nasledstveni-stapka-4.webp",
+     "source": "Heirloom Tomato Culinary Mise en Place-5.webp",
+     "role": "step",
+     "sha256": "c0756d96807389eac14770a3b1bf3b8d0ecd0ad9c3cb4762c24c69362dff3b70"
+    },
+    {
+     "file": "05-nasledstveni-stapka-5.webp",
+     "source": "Precision Plating_ Watermelon and Heirloom Tomatoes-6.webp",
+     "role": "step",
+     "sha256": "c36bdfdac4bd11394d0c5d8b411fb5ee8d91811d2d7ce2061e90056a549abe32"
+    },
+    {
+     "file": "06-nasledstveni-stapka-6.webp",
+     "source": "Glistening Heirloom Tomatoes in Herb-Infused Oil-7.webp",
+     "role": "step",
+     "sha256": "c2a6d5439464fd24574c7f2525911b8f88b67b8c22b03f9497a924afb8b9283f"
+    },
+    {
+     "file": "07-nasledstveni-stapka-7.webp",
+     "source": "Tomato Watermelon Feta Salad-9.webp",
+     "role": "step",
+     "sha256": "702fa12c0c500546fc5b56efff105c180ae01628920c6b841e105c38b59eb56a"
+    },
+    {
+     "file": "08-dopalnitelen-1.webp",
+     "source": "Gourmet Tomato Confit Mise en Place-8.webp",
+     "role": "extra",
+     "sha256": "acef11ef515c4b521976f68eccd9c471fea08736d044baded14b394db00149ee"
+    },
+    {
+     "file": "09-gotovo-yastie.webp",
+     "source": "Heirloom Tomato, Watermelon, and Feta Salad-10.webp",
+     "role": "hero",
+     "sha256": "4d2cd3e45992f98c006fa27767333250ad427fd47578e438386c67d2326a6ec4"
+    }
+   ]
+  },
+  {
+   "slug": "ovaglen-kalmar-s-byal-bob-mastilo-i-konfi-limon",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137258005363876&id=61590916282328",
+   "titleBg": "Овъглен калмар с бял боб, мастило, конфи лимон и магданоз",
+   "titleEn": "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/ovaglen-kalmar-s-byal-bob-mastilo-i-konfi-limon/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/ovaglen-kalmar-s-byal-bob-mastilo-i-konfi-limon/"
+   },
+   "photos": [
+    {
+     "file": "01-ovaglen-stapka-1.webp",
+     "source": "Gourmet Squid Ingredient Still Life-1 (1).webp",
+     "role": "step",
+     "sha256": "8394de11dbcc0aaee0d6af3e3e9b9cf679b664a883fdca716bcb357b285717c1"
+    },
+    {
+     "file": "02-ovaglen-stapka-2.webp",
+     "source": "Gourmet Squid Mise en Place-4 (1).webp",
+     "role": "step",
+     "sha256": "05e83ad4b49d4258edf3ff4c7b36cad0cfcf551bebafd22a1d2f40bad656ecb8"
+    },
+    {
+     "file": "03-ovaglen-stapka-3.webp",
+     "source": "Chef Scoring Squid for Mise en Place-6 (1).webp",
+     "role": "step",
+     "sha256": "1c0e02f216fee6c31d4521bf814d6bb278e4412382a2ef47d827434ca8b6d48d"
+    },
+    {
+     "file": "04-ovaglen-stapka-4.webp",
+     "source": "Diamond-Scored Squid Preparation-7 (1).webp",
+     "role": "step",
+     "sha256": "53b73c9ebf448d9ea0de759ac86e3f0fcf69a708f50e4442c24fcdb490a5155d"
+    },
+    {
+     "file": "05-ovaglen-stapka-5.webp",
+     "source": "Creamy Purée with Citrus Garnish-11 (1).webp",
+     "role": "step",
+     "sha256": "2e82c24c4c6d384fe3f8e29ac3df39934c5663cd895d743108fcf5d0fb96845e"
+    },
+    {
+     "file": "06-ovaglen-stapka-6.webp",
+     "source": "Glossy Black Sauce Reduction in Copper Pot-13 (1).webp",
+     "role": "step",
+     "sha256": "6a1fd77d1d4906a332b38f7d730bf8682a506bc41d3507481466f4ef81cc78d9"
+    },
+    {
+     "file": "07-ovaglen-stapka-7.webp",
+     "source": "Flame-Grilled Charred Squid-8 (1).webp",
+     "role": "step",
+     "sha256": "8f1830fd5147dbb73a321ed8080ff8f2535e8eb4a935bf74080fb9163786cb7e"
+    },
+    {
+     "file": "08-ovaglen-stapka-8.webp",
+     "source": "Charred Squid with Ink Sauce and Herb Oil-1.webp",
+     "role": "step",
+     "sha256": "56fcf59db85b72f2ef800d6d4352511fd964864436788523dfd9ad33365bbc11"
+    },
+    {
+     "file": "09-dopalnitelen-1.webp",
+     "source": "Preserved Lemon Bean Purée Mise en Place-10 (1).webp",
+     "role": "extra",
+     "sha256": "2dcb88a001ff9274741b387291de7153be11d8979ebb072147eb652d5ef4af60"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Charred Squid with Ink Sauce and Herb Oil-3.webp",
+     "role": "hero",
+     "sha256": "b421d42a3da154230b78f234393f5b7f28bd615d5d504150567bb2f54be01d70"
+    }
+   ]
+  },
+  {
+   "slug": "arkticheska-pastarva-s-krastavitsa-kopar-surovatka-i-hayver",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137253025363876&id=61590916282328",
+   "titleBg": "Арктическа пъстърва с краставица, копър, суроватка и хайвер",
+   "titleEn": "Arctic Char with Cucumber, Dill, Cultured Whey and Roe",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/arkticheska-pastarva-s-krastavitsa-kopar-surovatka-i-hayver/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/arkticheska-pastarva-s-krastavitsa-kopar-surovatka-i-hayver/"
+   },
+   "photos": [
+    {
+     "file": "01-arkticheska-stapka-1.webp",
+     "source": "Arctic Char with Nordic Ingredients-1.webp",
+     "role": "step",
+     "sha256": "3c143f6ac6ca8a8cd46f22fa0b3015cea8893b0cf82ce4ed088f36a9fbc4757c"
+    },
+    {
+     "file": "02-arkticheska-stapka-2.webp",
+     "source": "Nordic Salmon Mise en Place-5.webp",
+     "role": "step",
+     "sha256": "7408597ae2eadf392e2dca180755f2195bfac22716562744cf649eba63ead999"
+    },
+    {
+     "file": "03-arkticheska-stapka-3.webp",
+     "source": "Chef Slicing Fresh Salmon with Mise en Place-7.webp",
+     "role": "step",
+     "sha256": "4af07a71141c27f6553df43e9f0cb832b17eb12cebe6ac6ed7275d01b4dfc4a4"
+    },
+    {
+     "file": "04-arkticheska-stapka-4.webp",
+     "source": "Sculpted Cucumber Terrine and Ribbons-11.webp",
+     "role": "step",
+     "sha256": "0b230116daf27bd64df78d8654df65b1f7514899da6bf255ac0f0bb384745209"
+    },
+    {
+     "file": "05-arkticheska-stapka-5.webp",
+     "source": "Cultured Whey Sauce and Dill Oil-13.webp",
+     "role": "step",
+     "sha256": "e1f51e2870fd1e5a7ec6c1777a2dc1972d1ee44596148fc1f497396c87df9680"
+    },
+    {
+     "file": "06-arkticheska-stapka-6.webp",
+     "source": "Sizzling Butter-Basted Crispy Salmon-9.webp",
+     "role": "step",
+     "sha256": "440d9680ba1e7104f719c32f75a2779aeb0a88f97ab75d0bbf758ec80ff35bb3"
+    },
+    {
+     "file": "07-arkticheska-stapka-7.webp",
+     "source": "Gourmet Trout with Cucumber, Dill, and Roe-1.png",
+     "role": "step",
+     "sha256": "00959a25849a7810c75b8b3193b95b6174240ca452a617fcbdcea0aeb9e021b4"
+    },
+    {
+     "file": "08-dopalnitelen-1.webp",
+     "source": "Chef Filleting Fresh Salmon with Mise en Place-8.webp",
+     "role": "extra",
+     "sha256": "9b4ffe126fc682472425d3e9c09a52b713fc864b145c4b6a52f64e842140562a"
+    },
+    {
+     "file": "09-dopalnitelen-2.webp",
+     "source": "Gourmet Trout with Cucumber and Roe-2.png",
+     "role": "extra",
+     "sha256": "06693a075712745c215bc39851a425d07386db2bb0cc18f3bc92164bc8c75c0a"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Seared Fish with Cucumber, Dill, and Roe-3.png",
+     "role": "hero",
+     "sha256": "b5974557c56f104f2c0aefe763759cd4adca7e3a2fd5cb8b124d853032634de7"
+    }
+   ]
+  },
+  {
+   "slug": "riba-mech-s-pushen-patladzhan-kapersi-bosilek-i-domatena-voda",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137244727363876&id=61590916282328",
+   "titleBg": "Риба меч с пушен патладжан, каперси, босилек и бистра доматена вода",
+   "titleEn": "Grilled Swordfish with Smoked Aubergine, Caper, Basil and Tomato Water",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 9,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/riba-mech-s-pushen-patladzhan-kapersi-bosilek-i-domatena-voda/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/riba-mech-s-pushen-patladzhan-kapersi-bosilek-i-domatena-voda/"
+   },
+   "photos": [
+    {
+     "file": "01-riba-stapka-1.webp",
+     "source": "Mediterranean Fish Mise en Scène-1.webp",
+     "role": "step",
+     "sha256": "f0f8563ce0c5b9d9570fd9f26a71a1dbea324b9dc6f2a0f9d4004f1a95ed8e96"
+    },
+    {
+     "file": "02-riba-stapka-2.webp",
+     "source": "Mediterranean Swordfish Ingredient Still Life-4.webp",
+     "role": "step",
+     "sha256": "04d84fc690384d51f81033a461377bb23411225f3f421a45deabf6f4a6d4b4e3"
+    },
+    {
+     "file": "03-riba-stapka-3.webp",
+     "source": "Chef Trimming Swordfish with Fresh Ingredients-6.webp",
+     "role": "step",
+     "sha256": "ed4aeb2288c429d997305b49819861349d35e26f5e413a1032f2b72dbf66134d"
+    },
+    {
+     "file": "04-riba-stapka-4.webp",
+     "source": "Tomato Clarification in Progress-12.webp",
+     "role": "step",
+     "sha256": "80782daab0e6f9e78d4719e3bd0deb685e86f66430d3932405fe88a88eddb713"
+    },
+    {
+     "file": "05-riba-stapka-5.webp",
+     "source": "Rustic Tomato and Eggplant Mise en Place-10.webp",
+     "role": "step",
+     "sha256": "da9476c345fab82081c9414dddaa6429221d8d1f0f03c310cd33c6246b8ddf6d"
+    },
+    {
+     "file": "06-riba-stapka-6.webp",
+     "source": "Mediterranean Grilled Swordfish with Charred Tomatoes-8.webp",
+     "role": "step",
+     "sha256": "6f7555a1bb6d7072ec62c7ba34a421859ecfb810a483f29add4ad85708019cbb"
+    },
+    {
+     "file": "07-dopalnitelen-1.webp",
+     "source": "Char-Grilled Swordfish Steak-9.webp",
+     "role": "extra",
+     "sha256": "53669892615d7a16e481654f708b6874137ceee8e0e8fc2f6bc611d60cf738e9"
+    },
+    {
+     "file": "08-dopalnitelen-2.webp",
+     "source": "Mediterranean Mise en Place with Charred Eggplant-11.webp",
+     "role": "extra",
+     "sha256": "b8e60ecaafc0b540b018ca2954f8c727ae7f49f47c3b507a37fe8fff01ef8556"
+    },
+    {
+     "file": "09-gotovo-yastie.webp",
+     "source": "Grilled Fish with Basil Oil and Tomatoes-3.webp",
+     "role": "hero",
+     "sha256": "84a5e2a1a825e88f88cad1710817de8755582e366a9a84a7ddeb0dc393c0ba37"
+    }
+   ]
+  },
+  {
+   "slug": "zaeshko-sedlo-s-morkov-estragon-i-gorchichen-sos",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137242675363876&id=61590916282328",
+   "titleBg": "Заешко седло с морков, естрагон и горчичен сос",
+   "titleEn": "Rabbit Saddle with Carrot, Tarragon and Mustard Jus",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/zaeshko-sedlo-s-morkov-estragon-i-gorchichen-sos/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/zaeshko-sedlo-s-morkov-estragon-i-gorchichen-sos/"
+   },
+   "photos": [
+    {
+     "file": "01-zaeshko-stapka-1.webp",
+     "source": "Rustic Rabbit Loin Ingredient Tableau-1.webp",
+     "role": "step",
+     "sha256": "96649963c2053ea9da46d1f11a986d7200368685f04807e152fd2e0e743a980e"
+    },
+    {
+     "file": "02-zaeshko-stapka-2.webp",
+     "source": "Gourmet Rabbit Mise en Place-4.webp",
+     "role": "step",
+     "sha256": "ac56c9c4fb33628a42624dabe8ae7f7df85570455ce0a092a2e94e5b166c5d7f"
+    },
+    {
+     "file": "03-zaeshko-stapka-3.webp",
+     "source": "Chef Tying Rabbit Roulade in Rustic Kitchen-6.webp",
+     "role": "step",
+     "sha256": "cd30b31e4d4daf519d713bda8d920afd5801b2d779b0b59507dce49e1e549ca7"
+    },
+    {
+     "file": "04-zaeshko-stapka-4.webp",
+     "source": "Glazed Herb-Tied Roast in Pan-8.webp",
+     "role": "step",
+     "sha256": "ff7cbbcd90b0bff795395d5af2148377c506d55438b6b816959671137c59a314"
+    },
+    {
+     "file": "05-zaeshko-stapka-5.webp",
+     "source": "Glazed Carrots and Rustic Purée-10.webp",
+     "role": "step",
+     "sha256": "384ed46a9fe34780b1159cb41727648d8648a6dac57b12395eda01294bb72e69"
+    },
+    {
+     "file": "06-zaeshko-stapka-6.webp",
+     "source": "Simmering Herbed Brown Sauce-11.webp",
+     "role": "step",
+     "sha256": "2f4ebc9ec8cd3ea9e3ef8ae3a491d7793dffa7d21a51180fb56b1fe5185cb44f"
+    },
+    {
+     "file": "07-dopalnitelen-1.webp",
+     "source": "Rabbit Tenderloin and Carrot Mise en Place-5.webp",
+     "role": "extra",
+     "sha256": "fae567f83ddebb2667b2b5220d35da57bd80ff7e93761b2ac5c6e214d6013e73"
+    },
+    {
+     "file": "08-dopalnitelen-2.webp",
+     "source": "Chef Tying a Gourmet Meat Roulade-7.webp",
+     "role": "extra",
+     "sha256": "257db027b57846bdeb58c8cc7fdf3a7ff8cf1ec03ea456b4c3c21b05d3e3784a"
+    },
+    {
+     "file": "09-dopalnitelen-3.webp",
+     "source": "Butter-Basted Herb-Tied Roast-9.webp",
+     "role": "extra",
+     "sha256": "e271522a332318e9a64910c48e3841cc6661847ff4b85e02f69c83c95f851d54"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Golden Poultry Medallions with Glazed Carrots-3.webp",
+     "role": "hero",
+     "sha256": "d661c04bdfa925bf5ad7c4d68882130071f9eef084ef35cc78d1d6cef200d071"
+    }
+   ]
+  },
+  {
+   "slug": "konfi-pateshko-butche-s-leshta-cheren-chesan-i-cherven-kasis",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137233033363876&id=61590916282328",
+   "titleBg": "Конфи патешко бутче с леща Пюи, черен чесън и червен касис",
+   "titleEn": "Confit Duck Leg with Puy Lentil, Black Garlic and Redcurrant",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/konfi-pateshko-butche-s-leshta-cheren-chesan-i-cherven-kasis/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/konfi-pateshko-butche-s-leshta-cheren-chesan-i-cherven-kasis/"
+   },
+   "photos": [
+    {
+     "file": "01-konfi-stapka-1.webp",
+     "source": "Rustic Duck, Lentils, and Black Garlic-1.webp",
+     "role": "step",
+     "sha256": "f55db5883d0c7134d7c9780f8493d361f7494fcbd10038e974460753f1b1c609"
+    },
+    {
+     "file": "02-konfi-stapka-2.webp",
+     "source": "Moody Duck Confit Ingredient Still Life-2.webp",
+     "role": "step",
+     "sha256": "8e02a928a48c07b820e9125f01d0d327f5674b374b029d771952a0ab677cfa0d"
+    },
+    {
+     "file": "03-konfi-stapka-3.webp",
+     "source": "Rustic Duck Confit Mise en Place-4.webp",
+     "role": "step",
+     "sha256": "713387af544f085cb796d6b300811d153bebfe1738242d5d0ff9231570f600cb"
+    },
+    {
+     "file": "04-konfi-stapka-4.webp",
+     "source": "Glistening Roasted Poultry in Copper Pot-7.webp",
+     "role": "step",
+     "sha256": "f7bb2e253e204e54cc0f4937f749955688f4c6831cf8daf23a8c016055973077"
+    },
+    {
+     "file": "05-konfi-stapka-5.webp",
+     "source": "Simmering Lentils with Black Garlic-9.webp",
+     "role": "step",
+     "sha256": "29b275986eeecd1c7ebee7375eb350f2fce381766ea4b63160a58a0848edb590"
+    },
+    {
+     "file": "06-konfi-stapka-6.webp",
+     "source": "Glossy Sauce Reduction in Pan-10.webp",
+     "role": "step",
+     "sha256": "10d6cabfca72d4c3b779d2cc01a1a08be0a324bc3e482929530855a5454d780e"
+    },
+    {
+     "file": "07-konfi-stapka-7.webp",
+     "source": "Golden Confit Duck with Thyme and Garlic-8.webp",
+     "role": "step",
+     "sha256": "df5398325295f1d00bc01f48bf5ac5ad85d2ffa27b819768f2a0a845f6ca356a"
+    },
+    {
+     "file": "08-dopalnitelen-1.webp",
+     "source": "Rustic Duck Confit Mise en Place-3.webp",
+     "role": "extra",
+     "sha256": "cd1d82adf8688aba7c76dffc1077978c122231de177d6c7ac473510385118896"
+    },
+    {
+     "file": "09-dopalnitelen-2.webp",
+     "source": "Rustic Duck Confit Preparation-6.webp",
+     "role": "extra",
+     "sha256": "11bd0358b9a4a4fbb66735a6d15401fdaff8118b2398a05d0453ff99484b87c1"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Crispy Confit Duck with Lentils、】【.webp",
+     "role": "hero",
+     "sha256": "7e46180ed70797afc8cd007bf8e22821b5cd5e005de40c892670e6aef6b7e725"
+    }
+   ]
+  },
+  {
+   "slug": "vishna-s-makovo-seme-zakvasena-smetana-tamna-raz-i-badem",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137223643363876&id=61590916282328",
+   "titleBg": "Вишна с маково семе, заквасена сметана, тъмна ръж и ванилия-бадем",
+   "titleEn": "Sour Cherry with Poppy Seed, Sour Cream, Dark Rye and Vanilla-Almond",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/vishna-s-makovo-seme-zakvasena-smetana-tamna-raz-i-badem/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/vishna-s-makovo-seme-zakvasena-smetana-tamna-raz-i-badem/"
+   },
+   "photos": [
+    {
+     "file": "01-vishna-stapka-1.webp",
+     "source": "Rustic Cherry and Rye Baking Still Life-1.webp",
+     "role": "step",
+     "sha256": "4a214e611a9aa5f4ce866cb8a34dd02802f82731443f44729e595c50318b5dbc"
+    },
+    {
+     "file": "02-vishna-stapka-2.webp",
+     "source": "Rustic Cherry Baking Still Life-2.webp",
+     "role": "step",
+     "sha256": "98747fdda92a695cde19b00c0f7945dfe0e4969b6873e4965e6c2dab3e3108f1"
+    },
+    {
+     "file": "03-vishna-stapka-3.webp",
+     "source": "Close-Up Cherry Pitting Prep-5.webp",
+     "role": "step",
+     "sha256": "09d74931320f4bf135b5b9abbc75ca1ae11bfdcc369b0f6a7af152ab90d7ce46"
+    },
+    {
+     "file": "04-vishna-stapka-4.webp",
+     "source": "Cherry Dessert Preparation Still Life-7.webp",
+     "role": "step",
+     "sha256": "1e4beeb93777c8a4d14246e54100daee9a69392c39ca53dc47367cca5d72190e"
+    },
+    {
+     "file": "05-vishna-stapka-5.webp",
+     "source": "Vanilla Gelato with Cherries and Almonds-9.webp",
+     "role": "step",
+     "sha256": "807e05dee0e03f96ce0f2e4261cf501884ea4cc758cc8db858d5afb553ac8bfe"
+    },
+    {
+     "file": "06-vishna-stapka-6.webp",
+     "source": "Poppy Seed Crisps and Cherry Compote-11.webp",
+     "role": "step",
+     "sha256": "52f95dee5d8bbf5d68c2f30b533ee83895b3e881e0cdd9dfd72e6ac22d881572"
+    },
+    {
+     "file": "07-dopalnitelen-1.webp",
+     "source": "Rustic Cherry Dessert Ingredients Still Life-4.webp",
+     "role": "extra",
+     "sha256": "94fd8b6026857e5e4540564bb8a0f260166a1890d4b70aa4dc6c6f15d93ff86b"
+    },
+    {
+     "file": "08-dopalnitelen-2.webp",
+     "source": "Professional Cherry Pitting Prep-6.webp",
+     "role": "extra",
+     "sha256": "3261ddcff1038e38e78d858a6dc825855578a02cc4ede169d6875142e2edd4e7"
+    },
+    {
+     "file": "09-dopalnitelen-3.webp",
+     "source": "Rustic Cherry Dessert Still Life-8.webp",
+     "role": "extra",
+     "sha256": "7a59b53e58ceb4a4c205a41091a812fb85d6e8afe430c7175488ce53d6c8ebb5"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Vanilla Cherry Dessert with Poppy Crisp-12.webp",
+     "role": "hero",
+     "sha256": "2ce7d7274a96d792fe2ab777f18ccbecd186389dc99e1ebd541d49516864f313"
+    }
+   ]
+  },
+  {
+   "slug": "kartof-s-prepechena-maya-matenitsa-div-luk-i-bulon-ot-obelki",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137210605363876&id=61590916282328",
+   "titleBg": "Картоф с препечена мая, мътеница, див лук и бистър бульон от картофени обелки",
+   "titleEn": "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/kartof-s-prepechena-maya-matenitsa-div-luk-i-bulon-ot-obelki/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/kartof-s-prepechena-maya-matenitsa-div-luk-i-bulon-ot-obelki/"
+   },
+   "photos": [
+    {
+     "file": "01-kartof-stapka-1.webp",
+     "source": "Rustic Potato Soup Ingredients-1.webp",
+     "role": "step",
+     "sha256": "c0954707ef015c15902d3348fb2f299653f36dbfde647894611552d8265a6df9"
+    },
+    {
+     "file": "02-kartof-stapka-2.webp",
+     "source": "Rustic Potato Dish Mise en Place-4.webp",
+     "role": "step",
+     "sha256": "4de5a6733726cf42f53db51694508115583242089e252e8c431f1d68c1c2a88e"
+    },
+    {
+     "file": "03-kartof-stapka-3.webp",
+     "source": "Cinematic Potato Preparation on Wood-5.webp",
+     "role": "step",
+     "sha256": "e8ae73e6d086c1a07afdae914cd9ef0e146dd2bc731ad1d7015f70688d05ec14"
+    },
+    {
+     "file": "04-kartof-stapka-4.webp",
+     "source": "Golden Seared Potato Medallions with Thyme-8.webp",
+     "role": "step",
+     "sha256": "85dba1ca0a127126863e064bc12176cc725ceefc4c9d6f9e57f6e0bb6030b253"
+    },
+    {
+     "file": "05-kartof-stapka-5.webp",
+     "source": "Creamy Potato Purée with Toasted Crumbs-10.webp",
+     "role": "step",
+     "sha256": "cc55f393816576294317fcce7247a6df1b5f0a88207950b7ddb9bffc1d78d409"
+    },
+    {
+     "file": "06-kartof-stapka-6.webp",
+     "source": "Gourmet Sauce Duo Mise en Place-10.webp",
+     "role": "step",
+     "sha256": "c9dcf6b48b765f5eb383a6cbf0185225e0d2e8498d69e2ebecf601a35d6c1745"
+    },
+    {
+     "file": "07-kartof-stapka-7.webp",
+     "source": "Gourmet Sauces and Golden Broth-11.webp",
+     "role": "step",
+     "sha256": "1af8cc22058a36d56159470cfc44f0558b5d7aded51474959d189ad1d6f51f25"
+    },
+    {
+     "file": "08-dopalnitelen-1.webp",
+     "source": "Golden Thyme-Butter Potato Medallions-7.webp",
+     "role": "extra",
+     "sha256": "301f57389bc571f57b3fe3f130afdb1c8fed64444665ff02baed0353f26d0d47"
+    },
+    {
+     "file": "09-dopalnitelen-2.webp",
+     "source": "Gourmet Potato and Golden Yolk Mise en Place-9.webp",
+     "role": "extra",
+     "sha256": "b79466685a716ba539f7508ec2ae763693c9063314094da8c6323af357e0a70f"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Golden Seared Potato with Herb-Crusted Purée-9.webp",
+     "role": "hero",
+     "sha256": "a37a0c0b188a8057bdf04024b63a348228e87d5c852b94f9976b60ee31be7aca"
+    }
+   ]
+  },
+  {
+   "slug": "pecheno-rezene-s-kedrovi-yadki-zelena-maslina-i-portokalov-tsvyat",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137207299363876&id=61590916282328",
+   "titleBg": "Печено резене с кедрови ядки, зелена маслина и портокалов цвят",
+   "titleEn": "Roasted Fennel with Pine Nut, Green Olive and Orange Blossom",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pecheno-rezene-s-kedrovi-yadki-zelena-maslina-i-portokalov-tsvyat/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pecheno-rezene-s-kedrovi-yadki-zelena-maslina-i-portokalov-tsvyat/"
+   },
+   "photos": [
+    {
+     "file": "01-pecheno-stapka-1.webp",
+     "source": "Rustic Fennel and Mediterranean Ingredients-1.webp",
+     "role": "step",
+     "sha256": "86df42fb46ebc4f46f6b8a1f026474dc91a1fc228b761fb8dbcc2b1a856de602"
+    },
+    {
+     "file": "02-pecheno-stapka-2.webp",
+     "source": "Rustic Fennel and Mediterranean Ingredients-3.webp",
+     "role": "step",
+     "sha256": "116cf81db3f904a13e5ff36bd56bb2dbae137cf6804c1c9ce2e02e82fa275abb"
+    },
+    {
+     "file": "03-pecheno-stapka-3.webp",
+     "source": "Mediterranean Fennel Prep Still Life-4.webp",
+     "role": "step",
+     "sha256": "4a3eafb8eece8dcbb5f7d1b5c59fcc9bcbc78ccf21c0595c20e49b10a657afa5"
+    },
+    {
+     "file": "04-pecheno-stapka-4.webp",
+     "source": "Golden Roasted Fennel with Pine Nuts-6.webp",
+     "role": "step",
+     "sha256": "a17bacf07faea1e20584b5bec73587f20fb8c5468f95f0e99f58cb1e9b0d0b3a"
+    },
+    {
+     "file": "05-pecheno-stapka-5.webp",
+     "source": "Rustic Roasted Fennel Feast-8.webp",
+     "role": "step",
+     "sha256": "9564df584fbc3edd0332eb675e4cd88986121096be112c4c84624b0a8ac45d8c"
+    },
+    {
+     "file": "06-pecheno-stapka-6.webp",
+     "source": "Rustic Fennel and Golden Sauce Reduction-10.webp",
+     "role": "step",
+     "sha256": "b3357a7dae4c5686126e2f236acebc9a9764d4da7b3cbf0493f9784afdd30e26"
+    },
+    {
+     "file": "07-dopalnitelen-1.webp",
+     "source": "Cinematic Fennel Preparation in Warm Kitchen Light-5.webp",
+     "role": "extra",
+     "sha256": "417631e5fd69ae3b670fea6928227035b965d419a9c3c375c20d34db8160a942"
+    },
+    {
+     "file": "08-dopalnitelen-2.webp",
+     "source": "Golden Roasted Fennel in a Skillet-7.webp",
+     "role": "extra",
+     "sha256": "55c6082d0b8d940c9eb464d66f8faafa6c480fd05360d79144547c6946f0bb31"
+    },
+    {
+     "file": "09-dopalnitelen-3.webp",
+     "source": "Ladle-Poured Fennel Broth in a Rustic Saucepan-11.webp",
+     "role": "extra",
+     "sha256": "3446f4b8a718b0a9fe5100e6ca7034c1926b46c3b90c31137a796e3412906983"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Caramelized Fennel with Pine Nuts-12.webp",
+     "role": "hero",
+     "sha256": "62fbe60eba8c6467f262e2b58759431bfd16b51c0904e3d8dc5f927147043dea"
+    }
+   ]
+  },
+  {
+   "slug": "dagova-pastarva-s-kiselets-bademi-kafyavo-maslo-i-hayver",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137203387363876&id=61590916282328",
+   "titleBg": "Дъгова пъстърва с киселец, бадеми, кафяво масло и хайвер",
+   "titleEn": "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/dagova-pastarva-s-kiselets-bademi-kafyavo-maslo-i-hayver/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/dagova-pastarva-s-kiselets-bademi-kafyavo-maslo-i-hayver/"
+   },
+   "photos": [
+    {
+     "file": "01-dagova-stapka-1.webp",
+     "source": "Rustic Trout Mise en Place-1.webp",
+     "role": "step",
+     "sha256": "aa2aef6761ab365a3df53594d3b60e24eb9ad326e3eaa0dfb4bac97737fd0cdd"
+    },
+    {
+     "file": "02-dagova-stapka-2.webp",
+     "source": "Rainbow Trout Ingredient Still Life-2.webp",
+     "role": "step",
+     "sha256": "8229940e8e19f5a9ee03cac28cb70e66c14051d24707bd3315fedc74785b28f9"
+    },
+    {
+     "file": "03-dagova-stapka-3.webp",
+     "source": "Chef Filleting Fresh Trout with Gourmet Ingredients-4.webp",
+     "role": "step",
+     "sha256": "c2a3a7c70484f769bd964af2ba33374305a51ab5a0fea4d25c393911468d99b9"
+    },
+    {
+     "file": "04-dagova-stapka-4.webp",
+     "source": "Elegant Potato and Almond Mise en Place-12.webp",
+     "role": "step",
+     "sha256": "00523b1abdca06b23edad132c34f11ae315f2792bec704b4e85ce8660ae90cab"
+    },
+    {
+     "file": "05-dagova-stapka-5.webp",
+     "source": "Crispy Skillet-Seared Fish Fillet-10.webp",
+     "role": "step",
+     "sha256": "dc769101c90178abf9d9d9734ba40e2c6539f0a391dac7e6a3a466df07829933"
+    },
+    {
+     "file": "06-dagova-stapka-6.webp",
+     "source": "Gourmet Trout Mise en Place-14.webp",
+     "role": "step",
+     "sha256": "1434ebd654b3e549654505b5952b1269382c125d24b71f62c720507835652faf"
+    },
+    {
+     "file": "07-dopalnitelen-1.webp",
+     "source": "Professional Trout Filleting Tableau-6.webp",
+     "role": "extra",
+     "sha256": "af0bd6c36000e3d469300645128a9a61e97cf2a72c301e5134250cbb37ef5cdb"
+    },
+    {
+     "file": "08-dopalnitelen-2.webp",
+     "source": "Crispy Herb-Butter Seared Fish-11.webp",
+     "role": "extra",
+     "sha256": "6caf1f635f77d660ca87d705558ace17a044cd33161b402d64925a42d1edaea0"
+    },
+    {
+     "file": "09-dopalnitelen-3.webp",
+     "source": "Whisked Emerald Herb Sauce with Browned Butter-15.webp",
+     "role": "extra",
+     "sha256": "197023e0797fa885adc823cd087da5e57997d0215446306b3887c854cf566133"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Crispy Salmon with Herbed Purée-13.webp",
+     "role": "hero",
+     "sha256": "3e6686aa3f49e494591a9767cdf159fd3651a54e2bc059bfaed46dcebd39efde"
+    }
+   ]
+  },
+  {
+   "slug": "midi-s-tselina-suh-sayder-i-devesil",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137201257363876&id=61590916282328",
+   "titleBg": "Миди с целина, сух сайдер и девесил",
+   "titleEn": "Mussels with Celery, Dry Cider and Lovage",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 9,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/midi-s-tselina-suh-sayder-i-devesil/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/midi-s-tselina-suh-sayder-i-devesil/"
+   },
+   "photos": [
+    {
+     "file": "01-midi-stapka-1.webp",
+     "source": "Gourmet Mussel Mise en Place-1.webp",
+     "role": "step",
+     "sha256": "e1adb700cf7e6820a511931b942fd40a4dd0cc11a77d93ab866b4cafd12cbf27"
+    },
+    {
+     "file": "02-midi-stapka-2.webp",
+     "source": "Gourmet Mussel Mise en Place-4.webp",
+     "role": "step",
+     "sha256": "85f04da26b7512517b0a20d84908fdbd4ff8a76c6caecbf51769f596afeaa32b"
+    },
+    {
+     "file": "03-midi-stapka-3.webp",
+     "source": "Chef Inspecting Fresh Mussels-6.webp",
+     "role": "step",
+     "sha256": "367ae4c4adc2e5b7f418266af39f8e2f58b67e0b70d2011d92d590dfe42d2de6"
+    },
+    {
+     "file": "04-midi-stapka-4.webp",
+     "source": "Gourmet Mussels in Golden Herb Broth-8.webp",
+     "role": "step",
+     "sha256": "f4cca1fe010f623dceced173433e7be2ecb1c4022b581c8fdd61cee35cfede8c"
+    },
+    {
+     "file": "05-midi-stapka-5.webp",
+     "source": "Creamy Mussels with Herb Oil Drizzle-13.webp",
+     "role": "step",
+     "sha256": "1bd469fd2895641c4e71cc8273543b6208f289f5f504bf6f3e34fa090a5e85fb"
+    },
+    {
+     "file": "06-midi-stapka-6.webp",
+     "source": "Mussels with Apple and Celery Mise en Place-10.webp",
+     "role": "step",
+     "sha256": "5d2a388d23a2843f48f128e7ea931d9428e212957d96ef74c260be31b84c955b"
+    },
+    {
+     "file": "07-dopalnitelen-1.webp",
+     "source": "Steaming Herb-Garnished Mussels in Pan-9.webp",
+     "role": "extra",
+     "sha256": "c67e7b934a3c955f887d100b72436799183685cc522c3425d05868553e9eec59"
+    },
+    {
+     "file": "08-dopalnitelen-2.webp",
+     "source": "Celery and Apple Tasting Table-11.webp",
+     "role": "extra",
+     "sha256": "d989b70e55558df974db4b34ebc3f91f4393400ec0e55153f65b4835af97297c"
+    },
+    {
+     "file": "09-gotovo-yastie.webp",
+     "source": "Elegant Herb-Infused Mussels in Creamy Sauce-12.webp",
+     "role": "hero",
+     "sha256": "e307bfa0c39d13325c7b21aa0425c152f62e7ba464458fb8aa97aa93a94fd505"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,108 @@
+{
+  "slug": "arkticheska-pastarva-s-krastavitsa-kopar-surovatka-i-hayver",
+  "photos": {
+    "01-arkticheska-stapka-1.webp": {
+      "sourceName": "Arctic Char with Nordic Ingredients-1.webp",
+      "sourceSha256": "3c143f6ac6ca8a8cd46f22fa0b3015cea8893b0cf82ce4ed088f36a9fbc4757c",
+      "sourceIdx": 7003,
+      "sourceBytes": 2044884,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-arkticheska-stapka-2.webp": {
+      "sourceName": "Nordic Salmon Mise en Place-5.webp",
+      "sourceSha256": "7408597ae2eadf392e2dca180755f2195bfac22716562744cf649eba63ead999",
+      "sourceIdx": 7687,
+      "sourceBytes": 1926046,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-arkticheska-stapka-3.webp": {
+      "sourceName": "Chef Slicing Fresh Salmon with Mise en Place-7.webp",
+      "sourceSha256": "4af07a71141c27f6553df43e9f0cb832b17eb12cebe6ac6ed7275d01b4dfc4a4",
+      "sourceIdx": 7467,
+      "sourceBytes": 1567146,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-arkticheska-stapka-4.webp": {
+      "sourceName": "Sculpted Cucumber Terrine and Ribbons-11.webp",
+      "sourceSha256": "0b230116daf27bd64df78d8654df65b1f7514899da6bf255ac0f0bb384745209",
+      "sourceIdx": 7832,
+      "sourceBytes": 1600446,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-arkticheska-stapka-5.webp": {
+      "sourceName": "Cultured Whey Sauce and Dill Oil-13.webp",
+      "sourceSha256": "e1f51e2870fd1e5a7ec6c1777a2dc1972d1ee44596148fc1f497396c87df9680",
+      "sourceIdx": 7514,
+      "sourceBytes": 1632568,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-arkticheska-stapka-6.webp": {
+      "sourceName": "Sizzling Butter-Basted Crispy Salmon-9.webp",
+      "sourceSha256": "440d9680ba1e7104f719c32f75a2779aeb0a88f97ab75d0bbf758ec80ff35bb3",
+      "sourceIdx": 7848,
+      "sourceBytes": 1727926,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-arkticheska-stapka-7.webp": {
+      "sourceName": "Gourmet Trout with Cucumber, Dill, and Roe-1.png",
+      "sourceSha256": "00959a25849a7810c75b8b3193b95b6174240ca452a617fcbdcea0aeb9e021b4",
+      "sourceIdx": 7636,
+      "sourceBytes": 2656439,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-1.webp": {
+      "sourceName": "Chef Filleting Fresh Salmon with Mise en Place-8.webp",
+      "sourceSha256": "9b4ffe126fc682472425d3e9c09a52b713fc864b145c4b6a52f64e842140562a",
+      "sourceIdx": 7456,
+      "sourceBytes": 1757874,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-2.webp": {
+      "sourceName": "Gourmet Trout with Cucumber and Roe-2.png",
+      "sourceSha256": "06693a075712745c215bc39851a425d07386db2bb0cc18f3bc92164bc8c75c0a",
+      "sourceIdx": 7635,
+      "sourceBytes": 2420585,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Seared Fish with Cucumber, Dill, and Roe-3.png",
+      "sourceSha256": "b5974557c56f104f2c0aefe763759cd4adca7e3a2fd5cb8b124d853032634de7",
+      "sourceIdx": 7836,
+      "sourceBytes": 2496434,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "48f23456f141d4820cd47e4665e7138eccc0efd94081edf6260aae60d0be62c9",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:50:14.905Z"
+}

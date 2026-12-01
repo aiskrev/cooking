@@ -1,0 +1,108 @@
+{
+  "slug": "ovaglen-kalmar-s-byal-bob-mastilo-i-konfi-limon",
+  "photos": {
+    "01-ovaglen-stapka-1.webp": {
+      "sourceName": "Gourmet Squid Ingredient Still Life-1 (1).webp",
+      "sourceSha256": "8394de11dbcc0aaee0d6af3e3e9b9cf679b664a883fdca716bcb357b285717c1",
+      "sourceIdx": 7624,
+      "sourceBytes": 1898110,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-ovaglen-stapka-2.webp": {
+      "sourceName": "Gourmet Squid Mise en Place-4 (1).webp",
+      "sourceSha256": "05e83ad4b49d4258edf3ff4c7b36cad0cfcf551bebafd22a1d2f40bad656ecb8",
+      "sourceIdx": 7627,
+      "sourceBytes": 1765304,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-ovaglen-stapka-3.webp": {
+      "sourceName": "Chef Scoring Squid for Mise en Place-6 (1).webp",
+      "sourceSha256": "1c0e02f216fee6c31d4521bf814d6bb278e4412382a2ef47d827434ca8b6d48d",
+      "sourceIdx": 7462,
+      "sourceBytes": 1579986,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-ovaglen-stapka-4.webp": {
+      "sourceName": "Diamond-Scored Squid Preparation-7 (1).webp",
+      "sourceSha256": "53b73c9ebf448d9ea0de759ac86e3f0fcf69a708f50e4442c24fcdb490a5155d",
+      "sourceIdx": 7516,
+      "sourceBytes": 1456244,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-ovaglen-stapka-5.webp": {
+      "sourceName": "Creamy Purée with Citrus Garnish-11 (1).webp",
+      "sourceSha256": "2e82c24c4c6d384fe3f8e29ac3df39934c5663cd895d743108fcf5d0fb96845e",
+      "sourceIdx": 7501,
+      "sourceBytes": 1486588,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-ovaglen-stapka-6.webp": {
+      "sourceName": "Glossy Black Sauce Reduction in Copper Pot-13 (1).webp",
+      "sourceSha256": "6a1fd77d1d4906a332b38f7d730bf8682a506bc41d3507481466f4ef81cc78d9",
+      "sourceIdx": 7547,
+      "sourceBytes": 1604162,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-ovaglen-stapka-7.webp": {
+      "sourceName": "Flame-Grilled Charred Squid-8 (1).webp",
+      "sourceSha256": "8f1830fd5147dbb73a321ed8080ff8f2535e8eb4a935bf74080fb9163786cb7e",
+      "sourceIdx": 7526,
+      "sourceBytes": 1702264,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-ovaglen-stapka-8.webp": {
+      "sourceName": "Charred Squid with Ink Sauce and Herb Oil-1.webp",
+      "sourceSha256": "56fcf59db85b72f2ef800d6d4352511fd964864436788523dfd9ad33365bbc11",
+      "sourceIdx": 7071,
+      "sourceBytes": 1653694,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-1.webp": {
+      "sourceName": "Preserved Lemon Bean Purée Mise en Place-10 (1).webp",
+      "sourceSha256": "2dcb88a001ff9274741b387291de7153be11d8979ebb072147eb652d5ef4af60",
+      "sourceIdx": 7698,
+      "sourceBytes": 1585718,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Charred Squid with Ink Sauce and Herb Oil-3.webp",
+      "sourceSha256": "b421d42a3da154230b78f234393f5b7f28bd615d5d504150567bb2f54be01d70",
+      "sourceIdx": 7073,
+      "sourceBytes": 1773886,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "57b04370dd7bad508376b08ed310278d529d84fb9b2440d93d36064c21030fd3",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:50:11.363Z"
+}

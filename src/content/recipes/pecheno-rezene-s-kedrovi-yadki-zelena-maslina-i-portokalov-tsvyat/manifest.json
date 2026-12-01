@@ -1,0 +1,108 @@
+{
+  "slug": "pecheno-rezene-s-kedrovi-yadki-zelena-maslina-i-portokalov-tsvyat",
+  "photos": {
+    "01-pecheno-stapka-1.webp": {
+      "sourceName": "Rustic Fennel and Mediterranean Ingredients-1.webp",
+      "sourceSha256": "86df42fb46ebc4f46f6b8a1f026474dc91a1fc228b761fb8dbcc2b1a856de602",
+      "sourceIdx": 7760,
+      "sourceBytes": 1808138,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-pecheno-stapka-2.webp": {
+      "sourceName": "Rustic Fennel and Mediterranean Ingredients-3.webp",
+      "sourceSha256": "116cf81db3f904a13e5ff36bd56bb2dbae137cf6804c1c9ce2e02e82fa275abb",
+      "sourceIdx": 7761,
+      "sourceBytes": 1863770,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-pecheno-stapka-3.webp": {
+      "sourceName": "Mediterranean Fennel Prep Still Life-4.webp",
+      "sourceSha256": "4a3eafb8eece8dcbb5f7d1b5c59fcc9bcbc78ccf21c0595c20e49b10a657afa5",
+      "sourceIdx": 7665,
+      "sourceBytes": 1775750,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-pecheno-stapka-4.webp": {
+      "sourceName": "Golden Roasted Fennel with Pine Nuts-6.webp",
+      "sourceSha256": "a17bacf07faea1e20584b5bec73587f20fb8c5468f95f0e99f58cb1e9b0d0b3a",
+      "sourceIdx": 7561,
+      "sourceBytes": 1822542,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-pecheno-stapka-5.webp": {
+      "sourceName": "Rustic Roasted Fennel Feast-8.webp",
+      "sourceSha256": "9564df584fbc3edd0332eb675e4cd88986121096be112c4c84624b0a8ac45d8c",
+      "sourceIdx": 7801,
+      "sourceBytes": 2078938,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-pecheno-stapka-6.webp": {
+      "sourceName": "Rustic Fennel and Golden Sauce Reduction-10.webp",
+      "sourceSha256": "b3357a7dae4c5686126e2f236acebc9a9764d4da7b3cbf0493f9784afdd30e26",
+      "sourceIdx": 7759,
+      "sourceBytes": 1763792,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Cinematic Fennel Preparation in Warm Kitchen Light-5.webp",
+      "sourceSha256": "417631e5fd69ae3b670fea6928227035b965d419a9c3c375c20d34db8160a942",
+      "sourceIdx": 7479,
+      "sourceBytes": 1665952,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Golden Roasted Fennel in a Skillet-7.webp",
+      "sourceSha256": "55c6082d0b8d940c9eb464d66f8faafa6c480fd05360d79144547c6946f0bb31",
+      "sourceIdx": 7560,
+      "sourceBytes": 1781460,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Ladle-Poured Fennel Broth in a Rustic Saucepan-11.webp",
+      "sourceSha256": "3446f4b8a718b0a9fe5100e6ca7034c1926b46c3b90c31137a796e3412906983",
+      "sourceIdx": 7660,
+      "sourceBytes": 1636580,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Caramelized Fennel with Pine Nuts-12.webp",
+      "sourceSha256": "62fbe60eba8c6467f262e2b58759431bfd16b51c0904e3d8dc5f927147043dea",
+      "sourceIdx": 7049,
+      "sourceBytes": 1836214,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "e812114f27d28bfff380457a8b12f658cbb1c1d7d46bb760def86948414843cb",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:50:36.643Z"
+}

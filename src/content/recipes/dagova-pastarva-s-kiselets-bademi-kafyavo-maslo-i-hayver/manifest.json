@@ -1,0 +1,108 @@
+{
+  "slug": "dagova-pastarva-s-kiselets-bademi-kafyavo-maslo-i-hayver",
+  "photos": {
+    "01-dagova-stapka-1.webp": {
+      "sourceName": "Rustic Trout Mise en Place-1.webp",
+      "sourceSha256": "aa2aef6761ab365a3df53594d3b60e24eb9ad326e3eaa0dfb4bac97737fd0cdd",
+      "sourceIdx": 7824,
+      "sourceBytes": 2110380,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dagova-stapka-2.webp": {
+      "sourceName": "Rainbow Trout Ingredient Still Life-2.webp",
+      "sourceSha256": "8229940e8e19f5a9ee03cac28cb70e66c14051d24707bd3315fedc74785b28f9",
+      "sourceIdx": 7714,
+      "sourceBytes": 1958104,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dagova-stapka-3.webp": {
+      "sourceName": "Chef Filleting Fresh Trout with Gourmet Ingredients-4.webp",
+      "sourceSha256": "c2a3a7c70484f769bd964af2ba33374305a51ab5a0fea4d25c393911468d99b9",
+      "sourceIdx": 7457,
+      "sourceBytes": 1890556,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dagova-stapka-4.webp": {
+      "sourceName": "Elegant Potato and Almond Mise en Place-12.webp",
+      "sourceSha256": "00523b1abdca06b23edad132c34f11ae315f2792bec704b4e85ce8660ae90cab",
+      "sourceIdx": 7522,
+      "sourceBytes": 1840564,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dagova-stapka-5.webp": {
+      "sourceName": "Crispy Skillet-Seared Fish Fillet-10.webp",
+      "sourceSha256": "dc769101c90178abf9d9d9734ba40e2c6539f0a391dac7e6a3a466df07829933",
+      "sourceIdx": 7510,
+      "sourceBytes": 2095372,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dagova-stapka-6.webp": {
+      "sourceName": "Gourmet Trout Mise en Place-14.webp",
+      "sourceSha256": "1434ebd654b3e549654505b5952b1269382c125d24b71f62c720507835652faf",
+      "sourceIdx": 7634,
+      "sourceBytes": 1690812,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Professional Trout Filleting Tableau-6.webp",
+      "sourceSha256": "af0bd6c36000e3d469300645128a9a61e97cf2a72c301e5134250cbb37ef5cdb",
+      "sourceIdx": 7702,
+      "sourceBytes": 1779396,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Crispy Herb-Butter Seared Fish-11.webp",
+      "sourceSha256": "6caf1f635f77d660ca87d705558ace17a044cd33161b402d64925a42d1edaea0",
+      "sourceIdx": 7506,
+      "sourceBytes": 1957916,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Whisked Emerald Herb Sauce with Browned Butter-15.webp",
+      "sourceSha256": "197023e0797fa885adc823cd087da5e57997d0215446306b3887c854cf566133",
+      "sourceIdx": 7894,
+      "sourceBytes": 1850202,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Crispy Salmon with Herbed Purée-13.webp",
+      "sourceSha256": "3e6686aa3f49e494591a9767cdf159fd3651a54e2bc059bfaed46dcebd39efde",
+      "sourceIdx": 7508,
+      "sourceBytes": 1879760,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "8b3fee670d04454b09533da48ec289423c1f10d17dbedf0bf5583171e65a7f4b",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:50:40.589Z"
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "midi-s-tselina-suh-sayder-i-devesil",
+  "photos": {
+    "01-midi-stapka-1.webp": {
+      "sourceName": "Gourmet Mussel Mise en Place-1.webp",
+      "sourceSha256": "e1adb700cf7e6820a511931b942fd40a4dd0cc11a77d93ab866b4cafd12cbf27",
+      "sourceIdx": 7606,
+      "sourceBytes": 1882702,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-midi-stapka-2.webp": {
+      "sourceName": "Gourmet Mussel Mise en Place-4.webp",
+      "sourceSha256": "85f04da26b7512517b0a20d84908fdbd4ff8a76c6caecbf51769f596afeaa32b",
+      "sourceIdx": 7608,
+      "sourceBytes": 1880506,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-midi-stapka-3.webp": {
+      "sourceName": "Chef Inspecting Fresh Mussels-6.webp",
+      "sourceSha256": "367ae4c4adc2e5b7f418266af39f8e2f58b67e0b70d2011d92d590dfe42d2de6",
+      "sourceIdx": 7459,
+      "sourceBytes": 1658302,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-midi-stapka-4.webp": {
+      "sourceName": "Gourmet Mussels in Golden Herb Broth-8.webp",
+      "sourceSha256": "f4cca1fe010f623dceced173433e7be2ecb1c4022b581c8fdd61cee35cfede8c",
+      "sourceIdx": 7609,
+      "sourceBytes": 1843518,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-midi-stapka-5.webp": {
+      "sourceName": "Creamy Mussels with Herb Oil Drizzle-13.webp",
+      "sourceSha256": "1bd469fd2895641c4e71cc8273543b6208f289f5f504bf6f3e34fa090a5e85fb",
+      "sourceIdx": 7498,
+      "sourceBytes": 1564896,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-midi-stapka-6.webp": {
+      "sourceName": "Mussels with Apple and Celery Mise en Place-10.webp",
+      "sourceSha256": "5d2a388d23a2843f48f128e7ea931d9428e212957d96ef74c260be31b84c955b",
+      "sourceIdx": 7685,
+      "sourceBytes": 1659654,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Steaming Herb-Garnished Mussels in Pan-9.webp",
+      "sourceSha256": "c67e7b934a3c955f887d100b72436799183685cc522c3425d05868553e9eec59",
+      "sourceIdx": 7867,
+      "sourceBytes": 1717864,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Celery and Apple Tasting Table-11.webp",
+      "sourceSha256": "d989b70e55558df974db4b34ebc3f91f4393400ec0e55153f65b4835af97297c",
+      "sourceIdx": 7064,
+      "sourceBytes": 1884470,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Elegant Herb-Infused Mussels in Creamy Sauce-12.webp",
+      "sourceSha256": "e307bfa0c39d13325c7b21aa0425c152f62e7ba464458fb8aa97aa93a94fd505",
+      "sourceIdx": 7521,
+      "sourceBytes": 1722568,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "55aaf2f93aa08d944a409df65461fd87a8321cc97b3bbbbf16218b1ab81d27b2",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:50:43.940Z"
+}
