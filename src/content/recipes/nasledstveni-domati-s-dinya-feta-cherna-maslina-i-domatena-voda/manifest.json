@@ -1,0 +1,98 @@
+{
+  "slug": "nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda",
+  "photos": {
+    "01-nasledstveni-stapka-1.webp": {
+      "sourceName": "Mediterranean Tomato and Feta Still Life-1.webp",
+      "sourceSha256": "74299625f6465e2ec26c48a5e512a1c525c9350fff1d2dc11b553c60a8c36f17",
+      "sourceIdx": 7677,
+      "sourceBytes": 1962528,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-nasledstveni-stapka-2.webp": {
+      "sourceName": "Mediterranean Tomato Water Mise en Place-3.webp",
+      "sourceSha256": "5dd7bae6af80537ffde343cabb6bfd038dc30e42085ad10bb565a72585c01612",
+      "sourceIdx": 7678,
+      "sourceBytes": 1920350,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-nasledstveni-stapka-3.webp": {
+      "sourceName": "Clarified Tomato Water Draining-11.webp",
+      "sourceSha256": "f2e88b05d5653b72968738074e6d595bfbf194edcc3013c427941b1caf109733",
+      "sourceIdx": 7485,
+      "sourceBytes": 1609774,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-nasledstveni-stapka-4.webp": {
+      "sourceName": "Heirloom Tomato Culinary Mise en Place-5.webp",
+      "sourceSha256": "c0756d96807389eac14770a3b1bf3b8d0ecd0ad9c3cb4762c24c69362dff3b70",
+      "sourceIdx": 7651,
+      "sourceBytes": 1781108,
+      "sourceSize": "1535x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-nasledstveni-stapka-5.webp": {
+      "sourceName": "Precision Plating_ Watermelon and Heirloom Tomatoes-6.webp",
+      "sourceSha256": "c36bdfdac4bd11394d0c5d8b411fb5ee8d91811d2d7ce2061e90056a549abe32",
+      "sourceIdx": 7697,
+      "sourceBytes": 1627028,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-nasledstveni-stapka-6.webp": {
+      "sourceName": "Glistening Heirloom Tomatoes in Herb-Infused Oil-7.webp",
+      "sourceSha256": "c2a6d5439464fd24574c7f2525911b8f88b67b8c22b03f9497a924afb8b9283f",
+      "sourceIdx": 7545,
+      "sourceBytes": 2050194,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-nasledstveni-stapka-7.webp": {
+      "sourceName": "Tomato Watermelon Feta Salad-9.webp",
+      "sourceSha256": "702fa12c0c500546fc5b56efff105c180ae01628920c6b841e105c38b59eb56a",
+      "sourceIdx": 7876,
+      "sourceBytes": 1639910,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-1.webp": {
+      "sourceName": "Gourmet Tomato Confit Mise en Place-8.webp",
+      "sourceSha256": "acef11ef515c4b521976f68eccd9c471fea08736d044baded14b394db00149ee",
+      "sourceIdx": 7632,
+      "sourceBytes": 1745060,
+      "sourceSize": "1535x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Heirloom Tomato, Watermelon, and Feta Salad-10.webp",
+      "sourceSha256": "4d2cd3e45992f98c006fa27767333250ad427fd47578e438386c67d2326a6ec4",
+      "sourceIdx": 7652,
+      "sourceBytes": 1650908,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "6c5c7e90df489a07cab88193546d682a565c6d5d09fffe25da34ce722db9554a",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:50:07.799Z"
+}

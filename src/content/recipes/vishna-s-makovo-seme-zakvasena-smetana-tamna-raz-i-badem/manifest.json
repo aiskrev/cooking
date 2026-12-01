@@ -1,0 +1,108 @@
+{
+  "slug": "vishna-s-makovo-seme-zakvasena-smetana-tamna-raz-i-badem",
+  "photos": {
+    "01-vishna-stapka-1.webp": {
+      "sourceName": "Rustic Cherry and Rye Baking Still Life-1.webp",
+      "sourceSha256": "4a214e611a9aa5f4ce866cb8a34dd02802f82731443f44729e595c50318b5dbc",
+      "sourceIdx": 7746,
+      "sourceBytes": 1938230,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-vishna-stapka-2.webp": {
+      "sourceName": "Rustic Cherry Baking Still Life-2.webp",
+      "sourceSha256": "98747fdda92a695cde19b00c0f7945dfe0e4969b6873e4965e6c2dab3e3108f1",
+      "sourceIdx": 7747,
+      "sourceBytes": 1986922,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-vishna-stapka-3.webp": {
+      "sourceName": "Close-Up Cherry Pitting Prep-5.webp",
+      "sourceSha256": "09d74931320f4bf135b5b9abbc75ca1ae11bfdcc369b0f6a7af152ab90d7ce46",
+      "sourceIdx": 7486,
+      "sourceBytes": 1558694,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-vishna-stapka-4.webp": {
+      "sourceName": "Cherry Dessert Preparation Still Life-7.webp",
+      "sourceSha256": "1e4beeb93777c8a4d14246e54100daee9a69392c39ca53dc47367cca5d72190e",
+      "sourceIdx": 7475,
+      "sourceBytes": 1992168,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-vishna-stapka-5.webp": {
+      "sourceName": "Vanilla Gelato with Cherries and Almonds-9.webp",
+      "sourceSha256": "807e05dee0e03f96ce0f2e4261cf501884ea4cc758cc8db858d5afb553ac8bfe",
+      "sourceIdx": 7889,
+      "sourceBytes": 1672402,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-vishna-stapka-6.webp": {
+      "sourceName": "Poppy Seed Crisps and Cherry Compote-11.webp",
+      "sourceSha256": "52f95dee5d8bbf5d68c2f30b533ee83895b3e881e0cdd9dfd72e6ac22d881572",
+      "sourceIdx": 7695,
+      "sourceBytes": 2067006,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Rustic Cherry Dessert Ingredients Still Life-4.webp",
+      "sourceSha256": "94fd8b6026857e5e4540564bb8a0f260166a1890d4b70aa4dc6c6f15d93ff86b",
+      "sourceIdx": 7748,
+      "sourceBytes": 1831234,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Professional Cherry Pitting Prep-6.webp",
+      "sourceSha256": "3261ddcff1038e38e78d858a6dc825855578a02cc4ede169d6875142e2edd4e7",
+      "sourceIdx": 7701,
+      "sourceBytes": 1625034,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Rustic Cherry Dessert Still Life-8.webp",
+      "sourceSha256": "7a59b53e58ceb4a4c205a41091a812fb85d6e8afe430c7175488ce53d6c8ebb5",
+      "sourceIdx": 7749,
+      "sourceBytes": 1675258,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Vanilla Cherry Dessert with Poppy Crisp-12.webp",
+      "sourceSha256": "2ce7d7274a96d792fe2ab777f18ccbecd186389dc99e1ebd541d49516864f313",
+      "sourceIdx": 7888,
+      "sourceBytes": 1747552,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "79229e6a2ded322d0044d3a2ab5d51e02ad1e3e89c2fceeac7ef31e5ee3691ed",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:50:29.164Z"
+}

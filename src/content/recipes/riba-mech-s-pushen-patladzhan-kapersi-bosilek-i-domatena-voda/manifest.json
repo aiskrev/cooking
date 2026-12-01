@@ -1,0 +1,98 @@
+{
+  "slug": "riba-mech-s-pushen-patladzhan-kapersi-bosilek-i-domatena-voda",
+  "photos": {
+    "01-riba-stapka-1.webp": {
+      "sourceName": "Mediterranean Fish Mise en Scène-1.webp",
+      "sourceSha256": "f0f8563ce0c5b9d9570fd9f26a71a1dbea324b9dc6f2a0f9d4004f1a95ed8e96",
+      "sourceIdx": 7666,
+      "sourceBytes": 1908744,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-riba-stapka-2.webp": {
+      "sourceName": "Mediterranean Swordfish Ingredient Still Life-4.webp",
+      "sourceSha256": "04d84fc690384d51f81033a461377bb23411225f3f421a45deabf6f4a6d4b4e3",
+      "sourceIdx": 7675,
+      "sourceBytes": 1778064,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-riba-stapka-3.webp": {
+      "sourceName": "Chef Trimming Swordfish with Fresh Ingredients-6.webp",
+      "sourceSha256": "ed4aeb2288c429d997305b49819861349d35e26f5e413a1032f2b72dbf66134d",
+      "sourceIdx": 7470,
+      "sourceBytes": 1675776,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-riba-stapka-4.webp": {
+      "sourceName": "Tomato Clarification in Progress-12.webp",
+      "sourceSha256": "80782daab0e6f9e78d4719e3bd0deb685e86f66430d3932405fe88a88eddb713",
+      "sourceIdx": 7873,
+      "sourceBytes": 1867606,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-riba-stapka-5.webp": {
+      "sourceName": "Rustic Tomato and Eggplant Mise en Place-10.webp",
+      "sourceSha256": "da9476c345fab82081c9414dddaa6429221d8d1f0f03c310cd33c6246b8ddf6d",
+      "sourceIdx": 7820,
+      "sourceBytes": 2030946,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-riba-stapka-6.webp": {
+      "sourceName": "Mediterranean Grilled Swordfish with Charred Tomatoes-8.webp",
+      "sourceSha256": "6f7555a1bb6d7072ec62c7ba34a421859ecfb810a483f29add4ad85708019cbb",
+      "sourceIdx": 7668,
+      "sourceBytes": 2000066,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Char-Grilled Swordfish Steak-9.webp",
+      "sourceSha256": "53669892615d7a16e481654f708b6874137ceee8e0e8fc2f6bc611d60cf738e9",
+      "sourceIdx": 7066,
+      "sourceBytes": 1680836,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Mediterranean Mise en Place with Charred Eggplant-11.webp",
+      "sourceSha256": "b8e60ecaafc0b540b018ca2954f8c727ae7f49f47c3b507a37fe8fff01ef8556",
+      "sourceIdx": 7669,
+      "sourceBytes": 1907966,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Grilled Fish with Basil Oil and Tomatoes-3.webp",
+      "sourceSha256": "84a5e2a1a825e88f88cad1710817de8755582e366a9a84a7ddeb0dc393c0ba37",
+      "sourceIdx": 7645,
+      "sourceBytes": 1818548,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "5cb5a18f2fd89958a9c497f65694c132f1ce2c4af183402d67502d5533363fab",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:50:18.225Z"
+}

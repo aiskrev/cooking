@@ -1,0 +1,108 @@
+{
+  "slug": "kartof-s-prepechena-maya-matenitsa-div-luk-i-bulon-ot-obelki",
+  "photos": {
+    "01-kartof-stapka-1.webp": {
+      "sourceName": "Rustic Potato Soup Ingredients-1.webp",
+      "sourceSha256": "c0954707ef015c15902d3348fb2f299653f36dbfde647894611552d8265a6df9",
+      "sourceIdx": 7791,
+      "sourceBytes": 1771470,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kartof-stapka-2.webp": {
+      "sourceName": "Rustic Potato Dish Mise en Place-4.webp",
+      "sourceSha256": "4de5a6733726cf42f53db51694508115583242089e252e8c431f1d68c1c2a88e",
+      "sourceIdx": 7788,
+      "sourceBytes": 1638424,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kartof-stapka-3.webp": {
+      "sourceName": "Cinematic Potato Preparation on Wood-5.webp",
+      "sourceSha256": "e8ae73e6d086c1a07afdae914cd9ef0e146dd2bc731ad1d7015f70688d05ec14",
+      "sourceIdx": 7480,
+      "sourceBytes": 1726002,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kartof-stapka-4.webp": {
+      "sourceName": "Golden Seared Potato Medallions with Thyme-8.webp",
+      "sourceSha256": "85dba1ca0a127126863e064bc12176cc725ceefc4c9d6f9e57f6e0bb6030b253",
+      "sourceIdx": 7563,
+      "sourceBytes": 1731708,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kartof-stapka-5.webp": {
+      "sourceName": "Creamy Potato Purée with Toasted Crumbs-10.webp",
+      "sourceSha256": "cc55f393816576294317fcce7247a6df1b5f0a88207950b7ddb9bffc1d78d409",
+      "sourceIdx": 7500,
+      "sourceBytes": 1699932,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kartof-stapka-6.webp": {
+      "sourceName": "Gourmet Sauce Duo Mise en Place-10.webp",
+      "sourceSha256": "c9dcf6b48b765f5eb383a6cbf0185225e0d2e8498d69e2ebecf601a35d6c1745",
+      "sourceIdx": 7621,
+      "sourceBytes": 1794658,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kartof-stapka-7.webp": {
+      "sourceName": "Gourmet Sauces and Golden Broth-11.webp",
+      "sourceSha256": "1af8cc22058a36d56159470cfc44f0558b5d7aded51474959d189ad1d6f51f25",
+      "sourceIdx": 7622,
+      "sourceBytes": 1740956,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-1.webp": {
+      "sourceName": "Golden Thyme-Butter Potato Medallions-7.webp",
+      "sourceSha256": "301f57389bc571f57b3fe3f130afdb1c8fed64444665ff02baed0353f26d0d47",
+      "sourceIdx": 7565,
+      "sourceBytes": 1862680,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-2.webp": {
+      "sourceName": "Gourmet Potato and Golden Yolk Mise en Place-9.webp",
+      "sourceSha256": "b79466685a716ba539f7508ec2ae763693c9063314094da8c6323af357e0a70f",
+      "sourceIdx": 7614,
+      "sourceBytes": 1648764,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Golden Seared Potato with Herb-Crusted Purée-9.webp",
+      "sourceSha256": "a37a0c0b188a8057bdf04024b63a348228e87d5c852b94f9976b60ee31be7aca",
+      "sourceIdx": 7564,
+      "sourceBytes": 1598864,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "cfb7fc8a7036d3d35295bc3dfc069bbb88328c5b734f1bf236e3ac8e528c2aff",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:50:32.701Z"
+}

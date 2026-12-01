@@ -1,0 +1,108 @@
+{
+  "slug": "konfi-pateshko-butche-s-leshta-cheren-chesan-i-cherven-kasis",
+  "photos": {
+    "01-konfi-stapka-1.webp": {
+      "sourceName": "Rustic Duck, Lentils, and Black Garlic-1.webp",
+      "sourceSha256": "f55db5883d0c7134d7c9780f8493d361f7494fcbd10038e974460753f1b1c609",
+      "sourceIdx": 7757,
+      "sourceBytes": 1738132,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-konfi-stapka-2.webp": {
+      "sourceName": "Moody Duck Confit Ingredient Still Life-2.webp",
+      "sourceSha256": "8e02a928a48c07b820e9125f01d0d327f5674b374b029d771952a0ab677cfa0d",
+      "sourceIdx": 7681,
+      "sourceBytes": 1783236,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-konfi-stapka-3.webp": {
+      "sourceName": "Rustic Duck Confit Mise en Place-4.webp",
+      "sourceSha256": "713387af544f085cb796d6b300811d153bebfe1738242d5d0ff9231570f600cb",
+      "sourceIdx": 7754,
+      "sourceBytes": 1866788,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-konfi-stapka-4.webp": {
+      "sourceName": "Glistening Roasted Poultry in Copper Pot-7.webp",
+      "sourceSha256": "f7bb2e253e204e54cc0f4937f749955688f4c6831cf8daf23a8c016055973077",
+      "sourceIdx": 7546,
+      "sourceBytes": 1787200,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-konfi-stapka-5.webp": {
+      "sourceName": "Simmering Lentils with Black Garlic-9.webp",
+      "sourceSha256": "29b275986eeecd1c7ebee7375eb350f2fce381766ea4b63160a58a0848edb590",
+      "sourceIdx": 7842,
+      "sourceBytes": 1828352,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-konfi-stapka-6.webp": {
+      "sourceName": "Glossy Sauce Reduction in Pan-10.webp",
+      "sourceSha256": "10d6cabfca72d4c3b779d2cc01a1a08be0a324bc3e482929530855a5454d780e",
+      "sourceIdx": 7552,
+      "sourceBytes": 1409900,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-konfi-stapka-7.webp": {
+      "sourceName": "Golden Confit Duck with Thyme and Garlic-8.webp",
+      "sourceSha256": "df5398325295f1d00bc01f48bf5ac5ad85d2ffa27b819768f2a0a845f6ca356a",
+      "sourceIdx": 7556,
+      "sourceBytes": 1869464,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-1.webp": {
+      "sourceName": "Rustic Duck Confit Mise en Place-3.webp",
+      "sourceSha256": "cd1d82adf8688aba7c76dffc1077978c122231de177d6c7ac473510385118896",
+      "sourceIdx": 7753,
+      "sourceBytes": 1945684,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-2.webp": {
+      "sourceName": "Rustic Duck Confit Preparation-6.webp",
+      "sourceSha256": "11bd0358b9a4a4fbb66735a6d15401fdaff8118b2398a05d0453ff99484b87c1",
+      "sourceIdx": 7756,
+      "sourceBytes": 1875398,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Crispy Confit Duck with Lentils、】【.webp",
+      "sourceSha256": "7e46180ed70797afc8cd007bf8e22821b5cd5e005de40c892670e6aef6b7e725",
+      "sourceIdx": 7504,
+      "sourceBytes": 1890560,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "b49765924efb00eac1729fef05e15a025d0af15b6e3bb3d80c774850fe486b6e",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:50:25.706Z"
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "zaeshko-sedlo-s-morkov-estragon-i-gorchichen-sos",
+  "photos": {
+    "01-zaeshko-stapka-1.webp": {
+      "sourceName": "Rustic Rabbit Loin Ingredient Tableau-1.webp",
+      "sourceSha256": "96649963c2053ea9da46d1f11a986d7200368685f04807e152fd2e0e743a980e",
+      "sourceIdx": 7796,
+      "sourceBytes": 1815908,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-zaeshko-stapka-2.webp": {
+      "sourceName": "Gourmet Rabbit Mise en Place-4.webp",
+      "sourceSha256": "ac56c9c4fb33628a42624dabe8ae7f7df85570455ce0a092a2e94e5b166c5d7f",
+      "sourceIdx": 7616,
+      "sourceBytes": 1827354,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-zaeshko-stapka-3.webp": {
+      "sourceName": "Chef Tying Rabbit Roulade in Rustic Kitchen-6.webp",
+      "sourceSha256": "cd30b31e4d4daf519d713bda8d920afd5801b2d779b0b59507dce49e1e549ca7",
+      "sourceIdx": 7473,
+      "sourceBytes": 1852018,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-zaeshko-stapka-4.webp": {
+      "sourceName": "Glazed Herb-Tied Roast in Pan-8.webp",
+      "sourceSha256": "ff7cbbcd90b0bff795395d5af2148377c506d55438b6b816959671137c59a314",
+      "sourceIdx": 7544,
+      "sourceBytes": 1657714,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-zaeshko-stapka-5.webp": {
+      "sourceName": "Glazed Carrots and Rustic Purée-10.webp",
+      "sourceSha256": "384ed46a9fe34780b1159cb41727648d8648a6dac57b12395eda01294bb72e69",
+      "sourceIdx": 7543,
+      "sourceBytes": 1803794,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-zaeshko-stapka-6.webp": {
+      "sourceName": "Simmering Herbed Brown Sauce-11.webp",
+      "sourceSha256": "2f4ebc9ec8cd3ea9e3ef8ae3a491d7793dffa7d21a51180fb56b1fe5185cb44f",
+      "sourceIdx": 7841,
+      "sourceBytes": 1628976,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Rabbit Tenderloin and Carrot Mise en Place-5.webp",
+      "sourceSha256": "fae567f83ddebb2667b2b5220d35da57bd80ff7e93761b2ac5c6e214d6013e73",
+      "sourceIdx": 7713,
+      "sourceBytes": 1646934,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Chef Tying a Gourmet Meat Roulade-7.webp",
+      "sourceSha256": "257db027b57846bdeb58c8cc7fdf3a7ff8cf1ec03ea456b4c3c21b05d3e3784a",
+      "sourceIdx": 7471,
+      "sourceBytes": 1645174,
+      "sourceSize": "1535x1025",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Butter-Basted Herb-Tied Roast-9.webp",
+      "sourceSha256": "e271522a332318e9a64910c48e3841cc6661847ff4b85e02f69c83c95f851d54",
+      "sourceIdx": 7040,
+      "sourceBytes": 1809296,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Golden Poultry Medallions with Glazed Carrots-3.webp",
+      "sourceSha256": "d661c04bdfa925bf5ad7c4d68882130071f9eef084ef35cc78d1d6cef200d071",
+      "sourceIdx": 7557,
+      "sourceBytes": 1776302,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "1dfa84fea5b49f21ffd5accaf23ffe361e5911689a7591de088f783530aaf77c",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:50:21.939Z"
+}

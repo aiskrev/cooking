@@ -1,0 +1,108 @@
+{
+  "slug": "kokos-s-pandan-makrut-laym-i-kashu",
+  "photos": {
+    "01-kokos-stapka-1.webp": {
+      "sourceName": "Tropical Coconut and Lime Still Life-1.webp",
+      "sourceSha256": "cd026225202e868d2689a3e1937042cf3e4d293aa63199ae020a18d63b4bcf24",
+      "sourceIdx": 7878,
+      "sourceBytes": 1758960,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kokos-stapka-2.webp": {
+      "sourceName": "Coconut Pandan Dessert Mise en Place-11.webp",
+      "sourceSha256": "7a72272a9092d3dfbfb32b98b3ed10b6cafc3c559ec4b5a80b002819acdfc445",
+      "sourceIdx": 7488,
+      "sourceBytes": 1808028,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kokos-stapka-3.webp": {
+      "sourceName": "Fresh Coconut Preparation in a Professional Kitchen-12.webp",
+      "sourceSha256": "eb8eccd67a9d8af9be36ee9efe49cf95377265051818135eac7868e3f43c01eb",
+      "sourceIdx": 7533,
+      "sourceBytes": 1489060,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kokos-stapka-5.webp": {
+      "sourceName": "Thai-Inspired Coconut Dessert Mise en Place-10.webp",
+      "sourceSha256": "6e14c8bff9faab8617521d7398045c3ef8ac5b59e7509771f5bb1ae6f2b4d778",
+      "sourceIdx": 7871,
+      "sourceBytes": 1647300,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kokos-stapka-6.webp": {
+      "sourceName": "Whisking Pandan Custard in a Saucepan-19.webp",
+      "sourceSha256": "14cc607a8025913f28463d30d1ec02779192224acd96ded39aef15ee76051dfb",
+      "sourceIdx": 7902,
+      "sourceBytes": 1553184,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kokos-stapka-7.webp": {
+      "sourceName": "Cinematic Cashew Praline Preparation-22.webp",
+      "sourceSha256": "5a7552a19ea3d6d60d2c2db597ac889a8bd77a0f9d2991e17b50d666308f3208",
+      "sourceIdx": 7477,
+      "sourceBytes": 1601798,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kokos-stapka-8.webp": {
+      "sourceName": "Frosty Citrus Zest Still Life-24.webp",
+      "sourceSha256": "00ececd9ef5e92a9f9c5b0c0b688f03570c999db8a50b841f25e27bd177f7df1",
+      "sourceIdx": 7538,
+      "sourceBytes": 1610946,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kokos-stapka-9.webp": {
+      "sourceName": "Scraping Citrus Granita on Marble-25.webp",
+      "sourceSha256": "8423afa723da06d30fc0878528d4d2e9f4898047528dcf01fa44ffd96e5f443d",
+      "sourceIdx": 7831,
+      "sourceBytes": 1654568,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-1.webp": {
+      "sourceName": "Pandan Custard in the Making-20.webp",
+      "sourceSha256": "6588cc2e4fe2025e23a2805a9b0fe7bbcd161d47b2fdaba54b0ea272c9dc0bed",
+      "sourceIdx": 7689,
+      "sourceBytes": 1504926,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Coconut Granita with Pandan and Cashew Brittle.webp",
+      "sourceSha256": "1baebebe0170d4b7d8f32c67c8f61db1bc978931e7c2eb02a5ca8da97f5309ce",
+      "sourceIdx": 7487,
+      "sourceBytes": 1519008,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "74ad12595d1f98856e65a9987f69ea5ab1e136e2c6ddb06d9958d1c70e2e7e4c",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:49:59.734Z"
+}
