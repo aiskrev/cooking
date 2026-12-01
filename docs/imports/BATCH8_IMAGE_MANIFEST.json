@@ -1,0 +1,448 @@
+{
+ "source": {
+  "facebook": null,
+  "photos": "D:Cooking\new pics (файлове, добавени на 01.12.2026)",
+  "text": "редакционен текст по искане на собственика (01.12.2026); няма изходна публикация във Facebook"
+ },
+ "date": "2026-12-01",
+ "recipes": [
+  {
+   "slug": "kyufteta-na-skara-s-kimion-i-magdanoz",
+   "facebook": null,
+   "titleBg": "Кюфтета на скара с кимион и магданоз",
+   "titleEn": "Grilled Bulgarian Kyufte with Cumin and Parsley",
+   "status": "OWNER_REQUESTED_EDITORIAL",
+   "imageCount": 9,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/kyufteta-na-skara-s-kimion-i-magdanoz/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/kyufteta-na-skara-s-kimion-i-magdanoz/"
+   },
+   "photos": [
+    {
+     "file": "01-kyufteta-stapka-1.webp",
+     "source": "Bulgarian Kyufte Ingredients Still Life-2.webp",
+     "role": "step",
+     "sha256": "6e827908a0c0ed74b502f2c4dd416948fac9557e91b80061a1ebb1b1bd60b6c2"
+    },
+    {
+     "file": "02-kyufteta-stapka-2.webp",
+     "source": "Bulgarian Kyufte Ingredients Still Life-3.webp",
+     "role": "step",
+     "sha256": "ae08d6e1301acebf601865961cf60bd895c11e5702f881cf8ecc89028ecceb2c"
+    },
+    {
+     "file": "03-kyufteta-stapka-3.webp",
+     "source": "Seasoned Meat Mise en Place-4.webp",
+     "role": "step",
+     "sha256": "ba24459822649882bb399f16d4135b2087de94b824771d470db3dc4ab4192e22"
+    },
+    {
+     "file": "04-kyufteta-stapka-4.webp",
+     "source": "Rustic Herb-Flecked Meat Mixture Setup-6.webp",
+     "role": "step",
+     "sha256": "d0bca33d5e0fcf58dbbe4874fc64f2b87e294977ce79f15d171c998786575a47"
+    },
+    {
+     "file": "05-kyufteta-stapka-5.webp",
+     "source": "Hands Mixing Herb-Seasoned Ground Meat-8.webp",
+     "role": "step",
+     "sha256": "3c2a7ce7c2788347a18a6e754ea558def4aef3001dc2257b112bb8de6836b44b"
+    },
+    {
+     "file": "06-kyufteta-stapka-6.webp",
+     "source": "Fresh Herb Meat Patty Preparation-10.webp",
+     "role": "step",
+     "sha256": "f11b332693ab35c6252ec09175cff27968cafcc2be62b9d197035c3926083e9f"
+    },
+    {
+     "file": "07-kyufteta-stapka-7.webp",
+     "source": "Rustic Kyufte Patty Making-11.webp",
+     "role": "step",
+     "sha256": "df7877c394edf884d66d542082f7e3bf76aeaa96db7152d44e63e91e2ad00bdb"
+    },
+    {
+     "file": "08-kyufteta-stapka-8.webp",
+     "source": "Chef Grilling Herb-Studded Meat Patties-14.webp",
+     "role": "step",
+     "sha256": "162af0c9ed3ecd1dd2d921835f9f7fd00b67470067e89648a5d0693f4754b5f3"
+    },
+    {
+     "file": "09-gotovo-yastie.webp",
+     "source": "Smoky Charcoal-Grilled Köfte Patties-13.webp",
+     "role": "hero",
+     "sha256": "0814ea203812f203f457b869e2e2006319ca707a02217d4e1ead5ef58a65f805"
+    }
+   ]
+  },
+  {
+   "slug": "meshana-skara-s-kyufte-kebapche-parzhola-i-nadenitsa",
+   "facebook": null,
+   "titleBg": "Мешана скара с кюфте, кебапче, свинска пържола и наденица",
+   "titleEn": "Bulgarian Mixed Grill with Kyufte, Kebapche, Pork Steak and Sausage",
+   "status": "OWNER_REQUESTED_EDITORIAL",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/meshana-skara-s-kyufte-kebapche-parzhola-i-nadenitsa/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/meshana-skara-s-kyufte-kebapche-parzhola-i-nadenitsa/"
+   },
+   "photos": [
+    {
+     "file": "01-meshana-stapka-1.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_15_46 AM-1.webp",
+     "role": "step",
+     "sha256": "8bac6f8bbf9132123d86a1ea5c22a81ba08c827ea7f3488f8810c84b1eb58d2f"
+    },
+    {
+     "file": "02-meshana-stapka-2.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_15_46 AM-2.webp",
+     "role": "step",
+     "sha256": "4f34ba557a3030b4407426ed5e69a087acac4eac4123abcd2fffb3e8d86ceb71"
+    },
+    {
+     "file": "03-meshana-stapka-3.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_15_47 AM-3.webp",
+     "role": "step",
+     "sha256": "8fde4b6ead839323dced3f4ad3fc23e7600b0aaf70806deededfec1577b27f40"
+    },
+    {
+     "file": "04-meshana-stapka-4.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_15_48 AM-4.webp",
+     "role": "step",
+     "sha256": "04aa52998ba07fe27883e84be379f1b40b2f940288a3eee90c8246490aad3892"
+    },
+    {
+     "file": "05-meshana-stapka-5.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_15_49 AM-5.webp",
+     "role": "step",
+     "sha256": "0daa977147c770b2993a63688493232c1cca7ec82f52cf4aa363df3ff2470082"
+    },
+    {
+     "file": "06-meshana-stapka-6.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_15_49 AM-6.webp",
+     "role": "step",
+     "sha256": "70b3d20b5f17e0fa19005a257bb5aadf8516eb928e514b96acb2c60b21b09a85"
+    },
+    {
+     "file": "07-meshana-stapka-7.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_15_50 AM-7.webp",
+     "role": "step",
+     "sha256": "a97cf8317dc3ba4b01abbc4d9579bf33871bfc858eee73005c119b812f453e0c"
+    },
+    {
+     "file": "08-meshana-stapka-8.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_15_51 AM-8.webp",
+     "role": "step",
+     "sha256": "18c626ceb190ec25f41fac6776f30d7f9a030a59ed5317572547018b0be0e374"
+    },
+    {
+     "file": "09-meshana-stapka-9.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_15_53 AM-10.webp",
+     "role": "step",
+     "sha256": "108149000eb27b8820db948cd261bc32c19a8de98034c5277ceb8794de414950"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_15_52 AM-9.webp",
+     "role": "hero",
+     "sha256": "7be38645d534d8d69153daf409f171d876d1e34d0eed3012069802369cae6f1b"
+    }
+   ]
+  },
+  {
+   "slug": "agneshko-butche-na-shish-nad-zhar-s-morska-sol",
+   "facebook": null,
+   "titleBg": "Агнешко бутче на шиш над жар с морска сол",
+   "titleEn": "Spit-Roasted Leg of Lamb over Embers with Sea Salt",
+   "status": "OWNER_REQUESTED_EDITORIAL",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/agneshko-butche-na-shish-nad-zhar-s-morska-sol/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/agneshko-butche-na-shish-nad-zhar-s-morska-sol/"
+   },
+   "photos": [
+    {
+     "file": "01-agneshko-stapka-1.webp",
+     "source": "Rustic Lamb Roast by the Hearth-1.webp",
+     "role": "step",
+     "sha256": "bd5ba4083cd1a9ac8bfbe9ef672d63c9e883d236b7a33ebd8a7d64dd5d2d898d"
+    },
+    {
+     "file": "02-agneshko-stapka-2.webp",
+     "source": "Firelit Lamb Seasoning Scene-4.webp",
+     "role": "step",
+     "sha256": "0c60403eb5090286cb0197206bb7d425b4dc985076dd7ea30a7fd81fb15d0c67"
+    },
+    {
+     "file": "03-agneshko-stapka-3.webp",
+     "source": "Fire-Kissed Salted Lamb Roast-6.webp",
+     "role": "step",
+     "sha256": "5b5770fa5c3a3e258956ffa5819461d5b486f648aef7fd15cf42444582c233fb"
+    },
+    {
+     "file": "04-agneshko-stapka-4.webp",
+     "source": "Rustic Salt-Crusted Lamb Rotisserie-8.webp",
+     "role": "step",
+     "sha256": "22e0ad5ca147126f27333575ba2feafd36447a3552bfc6b26b3fccd760f57118"
+    },
+    {
+     "file": "05-agneshko-stapka-5.webp",
+     "source": "Rustic Rotisserie Roast Over Glowing Coals-9.webp",
+     "role": "step",
+     "sha256": "c72a0e5b33bebd03be3f306f3483aeb8a3455f4e32d3b11443fb9be99b195226"
+    },
+    {
+     "file": "06-agneshko-stapka-6.webp",
+     "source": "Fire-Roasted Herb-Crusted Lamb Shoulder-12.webp",
+     "role": "step",
+     "sha256": "3759427144d8b9355e0f6c8c97014923a8d4a2e56292c3cbe9a9196eb2b8a6bd"
+    },
+    {
+     "file": "07-agneshko-stapka-7.webp",
+     "source": "Charcoal-Roasted Lamb Being Bast_ed-14.webp",
+     "role": "step",
+     "sha256": "9baa8170d5bef4760fe571152bdac427981b9f2dea4e48aab36d396b6d08194a"
+    },
+    {
+     "file": "08-agneshko-stapka-8.webp",
+     "source": "Rustic Spit-Roasted Lamb Feast-16.webp",
+     "role": "step",
+     "sha256": "fcdcaddde206f23f2bc1260a5e872b70e85bde5773ade7f5e659e3ff35300a09"
+    },
+    {
+     "file": "09-agneshko-stapka-9.webp",
+     "source": "Roasted Lamb Drippings Over Glowing Coals-18.webp",
+     "role": "step",
+     "sha256": "949ab37358d30f0d96aa204037b8e06dfdb310e3c226441176af64b10604a715"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Rustic Fire-Roasted Lamb on the Spit-17.webp",
+     "role": "hero",
+     "sha256": "77a410e7bd31bf20c2d3859ca8d04c1a20eda3d152bceb0dff6cbc14c9df8ad5"
+    }
+   ]
+  },
+  {
+   "slug": "pile-s-oriz-na-furna-s-morkov-i-cherven-piper",
+   "facebook": null,
+   "titleBg": "Пиле с ориз на фурна с морков и червен пипер",
+   "titleEn": "Oven-Baked Chicken with Rice, Carrot and Paprika",
+   "status": "OWNER_REQUESTED_EDITORIAL",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pile-s-oriz-na-furna-s-morkov-i-cherven-piper/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pile-s-oriz-na-furna-s-morkov-i-cherven-piper/"
+   },
+   "photos": [
+    {
+     "file": "01-pile-stapka-1.webp",
+     "source": "Rustic Chicken and Rice Ingredients-1.webp",
+     "role": "step",
+     "sha256": "2f5d27f41c5bd59915aa17b3a0807b23a6f7e9a4033d292b6352617ddeb45b65"
+    },
+    {
+     "file": "02-pile-stapka-2.webp",
+     "source": "Rustic Chicken and Rice Mise en Place-3.webp",
+     "role": "step",
+     "sha256": "649a582dc2aba6f3d826da240787bf6a04a86dbc571e6c47680a26b782c4068c"
+    },
+    {
+     "file": "03-pile-stapka-3.webp",
+     "source": "Sizzling Paprika Chicken Skillet-5.webp",
+     "role": "step",
+     "sha256": "bf6846d861d048789ad501fb828d89a0633c62d7dfa53ee8e309fb3bb7283f68"
+    },
+    {
+     "file": "04-pile-stapka-4.webp",
+     "source": "Sizzling Spiced Chicken Skillet-6.webp",
+     "role": "step",
+     "sha256": "dc64615b1bb52ebf745049acba8e9c310aa6d3b4afd364fa9b402304fe571d7a"
+    },
+    {
+     "file": "05-pile-stapka-5.webp",
+     "source": "Rustic Chicken and Rice Preparation-7.webp",
+     "role": "step",
+     "sha256": "92fc5cc45e219bc05a9c760b46c4ed755e139f1f5f7c688a78c18564f8a426cd"
+    },
+    {
+     "file": "06-pile-stapka-6.webp",
+     "source": "Colorful Vegetable Rice Skillet-8.webp",
+     "role": "step",
+     "sha256": "89fdc98261029a16fac334595322e88beed07ac3eaad8ffe91e7d82a2bed6002"
+    },
+    {
+     "file": "07-pile-stapka-7.webp",
+     "source": "Rustic Golden Chicken and Rice Bake-9.webp",
+     "role": "step",
+     "sha256": "ccd6aef8af2feee3d317469f70f86b73724022d6456d87c4fa7b6e041b5832cb"
+    },
+    {
+     "file": "08-pile-stapka-8.webp",
+     "source": "Golden Broth Chicken Rice Bake-10.webp",
+     "role": "step",
+     "sha256": "dea5565fdbe9e9789ef53528ec9b48d249ea2e5108136d1c7d25c39708c858d6"
+    },
+    {
+     "file": "09-pile-stapka-9.webp",
+     "source": "Golden Roasted Chicken Over Herbed Rice-12.webp",
+     "role": "step",
+     "sha256": "67d11b6c501335581d33c7bfad3c3180aa047a6bec75887dc3dedaf7559211fc"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Golden Herb-Roasted Chicken and Rice-11.webp",
+     "role": "hero",
+     "sha256": "881d18c09c3c83b9b2d215b60b55803cbfba1c0d5325ea855b45b1a3abecdc82"
+    }
+   ]
+  },
+  {
+   "slug": "pileshka-supa-sas-zastroyka-i-fide",
+   "facebook": null,
+   "titleBg": "Пилешка супа със застройка и фиде",
+   "titleEn": "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison",
+   "status": "OWNER_REQUESTED_EDITORIAL",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pileshka-supa-sas-zastroyka-i-fide/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pileshka-supa-sas-zastroyka-i-fide/"
+   },
+   "photos": [
+    {
+     "file": "01-pileshka-stapka-1.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_49_00 AM-1.webp",
+     "role": "step",
+     "sha256": "cf7417e9e749cbb76605f358cb83789f232e243b1845a11c50b5a3522f813180"
+    },
+    {
+     "file": "02-pileshka-stapka-2.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_49_01 AM-2.webp",
+     "role": "step",
+     "sha256": "662743edd95a49e6c1394d783bebc3f52781cece8f3cca332449beb3bd6dbe9a"
+    },
+    {
+     "file": "03-pileshka-stapka-3.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_49_02 AM-3.webp",
+     "role": "step",
+     "sha256": "863f36b2b616ee007d197b8e929936644c016d6877240f425a44780db612fdce"
+    },
+    {
+     "file": "04-pileshka-stapka-4.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_49_03 AM-4.webp",
+     "role": "step",
+     "sha256": "b3f10dce7dfdac3cf39b7e1cdeff06297f483d446db25daced54a73fa70be10f"
+    },
+    {
+     "file": "05-pileshka-stapka-5.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_49_05 AM-5.webp",
+     "role": "step",
+     "sha256": "e530d044f6431f3af696c2b216526c3fbe4050cba301607c292f8d4936bfe8a8"
+    },
+    {
+     "file": "06-pileshka-stapka-6.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_49_06 AM-6.webp",
+     "role": "step",
+     "sha256": "863798d4dc2ef3f7f62fecd1cecf989c2b40479f2f6a72a6e7e989dbf9f81363"
+    },
+    {
+     "file": "07-pileshka-stapka-7.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_49_07 AM-7.webp",
+     "role": "step",
+     "sha256": "4204b0c044038425be6ace81a86f4dde1a78170ab17e95de3e83e2004a7a6162"
+    },
+    {
+     "file": "08-pileshka-stapka-8.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_49_08 AM-8.webp",
+     "role": "step",
+     "sha256": "76f1137db683723ee82a7d68fdbfc5d5c06050860f1a214f1ea8a9c437299655"
+    },
+    {
+     "file": "09-pileshka-stapka-9.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_49_09 AM-9.webp",
+     "role": "step",
+     "sha256": "1088c9339e58425998b9d12c35a5b51394eea102ea5a2213bbf5a71446c029d5"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_49_10 AM-10.webp",
+     "role": "hero",
+     "sha256": "e5467e71f676823344fdc1d3eb94903c98dc95e391491518b00a57599c724ded"
+    }
+   ]
+  },
+  {
+   "slug": "ribena-chorba-sas-skumriya-i-barbunya",
+   "facebook": null,
+   "titleBg": "Рибена чорба със скумрия и барбуня",
+   "titleEn": "Bulgarian Fish Soup with Mackerel and Red Mullet",
+   "status": "OWNER_REQUESTED_EDITORIAL",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/ribena-chorba-sas-skumriya-i-barbunya/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/ribena-chorba-sas-skumriya-i-barbunya/"
+   },
+   "photos": [
+    {
+     "file": "01-ribena-stapka-1.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_52_54 AM-1.webp",
+     "role": "step",
+     "sha256": "c4f3bfa8026ed5421590ccfc946e234cdafe20770cf7aca8f99784e2a232ad12"
+    },
+    {
+     "file": "02-ribena-stapka-2.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_52_55 AM-2.webp",
+     "role": "step",
+     "sha256": "4b87830571f7eb8a85307c01d9a8ddb5dabadf75eb3cbd8b107527b1c95aedf9"
+    },
+    {
+     "file": "03-ribena-stapka-3.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_52_58 AM-3.webp",
+     "role": "step",
+     "sha256": "d1e3f0a29f0460d86b259e9b068d19e43835af2de52b6dcde0f2ed6b44840f54"
+    },
+    {
+     "file": "04-ribena-stapka-4.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_52_59 AM-4.webp",
+     "role": "step",
+     "sha256": "0809bcf2bde5216529b5392cfdd45016f5ef28d64862097657293f1f27c26904"
+    },
+    {
+     "file": "05-ribena-stapka-5.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_52_59 AM-5.webp",
+     "role": "step",
+     "sha256": "212d8851471954506cc1b2175582d05802ba96f5e3821a5aa920c116aa1959d7"
+    },
+    {
+     "file": "06-ribena-stapka-6.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_53_00 AM-6.webp",
+     "role": "step",
+     "sha256": "989c4a6f6804b0a2f6ae32a9cd28c237ea5f8d97e0c806d44e0fe340033c8edb"
+    },
+    {
+     "file": "07-ribena-stapka-7.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_53_01 AM-7.webp",
+     "role": "step",
+     "sha256": "4742d25f0b1f287b072908b378baf521b7d7037a005a55400ea7642ce1ffac52"
+    },
+    {
+     "file": "08-ribena-stapka-8.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_53_02 AM-8.webp",
+     "role": "step",
+     "sha256": "009fb0fe628320afdcf28e25ccad73a285e541aadfcc23386c4838cc98288fc1"
+    },
+    {
+     "file": "09-ribena-stapka-9.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_53_04 AM-9.webp",
+     "role": "step",
+     "sha256": "740571c471d98577f78803335705138fc549cc9a498fd5cda06a5255744bbc8f"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "ChatGPT Image Dec 1, 2026, 08_53_04 AM-10.webp",
+     "role": "hero",
+     "sha256": "0c36e2e104c333d28a2a9467bf54bec630c13cde04cb71c5265dcd926c5fa64c"
+    }
+   ]
+  }
+ ]
+}

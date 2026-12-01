@@ -1,0 +1,118 @@
+{
+  "slug": "agneshko-butche-na-shish-nad-zhar-s-morska-sol",
+  "photos": {
+    "01-agneshko-stapka-1.webp": {
+      "sourceName": "Rustic Lamb Roast by the Hearth-1.webp",
+      "sourceSha256": "bd5ba4083cd1a9ac8bfbe9ef672d63c9e883d236b7a33ebd8a7d64dd5d2d898d",
+      "sourceIdx": 8864,
+      "sourceBytes": 1913414,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-agneshko-stapka-2.webp": {
+      "sourceName": "Firelit Lamb Seasoning Scene-4.webp",
+      "sourceSha256": "0c60403eb5090286cb0197206bb7d425b4dc985076dd7ea30a7fd81fb15d0c67",
+      "sourceIdx": 8592,
+      "sourceBytes": 1723778,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-agneshko-stapka-3.webp": {
+      "sourceName": "Fire-Kissed Salted Lamb Roast-6.webp",
+      "sourceSha256": "5b5770fa5c3a3e258956ffa5819461d5b486f648aef7fd15cf42444582c233fb",
+      "sourceIdx": 8588,
+      "sourceBytes": 1736440,
+      "sourceSize": "1535x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-agneshko-stapka-4.webp": {
+      "sourceName": "Rustic Salt-Crusted Lamb Rotisserie-8.webp",
+      "sourceSha256": "22e0ad5ca147126f27333575ba2feafd36447a3552bfc6b26b3fccd760f57118",
+      "sourceIdx": 8913,
+      "sourceBytes": 1928984,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-agneshko-stapka-5.webp": {
+      "sourceName": "Rustic Rotisserie Roast Over Glowing Coals-9.webp",
+      "sourceSha256": "c72a0e5b33bebd03be3f306f3483aeb8a3455f4e32d3b11443fb9be99b195226",
+      "sourceIdx": 8909,
+      "sourceBytes": 1737788,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-agneshko-stapka-6.webp": {
+      "sourceName": "Fire-Roasted Herb-Crusted Lamb Shoulder-12.webp",
+      "sourceSha256": "3759427144d8b9355e0f6c8c97014923a8d4a2e56292c3cbe9a9196eb2b8a6bd",
+      "sourceIdx": 8589,
+      "sourceBytes": 1795618,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-agneshko-stapka-7.webp": {
+      "sourceName": "Charcoal-Roasted Lamb Being Bast_ed-14.webp",
+      "sourceSha256": "9baa8170d5bef4760fe571152bdac427981b9f2dea4e48aab36d396b6d08194a",
+      "sourceIdx": 8073,
+      "sourceBytes": 2025536,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-agneshko-stapka-8.webp": {
+      "sourceName": "Rustic Spit-Roasted Lamb Feast-16.webp",
+      "sourceSha256": "fcdcaddde206f23f2bc1260a5e872b70e85bde5773ade7f5e659e3ff35300a09",
+      "sourceIdx": 8924,
+      "sourceBytes": 1806726,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-agneshko-stapka-9.webp": {
+      "sourceName": "Roasted Lamb Drippings Over Glowing Coals-18.webp",
+      "sourceSha256": "949ab37358d30f0d96aa204037b8e06dfdb310e3c226441176af64b10604a715",
+      "sourceIdx": 8800,
+      "sourceBytes": 1748954,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Rustic Fire-Roasted Lamb on the Spit-17.webp",
+      "sourceSha256": "77a410e7bd31bf20c2d3859ca8d04c1a20eda3d152bceb0dff6cbc14c9df8ad5",
+      "sourceIdx": 8856,
+      "sourceBytes": 1825002,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "03ebae387a8dfd2a1be1049c934d135327dfd5449c9737549a96271b871629c0",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T21:58:54.396Z"
+}

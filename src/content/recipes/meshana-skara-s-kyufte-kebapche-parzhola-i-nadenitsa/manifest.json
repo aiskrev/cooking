@@ -1,0 +1,118 @@
+{
+  "slug": "meshana-skara-s-kyufte-kebapche-parzhola-i-nadenitsa",
+  "photos": {
+    "01-meshana-stapka-1.webp": {
+      "sourceName": "ChatGPT Image Dec 1, 2026, 08_15_46 AM-1.webp",
+      "sourceSha256": "8bac6f8bbf9132123d86a1ea5c22a81ba08c827ea7f3488f8810c84b1eb58d2f",
+      "sourceIdx": 8103,
+      "sourceBytes": 1989400,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-meshana-stapka-2.webp": {
+      "sourceName": "ChatGPT Image Dec 1, 2026, 08_15_46 AM-2.webp",
+      "sourceSha256": "4f34ba557a3030b4407426ed5e69a087acac4eac4123abcd2fffb3e8d86ceb71",
+      "sourceIdx": 8104,
+      "sourceBytes": 2237084,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-meshana-stapka-3.webp": {
+      "sourceName": "ChatGPT Image Dec 1, 2026, 08_15_47 AM-3.webp",
+      "sourceSha256": "8fde4b6ead839323dced3f4ad3fc23e7600b0aaf70806deededfec1577b27f40",
+      "sourceIdx": 8105,
+      "sourceBytes": 1866510,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-meshana-stapka-4.webp": {
+      "sourceName": "ChatGPT Image Dec 1, 2026, 08_15_48 AM-4.webp",
+      "sourceSha256": "04aa52998ba07fe27883e84be379f1b40b2f940288a3eee90c8246490aad3892",
+      "sourceIdx": 8106,
+      "sourceBytes": 1977630,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-meshana-stapka-5.webp": {
+      "sourceName": "ChatGPT Image Dec 1, 2026, 08_15_49 AM-5.webp",
+      "sourceSha256": "0daa977147c770b2993a63688493232c1cca7ec82f52cf4aa363df3ff2470082",
+      "sourceIdx": 8107,
+      "sourceBytes": 2299792,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-meshana-stapka-6.webp": {
+      "sourceName": "ChatGPT Image Dec 1, 2026, 08_15_49 AM-6.webp",
+      "sourceSha256": "70b3d20b5f17e0fa19005a257bb5aadf8516eb928e514b96acb2c60b21b09a85",
+      "sourceIdx": 8108,
+      "sourceBytes": 1778256,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-meshana-stapka-7.webp": {
+      "sourceName": "ChatGPT Image Dec 1, 2026, 08_15_50 AM-7.webp",
+      "sourceSha256": "a97cf8317dc3ba4b01abbc4d9579bf33871bfc858eee73005c119b812f453e0c",
+      "sourceIdx": 8109,
+      "sourceBytes": 2278098,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-meshana-stapka-8.webp": {
+      "sourceName": "ChatGPT Image Dec 1, 2026, 08_15_51 AM-8.webp",
+      "sourceSha256": "18c626ceb190ec25f41fac6776f30d7f9a030a59ed5317572547018b0be0e374",
+      "sourceIdx": 8110,
+      "sourceBytes": 2238774,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-meshana-stapka-9.webp": {
+      "sourceName": "ChatGPT Image Dec 1, 2026, 08_15_53 AM-10.webp",
+      "sourceSha256": "108149000eb27b8820db948cd261bc32c19a8de98034c5277ceb8794de414950",
+      "sourceIdx": 8112,
+      "sourceBytes": 2070478,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "ChatGPT Image Dec 1, 2026, 08_15_52 AM-9.webp",
+      "sourceSha256": "7be38645d534d8d69153daf409f171d876d1e34d0eed3012069802369cae6f1b",
+      "sourceIdx": 8111,
+      "sourceBytes": 2162804,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "75acea33a5b3cc7ba2e82fbb62459108c5ac469931a59dcb377f5cbf541add99",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T21:58:50.831Z"
+}

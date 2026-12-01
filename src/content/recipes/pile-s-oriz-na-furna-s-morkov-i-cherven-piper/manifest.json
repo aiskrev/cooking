@@ -1,0 +1,118 @@
+{
+  "slug": "pile-s-oriz-na-furna-s-morkov-i-cherven-piper",
+  "photos": {
+    "01-pile-stapka-1.webp": {
+      "sourceName": "Rustic Chicken and Rice Ingredients-1.webp",
+      "sourceSha256": "2f5d27f41c5bd59915aa17b3a0807b23a6f7e9a4033d292b6352617ddeb45b65",
+      "sourceIdx": 8840,
+      "sourceBytes": 1854190,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-pile-stapka-2.webp": {
+      "sourceName": "Rustic Chicken and Rice Mise en Place-3.webp",
+      "sourceSha256": "649a582dc2aba6f3d826da240787bf6a04a86dbc571e6c47680a26b782c4068c",
+      "sourceIdx": 8841,
+      "sourceBytes": 2026062,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-pile-stapka-3.webp": {
+      "sourceName": "Sizzling Paprika Chicken Skillet-5.webp",
+      "sourceSha256": "bf6846d861d048789ad501fb828d89a0633c62d7dfa53ee8e309fb3bb7283f68",
+      "sourceIdx": 8966,
+      "sourceBytes": 1902114,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-pile-stapka-4.webp": {
+      "sourceName": "Sizzling Spiced Chicken Skillet-6.webp",
+      "sourceSha256": "dc64615b1bb52ebf745049acba8e9c310aa6d3b4afd364fa9b402304fe571d7a",
+      "sourceIdx": 8972,
+      "sourceBytes": 1910396,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-pile-stapka-5.webp": {
+      "sourceName": "Rustic Chicken and Rice Preparation-7.webp",
+      "sourceSha256": "92fc5cc45e219bc05a9c760b46c4ed755e139f1f5f7c688a78c18564f8a426cd",
+      "sourceIdx": 8843,
+      "sourceBytes": 1975246,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-pile-stapka-6.webp": {
+      "sourceName": "Colorful Vegetable Rice Skillet-8.webp",
+      "sourceSha256": "89fdc98261029a16fac334595322e88beed07ac3eaad8ffe91e7d82a2bed6002",
+      "sourceIdx": 8556,
+      "sourceBytes": 1792512,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-pile-stapka-7.webp": {
+      "sourceName": "Rustic Golden Chicken and Rice Bake-9.webp",
+      "sourceSha256": "ccd6aef8af2feee3d317469f70f86b73724022d6456d87c4fa7b6e041b5832cb",
+      "sourceIdx": 8857,
+      "sourceBytes": 2149754,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-pile-stapka-8.webp": {
+      "sourceName": "Golden Broth Chicken Rice Bake-10.webp",
+      "sourceSha256": "dea5565fdbe9e9789ef53528ec9b48d249ea2e5108136d1c7d25c39708c858d6",
+      "sourceIdx": 8623,
+      "sourceBytes": 1880700,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-pile-stapka-9.webp": {
+      "sourceName": "Golden Roasted Chicken Over Herbed Rice-12.webp",
+      "sourceSha256": "67d11b6c501335581d33c7bfad3c3180aa047a6bec75887dc3dedaf7559211fc",
+      "sourceIdx": 8632,
+      "sourceBytes": 1752500,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Golden Herb-Roasted Chicken and Rice-11.webp",
+      "sourceSha256": "881d18c09c3c83b9b2d215b60b55803cbfba1c0d5325ea855b45b1a3abecdc82",
+      "sourceIdx": 8628,
+      "sourceBytes": 1940100,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 8,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "85f31dd1a1b2a596703397f6df18aee50894bac23cd7eae595db45db8a8e2a13",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T21:58:58.012Z"
+}
