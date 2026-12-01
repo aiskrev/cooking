@@ -1,0 +1,108 @@
+{
+  "slug": "hek-s-nahut-pikiyo-chorizo-maslo-i-magdanoz",
+  "photos": {
+    "01-hek-stapka-1.webp": {
+      "sourceName": "ChatGPT Image Nov 27, 2026, 10_23_10 AM-1.webp",
+      "sourceSha256": "fe6c6b648247abc879838a158f0f0924940bb18293f758c9243a84a89f525953",
+      "sourceIdx": 7286,
+      "sourceBytes": 1837254,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-hek-stapka-2.webp": {
+      "sourceName": "ChatGPT Image Nov 27, 2026, 10_23_22 AM-7.webp",
+      "sourceSha256": "5432ec36bb1304ef0f65e5550e6fbbe43da530c046ca9afd407faf021ed76ebc",
+      "sourceIdx": 7292,
+      "sourceBytes": 1764738,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-hek-stapka-3.webp": {
+      "sourceName": "ChatGPT Image Nov 27, 2026, 10_23_16 AM-4.webp",
+      "sourceSha256": "98199b04bd0ebb09ad5ac74ff26f342d5df3901eb2741beac96a51df0f147cb4",
+      "sourceIdx": 7289,
+      "sourceBytes": 1792558,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-hek-stapka-4.webp": {
+      "sourceName": "ChatGPT Image Nov 27, 2026, 10_23_18 AM-5.webp",
+      "sourceSha256": "791957d1162a5cc54494a2c1ff34154d964e3d0d9e64117259145fe6fb8384af",
+      "sourceIdx": 7290,
+      "sourceBytes": 1592680,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-hek-stapka-5.webp": {
+      "sourceName": "ChatGPT Image Nov 27, 2026, 10_23_14 AM-3.webp",
+      "sourceSha256": "3a056414158858ac4da08983ab0b720ea9f8b61a6aa6f83b9e9a034b8ab0a50b",
+      "sourceIdx": 7288,
+      "sourceBytes": 1623060,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-hek-stapka-6.webp": {
+      "sourceName": "ChatGPT Image Nov 27, 2026, 10_23_20 AM-6.webp",
+      "sourceSha256": "8cd9ad8cb2cf6d6fdf14ca882d1bc3f3432cdf24fc103bdd4f815991ebc11f40",
+      "sourceIdx": 7291,
+      "sourceBytes": 1762006,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-hek-stapka-7.webp": {
+      "sourceName": "ChatGPT Image Nov 27, 2026, 10_23_24 AM-8.webp",
+      "sourceSha256": "163ef52a7a0185b1c2467e878e9e987e879420b048181a6e642c41402bcaa7fe",
+      "sourceIdx": 7293,
+      "sourceBytes": 1752612,
+      "sourceSize": "1535x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-1.webp": {
+      "sourceName": "ChatGPT Image Nov 27, 2026, 10_23_12 AM-2.webp",
+      "sourceSha256": "0219261d074e128f6c350de9f0a724656c7d917fbc3f3474fe3f30c2b238cfed",
+      "sourceIdx": 7287,
+      "sourceBytes": 1821558,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-2.webp": {
+      "sourceName": "ChatGPT Image Nov 27, 2026, 10_23_28 AM-10.webp",
+      "sourceSha256": "e01ac19ad1b4501082cbd90d073631873368581d97c186b548b39233e9d5b248",
+      "sourceIdx": 7295,
+      "sourceBytes": 2167582,
+      "sourceSize": "1535x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "ChatGPT Image Nov 27, 2026, 10_23_27 AM-9.webp",
+      "sourceSha256": "bdf6c7fece3eb883e7dfb06f841aef17f35f68f3a09b8fc77f2af32e3476fe82",
+      "sourceIdx": 7294,
+      "sourceBytes": 1826718,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "445810c1cf7cfda6b10f19f3e99bf5a06cf65d2702d468ea8972fa24db995c71",
+  "excludedSources": [],
+  "importedAt": "2026-12-01T06:21:55.551Z"
+}
