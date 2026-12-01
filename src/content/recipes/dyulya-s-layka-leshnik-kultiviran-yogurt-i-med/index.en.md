@@ -27,7 +27,7 @@ cookTime: 80
 restTime: 120
 servings: 4
 difficulty: Intermediate
-cover: 11-gotovo-yastie.webp
+cover: 10-gotovo-yastie.webp
 photos:
   01-dyulya-stapka-1.webp:
     alt: "Quince with chamomile: The ingredients: quinces, chamomile, hazelnuts, yogurt and honey"
@@ -62,14 +62,10 @@ photos:
     caption: The plated dessert
     session: Photo session 7 (November 2026)
   09-dopalnitelen-1.webp:
-    alt: "Quince with chamomile: Quince, yogurt and hazelnut praline ready for plating"
-    caption: Quince, yogurt and hazelnut praline ready for plating
-    session: Photo session 7 (November 2026)
-  10-dopalnitelen-2.webp:
     alt: "Quince with chamomile: Quince with granita, yogurt and honey"
     caption: Quince with granita, yogurt and honey
     session: Photo session 7 (November 2026)
-  11-gotovo-yastie.webp:
+  10-gotovo-yastie.webp:
     alt: "Quince with chamomile: The finished dessert: quince, yogurt, hazelnut and granita"
     caption: "The finished dessert: quince, yogurt, hazelnut and granita"
     session: Photo session 7 (November 2026)
@@ -154,7 +150,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 4cc001b153276a8e
+  sourceHash: "86d1025956540dba"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01
