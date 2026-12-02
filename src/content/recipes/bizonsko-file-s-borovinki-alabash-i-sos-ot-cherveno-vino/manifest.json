@@ -1,0 +1,85 @@
+{
+  "slug": "bizonsko-file-s-borovinki-alabash-i-sos-ot-cherveno-vino",
+  "photos": {
+    "01-bizonsko-stapka-1.webp": {
+      "sourceName": "OWN-bison--10.jpg",
+      "sourceSha256": "582fa37554a02aa7bb9e97e2414f86a6d0830cf77d84c8ceb7e1b1a6327b00ce",
+      "sourceIdx": 11010,
+      "sourceBytes": 278935,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-bizonsko-stapka-2.webp": {
+      "sourceName": "OWN-bison--03.jpg",
+      "sourceSha256": "30d3f683745d64cf7072b62315783058a31b7d59ef5d541cf26e61d51a493d8d",
+      "sourceIdx": 11003,
+      "sourceBytes": 258346,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-bizonsko-stapka-3.webp": {
+      "sourceName": "OWN-bison--04.jpg",
+      "sourceSha256": "b389718021330874f8b71cfacc2aaaf7933de63f473d27462bdae3e08a3afb62",
+      "sourceIdx": 11004,
+      "sourceBytes": 257561,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-bizonsko-stapka-5.webp": {
+      "sourceName": "OWN-bison--01.jpg",
+      "sourceSha256": "349bbb6e20482e31c484b75928f31551e74ad2b0ed73a6f160371fb23224ae23",
+      "sourceIdx": 11001,
+      "sourceBytes": 227460,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-1.webp": {
+      "sourceName": "OWN-bison--05.jpg",
+      "sourceSha256": "9867f2bd5e583fc89b78617d5511c7ef27de0269f7d0f010a97906fbea046c94",
+      "sourceIdx": 11005,
+      "sourceBytes": 243456,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-2.webp": {
+      "sourceName": "OWN-bison--06.jpg",
+      "sourceSha256": "3e8b56756c82e651ed018077f25a577fd7c03e8e611d1105974d271a93cfb87f",
+      "sourceIdx": 11006,
+      "sourceBytes": 282236,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-gotovo-yastie.webp": {
+      "sourceName": "OWN-bison--02.jpg",
+      "sourceSha256": "f61ca5a23dd1670baf4c49261cf7fbbb43b571d79e8e8c78f3be50e2fdf1b5b5",
+      "sourceIdx": 11002,
+      "sourceBytes": 274108,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "a32f587ea6b55492ec6e9abe0b664ff3e88e532218858ae7e8e281350d48966b",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T08:36:58.990Z"
+}
