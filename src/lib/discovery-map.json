@@ -17,7 +17,8 @@
       "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
       "koreyski-galbi-na-skara-s-krusha",
       "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
-      "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz"
+      "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz",
+      "bugogi-koreysko-marinovano-govezhdo-s-krusha"
     ],
     "french": [
       "ohlyuvi-po-burgundski-s-chesnovo-pyure-i-bilkovo-maslo",
@@ -37,24 +38,108 @@
     "british": [
       "beef-wellington",
       "syomga-uelingtun"
+    ],
+    "thai": [
+      "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+      "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+      "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+      "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+      "mango-s-lepkav-oriz-i-kokosov-krem"
     ]
   },
-  "pinned": { "hero": null, "traditional": null, "fine": null },
+  "pinned": {
+    "hero": null,
+    "traditional": null,
+    "fine": null
+  },
   "aliases": [
-    ["пиле", "пилешко", "пилешки", "chicken"],
-    ["яйце", "яйца", "egg", "eggs"],
-    ["ябълка", "ябълки", "apple", "apples"],
-    ["краставица", "краставици", "cucumber", "cucumbers"],
-    ["круша", "круши", "pear", "pears"],
-    ["уелингтън", "wellington", "beef wellington"],
-    ["патица", "патешко", "патешки", "duck"],
-    ["телешко", "говеждо", "beef", "veal"],
-    ["чушка", "чушки", "pepper", "peppers"],
-    ["домат", "домати", "tomato", "tomatoes"],
-    ["гъба", "гъби", "mushroom", "mushrooms"],
-    ["скарида", "скариди", "shrimp", "prawn", "prawns"],
-    ["картоф", "картофи", "potato", "potatoes"],
-    ["агнешко", "агнешки", "lamb"],
-    ["свинско", "свински", "pork"]
+    [
+      "пиле",
+      "пилешко",
+      "пилешки",
+      "chicken"
+    ],
+    [
+      "яйце",
+      "яйца",
+      "egg",
+      "eggs"
+    ],
+    [
+      "ябълка",
+      "ябълки",
+      "apple",
+      "apples"
+    ],
+    [
+      "краставица",
+      "краставици",
+      "cucumber",
+      "cucumbers"
+    ],
+    [
+      "круша",
+      "круши",
+      "pear",
+      "pears"
+    ],
+    [
+      "уелингтън",
+      "wellington",
+      "beef wellington"
+    ],
+    [
+      "патица",
+      "патешко",
+      "патешки",
+      "duck"
+    ],
+    [
+      "телешко",
+      "говеждо",
+      "beef",
+      "veal"
+    ],
+    [
+      "чушка",
+      "чушки",
+      "pepper",
+      "peppers"
+    ],
+    [
+      "домат",
+      "домати",
+      "tomato",
+      "tomatoes"
+    ],
+    [
+      "гъба",
+      "гъби",
+      "mushroom",
+      "mushrooms"
+    ],
+    [
+      "скарида",
+      "скариди",
+      "shrimp",
+      "prawn",
+      "prawns"
+    ],
+    [
+      "картоф",
+      "картофи",
+      "potato",
+      "potatoes"
+    ],
+    [
+      "агнешко",
+      "агнешки",
+      "lamb"
+    ],
+    [
+      "свинско",
+      "свински",
+      "pork"
+    ]
   ]
 }

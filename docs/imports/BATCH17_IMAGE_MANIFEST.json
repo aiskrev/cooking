@@ -1,0 +1,402 @@
+{
+  "source": "D:CookingNew folder (4)",
+  "date": "2026-12-02",
+  "recipes": [
+    {
+      "slug": "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+      "titleBg": "Бугоги – корейско мариновано говеждо с круша",
+      "titleEn": "Bulgogi – Korean Marinated Beef with Pear",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 10,
+      "photos": [
+        {
+          "file": "01-bugogi-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_45_33 PM-1.webp",
+          "role": "step",
+          "sha256": "b61d01fcb6fbdb59aa775adc38868997db633817ca1a243d0a3514bd0dceadd4"
+        },
+        {
+          "file": "02-bugogi-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_45_35 PM-2.webp",
+          "role": "step",
+          "sha256": "2abb3310b23831c558c3764767734052703a834c4b86a9ca359b5e8d04bd9daf"
+        },
+        {
+          "file": "03-bugogi-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_45_36 PM-3.webp",
+          "role": "step",
+          "sha256": "3a520d8613bc5dab1d40a14b2ed0e233875ca172bc922e862659dc90a9852d87"
+        },
+        {
+          "file": "04-bugogi-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_45_38 PM-4.webp",
+          "role": "step",
+          "sha256": "0de36e948974a6564b997b1028de5cea617a7e605d8b42003dd298b2dbdbc36b"
+        },
+        {
+          "file": "05-bugogi-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_45_39 PM-5.webp",
+          "role": "step",
+          "sha256": "e5860b24e5db8aa1cc3e0d72be966c0cdfc670b447872d474ef367030c4bef30"
+        },
+        {
+          "file": "06-bugogi-stapka-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_45_42 PM-8.webp",
+          "role": "step",
+          "sha256": "315b5886ca00a0ec93b9c98b5a145178d62d0d638d206edd0405e158a53a9e3a"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_45_40 PM-6.webp",
+          "role": "extra",
+          "sha256": "558b50d23e9f45b08ca67aa93c59b156338378df9ea0bcb750c4da6e6d1cbcbe"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_45_41 PM-7.webp",
+          "role": "extra",
+          "sha256": "997d6bc77c9a284cf8d06f8a4f3f282a575125c3858babd5ce772e0ba3507888"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_45_43 PM-9.webp",
+          "role": "extra",
+          "sha256": "8c675301cf04b4749758b3b33e1cd837f4b042854a4d093804f2d77404368eef"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_45_44 PM-10.webp",
+          "role": "hero",
+          "sha256": "8b9e716a8dad010c4a5db5708499af08b16dd50f0402136a52f1b3cec8957122"
+        }
+      ]
+    },
+    {
+      "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+      "titleBg": "Као сой – северно тайландско къри с нудли и пиле",
+      "titleEn": "Khao Soi – Northern Thai Curry Noodles with Chicken",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 10,
+      "photos": [
+        {
+          "file": "01-kao-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_31_39 PM-1.webp",
+          "role": "step",
+          "sha256": "62a285aed2b582db6f9b24514629afdb3fa9e2d77c2840664a02d3e186f42633"
+        },
+        {
+          "file": "02-kao-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_31_40 PM-2.webp",
+          "role": "step",
+          "sha256": "04845c2ab7e57333bbafd104d054f48b7f9e00f7a16e3285a0d8d67e8ffee44a"
+        },
+        {
+          "file": "03-kao-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_31_41 PM-3.webp",
+          "role": "step",
+          "sha256": "e07e9b06a8e264f0e4678021c649e2728b4be1f70d3a470538382fbd0e2a3d3d"
+        },
+        {
+          "file": "04-kao-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_31_43 PM-4.webp",
+          "role": "step",
+          "sha256": "05e10dc7060028c3561e650745b97a3568b9bee1b6e79925a504f2cf900dfc94"
+        },
+        {
+          "file": "05-kao-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_31_45 PM-6.webp",
+          "role": "step",
+          "sha256": "06ef1dcee593f7f4186c47471592e98a2107f7fbf10747ca135e31d9541acce9"
+        },
+        {
+          "file": "06-kao-stapka-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_31_47 PM-8.webp",
+          "role": "step",
+          "sha256": "66983fa5d11f2404f046852475ac0e493482886d9411c4646440b605cf96bcd4"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_31_44 PM-5.webp",
+          "role": "extra",
+          "sha256": "a8dd26142f09f0488ea8ae6dca6d76e059c7cfd431ed46d4bf40f371813f58e4"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_31_46 PM-7.webp",
+          "role": "extra",
+          "sha256": "9f68e63c552c1121eec960ff8fc850df03393ca5a8025e910aa51dddae6d802b"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_31_48 PM-9.webp",
+          "role": "extra",
+          "sha256": "21b291906d4e17e5fbd1f7f5c6fda9407999a8d2beec9fe9e27cb9f58a6f2597"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_31_49 PM-10.webp",
+          "role": "hero",
+          "sha256": "713402afbf6db0ee0b66d849f0f4901eaad0e363b0cf7d97def66a7d026ae1d2"
+        }
+      ]
+    },
+    {
+      "slug": "mango-s-lepkav-oriz-i-kokosov-krem",
+      "titleBg": "Манго с лепкав ориз и кокосов крем",
+      "titleEn": "Mango Sticky Rice with Coconut Cream",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 10,
+      "photos": [
+        {
+          "file": "01-mango-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_38_17 PM-1.webp",
+          "role": "step",
+          "sha256": "a2ec04bbbda431be1dd6f3da0fae0c5dd457495ea220d94a2d9c3726e161cac6"
+        },
+        {
+          "file": "02-mango-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_38_18 PM-2.webp",
+          "role": "step",
+          "sha256": "e3fd20afb0e1d413414ec76dbc321d5ab46a4e8ff1fe68a05b52dcd6a33e4c30"
+        },
+        {
+          "file": "03-mango-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_38_19 PM-3.webp",
+          "role": "step",
+          "sha256": "eb25564a4a8f2af07bef9f09fb0a103b8bc7b4b89d7763599dda44e80ff2265d"
+        },
+        {
+          "file": "04-mango-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_38_20 PM-4.webp",
+          "role": "step",
+          "sha256": "588260cce74600107ed69881433dec938b750708aeaecf5a780e773deeeea34a"
+        },
+        {
+          "file": "05-mango-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_38_22 PM-6.webp",
+          "role": "step",
+          "sha256": "349ea192226c51e88ec21c7270b593f5aa3bddb633d81cdfc2c30b29a2a139f8"
+        },
+        {
+          "file": "06-mango-stapka-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_38_24 PM-8.webp",
+          "role": "step",
+          "sha256": "8a06447c7d4a4b9dd40d464722af4e7bc2ca8399b537e1d1f4b20433776dd463"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_38_21 PM-5.webp",
+          "role": "extra",
+          "sha256": "5324a80e0d97cf1a8cc82a915702a254d280e104284c98ed631867854f639056"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_38_23 PM-7.webp",
+          "role": "extra",
+          "sha256": "af96d4d15bf9f9a78c995fe42e466c50813c047284fcc6f818288fa806841f24"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_38_25 PM-9.webp",
+          "role": "extra",
+          "sha256": "f68b1af919f158cca58ecbbef40c874f0f18eb30a01a0c21fdd5d68a62b9dd93"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_38_27 PM-10.webp",
+          "role": "hero",
+          "sha256": "92baae61f26dc4baa700d12d3a6ae3657590c03f07e31f4ce2cb0f34e05a39dc"
+        }
+      ]
+    },
+    {
+      "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+      "titleBg": "Масаман – тайландско къри с говеждо, картофи и фъстъци",
+      "titleEn": "Massaman – Thai Beef Curry with Potatoes and Peanuts",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 10,
+      "photos": [
+        {
+          "file": "01-masaman-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_52_49 PM-1.webp",
+          "role": "step",
+          "sha256": "4adbd647b9850afdf689d809d0ae63f82398ac9c204208af0f9c8793efb80785"
+        },
+        {
+          "file": "02-masaman-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_52_50 PM-2.webp",
+          "role": "step",
+          "sha256": "4d555f9d73a8c19dc71da1bde65a645817f08baaba9612a26f12b87c3ca83609"
+        },
+        {
+          "file": "03-masaman-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_52_51 PM-3.webp",
+          "role": "step",
+          "sha256": "6d48811afe3e0b921aafdcd8563e20fe1fa7a2ca692a7dcd3688938cd68345e0"
+        },
+        {
+          "file": "04-masaman-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_52_52 PM-4.webp",
+          "role": "step",
+          "sha256": "32dc7e11994ff98b37794eee931b86178559c15a1d6def7830afc8b79d68b888"
+        },
+        {
+          "file": "05-masaman-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_52_53 PM-5.webp",
+          "role": "step",
+          "sha256": "3c037fd48013773c75d9a2d6da0d439720465438f9e0e3768bbc6ccae2553d35"
+        },
+        {
+          "file": "06-masaman-stapka-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_52_54 PM-6.webp",
+          "role": "step",
+          "sha256": "23ef977d2b1d8115947eada7a46d2436be9a5d8b6edc0ae550217562fce387e7"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_52_55 PM-7.webp",
+          "role": "extra",
+          "sha256": "3eae7765a0edca6acf10470e08afad82dfc12d492448b4d367207f1c162b39f0"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_52_56 PM-8.webp",
+          "role": "extra",
+          "sha256": "f3f5b9b80d69dd91928668599964985218073c4972f03fd363307e570557bf11"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_52_57 PM-9.webp",
+          "role": "extra",
+          "sha256": "79c612c85f7eac1da3d49a7ba1c65a51322bf99854c72f3f73386a97b04c23f1"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 01_52_58 PM-10.webp",
+          "role": "hero",
+          "sha256": "cfae24f7d90307ff4b14849c16f302074cd18320f5f4295b8afee11c3d6efed1"
+        }
+      ]
+    },
+    {
+      "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+      "titleBg": "Том ям гунг – люта и кисела тайландска супа със скариди",
+      "titleEn": "Tom Yum Goong – Hot and Sour Thai Prawn Soup",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 9,
+      "photos": [
+        {
+          "file": "01-tom-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_51_17 PM-1.webp",
+          "role": "step",
+          "sha256": "3fe5c8ee7c75d5a17bd8b8c545782f466c3d1b0a56ad184fcdd21a9ab5d6d4a5"
+        },
+        {
+          "file": "02-tom-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_51_18 PM-2.webp",
+          "role": "step",
+          "sha256": "1e195d3e6ddc96a34392f178c9e1d04078ec70e97aafb152045577e6c3f58888"
+        },
+        {
+          "file": "03-tom-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_51_19 PM-3.webp",
+          "role": "step",
+          "sha256": "c8d9b705ace1768ec1ff9015ed2e3a64cbcf83f5b064d7c3639f59057e0ac868"
+        },
+        {
+          "file": "04-tom-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_51_20 PM-4.webp",
+          "role": "step",
+          "sha256": "1115be570f9c690f2f2bfd05776052822d94ec521cde1465c2ac12071f9097ff"
+        },
+        {
+          "file": "05-tom-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_51_23 PM-7.webp",
+          "role": "step",
+          "sha256": "210e0e3367cd8192d0e7a429dfd17aeeca0fe5436231e5c392ff5242b1a455af"
+        },
+        {
+          "file": "06-tom-stapka-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_51_25 PM-8.webp",
+          "role": "step",
+          "sha256": "df9f2a6c663277a4c149692c43145decdeb0f102250a78757423f1066d0dee9e"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_51_21 PM-5.webp",
+          "role": "extra",
+          "sha256": "903a084ba6b18676474d60e33ff32f7a840c974cf53e5ebf77669af18abf9e4f"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_51_26 PM-9.webp",
+          "role": "extra",
+          "sha256": "e39f0fa880617f660f70786af3fb86f2c1dc7d2f0a8b5b4659bda3c5656ef18e"
+        },
+        {
+          "file": "09-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_51_27 PM-10.webp",
+          "role": "hero",
+          "sha256": "0a82a13ca20ccf173a9e51d21b51f0b1d0694a7eb25af86844afb3209719397b"
+        }
+      ]
+    },
+    {
+      "slug": "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+      "titleBg": "Зелено къри с пиле, тайландски патладжан и босилек",
+      "titleEn": "Green Curry with Chicken, Thai Aubergine and Basil",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 8,
+      "photos": [
+        {
+          "file": "01-zeleno-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_42_21 PM-2.webp",
+          "role": "step",
+          "sha256": "5a6870d6a1b78e362d6b8a259a2a7858b76450f6e2ccd78389f1d6bfc8859e12"
+        },
+        {
+          "file": "02-zeleno-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_42_23 PM-3.webp",
+          "role": "step",
+          "sha256": "e1ad0a7dd9dca1aecf91509e78fbd4fb10c85a13ecff0f024edda9a47b0ea728"
+        },
+        {
+          "file": "03-zeleno-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_42_24 PM-4.webp",
+          "role": "step",
+          "sha256": "e2d6923acbde7a1c8a7b5115d5d5d3374c44a26ade497903ee7498dd4a8877e9"
+        },
+        {
+          "file": "04-zeleno-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_42_25 PM-5.webp",
+          "role": "step",
+          "sha256": "1cfb912d4c2b43d77462db318dd8a580a9edcd06e9c8233b8c406f3947954b22"
+        },
+        {
+          "file": "05-zeleno-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_42_28 PM-8.webp",
+          "role": "step",
+          "sha256": "b023837b91026cfec0e2c7db2e4b7b66fa10ea96bbc34fba1a79108a83c8594b"
+        },
+        {
+          "file": "06-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_42_27 PM-7.webp",
+          "role": "extra",
+          "sha256": "6c531d7c6465f7b393072d14a6bde3e67bd4814ac6909b405be81e28015ed608"
+        },
+        {
+          "file": "07-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_42_29 PM-9.webp",
+          "role": "extra",
+          "sha256": "c706485add9b2ac5e2ec4527850e5fac263e459b798ad9768e601083f94da5cd"
+        },
+        {
+          "file": "08-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 04_42_30 PM-10.webp",
+          "role": "hero",
+          "sha256": "3482df5fb9310ea469c77a4fb80010625ad69c739cc8808d6606d719715b32b3"
+        }
+      ]
+    }
+  ]
+}

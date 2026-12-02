@@ -1,0 +1,107 @@
+{
+  "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+  "photos": {
+    "01-tom-stapka-1.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 04_51_17 PM-1.webp",
+      "sourceSha256": "3fe5c8ee7c75d5a17bd8b8c545782f466c3d1b0a56ad184fcdd21a9ab5d6d4a5",
+      "sourceIdx": 17030,
+      "sourceBytes": 1945310,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "batch": 17,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-tom-stapka-2.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 04_51_18 PM-2.webp",
+      "sourceSha256": "1e195d3e6ddc96a34392f178c9e1d04078ec70e97aafb152045577e6c3f58888",
+      "sourceIdx": 17031,
+      "sourceBytes": 2124964,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "batch": 17,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-tom-stapka-3.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 04_51_19 PM-3.webp",
+      "sourceSha256": "c8d9b705ace1768ec1ff9015ed2e3a64cbcf83f5b064d7c3639f59057e0ac868",
+      "sourceIdx": 17032,
+      "sourceBytes": 1931756,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "batch": 17,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-tom-stapka-4.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 04_51_20 PM-4.webp",
+      "sourceSha256": "1115be570f9c690f2f2bfd05776052822d94ec521cde1465c2ac12071f9097ff",
+      "sourceIdx": 17033,
+      "sourceBytes": 1910424,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "batch": 17,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-tom-stapka-5.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 04_51_23 PM-7.webp",
+      "sourceSha256": "210e0e3367cd8192d0e7a429dfd17aeeca0fe5436231e5c392ff5242b1a455af",
+      "sourceIdx": 17035,
+      "sourceBytes": 2072766,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "batch": 17,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-tom-stapka-6.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 04_51_25 PM-8.webp",
+      "sourceSha256": "df9f2a6c663277a4c149692c43145decdeb0f102250a78757423f1066d0dee9e",
+      "sourceIdx": 17036,
+      "sourceBytes": 1927134,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "batch": 17,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 04_51_21 PM-5.webp",
+      "sourceSha256": "903a084ba6b18676474d60e33ff32f7a840c974cf53e5ebf77669af18abf9e4f",
+      "sourceIdx": 17034,
+      "sourceBytes": 2027640,
+      "sourceSize": "1448x1086",
+      "role": "extra",
+      "batch": 17,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 04_51_26 PM-9.webp",
+      "sourceSha256": "e39f0fa880617f660f70786af3fb86f2c1dc7d2f0a8b5b4659bda3c5656ef18e",
+      "sourceIdx": 17037,
+      "sourceBytes": 2118256,
+      "sourceSize": "1448x1086",
+      "role": "extra",
+      "batch": 17,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 04_51_27 PM-10.webp",
+      "sourceSha256": "0a82a13ca20ccf173a9e51d21b51f0b1d0694a7eb25af86844afb3209719397b",
+      "sourceIdx": 17038,
+      "sourceBytes": 2172028,
+      "sourceSize": "1448x1086",
+      "role": "hero",
+      "batch": 17,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "4124b142286ddeeff4ab4ec2f98006810ea2f6d20394c06ab2a96e16554131ab",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T16:48:28.896Z"
+}

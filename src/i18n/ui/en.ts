@@ -145,6 +145,7 @@ export const en: Record<UiKey, string> = {
   'disc.cui.french': 'French',
   'disc.cui.italian': 'Italian',
   'disc.cui.british': 'British',
+  'disc.cui.thai': 'Thai',
   'disc.ing.heading': 'Main ingredient',
   'disc.ing.lead': 'Start from the ingredient you have or want to cook.',
   'disc.ing.beef': 'Beef and veal',
