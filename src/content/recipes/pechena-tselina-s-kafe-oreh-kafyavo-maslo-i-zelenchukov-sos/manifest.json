@@ -1,0 +1,108 @@
+{
+  "slug": "pechena-tselina-s-kafe-oreh-kafyavo-maslo-i-zelenchukov-sos",
+  "photos": {
+    "01-pechena-stapka-1.webp": {
+      "sourceName": "Earthy Celeriac Ingredient Still Life-1 (1).webp",
+      "sourceSha256": "7c1a2b721b615bd4050683fd13bc5e1b4520ee8ee97b7179b5ec6bfd59776187",
+      "sourceIdx": 7519,
+      "sourceBytes": 1706870,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-pechena-stapka-2.webp": {
+      "sourceName": "Rustic Celeriac Mise en Place-3 (1).webp",
+      "sourceSha256": "c81606bcfc79f2e64a725398a79943ca5f2d9f6f851003513f6311da3ac1db59",
+      "sourceIdx": 7739,
+      "sourceBytes": 1910450,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-pechena-stapka-3.webp": {
+      "sourceName": "Slicing a Rustic Celeriac Root-5 (1).webp",
+      "sourceSha256": "0cc0b0586b0d05dc77ab9957183bdcc5b99e19af5bdb07b4d96f9db25b4fbab0",
+      "sourceIdx": 7858,
+      "sourceBytes": 1508410,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-pechena-stapka-4.webp": {
+      "sourceName": "Celeriac Purée with Walnuts, Pear, and Blue Cheese-9 (1).webp",
+      "sourceSha256": "a906f3556a1fc285c31c88f860d5b0dc1747f6b050fdf22ab11ea468ac09f65a",
+      "sourceIdx": 7060,
+      "sourceBytes": 1770258,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-pechena-stapka-5.webp": {
+      "sourceName": "Celeriac, Coffee, and Brown Butter Reduction-10 (1).webp",
+      "sourceSha256": "80e1f78e4a71a7b4f91a710e230344d22780b31d0e65450debe01e4fd1db5a7f",
+      "sourceIdx": 7062,
+      "sourceBytes": 1724894,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Sizzling Butter-Basted Root Vegetable Steak-7 (1).webp",
+      "sourceSha256": "6337b8c5b2b62cd5d1fd8e4e20e1a8968895c8dfad04d150fbc3aafca209582e",
+      "sourceIdx": 7849,
+      "sourceBytes": 1946322,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Caramelized Celeriac Steak with Walnuts-2 (1).webp",
+      "sourceSha256": "5a5fa17a0378af88308498a96d26fd05fbd3318aee493893ee4275537b80bcd3",
+      "sourceIdx": 7045,
+      "sourceBytes": 1766430,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Caramelized Celeriac with Walnut Praline-6 (1).webp",
+      "sourceSha256": "de7132cb3a19c693f09c747588838df4270fc35a6ebe60c2f9561a4d4ce8627b",
+      "sourceIdx": 7047,
+      "sourceBytes": 1886488,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-4.webp": {
+      "sourceName": "Caramelized Root Vegetable with Walnut Purée-8 (1).webp",
+      "sourceSha256": "5047fc2bd171dc8890586d9f00049f3ec2912e64c111bf862ce2be0c7bc3b689",
+      "sourceIdx": 7052,
+      "sourceBytes": 1733004,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Caramelized Vegetable Steak with Walnut Purée-4 (1).webp",
+      "sourceSha256": "e53488c3341af7eab15f1a11a476e8a6d052f56ae405f63e2f9109c73df09953",
+      "sourceIdx": 7054,
+      "sourceBytes": 1766324,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "42fc29431571f9b488837d4f6616d6962d9770d71e119b5efe4c7f3e77283a8e",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T04:41:43.072Z"
+}

@@ -1,0 +1,998 @@
+{
+ "source": {
+  "facebook": "https://www.facebook.com/profile.php?id=61590916282328",
+  "photos": "D:\\Cooking\\new pics",
+  "text": "дословно от публикациите на собственика във Facebook"
+ },
+ "date": "2026-12-02",
+ "recipes": [
+  {
+   "slug": "balgarski-gyuvech-s-meso-i-gradinski-zelenchutsi",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137586013363876&id=61590916282328",
+   "titleBg": "Български гювеч с месо и градински зеленчуци",
+   "titleEn": "Bulgarian Gyuvech with Meat & Garden Vegetables",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/balgarski-gyuvech-s-meso-i-gradinski-zelenchutsi/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/balgarski-gyuvech-s-meso-i-gradinski-zelenchutsi/"
+   },
+   "photos": [
+    {
+     "file": "01-balgarski-stapka-1.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_46_23 AM-1.webp",
+     "role": "step",
+     "sha256": "7bd5647dc972713f1f0360c726cafef237ac32a5b78d82051d6817eb7bc71e47"
+    },
+    {
+     "file": "02-balgarski-stapka-2.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_46_25 AM-2.webp",
+     "role": "step",
+     "sha256": "059d2b5232ad2d664c51c83b8110b7ab47838e13fd931708f6e59889ccceb0d3"
+    },
+    {
+     "file": "03-balgarski-stapka-3.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_46_28 AM-3.webp",
+     "role": "step",
+     "sha256": "3e46a0f941fe912f6f8f0bf2b7a6fdb9eb6ab55ef48c5547294aa4ec2a9d5561"
+    },
+    {
+     "file": "04-balgarski-stapka-5.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_46_34 AM-6.webp",
+     "role": "step",
+     "sha256": "8e0e38a4355ad08190d4a723792ebedfbde294d6065290fcb361ce6a54f02c92"
+    },
+    {
+     "file": "05-balgarski-stapka-6.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_46_36 AM-7.webp",
+     "role": "step",
+     "sha256": "daf2e7b41833062680e4f82d2716458dba4ddf95a7ee00798eb719988b6d3cad"
+    },
+    {
+     "file": "06-dopalnitelen-1.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_46_30 AM-4.webp",
+     "role": "extra",
+     "sha256": "d7fe5c5f488136a499d1b2e19cda91335aba4ae3ccda10d0dc6ee61ce2160109"
+    },
+    {
+     "file": "07-dopalnitelen-2.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_46_32 AM-5.webp",
+     "role": "extra",
+     "sha256": "8faae6cfab3fa4d25715643b0caccb122cb1a62961d93af3fc81dc582e0f00e8"
+    },
+    {
+     "file": "08-dopalnitelen-3.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_46_38 AM-8.webp",
+     "role": "extra",
+     "sha256": "30a8fdac03a013e011f173a49584273f88d1cf91f5c9fdf4545900b60bfdc83c"
+    },
+    {
+     "file": "09-dopalnitelen-4.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_46_41 AM-9.webp",
+     "role": "extra",
+     "sha256": "9bb5507c91ad7772011a36f8cf9c1091a2b9a087132da963608775bb87851fe7"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_46_42 AM-10.webp",
+     "role": "hero",
+     "sha256": "f152a8631c4f72886942b5deb2ebb196d5109dec331b783e227c868569c8ef0a"
+    }
+   ]
+  },
+  {
+   "slug": "svinsko-s-kiselo-zele-i-cherven-piper",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137584945363876&id=61590916282328",
+   "titleBg": "Свинско с кисело зеле и червен пипер",
+   "titleEn": "Bulgarian Pork with Sauerkraut & Sweet Paprika",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/svinsko-s-kiselo-zele-i-cherven-piper/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/svinsko-s-kiselo-zele-i-cherven-piper/"
+   },
+   "photos": [
+    {
+     "file": "01-svinsko-stapka-1.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_55_14 AM-1.webp",
+     "role": "step",
+     "sha256": "669f382829f7b733f2f1045ceecb499a4deb4b2c4119382c948b661bb2e31634"
+    },
+    {
+     "file": "02-svinsko-stapka-2.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_55_16 AM-2.webp",
+     "role": "step",
+     "sha256": "eb5982986986e81499e4593284aec2d6be142909f5754e8183ee6dceaaf39c53"
+    },
+    {
+     "file": "03-svinsko-stapka-3.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_55_18 AM-3.webp",
+     "role": "step",
+     "sha256": "14b389baa70a6088a154ac532a5f2b2724a8bbadd22d8bd03ae8801a2501d10f"
+    },
+    {
+     "file": "04-svinsko-stapka-4.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_55_22 AM-4.webp",
+     "role": "step",
+     "sha256": "d7882522fe254c709bf351ab70eb01855d9c2bcb6958477a908d7fb54e4dbe86"
+    },
+    {
+     "file": "05-svinsko-stapka-5.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_55_25 AM-5.webp",
+     "role": "step",
+     "sha256": "80941dd219d91944080c57947a50fee7bd207e8c1c7e4ea0fd1fc314b284f28b"
+    },
+    {
+     "file": "06-svinsko-stapka-6.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_55_27 AM-6.webp",
+     "role": "step",
+     "sha256": "5218aa7f51afc7b61b68142c41a8bfafdb76538032c3cfc6e2be060d2e450ec4"
+    },
+    {
+     "file": "07-dopalnitelen-1.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_55_30 AM-7.webp",
+     "role": "extra",
+     "sha256": "6326123de99c6d65f243db7804b67819446d8b53d98343538cc4f039ccddbc1a"
+    },
+    {
+     "file": "08-dopalnitelen-2.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_55_32 AM-8.webp",
+     "role": "extra",
+     "sha256": "db9918b288ecfcd603d0d0921eac8731b356eb1200af0713ed30d28ad7da0c02"
+    },
+    {
+     "file": "09-dopalnitelen-3.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_55_34 AM-9.webp",
+     "role": "extra",
+     "sha256": "87ae3d5ca2ea237f0ff9b705858309ed3bc8e01ad556a9bbe7532c812f0353c4"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "ChatGPT Image Nov 29, 2026, 07_55_36 AM-10.webp",
+     "role": "hero",
+     "sha256": "bbbde1024aef83a78dbbd73f098318a8efd4d5e856f335b3bc006327abef94a6"
+    }
+   ]
+  },
+  {
+   "slug": "pechen-morkov-s-karvav-portokal-dzhindzhifil-byal-shokolad-i-pekan",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137450497363876&id=61590916282328",
+   "titleBg": "Печен морков с кървав портокал, джинджифил, бял шоколад и пекан",
+   "titleEn": "Roasted Carrot with Blood Orange, Ginger, White Chocolate & Pecan",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 9,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pechen-morkov-s-karvav-portokal-dzhindzhifil-byal-shokolad-i-pekan/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pechen-morkov-s-karvav-portokal-dzhindzhifil-byal-shokolad-i-pekan/"
+   },
+   "photos": [
+    {
+     "file": "01-pechen-stapka-1.webp",
+     "source": "Gourmet Carrot and Blood Orange Ingredients-4.webp",
+     "role": "step",
+     "sha256": "459dae16b9d45cfbcc594afe7fcc3eea9ff6b9074231120b3f1b179ef0466c76"
+    },
+    {
+     "file": "02-pechen-stapka-2.webp",
+     "source": "Roasted Carrot and Blood Orange Mise en Place-7.webp",
+     "role": "step",
+     "sha256": "7eff99544cdfab642ac1f3bab7ccf2206f2d481983485ea29d4b755364744d1d"
+    },
+    {
+     "file": "03-pechen-stapka-3.webp",
+     "source": "Honey-Glazed Roasted Baby Carrots-9.webp",
+     "role": "step",
+     "sha256": "c31c41dce8ad24f1c7e1aa1bf4d93476448b86b17d094ffb237e2f77e7c80bb3"
+    },
+    {
+     "file": "04-pechen-stapka-5.webp",
+     "source": "Blood Orange Sorbet Mise en Place-10.webp",
+     "role": "step",
+     "sha256": "94aa59324f4afe22e3a687700dcf6745db344777ada796c63a92d2cd720ad0c5"
+    },
+    {
+     "file": "05-dopalnitelen-1.webp",
+     "source": "Chef Peeling Baby Carrots-8.webp",
+     "role": "extra",
+     "sha256": "2b5c051587d16c4f36e9d8e1db886a2dc7bca764ab992dc33c9d0af78098deb0"
+    },
+    {
+     "file": "06-dopalnitelen-2.webp",
+     "source": "Carrot and Blood Orange Dessert Plating-1.webp",
+     "role": "extra",
+     "sha256": "3c34f748749b5f320bf8047d82ac868acdb5ec5a7e36a6ffe6b051d633a483c6"
+    },
+    {
+     "file": "07-dopalnitelen-3.webp",
+     "source": "Roasted Carrot and Blood Orange Dessert-2.webp",
+     "role": "extra",
+     "sha256": "b83ce6aef35a3780940791b3288489dfec7dea6979b1f69807202ff31afa5393"
+    },
+    {
+     "file": "08-dopalnitelen-4.webp",
+     "source": "Carrot, Blood Orange and Pecan Dessert-11.webp",
+     "role": "extra",
+     "sha256": "8c3b95be6de1af20d6553c7e3ae76d63bedffbc2bb5fce9f045c6ae2a440614a"
+    },
+    {
+     "file": "09-gotovo-yastie.webp",
+     "source": "Carrot and Blood Orange Dessert Plating-5.webp",
+     "role": "hero",
+     "sha256": "8e2cf0baa748b3f1c2ed9d57d2cbb96b2946cc5aa3791f4eeb553117062f7df1"
+    }
+   ]
+  },
+  {
+   "slug": "yagoda-s-domat-balsamov-otset-maskarpone-i-bosilek",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137440705363876&id=61590916282328",
+   "titleBg": "Ягода с домат, отлежал балсамов оцет, маскарпоне и босилек",
+   "titleEn": "Strawberry with Tomato, Aged Balsamic, Mascarpone & Basil",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/yagoda-s-domat-balsamov-otset-maskarpone-i-bosilek/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/yagoda-s-domat-balsamov-otset-maskarpone-i-bosilek/"
+   },
+   "photos": [
+    {
+     "file": "01-yagoda-stapka-1.webp",
+     "source": "ChatGPT Image Nov 28, 2026, 10_28_34 AM-1.webp",
+     "role": "step",
+     "sha256": "33738b4b352bb98d34491e2bca93aa864cb402b52dc1d91d221507dfc118c773"
+    },
+    {
+     "file": "02-yagoda-stapka-2.webp",
+     "source": "ChatGPT Image Nov 28, 2026, 10_28_36 AM-2.webp",
+     "role": "step",
+     "sha256": "7fa368284d0542b6d519b97d413ee631214deb630b3416b7dfef5817a6ccf7be"
+    },
+    {
+     "file": "03-yagoda-stapka-3.webp",
+     "source": "ChatGPT Image Nov 28, 2026, 10_28_38 AM-3.webp",
+     "role": "step",
+     "sha256": "609b2647fa6f6c37017d7f333d3ad298cc2575529fb4dc6365af650f7fe39753"
+    },
+    {
+     "file": "04-yagoda-stapka-4.webp",
+     "source": "ChatGPT Image Nov 28, 2026, 10_28_40 AM-4.webp",
+     "role": "step",
+     "sha256": "20debbf9936d2b267b9b4247dc33b45aa7fe1453722ed32932f2bfa10726cfec"
+    },
+    {
+     "file": "05-yagoda-stapka-5.webp",
+     "source": "ChatGPT Image Nov 28, 2026, 10_28_41 AM-5.webp",
+     "role": "step",
+     "sha256": "3a326a3ec09eadf56a9b01664337c39c25c4a9d8147a8cad12b1c08bb3fd1a54"
+    },
+    {
+     "file": "06-yagoda-stapka-6.webp",
+     "source": "ChatGPT Image Nov 28, 2026, 10_28_48 AM-8.webp",
+     "role": "step",
+     "sha256": "6e0af5819be0cb24ea3c38bcefe348ae2718e7b1c32dba512221761b273fe881"
+    },
+    {
+     "file": "07-dopalnitelen-1.webp",
+     "source": "ChatGPT Image Nov 28, 2026, 10_28_43 AM-6.webp",
+     "role": "extra",
+     "sha256": "a0bb0170a9d95847570049eb847b4e72a59926f2d2917944738f3d9b91af8a67"
+    },
+    {
+     "file": "08-dopalnitelen-2.webp",
+     "source": "ChatGPT Image Nov 28, 2026, 10_28_47 AM-7.webp",
+     "role": "extra",
+     "sha256": "02a420021c8027fb722d78e0e2b8ad5718504bcb46fdce0f98d470528cd1d3d7"
+    },
+    {
+     "file": "09-dopalnitelen-3.webp",
+     "source": "ChatGPT Image Nov 28, 2026, 10_28_53 AM-10.webp",
+     "role": "extra",
+     "sha256": "cbd1c37d653dbc849b61d6c530d8f5d5411bfc30437b06b39f8104228da005cb"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "ChatGPT Image Nov 28, 2026, 10_28_51 AM-9.webp",
+     "role": "hero",
+     "sha256": "06ba7192c91cbb7b86f5009708511c8e0edf8c45f716946d2a24f3287c7b8c04"
+    }
+   ]
+  },
+  {
+   "slug": "globus-artishok-s-parmidzhano-limon-menta-i-bulon-ot-artishok",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137439469363876&id=61590916282328",
+   "titleBg": "Глобус артишок с Пармиджано Реджано, лимон, мента и бульон от артишок",
+   "titleEn": "Globe Artichoke with Parmigiano Reggiano, Lemon, Mint & Artichoke Brodo",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 9,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/globus-artishok-s-parmidzhano-limon-menta-i-bulon-ot-artishok/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/globus-artishok-s-parmidzhano-limon-menta-i-bulon-ot-artishok/"
+   },
+   "photos": [
+    {
+     "file": "01-globus-stapka-1.webp",
+     "source": "Italian Artichoke Still Life-1.webp",
+     "role": "step",
+     "sha256": "de4724e1195cb84e38bde5a2e74d2a51e9dcd9d053abfb3e8bef314384ebcf3b"
+    },
+    {
+     "file": "02-globus-stapka-2.webp",
+     "source": "Rustic Artichoke Hearts Still Life-5.webp",
+     "role": "step",
+     "sha256": "6d73c7be0cf6c245a6ba7ac2764b12eedda3e46933afad96cf0a35709a5a8b4f"
+    },
+    {
+     "file": "03-globus-stapka-3.webp",
+     "source": "Artichoke Preparation in Warm Kitchen Light-6.webp",
+     "role": "step",
+     "sha256": "bc004d14dd86141cdc91390e17e9704bfea6baf2460223c078b0eefe9b419b53"
+    },
+    {
+     "file": "04-globus-stapka-4.webp",
+     "source": "Gourmet Artichoke with Cream and Citrus Gel-10.webp",
+     "role": "step",
+     "sha256": "ec79e725e6774d2b6a0ebbf0c8a00fcbcf5556f416c441a323086c352ce5dc75"
+    },
+    {
+     "file": "05-globus-stapka-5.webp",
+     "source": "Golden Artichoke Mint Soup Still Life-12.webp",
+     "role": "step",
+     "sha256": "fadc25e912a34821e5a4303d90160ab7d670d0646f20acfc1d4e8d6e533a159f"
+    },
+    {
+     "file": "06-dopalnitelen-1.webp",
+     "source": "Artichoke Mise en Place on Marble-4.webp",
+     "role": "extra",
+     "sha256": "4577a2e6dd5798d542df949822e259841e46129a6a832d7a94af81625705046d"
+    },
+    {
+     "file": "07-dopalnitelen-2.webp",
+     "source": "Golden Seared Artichoke Heart-9.webp",
+     "role": "extra",
+     "sha256": "8e7bf28cb8be7e7dbdd40a5bacde2474caebf15ff1d022736278459fb86d794b"
+    },
+    {
+     "file": "08-dopalnitelen-3.webp",
+     "source": "Gourmet Artichokes with Lemon and Parmesan-8.webp",
+     "role": "extra",
+     "sha256": "20fe83541d6e84a5b924551c4af0fa1a7ddcc629676fdaab7106bd39fc785245"
+    },
+    {
+     "file": "09-gotovo-yastie.webp",
+     "source": "Artichoke Velouté with Lemon Gel-11.webp",
+     "role": "hero",
+     "sha256": "5cd1f993eede9ca90ecd8aab26906d2c6edad4ff1845766d9ea4c1b9338987de"
+    }
+   ]
+  },
+  {
+   "slug": "tsvyat-ot-tikvichka-s-ovcha-rikota-shafran-i-kedrovi-yadki",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137436739363876&id=61590916282328",
+   "titleBg": "Цвят от тиквичка с овча рикота, шафран, кедрови ядки и сос от тиквичка",
+   "titleEn": "Courgette Flower with Sheep Ricotta, Saffron, Pine Nut & Courgette Jus",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/tsvyat-ot-tikvichka-s-ovcha-rikota-shafran-i-kedrovi-yadki/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/tsvyat-ot-tikvichka-s-ovcha-rikota-shafran-i-kedrovi-yadki/"
+   },
+   "photos": [
+    {
+     "file": "01-tsvyat-stapka-1.webp",
+     "source": "Gourmet Zucchini Blossom Ingredient Spread-1.webp",
+     "role": "step",
+     "sha256": "757107b019ea7186f50ba116c9a88051f1ab9d956bbd8ee6086091571f991d16"
+    },
+    {
+     "file": "02-tsvyat-stapka-2.webp",
+     "source": "Gourmet Squash Blossom Mise en Place-4.webp",
+     "role": "step",
+     "sha256": "bd86e11c73eef17e7af7c88cee920285a4ae3e08e14be4d9ffca37fc8773f1d2"
+    },
+    {
+     "file": "03-tsvyat-stapka-3.webp",
+     "source": "Stuffed Zucchini Blossoms in Preparation-6.webp",
+     "role": "step",
+     "sha256": "5597f4d81975a4b831768eddf9c6828b1684aa2c212c8a4866cd3d8a8d33487b"
+    },
+    {
+     "file": "04-tsvyat-stapka-5.webp",
+     "source": "Saffron Purée and Herb Oil Prep-12.webp",
+     "role": "step",
+     "sha256": "28e9c89e52ab6bf7c67640a0a9dac260ba13a726c94f015955e78c181b176a6d"
+    },
+    {
+     "file": "05-tsvyat-stapka-6.webp",
+     "source": "Sautéed Zucchini Blossom in Butter-8.webp",
+     "role": "step",
+     "sha256": "aa3916bfffc72bf3cd4ca3dcdbf835f4bd152ef8ff2fb6d767e9c0afbdfd3fdb"
+    },
+    {
+     "file": "06-dopalnitelen-1.webp",
+     "source": "Stuffed Squash Blossoms with Ricotta-7.webp",
+     "role": "extra",
+     "sha256": "48c5ffad90eb1a9e79fe7f6a25e70d60fbd9fdbc9479f99b491856e1f6bb82d0"
+    },
+    {
+     "file": "07-dopalnitelen-2.webp",
+     "source": "Saffron Sauce with Green Courgette Jus-13.webp",
+     "role": "extra",
+     "sha256": "d1f036e21c1f8fb15e83652c1a1eb172cbb3ef5d016acecb6d906ad4a631494a"
+    },
+    {
+     "file": "08-dopalnitelen-3.webp",
+     "source": "Butter-Basted Stuffed Squash Blossom-9.webp",
+     "role": "extra",
+     "sha256": "5dc19d7d1eac0758b14421b3997951b32d9e3ef6e94c8791f51687366c1459cb"
+    },
+    {
+     "file": "09-dopalnitelen-4.webp",
+     "source": "Gourmet Grilled Zucchini with Herb Oil-11.webp",
+     "role": "extra",
+     "sha256": "27457a7e692fe7feb84ad1cda26f9e2db77ed7f6ed096fdcec162a66baf3dfe7"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Charred Zucchini with Herb Oil and Purée-10.webp",
+     "role": "hero",
+     "sha256": "0c934caaebd204870a1af4816a9d28443b07734b200df53dbe0667833da54b26"
+    }
+   ]
+  },
+  {
+   "slug": "pechena-tselina-s-kafe-oreh-kafyavo-maslo-i-zelenchukov-sos",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137329609363876&id=61590916282328",
+   "titleBg": "Печена целина с кафе, орех, кафяво масло и зеленчуков сос",
+   "titleEn": "Roasted Celeriac with Coffee, Walnut, Brown Butter & Vegetable Jus",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pechena-tselina-s-kafe-oreh-kafyavo-maslo-i-zelenchukov-sos/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pechena-tselina-s-kafe-oreh-kafyavo-maslo-i-zelenchukov-sos/"
+   },
+   "photos": [
+    {
+     "file": "01-pechena-stapka-1.webp",
+     "source": "Earthy Celeriac Ingredient Still Life-1 (1).webp",
+     "role": "step",
+     "sha256": "7c1a2b721b615bd4050683fd13bc5e1b4520ee8ee97b7179b5ec6bfd59776187"
+    },
+    {
+     "file": "02-pechena-stapka-2.webp",
+     "source": "Rustic Celeriac Mise en Place-3 (1).webp",
+     "role": "step",
+     "sha256": "c81606bcfc79f2e64a725398a79943ca5f2d9f6f851003513f6311da3ac1db59"
+    },
+    {
+     "file": "03-pechena-stapka-3.webp",
+     "source": "Slicing a Rustic Celeriac Root-5 (1).webp",
+     "role": "step",
+     "sha256": "0cc0b0586b0d05dc77ab9957183bdcc5b99e19af5bdb07b4d96f9db25b4fbab0"
+    },
+    {
+     "file": "04-pechena-stapka-4.webp",
+     "source": "Celeriac Purée with Walnuts, Pear, and Blue Cheese-9 (1).webp",
+     "role": "step",
+     "sha256": "a906f3556a1fc285c31c88f860d5b0dc1747f6b050fdf22ab11ea468ac09f65a"
+    },
+    {
+     "file": "05-pechena-stapka-5.webp",
+     "source": "Celeriac, Coffee, and Brown Butter Reduction-10 (1).webp",
+     "role": "step",
+     "sha256": "80e1f78e4a71a7b4f91a710e230344d22780b31d0e65450debe01e4fd1db5a7f"
+    },
+    {
+     "file": "06-dopalnitelen-1.webp",
+     "source": "Sizzling Butter-Basted Root Vegetable Steak-7 (1).webp",
+     "role": "extra",
+     "sha256": "6337b8c5b2b62cd5d1fd8e4e20e1a8968895c8dfad04d150fbc3aafca209582e"
+    },
+    {
+     "file": "07-dopalnitelen-2.webp",
+     "source": "Caramelized Celeriac Steak with Walnuts-2 (1).webp",
+     "role": "extra",
+     "sha256": "5a5fa17a0378af88308498a96d26fd05fbd3318aee493893ee4275537b80bcd3"
+    },
+    {
+     "file": "08-dopalnitelen-3.webp",
+     "source": "Caramelized Celeriac with Walnut Praline-6 (1).webp",
+     "role": "extra",
+     "sha256": "de7132cb3a19c693f09c747588838df4270fc35a6ebe60c2f9561a4d4ce8627b"
+    },
+    {
+     "file": "09-dopalnitelen-4.webp",
+     "source": "Caramelized Root Vegetable with Walnut Purée-8 (1).webp",
+     "role": "extra",
+     "sha256": "5047fc2bd171dc8890586d9f00049f3ec2912e64c111bf862ce2be0c7bc3b689"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Caramelized Vegetable Steak with Walnut Purée-4 (1).webp",
+     "role": "hero",
+     "sha256": "e53488c3341af7eab15f1a11a476e8a6d052f56ae405f63e2f9109c73df09953"
+    }
+   ]
+  },
+  {
+   "slug": "svinsko-bonfile-s-tselina-krusha-sinapeno-seme-i-sos-ot-sayder",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137237011363876&id=61590916282328",
+   "titleBg": "Свинско бонфиле с целина, круша, синапено семе и сос от сайдер",
+   "titleEn": "Pork Tenderloin with Celeriac, Pear, Mustard Seed & Cider Jus",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/svinsko-bonfile-s-tselina-krusha-sinapeno-seme-i-sos-ot-sayder/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/svinsko-bonfile-s-tselina-krusha-sinapeno-seme-i-sos-ot-sayder/"
+   },
+   "photos": [
+    {
+     "file": "01-svinsko-stapka-1.webp",
+     "source": "Rustic Pork Mise en Place-1.webp",
+     "role": "step",
+     "sha256": "12d9a551a4c81d02c0122a8842a03dc9306815bb26d4af244443df3b30b20a42"
+    },
+    {
+     "file": "02-svinsko-stapka-2.webp",
+     "source": "Rustic Pork Dish Mise en Place-4.webp",
+     "role": "step",
+     "sha256": "ad75b51e0f77dfa1da434284655c26ec7ddce49c11db399c04a74e991b18f4e4"
+    },
+    {
+     "file": "03-svinsko-stapka-3.webp",
+     "source": "Rustic Celeriac and Poached Pear Mise en Scène-10.webp",
+     "role": "step",
+     "sha256": "8dd8ebebbf96c2c57dea7ba4790e4b03c5481069e1facf4646214951d3f75a6a"
+    },
+    {
+     "file": "04-svinsko-stapka-5.webp",
+     "source": "Butter-Basted Sage Pork Roast-8.webp",
+     "role": "step",
+     "sha256": "2a3f1351bbaebe2e6489b9b9ef4b2d194d2b8f7714970b7c3e5398594a10ad41"
+    },
+    {
+     "file": "05-svinsko-stapka-6.webp",
+     "source": "Simmering Mustard Jus with Sage and Butter-12.webp",
+     "role": "step",
+     "sha256": "711b4a3170d08927180de81903e69131aad1be0b43db9a93934780305990c3c0"
+    },
+    {
+     "file": "06-dopalnitelen-1.webp",
+     "source": "Rustic Chef Tying Herb-Seasoned Pork Loin-6.webp",
+     "role": "extra",
+     "sha256": "c7fff4b79625e9fb29cf34940ef9ef7024d08e09819da16aa067e8a259f0de7f"
+    },
+    {
+     "file": "07-dopalnitelen-2.webp",
+     "source": "Butter-Basted Sage Skillet Roast-9.webp",
+     "role": "extra",
+     "sha256": "4959b06b0970e5f45cfe21050c692a4b2e6e3376332c3b25d5167b0972ea98a3"
+    },
+    {
+     "file": "08-dopalnitelen-3.webp",
+     "source": "Gourmet Roast Mise en Place-11.webp",
+     "role": "extra",
+     "sha256": "6053daaaa9a264085a05013c7ce30337c752b0f18f3b8f58f442443b62d56bfd"
+    },
+    {
+     "file": "09-dopalnitelen-4.webp",
+     "source": "Simmering Sage Cider Gravy-13.webp",
+     "role": "extra",
+     "sha256": "38d15f4c78d6bc94621aa5241f75e69f81dc58abc52957e5ef1f531699750d5d"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Gourmet Pork with Pear and Sage-3.webp",
+     "role": "hero",
+     "sha256": "3859d6e105b5ae09d6ad27a42f65cb49b584452732b6d45bebdeeeeff29d3a2c"
+    }
+   ]
+  },
+  {
+   "slug": "teleshka-buza-s-topinambur-madeyra-i-leshnik",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137235643363876&id=61590916282328",
+   "titleBg": "Телешка буза с йерусалимски артишок, мадейра и лешник",
+   "titleEn": "Braised Veal Cheek with Jerusalem Artichoke, Madeira & Hazelnut",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 9,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/teleshka-buza-s-topinambur-madeyra-i-leshnik/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/teleshka-buza-s-topinambur-madeyra-i-leshnik/"
+   },
+   "photos": [
+    {
+     "file": "01-teleshka-stapka-1.webp",
+     "source": "Rustic Braised Beef Ingredients Spread-1.webp",
+     "role": "step",
+     "sha256": "495b989d297dac00db5110a663fefae4f9176aed469396d5d13240c2de3637f2"
+    },
+    {
+     "file": "02-teleshka-stapka-2.webp",
+     "source": "Braised Veal Cheek Mise en Place-6.webp",
+     "role": "step",
+     "sha256": "808ff4ec912b130898a0ba25b4d084f8c56fb9318b4485487c1cffdc4c7d7fb2"
+    },
+    {
+     "file": "03-teleshka-stapka-3.webp",
+     "source": "Butter-Basted Caramelized Beef in a Skillet-8.webp",
+     "role": "step",
+     "sha256": "ac4bc4e229a9c5ffa565781198c4913105f43c5287c89e598ea2346c2c5b98cc"
+    },
+    {
+     "file": "04-teleshka-stapka-5.webp",
+     "source": "Rustic Sunchoke and Braised Beef Mise en Place-9.webp",
+     "role": "step",
+     "sha256": "cc12f650631cbde0a1ce9cf0e3cc1949dc1cf776542e6e7439ff3e844daf5882"
+    },
+    {
+     "file": "05-teleshka-stapka-6.webp",
+     "source": "Simmering Sauce and Rustic Ingredients-10.webp",
+     "role": "step",
+     "sha256": "aafe4be0d4bde6289e0f2ec5c0f4bbf8cccdf7e759c2d4f3e69c752f424057e4"
+    },
+    {
+     "file": "06-dopalnitelen-1.webp",
+     "source": "Rustic Chef’s Braise Preparation-7.webp",
+     "role": "extra",
+     "sha256": "2fc5b40bc2f115a2fbaa85d929e724dde71e06ce2f88fc67e801b15d06aa3e01"
+    },
+    {
+     "file": "07-dopalnitelen-2.webp",
+     "source": "Glazed Beef with Hazelnuts and Root Vegetables-3.webp",
+     "role": "extra",
+     "sha256": "3563015cd3e12dfdc0ee96b98407bd0082ad4187f84c69d9543378b0cf835a2f"
+    },
+    {
+     "file": "08-dopalnitelen-3.webp",
+     "source": "Glazed Braised Meat with Hazelnuts-5.webp",
+     "role": "extra",
+     "sha256": "402e08045de815a0735b85596883beaba610b4a9314a19310fb9436a16582203"
+    },
+    {
+     "file": "09-gotovo-yastie.webp",
+     "source": "Glazed Braised Meat with Hazelnuts-2.webp",
+     "role": "hero",
+     "sha256": "47db06466d0f0a230418367ad1a75811956d79dce8f4d3a9a10a2461ba577e97"
+    }
+   ]
+  },
+  {
+   "slug": "fazan-s-pashtarnak-muskatovo-grozde-i-konyachen-sos",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137234281363876&id=61590916282328",
+   "titleBg": "Фазан с пащърнак, мускатово грозде и конячен дивечов сос",
+   "titleEn": "Pheasant with Parsnip, Muscat Grape & Cognac Game Jus",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/fazan-s-pashtarnak-muskatovo-grozde-i-konyachen-sos/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/fazan-s-pashtarnak-muskatovo-grozde-i-konyachen-sos/"
+   },
+   "photos": [
+    {
+     "file": "01-fazan-stapka-1.webp",
+     "source": "Rustic Pheasant Kitchen Mise en Place-3.webp",
+     "role": "step",
+     "sha256": "dc458e3b3470557867798412ac5e12b71e71086e51e428f0df75cb9327436c57"
+    },
+    {
+     "file": "02-fazan-stapka-2.webp",
+     "source": "Gourmet Pheasant Mise en Place-6.webp",
+     "role": "step",
+     "sha256": "41a1b87eae4cd6240a3f3723b66221391b4d8b2d8180c1d6b4df6265adf777b4"
+    },
+    {
+     "file": "03-fazan-stapka-3.webp",
+     "source": "Gourmet Pheasant Preparation Mise en Place-7.webp",
+     "role": "step",
+     "sha256": "8624201dac0377d262680bc21e0c87b5ff48d1a883b297083c656f911b143b12"
+    },
+    {
+     "file": "04-fazan-stapka-5.webp",
+     "source": "Sizzling Golden-Crusted Roast in Skillet-8.webp",
+     "role": "step",
+     "sha256": "5c4ec3ed651c01299f55a1300e9fd09b7e8d4ec6d38f9e0a6f6c822c97d4b559"
+    },
+    {
+     "file": "05-fazan-stapka-6.webp",
+     "source": "Simmering Shallot and Thyme Jus-10.webp",
+     "role": "step",
+     "sha256": "252ef7a000f3cedc44605da43ed2ec2b0e068d7bced5d0ca2ee86f79eea28d7b"
+    },
+    {
+     "file": "06-dopalnitelen-1.webp",
+     "source": "Gourmet Roasted Game Bird Plating-2.webp",
+     "role": "extra",
+     "sha256": "a06a1174e38466a7d245020b3a0b16c06fd9f1606f1e9dd3f16923532bb728cd"
+    },
+    {
+     "file": "07-dopalnitelen-2.webp",
+     "source": "Seared Game Bird with Parsnip and Grapes-4.webp",
+     "role": "extra",
+     "sha256": "83bfc0ee692046abe45b6f078b0ac4c7f98a7859f9ee533cb036c1beb1de92bb"
+    },
+    {
+     "file": "08-dopalnitelen-3.webp",
+     "source": "Crispy Confit Leg with Parsnip Purée-9.webp",
+     "role": "extra",
+     "sha256": "c1bce49dde71adcd38680c4e7eaf32c63ff796b7e19af80df32edcb24363cc76"
+    },
+    {
+     "file": "09-dopalnitelen-4.webp",
+     "source": "Gourmet Game Bird with Grapes and Jus-5.webp",
+     "role": "extra",
+     "sha256": "caef2b82c623f9198d9d38cec70b76219a3d2fe95abe5316758df5d1b82d1ee7"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Gourmet Roasted Poultry with Parsnip Purée-1.webp",
+     "role": "hero",
+     "sha256": "faadef30ad16019eb9493262ca9faeeb046692c3ed33671003c1c82ecc632773"
+    }
+   ]
+  },
+  {
+   "slug": "kesten-s-krusha-krushova-rakiya-gorchiv-karamel-i-krem-fresh",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137225917363876&id=61590916282328",
+   "titleBg": "Кестен с круша, плодова ракия, горчив карамел, дафинов лист и крем фреш",
+   "titleEn": "Chestnut with Pear Eau-de-Vie, Burnt Caramel, Bay Leaf & Crème Fraîche",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 7,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/kesten-s-krusha-krushova-rakiya-gorchiv-karamel-i-krem-fresh/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/kesten-s-krusha-krushova-rakiya-gorchiv-karamel-i-krem-fresh/"
+   },
+   "photos": [
+    {
+     "file": "01-kesten-stapka-1.webp",
+     "source": "Rustic Chestnut, Pear, and Chocolate Still Life-1.webp",
+     "role": "step",
+     "sha256": "c985d77f336042a621c70ff49967239b9f1e93c53c3b792328ba37128dae2adb"
+    },
+    {
+     "file": "02-kesten-stapka-2.webp",
+     "source": "Gourmet Chestnut and Pear Ingredients-4.webp",
+     "role": "step",
+     "sha256": "1e4cd97f4eae11aa6a9cbad89cb7fc202ad558466f0671c4af98c6dc3f3057b4"
+    },
+    {
+     "file": "03-kesten-stapka-3.webp",
+     "source": "Rustic Chestnut Cream with Crunchy Toppings-6.webp",
+     "role": "step",
+     "sha256": "ba7c200895b2d6cbbbc74b94a6eea3877cc1005d750c8c04e4e39e6be01d2663"
+    },
+    {
+     "file": "04-kesten-stapka-4.webp",
+     "source": "Chestnut and Pear Dessert Mise en Scène-5.webp",
+     "role": "step",
+     "sha256": "6a6c582544491eee43296fe83f6b5e1eef216ea037252ff7b423907463d0e424"
+    },
+    {
+     "file": "05-dopalnitelen-1.webp",
+     "source": "Gourmet Pear and Chestnut Dessert Ingredients-2.webp",
+     "role": "extra",
+     "sha256": "6839320e915b13837aaf67257558fa3f59db34486d7e0810a5c18fbba8960121"
+    },
+    {
+     "file": "06-dopalnitelen-2.webp",
+     "source": "Autumn Pear and Chestnut Dessert-7.webp",
+     "role": "extra",
+     "sha256": "9cca25f4a828e27af631ab4dee6f27d066d7f0d7d8854b871f95afde3742b445"
+    },
+    {
+     "file": "07-gotovo-yastie.webp",
+     "source": "Gourmet Caramel Chocolate Dessert Plating-8.webp",
+     "role": "hero",
+     "sha256": "ef698825b68c65653a17e520cfc0b685182d175458f219ddbff31484797603ea"
+    }
+   ]
+  },
+  {
+   "slug": "cheren-susam-s-koprineno-tofu-soev-karamel-i-mandarina",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137225083363876&id=61590916282328",
+   "titleBg": "Черен сусам с копринено тофу, соев карамел, мандарина и оризов чипс",
+   "titleEn": "Black Sesame with Silken Tofu, Soy Caramel, Mandarin & Rice Crisp",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/cheren-susam-s-koprineno-tofu-soev-karamel-i-mandarina/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/cheren-susam-s-koprineno-tofu-soev-karamel-i-mandarina/"
+   },
+   "photos": [
+    {
+     "file": "01-cheren-stapka-1.webp",
+     "source": "Japanese-Inspired Tofu Dessert Still Life-1.webp",
+     "role": "step",
+     "sha256": "b24e47f869d0b120b98a67b39ff9eb1484ada8dbf032fb337bc5874894968c33"
+    },
+    {
+     "file": "02-cheren-stapka-2.webp",
+     "source": "Black Sesame Citrus Dessert Mise-en-Scène-3.webp",
+     "role": "step",
+     "sha256": "8a1e3bca1421bdb7a934c38a76e3a1d6daf47190b213f492db5ea1d4d0af9686"
+    },
+    {
+     "file": "03-cheren-stapka-3.webp",
+     "source": "Black Sesame Dessert Preparation-5.webp",
+     "role": "step",
+     "sha256": "1443c6e0a72b766feeecb6b8bb4afe26b82b05ea0eb198092d42d5728fe91a02"
+    },
+    {
+     "file": "04-cheren-stapka-4.webp",
+     "source": "Sesame and Citrus Dessert Medley-7.webp",
+     "role": "step",
+     "sha256": "eb98497cc20f68f2e63e86b75de4fe6ac1e231378fa3f5624ae1670a520693e6"
+    },
+    {
+     "file": "05-cheren-stapka-5.webp",
+     "source": "Gourmet Caramel and Rice Crisp Mise-en-Place-10.webp",
+     "role": "step",
+     "sha256": "cd21928b3bab95007e499dffaf2ab46976bec084bd4e60413237d7fcd6610b87"
+    },
+    {
+     "file": "06-dopalnitelen-1.webp",
+     "source": "Rustic Tofu Dessert Ingredients-2.webp",
+     "role": "extra",
+     "sha256": "52c3d362ec7495819d1d7dab637ee9420a2a3af6cd59e658ff725ab7adb358dc"
+    },
+    {
+     "file": "07-dopalnitelen-2.webp",
+     "source": "Black Sesame Dessert Mise en Place-4.webp",
+     "role": "extra",
+     "sha256": "7e0dd04ce1e07c9ae84437c0dd54245ff42e89eaa32e1cd5083788f06ff324c4"
+    },
+    {
+     "file": "08-dopalnitelen-3.webp",
+     "source": "Mandarin Tofu Dessert Ingredients-6.webp",
+     "role": "extra",
+     "sha256": "0a24dbfdb292da583f986181f39c02947efd30364310540e35621ee8a3244c0f"
+    },
+    {
+     "file": "09-dopalnitelen-4.webp",
+     "source": "Rustic Sesame Citrus Dessert Spread-8.webp",
+     "role": "extra",
+     "sha256": "e6832e7defdae31b3c60d49357d10009814a8d2df84eb39d74627cc950bd44ed"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "Citrus Dessert Tasting Board-9.webp",
+     "role": "hero",
+     "sha256": "ffdf3c77c24d582991a2d9a23aeb2d12fef5d1aa77c7072720258992c60391ea"
+    }
+   ]
+  },
+  {
+   "slug": "pechen-ananas-s-estragon-cheren-laym-makadamiya-i-kokosova-voda",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137218879363876&id=61590916282328",
+   "titleBg": "Печен ананас с естрагон, черен лайм, макадамия и кокосова вода",
+   "titleEn": "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 9,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pechen-ananas-s-estragon-cheren-laym-makadamiya-i-kokosova-voda/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pechen-ananas-s-estragon-cheren-laym-makadamiya-i-kokosova-voda/"
+   },
+   "photos": [
+    {
+     "file": "01-pechen-stapka-1.webp",
+     "source": "Tropical Dessert Ingredient Still Life-2.webp",
+     "role": "step",
+     "sha256": "d2c2678b201746436709011979d3a76d7a82d90157528ab2ad9c124c07039b60"
+    },
+    {
+     "file": "02-pechen-stapka-2.webp",
+     "source": "Tropical Pineapple Dessert Mise en Place-7.webp",
+     "role": "step",
+     "sha256": "8b7ccffcfd14d4ffd6ace0285a3d528a89b7a9287190ab9034f169eebea8f56f"
+    },
+    {
+     "file": "03-pechen-stapka-3.webp",
+     "source": "Chef Slicing Fresh Pineapple-9.webp",
+     "role": "step",
+     "sha256": "45a1d5edcc823b00286881ef3fd2a5d286574f7ef32df773c6e28d0343865e46"
+    },
+    {
+     "file": "04-pechen-stapka-4.webp",
+     "source": "Crystalline Shaved Ice in Metal Tray-13.webp",
+     "role": "step",
+     "sha256": "4887f83e83351f74198fa009dd39de500e256be27fdd52f03b7593eee3790736"
+    },
+    {
+     "file": "05-pechen-stapka-5.webp",
+     "source": "Gourmet Macadamia Praline Mise en Place-15.webp",
+     "role": "step",
+     "sha256": "c83909d02eb6f8e5a1d97beecacfb07984b87efaedf8b83d61f5d94dfe2c2598"
+    },
+    {
+     "file": "06-pechen-stapka-6.webp",
+     "source": "Artisanal Caramelized Nut Dessert Mise en Place-16.webp",
+     "role": "step",
+     "sha256": "549948494fca6447613943f5f9b5d88819100f0e116a922230b17d9f210216dd"
+    },
+    {
+     "file": "07-dopalnitelen-1.webp",
+     "source": "Caramelized Pineapple in a Skillet-11.webp",
+     "role": "extra",
+     "sha256": "990ec353689315dad2c7d2fb160ad8860f0821cddff0d097ec3f1bab8ecf1361"
+    },
+    {
+     "file": "08-dopalnitelen-2.webp",
+     "source": "Caramelized Pineapple with Amber Glaze-12.webp",
+     "role": "extra",
+     "sha256": "73327a40ac8a1b709bc8c147c4664cffc9576ecf3004db9b8938ad8aa9a7592c"
+    },
+    {
+     "file": "09-gotovo-yastie.webp",
+     "source": "Grilled Pineapple Gourmet Ingredient Spread-1.webp",
+     "role": "hero",
+     "sha256": "9eecd2f4af4e34e88c9ae95b047b1bce916be331bac7242c221e1f1e3c25295f"
+    }
+   ]
+  },
+  {
+   "slug": "opushen-praz-s-pushena-piksha-mek-zhaltak-i-gorchitsa",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137208715363876&id=61590916282328",
+   "titleBg": "Опушен праз с пушена пикша, мек яйчен жълтък и горчица",
+   "titleEn": "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 9,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/opushen-praz-s-pushena-piksha-mek-zhaltak-i-gorchitsa/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/opushen-praz-s-pushena-piksha-mek-zhaltak-i-gorchitsa/"
+   },
+   "photos": [
+    {
+     "file": "01-opushen-stapka-1.webp",
+     "source": "Smoked Fish and Leek Ingredient Spread-1.webp",
+     "role": "step",
+     "sha256": "13bbe13eaaa3e0e912fdd55ea94e4d8dfc3060ce26f94168e2942a70c95e4918"
+    },
+    {
+     "file": "02-opushen-stapka-2.webp",
+     "source": "Rustic Smoked Fish Mise en Place-5.webp",
+     "role": "step",
+     "sha256": "47346003dc518f95cda930b013a2ff533975922ddc569a6fc6191b05091686a3"
+    },
+    {
+     "file": "03-opushen-stapka-3.webp",
+     "source": "Gourmet Kitchen Mise en Place-11.webp",
+     "role": "step",
+     "sha256": "b93a1ccd129254b18c9fcd2c735bf18db5399187320e3c710d914ea610658813"
+    },
+    {
+     "file": "04-opushen-stapka-4.webp",
+     "source": "Charred Leeks and Butter-Seared Fish-8.webp",
+     "role": "step",
+     "sha256": "337d4b2bc7988c8848b74b8cf48e24bf264607ccc384c0ac88eb910fed572f45"
+    },
+    {
+     "file": "05-opushen-stapka-5.webp",
+     "source": "Creamy Mustard Sauce Mise en Place-22.webp",
+     "role": "step",
+     "sha256": "0d0c9387ade04a18fc83191dc655ac929e9e2fb10d443fd75bb6e74cf26f79a0"
+    },
+    {
+     "file": "06-opushen-stapka-6.webp",
+     "source": "Smoked Haddock Mise en Place-24.webp",
+     "role": "step",
+     "sha256": "34e11fcc77677cd7e5cdfad57abef08efb42f6aae2691a299bbb1664e9b4c8e1"
+    },
+    {
+     "file": "07-dopalnitelen-1.webp",
+     "source": "Leek Preparation with Fresh Ingredients-7.webp",
+     "role": "extra",
+     "sha256": "7885ef161596c69337da39b04b760ba28ea0f1595f4105e3da2922125ca9d7a2"
+    },
+    {
+     "file": "08-dopalnitelen-2.webp",
+     "source": "Charred Leeks and Buttered Fish-14.webp",
+     "role": "extra",
+     "sha256": "0a1d4fffede37ccc043fcf781ce4d28d441bf744314b50657c8619a8bc55b845"
+    },
+    {
+     "file": "09-gotovo-yastie.webp",
+     "source": "Charred Leeks and Flaky Fish on the Stove-15.webp",
+     "role": "hero",
+     "sha256": "710f704c0b9d93f8fcd682704eeccb1bb12d1a6f71395e6aa8eacd90b65c1e97"
+    }
+   ]
+  }
+ ]
+}

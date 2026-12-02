@@ -1,0 +1,108 @@
+{
+  "slug": "cheren-susam-s-koprineno-tofu-soev-karamel-i-mandarina",
+  "photos": {
+    "01-cheren-stapka-1.webp": {
+      "sourceName": "Japanese-Inspired Tofu Dessert Still Life-1.webp",
+      "sourceSha256": "b24e47f869d0b120b98a67b39ff9eb1484ada8dbf032fb337bc5874894968c33",
+      "sourceIdx": 7659,
+      "sourceBytes": 1861986,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-cheren-stapka-2.webp": {
+      "sourceName": "Black Sesame Citrus Dessert Mise-en-Scène-3.webp",
+      "sourceSha256": "8a1e3bca1421bdb7a934c38a76e3a1d6daf47190b213f492db5ea1d4d0af9686",
+      "sourceIdx": 7019,
+      "sourceBytes": 1765626,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-cheren-stapka-3.webp": {
+      "sourceName": "Black Sesame Dessert Preparation-5.webp",
+      "sourceSha256": "1443c6e0a72b766feeecb6b8bb4afe26b82b05ea0eb198092d42d5728fe91a02",
+      "sourceIdx": 7021,
+      "sourceBytes": 1746262,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-cheren-stapka-4.webp": {
+      "sourceName": "Sesame and Citrus Dessert Medley-7.webp",
+      "sourceSha256": "eb98497cc20f68f2e63e86b75de4fe6ac1e231378fa3f5624ae1670a520693e6",
+      "sourceIdx": 7838,
+      "sourceBytes": 1762674,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-cheren-stapka-5.webp": {
+      "sourceName": "Gourmet Caramel and Rice Crisp Mise-en-Place-10.webp",
+      "sourceSha256": "cd21928b3bab95007e499dffaf2ab46976bec084bd4e60413237d7fcd6610b87",
+      "sourceIdx": 7575,
+      "sourceBytes": 1802488,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Rustic Tofu Dessert Ingredients-2.webp",
+      "sourceSha256": "52c3d362ec7495819d1d7dab637ee9420a2a3af6cd59e658ff725ab7adb358dc",
+      "sourceIdx": 7819,
+      "sourceBytes": 1785780,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Black Sesame Dessert Mise en Place-4.webp",
+      "sourceSha256": "7e0dd04ce1e07c9ae84437c0dd54245ff42e89eaa32e1cd5083788f06ff324c4",
+      "sourceIdx": 7020,
+      "sourceBytes": 1809282,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Mandarin Tofu Dessert Ingredients-6.webp",
+      "sourceSha256": "0a24dbfdb292da583f986181f39c02947efd30364310540e35621ee8a3244c0f",
+      "sourceIdx": 7663,
+      "sourceBytes": 1785196,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Sesame Citrus Dessert Spread-8.webp",
+      "sourceSha256": "e6832e7defdae31b3c60d49357d10009814a8d2df84eb39d74627cc950bd44ed",
+      "sourceIdx": 7807,
+      "sourceBytes": 2016510,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Citrus Dessert Tasting Board-9.webp",
+      "sourceSha256": "ffdf3c77c24d582991a2d9a23aeb2d12fef5d1aa77c7072720258992c60391ea",
+      "sourceIdx": 7482,
+      "sourceBytes": 1838398,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "f3753ecef3e8afeb8c28d30c01dc316dac79214024192685074f5e55de8ebc3c",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T04:41:56.276Z"
+}

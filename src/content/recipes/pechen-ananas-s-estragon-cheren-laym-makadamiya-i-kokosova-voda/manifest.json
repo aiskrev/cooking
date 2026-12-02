@@ -1,0 +1,98 @@
+{
+  "slug": "pechen-ananas-s-estragon-cheren-laym-makadamiya-i-kokosova-voda",
+  "photos": {
+    "01-pechen-stapka-1.webp": {
+      "sourceName": "Tropical Dessert Ingredient Still Life-2.webp",
+      "sourceSha256": "d2c2678b201746436709011979d3a76d7a82d90157528ab2ad9c124c07039b60",
+      "sourceIdx": 7880,
+      "sourceBytes": 1984152,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-pechen-stapka-2.webp": {
+      "sourceName": "Tropical Pineapple Dessert Mise en Place-7.webp",
+      "sourceSha256": "8b7ccffcfd14d4ffd6ace0285a3d528a89b7a9287190ab9034f169eebea8f56f",
+      "sourceIdx": 7882,
+      "sourceBytes": 1850516,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-pechen-stapka-3.webp": {
+      "sourceName": "Chef Slicing Fresh Pineapple-9.webp",
+      "sourceSha256": "45a1d5edcc823b00286881ef3fd2a5d286574f7ef32df773c6e28d0343865e46",
+      "sourceIdx": 7466,
+      "sourceBytes": 1741536,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-pechen-stapka-4.webp": {
+      "sourceName": "Crystalline Shaved Ice in Metal Tray-13.webp",
+      "sourceSha256": "4887f83e83351f74198fa009dd39de500e256be27fdd52f03b7593eee3790736",
+      "sourceIdx": 7511,
+      "sourceBytes": 1746000,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-pechen-stapka-5.webp": {
+      "sourceName": "Gourmet Macadamia Praline Mise en Place-15.webp",
+      "sourceSha256": "c83909d02eb6f8e5a1d97beecacfb07984b87efaedf8b83d61f5d94dfe2c2598",
+      "sourceIdx": 7605,
+      "sourceBytes": 1810456,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-pechen-stapka-6.webp": {
+      "sourceName": "Artisanal Caramelized Nut Dessert Mise en Place-16.webp",
+      "sourceSha256": "549948494fca6447613943f5f9b5d88819100f0e116a922230b17d9f210216dd",
+      "sourceIdx": 7011,
+      "sourceBytes": 1862844,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Caramelized Pineapple in a Skillet-11.webp",
+      "sourceSha256": "990ec353689315dad2c7d2fb160ad8860f0821cddff0d097ec3f1bab8ecf1361",
+      "sourceIdx": 7050,
+      "sourceBytes": 1767726,
+      "sourceSize": "1535x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Caramelized Pineapple with Amber Glaze-12.webp",
+      "sourceSha256": "73327a40ac8a1b709bc8c147c4664cffc9576ecf3004db9b8938ad8aa9a7592c",
+      "sourceIdx": 7051,
+      "sourceBytes": 1608660,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Grilled Pineapple Gourmet Ingredient Spread-1.webp",
+      "sourceSha256": "9eecd2f4af4e34e88c9ae95b047b1bce916be331bac7242c221e1f1e3c25295f",
+      "sourceIdx": 7646,
+      "sourceBytes": 2044094,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "d420b7f5bf0ba507fe2eae08656d7c543627b04107272bbce4df28881fa2a9f5",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T04:41:58.661Z"
+}

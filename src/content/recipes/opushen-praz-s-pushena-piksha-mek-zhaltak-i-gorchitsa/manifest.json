@@ -1,0 +1,98 @@
+{
+  "slug": "opushen-praz-s-pushena-piksha-mek-zhaltak-i-gorchitsa",
+  "photos": {
+    "01-opushen-stapka-1.webp": {
+      "sourceName": "Smoked Fish and Leek Ingredient Spread-1.webp",
+      "sourceSha256": "13bbe13eaaa3e0e912fdd55ea94e4d8dfc3060ce26f94168e2942a70c95e4918",
+      "sourceIdx": 7860,
+      "sourceBytes": 1924092,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-opushen-stapka-2.webp": {
+      "sourceName": "Rustic Smoked Fish Mise en Place-5.webp",
+      "sourceSha256": "47346003dc518f95cda930b013a2ff533975922ddc569a6fc6191b05091686a3",
+      "sourceIdx": 7811,
+      "sourceBytes": 1826346,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-opushen-stapka-3.webp": {
+      "sourceName": "Gourmet Kitchen Mise en Place-11.webp",
+      "sourceSha256": "b93a1ccd129254b18c9fcd2c735bf18db5399187320e3c710d914ea610658813",
+      "sourceIdx": 7601,
+      "sourceBytes": 1652452,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-opushen-stapka-4.webp": {
+      "sourceName": "Charred Leeks and Butter-Seared Fish-8.webp",
+      "sourceSha256": "337d4b2bc7988c8848b74b8cf48e24bf264607ccc384c0ac88eb910fed572f45",
+      "sourceIdx": 7067,
+      "sourceBytes": 1877288,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-opushen-stapka-5.webp": {
+      "sourceName": "Creamy Mustard Sauce Mise en Place-22.webp",
+      "sourceSha256": "0d0c9387ade04a18fc83191dc655ac929e9e2fb10d443fd75bb6e74cf26f79a0",
+      "sourceIdx": 7499,
+      "sourceBytes": 1824640,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-opushen-stapka-6.webp": {
+      "sourceName": "Smoked Haddock Mise en Place-24.webp",
+      "sourceSha256": "34e11fcc77677cd7e5cdfad57abef08efb42f6aae2691a299bbb1664e9b4c8e1",
+      "sourceIdx": 7862,
+      "sourceBytes": 1904348,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Leek Preparation with Fresh Ingredients-7.webp",
+      "sourceSha256": "7885ef161596c69337da39b04b760ba28ea0f1595f4105e3da2922125ca9d7a2",
+      "sourceIdx": 7661,
+      "sourceBytes": 1744868,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Charred Leeks and Buttered Fish-14.webp",
+      "sourceSha256": "0a1d4fffede37ccc043fcf781ce4d28d441bf744314b50657c8619a8bc55b845",
+      "sourceIdx": 7068,
+      "sourceBytes": 1821794,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Charred Leeks and Flaky Fish on the Stove-15.webp",
+      "sourceSha256": "710f704c0b9d93f8fcd682704eeccb1bb12d1a6f71395e6aa8eacd90b65c1e97",
+      "sourceIdx": 7069,
+      "sourceBytes": 1745500,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "0f02f7b73138e8eff19a52f73dd00c5840fb489c1ca58c79b8708cbaee1d4c8e",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T04:42:01.165Z"
+}
