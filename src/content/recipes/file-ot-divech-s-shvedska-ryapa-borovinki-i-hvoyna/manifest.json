@@ -176,6 +176,127 @@
       "batch": 14,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "17-dopalnitelen-9.webp": {
+      "sourceName": "Gourmet Filet Mignon Mise en Place-2 (1).webp",
+      "sourceSha256": "fc3c18acf5b1c88d78307a66bf3c53d7011d96acc61e0859830f9df95a66ad17",
+      "sourceIdx": 16562,
+      "sourceBytes": 1889894,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "18-dopalnitelen-10.webp": {
+      "sourceName": "Gourmet Lamb Mise en Place-3 (1).webp",
+      "sourceSha256": "63250db1c30a545a51b1daf97abb03550265def3a9fcf725743dd1a3f6fdc114",
+      "sourceIdx": 16563,
+      "sourceBytes": 1966888,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "19-dopalnitelen-11.webp": {
+      "sourceName": "Gourmet Tenderloin Mise en Place-5 (1).webp",
+      "sourceSha256": "dcefcbac7cd6aa055d7ed6c439f27033369f9276adf103b1423e04cd38244a96",
+      "sourceIdx": 16565,
+      "sourceBytes": 1885798,
+      "sourceSize": "1024x1536",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "20-dopalnitelen-12.webp": {
+      "sourceName": "Rustic Gourmet Steak Prep Still Life-6 (1).webp",
+      "sourceSha256": "00b724bd1e3710c48e927816238915d6fe0d170d4f07534da3547d0cb4c15c24",
+      "sourceIdx": 16566,
+      "sourceBytes": 1987888,
+      "sourceSize": "1024x1536",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "21-dopalnitelen-13.webp": {
+      "sourceName": "Rustic Game Dish Mise en Place-7 (1).webp",
+      "sourceSha256": "36b4ef810d02780b3c6f84ddbf3e499631923131267c877da3c6a38f7570a72e",
+      "sourceIdx": 16567,
+      "sourceBytes": 1903654,
+      "sourceSize": "1024x1536",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "22-dopalnitelen-14.webp": {
+      "sourceName": "Rustic Gourmet Tenderloin Ingredient Spread-1.webp",
+      "sourceSha256": "9978abe301eb875762c6a266d754f82c33a5ead91997a6184afff5e020310462",
+      "sourceIdx": 16569,
+      "sourceBytes": 1815532,
+      "sourceSize": "1199x1312",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "23-dopalnitelen-15.webp": {
+      "sourceName": "Gourmet Lamb Rack Ingredient Spread-2.webp",
+      "sourceSha256": "96560b172cb412ca2e94a5ab04551200f6e1201305f68baffab56172738f97cc",
+      "sourceIdx": 16570,
+      "sourceBytes": 1902366,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "24-dopalnitelen-16.webp": {
+      "sourceName": "Gourmet Rack of Lamb Still Life-3.webp",
+      "sourceSha256": "c4b7060bd409d8fbbe944f25f723b3325b211c0898c5e24c97a243fde139c653",
+      "sourceIdx": 16571,
+      "sourceBytes": 1909676,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "25-dopalnitelen-17.webp": {
+      "sourceName": "Venison Mise en Place with Root Vegetables-2.webp",
+      "sourceSha256": "6c35a058aa631b31c5b87807d0de03e75df3e26517dc79e7f15966187a553f9b",
+      "sourceIdx": 16573,
+      "sourceBytes": 1874036,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "26-dopalnitelen-18.webp": {
+      "sourceName": "Venison Mise-en-Place Still Life-3.webp",
+      "sourceSha256": "2d02cb2b60bcd9c37bedce81b76453ec98eff376aebaf7fff5c89c386a26b3a6",
+      "sourceIdx": 16574,
+      "sourceBytes": 2052204,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "27-dopalnitelen-19.webp": {
+      "sourceName": "Venison Tenderloin Mise en Place-4.webp",
+      "sourceSha256": "6f70a0c2e1653f57d07f081396f671e7e1f6c4e58be42fea063e76c401061e12",
+      "sourceIdx": 16575,
+      "sourceBytes": 1903932,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "9a568252c856c49fbce6cd1d4acd0d217e1eed90f1d266c7f3d1a7a747d44770",

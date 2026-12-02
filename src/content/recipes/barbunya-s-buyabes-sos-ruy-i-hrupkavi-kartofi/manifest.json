@@ -273,6 +273,50 @@
       "batch": 16,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "25-dopalnitelen-15.webp": {
+      "sourceName": "Seared Red Mullet with Saffron Rouille-4.webp",
+      "sourceSha256": "615112b5926f41fd6ff1f5234a53da70330665756dd8e1f14391c28a25d6ee03",
+      "sourceIdx": 16361,
+      "sourceBytes": 1790518,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "26-dopalnitelen-16.webp": {
+      "sourceName": "Red Mullet with Saffron Rouille-5.webp",
+      "sourceSha256": "d367fcb8b612e790850d76ad0aa6dcedebda84d2ee0d2339d19bd65548070949",
+      "sourceIdx": 16362,
+      "sourceBytes": 1845018,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "27-dopalnitelen-17.webp": {
+      "sourceName": "Red Mullet with Saffron Rouille-6.webp",
+      "sourceSha256": "6b4ce81f57f72eb0ee76e3dcfdf722b87f8d169b778e73fe2c2678f7821fc9fd",
+      "sourceIdx": 16363,
+      "sourceBytes": 1895698,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "28-dopalnitelen-18.webp": {
+      "sourceName": "Red Mullet with Saffron Rouille-7.webp",
+      "sourceSha256": "ff1bab65fdeac0ab50554ea878ffbbeddc20c15e3db86cfafe11daba4d16aae5",
+      "sourceIdx": 16364,
+      "sourceBytes": 1714106,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "a4aa49349e0fcebd224b994c3465b6d4e884f0e6c58e34ee66604caf4f05a703",

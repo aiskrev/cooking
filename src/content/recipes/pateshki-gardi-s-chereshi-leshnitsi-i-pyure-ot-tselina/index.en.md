@@ -62,6 +62,34 @@ photos:
     alt: "Duck breast with cherries: Duck breast with cherries and hazelnuts on celeriac purée"
     caption: Duck breast with cherries and hazelnuts on celeriac purée
     session: Photo session 6 (November 2026)
+  09-dopalnitelen-8.webp:
+    alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  10-dopalnitelen-9.webp:
+    alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (2)"
+    caption: "An additional frame from the preparation (2)"
+    session: "Additional session"
+  11-dopalnitelen-10.webp:
+    alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (3)"
+    caption: "An additional frame from the preparation (3)"
+    session: "Additional session"
+  12-dopalnitelen-11.webp:
+    alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (4)"
+    caption: "An additional frame from the preparation (4)"
+    session: "Additional session"
+  13-dopalnitelen-12.webp:
+    alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (5)"
+    caption: "An additional frame from the preparation (5)"
+    session: "Additional session"
+  14-dopalnitelen-13.webp:
+    alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (6)"
+    caption: "An additional frame from the preparation (6)"
+    session: "Additional session"
+  15-dopalnitelen-14.webp:
+    alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (7)"
+    caption: "An additional frame from the preparation (7)"
+    session: "Additional session"
 mise:
   - Score the duck skin in a crosshatch with a sharp knife without cutting the meat, and pat it dry.
   - Peel and dice the celeriac.

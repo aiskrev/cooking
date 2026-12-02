@@ -66,6 +66,83 @@
       "batch": 2,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-6.webp": {
+      "sourceName": "Herb-Garnished Grilled Salmon Plate-3.webp",
+      "sourceSha256": "1cdf2b1028addeac58ad6ca0bdb9eb2239fbee3ae57ccf1db6bd69af05e1c2ed",
+      "sourceIdx": 16441,
+      "sourceBytes": 2154962,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-7.webp": {
+      "sourceName": "Creamy Mushroom Chicken with Rice and Salad-7.webp",
+      "sourceSha256": "c44734886e449d93ef107303d3fb2a3dd225997a134f31d726220c0aec106aeb",
+      "sourceIdx": 16445,
+      "sourceBytes": 1939220,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-8.webp": {
+      "sourceName": "Herb-Crusted Salmon with Mashed Potatoes-8.webp",
+      "sourceSha256": "37bff00bc3bbbd9b719dd947aa9fcd1e50d92bc49ab022b03b1db32cba9dd468",
+      "sourceIdx": 16446,
+      "sourceBytes": 2038078,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-9.webp": {
+      "sourceName": "Herb-Crusted Salmon with Asparagus-9.webp",
+      "sourceSha256": "71f134ec88a91cef9ca7f6b398aeef3d899aa937e1ee86670a91b1a086d88edb",
+      "sourceIdx": 16447,
+      "sourceBytes": 2074388,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-10.webp": {
+      "sourceName": "Mediterranean Grilled Octopus Feast-10.webp",
+      "sourceSha256": "ef0b4c2ee20cb507426e626f668f3e8658e3477e9fc0cb94f9a44328c1c9fd6c",
+      "sourceIdx": 16448,
+      "sourceBytes": 2024968,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-11.webp": {
+      "sourceName": "Mediterranean Grilled Calamari Plate-11.webp",
+      "sourceSha256": "67e8c7420554128cc374b612b7c1d7a86a1322cdfb64e794a1e1daabd11b96ed",
+      "sourceIdx": 16449,
+      "sourceBytes": 1939912,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-12.webp": {
+      "sourceName": "Gourmet Herb-Crusted Salmon Plate-12.webp",
+      "sourceSha256": "2a68f63573c3fc0dfb54fba01efebaf921ce3ae6441a025c4cc6171ed349f15e",
+      "sourceIdx": 16450,
+      "sourceBytes": 1852874,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "905e074cad696e04f7e86287a66789ac450767317e5ff6a3100933da9c4648ea",

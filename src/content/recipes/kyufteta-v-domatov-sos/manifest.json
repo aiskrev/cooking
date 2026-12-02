@@ -55,6 +55,17 @@
       "batch": 59,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "ChatGPT Image Jun 10, 2026, 04_57_52 PM.png",
+      "sourceSha256": "abaad692611534a78ba6d5a4d434fdf17745031a952a4c09486d53f73b4fc4c1",
+      "sourceIdx": 15231,
+      "sourceBytes": 2256402,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "2cb62062625ba8958e172d7cf28c00686dc6185efce3e78d4906a16cd827db9a",

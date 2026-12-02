@@ -39,6 +39,10 @@ photos:
   05-kyufteta-stapka-5.webp:
     alt: "Kyufteta in tomato sauce: The kyufteta in the tomato sauce"
     caption: The kyufteta in the tomato sauce
+  06-dopalnitelen-1.webp:
+    alt: "Kyufteta in Tomato Sauce: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
 mise:
   - Chop the onion very finely; half is for the kyufteta and half for the sauce.
   - Grate the carrot on a fine grater.

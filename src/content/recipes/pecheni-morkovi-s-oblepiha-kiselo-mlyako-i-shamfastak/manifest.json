@@ -77,6 +77,72 @@
       "batch": 3,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-7.webp": {
+      "sourceName": "Gourmet Braised Meat and Barley Bowl-6.webp",
+      "sourceSha256": "df001028083bf87ccbf89c159abd746b6e76f7377420aa88b713acb2120beaca",
+      "sourceIdx": 16459,
+      "sourceBytes": 1818798,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-8.webp": {
+      "sourceName": "Gourmet Seared Scallops with Cauliflower-8.webp",
+      "sourceSha256": "6e53580853a6bde62f6517dd2a7798db6d173ccf00c80a1d50689ebdb9e8d272",
+      "sourceIdx": 16461,
+      "sourceBytes": 1811008,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-9.webp": {
+      "sourceName": "Rustic Aubergine Mise en Place-1.webp",
+      "sourceSha256": "4ddc4e36b0d373b2e2e8d93df71e4c5e97f3e3cd23668d4482e6a133788f65a5",
+      "sourceIdx": 16467,
+      "sourceBytes": 1886506,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-10.webp": {
+      "sourceName": "Gourmet Beetroot with Cream and Herbs-2.webp",
+      "sourceSha256": "7171006e937d34f5e240638937acb335a5eeba2dcac741f79141a454e35058bc",
+      "sourceIdx": 16468,
+      "sourceBytes": 1761842,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-11.webp": {
+      "sourceName": "Elegant Lamb Rack with Pomegranate and Carrots-3.webp",
+      "sourceSha256": "d66eef5bc815b530670b4f4f5fcee258c6794c1a0bac5a23440fd194876182b5",
+      "sourceIdx": 16469,
+      "sourceBytes": 1846650,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-12.webp": {
+      "sourceName": "Rustic Eggplant Mezze Tableau-4.webp",
+      "sourceSha256": "3c0383354bb12ad77468d73b5cb646a96bd4471ecec5eb69ed631d0485082530",
+      "sourceIdx": 16470,
+      "sourceBytes": 1932400,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "42edddb191b8568e6cf9f76e277e45951c2a328da08298a7e81486b621998c78",

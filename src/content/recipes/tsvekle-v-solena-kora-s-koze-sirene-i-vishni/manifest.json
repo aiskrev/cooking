@@ -44,6 +44,39 @@
       "batch": 19,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-4.webp": {
+      "sourceName": "Gourmet Beetroot, Cherry, and Cheese Salad-2.webp",
+      "sourceSha256": "1d50a83433f250006b5278e9b610866d3853ef5cef462f44ad627572f471c90f",
+      "sourceIdx": 16412,
+      "sourceBytes": 1748894,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-5.webp": {
+      "sourceName": "Gourmet Beetroot, Cherry, and Goat Cheese Plating-4.webp",
+      "sourceSha256": "861d09fe5470ea42d2b33ce2c5e2a583c21bcfb5d13c06ad0039b55d19b2609d",
+      "sourceIdx": 16414,
+      "sourceBytes": 1760332,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-6.webp": {
+      "sourceName": "Ruby Beetroot and Cherry Elegance-5.webp",
+      "sourceSha256": "6277f6d075db3ff14e31bf8fcfe66a9842f8de57b1b878ac0228b0ff3437f102",
+      "sourceIdx": 16415,
+      "sourceBytes": 1766648,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "76d9d4579b61258e55dd056c9b44fd334e750f35bd676d9fa15ceb5d520fc391",

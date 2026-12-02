@@ -46,6 +46,10 @@ photos:
   07-gris-stapka-7.webp:
     alt: "Semolina cake with sour cherries: The cake, served"
     caption: The cake, served
+  08-dopalnitelen-1.webp:
+    alt: "Semolina Cake with Sour Cherries and Caramel: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
 mise:
   - Prepare a rectangular tin of about 1.5 litres capacity and a larger roasting tin into which it fits.
   - Drain the cherries well.
