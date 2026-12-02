@@ -90,6 +90,39 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-2.webp": {
+      "sourceName": "Mediterranean Summer Ingredients Still Life-2.webp",
+      "sourceSha256": "080c1245f3e15d6518d17fdbcd2aaae7becc7920c6cfa7cce87aebff89e3b1d7",
+      "sourceIdx": 14621,
+      "sourceBytes": 1759936,
+      "sourceSize": "1535x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-3.webp": {
+      "sourceName": "Heirloom Tomato and Watermelon Mise en Place-4.webp",
+      "sourceSha256": "eafcbee5a130476d28858fcee0f26ec3565b41a4269f53d7e6b7e4168c589465",
+      "sourceIdx": 14623,
+      "sourceBytes": 2015232,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-4.webp": {
+      "sourceName": "Tomato Water Clarification Station-12.webp",
+      "sourceSha256": "4d940adea74b3eab9fa1d358bfe163ece528edafa1105c854735b8588e28af36",
+      "sourceIdx": 14631,
+      "sourceBytes": 1675026,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "6c5c7e90df489a07cab88193546d682a565c6d5d09fffe25da34ce722db9554a",

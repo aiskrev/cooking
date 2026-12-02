@@ -57,6 +57,26 @@ photos:
   09-gotovo-yastie.webp:
     alt: "Grilled kyufte: The finished kyufte, grilled over embers"
     caption: The finished kyufte, grilled over embers
+  10-dopalnitelen-1.webp:
+    alt: "Grilled Bulgarian Kyufte with Cumin and Parsley: Minced meat, onion and spices for the kyufte"
+    caption: "Minced meat, onion and spices for the kyufte"
+    session: "Additional session"
+  11-dopalnitelen-2.webp:
+    alt: "Grilled Bulgarian Kyufte with Cumin and Parsley: A bowl of seasoned mince"
+    caption: "A bowl of seasoned mince"
+    session: "Additional session"
+  12-dopalnitelen-3.webp:
+    alt: "Grilled Bulgarian Kyufte with Cumin and Parsley: Mixing the mince"
+    caption: "Mixing the mince"
+    session: "Additional session"
+  13-dopalnitelen-4.webp:
+    alt: "Grilled Bulgarian Kyufte with Cumin and Parsley: Kneading the mince by hand"
+    caption: "Kneading the mince by hand"
+    session: "Additional session"
+  14-dopalnitelen-5.webp:
+    alt: "Grilled Bulgarian Kyufte with Cumin and Parsley: Shaping the kyufte"
+    caption: "Shaping the kyufte"
+    session: "Additional session"
 mise:
   - Keep the mince in the refrigerator until you mix it.
   - Have a bowl of lukewarm water ready for wetting your hands.

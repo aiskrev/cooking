@@ -59,6 +59,10 @@ photos:
   10-gotovo-yastie.webp:
     alt: "Kachamak: The finished kachamak with cheese and paprika"
     caption: The finished kachamak with cheese and paprika
+  11-dopalnitelen-4.webp:
+    alt: "Kachamak with White Cheese and Paprika: The ingredients for the polenta"
+    caption: "The ingredients for the polenta"
+    session: "Additional session"
 mise:
   - Crumble the cheese.
   - Have a wooden spoon and a heavy-based pot ready.

@@ -70,6 +70,17 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Autumn Chestnut Pear Dessert Mise en Place-3.webp",
+      "sourceSha256": "6a19ff4f9fdde93c6d5684b46fa3c8bdcfd86c920aa1c1e727d3ba5ea2ab1c73",
+      "sourceIdx": 14360,
+      "sourceBytes": 1759462,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "a49e4947fc0717eb5829a91bbfda43b374d79270cee8d2dc1e652d4bc249dab9",

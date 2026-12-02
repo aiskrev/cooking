@@ -69,6 +69,14 @@ photos:
     alt: "Caramelised banana with miso: The finished dessert: caramelised banana, miso caramel and chocolate"
     caption: "The finished dessert: caramelised banana, miso caramel and chocolate"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-3.webp:
+    alt: "Caramelised Banana with Aged Rum, White Miso, Peanut and Dark Chocolate: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-4.webp:
+    alt: "Caramelised Banana with Aged Rum, White Miso, Peanut and Dark Chocolate: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
 mise:
   - Warm the cream for the caramel.
   - Line a tray with paper for the praline and chocolate crisps.

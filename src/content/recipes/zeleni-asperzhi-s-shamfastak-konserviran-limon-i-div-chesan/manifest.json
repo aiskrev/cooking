@@ -100,6 +100,28 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-3.webp": {
+      "sourceName": "Spring Asparagus with Pistachios and Lemon-13.webp",
+      "sourceSha256": "685bce294a89da4fe0742d0781d225abb999c18066baac9aba4242fe586b2a99",
+      "sourceIdx": 14248,
+      "sourceBytes": 1927080,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Asparagus Mise en Place-16.webp",
+      "sourceSha256": "6224ab91dbb01ca0882822541b6b1936015ed37ba42cc6a3df2528fd44021657",
+      "sourceIdx": 14251,
+      "sourceBytes": 1903088,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "c731d93818c135bd1000f91fad365b12312a16196cfd79262d233d018b38bffe",

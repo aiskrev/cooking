@@ -70,6 +70,46 @@ photos:
     alt: "Smilyan beans: The finished Smilyan beans with mint in a painted Rhodope bowl"
     caption: The finished Smilyan beans with mint in a painted Rhodope bowl
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-3.webp:
+    alt: "Smilyan Beans with Pepper, Tomato and Mint: The ingredients for the beans in a clay pot"
+    caption: "The ingredients for the beans in a clay pot"
+    session: "Additional session"
+  12-dopalnitelen-4.webp:
+    alt: "Smilyan Beans with Pepper, Tomato and Mint: The ingredients for the beans in a clay pot (2)"
+    caption: "The ingredients for the beans in a clay pot (2)"
+    session: "Additional session"
+  13-dopalnitelen-5.webp:
+    alt: "Smilyan Beans with Pepper, Tomato and Mint: The beans simmer in the pot"
+    caption: "The beans simmer in the pot"
+    session: "Additional session"
+  14-dopalnitelen-6.webp:
+    alt: "Smilyan Beans with Pepper, Tomato and Mint: Chopped onion, carrot and pepper"
+    caption: "Chopped onion, carrot and pepper"
+    session: "Additional session"
+  15-dopalnitelen-7.webp:
+    alt: "Smilyan Beans with Pepper, Tomato and Mint: The beans with the red vegetable base"
+    caption: "The beans with the red vegetable base"
+    session: "Additional session"
+  16-dopalnitelen-8.webp:
+    alt: "Smilyan Beans with Pepper, Tomato and Mint: The beans with the red vegetable base (2)"
+    caption: "The beans with the red vegetable base (2)"
+    session: "Additional session"
+  17-dopalnitelen-9.webp:
+    alt: "Smilyan Beans with Pepper, Tomato and Mint: The beans with the red vegetable base (3)"
+    caption: "The beans with the red vegetable base (3)"
+    session: "Additional session"
+  18-dopalnitelen-10.webp:
+    alt: "Smilyan Beans with Pepper, Tomato and Mint: Serving the beans"
+    caption: "Serving the beans"
+    session: "Additional session"
+  19-dopalnitelen-11.webp:
+    alt: "Smilyan Beans with Pepper, Tomato and Mint: Serving the beans (2)"
+    caption: "Serving the beans (2)"
+    session: "Additional session"
+  20-dopalnitelen-12.webp:
+    alt: "Smilyan Beans with Pepper, Tomato and Mint: The finished bowl of beans"
+    caption: "The finished bowl of beans"
+    session: "Additional session"
 mise:
   - Soak the beans in plenty of cold water and drain them before cooking.
   - Cut the onion, carrot and pepper into small dice.

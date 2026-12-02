@@ -100,6 +100,61 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Trout Dish Ingredients Still Life-3.webp",
+      "sourceSha256": "90effd905aaa48bb81589dd58f3286d7015b2e5de61810ac51fb81517331cf55",
+      "sourceIdx": 14149,
+      "sourceBytes": 2004338,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-5.webp": {
+      "sourceName": "Chef Filleting Trout Mise en Place-5.webp",
+      "sourceSha256": "fbd2c3bb2600ee40c5605c61b253425effe4c6f3233b41abc865acd4873be105",
+      "sourceIdx": 14151,
+      "sourceBytes": 1758496,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-6.webp": {
+      "sourceName": "Elegant Trout Mise en Place-7.webp",
+      "sourceSha256": "5b35ee74cb1df04ad9b3014b23cb69d729d123ab4e7dbb2b8fde3d046780a404",
+      "sourceIdx": 14153,
+      "sourceBytes": 2019640,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-7.webp": {
+      "sourceName": "Fresh Trout Fillets with Herbs and Lemon-8.webp",
+      "sourceSha256": "19506e3721145b2941571cbfcdadd23c14a04f3bb555c58f37e79be475a3d60a",
+      "sourceIdx": 14154,
+      "sourceBytes": 2102128,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-8.webp": {
+      "sourceName": "Gourmet Trout Fillets and Fresh Ingredients-9.webp",
+      "sourceSha256": "5ae9ef6d39dcb856ccf77e6ad501dddba35e8ea84e09a30556aec1ef3db0bd0c",
+      "sourceIdx": 14155,
+      "sourceBytes": 1949524,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "8b3fee670d04454b09533da48ec289423c1f10d17dbedf0bf5583171e65a7f4b",

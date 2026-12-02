@@ -41,6 +41,78 @@ photos:
   06-teleshka-stapka-6.webp:
     alt: "Beef soup: The soup, served with bread"
     caption: The soup, served with bread
+  07-dopalnitelen-1.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: Beef shank with vegetables for the soup"
+    caption: "Beef shank with vegetables for the soup"
+    session: "Additional session"
+  08-dopalnitelen-2.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: Skimming the broth"
+    caption: "Skimming the broth"
+    session: "Additional session"
+  09-dopalnitelen-3.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The meat and vegetables prepared for the soup"
+    caption: "The meat and vegetables prepared for the soup"
+    session: "Additional session"
+  10-dopalnitelen-4.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The meat and vegetables prepared for the soup (2)"
+    caption: "The meat and vegetables prepared for the soup (2)"
+    session: "Additional session"
+  11-dopalnitelen-5.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The meat and vegetables prepared for the soup (3)"
+    caption: "The meat and vegetables prepared for the soup (3)"
+    session: "Additional session"
+  12-dopalnitelen-6.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The meat and vegetables prepared for the soup (4)"
+    caption: "The meat and vegetables prepared for the soup (4)"
+    session: "Additional session"
+  13-dopalnitelen-7.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The meat simmers from cold water"
+    caption: "The meat simmers from cold water"
+    session: "Additional session"
+  14-dopalnitelen-8.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The meat simmers from cold water (2)"
+    caption: "The meat simmers from cold water (2)"
+    session: "Additional session"
+  15-dopalnitelen-9.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The meat simmers from cold water (3)"
+    caption: "The meat simmers from cold water (3)"
+    session: "Additional session"
+  16-dopalnitelen-10.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The meat and vegetables simmer in the pot"
+    caption: "The meat and vegetables simmer in the pot"
+    session: "Additional session"
+  17-dopalnitelen-11.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The meat and vegetables simmer in the pot (2)"
+    caption: "The meat and vegetables simmer in the pot (2)"
+    session: "Additional session"
+  18-dopalnitelen-12.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The meat and vegetables simmer in the pot (3)"
+    caption: "The meat and vegetables simmer in the pot (3)"
+    session: "Additional session"
+  19-dopalnitelen-13.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The chopped vegetables in copper pots"
+    caption: "The chopped vegetables in copper pots"
+    session: "Additional session"
+  20-dopalnitelen-14.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The chopped vegetables in copper pots (2)"
+    caption: "The chopped vegetables in copper pots (2)"
+    session: "Additional session"
+  21-dopalnitelen-15.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: The chopped vegetables in copper pots (3)"
+    caption: "The chopped vegetables in copper pots (3)"
+    session: "Additional session"
+  22-dopalnitelen-16.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: Straining the golden broth"
+    caption: "Straining the golden broth"
+    session: "Additional session"
+  23-dopalnitelen-17.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: Straining the golden broth (2)"
+    caption: "Straining the golden broth (2)"
+    session: "Additional session"
+  24-dopalnitelen-18.webp:
+    alt: "Clear Beef Soup with Potatoes and Carrots: Straining the golden broth (3)"
+    caption: "Straining the golden broth (3)"
+    session: "Additional session"
 mise:
   - Rinse the meat with cold water.
   - Peel the carrots and the onion and leave them whole; wash the celery.

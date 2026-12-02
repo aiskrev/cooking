@@ -100,6 +100,28 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Cherry Almond Dessert Ingredients-3.webp",
+      "sourceSha256": "6abacabaf4d385ff22fe4f2d9f7dc7e23228eee29452c88b4b7df6ab171c56c0",
+      "sourceIdx": 14338,
+      "sourceBytes": 2001820,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-5.webp": {
+      "sourceName": "Vanilla Mousse, Cherry and Almond Still Life-10.webp",
+      "sourceSha256": "3b3aab392a674f2c38358bee149e40aa1b057a8750e15cde16acf1cea13b7466",
+      "sourceIdx": 14345,
+      "sourceBytes": 1688992,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "79229e6a2ded322d0044d3a2ab5d51e02ad1e3e89c2fceeac7ef31e5ee3691ed",

@@ -83,6 +83,102 @@ photos:
     alt: "Pork kavarma: Braised pork with vegetables in a clay pot, with bread (second photo session)"
     caption: Braised pork with vegetables in a clay pot, with bread (second photo session)
     session: Photo session 2 (May–June 2026)
+  18-dopalnitelen-8.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Pork, onion, mushrooms and peppers for the kavarma"
+    caption: "Pork, onion, mushrooms and peppers for the kavarma"
+    session: "Additional session"
+  19-dopalnitelen-9.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Pork, onion, mushrooms and peppers for the kavarma (2)"
+    caption: "Pork, onion, mushrooms and peppers for the kavarma (2)"
+    session: "Additional session"
+  20-dopalnitelen-10.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Pork, onion, mushrooms and peppers for the kavarma (3)"
+    caption: "Pork, onion, mushrooms and peppers for the kavarma (3)"
+    session: "Additional session"
+  21-dopalnitelen-11.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: The ingredients, cut and set out in bowls"
+    caption: "The ingredients, cut and set out in bowls"
+    session: "Additional session"
+  22-dopalnitelen-12.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: The ingredients, cut and set out in bowls (2)"
+    caption: "The ingredients, cut and set out in bowls (2)"
+    session: "Additional session"
+  23-dopalnitelen-13.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: The ingredients, cut and set out in bowls (3)"
+    caption: "The ingredients, cut and set out in bowls (3)"
+    session: "Additional session"
+  24-dopalnitelen-14.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: The ingredients, cut and set out in bowls (4)"
+    caption: "The ingredients, cut and set out in bowls (4)"
+    session: "Additional session"
+  25-dopalnitelen-15.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: The ingredients, cut and set out in bowls (5)"
+    caption: "The ingredients, cut and set out in bowls (5)"
+    session: "Additional session"
+  26-dopalnitelen-16.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Searing the pork in a clay pot"
+    caption: "Searing the pork in a clay pot"
+    session: "Additional session"
+  27-dopalnitelen-17.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Searing the pork in a clay pot (2)"
+    caption: "Searing the pork in a clay pot (2)"
+    session: "Additional session"
+  28-dopalnitelen-18.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Searing the pork in a clay pot (3)"
+    caption: "Searing the pork in a clay pot (3)"
+    session: "Additional session"
+  29-dopalnitelen-19.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Searing the pork in a clay pot (4)"
+    caption: "Searing the pork in a clay pot (4)"
+    session: "Additional session"
+  30-dopalnitelen-20.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: The pork with onion and peppers"
+    caption: "The pork with onion and peppers"
+    session: "Additional session"
+  31-dopalnitelen-21.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: The pork with onion and peppers (2)"
+    caption: "The pork with onion and peppers (2)"
+    session: "Additional session"
+  32-dopalnitelen-22.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Sweating with mushrooms and peppers"
+    caption: "Sweating with mushrooms and peppers"
+    session: "Additional session"
+  33-dopalnitelen-23.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Sweating with mushrooms and peppers (2)"
+    caption: "Sweating with mushrooms and peppers (2)"
+    session: "Additional session"
+  34-dopalnitelen-24.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Adding the tomatoes and paprika"
+    caption: "Adding the tomatoes and paprika"
+    session: "Additional session"
+  35-dopalnitelen-25.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Adding the tomatoes and paprika (2)"
+    caption: "Adding the tomatoes and paprika (2)"
+    session: "Additional session"
+  36-dopalnitelen-26.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Adding the tomatoes and paprika (3)"
+    caption: "Adding the tomatoes and paprika (3)"
+    session: "Additional session"
+  37-dopalnitelen-27.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Adding the tomatoes and paprika (4)"
+    caption: "Adding the tomatoes and paprika (4)"
+    session: "Additional session"
+  38-dopalnitelen-28.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Pouring in the red wine"
+    caption: "Pouring in the red wine"
+    session: "Additional session"
+  39-dopalnitelen-29.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Pouring in the red wine (2)"
+    caption: "Pouring in the red wine (2)"
+    session: "Additional session"
+  40-dopalnitelen-30.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Pouring in the red wine (3)"
+    caption: "Pouring in the red wine (3)"
+    session: "Additional session"
+  41-dopalnitelen-31.webp:
+    alt: "Pork Kavarma with Mushrooms and Peppers: Pouring in the red wine (4)"
+    caption: "Pouring in the red wine (4)"
+    session: "Additional session"
 mise:
   - Cut the meat into pieces of 3–4 cm and dry it well with kitchen paper.
   - Cut the onion into half-moons, the peppers into strips and the mushrooms into halves or quarters.

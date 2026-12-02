@@ -69,6 +69,26 @@ photos:
     alt: "Charred squid with white bean: The finished dish: squid on white-bean cream with ink sauce"
     caption: "The finished dish: squid on white-bean cream with ink sauce"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-2.webp:
+    alt: "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-3.webp:
+    alt: "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  13-dopalnitelen-4.webp:
+    alt: "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  14-dopalnitelen-5.webp:
+    alt: "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley: Making the sauce"
+    caption: "Making the sauce"
+    session: "Additional session"
+  15-dopalnitelen-6.webp:
+    alt: "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley: Making the sauce (2)"
+    caption: "Making the sauce (2)"
+    session: "Additional session"
 mise:
   - Blend the parsley with some of the olive oil and strain for parsley oil.
   - Chop the preserved lemon very finely.

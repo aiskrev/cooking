@@ -71,6 +71,30 @@ photos:
     alt: "Potato with toasted yeast: The finished dish: fondant potato on purée with toasted yeast"
     caption: "The finished dish: fondant potato on purée with toasted yeast"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-3.webp:
+    alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-4.webp:
+    alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  13-dopalnitelen-5.webp:
+    alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: Preparing the ingredients"
+    caption: "Preparing the ingredients"
+    session: "Additional session"
+  14-dopalnitelen-6.webp:
+    alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
+  15-dopalnitelen-7.webp:
+    alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: The ingredients laid out for cooking (4)"
+    caption: "The ingredients laid out for cooking (4)"
+    session: "Additional session"
+  16-dopalnitelen-8.webp:
+    alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: The ingredients laid out for cooking (5)"
+    caption: "The ingredients laid out for cooking (5)"
+    session: "Additional session"
 mise:
   - Scrub the potatoes very well – the skins go into the broth.
   - Heat the oven to 190 °C.

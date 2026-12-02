@@ -55,6 +55,10 @@ photos:
     alt: "Chestnut: The finished chestnut, pear and bitter caramel dessert"
     caption: The finished chestnut, pear and bitter caramel dessert
     session: Photo session 7 (November 2026)
+  08-dopalnitelen-3.webp:
+    alt: "Chestnut with Pear Eau-de-Vie, Burnt Caramel, Bay Leaf & Crème Fraîche: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
 ingredients:
   - items:
       - name: roasted peeled chestnuts

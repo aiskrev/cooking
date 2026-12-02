@@ -100,6 +100,28 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-3.webp": {
+      "sourceName": "Moody Red Cabbage Ingredient Still Life-9.webp",
+      "sourceSha256": "01268f0f7e9c79bdd2a0d3e87246a4c2fa141b41b811e0bbaa58ed66a21bb1d4",
+      "sourceIdx": 14244,
+      "sourceBytes": 2075962,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Red Cabbage and Blackcurrant Mise en Place-12.webp",
+      "sourceSha256": "c00b1031e46d756873065eb5a00cfc4c789de4e912b6d3fd967d34a305f3f15b",
+      "sourceIdx": 14247,
+      "sourceBytes": 2110918,
+      "sourceSize": "1535x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "840a50a8178088fcd27848d55da390c1e89fe054c012ecf45a4dc25a77e915d0",

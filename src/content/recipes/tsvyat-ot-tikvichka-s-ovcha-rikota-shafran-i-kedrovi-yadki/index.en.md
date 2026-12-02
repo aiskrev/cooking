@@ -66,6 +66,14 @@ photos:
     alt: "Courgette Flower: The finished courgette flower dish"
     caption: The finished courgette flower dish
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-5.webp:
+    alt: "Courgette Flower with Sheep Ricotta, Saffron, Pine Nut & Courgette Jus: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-6.webp:
+    alt: "Courgette Flower with Sheep Ricotta, Saffron, Pine Nut & Courgette Jus: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
 ingredients:
   - items:
       - name: large courgette flowers

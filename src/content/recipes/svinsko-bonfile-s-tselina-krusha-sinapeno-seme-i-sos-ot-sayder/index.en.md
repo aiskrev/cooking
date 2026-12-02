@@ -68,6 +68,18 @@ photos:
     alt: "Pork Tenderloin: The finished pork tenderloin with celeriac and pear"
     caption: The finished pork tenderloin with celeriac and pear
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-5.webp:
+    alt: "Pork Tenderloin with Celeriac, Pear, Mustard Seed & Cider Jus: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-6.webp:
+    alt: "Pork Tenderloin with Celeriac, Pear, Mustard Seed & Cider Jus: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  13-dopalnitelen-7.webp:
+    alt: "Pork Tenderloin with Celeriac, Pear, Mustard Seed & Cider Jus: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
 ingredients:
   - items:
       - name: pork tenderloin

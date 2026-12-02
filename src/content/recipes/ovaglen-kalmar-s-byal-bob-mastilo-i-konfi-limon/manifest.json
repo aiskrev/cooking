@@ -100,6 +100,61 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-2.webp": {
+      "sourceName": "Seafood Mise en Place Still Life-2 (1).webp",
+      "sourceSha256": "09091b262aaf45500c596316be471ed9cf09e482f9bb861c9808233253238c68",
+      "sourceIdx": 14507,
+      "sourceBytes": 1882374,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-3.webp": {
+      "sourceName": "Gourmet Calamari Mise en Place-5 (1).webp",
+      "sourceSha256": "73fd71b8baca94c1b52258fb106c3a729672013b47b49907eb6e4a12fd100f44",
+      "sourceIdx": 14509,
+      "sourceBytes": 1802440,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-4.webp": {
+      "sourceName": "Flame-Seared Garlic Calamari-9 (1).webp",
+      "sourceSha256": "5ebce5a44bb2c81a001fc8933fc945ae807858e215245ec71c5b07c150b2cfb8",
+      "sourceIdx": 14513,
+      "sourceBytes": 1594180,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-5.webp": {
+      "sourceName": "Whisking Glossy Black Garlic Sauce-12 (1).webp",
+      "sourceSha256": "f94be1c91124563e4fe27af8936cd35a7d2fc772b8367f76e73612074ac2f0c0",
+      "sourceIdx": 14516,
+      "sourceBytes": 1648870,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-6.webp": {
+      "sourceName": "Charred Squid with Ink Sauce and Herb Oil-2.webp",
+      "sourceSha256": "9ee0db65a5f606e3b312d06aedd5cda7c4b631e904eb21f5f45618b972b44fa1",
+      "sourceIdx": 14532,
+      "sourceBytes": 1725384,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "57b04370dd7bad508376b08ed310278d529d84fb9b2440d93d36064c21030fd3",

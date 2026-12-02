@@ -100,6 +100,17 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Rabbit, Carrots, and Tarragon Mise en Place-2.webp",
+      "sourceSha256": "b9893c7da75150838df4a312894932bc87ef5505b569e456d1a55e1d77e9f75d",
+      "sourceIdx": 14451,
+      "sourceBytes": 1780302,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "1dfa84fea5b49f21ffd5accaf23ffe361e5911689a7591de088f783530aaf77c",

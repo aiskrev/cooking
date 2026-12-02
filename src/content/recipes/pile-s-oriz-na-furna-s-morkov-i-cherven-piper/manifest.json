@@ -110,6 +110,28 @@
       "batch": 8,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-1.webp": {
+      "sourceName": "Chicken and Rice Ingredients Still Life-2.webp",
+      "sourceSha256": "fc8e89b3013e4535e9049e0b40559a4f4fd39136fdf8ea80b5601fc2fb391c71",
+      "sourceIdx": 14952,
+      "sourceBytes": 1933156,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-2.webp": {
+      "sourceName": "Rustic Chicken and Rice Mise en Place-4.webp",
+      "sourceSha256": "b965288161093997d6e11fd98b0fe2780776d15036724e19a304963fe7f1aedb",
+      "sourceIdx": 14954,
+      "sourceBytes": 1997784,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "85f31dd1a1b2a596703397f6df18aee50894bac23cd7eae595db45db8a8e2a13",

@@ -99,6 +99,28 @@
       "batch": 12,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-3.webp": {
+      "sourceName": "Bulgarian Yogurt, Honey, and Walnuts-3.webp",
+      "sourceSha256": "d84c840eab8cba31277e79743375c16d6ca6a5cf07dd409e2c46fab81e706706",
+      "sourceIdx": 15117,
+      "sourceBytes": 1598142,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-4.webp": {
+      "sourceName": "Toasted Walnuts with Honey and Yogurt-15.webp",
+      "sourceSha256": "23139a6b16a744bf916195959b5f564fc3c9c40b60a5d1269e849aaf2f57273b",
+      "sourceIdx": 15128,
+      "sourceBytes": 1870378,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "9a9a5750b036a293e440e6753844a06411285969e218312820828e26b765db1b",

@@ -64,6 +64,66 @@ photos:
     alt: "Charred Leek: The components: haddock, yolk and chives"
     caption: "The components: haddock, yolk and chives"
     session: Photo session 7 (November 2026)
+  10-dopalnitelen-3.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  11-dopalnitelen-4.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  12-dopalnitelen-5.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
+  13-dopalnitelen-6.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (4)"
+    caption: "The ingredients laid out for cooking (4)"
+    session: "Additional session"
+  14-dopalnitelen-7.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (5)"
+    caption: "The ingredients laid out for cooking (5)"
+    session: "Additional session"
+  15-dopalnitelen-8.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (6)"
+    caption: "The ingredients laid out for cooking (6)"
+    session: "Additional session"
+  16-dopalnitelen-9.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (7)"
+    caption: "The ingredients laid out for cooking (7)"
+    session: "Additional session"
+  17-dopalnitelen-10.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (8)"
+    caption: "The ingredients laid out for cooking (8)"
+    session: "Additional session"
+  18-dopalnitelen-11.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (9)"
+    caption: "The ingredients laid out for cooking (9)"
+    session: "Additional session"
+  19-dopalnitelen-12.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (10)"
+    caption: "The ingredients laid out for cooking (10)"
+    session: "Additional session"
+  20-dopalnitelen-13.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (11)"
+    caption: "The ingredients laid out for cooking (11)"
+    session: "Additional session"
+  21-dopalnitelen-14.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (12)"
+    caption: "The ingredients laid out for cooking (12)"
+    session: "Additional session"
+  22-dopalnitelen-15.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (13)"
+    caption: "The ingredients laid out for cooking (13)"
+    session: "Additional session"
+  23-dopalnitelen-16.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: The ingredients laid out for cooking (14)"
+    caption: "The ingredients laid out for cooking (14)"
+    session: "Additional session"
+  24-dopalnitelen-17.webp:
+    alt: "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard: Making the sauce"
+    caption: "Making the sauce"
+    session: "Additional session"
 ingredients:
   - items:
       - name: large leeks

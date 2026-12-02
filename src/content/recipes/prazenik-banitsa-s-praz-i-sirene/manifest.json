@@ -110,6 +110,105 @@
       "batch": 12,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Zelnik Ingredients on Marble Countertop-3.webp",
+      "sourceSha256": "05ec8ead8beb697827b885bb46f237fac32174d2a1debf189b3dc697e1d21c2d",
+      "sourceIdx": 15058,
+      "sourceBytes": 1727514,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-5.webp": {
+      "sourceName": "Golden Leek and Feta Börek Slice-4.webp",
+      "sourceSha256": "d1ad45030acda670fb85c05738512482402fb0c34f180706068b234f7e17cea5",
+      "sourceIdx": 15059,
+      "sourceBytes": 1796928,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-6.webp": {
+      "sourceName": "Bulgarian Zeln̄ik Mise en Place-5.webp",
+      "sourceSha256": "eacea233c209f526a5927b519d06b835c70eb769dd1bb100b112533f8ecf90c8",
+      "sourceIdx": 15060,
+      "sourceBytes": 1656136,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-7.webp": {
+      "sourceName": "Bulgarian Zelnik Mise en Place-7.webp",
+      "sourceSha256": "33828b2980923e4fff5539c34308ef187492e792e3ae8d1daf0045462341a66b",
+      "sourceIdx": 15062,
+      "sourceBytes": 1798144,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-8.webp": {
+      "sourceName": "Rustic Leek, Cheese, and Egg Prep-8.webp",
+      "sourceSha256": "84a14d49bc174e382cf405826d74500b6223e5a0f73e499f77d3ce93fa0c4e58",
+      "sourceIdx": 15063,
+      "sourceBytes": 1564068,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-9.webp": {
+      "sourceName": "Bulgarian Zelnik Filling Preparation-9.webp",
+      "sourceSha256": "d1489c41d503df4101f5747ee585775a9f91fff90588b6a500a29bad0a071c56",
+      "sourceIdx": 15064,
+      "sourceBytes": 1824954,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "17-dopalnitelen-10.webp": {
+      "sourceName": "Traditional Bulgarian Zelnik Preparation-12.webp",
+      "sourceSha256": "2bd409c9d939d369ca72f257551364b58ecbc82e35facfa2d88f21b585447d51",
+      "sourceIdx": 15067,
+      "sourceBytes": 1711098,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "18-dopalnitelen-11.webp": {
+      "sourceName": "Rustic Bulgarian Zelnik Preparation-14.webp",
+      "sourceSha256": "f4ae01140d410b3097283db5143a11dd0de87a530e520e97daa488b0a9bbf07b",
+      "sourceIdx": 15069,
+      "sourceBytes": 1742636,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "19-dopalnitelen-12.webp": {
+      "sourceName": "Golden Spiral Filo Cheese Pie-19.webp",
+      "sourceSha256": "71d1d674871788f5372cddbaff58082318b42dc44a619e02e63427a5026cf8d8",
+      "sourceIdx": 15074,
+      "sourceBytes": 1699982,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "5ae1bcd98ca3571f39be554020fb3b0a40434e760ebf39b4320f918026d3d30e",

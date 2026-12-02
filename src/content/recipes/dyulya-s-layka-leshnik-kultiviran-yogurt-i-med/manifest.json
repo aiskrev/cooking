@@ -100,6 +100,50 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-2.webp": {
+      "sourceName": "Golden Quince, Honey, and Chamomile Still Life-2.webp",
+      "sourceSha256": "4f4818579811e3c5296fad7699aaf064eae6444c332fca13a08825cffb7df607",
+      "sourceIdx": 14677,
+      "sourceBytes": 1876778,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-3.webp": {
+      "sourceName": "Quince Dessert Ingredient Still Life-5.webp",
+      "sourceSha256": "0270cb53ad886cd40e1fc9caf303b8221a1d86a201e1b91db265a799ab27690c",
+      "sourceIdx": 14679,
+      "sourceBytes": 1705450,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-4.webp": {
+      "sourceName": "Quince Preparation in a Warm Kitchen-9.webp",
+      "sourceSha256": "165c3a9cafac7029dc518d393e4e596343df168356dedbcc4852a78497b6b3cf",
+      "sourceIdx": 14683,
+      "sourceBytes": 1579004,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-5.webp": {
+      "sourceName": "Quince and Hazelnut Dessert Mise en Place-13.webp",
+      "sourceSha256": "1d4f120d58c838fa9d88f8f43fad71f80509f1368b838e2fef675d68fc7f4e89",
+      "sourceIdx": 14687,
+      "sourceBytes": 1756438,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "c76804dc668c9564a20bf466a43b9281461b92c171366024d7f225e47f77413b",

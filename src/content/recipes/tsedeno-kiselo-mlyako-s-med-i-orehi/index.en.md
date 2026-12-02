@@ -55,6 +55,14 @@ photos:
   09-gotovo-yastie.webp:
     alt: "Yoghurt with honey: The finished strained yoghurt with honey and walnuts"
     caption: The finished strained yoghurt with honey and walnuts
+  10-dopalnitelen-3.webp:
+    alt: "Strained Yoghurt with Honey and Walnuts: Yogurt, honey and walnuts"
+    caption: "Yogurt, honey and walnuts"
+    session: "Additional session"
+  11-dopalnitelen-4.webp:
+    alt: "Strained Yoghurt with Honey and Walnuts: Toasted walnuts with honey and yogurt"
+    caption: "Toasted walnuts with honey and yogurt"
+    session: "Additional session"
 mise:
   - Line a sieve with muslin and set it over a bowl.
 technique: Straining the yoghurt overnight; toasting the walnuts in a dry pan; gently warming the honey.

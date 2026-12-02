@@ -61,6 +61,46 @@ photos:
   10-gotovo-yastie.webp:
     alt: "Fish soup: The finished fish soup with lemon and parsley"
     caption: The finished fish soup with lemon and parsley
+  11-dopalnitelen-1.webp:
+    alt: "Bulgarian Fish Soup with Mackerel and Red Mullet: Fish and vegetables for the fish soup"
+    caption: "Fish and vegetables for the fish soup"
+    session: "Additional session"
+  12-dopalnitelen-2.webp:
+    alt: "Bulgarian Fish Soup with Mackerel and Red Mullet: Fish and vegetables for the fish soup (2)"
+    caption: "Fish and vegetables for the fish soup (2)"
+    session: "Additional session"
+  13-dopalnitelen-3.webp:
+    alt: "Bulgarian Fish Soup with Mackerel and Red Mullet: Fish stock in a clay pot"
+    caption: "Fish stock in a clay pot"
+    session: "Additional session"
+  14-dopalnitelen-4.webp:
+    alt: "Bulgarian Fish Soup with Mackerel and Red Mullet: The soup with vegetables and tomatoes"
+    caption: "The soup with vegetables and tomatoes"
+    session: "Additional session"
+  15-dopalnitelen-5.webp:
+    alt: "Bulgarian Fish Soup with Mackerel and Red Mullet: Adding the fish"
+    caption: "Adding the fish"
+    session: "Additional session"
+  16-dopalnitelen-6.webp:
+    alt: "Bulgarian Fish Soup with Mackerel and Red Mullet: Squeezing in the lemon"
+    caption: "Squeezing in the lemon"
+    session: "Additional session"
+  17-dopalnitelen-7.webp:
+    alt: "Bulgarian Fish Soup with Mackerel and Red Mullet: The soup up close"
+    caption: "The soup up close"
+    session: "Additional session"
+  18-dopalnitelen-8.webp:
+    alt: "Bulgarian Fish Soup with Mackerel and Red Mullet: Serving with a ladle"
+    caption: "Serving with a ladle"
+    session: "Additional session"
+  19-dopalnitelen-9.webp:
+    alt: "Bulgarian Fish Soup with Mackerel and Red Mullet: Sprinkling with parsley"
+    caption: "Sprinkling with parsley"
+    session: "Additional session"
+  20-dopalnitelen-10.webp:
+    alt: "Bulgarian Fish Soup with Mackerel and Red Mullet: The finished fish soup with lemon"
+    caption: "The finished fish soup with lemon"
+    session: "Additional session"
 mise:
   - Scale and gut the fish and remove the gills.
   - Dice one onion, one carrot, the celery, potatoes and tomatoes; keep the others for the stock.

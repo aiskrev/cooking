@@ -90,6 +90,83 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-3.webp": {
+      "sourceName": "Rustic Pineapple and Tropical Ingredients Still Life-3.webp",
+      "sourceSha256": "8990bbc3bfb2558d750606960d7436d643b599e082c5d9e3defb591f306ed302",
+      "sourceIdx": 14292,
+      "sourceBytes": 1991464,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-4.webp": {
+      "sourceName": "Tropical Pineapple Gourmet Still Life-4.webp",
+      "sourceSha256": "1fe17919e70c73296e14f59fad4ad1800c9077e9b6bf30cc7ee74dbe04bc0448",
+      "sourceIdx": 14293,
+      "sourceBytes": 2090296,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-5.webp": {
+      "sourceName": "Rustic Pineapple and Coconut Still Life-5.webp",
+      "sourceSha256": "bfc2c2674fe4b27876edcc5dcd5d23afc107f5678414c4a9c1638e57c57a5da8",
+      "sourceIdx": 14294,
+      "sourceBytes": 1894922,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-6.webp": {
+      "sourceName": "Tropical Pineapple Ingredient Still Life-6.webp",
+      "sourceSha256": "0f94494658cc11c7e39284f463e8a3fbc3abe529c8b80bc3769085be54e034aa",
+      "sourceIdx": 14295,
+      "sourceBytes": 1972348,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-7.webp": {
+      "sourceName": "Tropical Dessert Mise en Place-8.webp",
+      "sourceSha256": "f289f87ed5f56ac24cb7c5361a77646be985fe35ed6a138602bf3c3a9d154dd5",
+      "sourceIdx": 14297,
+      "sourceBytes": 1741428,
+      "sourceSize": "1535x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-8.webp": {
+      "sourceName": "Chef Slicing Pineapple with Gourmet Garnishes-10.webp",
+      "sourceSha256": "44f7244f4d6b079b1a558d2e16a3f5b181d2eb9edfc4b9d948dec7e650597fb0",
+      "sourceIdx": 14299,
+      "sourceBytes": 1650006,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-9.webp": {
+      "sourceName": "Sparkling Lime Granita in Metal Tray-14.webp",
+      "sourceSha256": "5f296805b06c60f2cb31aa7b0464b79169cbc602360f9f69320b4e072d3bbd4d",
+      "sourceIdx": 14303,
+      "sourceBytes": 1651078,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "d420b7f5bf0ba507fe2eae08656d7c543627b04107272bbce4df28881fa2a9f5",

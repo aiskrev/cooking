@@ -68,6 +68,14 @@ photos:
     alt: "Roasted fennel: The finished dish: roasted fennel with pine nuts and olives"
     caption: "The finished dish: roasted fennel with pine nuts and olives"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-4.webp:
+    alt: "Roasted Fennel with Pine Nut, Green Olive and Orange Blossom: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-5.webp:
+    alt: "Roasted Fennel with Pine Nut, Green Olive and Orange Blossom: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
 mise:
   - Heat the oven to 200 °C.
   - Chop the olives very finely.

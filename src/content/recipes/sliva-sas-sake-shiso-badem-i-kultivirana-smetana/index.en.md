@@ -64,6 +64,10 @@ photos:
     alt: "Plum with sake and shiso: The finished dessert: plum, almond praline and ice cream"
     caption: "The finished dessert: plum, almond praline and ice cream"
     session: Photo session 7 (November 2026)
+  10-dopalnitelen-3.webp:
+    alt: "Plum with Sake, Shiso, Almond and Cultured Cream: Straining the green sauce"
+    caption: "Straining the green sauce"
+    session: "Additional session"
 mise:
   - Wash the plums and set aside four for roasting and four for poaching.
   - Pat the shiso leaves dry.

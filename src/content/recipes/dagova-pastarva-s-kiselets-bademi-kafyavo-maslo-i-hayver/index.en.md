@@ -69,6 +69,26 @@ photos:
     alt: "Rainbow trout with sorrel: The finished dish: trout with almonds and brown butter"
     caption: "The finished dish: trout with almonds and brown butter"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-4.webp:
+    alt: "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-5.webp:
+    alt: "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe: Preparing the ingredients"
+    caption: "Preparing the ingredients"
+    session: "Additional session"
+  13-dopalnitelen-6.webp:
+    alt: "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  14-dopalnitelen-7.webp:
+    alt: "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  15-dopalnitelen-8.webp:
+    alt: "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
 mise:
   - Peel and cut the potatoes.
   - Slice the almonds.

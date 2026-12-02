@@ -90,6 +90,50 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-3.webp": {
+      "sourceName": "Gourmet Mussel Mise en Place-2.webp",
+      "sourceSha256": "09156677680162aeaf69ac11ca4214d3c6718367e5a7e812b0788149927a6765",
+      "sourceIdx": 14135,
+      "sourceBytes": 1763904,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-4.webp": {
+      "sourceName": "Mise en Place for Creamy Mussels-3.webp",
+      "sourceSha256": "c13f6e79133a0f4229ac561381df61bf4944f1c68f30405a36d2033a3ac4db94",
+      "sourceIdx": 14136,
+      "sourceBytes": 1882652,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-5.webp": {
+      "sourceName": "Mussels Mise en Place Still Life-5.webp",
+      "sourceSha256": "7622bfee2cfb6c2b35e47b395060a47dbe547561c3f37c8455dce03cf5b39a62",
+      "sourceIdx": 14138,
+      "sourceBytes": 1888652,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-6.webp": {
+      "sourceName": "Chef Preparing Fresh Mussels and Ingredients-7.webp",
+      "sourceSha256": "823faae437a628f84f479133686a09eb46417132793ab2efba1e13aacf1289aa",
+      "sourceIdx": 14140,
+      "sourceBytes": 1624202,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "55aaf2f93aa08d944a409df65461fd87a8321cc97b3bbbbf16218b1ab81d27b2",

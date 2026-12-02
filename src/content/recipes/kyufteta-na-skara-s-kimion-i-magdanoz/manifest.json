@@ -99,6 +99,61 @@
       "batch": 8,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-1.webp": {
+      "sourceName": "Bulgarian Kyufte Mise en Place-1.webp",
+      "sourceSha256": "6f53819049d58cd791f5f90b9eb5596450aa30836faba1aeef1ae3d663cc6705",
+      "sourceIdx": 14909,
+      "sourceBytes": 1817436,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-2.webp": {
+      "sourceName": "Rustic Kefta Mixture Preparation-5.webp",
+      "sourceSha256": "91e1ad1dcb169a5f72682d586fe1cde7d9f4c7d973815b16e613ae72f7e5ac14",
+      "sourceIdx": 14913,
+      "sourceBytes": 1962650,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-3.webp": {
+      "sourceName": "Chef Mixing Seasoned Ground Meat-7.webp",
+      "sourceSha256": "a72a5816f0720a35cdefdfc26e66ac0eedf35c4ce1abf29635ddbbd3c89b4aa4",
+      "sourceIdx": 14915,
+      "sourceBytes": 1647430,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-4.webp": {
+      "sourceName": "Hands Kneading Herbed Ground Meat Mixture-9.webp",
+      "sourceSha256": "c4b08f839fcdcfd61115c9295bc976363d51c10374d15f602aa9cfc05a4667ed",
+      "sourceIdx": 14917,
+      "sourceBytes": 1989644,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-5.webp": {
+      "sourceName": "Rustic Balkan Meat Patty Preparation-12.webp",
+      "sourceSha256": "13082ac73e144594fd8cc0c8e8567be8084f0130df599e5d9bf132cd997cd2e2",
+      "sourceIdx": 14920,
+      "sourceBytes": 1865046,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "942e631b668cebd5f685c9c0f146feb1fc5e3dd85615b603948b2f8044419933",

@@ -75,6 +75,10 @@ photos:
     alt: "Sardines with tomato essence: Sardines with crisp skin in the pan"
     caption: Sardines with crisp skin in the pan
     session: Photo session 6 (November 2026)
+  12-dopalnitelen-3.webp:
+    alt: "Sardines with Roasted Tomatoes, Almond Cream, Tomato Essence and Basil Oil: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
 mise:
   - Make the essence in advance – it needs at least 4 hours to drip.
   - Soak the almonds in cold water for 1 hour.

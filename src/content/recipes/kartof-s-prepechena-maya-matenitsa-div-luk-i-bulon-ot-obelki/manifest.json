@@ -100,6 +100,72 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-3.webp": {
+      "sourceName": "Rustic Potato Stock Ingredients-2.webp",
+      "sourceSha256": "3e0e62d51a89b43bf98ecc1b5166e71037360497f30b4ff3700f2d0245a7e7dd",
+      "sourceIdx": 14205,
+      "sourceBytes": 1802676,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Potato Mise en Place-3.webp",
+      "sourceSha256": "825e4b136ea814c364e7e2bd6fa0e331901bbd628b79fe79d6dbcaffedc73c3c",
+      "sourceIdx": 14206,
+      "sourceBytes": 1715220,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-5.webp": {
+      "sourceName": "Cinematic Chef Slicing Potatoes-6.webp",
+      "sourceSha256": "0b9fe434c38763c4b45b9fb717584d1cb08dc24fb7939464a0650d2219c7d9ee",
+      "sourceIdx": 14209,
+      "sourceBytes": 1524368,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-6.webp": {
+      "sourceName": "Rustic Mise en Place with Chives and Stock-12.webp",
+      "sourceSha256": "4f81eff89e453de5a069ca63b707fe75792c204a24794b2735d817fbf064345d",
+      "sourceIdx": 14215,
+      "sourceBytes": 1767626,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-7.webp": {
+      "sourceName": "Rustic Potato Ingredients Still Life-5.webp",
+      "sourceSha256": "0cb1d0be4596edb9e710dfd52a4810f627c4d0c3d7c90377c147524e0efaea22",
+      "sourceIdx": 14240,
+      "sourceBytes": 1883294,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-8.webp": {
+      "sourceName": "Rustic Potato Dish Ingredients Spread-8.webp",
+      "sourceSha256": "a27845d7b1fc1464559ef6a6321d805f278b9c7e52a93a505a982e1b4ac5e82e",
+      "sourceIdx": 14243,
+      "sourceBytes": 1763822,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "cfb7fc8a7036d3d35295bc3dfc069bbb88328c5b734f1bf236e3ac8e528c2aff",

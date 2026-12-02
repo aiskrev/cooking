@@ -85,6 +85,46 @@ photos:
     alt: "Frog legs with watercress purée: Frog legs seared in herb butter"
     caption: Frog legs seared in herb butter
     session: Photo session 6 (November 2026)
+  15-dopalnitelen-4.webp:
+    alt: "Frog Legs in Herb Butter with Watercress Purée and a Brown Butter and Caper Sauce: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  16-dopalnitelen-5.webp:
+    alt: "Frog Legs in Herb Butter with Watercress Purée and a Brown Butter and Caper Sauce: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  17-dopalnitelen-6.webp:
+    alt: "Frog Legs in Herb Butter with Watercress Purée and a Brown Butter and Caper Sauce: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
+  18-dopalnitelen-7.webp:
+    alt: "Frog Legs in Herb Butter with Watercress Purée and a Brown Butter and Caper Sauce: The ingredients laid out for cooking (4)"
+    caption: "The ingredients laid out for cooking (4)"
+    session: "Additional session"
+  19-dopalnitelen-8.webp:
+    alt: "Frog Legs in Herb Butter with Watercress Purée and a Brown Butter and Caper Sauce: The ingredients laid out for cooking (5)"
+    caption: "The ingredients laid out for cooking (5)"
+    session: "Additional session"
+  20-dopalnitelen-9.webp:
+    alt: "Frog Legs in Herb Butter with Watercress Purée and a Brown Butter and Caper Sauce: The ingredients laid out for cooking (6)"
+    caption: "The ingredients laid out for cooking (6)"
+    session: "Additional session"
+  21-dopalnitelen-10.webp:
+    alt: "Frog Legs in Herb Butter with Watercress Purée and a Brown Butter and Caper Sauce: Preparing the ingredients"
+    caption: "Preparing the ingredients"
+    session: "Additional session"
+  22-dopalnitelen-11.webp:
+    alt: "Frog Legs in Herb Butter with Watercress Purée and a Brown Butter and Caper Sauce: Making the purée"
+    caption: "Making the purée"
+    session: "Additional session"
+  23-dopalnitelen-12.webp:
+    alt: "Frog Legs in Herb Butter with Watercress Purée and a Brown Butter and Caper Sauce: Making the sauce"
+    caption: "Making the sauce"
+    session: "Additional session"
+  24-dopalnitelen-13.webp:
+    alt: "Frog Legs in Herb Butter with Watercress Purée and a Brown Butter and Caper Sauce: Making the sauce (2)"
+    caption: "Making the sauce (2)"
+    session: "Additional session"
 mise:
   - Rinse the frog legs, dry them and leave them uncovered in the refrigerator for 20 minutes.
   - Rinse and dry the capers.

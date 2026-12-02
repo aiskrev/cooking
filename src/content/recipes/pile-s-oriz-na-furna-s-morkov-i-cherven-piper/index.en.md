@@ -60,6 +60,14 @@ photos:
   10-gotovo-yastie.webp:
     alt: "Chicken with rice: The finished chicken with rice in the clay dish"
     caption: The finished chicken with rice in the clay dish
+  11-dopalnitelen-1.webp:
+    alt: "Oven-Baked Chicken with Rice, Carrot and Paprika: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-2.webp:
+    alt: "Oven-Baked Chicken with Rice, Carrot and Paprika: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
 mise:
   - Heat the oven to 200 °C.
   - Dice the onion, carrot and pepper.

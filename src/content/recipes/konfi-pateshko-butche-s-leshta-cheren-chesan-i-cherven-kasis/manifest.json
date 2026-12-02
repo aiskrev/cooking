@@ -100,6 +100,17 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-3.webp": {
+      "sourceName": "Rustic Duck Confit Mise en Place-5.webp",
+      "sourceSha256": "b1344c1061476748240e2b1c6486c65a14c70a277af031e9ee3fbb8211e9a208",
+      "sourceIdx": 14390,
+      "sourceBytes": 1817294,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "b49765924efb00eac1729fef05e15a025d0af15b6e3bb3d80c774850fe486b6e",

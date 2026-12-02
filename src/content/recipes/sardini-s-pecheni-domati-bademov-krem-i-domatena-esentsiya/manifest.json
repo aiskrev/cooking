@@ -121,6 +121,17 @@
       "batch": 27,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-3.webp": {
+      "sourceName": "Rustic Sardine and Tomato Mise en Place-4.webp",
+      "sourceSha256": "106eef04d4ddc7a39f341caa88fbf71394b9b5e3d1ee69269182cd5d9fd2b18c",
+      "sourceIdx": 14095,
+      "sourceBytes": 1850690,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "f96b881f6945dd01717dcc9301daa3a3350282dde05668edc0663396acd3a045",

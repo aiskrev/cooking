@@ -77,6 +77,39 @@
       "batch": 9,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Grapefruit-Inspired Dessert Mise en Place-2.webp",
+      "sourceSha256": "d7b04c8848511798fa4fd792d631f00ab8dbae208b99fee33b69bdc9e13d6fc6",
+      "sourceIdx": 14307,
+      "sourceBytes": 1788806,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Rustic Grapefruit Kitchen Still Life-4.webp",
+      "sourceSha256": "a5c703914617cb7184d615e591b7fb342b9d2146004d2c013f017be52b8bc61a",
+      "sourceIdx": 14309,
+      "sourceBytes": 1729356,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-4.webp": {
+      "sourceName": "Grapefruit Curd Citrus Still Life-7.webp",
+      "sourceSha256": "c1a81f9f7bb00d1e9419c664596f052cb9e8e7b649fc771a0ee25c3647c6a88a",
+      "sourceIdx": 14312,
+      "sourceBytes": 1642032,
+      "sourceSize": "1535x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "e2d7b049e8f3e709a69662bd900d4181aa608421c87c93ba6901efcfc50c5772",

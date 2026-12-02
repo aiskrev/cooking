@@ -65,6 +65,18 @@ photos:
     alt: "Grilled swordfish: The finished dish: swordfish on smoked aubergine with tomato water"
     caption: "The finished dish: swordfish on smoked aubergine with tomato water"
     session: Photo session 7 (November 2026)
+  10-dopalnitelen-3.webp:
+    alt: "Grilled Swordfish with Smoked Aubergine, Caper, Basil and Tomato Water: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  11-dopalnitelen-4.webp:
+    alt: "Grilled Swordfish with Smoked Aubergine, Caper, Basil and Tomato Water: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  12-dopalnitelen-5.webp:
+    alt: "Grilled Swordfish with Smoked Aubergine, Caper, Basil and Tomato Water: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
 mise:
   - Line a sieve with fine cloth over a bowl for the tomato water.
   - Dry the capers on kitchen paper.

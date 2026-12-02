@@ -100,6 +100,28 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-5.webp": {
+      "sourceName": "Rustic Zucchini Blossom Ingredients-3.webp",
+      "sourceSha256": "3385745e27b5bf6355143da948e0b1c24544a6bad0eb97911d577f9640a50585",
+      "sourceIdx": 14633,
+      "sourceBytes": 1862938,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-6.webp": {
+      "sourceName": "Gourmet Zucchini Blossom Mise en Place-5.webp",
+      "sourceSha256": "1f68f601f0a21c8861d4502602377ae188f3e89e0b1789676db5948aa59a1c96",
+      "sourceIdx": 14635,
+      "sourceBytes": 2046438,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "77f3bca3c24da841953c21cf5b759d458522e017a08dd66f781fb6d985cdfc90",

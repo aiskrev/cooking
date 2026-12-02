@@ -65,6 +65,18 @@ photos:
     alt: "Heirloom tomato with watermelon: The finished dish: tomatoes, watermelon, feta and tomato water"
     caption: "The finished dish: tomatoes, watermelon, feta and tomato water"
     session: Photo session 7 (November 2026)
+  10-dopalnitelen-2.webp:
+    alt: "Heirloom Tomato with Watermelon, Aged Feta, Black Olive and Tomato Water: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  11-dopalnitelen-3.webp:
+    alt: "Heirloom Tomato with Watermelon, Aged Feta, Black Olive and Tomato Water: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  12-dopalnitelen-4.webp:
+    alt: "Heirloom Tomato with Watermelon, Aged Feta, Black Olive and Tomato Water: Clarifying the tomato water"
+    caption: "Clarifying the tomato water"
+    session: "Additional session"
 mise:
   - Line a sieve with muslin and set it over a bowl.
   - Stone the olives.

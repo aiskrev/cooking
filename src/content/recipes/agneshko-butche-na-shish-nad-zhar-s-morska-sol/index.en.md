@@ -58,6 +58,38 @@ photos:
   10-gotovo-yastie.webp:
     alt: "Spit-roasted lamb: The finished spit-roasted leg of lamb – golden and crisp"
     caption: The finished spit-roasted leg of lamb – golden and crisp
+  11-dopalnitelen-1.webp:
+    alt: "Spit-Roasted Leg of Lamb over Embers with Sea Salt: The leg of lamb with salt over the embers"
+    caption: "The leg of lamb with salt over the embers"
+    session: "Additional session"
+  12-dopalnitelen-2.webp:
+    alt: "Spit-Roasted Leg of Lamb over Embers with Sea Salt: The leg of lamb with salt over the embers (2)"
+    caption: "The leg of lamb with salt over the embers (2)"
+    session: "Additional session"
+  13-dopalnitelen-3.webp:
+    alt: "Spit-Roasted Leg of Lamb over Embers with Sea Salt: The leg of lamb with salt over the embers (3)"
+    caption: "The leg of lamb with salt over the embers (3)"
+    session: "Additional session"
+  14-dopalnitelen-4.webp:
+    alt: "Spit-Roasted Leg of Lamb over Embers with Sea Salt: The leg of lamb with salt over the embers (4)"
+    caption: "The leg of lamb with salt over the embers (4)"
+    session: "Additional session"
+  15-dopalnitelen-5.webp:
+    alt: "Spit-Roasted Leg of Lamb over Embers with Sea Salt: Roasting on the spit over the embers"
+    caption: "Roasting on the spit over the embers"
+    session: "Additional session"
+  16-dopalnitelen-6.webp:
+    alt: "Spit-Roasted Leg of Lamb over Embers with Sea Salt: Roasting on the spit over the embers (2)"
+    caption: "Roasting on the spit over the embers (2)"
+    session: "Additional session"
+  17-dopalnitelen-7.webp:
+    alt: "Spit-Roasted Leg of Lamb over Embers with Sea Salt: Roasting on the spit over the embers (3)"
+    caption: "Roasting on the spit over the embers (3)"
+    session: "Additional session"
+  18-dopalnitelen-8.webp:
+    alt: "Spit-Roasted Leg of Lamb over Embers with Sea Salt: Roasting on the spit over the embers (4)"
+    caption: "Roasting on the spit over the embers (4)"
+    session: "Additional session"
 mise:
   - Take the leg out of the refrigerator 1 hour before roasting.
   - Have enough wood or charcoal ready to keep embers going for about 4 hours.

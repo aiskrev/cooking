@@ -121,6 +121,61 @@
       "batch": 11,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-4.webp": {
+      "sourceName": "Gourmet Beef Tenderloin with Rustic Ingredients-1.webp",
+      "sourceSha256": "d3f6a3c119266f1557aec50e60a692632346d004d2a8dd3ec6fc0477c7bdfd7f",
+      "sourceIdx": 14011,
+      "sourceBytes": 1980416,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-5.webp": {
+      "sourceName": "Venison Tenderloin Mise en Place-2.webp",
+      "sourceSha256": "053abea7ea12031407235b068c9d4f819fc6820fd717854cf8044200a058b3c5",
+      "sourceIdx": 14012,
+      "sourceBytes": 1945248,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-6.webp": {
+      "sourceName": "Gourmet Bison Tenderloin Mise en Place-3.webp",
+      "sourceSha256": "b6f78b1b23b4c7cc1e4ea1b0c4a3d19530eddaac6c0df68bb64560ef4195813f",
+      "sourceIdx": 14013,
+      "sourceBytes": 1923688,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-7.webp": {
+      "sourceName": "Rustic Bison Tenderloin Mise en Place-5.webp",
+      "sourceSha256": "fce048e2c0b4ba582d104c7eb9c430f98ab1410550e389e639e290f80a139c03",
+      "sourceIdx": 14015,
+      "sourceBytes": 1948920,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-8.webp": {
+      "sourceName": "Gourmet Steak Mise en Place-6.webp",
+      "sourceSha256": "86624fccc3a618e138448720606d1b73b99b9b317b121a43941c5523a090efbc",
+      "sourceIdx": 14016,
+      "sourceBytes": 1958816,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "9a568252c856c49fbce6cd1d4acd0d217e1eed90f1d266c7f3d1a7a747d44770",

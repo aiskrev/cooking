@@ -62,6 +62,10 @@ photos:
     alt: "Braised Veal Cheek: The finished veal cheek with Jerusalem artichoke"
     caption: The finished veal cheek with Jerusalem artichoke
     session: Photo session 7 (November 2026)
+  10-dopalnitelen-4.webp:
+    alt: "Braised Veal Cheek with Jerusalem Artichoke, Madeira & Hazelnut: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
 ingredients:
   - items:
       - name: veal cheek

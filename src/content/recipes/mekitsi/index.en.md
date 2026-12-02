@@ -174,6 +174,42 @@ photos:
   40-gotovo-yastie.webp:
     alt: "Mekitsi: The finished dish"
     caption: The finished dish
+  41-dopalnitelen-32.webp:
+    alt: "Mekitsi — Bulgarian Fried Dough Puffs: Flour, yogurt and egg for the mekitsi"
+    caption: "Flour, yogurt and egg for the mekitsi"
+    session: "Additional session"
+  42-dopalnitelen-33.webp:
+    alt: "Mekitsi — Bulgarian Fried Dough Puffs: Flour, yogurt and egg for the mekitsi (2)"
+    caption: "Flour, yogurt and egg for the mekitsi (2)"
+    session: "Additional session"
+  43-dopalnitelen-34.webp:
+    alt: "Mekitsi — Bulgarian Fried Dough Puffs: Mixing the dough"
+    caption: "Mixing the dough"
+    session: "Additional session"
+  44-dopalnitelen-35.webp:
+    alt: "Mekitsi — Bulgarian Fried Dough Puffs: Mixing the dough (2)"
+    caption: "Mixing the dough (2)"
+    session: "Additional session"
+  45-dopalnitelen-36.webp:
+    alt: "Mekitsi — Bulgarian Fried Dough Puffs: Rolling out the dough"
+    caption: "Rolling out the dough"
+    session: "Additional session"
+  46-dopalnitelen-37.webp:
+    alt: "Mekitsi — Bulgarian Fried Dough Puffs: Cutting into squares"
+    caption: "Cutting into squares"
+    session: "Additional session"
+  47-dopalnitelen-38.webp:
+    alt: "Mekitsi — Bulgarian Fried Dough Puffs: Frying the mekitsi"
+    caption: "Frying the mekitsi"
+    session: "Additional session"
+  48-dopalnitelen-39.webp:
+    alt: "Mekitsi — Bulgarian Fried Dough Puffs: The golden crumb inside"
+    caption: "The golden crumb inside"
+    session: "Additional session"
+  49-dopalnitelen-40.webp:
+    alt: "Mekitsi — Bulgarian Fried Dough Puffs: Mekitsi with icing sugar"
+    caption: "Mekitsi with icing sugar"
+    session: "Additional session"
 mise:
   - The yogurt and the egg must be at room temperature.
   - Prepare a wide, deep frying pan and a plate lined with kitchen paper.

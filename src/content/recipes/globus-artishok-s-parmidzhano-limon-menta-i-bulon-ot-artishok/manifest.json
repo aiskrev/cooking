@@ -90,6 +90,39 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-4.webp": {
+      "sourceName": "Mediterranean Artichoke Prep Still Life-2.webp",
+      "sourceSha256": "9f33ce9d6552ffb20f80efda3a5adc8fac7f03f072e10ed559e5cc636f703f22",
+      "sourceIdx": 14645,
+      "sourceBytes": 1738966,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-5.webp": {
+      "sourceName": "Artichoke Trimming on a Wooden Board-7.webp",
+      "sourceSha256": "3d491dbbcd0c3def662b4a4c69da80d279367f5d34097d5d530f4f62565cef54",
+      "sourceIdx": 14649,
+      "sourceBytes": 1482578,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-6.webp": {
+      "sourceName": "Artichoke Consommé with Rustic Charm-13.webp",
+      "sourceSha256": "13f9bf939a06f20511241afdb60b949c39f4323be319145239d8542ca8b72649",
+      "sourceIdx": 14655,
+      "sourceBytes": 1534222,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "b0e64798ff0d41bb5741e73a6175ecd9964a316daa04890be11520b0e0d38e5d",
