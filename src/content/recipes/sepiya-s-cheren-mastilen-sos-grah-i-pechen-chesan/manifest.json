@@ -132,6 +132,61 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-7.webp": {
+      "sourceName": "Seared Cuttlefish with Ink and Peas-1.png",
+      "sourceSha256": "cb07a3abaa6df86eb815f6b0d867a646ddf3031f68343c1518229d286e32fe6c",
+      "sourceIdx": 16390,
+      "sourceBytes": 2652128,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-8.webp": {
+      "sourceName": "Charred Cuttlefish with Ink Sauce and Peas-2.png",
+      "sourceSha256": "c4a3c785f8343b9f39bc22ca38de59f6e6d1aeeefa4714c4c4e8cdbf0851f0b9",
+      "sourceIdx": 16391,
+      "sourceBytes": 2671440,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-9.webp": {
+      "sourceName": "Ink-Black Calamari with Pea Purée-3.png",
+      "sourceSha256": "e1361d43fd43b6997182746eb38dd9b9a4a62b15cb553cb1203fd2c88b2aacf0",
+      "sourceIdx": 16392,
+      "sourceBytes": 2692332,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-10.webp": {
+      "sourceName": "Charred Cuttlefish with Ink Sauce-8.png",
+      "sourceSha256": "a7a3380b791bdc2d1377b1d1a62c2fcdc36e2ac24c14d5f3ef2c0dff72e8d102",
+      "sourceIdx": 16397,
+      "sourceBytes": 2768243,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "17-dopalnitelen-11.webp": {
+      "sourceName": "Charred Cuttlefish with Ink Sauce and Peas-9.png",
+      "sourceSha256": "b0bb3ecc8558439131ed8d9868602b3e142e942d0033355ccde11a83f324493b",
+      "sourceIdx": 16398,
+      "sourceBytes": 2705772,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "6dc02135dbf18544c5a70e4e70897d043207ff43222c68b383d41d42d5232370",

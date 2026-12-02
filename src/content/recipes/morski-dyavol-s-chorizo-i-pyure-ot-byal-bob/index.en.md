@@ -88,6 +88,14 @@ photos:
     alt: "Monkfish with Crisp Chorizo, White Bean Purée and Saffron Broth: An additional frame from the preparation (2)"
     caption: "An additional frame from the preparation (2)"
     session: "Additional session"
+  16-dopalnitelen-9.webp:
+    alt: "Monkfish with Crisp Chorizo, White Bean Purée and Saffron Broth: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  17-dopalnitelen-10.webp:
+    alt: "Monkfish with Crisp Chorizo, White Bean Purée and Saffron Broth: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
 mise:
   - The day before, soak the beans in cold water.
   - Remove the grey membrane from the fish – it shrinks during searing and distorts the medallions.

@@ -22,6 +22,39 @@
       "batch": 11,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-2.webp": {
+      "sourceName": "Gourmet Glazed Duck with Puree-11.webp",
+      "sourceSha256": "5387bafbe2c95f8f277e1ddff317cfc39b90dce4c9d26dc36895ef89e64b1ad6",
+      "sourceIdx": 16477,
+      "sourceBytes": 1747732,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-3.webp": {
+      "sourceName": "Gourmet Sliced Duck with Roasted Plum-9.webp",
+      "sourceSha256": "3d6993726cf24f27bfb8f655d1c5350005ec8d244756d242ebd70cf0c7f48fa1",
+      "sourceIdx": 16520,
+      "sourceBytes": 2304686,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-4.webp": {
+      "sourceName": "Gourmet Duck with Plum and Hazelnuts-14.webp",
+      "sourceSha256": "058288522e410ff86082959ba25c78f441e931dc11588aa57529e171e97fbfe5",
+      "sourceIdx": 16525,
+      "sourceBytes": 1804640,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "d86d498b1565e235bf8f7bf797f5de0b8ac1d927a7414a6f22156a8e2a8389cc",

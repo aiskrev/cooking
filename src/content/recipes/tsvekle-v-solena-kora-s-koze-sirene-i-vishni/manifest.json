@@ -77,6 +77,17 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-7.webp": {
+      "sourceName": "Gourmet Beetroot and Cherry Plating-8.webp",
+      "sourceSha256": "cdee74b62c04aa48001fa4a5df71a1ecb6f90b191b0e3abb1c048f61766bf4ac",
+      "sourceIdx": 16418,
+      "sourceBytes": 2003424,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "76d9d4579b61258e55dd056c9b44fd334e750f35bd676d9fa15ceb5d520fc391",

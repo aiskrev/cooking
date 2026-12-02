@@ -99,6 +99,86 @@ photos:
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
+  19-dopalnitelen-9.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
+  20-dopalnitelen-10.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (2)"
+    caption: "The finished dish on the plate (2)"
+    session: "Additional session"
+  21-dopalnitelen-11.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (3)"
+    caption: "The finished dish on the plate (3)"
+    session: "Additional session"
+  22-dopalnitelen-12.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (4)"
+    caption: "The finished dish on the plate (4)"
+    session: "Additional session"
+  23-dopalnitelen-13.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (5)"
+    caption: "The finished dish on the plate (5)"
+    session: "Additional session"
+  24-dopalnitelen-14.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (6)"
+    caption: "The finished dish on the plate (6)"
+    session: "Additional session"
+  25-dopalnitelen-15.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (7)"
+    caption: "The finished dish on the plate (7)"
+    session: "Additional session"
+  26-dopalnitelen-16.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (8)"
+    caption: "The finished dish on the plate (8)"
+    session: "Additional session"
+  27-dopalnitelen-17.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (9)"
+    caption: "The finished dish on the plate (9)"
+    session: "Additional session"
+  28-dopalnitelen-18.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (10)"
+    caption: "The finished dish on the plate (10)"
+    session: "Additional session"
+  29-dopalnitelen-19.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (11)"
+    caption: "The finished dish on the plate (11)"
+    session: "Additional session"
+  30-dopalnitelen-20.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (12)"
+    caption: "The finished dish on the plate (12)"
+    session: "Additional session"
+  31-dopalnitelen-21.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (13)"
+    caption: "The finished dish on the plate (13)"
+    session: "Additional session"
+  32-dopalnitelen-22.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (14)"
+    caption: "The finished dish on the plate (14)"
+    session: "Additional session"
+  33-dopalnitelen-23.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (15)"
+    caption: "The finished dish on the plate (15)"
+    session: "Additional session"
+  34-dopalnitelen-24.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (16)"
+    caption: "The finished dish on the plate (16)"
+    session: "Additional session"
+  35-dopalnitelen-25.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (17)"
+    caption: "The finished dish on the plate (17)"
+    session: "Additional session"
+  36-dopalnitelen-26.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (18)"
+    caption: "The finished dish on the plate (18)"
+    session: "Additional session"
+  37-dopalnitelen-27.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (19)"
+    caption: "The finished dish on the plate (19)"
+    session: "Additional session"
+  38-dopalnitelen-28.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (20)"
+    caption: "The finished dish on the plate (20)"
+    session: "Additional session"
 mise:
   - Pat the skin of the belly dry and score it in a 1 cm diamond pattern without reaching the meat.
   - Rub the salt into the skin and into the cuts; leave for 1 hour.

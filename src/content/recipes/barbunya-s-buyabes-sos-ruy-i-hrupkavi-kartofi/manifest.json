@@ -317,6 +317,61 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "29-dopalnitelen-19.webp": {
+      "sourceName": "Red Mullet with Saffron Rouille-1.webp",
+      "sourceSha256": "7907abcf6f143f22a09c0cf9a8a9939f847861f61f2e73df56587199c0d02340",
+      "sourceIdx": 16358,
+      "sourceBytes": 1846836,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "30-dopalnitelen-20.webp": {
+      "sourceName": "Seared Red Mullet with Fennel and Rouille-9.webp",
+      "sourceSha256": "54759b772af829b1a936ec4b43d217ec2d0a274c20f7112056875a358e8de2c0",
+      "sourceIdx": 16366,
+      "sourceBytes": 1710210,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "31-dopalnitelen-21.webp": {
+      "sourceName": "Red Mullet with Saffron Rouille-10.webp",
+      "sourceSha256": "a60c7eaa0a6825bfbd9089b48df0a968b62d7da653d1ca36eecaf925da4e2172",
+      "sourceIdx": 16367,
+      "sourceBytes": 1868334,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "32-dopalnitelen-22.webp": {
+      "sourceName": "Crispy Red Mullet with Saffron Rouille-11.webp",
+      "sourceSha256": "1974e6d0406b9495f4a5ba85c754c7ccdac6c1743d382a6b9accf37d97382064",
+      "sourceIdx": 16368,
+      "sourceBytes": 1779612,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "33-dopalnitelen-23.webp": {
+      "sourceName": "Seared Red Mullet with Saffron Rouille-12.webp",
+      "sourceSha256": "e70c75d7ebc5c96fd5cec26e0b58089d42b1def4d1271a2741bd08d13a1f55f0",
+      "sourceIdx": 16369,
+      "sourceBytes": 1825668,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "a4aa49349e0fcebd224b994c3465b6d4e884f0e6c58e34ee66604caf4f05a703",

@@ -22,6 +22,28 @@
       "batch": 11,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-2.webp": {
+      "sourceName": "Gourmet Duck with Figs and Endive-1.webp",
+      "sourceSha256": "8a9066ca666d45c9aebae126edb3a6a83abe7ae45a89ec9b4643b9fb44d7b279",
+      "sourceIdx": 16454,
+      "sourceBytes": 1811232,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-3.webp": {
+      "sourceName": "Seared Duck with Figs and Microgreens-7.webp",
+      "sourceSha256": "91e679079ca194838e3226a54989d43250fd3c7d0d9127e4a009c84ee2438710",
+      "sourceIdx": 16518,
+      "sourceBytes": 2067764,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "2de84305704ce318d851bf957255d4561880da25e69b69c2934daded0a88b291",

@@ -121,6 +121,61 @@
       "batch": 5,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-4.webp": {
+      "sourceName": "Braised Beef Ribs Mise en Place-5.webp",
+      "sourceSha256": "5abed0fc5c5ba62b73be1cdff03e5893a7baf46a890c30dde8881fec0c7677fc",
+      "sourceIdx": 16276,
+      "sourceBytes": 1870986,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-5.webp": {
+      "sourceName": "Rustic Braised Beef Mise en Scène-7.webp",
+      "sourceSha256": "40f2053a155f485fd616ed7ef5a00d87ea131ffe9a0713f5074b806ca6e67d6c",
+      "sourceIdx": 16278,
+      "sourceBytes": 1885972,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-6.webp": {
+      "sourceName": "Braised Beef Mise en Place-8.webp",
+      "sourceSha256": "47b63c0b61e82cd95a6ad34b51405a7ad51673231d134a3cf87e935e715dde95",
+      "sourceIdx": 16279,
+      "sourceBytes": 1768270,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-7.webp": {
+      "sourceName": "Coffee-Rubbed Short Rib Mise en Place-9.webp",
+      "sourceSha256": "424a5d4416239977426155757c4b9d8f5698687381958b9d2bc73ae866c61669",
+      "sourceIdx": 16280,
+      "sourceBytes": 1881786,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-8.webp": {
+      "sourceName": "Rustic Short Rib Mise en Place-10.webp",
+      "sourceSha256": "cba1b8919ed271dabd114c5e85c82ba009906d829575d7279d3945c00f8018c5",
+      "sourceIdx": 16281,
+      "sourceBytes": 1880396,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "2439eb8204233b8b771bcef32fc6e51c0b818247c88158228520e58c0c32cf2a",

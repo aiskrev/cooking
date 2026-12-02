@@ -33,6 +33,39 @@
       "batch": 11,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-3.webp": {
+      "sourceName": "Gourmet Seared Duck with Blackberry Glaze-10.webp",
+      "sourceSha256": "51ca95e6c14317ed9127abc343ae35ce4219b82504d58fd066f2780b91ba7b71",
+      "sourceIdx": 16521,
+      "sourceBytes": 1953940,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-4.webp": {
+      "sourceName": "Seared Duck with Beets and Blackberries-13.webp",
+      "sourceSha256": "57a42538b0bce93bd5aac745a13e9009d918308c330f6cfd690ac0e094664266",
+      "sourceIdx": 16524,
+      "sourceBytes": 1771088,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-5.webp": {
+      "sourceName": "Seared Duck with Blackberry Reduction-16.webp",
+      "sourceSha256": "b5a86a18778456d0783e03f2680e5682f441012362bf9eb4cc1c5b4310784dea",
+      "sourceIdx": 16527,
+      "sourceBytes": 2116372,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "b48749d1c3c2efd05ff9888ffa842dc3906369d6301b5e9a8c490a81c7a8f1b2",

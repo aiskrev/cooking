@@ -66,6 +66,17 @@
       "batch": 3,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-6.webp": {
+      "sourceName": "Gourmet Seared Fish with Herb Oil-3.webp",
+      "sourceSha256": "d9e27daaa81c5e78fa9b209fb640fb5f963cc1491908d57b449165fa930265fa",
+      "sourceIdx": 16456,
+      "sourceBytes": 1855106,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "5cc9d8078dfdef4784a2631f3042e2f0c82c6fcdb8bea237be165dacf3a0f29b",

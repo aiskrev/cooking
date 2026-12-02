@@ -67,6 +67,46 @@ photos:
     alt: "Seared scallops with cauliflower: Seared scallops with cauliflower, hazelnuts and caviar on a white plate"
     caption: Seared scallops with cauliflower, hazelnuts and caviar on a white plate
     session: Photo session 3 (November 2026)
+  11-dopalnitelen-3.webp:
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-4.webp:
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  13-dopalnitelen-5.webp:
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: Preparing the ingredients"
+    caption: "Preparing the ingredients"
+    session: "Additional session"
+  14-dopalnitelen-6.webp:
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: Cooking the dish"
+    caption: "Cooking the dish"
+    session: "Additional session"
+  15-dopalnitelen-7.webp:
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: Making the purée"
+    caption: "Making the purée"
+    session: "Additional session"
+  16-dopalnitelen-8.webp:
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: Making the sauce"
+    caption: "Making the sauce"
+    session: "Additional session"
+  17-dopalnitelen-9.webp:
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: Plating the dish"
+    caption: "Plating the dish"
+    session: "Additional session"
+  18-dopalnitelen-10.webp:
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
+  19-dopalnitelen-11.webp:
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: The finished dish on the plate (2)"
+    caption: "The finished dish on the plate (2)"
+    session: "Additional session"
+  20-dopalnitelen-12.webp:
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: The finished dish on the plate (3)"
+    caption: "The finished dish on the plate (3)"
+    session: "Additional session"
 mise:
   - Pat the scallops dry with kitchen paper and leave them at room temperature for 10 minutes.
   - Break the cauliflower into small florets; boil half of it in milk for the purée.

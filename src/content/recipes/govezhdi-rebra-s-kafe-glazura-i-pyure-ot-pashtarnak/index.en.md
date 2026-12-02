@@ -73,6 +73,26 @@ photos:
     alt: "Coffee-glazed beef short ribs: The ingredients: short ribs, parsnip, onion, coffee and butter"
     caption: "The ingredients: short ribs, parsnip, onion, coffee and butter"
     session: Photo session 5 (November 2026)
+  12-dopalnitelen-4.webp:
+    alt: "Braised Beef Short Ribs with Coffee Glaze, Parsnip Purée and Roasted Onions: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  13-dopalnitelen-5.webp:
+    alt: "Braised Beef Short Ribs with Coffee Glaze, Parsnip Purée and Roasted Onions: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  14-dopalnitelen-6.webp:
+    alt: "Braised Beef Short Ribs with Coffee Glaze, Parsnip Purée and Roasted Onions: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
+  15-dopalnitelen-7.webp:
+    alt: "Braised Beef Short Ribs with Coffee Glaze, Parsnip Purée and Roasted Onions: The ingredients laid out for cooking (4)"
+    caption: "The ingredients laid out for cooking (4)"
+    session: "Additional session"
+  16-dopalnitelen-8.webp:
+    alt: "Braised Beef Short Ribs with Coffee Glaze, Parsnip Purée and Roasted Onions: The ingredients laid out for cooking (5)"
+    caption: "The ingredients laid out for cooking (5)"
+    session: "Additional session"
 mise:
   - Take the ribs out of the refrigerator an hour ahead and pat dry.
   - Mix the coffee, sugar, salt and pepper.

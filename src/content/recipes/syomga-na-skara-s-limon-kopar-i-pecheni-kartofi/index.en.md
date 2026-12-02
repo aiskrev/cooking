@@ -81,6 +81,10 @@ photos:
     alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation (6)"
     caption: "An additional frame from the preparation (6)"
     session: "Additional session"
+  14-dopalnitelen-13.webp:
+    alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
 mise:
   - Take the salmon out of the refrigerator 15 minutes before cooking and pat it dry with kitchen paper.
   - Halve the potatoes and dry them.

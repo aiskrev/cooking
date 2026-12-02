@@ -44,6 +44,46 @@ photos:
     alt: "Venison loin: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)
+  05-dopalnitelen-4.webp:
+    alt: "Venison loin with celeriac and blackberry sauce: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  06-dopalnitelen-5.webp:
+    alt: "Venison loin with celeriac and blackberry sauce: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  07-dopalnitelen-6.webp:
+    alt: "Venison loin with celeriac and blackberry sauce: Preparing the ingredients"
+    caption: "Preparing the ingredients"
+    session: "Additional session"
+  08-dopalnitelen-7.webp:
+    alt: "Venison loin with celeriac and blackberry sauce: Cooking the dish"
+    caption: "Cooking the dish"
+    session: "Additional session"
+  09-dopalnitelen-8.webp:
+    alt: "Venison loin with celeriac and blackberry sauce: Making the sauce"
+    caption: "Making the sauce"
+    session: "Additional session"
+  10-dopalnitelen-9.webp:
+    alt: "Venison loin with celeriac and blackberry sauce: Making the sauce (2)"
+    caption: "Making the sauce (2)"
+    session: "Additional session"
+  11-dopalnitelen-10.webp:
+    alt: "Venison loin with celeriac and blackberry sauce: Slicing the cooked meat"
+    caption: "Slicing the cooked meat"
+    session: "Additional session"
+  12-dopalnitelen-11.webp:
+    alt: "Venison loin with celeriac and blackberry sauce: Plating the dish"
+    caption: "Plating the dish"
+    session: "Additional session"
+  13-dopalnitelen-12.webp:
+    alt: "Venison loin with celeriac and blackberry sauce: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
+  14-dopalnitelen-13.webp:
+    alt: "Venison loin with celeriac and blackberry sauce: The finished dish on the plate (2)"
+    caption: "The finished dish on the plate (2)"
+    session: "Additional session"
 ingredients:
   - items:
       - name: venison loin

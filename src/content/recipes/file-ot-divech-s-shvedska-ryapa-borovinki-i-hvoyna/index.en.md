@@ -138,6 +138,10 @@ photos:
     alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (11)"
     caption: "The ingredients laid out for cooking (11)"
     session: "Additional session"
+  28-dopalnitelen-20.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
 mise:
   - Take the meat out of the refrigerator 40 minutes before cooking.
   - Peel the swede; cut three quarters into pieces for the purée and the rest into 1.5 cm cubes.

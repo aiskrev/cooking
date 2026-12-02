@@ -242,6 +242,28 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "23-dopalnitelen-13.webp": {
+      "sourceName": "Spanish-Inspired Octopus Prep Scene-1.webp",
+      "sourceSha256": "bdaebb73e1cdef41c8f4fc2d322abe9e695a4bc2c254a6d60faf9c9dbaff809c",
+      "sourceIdx": 16302,
+      "sourceBytes": 2124160,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "24-dopalnitelen-14.webp": {
+      "sourceName": "Spanish-Style Octopus Ingredient Still Life-11.webp",
+      "sourceSha256": "bcdb01b632902b26966fd09df709e78c39ab09300ddcd16e383d188c1df1b955",
+      "sourceIdx": 16312,
+      "sourceBytes": 2028370,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "811701326d26ed2af38b0f6fb9fb4301ebbf8b68be181eba5d280c4e9a07ef41",

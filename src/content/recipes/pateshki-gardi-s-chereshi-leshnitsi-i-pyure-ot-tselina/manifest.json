@@ -165,6 +165,17 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-15.webp": {
+      "sourceName": "Gourmet Glazed Duck with Beet Purée-4.webp",
+      "sourceSha256": "ceedbe1cc462ccab3f23f1f54702ed66d54f1787d14906a88284c7f9d97ff7fc",
+      "sourceIdx": 16515,
+      "sourceBytes": 1906910,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "10df7d5ad08f62bcc974b26814356748ac58d8c284ffd0cafebaf733e52a586c",

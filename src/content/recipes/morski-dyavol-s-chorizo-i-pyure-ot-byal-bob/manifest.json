@@ -165,6 +165,28 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-9.webp": {
+      "sourceName": "Seafood and Chorizo Mise en Scène-1.webp",
+      "sourceSha256": "86a871b0e9775713b75e1ab1dc12d31205333eaa3419b4cfa76002306b07e789",
+      "sourceIdx": 16313,
+      "sourceBytes": 1849004,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "17-dopalnitelen-10.webp": {
+      "sourceName": "Gourmet Monkfish and Saffron Mise en Place-12.webp",
+      "sourceSha256": "81914fb6fc7887a4193347de543f85725ee6a25baee1483e08ec686a1d817146",
+      "sourceIdx": 16324,
+      "sourceBytes": 1945410,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "d14e9cbed8edfd8ea26a954f40520a9b59443a26b61227f3c322b98278e97375",
