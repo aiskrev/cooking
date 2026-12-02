@@ -1,5 +1,5 @@
 // Проверка на снимките в dist/: няма оригинали; няма EXIF/GPS; всяка <img> има width/height и alt;
-// само главната снимка е без loading="lazy"; има AVIF и WebP и резервен JPEG.
+// само главната снимка е без loading="lazy"; всяка <picture> има AVIF и резервен WebP (JPEG остава само за Open Graph).
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -16,7 +16,7 @@ const byExt = {};
 for (const f of imgFiles) byExt[path.extname(f).toLowerCase()] = (byExt[path.extname(f).toLowerCase()] || 0) + 1;
 console.log('Файлове със снимки в dist/_astro:', JSON.stringify(byExt));
 for (const need of ['.avif', '.webp', '.jpeg']) if (!byExt[need]) err(`липсват ${need} файлове`);
-if (byExt['.png']) err('в dist има PNG – очаквани само AVIF/WebP/JPEG');
+if (byExt['.png']) err('в dist има PNG – очаквани само AVIF/WebP/JPEG (JPEG – само за Open Graph)');
 
 // 2. Оригиналите не се обслужват: нито име, нито идентично съдържание
 const originals = [];
@@ -61,7 +61,8 @@ for (const f of pages) {
     if (!isLqip && /loading="lazy"/.test(tag) && /fetchpriority="high"/.test(tag)) err(`${rel}: lazy и high едновременно`);
   }
   for (const m of html.matchAll(/<picture>([\s\S]*?)<\/picture>/g)) {
-    if (!/type="image\/avif"/.test(m[1]) || !/type="image\/webp"/.test(m[1])) err(`${rel}: <picture> без AVIF/WebP`);
+    if (!/type="image\/avif"/.test(m[1])) err(`${rel}: <picture> без AVIF`);
+    if (!/<img[^>]*srcset="[^"]*\.webp/.test(m[1])) err(`${rel}: резервната <img> в <picture> не е WebP`);
     if (!/<img[^>]*srcset=/.test(m[1])) err(`${rel}: <img> в <picture> без srcset`);
     if (!/<img[^>]*sizes=/.test(m[1])) err(`${rel}: <img> в <picture> без sizes`);
   }
