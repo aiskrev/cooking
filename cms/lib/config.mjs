@@ -30,7 +30,7 @@ export const config = {
     publishQuality: 86,
   },
   comments: { maxBody: 2000, minBody: 3, maxName: 40, maxDepth: 3, memberMaxDepth: 1 },
-  releasesKept: 3,
+  releasesKept: Math.max(1, Number(env.RELEASES_KEPT) || 3), // колко публикувани версии се пазят (по ~1,5 GB всяка)
   // Профили на посетителите (отделни от администратора в /admin)
   members: {
     idleMs: 14 * 86400e3, // сесия без активност – 14 дни
