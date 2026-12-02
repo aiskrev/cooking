@@ -80,16 +80,16 @@
     const d = el.dataset;
     const pic = document.createElement('picture');
     const sizes = '100vw';
-    for (const [type, srcset] of [['image/avif', d.avif], ['image/webp', d.webp]] as const) {
+    for (const [type, srcset] of [['image/avif', d.avif]] as const) {
       if (!srcset) continue;
       const s = document.createElement('source');
       s.type = type; s.srcset = srcset; s.sizes = sizes;
       pic.appendChild(s);
     }
     const img = document.createElement('img');
-    img.srcset = d.jpeg ?? '';
+    img.srcset = d.webp ?? '';
     img.sizes = sizes;
-    img.src = (d.jpeg ?? '').split(' ')[0];
+    img.src = (d.webp ?? '').split(' ')[0];
     img.alt = d.alt ?? '';
     if (d.w) img.width = Number(d.w);
     if (d.h) img.height = Number(d.h);
