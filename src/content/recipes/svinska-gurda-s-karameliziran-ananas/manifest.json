@@ -187,6 +187,17 @@
       "batch": 5,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "18-dopalnitelen-8.webp": {
+      "sourceName": "Glistening Pork Belly with Grilled Pineapple-3.webp",
+      "sourceSha256": "18227fe822d067afc4149c8e7988b76cad6383355cb3fb199728a9a132a5dc3a",
+      "sourceIdx": 16274,
+      "sourceBytes": 1808080,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "3c988ec76695ce1e6ecf94b8d65e50ad29b2e83fa4f677afb953cffaf916231c",

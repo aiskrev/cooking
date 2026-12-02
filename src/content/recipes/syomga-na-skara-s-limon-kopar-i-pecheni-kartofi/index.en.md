@@ -53,6 +53,34 @@ photos:
     alt: "Grilled salmon: Grilled salmon with roast potatoes, asparagus and cherry tomatoes"
     caption: Grilled salmon with roast potatoes, asparagus and cherry tomatoes
     session: Photo session 6 (November 2026)
+  07-dopalnitelen-6.webp:
+    alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  08-dopalnitelen-7.webp:
+    alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation (2)"
+    caption: "An additional frame from the preparation (2)"
+    session: "Additional session"
+  09-dopalnitelen-8.webp:
+    alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation (3)"
+    caption: "An additional frame from the preparation (3)"
+    session: "Additional session"
+  10-dopalnitelen-9.webp:
+    alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation (4)"
+    caption: "An additional frame from the preparation (4)"
+    session: "Additional session"
+  11-dopalnitelen-10.webp:
+    alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-11.webp:
+    alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation (5)"
+    caption: "An additional frame from the preparation (5)"
+    session: "Additional session"
+  13-dopalnitelen-12.webp:
+    alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation (6)"
+    caption: "An additional frame from the preparation (6)"
+    session: "Additional session"
 mise:
   - Take the salmon out of the refrigerator 15 minutes before cooking and pat it dry with kitchen paper.
   - Halve the potatoes and dry them.

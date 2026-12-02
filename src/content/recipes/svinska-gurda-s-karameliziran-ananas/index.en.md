@@ -95,6 +95,10 @@ photos:
     alt: "Crisp pork belly with pineapple: Serving variation on a dark plate"
     caption: "Serving variation on a dark plate"
     session: Photo session 5 (November 2026)
+  18-dopalnitelen-8.webp:
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
 mise:
   - Pat the skin of the belly dry and score it in a 1 cm diamond pattern without reaching the meat.
   - Rub the salt into the skin and into the cuts; leave for 1 hour.

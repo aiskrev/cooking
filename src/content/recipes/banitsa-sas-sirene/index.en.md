@@ -190,6 +190,10 @@ photos:
     alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: A slice of village cheese banitsa (2)"
     caption: "A slice of village cheese banitsa (2)"
     session: "Additional session"
+  45-dopalnitelen-35.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
 mise:
   - Take the filo out of the refrigerator 30 minutes ahead – cold sheets break when unfolded.
   - Melt half of the butter and let it cool slightly; you will need the other half at the end.

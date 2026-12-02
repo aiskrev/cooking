@@ -38,6 +38,10 @@ photos:
   05-skaridi-stapka-6.webp:
     alt: "Prawns with beurre blanc: The prawns, served with the sauce"
     caption: The prawns, served with the sauce
+  06-dopalnitelen-1.webp:
+    alt: "Seared Prawns with Beurre Blanc: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
 mise:
   - Cut the butter for the sauce into cubes and return it to the refrigerator.
   - Chop the shallot as finely as possible; crush the garlic.

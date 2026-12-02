@@ -44,6 +44,18 @@ photos:
     alt: "Salt-baked beetroot: Variation with golden and red beetroot"
     caption: Variation with golden and red beetroot
     session: Photo session 5 (November 2026)
+  05-dopalnitelen-4.webp:
+    alt: "Salt-Baked Beetroot with Goat Curd, Sour Cherry, Caraway and Beet Jus: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  06-dopalnitelen-5.webp:
+    alt: "Salt-Baked Beetroot with Goat Curd, Sour Cherry, Caraway and Beet Jus: An additional frame from the preparation (2)"
+    caption: "An additional frame from the preparation (2)"
+    session: "Additional session"
+  07-dopalnitelen-6.webp:
+    alt: "Salt-Baked Beetroot with Goat Curd, Sour Cherry, Caraway and Beet Jus: An additional frame from the preparation (3)"
+    caption: "An additional frame from the preparation (3)"
+    session: "Additional session"
 mise:
   - Heat the oven to 190 °C.
   - Wash the beetroots without cutting off the roots and tails.

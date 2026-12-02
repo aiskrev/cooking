@@ -56,6 +56,30 @@ photos:
     alt: "Roasted carrots with sea buckthorn: Roasted carrots with sea buckthorn and pistachios on yoghurt"
     caption: Roasted carrots with sea buckthorn and pistachios on yoghurt
     session: Photo session 6 (November 2026)
+  08-dopalnitelen-7.webp:
+    alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  09-dopalnitelen-8.webp:
+    alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation (2)"
+    caption: "An additional frame from the preparation (2)"
+    session: "Additional session"
+  10-dopalnitelen-9.webp:
+    alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  11-dopalnitelen-10.webp:
+    alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation (3)"
+    caption: "An additional frame from the preparation (3)"
+    session: "Additional session"
+  12-dopalnitelen-11.webp:
+    alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation (4)"
+    caption: "An additional frame from the preparation (4)"
+    session: "Additional session"
+  13-dopalnitelen-12.webp:
+    alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation (5)"
+    caption: "An additional frame from the preparation (5)"
+    session: "Additional session"
 mise:
   - Scrub the carrots with a brush without peeling them; leave 2 cm of the stems.
   - Toast the pistachios in a dry pan and chop them roughly.

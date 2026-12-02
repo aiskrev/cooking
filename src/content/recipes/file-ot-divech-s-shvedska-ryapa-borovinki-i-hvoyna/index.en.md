@@ -94,6 +94,50 @@ photos:
     alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (5)"
     caption: "The ingredients laid out for cooking (5)"
     session: "Additional session"
+  17-dopalnitelen-9.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  18-dopalnitelen-10.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  19-dopalnitelen-11.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
+  20-dopalnitelen-12.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (4)"
+    caption: "The ingredients laid out for cooking (4)"
+    session: "Additional session"
+  21-dopalnitelen-13.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (5)"
+    caption: "The ingredients laid out for cooking (5)"
+    session: "Additional session"
+  22-dopalnitelen-14.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (6)"
+    caption: "The ingredients laid out for cooking (6)"
+    session: "Additional session"
+  23-dopalnitelen-15.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (7)"
+    caption: "The ingredients laid out for cooking (7)"
+    session: "Additional session"
+  24-dopalnitelen-16.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (8)"
+    caption: "The ingredients laid out for cooking (8)"
+    session: "Additional session"
+  25-dopalnitelen-17.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (9)"
+    caption: "The ingredients laid out for cooking (9)"
+    session: "Additional session"
+  26-dopalnitelen-18.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (10)"
+    caption: "The ingredients laid out for cooking (10)"
+    session: "Additional session"
+  27-dopalnitelen-19.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (11)"
+    caption: "The ingredients laid out for cooking (11)"
+    session: "Additional session"
 mise:
   - Take the meat out of the refrigerator 40 minutes before cooking.
   - Peel the swede; cut three quarters into pieces for the purée and the rest into 1.5 cm cubes.

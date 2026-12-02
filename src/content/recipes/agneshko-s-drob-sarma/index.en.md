@@ -135,6 +135,10 @@ photos:
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): A portion with yogurt sauce (2)"
     caption: "A portion with yogurt sauce (2)"
     session: "Additional session"
+  31-dopalnitelen-22.webp:
+    alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
 mise:
   - Take the leg of lamb out of the refrigerator an hour before roasting.
   - Cut the garlic into thick slivers and finely chop the spring onions and the herbs.

@@ -80,6 +80,14 @@ photos:
     alt: "Monkfish with chorizo and white beans: Searing and butter-basting the fish"
     caption: "Searing and butter-basting the fish"
     session: Photo session 5 (November 2026)
+  14-dopalnitelen-7.webp:
+    alt: "Monkfish with Crisp Chorizo, White Bean Purée and Saffron Broth: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  15-dopalnitelen-8.webp:
+    alt: "Monkfish with Crisp Chorizo, White Bean Purée and Saffron Broth: An additional frame from the preparation (2)"
+    caption: "An additional frame from the preparation (2)"
+    session: "Additional session"
 mise:
   - The day before, soak the beans in cold water.
   - Remove the grey membrane from the fish – it shrinks during searing and distorts the medallions.

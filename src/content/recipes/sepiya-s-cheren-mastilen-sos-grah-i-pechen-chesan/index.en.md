@@ -61,6 +61,22 @@ photos:
     alt: "Cuttlefish with black ink: Serving variation with charred lemon and peas"
     caption: Serving variation with charred lemon and peas
     session: Photo session 5 (November 2026)
+  09-dopalnitelen-3.webp:
+    alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: Making the sauce"
+    caption: "Making the sauce"
+    session: "Additional session"
+  10-dopalnitelen-4.webp:
+    alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: Making the sauce (2)"
+    caption: "Making the sauce (2)"
+    session: "Additional session"
+  11-dopalnitelen-5.webp:
+    alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-6.webp:
+    alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
 mise:
   - Roast the garlic bulb in foil at 180 °C for 40 minutes, until soft.
   - Halve the lemon and get a pan ready for charring.
