@@ -1,0 +1,59 @@
+---
+// Разширено филтриране + резултати. Панелът е <dialog>: на компютър стои постоянно отворен до резултатите (show()), на телефон е
+// долен лист (showModal()) с бутон „Покажи N рецепти“. Логиката (URL, брой, чипове) е в src/scripts/discovery.ts.
+// Семантика: в една група – „или“; между групите – „и“ (описана и на страницата).
+import { FACET_ORDER, type Discovery, type FacetKey } from '../../lib/discovery';
+import { href, t, tn, type Locale } from '../../i18n';
+interface Props { locale: Locale; d: Discovery }
+const { locale, d } = Astro.props;
+const dimLabel = (k: FacetKey) => t(locale, `disc.d.${k}` as any);
+---
+<section class="dfilters" id="filtri" aria-labelledby="df-title">
+  <div class="wrap">
+    <div class="dsec-head" data-reveal>
+      <h2 id="df-title">{t(locale, 'disc.f.heading')}</h2>
+      <p class="dsec-lead">{t(locale, 'disc.f.lead')}</p>
+      <p class="dsec-note">{t(locale, 'disc.f.semantics')}</p>
+    </div>
+    <noscript><p class="dnoscript" set:html={t(locale, 'disc.f.noscript', { recipes: href(locale, 'recipes') })} /></noscript>
+    <div class="dlayout" data-dlayout>
+      <div class="dpanel-wrap">
+        <button type="button" class="dbtn dbtn-ghost dfilter-open" data-open aria-haspopup="dialog" aria-controls="df-dialog" hidden>
+          <span>{t(locale, 'disc.f.open')}</span><span class="dbadge" data-badge hidden></span>
+        </button>
+        <dialog id="df-dialog" class="dpanel" aria-labelledby="df-dtitle" data-dialog>
+          <div class="dpanel-head">
+            <h3 id="df-dtitle">{t(locale, 'disc.f.open')}</h3>
+            <button type="button" class="dpanel-close" data-close aria-label={t(locale, 'disc.f.close')}>×</button>
+          </div>
+          <form class="dpanel-body" data-form autocomplete="off">
+            {FACET_ORDER.filter((k) => d.facets[k].length > 0).map((k) => (
+              <fieldset class="dfs" data-facet={k}>
+                <legend>{dimLabel(k)}</legend>
+                <div class="dopts">
+                  {d.facets[k].map((o) => (
+                    <label class="dopt"><input type="checkbox" name={k} value={o.id} /><span class="dopt-l">{o.label}</span><span class="dopt-c">{o.count}</span></label>
+                  ))}
+                </div>
+              </fieldset>
+            ))}
+          </form>
+          <div class="dpanel-foot">
+            <button type="button" class="dbtn dbtn-ghost" data-clear-all>{t(locale, 'disc.f.clear')}</button>
+            <button type="button" class="dbtn dbtn-primary" data-apply data-one={t(locale, 'disc.f.apply.one')} data-other={t(locale, 'disc.f.apply.other', { n: '{n}' })}>{tn(locale, 'disc.f.apply', d.total)}</button>
+          </div>
+        </dialog>
+      </div>
+      <div class="dresults" id="rezultati" tabindex="-1" aria-labelledby="dr-title">
+        <h3 id="dr-title" class="sr-only">{t(locale, 'disc.f.results')}</h3>
+        <ul class="dchips" aria-label={t(locale, 'disc.f.selected')} data-chips hidden></ul>
+        <p class="dcount" role="status" aria-live="polite" data-count>{tn(locale, 'disc.f.found', d.total)}</p>
+        <div class="dstate" data-loading hidden>{t(locale, 'disc.f.loading')}</div>
+        <div class="dstate dstate-error" data-error hidden><p>{t(locale, 'disc.f.error')}</p><button type="button" class="dbtn dbtn-ghost" data-retry>{t(locale, 'disc.search.retry')}</button></div>
+        <div class="dstate" data-empty hidden><p><strong>{t(locale, 'disc.f.none')}</strong></p><p>{t(locale, 'disc.f.none.hint')}</p><button type="button" class="dbtn dbtn-ghost" data-clear-all>{t(locale, 'disc.f.clear')}</button></div>
+        <ul class="dgrid" data-grid></ul>
+        <p class="dmore"><button type="button" class="dbtn dbtn-ghost" data-more hidden>{t(locale, 'disc.f.more')}</button></p>
+      </div>
+    </div>
+  </div>
+</section>

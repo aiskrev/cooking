@@ -1,53 +1,160 @@
 ---
+// Страница „Категории и етикети“ – редакционно откриване на рецепти (одобрен редизайн, 02.12.2026).
+// Данните идват от getDiscovery(): стабилни фасети, изведени само от наличните данни на рецептите; броят винаги е изчислен, не записан.
+import '../styles/discovery.css';
 import Base from '../layouts/Base.astro';
-import CategoryTiles from '../components/CategoryTiles.astro';
-import { getRecipes, getCategories, getTags } from '../lib/recipes';
-import { href, t, localeInfo, type Locale } from '../i18n';
+import Hero from '../components/discovery/Hero.astro';
+import DiscoverySearch from '../components/discovery/DiscoverySearch.astro';
+import DCard from '../components/discovery/DCard.astro';
+import FilterPanel from '../components/discovery/FilterPanel.astro';
+import TagDirectory from '../components/discovery/TagDirectory.astro';
+import { getDiscovery, discoveryUrl, pickPhoto, pinnedIds, recipesIn, type FacetKey } from '../lib/discovery';
+import { href, t, tn, type Locale, type UiKey } from '../i18n';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
-const recipes = await getRecipes(locale);
-const categories = getCategories(recipes, locale);
-const tags = getTags(recipes, locale);
-// Най-често срещаните етикети отгоре; под тях всички етикети по азбучен ред, групирани по първа буква (всички остават връзки)
-const intl = localeInfo[locale].intl;
-const popular = [...tags].sort((a, b) => b.recipes.length - a.recipes.length || a.name.localeCompare(b.name, intl)).slice(0, 14);
-const groups = new Map<string, typeof tags>();
-for (const x of [...tags].sort((a, b) => a.name.localeCompare(b.name, intl))) {
-  const letter = x.name.trim().charAt(0).toLocaleUpperCase(intl);
-  groups.set(letter, [...(groups.get(letter) ?? []), x]);
-}
+const d = await getDiscovery(locale);
+const used = new Set<string>();
+const count = (n: number) => tn(locale, 'category.count', n);
+const opt = (k: FacetKey, id: string) => d.facets[k].find((o) => o.id === id);
+
+// ---- Герой: снимка на готово ястие ----
+const heroPick = pickPhoto(d, recipesIn(d, 'style', 'fine'), used, pinnedIds.hero);
+
+// ---- Две водещи колекции ----
+const trad = opt('style', 'traditional');
+const fine = opt('style', 'fine');
+const tradPick = trad ? pickPhoto(d, recipesIn(d, 'style', 'traditional'), used, pinnedIds.traditional) : {};
+const finePick = fine ? pickPhoto(d, recipesIn(d, 'style', 'fine'), used, pinnedIds.fine) : {};
+
+// ---- Вид ястие (бенто) ----
+const dishOrder = ['mains', 'desserts', 'starters', 'pastry', 'soups', 'salads', 'breakfast', 'sides'];
+const dishes = [...d.facets.dish].sort((a, b) => dishOrder.indexOf(a.id) - dishOrder.indexOf(b.id));
+const dishCards = dishes.map((o, i) => ({ o, pick: pickPhoto(d, recipesIn(d, 'dish', o.id), used), size: i === 0 ? 'xl' : i < 3 ? 'lg' : 'md' }) as const);
+
+// ---- Кухни ----
+const cuisineCards = d.facets.cuisine.map((o) => ({ o, pick: pickPhoto(d, recipesIn(d, 'cuisine', o.id), used) }));
+// ---- Основен продукт ----
+const ingCards = d.facets.ingredient.map((o) => ({ o, pick: pickPhoto(d, recipesIn(d, 'ingredient', o.id), used) }));
+// ---- Стилове и техники ----
+const styleCards = d.facets.style.map((o) => ({ o, pick: pickPhoto(d, recipesIn(d, 'style', o.id), used) }));
+const techs = d.facets.technique;
+// ---- Редакционни колекции (само от наличните данни) ----
+const has = (id: string, k: FacetKey, v: string) => d.facetsOf.get(id)![k].includes(v);
+const both = (a: [FacetKey, string], b: [FacetKey, string]) => d.recipes.filter((r) => has(r.id, a[0], a[1]) && has(r.id, b[0], b[1]));
+const editorial = [
+  { key: 'desserts', list: both(['dish', 'desserts'], ['style', 'fine']), url: discoveryUrl(locale, { dish: ['desserts'], style: ['fine'] }) },
+  { key: 'seafood', list: d.recipes.filter((r) => has(r.id, 'style', 'fine') && (has(r.id, 'ingredient', 'fish') || has(r.id, 'ingredient', 'seafood'))), url: discoveryUrl(locale, { style: ['fine'], ingredient: ['fish', 'seafood'] }) },
+  { key: 'festive', list: recipesIn(d, 'occasion', 'festive'), url: discoveryUrl(locale, { occasion: ['festive'] }) },
+  { key: 'recent', list: d.recipes.slice(0, 12), url: href(locale, 'recipes') },
+].filter((c) => c.list.length > 0).map((c) => ({ ...c, pick: pickPhoto(d, c.list, used) }));
+
+const heroRecipe = heroPick.recipe;
+const hrefOf = (id: string) => href(locale, 'recipes', id);
+const strings: Record<string, string> = {};
+const need = ['disc.search.loading', 'disc.search.error', 'disc.search.retry', 'disc.search.none', 'disc.search.count.one', 'disc.search.count.other', 'disc.search.all', 'disc.g.recipes', 'disc.g.ingredients', 'disc.g.categories', 'disc.g.dishes', 'disc.g.cuisines', 'disc.g.styles', 'disc.g.techniques', 'disc.g.tags', 'disc.f.found.one', 'disc.f.found.other', 'disc.f.remove', 'disc.f.apply.one', 'disc.f.apply.other', 'disc.f.open', 'disc.f.clear', 'disc.f.loading', 'disc.f.error', 'category.count.one', 'category.count.other', 'disc.d.dish', 'disc.d.cuisine', 'disc.d.ingredient', 'disc.d.style', 'disc.d.technique', 'disc.d.diet', 'disc.d.season', 'disc.d.occasion', 'disc.d.difficulty', 'disc.d.time'] as UiKey[];
+for (const k of need) strings[k] = t(locale, k);
+const dims = Object.fromEntries((['dish', 'cuisine', 'ingredient', 'style', 'technique', 'diet', 'season', 'occasion', 'difficulty', 'time'] as FacetKey[]).map((k) => [k, t(locale, `disc.d.${k}` as UiKey)]));
+const routes = { recipes: href(locale, 'recipes'), tags: href(locale, 'tags'), categories: href(locale, 'categories'), search: href(locale, 'search') };
+const site = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.pathname;
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: t(locale, 'disc.meta.title'), description: t(locale, 'disc.meta.description'), url: site, inLanguage: locale },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t(locale, 'breadcrumb.home'), item: Astro.site ? new URL(href(locale), Astro.site).href : href(locale) },
+    { '@type': 'ListItem', position: 2, name: t(locale, 'nav.categories'), item: site },
+  ] },
+];
 ---
-<Base locale={locale} title={t(locale, 'categories.title')} description={t(locale, 'categories.description')} alt={{ bg: href('bg', 'categories'), en: href('en', 'categories') }}>
-  <div class="wrap">
-    <div class="page-head"><h1>{t(locale, 'categories.heading')}</h1></div>
-    <section class="section" aria-labelledby="h-c">
-      <div class="section-head"><h2 id="h-c">{t(locale, 'nav.categories')}</h2></div>
-      <CategoryTiles locale={locale} categories={categories} />
-    </section>
-    {tags.length > 0 && (
-      <section class="section" aria-labelledby="h-t">
-        <div class="section-head"><h2 id="h-t">{t(locale, 'recipe.tagsHeading')}</h2></div>
-        <h3 class="session">{t(locale, 'categories.popular')}</h3>
-        <ul class="chips big">
-          {popular.map((x) => (
-            <li><a href={href(locale, 'tags', x.slug)}>{x.name}<span class="count">{x.recipes.length}</span></a></li>
-          ))}
-        </ul>
-        <h3 class="session">{t(locale, 'categories.az')}</h3>
-        <div class="tag-groups">
-          {[...groups.entries()].map(([letter, list]) => (
-            <div class="tag-group">
-              <p class="tag-letter" aria-hidden="true">{letter}</p>
-              <ul>
-                {list.map((x) => (
-                  <li><a href={href(locale, 'tags', x.slug)}><span>{x.name}</span><span class="count">{x.recipes.length}</span></a></li>
-                ))}
-              </ul>
-            </div>
-          ))}
+<Base locale={locale} title={t(locale, 'disc.meta.title')} description={t(locale, 'disc.meta.description')} alt={{ bg: href('bg', 'categories'), en: href('en', 'categories') }} jsonLd={jsonLd}>
+  <div class="disc" data-disc data-index={`${href(locale)}discovery.json`} data-locale={locale}>
+    <Hero locale={locale} photo={heroPick.photo} recipeTitle={heroRecipe?.data.title} recipeHref={heroRecipe ? hrefOf(heroRecipe.id) : undefined} total={d.total} />
+    <DiscoverySearch locale={locale} />
+
+    {(trad || fine) && (
+      <section class="dsec" aria-labelledby="dc-title">
+        <div class="wrap">
+          <div class="dsec-head" data-reveal><h2 id="dc-title">{t(locale, 'disc.col.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.col.lead')}</p></div>
+          <ul class="dsig" data-reveal-group>
+            {trad && <li><DCard locale={locale} size="xl" href={discoveryUrl(locale, { style: ['traditional'] })} title={t(locale, 'disc.col.trad.title')} text={t(locale, 'disc.col.trad.text')} count={count(trad.count)} photo={tradPick.photo} sizes="(min-width: 64rem) 50vw, 100vw" widths={[800, 1120]} /></li>}
+            {fine && <li><DCard locale={locale} size="xl" href={discoveryUrl(locale, { style: ['fine'] })} title={t(locale, 'disc.col.fine.title')} text={t(locale, 'disc.col.fine.text')} count={count(fine.count)} photo={finePick.photo} sizes="(min-width: 64rem) 50vw, 100vw" widths={[800, 1120]} /></li>}
+          </ul>
         </div>
       </section>
     )}
+
+    <section class="dsec" id="vid-yastie" aria-labelledby="dd-title">
+      <div class="wrap">
+        <div class="dsec-head" data-reveal><h2 id="dd-title">{t(locale, 'disc.dish.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.dish.lead')}</p></div>
+        <ul class="dbento" data-reveal-group>
+          {dishCards.map(({ o, pick, size }) => (
+            <li><DCard locale={locale} size={size} href={o.href ?? discoveryUrl(locale, { dish: [o.id] })} title={o.label} count={count(o.count)} photo={pick.photo} sizes={size === 'xl' ? '(min-width: 64rem) 50vw, 100vw' : '(min-width: 64rem) 25vw, 50vw'} /></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
+    {cuisineCards.length > 0 && (
+      <section class="dsec" aria-labelledby="dk-title">
+        <div class="wrap">
+          <div class="dsec-head" data-reveal><h2 id="dk-title">{t(locale, 'disc.cui.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.cui.lead')}</p></div>
+          <ul class="dcuis" data-reveal-group>
+            {cuisineCards.map(({ o, pick }) => <li><DCard locale={locale} size="md" href={discoveryUrl(locale, { cuisine: [o.id] })} title={o.label} count={count(o.count)} photo={pick.photo} sizes="(min-width: 64rem) 20vw, 45vw" /></li>)}
+          </ul>
+        </div>
+      </section>
+    )}
+
+    {ingCards.length > 0 && (
+      <section class="dsec" aria-labelledby="di-title">
+        <div class="wrap">
+          <div class="dsec-head" data-reveal>
+            <div><h2 id="di-title">{t(locale, 'disc.ing.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.ing.lead')}</p></div>
+            <a class="dlink" href="#filtri">{t(locale, 'disc.ing.all')}<span class="btn-arrow" aria-hidden="true">→</span></a>
+          </div>
+          <ul class="ding" data-reveal-group>
+            {ingCards.map(({ o, pick }) => <li><DCard locale={locale} size="sm" href={discoveryUrl(locale, { ingredient: [o.id] })} title={o.label} count={count(o.count)} photo={pick.photo} sizes="(min-width: 64rem) 16vw, 45vw" widths={[480]} /></li>)}
+          </ul>
+        </div>
+      </section>
+    )}
+
+    {(styleCards.length > 0 || techs.length > 0) && (
+      <section class="dsec" aria-labelledby="ds2-title">
+        <div class="wrap">
+          <div class="dsec-head" data-reveal><h2 id="ds2-title">{t(locale, 'disc.sty.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.sty.lead')}</p></div>
+          <div class="dstyles">
+            <ul class="dstyle-cards" data-reveal-group>
+              {styleCards.map(({ o, pick }) => <li><DCard locale={locale} size="md" href={discoveryUrl(locale, { style: [o.id] })} title={o.label} count={count(o.count)} photo={pick.photo} sizes="(min-width: 64rem) 22vw, 90vw" /></li>)}
+            </ul>
+            <div class="dtech">
+              <h3>{t(locale, 'disc.tech.heading')}</h3>
+              <ul class="dtech-list" data-reveal-group>
+                {techs.map((o) => <li><a href={discoveryUrl(locale, { technique: [o.id] })}><span>{o.label}</span><span class="dtech-c">{o.count}</span></a></li>)}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    )}
+
+    {editorial.length > 0 && (
+      <section class="dsec" aria-labelledby="de-title">
+        <div class="wrap">
+          <div class="dsec-head" data-reveal><h2 id="de-title">{t(locale, 'disc.ed.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.ed.lead')}</p></div>
+          <ul class="ded" data-reveal-group>
+            {editorial.map((c) => <li><DCard locale={locale} size="lg" href={c.url} title={t(locale, `disc.ed.${c.key}` as UiKey)} count={count(c.list.length)} photo={c.pick.photo} sizes="(min-width: 64rem) 25vw, 90vw" /></li>)}
+          </ul>
+        </div>
+      </section>
+    )}
+
+    <FilterPanel locale={locale} d={d} />
+    <TagDirectory locale={locale} d={d} />
+
+    <script type="application/json" id="d-i18n" set:html={JSON.stringify({ strings, dims, routes }).replace(/</g, '\u003c')} />
   </div>
 </Base>
+
+<script>
+  import '../scripts/discovery';
+</script>

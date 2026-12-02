@@ -1,0 +1,28 @@
+---
+// Кинематографичен редакционен герой: снимка на готово ястие (не на подготовка), мек градиент, надпис, заглавие, описание и две връзки.
+// Работи без JavaScript; движението е само CSS (поява) и спира при prefers-reduced-motion.
+import Photo from '../Photo.astro';
+import type { Photo as PhotoT } from '../../lib/recipes';
+import { href as url, t, tn, type Locale } from '../../i18n';
+interface Props { locale: Locale; photo?: PhotoT; recipeTitle?: string; recipeHref?: string; total: number }
+const { locale, photo, recipeTitle, recipeHref, total } = Astro.props;
+---
+<section class="dhero" aria-labelledby="dh-title">
+  <div class="dhero-media" aria-hidden={photo ? undefined : 'true'}>
+    {photo && <Photo photo={{ ...photo, alt: '' }} locale={locale} eager sizes="100vw" widths={[800, 1120, 1600]} />}
+  </div>
+  <div class="dhero-shade" aria-hidden="true"></div>
+  <div class="wrap dhero-inner">
+    <p class="dhero-eyebrow">{t(locale, 'disc.hero.eyebrow')}</p>
+    <h1 id="dh-title" class="dhero-title">{t(locale, 'disc.hero.title')}</h1>
+    <p class="dhero-lead">{t(locale, 'disc.hero.lead')}</p>
+    <p class="dhero-actions">
+      <a class="dbtn dbtn-primary" href={url(locale, 'recipes')}>{t(locale, 'disc.hero.cta1')}<span class="btn-arrow" aria-hidden="true">→</span></a>
+      <a class="dbtn dbtn-ghost" href="#vid-yastie">{t(locale, 'disc.hero.cta2')}</a>
+    </p>
+    <p class="dhero-meta">
+      <span class="dhero-count">{tn(locale, 'category.count', total)}</span>
+      {recipeTitle && recipeHref && <a class="dhero-credit" href={recipeHref}>{t(locale, 'disc.hero.credit', { title: recipeTitle })}</a>}
+    </p>
+  </div>
+</section>

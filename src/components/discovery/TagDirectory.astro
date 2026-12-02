@@ -1,0 +1,60 @@
+---
+// Пълният указател на етикетите: най-използваните отгоре, останалото – в свита секция с търсене, групиране по вид и азбучна навигация.
+// Всички връзки са в HTML (обхождат се и без отваряне); сгъването е само визуално.
+import { collator, type Discovery, type TagType } from '../../lib/discovery';
+import { href, t, tn, localeInfo, type Locale } from '../../i18n';
+interface Props { locale: Locale; d: Discovery }
+const { locale, d } = Astro.props;
+const intl = localeInfo[locale].intl;
+const col = collator(locale);
+const TYPES: TagType[] = ['ingredient', 'dish', 'technique', 'cuisine', 'season', 'diet'];
+const present = TYPES.filter((x) => d.tags.some((tg) => tg.type === x));
+const top = [...d.tags].sort((a, b) => b.c - a.c || col.compare(a.n, b.n)).slice(0, 24);
+const sorted = [...d.tags].sort((a, b) => col.compare(a.n, b.n));
+const groups = new Map<string, typeof sorted>();
+for (const x of sorted) {
+  const letter = x.n.trim().charAt(0).toLocaleUpperCase(intl);
+  groups.set(letter, [...(groups.get(letter) ?? []), x]);
+}
+const letterId = (l: string) => `l-${[...l].map((c) => c.codePointAt(0)!.toString(16)).join('')}`;
+---
+<section class="dtags" id="etiketi-ukazatel" aria-labelledby="dt-title" data-dtags>
+  <div class="wrap">
+    <div class="dsec-head" data-reveal>
+      <h2 id="dt-title">{t(locale, 'disc.tags.heading')}</h2>
+      <p class="dsec-lead">{t(locale, 'disc.tags.lead')}</p>
+    </div>
+    <h3 class="dsub">{t(locale, 'disc.tags.top')}</h3>
+    <ul class="dchip-list">
+      {top.map((x) => <li><a href={href(locale, 'tags', x.s)}>{x.n}<span class="dchip-c">{x.c}</span></a></li>)}
+    </ul>
+    <details class="dtags-all" data-alltags>
+      <summary><span>{t(locale, 'disc.tags.toggle', { n: d.tags.length })}</span><span class="dsum-i" aria-hidden="true"></span></summary>
+      <div class="dtags-tools">
+        <div class="dtags-search">
+          <label for="dt-q">{t(locale, 'disc.tags.search')}</label>
+          <input id="dt-q" type="search" autocomplete="off" placeholder={t(locale, 'disc.tags.placeholder')} data-tagq />
+        </div>
+        <fieldset class="dtags-types" data-types hidden>
+          <legend>{t(locale, 'disc.tags.type')}</legend>
+          <label class="dopt"><input type="radio" name="tt" value="" checked /><span class="dopt-l">{t(locale, 'disc.tags.all')}</span></label>
+          {present.map((x) => <label class="dopt"><input type="radio" name="tt" value={x} /><span class="dopt-l">{t(locale, `disc.tt.${x}` as any)}</span></label>)}
+        </fieldset>
+        <nav class="dtags-letters" aria-label={t(locale, 'disc.tags.letters')}>
+          {[...groups.keys()].map((l) => <a href={`#${letterId(l)}`}>{l}</a>)}
+        </nav>
+      </div>
+      <p class="dstate" data-nomatch hidden>{t(locale, 'disc.tags.nomatch')}</p>
+      <div class="dtags-az">
+        {[...groups.entries()].map(([l, list]) => (
+          <section class="dtg" id={letterId(l)} data-letter aria-label={l}>
+            <h4 aria-hidden="true">{l}</h4>
+            <ul>
+              {list.map((x) => <li data-name={x.n.toLocaleLowerCase(intl)} data-type={x.type}><a href={href(locale, 'tags', x.s)}><span>{x.n}</span><span class="dchip-c">{x.c}</span></a></li>)}
+            </ul>
+          </section>
+        ))}
+      </div>
+    </details>
+  </div>
+</section>

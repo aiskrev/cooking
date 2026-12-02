@@ -161,6 +161,7 @@ a:hover { text-decoration-thickness: 0.12em; }
 .theme-toggle[aria-pressed='true'] { background: var(--surface-2); border-color: var(--line-strong); }
 @media (max-width: 720px) { .brand { flex: 1 1 11rem; min-width: 0; } }
 @media (max-width: 560px) { .header-tools { gap: 0.35rem; } .lang-switch a { min-width: 38px; } .theme-toggle { padding: 0 0.6rem; font-size: 0.82rem; } .main-nav ul { flex-wrap: nowrap; } }
+@media (max-width: 22.5rem) { .main-nav ul { flex-wrap: wrap; justify-content: center; } .main-nav a { padding: 0 0.35rem; } } /* 320–360 px: петте връзки на менюто се пренасят на втори ред вместо да излизат извън екрана */
 @media (max-width: 560px) {
   .main-nav { order: 3; margin-left: 0; width: 100%; border-top: 1px solid var(--line); }
   .main-nav ul { gap: 0; justify-content: space-between; }

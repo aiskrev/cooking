@@ -1,0 +1,24 @@
+---
+// Карта със снимка на ястие: цялата карта е една връзка (без вложени бутони). Без подходяща снимка – обмислен марков заместител
+// (без чужда снимка). Задържане и фокус: плавно увеличение на снимката, златна рамка и преместване на стрелката.
+import Photo from '../Photo.astro';
+import type { Photo as PhotoT } from '../../lib/recipes';
+import type { Locale } from '../../i18n';
+interface Props {
+  locale: Locale; href: string; title: string; count?: string; text?: string; photo?: PhotoT; size?: 'lg' | 'md' | 'sm' | 'xl'; eager?: boolean; sizes?: string; widths?: number[];
+}
+const { locale, href, title, count, text, photo, size = 'md', eager = false, sizes = '(min-width: 64rem) 33vw, 90vw', widths = [480, 800] } = Astro.props;
+---
+<a class={`dcard dcard-${size}${photo ? '' : ' dcard-nophoto'}`} href={href}>
+  <span class="dcard-media">
+    {photo
+      ? <Photo photo={{ ...photo, alt: '' }} locale={locale} sizes={sizes} widths={widths} eager={eager} />
+      : <span class="dcard-fallback" aria-hidden="true">{[...title][0]}</span>}
+  </span>
+  <span class="dcard-body">
+    <span class="dcard-title">{title}</span>
+    {text && <span class="dcard-text">{text}</span>}
+    {count && <span class="dcard-count">{count}</span>}
+  </span>
+  <span class="dcard-arrow" aria-hidden="true">→</span>
+</a>
