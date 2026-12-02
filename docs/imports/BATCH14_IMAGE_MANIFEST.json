@@ -446,97 +446,6 @@
       ]
     },
     {
-      "slug": "byala-asperzha-sas-smurchkuli",
-      "titleBg": "Бяла аспержа с масло, смръчкули и лешници",
-      "titleEn": "White Asparagus with Butter, Morels and Hazelnuts",
-      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
-      "imageCount": 13,
-      "urls": {
-        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/byala-asperzha-sas-smurchkuli/",
-        "en": "https://recipes.ai-commercestudio.com/en/recipes/byala-asperzha-sas-smurchkuli/"
-      },
-      "photos": [
-        {
-          "file": "01-byala-stapka-1.webp",
-          "source": "Gourmet Asparagus and Morel Ingredients-6.webp",
-          "role": "extra",
-          "sha256": "f2a6c6bae5d47789bc9e13f32d27aebe1b0ca02c5fb821ae5317a5509f8ea7fb"
-        },
-        {
-          "file": "02-byala-stapka-2.webp",
-          "source": "Professional Asparagus Peeling Prep-8.webp",
-          "role": "extra",
-          "sha256": "159840154139663329b53e0d205973b539abe8273596b1d9150de3fb766d79ac"
-        },
-        {
-          "file": "03-byala-stapka-3.webp",
-          "source": "Gourmet White Asparagus Preparation-9.webp",
-          "role": "extra",
-          "sha256": "a02ebfbb6c0f8f206720a40bc967df74717bba0109304d751149051794adab46"
-        },
-        {
-          "file": "04-byala-stapka-4.webp",
-          "source": "Golden Buttered Asparagus Broth-10.webp",
-          "role": "extra",
-          "sha256": "4b70690354431860cc774dd4eaf0b12f71bbe13d3826460c2a0108b0e2049171"
-        },
-        {
-          "file": "05-byala-stapka-5.webp",
-          "source": "Golden Butter-Sautéed Morels with Tarragon-13.webp",
-          "role": "extra",
-          "sha256": "d0f49edf4e7e764612e6d0ae3c566c54a9eed7efa1ab7ecac10bcff6955f445c"
-        },
-        {
-          "file": "06-byala-stapka-6.webp",
-          "source": "Creamy Morel Mushroom Sauce-14.webp",
-          "role": "extra",
-          "sha256": "39f4d4fe2bb955027ae510dba0f5ea30697bb529e4882678b3a1466aa42cea4a"
-        },
-        {
-          "file": "07-byala-stapka-7.webp",
-          "source": "Buttery White Asparagus with Tarragon-11.webp",
-          "role": "extra",
-          "sha256": "c30324a51979e76aa25304bcc508f82873d5baf73d7f4a422f0a668009c5c4ac"
-        },
-        {
-          "file": "08-dopalnitelen-1.webp",
-          "source": "Rustic Asparagus Mise en Place-1.webp",
-          "role": "extra",
-          "sha256": "19dd3b6cccdf705123a6b8454bfedb308f92a2d2f70bb54bad7ba89398c63e9e"
-        },
-        {
-          "file": "09-dopalnitelen-2.webp",
-          "source": "Golden Wine Pour Over Morels-2.webp",
-          "role": "extra",
-          "sha256": "a730b0ea51bb5c5dcfcbc79fec019323e834e381cb1420d7f84017bdc9ef5e56"
-        },
-        {
-          "file": "10-dopalnitelen-3.webp",
-          "source": "Gourmet Asparagus and Morel Still Life-4.webp",
-          "role": "extra",
-          "sha256": "88d31035f4e79f43940fa53e5b09da9ef0ad5ab3c47b81b44e346889ee8229ae"
-        },
-        {
-          "file": "11-dopalnitelen-4.webp",
-          "source": "Buttery Morels with Fresh Herbs-12.webp",
-          "role": "extra",
-          "sha256": "380a74f12544796bd3d608aecedf1e355471f00ead369e40f66f65250220d34a"
-        },
-        {
-          "file": "12-dopalnitelen-5.webp",
-          "source": "Creamy Morels in Copper Pan-15.webp",
-          "role": "extra",
-          "sha256": "57d3bf539a7d2df9b3b500a99f7e1d1aaf5f083733623cdf9cf933a67266f55d"
-        },
-        {
-          "file": "13-gotovo-yastie.webp",
-          "source": "Rustic Asparagus and Morel Mise en Place-7.webp",
-          "role": "extra",
-          "sha256": "b6485ceaa27ade62f8a37e835c1d15308a34695ee6851d14c19668964b590be2"
-        }
-      ]
-    },
-    {
       "slug": "chushki-byurek",
       "titleBg": "Чушки бюрек",
       "titleEn": "Chushki Byurek — Breaded Peppers Stuffed with Cheese",
@@ -766,30 +675,12 @@
       "titleBg": "Филе от дивеч с пюре и глазирана шведска ряпа, сос от боровинки и хвойна и смърчови връхчета",
       "titleEn": "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips",
       "status": "OWNER_REQUESTED_EXTRA_FRAMES",
-      "imageCount": 8,
+      "imageCount": 5,
       "urls": {
         "bg": "https://recipes.ai-commercestudio.com/bg/recepti/file-ot-divech-s-shvedska-ryapa-borovinki-i-hvoyna/",
         "en": "https://recipes.ai-commercestudio.com/en/recipes/file-ot-divech-s-shvedska-ryapa-borovinki-i-hvoyna/"
       },
       "photos": [
-        {
-          "file": "01-file-stapka-1.webp",
-          "source": "Gourmet Bison Mise en Place-4 (1).webp",
-          "role": "extra",
-          "sha256": "db50c283a840d3b87e964b699cc2b915d42984b7468512f1f1093ec0266f02fd"
-        },
-        {
-          "file": "08-dopalnitelen-1.webp",
-          "source": "Gourmet Game Meat Preparation Still Life-1 (1).webp",
-          "role": "extra",
-          "sha256": "0bc71eb2b1d00c0fa1f0040f41449e2fdb3c3238bf877545ff3902855d329032"
-        },
-        {
-          "file": "09-dopalnitelen-2.webp",
-          "source": "Gourmet Bison Roast Preparation-8 (1).webp",
-          "role": "extra",
-          "sha256": "b5bfa7b75e37d570026f5cd2ad36e67b50cb7768c75a75d468d94ee20d82be2a"
-        },
         {
           "file": "12-dopalnitelen-4.webp",
           "source": "Gourmet Beef Tenderloin with Rustic Ingredients-1.webp",
@@ -1127,79 +1018,6 @@
           "source": "Rustic Balkan Meat Patty Preparation-12.webp",
           "role": "extra",
           "sha256": "13082ac73e144594fd8cc0c8e8567be8084f0130df599e5d9bf132cd997cd2e2"
-        }
-      ]
-    },
-    {
-      "slug": "leko-osolena-syomga-s-kiselets-tsvekle-i-hayver",
-      "titleBg": "Леко осолена сьомга с киселец, цвекло, ферментирала сметана и хайвер от сьомга",
-      "titleEn": "Lightly Cured Salmon with Sorrel, Beetroot, Cultured Cream and Salmon Roe",
-      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
-      "imageCount": 10,
-      "urls": {
-        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/leko-osolena-syomga-s-kiselets-tsvekle-i-hayver/",
-        "en": "https://recipes.ai-commercestudio.com/en/recipes/leko-osolena-syomga-s-kiselets-tsvekle-i-hayver/"
-      },
-      "photos": [
-        {
-          "file": "01-leko-stapka-1.webp",
-          "source": "ChatGPT Image Nov 24, 2026, 10_01_45 AM-1.webp",
-          "role": "extra",
-          "sha256": "2a9d49766a9cfea1f675a9e2f621850099ff15267f335f846a79b53e5b043b6e"
-        },
-        {
-          "file": "02-leko-stapka-2.webp",
-          "source": "ChatGPT Image Nov 24, 2026, 10_01_46 AM-2.webp",
-          "role": "extra",
-          "sha256": "81c2fe3b5d7a1053c2d447221b0cdfc26612ce591d22042c3df598ecc6910156"
-        },
-        {
-          "file": "03-leko-stapka-3.webp",
-          "source": "ChatGPT Image Nov 24, 2026, 10_01_47 AM-3.webp",
-          "role": "extra",
-          "sha256": "0a0ea4aba6c53c8dd1b0dfa4766ac2cddf6b1ccdc20701b989dd6e6d51e0a26b"
-        },
-        {
-          "file": "04-leko-stapka-4.webp",
-          "source": "ChatGPT Image Nov 24, 2026, 10_01_48 AM-4.webp",
-          "role": "extra",
-          "sha256": "eda2de239cbfbe7d6803c578efa3331fb4af214bd917b1719da65157cd3cc639"
-        },
-        {
-          "file": "05-leko-stapka-5.webp",
-          "source": "ChatGPT Image Nov 24, 2026, 10_01_49 AM-5.webp",
-          "role": "extra",
-          "sha256": "02cf9c895d4cddf27e0161bc86c9f61dccda14ca209efa4c61dd288b18ed0725"
-        },
-        {
-          "file": "06-leko-stapka-6.webp",
-          "source": "ChatGPT Image Nov 24, 2026, 10_01_51 AM-6.webp",
-          "role": "extra",
-          "sha256": "0fd50c73743020aa045bebfeb1d7b14ae87150bb6babd55a9dae089d5dd431aa"
-        },
-        {
-          "file": "07-leko-stapka-7.webp",
-          "source": "ChatGPT Image Nov 24, 2026, 10_01_52 AM-7.webp",
-          "role": "extra",
-          "sha256": "8d51eb3f5a562286442c643e98e18d1c0a54b84d2437aac18761d2325a1a426d"
-        },
-        {
-          "file": "08-leko-stapka-8.webp",
-          "source": "ChatGPT Image Nov 24, 2026, 10_01_53 AM-8.webp",
-          "role": "extra",
-          "sha256": "17845846d3f7e813ac93fb6c053ef6206261eda2d2c1c819010a0cd6be2eec24"
-        },
-        {
-          "file": "09-dopalnitelen-1.webp",
-          "source": "ChatGPT Image Nov 24, 2026, 10_01_55 AM-10.webp",
-          "role": "extra",
-          "sha256": "0907852f63a68aa29b0854a1c688ffda0d68c968dd30b7f6ca83bf22856e9f95"
-        },
-        {
-          "file": "10-gotovo-yastie.webp",
-          "source": "ChatGPT Image Nov 24, 2026, 10_01_54 AM-9.webp",
-          "role": "extra",
-          "sha256": "9650b595fee59825ab7f13b260741bd54e3f23a411cbc98d59d1b869b7b61a59"
         }
       ]
     },
@@ -2086,31 +1904,6 @@
       ]
     },
     {
-      "slug": "selski-gyuvech-v-zidana-pesht",
-      "titleBg": "Селски гювеч в зидана пещ",
-      "titleEn": "Village Guvech Baked in a Masonry Oven",
-      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
-      "imageCount": 2,
-      "urls": {
-        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/selski-gyuvech-v-zidana-pesht/",
-        "en": "https://recipes.ai-commercestudio.com/en/recipes/selski-gyuvech-v-zidana-pesht/"
-      },
-      "photos": [
-        {
-          "file": "02-selski-stapka-2.webp",
-          "source": "ChatGPT Image Jun 10, 2026, 11_35_56 AM.png",
-          "role": "extra",
-          "sha256": "4731059e92ebebcc7b077cc729df3a56c84ad167c82c5d9420b4a7c171e84348"
-        },
-        {
-          "file": "03-selski-stapka-3.webp",
-          "source": "ChatGPT Image Jun 10, 2026, 11_35_51 AM.png",
-          "role": "extra",
-          "sha256": "ad81376ac514f162f3e3b29878d5bb9d985d3540906b5ca67ec154ea0df343b4"
-        }
-      ]
-    },
-    {
       "slug": "sirene-po-shopski",
       "titleBg": "Сирене по шопски в гювече",
       "titleEn": "Sirene po Shopski — Baked White Cheese in a Clay Pot",
@@ -2192,79 +1985,6 @@
           "source": "Rustic Skillet Tomato Reduction with Feta-13.webp",
           "role": "extra",
           "sha256": "9bb917654cccb8f2f22e2180334813b5c117f65668860337c3f2d3178d1563c5"
-        }
-      ]
-    },
-    {
-      "slug": "skumriya-s-tsarigradsko-grozde-krastavitsa-i-hryan",
-      "titleBg": "Осолена и опалена скумрия с цариградско грозде, краставица и крем с хрян и копър",
-      "titleEn": "Cured and Torched Mackerel with Gooseberries, Cucumber and Horseradish-Dill Cream",
-      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
-      "imageCount": 10,
-      "urls": {
-        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/skumriya-s-tsarigradsko-grozde-krastavitsa-i-hryan/",
-        "en": "https://recipes.ai-commercestudio.com/en/recipes/skumriya-s-tsarigradsko-grozde-krastavitsa-i-hryan/"
-      },
-      "photos": [
-        {
-          "file": "01-skumriya-stapka-1.webp",
-          "source": "ChatGPT Image Nov 21, 2026, 10_09_03 AM-1.webp",
-          "role": "extra",
-          "sha256": "0e9398d1d470b2cd6e2082100cdc1f05aae9b798060b4c9190d13f14aa46d641"
-        },
-        {
-          "file": "02-skumriya-stapka-2.webp",
-          "source": "ChatGPT Image Nov 21, 2026, 10_09_04 AM-2.webp",
-          "role": "extra",
-          "sha256": "a363652e941cf0f22df21ab11ec2e145fa887f8c9dd8ac0aa7f6c63246223a1e"
-        },
-        {
-          "file": "04-skumriya-stapka-4.webp",
-          "source": "ChatGPT Image Nov 21, 2026, 10_09_05 AM-3.webp",
-          "role": "extra",
-          "sha256": "287bffe04ffc1ade6646fe5c07ee703bf7d52279020bb6d09d6a2baa2ce7f079"
-        },
-        {
-          "file": "06-skumriya-stapka-6.webp",
-          "source": "ChatGPT Image Nov 21, 2026, 10_09_07 AM-5.webp",
-          "role": "extra",
-          "sha256": "b39bf4ee483ea8d01071805dfc4d049f448a2bb0ccb90dc465a373ba7e50633c"
-        },
-        {
-          "file": "07-skumriya-stapka-7.webp",
-          "source": "ChatGPT Image Nov 21, 2026, 10_09_10 AM-6.webp",
-          "role": "extra",
-          "sha256": "b6ab208eafe881e5411c68be40e02628785c31716cc9a7b9245c61e1929999c1"
-        },
-        {
-          "file": "08-skumriya-stapka-8.webp",
-          "source": "ChatGPT Image Nov 21, 2026, 10_09_06 AM-4.webp",
-          "role": "extra",
-          "sha256": "fb8504b6ad9e2c6dcd7ad3d79d24a2a36195c7ce1e3c631e931385ca9fb5fb81"
-        },
-        {
-          "file": "09-skumriya-stapka-9.webp",
-          "source": "ChatGPT Image Nov 21, 2026, 10_09_12 AM-8.webp",
-          "role": "extra",
-          "sha256": "ace4e4115619c6b7386bc9d7764dc1340892d5151fd93049564573b328ea0ced"
-        },
-        {
-          "file": "10-dopalnitelen-1.webp",
-          "source": "ChatGPT Image Nov 21, 2026, 10_09_14 AM-10.webp",
-          "role": "extra",
-          "sha256": "45cdb36d223fff835a8e67fb473f89c746040a5cc0ce02f9aec7c37c6c9e53cb"
-        },
-        {
-          "file": "11-dopalnitelen-2.webp",
-          "source": "ChatGPT Image Nov 21, 2026, 10_09_11 AM-7.webp",
-          "role": "extra",
-          "sha256": "de945a7dc240931ef144cb1739ea53a1ad97378c3f75f4e691438240b6af127f"
-        },
-        {
-          "file": "22-gotovo-yastie.webp",
-          "source": "ChatGPT Image Nov 21, 2026, 10_09_13 AM-9.webp",
-          "role": "extra",
-          "sha256": "12dab1fbfbbfa13a0758138f37d898245ebcae5f6887d34d6f00c10971526bd3"
         }
       ]
     },
@@ -2685,25 +2405,6 @@
           "source": "Golden Broth Strained Over Rustic Ingredients-18.webp",
           "role": "extra",
           "sha256": "f3c22443e2768137dd833bca014d798f71dedbc442d22ead6c8e2b479654835d"
-        }
-      ]
-    },
-    {
-      "slug": "teleshki-gyuvech-s-kartofi-i-morkovi",
-      "titleBg": "Телешки гювеч с картофи и моркови",
-      "titleEn": "Beef Guvech with Potatoes and Carrots",
-      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
-      "imageCount": 1,
-      "urls": {
-        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/teleshki-gyuvech-s-kartofi-i-morkovi/",
-        "en": "https://recipes.ai-commercestudio.com/en/recipes/teleshki-gyuvech-s-kartofi-i-morkovi/"
-      },
-      "photos": [
-        {
-          "file": "11-dopalnitelen-1.webp",
-          "source": "ChatGPT Image May 28, 2026, 09_57_09 AM.png",
-          "role": "extra",
-          "sha256": "ace1faaa997ba2bc2a8f7b3b568ed7ddb40c7d97366ccb03a519dbb3610af3a2"
         }
       ]
     },
