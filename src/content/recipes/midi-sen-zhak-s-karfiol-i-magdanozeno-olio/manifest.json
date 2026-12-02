@@ -1,0 +1,30 @@
+{
+  "slug": "midi-sen-zhak-s-karfiol-i-magdanozeno-olio",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "midi-sen-zhak-s-karfiol-i-magdanozeno-olio--02.jpg",
+      "sourceSha256": "9d0d779d10fc864d67a2c8b5930997053289b49332d9a3115fb0ae98d37ef4a6",
+      "sourceIdx": 11094,
+      "sourceBytes": 209984,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-gotovo-yastie.webp": {
+      "sourceName": "midi-sen-zhak-s-karfiol-i-magdanozeno-olio--01.jpg",
+      "sourceSha256": "991441f008517e73ce601675e806a0951a6ecf07ce53a35d77d47c6f9fdf2545",
+      "sourceIdx": 11093,
+      "sourceBytes": 270862,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "5d900da62410ed9f60e63240500cc8f5991fb2816dc2b30bc0d1160ed0a663ff",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.092Z"
+}

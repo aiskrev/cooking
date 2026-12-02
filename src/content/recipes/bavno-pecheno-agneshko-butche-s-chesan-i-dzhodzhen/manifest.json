@@ -1,0 +1,118 @@
+{
+  "slug": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--03.jpg",
+      "sourceSha256": "47d23bec743e36de3f116dcf9bf4a2d47205da8caa6aa0294c8679ee3d0fad3d",
+      "sourceIdx": 11036,
+      "sourceBytes": 183099,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--05.jpg",
+      "sourceSha256": "c181801060730c53606c09d3f5fb56aa89d3ebc9e152d3064dd4af36457d597a",
+      "sourceIdx": 11037,
+      "sourceBytes": 223662,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--06.jpg",
+      "sourceSha256": "7fd91c75f28cdc4763924cbea57488c9780a32a4d5f1f4d00b9432e65002a59f",
+      "sourceIdx": 11038,
+      "sourceBytes": 204902,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-4.webp": {
+      "sourceName": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--07.jpg",
+      "sourceSha256": "b17a87ada55b3d6a0d0654ec8f01d7cbc418a53074549e8b6da41ec50f1e31ea",
+      "sourceIdx": 11039,
+      "sourceBytes": 181355,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-5.webp": {
+      "sourceName": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--08.jpg",
+      "sourceSha256": "adb9aaae73c1fad819998225fb79b0f3561e7fe66d86a8aba7de42db1c82dbeb",
+      "sourceIdx": 11040,
+      "sourceBytes": 251666,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-6.webp": {
+      "sourceName": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--09.jpg",
+      "sourceSha256": "809c2fad43b954184eb400358fb10d53e282d8cc978162b3b1b6a5aaf7cbcd86",
+      "sourceIdx": 11041,
+      "sourceBytes": 219819,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-7.webp": {
+      "sourceName": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--10.jpg",
+      "sourceSha256": "5fc294e8dfd34596f8d6aeeb725e70671fd777bcf894b6fb334439d2345aa2e2",
+      "sourceIdx": 11042,
+      "sourceBytes": 250089,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-8.webp": {
+      "sourceName": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--11.jpg",
+      "sourceSha256": "380216d39772d8e14cd8ae12afb1a14d614630c18815413bdc1163215e0cc6f8",
+      "sourceIdx": 11043,
+      "sourceBytes": 223222,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-9.webp": {
+      "sourceName": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--12.jpg",
+      "sourceSha256": "42a93a610aa6369cabdadd5b1ad1ca794f116c7c6cb30078950501990b7f4b05",
+      "sourceIdx": 11044,
+      "sourceBytes": 255451,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--01.jpg",
+      "sourceSha256": "429c8c17c50c507a14a75cbd273b8522b46302c088f8362e1609b5756a84e5ed",
+      "sourceIdx": 11035,
+      "sourceBytes": 211275,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "7e8eacbe76a06781657f33eab70a5a44bc2ed6accf5661c421810702a2349f30",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.984Z"
+}

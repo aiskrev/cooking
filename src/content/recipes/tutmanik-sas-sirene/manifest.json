@@ -1,0 +1,85 @@
+{
+  "slug": "tutmanik-sas-sirene",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "tutmanik-sas-sirene--02.jpg",
+      "sourceSha256": "b3350d128520b513d947d1df11f0684c55e31d820a4bf4e9f071d4be12f23417",
+      "sourceIdx": 11127,
+      "sourceBytes": 180677,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "tutmanik-sas-sirene--03.jpg",
+      "sourceSha256": "934b1b46cba7b172742dc98596ed6fd12902ec9fc87a5a6d01bd8289dfd01ba5",
+      "sourceIdx": 11128,
+      "sourceBytes": 303059,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "tutmanik-sas-sirene--04.jpg",
+      "sourceSha256": "016477aae662fbcf2683f95c8867f0416599ca1b23515c0b9e1f5bc76582f61e",
+      "sourceIdx": 11129,
+      "sourceBytes": 207445,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-4.webp": {
+      "sourceName": "tutmanik-sas-sirene--05.jpg",
+      "sourceSha256": "9f7ff63aaca33b9d46371dfba81877fba1bc8bba30f42a8cc0f5c8a83f4a33ef",
+      "sourceIdx": 11130,
+      "sourceBytes": 191552,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-5.webp": {
+      "sourceName": "tutmanik-sas-sirene--06.jpg",
+      "sourceSha256": "f3fd669a94d00f3d73e9ba687f655e2c5245b6cfd38039499b28d8836ccc1fba",
+      "sourceIdx": 11131,
+      "sourceBytes": 180136,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-6.webp": {
+      "sourceName": "tutmanik-sas-sirene--07.jpg",
+      "sourceSha256": "15e122d862a03f517e6b2927a9a1eba56ef8dc25212eefb68ddc230a51701b09",
+      "sourceIdx": 11132,
+      "sourceBytes": 307497,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-gotovo-yastie.webp": {
+      "sourceName": "tutmanik-sas-sirene--01.jpg",
+      "sourceSha256": "e652b4a91102a26c279aec1cf718b38c74d8f093b46ee0a72d117405b68ba936",
+      "sourceIdx": 11126,
+      "sourceBytes": 279345,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "e0ce37f79423df6deed8f025be28bf8d47cf4948040ae89a2a6e8c4422f13c86",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:55.306Z"
+}

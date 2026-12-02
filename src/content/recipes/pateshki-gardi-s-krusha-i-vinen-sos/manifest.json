@@ -1,0 +1,19 @@
+{
+  "slug": "pateshki-gardi-s-krusha-i-vinen-sos",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "pateshki-gardi-s-krusha-i-vinen-sos--01.jpg",
+      "sourceSha256": "dd2c4cd5b57986fef634a1edf4435f8f230ba3fa1129f4a294d5ccf9f4ddb6e9",
+      "sourceIdx": 11105,
+      "sourceBytes": 250338,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "530ed6172d9c7c3c9015927ac6a050891835a57b8c09bfac03a1c8662f0d2611",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.021Z"
+}

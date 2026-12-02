@@ -1,0 +1,52 @@
+{
+  "slug": "elensko-file-s-tselina-i-sos-ot-kapini",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "elensko-file-s-tselina-i-sos-ot-kapini--02.jpg",
+      "sourceSha256": "53ab5adb5c369da1e63049a51f35f40311c11c70dee63ea738dfc61c6308f981",
+      "sourceIdx": 11061,
+      "sourceBytes": 250036,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "elensko-file-s-tselina-i-sos-ot-kapini--03.jpg",
+      "sourceSha256": "9dd82e82c35835e4be4a70813e6402a9d5b1844c7b2a9b29e738319aa6a65b11",
+      "sourceIdx": 11062,
+      "sourceBytes": 223786,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "elensko-file-s-tselina-i-sos-ot-kapini--04.jpg",
+      "sourceSha256": "802dc6d863f7cce3356c277305fc5cfeaf8ebdb36f90a8e2e5b97c06676ebc73",
+      "sourceIdx": 11063,
+      "sourceBytes": 230565,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-gotovo-yastie.webp": {
+      "sourceName": "elensko-file-s-tselina-i-sos-ot-kapini--01.jpg",
+      "sourceSha256": "53902063af02bbea8704436208598a82285543a5d4e9230c9f6c4ab6c1bd9f18",
+      "sourceIdx": 11060,
+      "sourceBytes": 233000,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "05d986dfdce09a043b1bb261d3b6d90ff6d53882270366d96a9441e17fc3a9a1",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.499Z"
+}

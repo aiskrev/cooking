@@ -1,0 +1,30 @@
+{
+  "slug": "pateshki-gardi-sas-smokini-i-vinen-sos",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "pateshki-gardi-sas-smokini-i-vinen-sos--02.jpg",
+      "sourceSha256": "1699dcb0ea20c083b90238b2ac70c026ab778f0a6845b9621aeb835abd40a98a",
+      "sourceIdx": 11111,
+      "sourceBytes": 208118,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-gotovo-yastie.webp": {
+      "sourceName": "pateshki-gardi-sas-smokini-i-vinen-sos--01.jpg",
+      "sourceSha256": "ee709761fdc5d6205f77bfa4a12ffdc09e49f6d0f2510c20dff5bb446bed5978",
+      "sourceIdx": 11110,
+      "sourceBytes": 275869,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "2de84305704ce318d851bf957255d4561880da25e69b69c2934daded0a88b291",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.611Z"
+}

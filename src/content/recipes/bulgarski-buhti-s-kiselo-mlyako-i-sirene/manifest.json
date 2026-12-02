@@ -1,0 +1,74 @@
+{
+  "slug": "bulgarski-buhti-s-kiselo-mlyako-i-sirene",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--08.jpg",
+      "sourceSha256": "84185ff64d04c13921b986136b7fcf94a5299cb728f0de2433c4b42640b6bc5d",
+      "sourceIdx": 11054,
+      "sourceBytes": 219880,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--09.jpg",
+      "sourceSha256": "48cf4a891b981e38acc611f9d7720507d8dd374bd0960844b86818c3b0da9372",
+      "sourceIdx": 11055,
+      "sourceBytes": 231579,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--10.jpg",
+      "sourceSha256": "187dd2dba8cecc822f6bd8911a2d86ce5247d409f5be8c9458bc19d83c2a125f",
+      "sourceIdx": 11056,
+      "sourceBytes": 242180,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-4.webp": {
+      "sourceName": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--11.jpg",
+      "sourceSha256": "97955d8190b5d3bba42a16c9c80899794650553a9a8018bc8a5ac36ce64b6828",
+      "sourceIdx": 11057,
+      "sourceBytes": 178270,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-5.webp": {
+      "sourceName": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--12.jpg",
+      "sourceSha256": "61d19b6a2d067a63dfe69f2863c325eb24db3d684adcd42f19947915bc66f5e9",
+      "sourceIdx": 11058,
+      "sourceBytes": 187254,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-gotovo-yastie.webp": {
+      "sourceName": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--07.jpg",
+      "sourceSha256": "37a201010d045eff945742f42c056d14620b5e59c621ad053ab44848cfcab802",
+      "sourceIdx": 11053,
+      "sourceBytes": 205227,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "3e7547fb387d1502fad49f22f075b6a98da1a1072119d8d35ca36b79e35be727",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:55.074Z"
+}

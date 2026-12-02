@@ -1,0 +1,19 @@
+{
+  "slug": "pateshki-gardi-s-nar-i-vinen-sos",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "pateshki-gardi-s-nar-i-vinen-sos--01.jpg",
+      "sourceSha256": "4b41a5ede30d94f9f321eb804644509191a0a0f718ab8fa5e366e3d4c0ea35f5",
+      "sourceIdx": 11106,
+      "sourceBytes": 256413,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "278122dedd1468a453e9f3148b3b1a314e214cf8aa95a6d9ffaf61879d7a8b60",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:53.959Z"
+}

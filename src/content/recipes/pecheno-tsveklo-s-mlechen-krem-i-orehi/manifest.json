@@ -1,0 +1,19 @@
+{
+  "slug": "pecheno-tsveklo-s-mlechen-krem-i-orehi",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "pecheno-tsveklo-s-mlechen-krem-i-orehi--01.jpg",
+      "sourceSha256": "2b6f440bfcd8b700b6aff0f76d5ae79f2436ec75121007bab720ae4efeb1d39d",
+      "sourceIdx": 11121,
+      "sourceBytes": 203583,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "54df31996d8050addc88d4a0203ed2e2146b9a2fcff32db214e56003b6424f85",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.052Z"
+}
