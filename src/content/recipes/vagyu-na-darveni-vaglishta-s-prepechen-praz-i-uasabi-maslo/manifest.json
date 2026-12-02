@@ -1,0 +1,107 @@
+{
+  "slug": "vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo",
+  "photos": {
+    "01-vagyu-stapka-1.webp": {
+      "sourceName": "Premium Japanese Ingredients Still Life-1.webp",
+      "sourceSha256": "700197f2006185bf21262fde2cc8acc7e74a893ddf87ae6b42ddd51e5ea13e73",
+      "sourceIdx": 16013,
+      "sourceBytes": 1795604,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-vagyu-stapka-2.webp": {
+      "sourceName": "Japanese Wagyu Mise en Place-4.webp",
+      "sourceSha256": "0698f16e8c9bd076046f8d63398a842c94c9125544b7fe1cceb960428f81f5e9",
+      "sourceIdx": 16016,
+      "sourceBytes": 1822610,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-vagyu-stapka-3.webp": {
+      "sourceName": "Wagyu Slicing with Fresh Leeks-5.webp",
+      "sourceSha256": "13a172f7748bd57b66a275b05717875badbe270106b153d6464746dc64137900",
+      "sourceIdx": 16017,
+      "sourceBytes": 1380332,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-vagyu-stapka-4.webp": {
+      "sourceName": "Charred Negi on Glowing Coals-9.webp",
+      "sourceSha256": "7ea82a95d5215d810c201e7893d05fc4583363b502bbdf256a21aa191dda7ee2",
+      "sourceIdx": 16021,
+      "sourceBytes": 1693798,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-vagyu-stapka-5.webp": {
+      "sourceName": "Sizzling Wagyu on Charcoal Grill-7.webp",
+      "sourceSha256": "af2f2b67f2c60458367141b405e52c4a1c9dca198102b4ec232498df0f72ba2c",
+      "sourceIdx": 16019,
+      "sourceBytes": 1830280,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-vagyu-stapka-6.webp": {
+      "sourceName": "Copper Pot Sauce Pour and Japanese Ingredients-11.webp",
+      "sourceSha256": "6ae372e92c244f021ac1dedc1575a8d096bb99f86be395576f782be55ae69689",
+      "sourceIdx": 16023,
+      "sourceBytes": 1548670,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Wagyu and Japanese Kitchen Essentials-2.webp",
+      "sourceSha256": "bbfc454c74809dea79c740a11266999bdfe4e01d901968a62cbe9823f7bb106c",
+      "sourceIdx": 16014,
+      "sourceBytes": 1918712,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Charred Leeks Over Glowing Coals-10.webp",
+      "sourceSha256": "d181b250238bc5755585341f56a73a4ed9c7cdf9586cdd4b05c15967a04bff71",
+      "sourceIdx": 16022,
+      "sourceBytes": 1807344,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Sizzling Marbled Steak Over Glowing Coals-8.webp",
+      "sourceSha256": "ef267e3b4f1ba68e66d8f6c173bfbaf281fdcc37be98df348dc4870b515523f2",
+      "sourceIdx": 16020,
+      "sourceBytes": 1778812,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "70a2a067bbfc23907173fb4ab78210eaa1f5faa6fcc881320b8cb2ba6dc03cf8",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T11:26:22.668Z"
+}

@@ -1,0 +1,687 @@
+{
+  "source": "D:CookingNew folder (3)",
+  "date": "2026-12-02",
+  "recipes": [
+    {
+      "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+      "titleBg": "Бибимбап с говеждо, зеленчуци и пържено яйце",
+      "titleEn": "Bibimbap with Beef, Vegetables and a Fried Egg",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce/"
+      },
+      "photos": [
+        {
+          "file": "01-bibimbap-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_59_26 AM-1.webp",
+          "role": "extra",
+          "sha256": "c63ceca8e6a7d7648115d499202aaae9a64336be2d54c203ef84d5736e93cea6"
+        },
+        {
+          "file": "02-bibimbap-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_59_27 AM-2.webp",
+          "role": "extra",
+          "sha256": "5dc4ad5804af014398ffebc79fa2ee2425eddcad81574bdd6c35d8685f647346"
+        },
+        {
+          "file": "03-bibimbap-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_59_29 AM-3.webp",
+          "role": "extra",
+          "sha256": "f947842a7c4661e2db4de388ea69624cac9b695cde1b6634f5df0130fddbb8e6"
+        },
+        {
+          "file": "04-bibimbap-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_59_30 AM-4.webp",
+          "role": "extra",
+          "sha256": "9e0ca13673503710a0149afc9af9fe18414fa892f99e473847fd079885727527"
+        },
+        {
+          "file": "05-bibimbap-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_59_32 AM-6.webp",
+          "role": "extra",
+          "sha256": "a3541135027bfa1f12de5ccdb94d72300634c28da92ec890c51f78a116431ba1"
+        },
+        {
+          "file": "06-bibimbap-stapka-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_59_33 AM-8.webp",
+          "role": "extra",
+          "sha256": "a85b07dc19c9b88a6557fa1fc24e0e1608d357b49573fcb91b349785f1c35334"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_59_31 AM-5.webp",
+          "role": "extra",
+          "sha256": "d7bbc26373f204b1a1a8e6315aed49ffea0ffbfd0a692c3e46d746709ede69ce"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_59_32 AM-7.webp",
+          "role": "extra",
+          "sha256": "7b094d75e0c2d46c406cd9a3be71039c6b741462d9bcf2dc55250cad64519153"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_59_35 AM-10.webp",
+          "role": "extra",
+          "sha256": "68b13e6798c10239b80da4ea613f1e1dab574161fc280742ce37ef44c1bd696c"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_59_34 AM-9.webp",
+          "role": "extra",
+          "sha256": "e52655fb01ca86470146f071bf018aacced083cb695d02cb767119e7e9ee232d"
+        }
+      ]
+    },
+    {
+      "slug": "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+      "titleBg": "Босам – варена свинска гърда със зеле и самджанг",
+      "titleEn": "Bossam – Boiled Pork Belly with Cabbage and Ssamjang",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/bosam-varena-svinska-garda-sas-zele-i-samdzhang/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/bosam-varena-svinska-garda-sas-zele-i-samdzhang/"
+      },
+      "photos": [
+        {
+          "file": "01-bosam-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_31_02 AM-1.webp",
+          "role": "extra",
+          "sha256": "91a8786eed60aee42136a3b7f01815cf0358b5715952abdfba285c9af1d7198a"
+        },
+        {
+          "file": "02-bosam-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_31_03 AM-2.webp",
+          "role": "extra",
+          "sha256": "7e0434eabad6d52af6fbd7b53b128839d3d4d58528505cb40c02a530af409a95"
+        },
+        {
+          "file": "03-bosam-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_31_05 AM-4.webp",
+          "role": "extra",
+          "sha256": "0d4844f6da879f76f78b6180b1157f27bfa4073dc47cb9118c475b979345c74c"
+        },
+        {
+          "file": "04-bosam-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_31_08 AM-7.webp",
+          "role": "extra",
+          "sha256": "6960375cd27cfb788f05f0eece30d7864ea48a18af7266a14b56856d71b6836b"
+        },
+        {
+          "file": "05-bosam-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_31_07 AM-6.webp",
+          "role": "extra",
+          "sha256": "0ba2262dccdc89d5a5269c0a5ecbd19faefa336f21f59fcc716b2bcb2dde4562"
+        },
+        {
+          "file": "06-bosam-stapka-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_31_09 AM-8.webp",
+          "role": "extra",
+          "sha256": "cd0563d64e205da5313a3f3a17d19f39110c637d0dfe8d5a314ad1de5384b657"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_31_04 AM-3.webp",
+          "role": "extra",
+          "sha256": "23f0069a78ae666e9e8de393060a110f3afe50e79c3e384911ba5b73b1561b05"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_31_06 AM-5.webp",
+          "role": "extra",
+          "sha256": "bbb007d797555d10717185f8f0b9d7e6babb7acc72c5996aeaa9a3b1c98d785d"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_31_10 AM-9.webp",
+          "role": "extra",
+          "sha256": "89731559162492cafaea72270ddf5798a1a124ab9a094773421705ea4f1dd1a8"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_31_11 AM-10.webp",
+          "role": "extra",
+          "sha256": "152f7e3e271db174a6d2144ac74273766b7457990e4ee60c1f4fc27dd9a91b2a"
+        }
+      ]
+    },
+    {
+      "slug": "chavanmushi-s-krab-shiytake-i-ginko",
+      "titleBg": "Чаванмуши с краб, шийтаке и гинко",
+      "titleEn": "Chawanmushi with Crab, Shiitake and Ginkgo",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/chavanmushi-s-krab-shiytake-i-ginko/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/chavanmushi-s-krab-shiytake-i-ginko/"
+      },
+      "photos": [
+        {
+          "file": "01-chavanmushi-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_05_35 AM-1.webp",
+          "role": "extra",
+          "sha256": "69eaf443e1d54323d6757183c07efabf596c71bd91f3c125f28e04c432a1535c"
+        },
+        {
+          "file": "02-chavanmushi-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_05_36 AM-2.webp",
+          "role": "extra",
+          "sha256": "779d7fee55d3a7edf9a2df06421cf55a84c9ef068d902c9f408c03744031a93e"
+        },
+        {
+          "file": "03-chavanmushi-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_05_37 AM-3.webp",
+          "role": "extra",
+          "sha256": "77c87240c899a6e30c2dc28c536e26061eaa5cb612c3da53111a934450286639"
+        },
+        {
+          "file": "04-chavanmushi-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_05_38 AM-4.webp",
+          "role": "extra",
+          "sha256": "4b0562b027ad9c2d88307f320a3990e94d92cda43580f1e352c61f6199740471"
+        },
+        {
+          "file": "05-chavanmushi-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_05_38 AM-5.webp",
+          "role": "extra",
+          "sha256": "39ae4aa6a4784139b6e44ea7d3d008cae944d5a8c1d4cf15258fd9c374fd372d"
+        },
+        {
+          "file": "06-chavanmushi-stapka-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_05_39 AM-6.webp",
+          "role": "extra",
+          "sha256": "20836a15b4642e43df68a9b011abe4106e6d8a26e1f671fbcd0419a8b3a83264"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_05_40 AM-7.webp",
+          "role": "extra",
+          "sha256": "b2b0f689818e096a4c4ee7d8186b4375aa14e53327772ce297f4970de4a65051"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_05_41 AM-8.webp",
+          "role": "extra",
+          "sha256": "c598fbfea6c0254f8184d89d3626ef32522d8b9e7495b9ec79db8cc331066d53"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_05_42 AM-10.webp",
+          "role": "extra",
+          "sha256": "7b5a19ab9e61da637b8cb5ea0893ee678efa98d24b4cc1d01064ea7bf07efe75"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_05_42 AM-9.webp",
+          "role": "extra",
+          "sha256": "a6c239bd0fa5e217f9dc44e4b1c7245d21ffbeb00536da4519c397871dea7bc7"
+        }
+      ]
+    },
+    {
+      "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+      "titleBg": "Черна треска в мисо с дайкон и даши",
+      "titleEn": "Miso-Marinated Black Cod with Daikon and Dashi",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 15,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/cherna-treska-v-miso-s-daykon-i-dashi/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/cherna-treska-v-miso-s-daykon-i-dashi/"
+      },
+      "photos": [
+        {
+          "file": "01-cherna-stapka-1.webp",
+          "source": "Japanese Ingredient Still Life-1.webp",
+          "role": "extra",
+          "sha256": "5c52556a5d5cdf8cf3d11ec488dd1cbb19b9d6400249f0e383f2ac3604e1488e"
+        },
+        {
+          "file": "02-cherna-stapka-2.webp",
+          "source": "Japanese Miso-Marinated Fish Ingredients-2.webp",
+          "role": "extra",
+          "sha256": "eea67b78af4fc9b3c3c5577abb11aba1edecc843772008de1fef41d3b1bf0f60"
+        },
+        {
+          "file": "03-cherna-stapka-3.webp",
+          "source": "Miso-Glazed Black Cod Preparation-5.webp",
+          "role": "extra",
+          "sha256": "adbd07f4f656254f02af8661ef7f22b9ca4b5f7687c001af428c4b8a956411c6"
+        },
+        {
+          "file": "04-cherna-stapka-4.webp",
+          "source": "Steaming Golden Dashi in a Japanese Kitchen-11.webp",
+          "role": "extra",
+          "sha256": "e9e9c313b64404d80a71cca1a0f2ae7f20d731aa004dacc691d503c67e10f912"
+        },
+        {
+          "file": "05-cherna-stapka-5.webp",
+          "source": "Simmering Daikon in Golden Dashi-9.webp",
+          "role": "extra",
+          "sha256": "7383cea156cf310733ffd17dac57bbd8395709770a48d3ad6bb7565ad4334328"
+        },
+        {
+          "file": "06-cherna-stapka-6.webp",
+          "source": "Lacquered Miso-Glazed Fish with Pickled Shoots-7.webp",
+          "role": "extra",
+          "sha256": "a0801bd4bc2a6f88915e9f02bc3104a7a6de14df5514acb817f75218c2705d48"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "Japanese Cod Miso Mise en Place-3.webp",
+          "role": "extra",
+          "sha256": "65f383140c0d9b11e61d7e4cb2824ffebb884e25bd7d4d7695db7e2932ebb4b0"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "Saikyo Miso Black Cod Mise en Place-4.webp",
+          "role": "extra",
+          "sha256": "9ad0feb60d276dcebfec148b16ca1f745a2c46b19cc27abd09b75e11f2b47a43"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "Miso-Glazed Black Cod Preparation-6.webp",
+          "role": "extra",
+          "sha256": "1d427181606b8d1e3ba4bcfb3243b60002682b6c46c0be12574b40c6a4066833"
+        },
+        {
+          "file": "10-dopalnitelen-4.webp",
+          "source": "Miso-Glazed Black Cod on Sasa Leaf-8.webp",
+          "role": "extra",
+          "sha256": "690aaea397cec36ea2a96d966e679e5eecc760ef7129f98a80125bc3ab2b1f0b"
+        },
+        {
+          "file": "11-dopalnitelen-5.webp",
+          "source": "Traditional Dashi Straining in a Japanese Kitchen-12.webp",
+          "role": "extra",
+          "sha256": "817352c2b271d4d0928653398f0c391efe15c07f18892c8bb9cbac74b0187879"
+        },
+        {
+          "file": "12-dopalnitelen-6.webp",
+          "source": "Japanese Fish Dish Mise en Place-3.webp",
+          "role": "extra",
+          "sha256": "7d87aa6f0860306b2c7ec831950c80372e3edea40304f253184ea9477315a66f"
+        },
+        {
+          "file": "13-dopalnitelen-7.webp",
+          "source": "Japanese Miso Cod Mise En Place-6.webp",
+          "role": "extra",
+          "sha256": "fcd6d392b36bf3228d9ec81e241b3fedaaf205edab2a5161ddeb2235002a9ef7"
+        },
+        {
+          "file": "14-dopalnitelen-8.webp",
+          "source": "Japanese Miso Fish Mise en Place-12.webp",
+          "role": "extra",
+          "sha256": "8f43129cd4fd3aef3c94e432731b5869671f9e86c9e6e0502937e126df3010a0"
+        },
+        {
+          "file": "15-gotovo-yastie.webp",
+          "source": "Miso-Glazed Black Cod with Dashi-10.webp",
+          "role": "extra",
+          "sha256": "43bb29b8183f0fb2d76cc8b8955e2d6f3371f7b919bcab466e5e146fc7d55c69"
+        }
+      ]
+    },
+    {
+      "slug": "koreyski-galbi-na-skara-s-krusha",
+      "titleBg": "Корейски галби на скара с круша",
+      "titleEn": "Korean Galbi on the Grill with Pear",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/koreyski-galbi-na-skara-s-krusha/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/koreyski-galbi-na-skara-s-krusha/"
+      },
+      "photos": [
+        {
+          "file": "01-koreyski-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_25_53 AM-1.webp",
+          "role": "extra",
+          "sha256": "b981efc1a9ed1bf72e3ce2472101813619c0f1c3760ed29d975a4d08af2e3ebc"
+        },
+        {
+          "file": "02-koreyski-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_25_54 AM-2.webp",
+          "role": "extra",
+          "sha256": "6598c0865fbfbf634154db66fe45d4f5c3b0447e132244ff9b85951df4f67cd6"
+        },
+        {
+          "file": "03-koreyski-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_25_55 AM-3.webp",
+          "role": "extra",
+          "sha256": "77dbded4168a9118a2ab08c641a92a86e7bb00f539afb2cca25e615b1611b79d"
+        },
+        {
+          "file": "04-koreyski-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_25_56 AM-4.webp",
+          "role": "extra",
+          "sha256": "09f973e65d9776250d22df3a64a25e0062e8f95334f87445b97cd11a4f6e418d"
+        },
+        {
+          "file": "05-koreyski-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_25_57 AM-5.webp",
+          "role": "extra",
+          "sha256": "6459b008ff624a052aef09df1195073a4e3fb84321b5c18e73581328829976f0"
+        },
+        {
+          "file": "06-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_25_58 AM-6.webp",
+          "role": "extra",
+          "sha256": "e06c65dcd980bb88e5d75acd581a4d4a8a7f767f43183691c179f933fff7400b"
+        },
+        {
+          "file": "07-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_25_59 AM-7.webp",
+          "role": "extra",
+          "sha256": "f54ffd96a7d429a8fd93e942c0d1deae42e280b3614da7faaa3eaa3ce75de00c"
+        },
+        {
+          "file": "08-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_25_59 AM-8.webp",
+          "role": "extra",
+          "sha256": "53303d3f86e11cc52e266bb897256f6d5adbb2897b6b6c2f648862e612591ba8"
+        },
+        {
+          "file": "09-dopalnitelen-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_26_00 AM-9.webp",
+          "role": "extra",
+          "sha256": "0cf054096b71b0e1476ea00c3cdfaacc1f35113597f81f2286208efe2accc2a9"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 11_26_01 AM-10.webp",
+          "role": "extra",
+          "sha256": "872a750f36ee2317f9f62054d6a12b350b98d9ff1f44352fe4419ab4c7454c18"
+        }
+      ]
+    },
+    {
+      "slug": "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz",
+      "titleBg": "Самгетанг – пилешка супа с женшен и лепкав ориз",
+      "titleEn": "Samgyetang – Chicken Soup with Ginseng and Glutinous Rice",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz/"
+      },
+      "photos": [
+        {
+          "file": "01-samgetang-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 12_02_52 PM-1.webp",
+          "role": "extra",
+          "sha256": "1c7844183b8c66f0c0a3e5200637df842e6621afa6af473a3613bd547f50440a"
+        },
+        {
+          "file": "02-samgetang-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 12_02_54 PM-2.webp",
+          "role": "extra",
+          "sha256": "3631c5f85957d53d730eecba50bd632920a0e47974220b2749688899483ea305"
+        },
+        {
+          "file": "03-samgetang-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 12_02_55 PM-3.webp",
+          "role": "extra",
+          "sha256": "c57eed727746a17bdc70213fe7b291982beb80d2c108c69dd9d346ad40be7101"
+        },
+        {
+          "file": "04-samgetang-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 12_02_56 PM-4.webp",
+          "role": "extra",
+          "sha256": "ac2edbf510df9f3d48a8198af106a792032001c52faf46d806e7438baffd19db"
+        },
+        {
+          "file": "05-samgetang-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 12_03_01 PM-9.webp",
+          "role": "extra",
+          "sha256": "e95ff6873e26aa5ad88f335a5e466ba0d8ccbcf8b0e78e9ffb4b3f331edccf61"
+        },
+        {
+          "file": "06-samgetang-stapka-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 12_02_58 PM-6.webp",
+          "role": "extra",
+          "sha256": "46a7ffa67aa9b1fd3679177d7e048f6f1c214b0dd5d044a533790fdf55c7f39a"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 12_02_57 PM-5.webp",
+          "role": "extra",
+          "sha256": "a64602bb56e5dda54c5f080ed5bc6eebb73faf573dc02625214900e0a71a771a"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 12_02_59 PM-7.webp",
+          "role": "extra",
+          "sha256": "2222962098c819fb4b1804286ffd4f00815e0cb119dfbf9c0533f887e2796218"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 12_03_00 PM-8.webp",
+          "role": "extra",
+          "sha256": "29c6f043fb3fdcf6bcff03b76bfde63b0cf5d4719e4d9df9c9a7afd29af66ecd"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 12_03_01 PM-10.webp",
+          "role": "extra",
+          "sha256": "6b74cbc93a8ebc52cf948c28c276015a054bdcd8ef1489e141c58763a56d4a6f"
+        }
+      ]
+    },
+    {
+      "slug": "soba-s-patitsa-i-prepechen-praz",
+      "titleBg": "Соба с патица и препечен праз",
+      "titleEn": "Duck Soba with Charred Leek",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/soba-s-patitsa-i-prepechen-praz/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/soba-s-patitsa-i-prepechen-praz/"
+      },
+      "photos": [
+        {
+          "file": "01-soba-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_43_00 AM-1.webp",
+          "role": "extra",
+          "sha256": "31d93da0d01afa743107fc39d1c25dd23d5f6ea9d86f7a72c9c6ce3b6d0fab0c"
+        },
+        {
+          "file": "02-soba-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_43_01 AM-2.webp",
+          "role": "extra",
+          "sha256": "aa3024408441626be35d3410d0f3d56951fcea2defc76385d0de3b7739b5d7c6"
+        },
+        {
+          "file": "03-soba-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_43_02 AM-3.webp",
+          "role": "extra",
+          "sha256": "922e320797a6ffd6ab5656cf21714469235e9a3996f4977ff817fca65dc569b7"
+        },
+        {
+          "file": "04-soba-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_43_02 AM-4.webp",
+          "role": "extra",
+          "sha256": "da7904505d0048a08ca14e83eb8fda4dc570a7227387ca899be497e109a7ace9"
+        },
+        {
+          "file": "05-soba-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_43_04 AM-6.webp",
+          "role": "extra",
+          "sha256": "7458b614454af2682ee5928f32679a1b4885b5e8499e1df356af6c244c7fc7f5"
+        },
+        {
+          "file": "06-soba-stapka-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_43_06 AM-8.webp",
+          "role": "extra",
+          "sha256": "1f6cb2b1f7133d3c6d3f3c3c7f881f28b7abf20b7f880b6cb4440a6960287c8b"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_43_03 AM-5.webp",
+          "role": "extra",
+          "sha256": "f6c860a4fcdc930534535cbbb3beb187adbe42cfa3c0ddae0ff691ae6884e549"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_43_05 AM-7.webp",
+          "role": "extra",
+          "sha256": "740be2ecf67d3df4fb4337d75a0436f4ffceee5717daf5c03a6ec16175c07f1b"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_43_07 AM-9.webp",
+          "role": "extra",
+          "sha256": "aa55c3f0a358139df4f6f2244fd6ad4ccae6df97a65196500ce988403317c104"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_43_07 AM-10.webp",
+          "role": "extra",
+          "sha256": "06b6774d98c6c92c536207c6b277f79692dc99249ca73f6ec294998222cf5a8d"
+        }
+      ]
+    },
+    {
+      "slug": "unadzhu-zmiorka-kabayaki-varhu-oriz",
+      "titleBg": "Унаджу – змиорка кабаяки върху ориз",
+      "titleEn": "Unaju – Kabayaki Eel over Rice",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/unadzhu-zmiorka-kabayaki-varhu-oriz/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/unadzhu-zmiorka-kabayaki-varhu-oriz/"
+      },
+      "photos": [
+        {
+          "file": "01-unadzhu-stapka-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_39_41 AM-1.webp",
+          "role": "extra",
+          "sha256": "b0047b184955f6bc2ecf3e983322c54eedd3007fbd5c575787dc23bc8c060333"
+        },
+        {
+          "file": "02-unadzhu-stapka-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_39_42 AM-2.webp",
+          "role": "extra",
+          "sha256": "ee5e32419adc35b789c77a411c5e5f55e8f0436799891b4aaae554e0a563b240"
+        },
+        {
+          "file": "03-unadzhu-stapka-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_39_46 AM-6.webp",
+          "role": "extra",
+          "sha256": "70555160f553d76d51afc1031deb4676fafec702cba7059f22fb744d5ce86c1a"
+        },
+        {
+          "file": "04-unadzhu-stapka-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_39_43 AM-3.webp",
+          "role": "extra",
+          "sha256": "3cd5c6a12f9f0136a798a24f7a1b86b142cb66c629a3fd6409c0b15115113db6"
+        },
+        {
+          "file": "05-unadzhu-stapka-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_39_44 AM-4.webp",
+          "role": "extra",
+          "sha256": "fa675b4f1142c7ab32e1b1f0e7a2e2fdbb77cbae9ad0beda6016cee59eec093c"
+        },
+        {
+          "file": "06-unadzhu-stapka-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_39_47 AM-8.webp",
+          "role": "extra",
+          "sha256": "6916e1f19b46b6ffae4e0e32dc0f7d0f78a9cdbee4f2cacec33c1bd9d3813486"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_39_45 AM-5.webp",
+          "role": "extra",
+          "sha256": "98380dbb9a87935d964ef0cbe5bfac42dc546dcbdf73175866fe51e5ba450e28"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_39_46 AM-7.webp",
+          "role": "extra",
+          "sha256": "c8e706f264bd88b6bf1b5e7aa0b1e9ee917802a987b2e0d15e7bb1647ce751e4"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_39_48 AM-9.webp",
+          "role": "extra",
+          "sha256": "f36672c9c5e10c46cc029c55cf3577323ce63e5aece05cd2c2643ea13c2f53f9"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 10_39_49 AM-10.webp",
+          "role": "extra",
+          "sha256": "ff7585b92d691935f74c22c2065daab99564c56de4db8924e0deb70f946a78d7"
+        }
+      ]
+    },
+    {
+      "slug": "vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo",
+      "titleBg": "Вагю на дървени въглища с препечен праз и уасаби масло",
+      "titleEn": "Charcoal-Grilled Wagyu with Charred Negi and Wasabi Butter",
+      "status": "OWNER_REQUESTED_EDITORIAL",
+      "imageCount": 9,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo/"
+      },
+      "photos": [
+        {
+          "file": "01-vagyu-stapka-1.webp",
+          "source": "Premium Japanese Ingredients Still Life-1.webp",
+          "role": "extra",
+          "sha256": "700197f2006185bf21262fde2cc8acc7e74a893ddf87ae6b42ddd51e5ea13e73"
+        },
+        {
+          "file": "02-vagyu-stapka-2.webp",
+          "source": "Japanese Wagyu Mise en Place-4.webp",
+          "role": "extra",
+          "sha256": "0698f16e8c9bd076046f8d63398a842c94c9125544b7fe1cceb960428f81f5e9"
+        },
+        {
+          "file": "03-vagyu-stapka-3.webp",
+          "source": "Wagyu Slicing with Fresh Leeks-5.webp",
+          "role": "extra",
+          "sha256": "13a172f7748bd57b66a275b05717875badbe270106b153d6464746dc64137900"
+        },
+        {
+          "file": "04-vagyu-stapka-4.webp",
+          "source": "Charred Negi on Glowing Coals-9.webp",
+          "role": "extra",
+          "sha256": "7ea82a95d5215d810c201e7893d05fc4583363b502bbdf256a21aa191dda7ee2"
+        },
+        {
+          "file": "05-vagyu-stapka-5.webp",
+          "source": "Sizzling Wagyu on Charcoal Grill-7.webp",
+          "role": "extra",
+          "sha256": "af2f2b67f2c60458367141b405e52c4a1c9dca198102b4ec232498df0f72ba2c"
+        },
+        {
+          "file": "06-vagyu-stapka-6.webp",
+          "source": "Copper Pot Sauce Pour and Japanese Ingredients-11.webp",
+          "role": "extra",
+          "sha256": "6ae372e92c244f021ac1dedc1575a8d096bb99f86be395576f782be55ae69689"
+        },
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "Wagyu and Japanese Kitchen Essentials-2.webp",
+          "role": "extra",
+          "sha256": "bbfc454c74809dea79c740a11266999bdfe4e01d901968a62cbe9823f7bb106c"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "Charred Leeks Over Glowing Coals-10.webp",
+          "role": "extra",
+          "sha256": "d181b250238bc5755585341f56a73a4ed9c7cdf9586cdd4b05c15967a04bff71"
+        },
+        {
+          "file": "09-gotovo-yastie.webp",
+          "source": "Sizzling Marbled Steak Over Glowing Coals-8.webp",
+          "role": "extra",
+          "sha256": "ef267e3b4f1ba68e66d8f6c173bfbaf281fdcc37be98df348dc4870b515523f2"
+        }
+      ]
+    }
+  ]
+}
