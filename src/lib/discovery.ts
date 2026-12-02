@@ -6,7 +6,7 @@ import { getImage } from 'astro:assets';
 import { getRecipes, getCoverPhoto, getCategories, getTags, type Recipe, type Photo } from './recipes';
 import { href, t, termLabel, localeInfo, type Locale, type UiKey } from '../i18n';
 import { slugify } from './text';
-import map from '../data/discovery-map.json';
+import map from './discovery-map.json';
 
 export type FacetKey = 'dish' | 'cuisine' | 'ingredient' | 'style' | 'technique' | 'diet' | 'season' | 'occasion' | 'difficulty' | 'time';
 export const FACET_ORDER: FacetKey[] = ['dish', 'cuisine', 'ingredient', 'style', 'technique', 'diet', 'season', 'occasion', 'difficulty', 'time'];

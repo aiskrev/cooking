@@ -1,0 +1,60 @@
+{
+  "_comment": "Прегледано ръчно съпоставяне за страницата „Категории и етикети“ (02.12.2026). Кухнята извън българската се определя само там, където самото ястие е ясно свързано с нея по името и подхода (не по продуктите и не по снимката). Нови рецепти без запис тук просто не попадат в тези кухни. Нищо в рецептите не се променя.",
+  "cuisines": {
+    "japanese": [
+      "unagi-glazirana-zmiorka-na-zhar-s-oriz-i-umeboshi",
+      "unadzhu-zmiorka-kabayaki-varhu-oriz",
+      "cherna-treska-s-miso",
+      "cherna-treska-s-miso-i-daykon",
+      "cherna-treska-v-miso-s-daykon-i-dashi",
+      "soba-s-patitsa-i-prepechen-praz",
+      "chavanmushi-s-krab-shiytake-i-ginko",
+      "vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo",
+      "wagyu-a5-s-tryufel",
+      "wagyu-stek-s-yuzu-i-morska-sol"
+    ],
+    "korean": [
+      "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+      "koreyski-galbi-na-skara-s-krusha",
+      "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+      "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz"
+    ],
+    "french": [
+      "ohlyuvi-po-burgundski-s-chesnovo-pyure-i-bilkovo-maslo",
+      "kartofeno-pyure-po-frenski",
+      "beef-rossini-s-fuagra-i-tryufel",
+      "midi-sen-zhak-s-karfiol-i-kafyavo-maslo",
+      "midi-sen-zhak-s-karfiol-i-magdanozeno-olio",
+      "lavrak-s-midi-i-rezene",
+      "barbunya-s-buyabes-sos-ruy-i-hrupkavi-kartofi",
+      "tart-taten-s-yabalki"
+    ],
+    "italian": [
+      "ravioli-s-omar-i-sos-bisk",
+      "ravioli-s-rikota-i-grah",
+      "domashni-talyolini-s-morski-taralezh-konserviran-limon-i-nori"
+    ],
+    "british": [
+      "beef-wellington",
+      "syomga-uelingtun"
+    ]
+  },
+  "pinned": { "hero": null, "traditional": null, "fine": null },
+  "aliases": [
+    ["пиле", "пилешко", "пилешки", "chicken"],
+    ["яйце", "яйца", "egg", "eggs"],
+    ["ябълка", "ябълки", "apple", "apples"],
+    ["краставица", "краставици", "cucumber", "cucumbers"],
+    ["круша", "круши", "pear", "pears"],
+    ["уелингтън", "wellington", "beef wellington"],
+    ["патица", "патешко", "патешки", "duck"],
+    ["телешко", "говеждо", "beef", "veal"],
+    ["чушка", "чушки", "pepper", "peppers"],
+    ["домат", "домати", "tomato", "tomatoes"],
+    ["гъба", "гъби", "mushroom", "mushrooms"],
+    ["скарида", "скариди", "shrimp", "prawn", "prawns"],
+    ["картоф", "картофи", "potato", "potatoes"],
+    ["агнешко", "агнешки", "lamb"],
+    ["свинско", "свински", "pork"]
+  ]
+}
