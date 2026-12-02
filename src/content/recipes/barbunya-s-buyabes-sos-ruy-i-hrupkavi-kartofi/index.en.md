@@ -145,6 +145,26 @@ photos:
     alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: An additional frame from the preparation (4)"
     caption: "An additional frame from the preparation (4)"
     session: "Additional session"
+  29-dopalnitelen-19.webp:
+    alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
+  30-dopalnitelen-20.webp:
+    alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: The finished dish on the plate (2)"
+    caption: "The finished dish on the plate (2)"
+    session: "Additional session"
+  31-dopalnitelen-21.webp:
+    alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: The finished dish on the plate (3)"
+    caption: "The finished dish on the plate (3)"
+    session: "Additional session"
+  32-dopalnitelen-22.webp:
+    alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: The finished dish on the plate (4)"
+    caption: "The finished dish on the plate (4)"
+    session: "Additional session"
+  33-dopalnitelen-23.webp:
+    alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: The finished dish on the plate (5)"
+    caption: "The finished dish on the plate (5)"
+    session: "Additional session"
 mise:
   - Clean the red mullet, fillet them and remove the pin bones with tweezers. Keep the heads and bones, without the gills.
   - Soak saffron for the sauce and for the rouille separately in a spoonful of hot water.

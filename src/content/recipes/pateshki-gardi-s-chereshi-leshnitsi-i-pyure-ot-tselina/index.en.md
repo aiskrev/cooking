@@ -90,6 +90,10 @@ photos:
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (7)"
     caption: "An additional frame from the preparation (7)"
     session: "Additional session"
+  16-dopalnitelen-15.webp:
+    alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
 mise:
   - Score the duck skin in a crosshatch with a sharp knife without cutting the meat, and pat it dry.
   - Peel and dice the celeriac.

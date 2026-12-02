@@ -77,6 +77,26 @@ photos:
     alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
+  13-dopalnitelen-7.webp:
+    alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
+  14-dopalnitelen-8.webp:
+    alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The finished dish on the plate (2)"
+    caption: "The finished dish on the plate (2)"
+    session: "Additional session"
+  15-dopalnitelen-9.webp:
+    alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The finished dish on the plate (3)"
+    caption: "The finished dish on the plate (3)"
+    session: "Additional session"
+  16-dopalnitelen-10.webp:
+    alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The finished dish on the plate (4)"
+    caption: "The finished dish on the plate (4)"
+    session: "Additional session"
+  17-dopalnitelen-11.webp:
+    alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The finished dish on the plate (5)"
+    caption: "The finished dish on the plate (5)"
+    session: "Additional session"
 mise:
   - Roast the garlic bulb in foil at 180 °C for 40 minutes, until soft.
   - Halve the lemon and get a pan ready for charring.

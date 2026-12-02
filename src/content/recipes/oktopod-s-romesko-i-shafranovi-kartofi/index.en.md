@@ -116,6 +116,14 @@ photos:
     alt: "Char-Grilled Octopus with Romesco, Saffron Potatoes and Black Olive Tapenade: An additional frame from the preparation (3)"
     caption: "An additional frame from the preparation (3)"
     session: "Additional session"
+  23-dopalnitelen-13.webp:
+    alt: "Char-Grilled Octopus with Romesco, Saffron Potatoes and Black Olive Tapenade: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  24-dopalnitelen-14.webp:
+    alt: "Char-Grilled Octopus with Romesco, Saffron Potatoes and Black Olive Tapenade: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
 mise:
   - If the octopus is fresh, freeze it overnight and thaw it in the refrigerator – this tenderises the fibres.
   - Roast the peppers, tomatoes and the garlic bulb at 220 °C for 30–35 minutes until the skins darken.

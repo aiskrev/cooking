@@ -11,6 +11,28 @@
       "batch": 11,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-1.webp": {
+      "sourceName": "Gourmet Roasted Meat with Charred Apricots-3.webp",
+      "sourceSha256": "5d9e8d4769ed7d3b82984d2c8cab875c38d6626e5e18d7a7a9b5ad50d6fa5fca",
+      "sourceIdx": 16514,
+      "sourceBytes": 1857422,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-2.webp": {
+      "sourceName": "Seared Duck with Grilled Peach and Purée-18.webp",
+      "sourceSha256": "15ebbc983b2d1940d67c4d2b60b8bf02e0fdc041f4c36d049eabeddd9f7822da",
+      "sourceIdx": 16529,
+      "sourceBytes": 1867064,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "0694ba36cee0cb9691a93ce9cbd99029b1db9177e0639236a68f3da6c4d4ae8d",

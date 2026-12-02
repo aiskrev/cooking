@@ -53,6 +53,10 @@ photos:
     alt: "Cod with cauliflower purée: Crisp-skinned cod on cauliflower purée with roe"
     caption: Crisp-skinned cod on cauliflower purée with roe
     session: Photo session 6 (November 2026)
+  07-dopalnitelen-6.webp:
+    alt: "Crisp-Skinned Cod with Cauliflower Purée, Roasted Cauliflower and Roe: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
 mise:
   - Set aside 12 small florets for roasting; finely chop the rest of the cauliflower for the purée.
   - Dry the fish well and leave it uncovered in the refrigerator for 30 minutes – the skin crisps better.

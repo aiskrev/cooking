@@ -49,6 +49,18 @@ photos:
     alt: "Roasted aubergine: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)
+  07-dopalnitelen-6.webp:
+    alt: "Roasted aubergine with tahini, chickpeas and pomegranate: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  08-dopalnitelen-7.webp:
+    alt: "Roasted aubergine with tahini, chickpeas and pomegranate: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  09-dopalnitelen-8.webp:
+    alt: "Roasted aubergine with tahini, chickpeas and pomegranate: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
 ingredients:
   - items:
       - name: aubergines

@@ -107,6 +107,178 @@ photos:
     alt: "Rabbit with prunes and Armagnac: Close-up of the loin, confit and prunes"
     caption: "Close-up of the loin, confit and prunes"
     session: Photo session 5 (November 2026)
+  21-dopalnitelen-12.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  22-dopalnitelen-13.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  23-dopalnitelen-14.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
+  24-dopalnitelen-15.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The ingredients laid out for cooking (4)"
+    caption: "The ingredients laid out for cooking (4)"
+    session: "Additional session"
+  25-dopalnitelen-16.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: Preparing the ingredients"
+    caption: "Preparing the ingredients"
+    session: "Additional session"
+  26-dopalnitelen-17.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: Preparing the ingredients (2)"
+    caption: "Preparing the ingredients (2)"
+    session: "Additional session"
+  27-dopalnitelen-18.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: Cooking the dish"
+    caption: "Cooking the dish"
+    session: "Additional session"
+  28-dopalnitelen-19.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: Cooking the dish (2)"
+    caption: "Cooking the dish (2)"
+    session: "Additional session"
+  29-dopalnitelen-20.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: Making the sauce"
+    caption: "Making the sauce"
+    session: "Additional session"
+  30-dopalnitelen-21.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: Making the sauce (2)"
+    caption: "Making the sauce (2)"
+    session: "Additional session"
+  31-dopalnitelen-22.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: Making the sauce (3)"
+    caption: "Making the sauce (3)"
+    session: "Additional session"
+  32-dopalnitelen-23.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: Making the sauce (4)"
+    caption: "Making the sauce (4)"
+    session: "Additional session"
+  33-dopalnitelen-24.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
+  34-dopalnitelen-25.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (2)"
+    caption: "The finished dish on the plate (2)"
+    session: "Additional session"
+  35-dopalnitelen-26.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (3)"
+    caption: "The finished dish on the plate (3)"
+    session: "Additional session"
+  36-dopalnitelen-27.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (4)"
+    caption: "The finished dish on the plate (4)"
+    session: "Additional session"
+  37-dopalnitelen-28.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (5)"
+    caption: "The finished dish on the plate (5)"
+    session: "Additional session"
+  38-dopalnitelen-29.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (6)"
+    caption: "The finished dish on the plate (6)"
+    session: "Additional session"
+  39-dopalnitelen-30.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (7)"
+    caption: "The finished dish on the plate (7)"
+    session: "Additional session"
+  40-dopalnitelen-31.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (8)"
+    caption: "The finished dish on the plate (8)"
+    session: "Additional session"
+  41-dopalnitelen-32.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (9)"
+    caption: "The finished dish on the plate (9)"
+    session: "Additional session"
+  42-dopalnitelen-33.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (10)"
+    caption: "The finished dish on the plate (10)"
+    session: "Additional session"
+  43-dopalnitelen-34.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (11)"
+    caption: "The finished dish on the plate (11)"
+    session: "Additional session"
+  44-dopalnitelen-35.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (12)"
+    caption: "The finished dish on the plate (12)"
+    session: "Additional session"
+  45-dopalnitelen-36.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (13)"
+    caption: "The finished dish on the plate (13)"
+    session: "Additional session"
+  46-dopalnitelen-37.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (14)"
+    caption: "The finished dish on the plate (14)"
+    session: "Additional session"
+  47-dopalnitelen-38.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (15)"
+    caption: "The finished dish on the plate (15)"
+    session: "Additional session"
+  48-dopalnitelen-39.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (16)"
+    caption: "The finished dish on the plate (16)"
+    session: "Additional session"
+  49-dopalnitelen-40.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (17)"
+    caption: "The finished dish on the plate (17)"
+    session: "Additional session"
+  50-dopalnitelen-41.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (18)"
+    caption: "The finished dish on the plate (18)"
+    session: "Additional session"
+  51-dopalnitelen-42.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (19)"
+    caption: "The finished dish on the plate (19)"
+    session: "Additional session"
+  52-dopalnitelen-43.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (20)"
+    caption: "The finished dish on the plate (20)"
+    session: "Additional session"
+  53-dopalnitelen-44.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (21)"
+    caption: "The finished dish on the plate (21)"
+    session: "Additional session"
+  54-dopalnitelen-45.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (22)"
+    caption: "The finished dish on the plate (22)"
+    session: "Additional session"
+  55-dopalnitelen-46.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (23)"
+    caption: "The finished dish on the plate (23)"
+    session: "Additional session"
+  56-dopalnitelen-47.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (24)"
+    caption: "The finished dish on the plate (24)"
+    session: "Additional session"
+  57-dopalnitelen-48.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (25)"
+    caption: "The finished dish on the plate (25)"
+    session: "Additional session"
+  58-dopalnitelen-49.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (26)"
+    caption: "The finished dish on the plate (26)"
+    session: "Additional session"
+  59-dopalnitelen-50.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (27)"
+    caption: "The finished dish on the plate (27)"
+    session: "Additional session"
+  60-dopalnitelen-51.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (28)"
+    caption: "The finished dish on the plate (28)"
+    session: "Additional session"
+  61-dopalnitelen-52.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (29)"
+    caption: "The finished dish on the plate (29)"
+    session: "Additional session"
+  62-dopalnitelen-53.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (30)"
+    caption: "The finished dish on the plate (30)"
+    session: "Additional session"
+  63-dopalnitelen-54.webp:
+    alt: "Rabbit Loin and Braised Leg with Prunes, Armagnac and Pickled Mustard Seeds: The finished dish on the plate (31)"
+    caption: "The finished dish on the plate (31)"
+    session: "Additional session"
 mise:
   - Soak the prunes in the warm tea and Armagnac for at least 2 hours (or overnight).
   - Boil the vinegar, water and sugar, pour over the mustard seeds and leave to cool.

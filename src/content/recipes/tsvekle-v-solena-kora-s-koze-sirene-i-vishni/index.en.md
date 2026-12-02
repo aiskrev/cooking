@@ -56,6 +56,10 @@ photos:
     alt: "Salt-Baked Beetroot with Goat Curd, Sour Cherry, Caraway and Beet Jus: An additional frame from the preparation (3)"
     caption: "An additional frame from the preparation (3)"
     session: "Additional session"
+  08-dopalnitelen-7.webp:
+    alt: "Salt-Baked Beetroot with Goat Curd, Sour Cherry, Caraway and Beet Jus: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
 mise:
   - Heat the oven to 190 °C.
   - Wash the beetroots without cutting off the roots and tails.

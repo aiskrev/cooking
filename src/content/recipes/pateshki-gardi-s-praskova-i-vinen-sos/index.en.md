@@ -27,6 +27,14 @@ photos:
     alt: "Duck breast: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)
+  02-dopalnitelen-1.webp:
+    alt: "Duck breast with peach and white wine sauce: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
+  03-dopalnitelen-2.webp:
+    alt: "Duck breast with peach and white wine sauce: The finished dish on the plate (2)"
+    caption: "The finished dish on the plate (2)"
+    session: "Additional session"
 ingredients:
   - items:
       - name: duck breasts

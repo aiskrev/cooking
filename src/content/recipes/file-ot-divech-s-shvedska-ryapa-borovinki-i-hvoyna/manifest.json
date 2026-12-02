@@ -297,6 +297,17 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "28-dopalnitelen-20.webp": {
+      "sourceName": "Gourmet Beef Mise en Place-1.webp",
+      "sourceSha256": "2c86007b79f8d292f8912432bbc820ac56b223b742a1bb55ca08fa21852b6b33",
+      "sourceIdx": 16550,
+      "sourceBytes": 2209404,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "9a568252c856c49fbce6cd1d4acd0d217e1eed90f1d266c7f3d1a7a747d44770",

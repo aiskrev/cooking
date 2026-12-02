@@ -143,6 +143,17 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-13.webp": {
+      "sourceName": "Gourmet Salmon with Asparagus and Mash-15.webp",
+      "sourceSha256": "a33fb16b2caca16e528792ee284b38dcf91f693ee17f386750d46e301cd6fd3e",
+      "sourceIdx": 16453,
+      "sourceBytes": 1935858,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "905e074cad696e04f7e86287a66789ac450767317e5ff6a3100933da9c4648ea",

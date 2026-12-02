@@ -34,6 +34,10 @@ photos:
     alt: "Chicken fillet: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)
+  03-dopalnitelen-2.webp:
+    alt: "Chicken fillet with mushroom sauce and rice: The finished dish on the plate"
+    caption: "The finished dish on the plate"
+    session: "Additional session"
 ingredients:
   - items:
       - name: chicken breast fillet
