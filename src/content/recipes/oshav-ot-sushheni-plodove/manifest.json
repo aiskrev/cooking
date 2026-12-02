@@ -1,0 +1,107 @@
+{
+  "slug": "oshav-ot-sushheni-plodove",
+  "photos": {
+    "01-oshav-stapka-1.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_41_25 AM-1.webp",
+      "sourceSha256": "4b826b924355f912890e013ad2ed056eff78c18594812c2ecc308d4932811529",
+      "sourceIdx": 12133,
+      "sourceBytes": 2288778,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-oshav-stapka-2.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_41_30 AM-7.webp",
+      "sourceSha256": "a952829dfc17d6fc86f32412da8452c159a6da801625950e9404ad9b77f55266",
+      "sourceIdx": 12139,
+      "sourceBytes": 2226548,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-oshav-stapka-3.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_41_26 AM-2.webp",
+      "sourceSha256": "54c5b7bf4dced75511b580bba1fead2c1d475325483b3d992ff0b26a25a85a6e",
+      "sourceIdx": 12134,
+      "sourceBytes": 2138014,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-oshav-stapka-4.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_41_28 AM-5.webp",
+      "sourceSha256": "57337aaf031406b322be367bcc572f2878caf0c40cf1e4200b1c7c739ebd869e",
+      "sourceIdx": 12137,
+      "sourceBytes": 2034054,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-oshav-stapka-5.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_41_27 AM-3.webp",
+      "sourceSha256": "ebd2017b2e7354f62d4ef48287a97703436c27ea2402754129f74ff50b36bb46",
+      "sourceIdx": 12135,
+      "sourceBytes": 1933712,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_41_29 AM-6.webp",
+      "sourceSha256": "9cf457154cbdd7da59ead40cf4611647351122772365067c9fdbaa74d5530a9c",
+      "sourceIdx": 12138,
+      "sourceBytes": 2030618,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_41_28 AM-4.webp",
+      "sourceSha256": "824a044da50bc90a7aac4dc7fe4f62d9780de5a54239716c630fbf120e090bce",
+      "sourceIdx": 12136,
+      "sourceBytes": 2115918,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_41_30 AM-8.webp",
+      "sourceSha256": "12e5cb282a37a873d914f213bb00ea217220860522471ff9f1bf1543182eb5c2",
+      "sourceIdx": 12140,
+      "sourceBytes": 2094348,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_41_31 AM-9.webp",
+      "sourceSha256": "c1df216628b7565f0facf8cdd33b7ca646ad822a97f9fbd84eed033505827c02",
+      "sourceIdx": 12141,
+      "sourceBytes": 2113554,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "3471014b49e74ec5f1f6e229912f5d67eff23181168c16967c9278cc6e02c712",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:56:42.345Z"
+}

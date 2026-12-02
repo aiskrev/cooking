@@ -1,0 +1,118 @@
+{
+  "slug": "prazenik-banitsa-s-praz-i-sirene",
+  "photos": {
+    "01-prazenik-stapka-1.webp": {
+      "sourceName": "Bulgarian Zelnik Pie Ingredients-1.webp",
+      "sourceSha256": "e401990ac79f03b8c6370df1b61777302e21b40a25766a6333943a5e902db09f",
+      "sourceIdx": 12047,
+      "sourceBytes": 1736976,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-prazenik-stapka-2.webp": {
+      "sourceName": "Bulgarian Leek Pie Ingredients-6.webp",
+      "sourceSha256": "43b0a3c415ea00575d267eb77394557f3919da8a7804f726c9fc44ad473eefb5",
+      "sourceIdx": 12052,
+      "sourceBytes": 1846350,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-prazenik-stapka-3.webp": {
+      "sourceName": "Rustic Leek and Cheese Prep-10.webp",
+      "sourceSha256": "eab19e28c6bc667dd9de0cbbe615d494ca55117c49dc5d3675fc27d558b0e8fc",
+      "sourceIdx": 12056,
+      "sourceBytes": 1635054,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-prazenik-stapka-4.webp": {
+      "sourceName": "Chef Draping Delicate Pastry Dough-13.webp",
+      "sourceSha256": "005315c5765804ef93089c2a9f86acfae154a94804ae64f984382cc2256ea1e0",
+      "sourceIdx": 12059,
+      "sourceBytes": 1437486,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-prazenik-stapka-5.webp": {
+      "sourceName": "Rustic Bulgarian Zelnik Preparation-16.webp",
+      "sourceSha256": "fcdeb3136cd2672dfa51c5ee4add8d26603bedab62aa37b84ecb867833c2eb5c",
+      "sourceIdx": 12062,
+      "sourceBytes": 1808468,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-prazenik-stapka-6.webp": {
+      "sourceName": "Golden Spiral Leek and Cheese Pie-18.webp",
+      "sourceSha256": "b6ce95079ff41c37908a79c1bc738783e3b1dedfcb3ecbcd0edd342a373c1d3a",
+      "sourceIdx": 12064,
+      "sourceBytes": 1969384,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Traditional Zelnik Pastry Preparation-11.webp",
+      "sourceSha256": "87dd6a5de92a4893b31c23fe5c4e37cc6bad730a89ad620d8975252080c77352",
+      "sourceIdx": 12057,
+      "sourceBytes": 1688932,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Rustic Leek and Cheese Pie Preparation-15.webp",
+      "sourceSha256": "5864d0e6e15daecd206ee5309875b233a7b9d24d23542e060c711134a31e4c2a",
+      "sourceIdx": 12061,
+      "sourceBytes": 1836834,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Golden Spiral Zelnic Baking in Oven-17.webp",
+      "sourceSha256": "6c4e8775fdfa44dc9f948ad1e755b6e19f915a2e82ce2603901402b194689d0d",
+      "sourceIdx": 12063,
+      "sourceBytes": 1790690,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Bulgarian Zelnik Ingredients Still Life-2.webp",
+      "sourceSha256": "f05c73992cb05afcd2c1c6bca474a451b86224076e1bd051d1c677e9127aee6a",
+      "sourceIdx": 12048,
+      "sourceBytes": 1845296,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "5ae1bcd98ca3571f39be554020fb3b0a40434e760ebf39b4320f918026d3d30e",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:56:28.770Z"
+}
