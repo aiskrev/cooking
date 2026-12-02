@@ -34,7 +34,7 @@ const DISH: Rule[] = [
 const cuisineIds = (map.cuisines ?? {}) as Record<string, string[]>;
 const CUISINE: Rule[] = [
   { id: 'bulgarian', label: L('disc.cui.bulgarian'), test: (r) => r.cuisine === 'Българска' },
-  ...(['japanese', 'korean', 'french', 'italian', 'british'] as const).map((id): Rule => ({ id, label: L(`disc.cui.${id}` as UiKey), test: () => false })),
+  ...(['japanese', 'korean', 'french', 'italian', 'british', 'thai'] as const).map((id): Rule => ({ id, label: L(`disc.cui.${id}` as UiKey), test: () => false })),
 ];
 // кухнята извън българската се проверява по идентификатора на рецептата (виж recipeFacets)
 

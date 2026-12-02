@@ -144,6 +144,7 @@ export const bg = {
   'disc.cui.french': 'Френска',
   'disc.cui.italian': 'Италианска',
   'disc.cui.british': 'Британска',
+  'disc.cui.thai': 'Тайландска',
   'disc.ing.heading': 'Основен продукт',
   'disc.ing.lead': 'Започнете от продукта, който имате или искате да сготвите.',
   'disc.ing.beef': 'Телешко и говеждо',
