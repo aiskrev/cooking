@@ -1,0 +1,25 @@
+---
+// Търсачка за откриване на рецепти. Без JavaScript – обикновена форма към страницата за търсене (?q=). С JavaScript – автодовършване
+// по истинския индекс на рецептите (име, продукт, категория, кухня, етикет, техника), групирани предложения и клавиатурна навигация.
+import { href, t, type Locale } from '../../i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+---
+<section class="dsearch" id="tarsene" aria-labelledby="ds-title" data-reveal>
+  <div class="wrap">
+    <h2 id="ds-title" class="dsearch-title">{t(locale, 'disc.search.heading')}</h2>
+    <form class="dsearch-form" role="search" action={href(locale, 'search')} method="get" data-dsearch>
+      <label for="ds-input" class="sr-only">{t(locale, 'disc.search.label')}</label>
+      <div class="dsearch-field">
+        <span class="dsearch-icon" aria-hidden="true">⌕</span>
+        <input id="ds-input" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
+          placeholder={t(locale, 'disc.search.placeholder')} role="combobox" aria-expanded="false" aria-controls="ds-list" aria-autocomplete="list" aria-describedby="ds-hint" />
+        <button type="button" class="dsearch-clear" data-clear hidden aria-label={t(locale, 'disc.search.clear')}>×</button>
+        <button type="submit" class="dbtn dbtn-primary dsearch-submit">{t(locale, 'disc.search.submit')}</button>
+      </div>
+      <p id="ds-hint" class="sr-only">{t(locale, 'disc.search.hint')}</p>
+      <div id="ds-list" class="dsearch-list" role="listbox" aria-label={t(locale, 'disc.search.label')} hidden></div>
+      <p class="dsearch-status" role="status" aria-live="polite" data-status></p>
+    </form>
+  </div>
+</section>
