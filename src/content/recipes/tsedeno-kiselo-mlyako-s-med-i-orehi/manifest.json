@@ -1,0 +1,107 @@
+{
+  "slug": "tsedeno-kiselo-mlyako-s-med-i-orehi",
+  "photos": {
+    "01-tsedeno-stapka-1.webp": {
+      "sourceName": "Rustic Yogurt, Honey, and Walnuts-1.webp",
+      "sourceSha256": "e90a303792aa3cfc09236eff5375640819657e7b6d922e936ed947d82764f670",
+      "sourceIdx": 12106,
+      "sourceBytes": 1806196,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-tsedeno-stapka-2.webp": {
+      "sourceName": "Artisanal Yogurt, Honey, and Walnuts-5.webp",
+      "sourceSha256": "3de440a5cc3c11da6a3b32c9752535ce92d0345d7c5f9fcceab650449996eb9e",
+      "sourceIdx": 12110,
+      "sourceBytes": 1642752,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-tsedeno-stapka-3.webp": {
+      "sourceName": "Honeyed Yogurt Whisked Smoothly-11.webp",
+      "sourceSha256": "73bfec0b77233d33de073d6f25124f14f7028111dca74166681ba71f06c828ec",
+      "sourceIdx": 12116,
+      "sourceBytes": 1646696,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-tsedeno-stapka-4.webp": {
+      "sourceName": "Toasted Walnuts with Yogurt and Honey-13.webp",
+      "sourceSha256": "f7be7ee16ac1f10bbfb88d45afc41e22b813a35e57f93c749156f5ba836949d8",
+      "sourceIdx": 12118,
+      "sourceBytes": 1690408,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-tsedeno-stapka-5.webp": {
+      "sourceName": "Rustic Yogurt, Honey, and Walnuts-16.webp",
+      "sourceSha256": "31984b0bc3e6679e9b72043083d8f77861fd60a9d05d479d947283e8c7b92a51",
+      "sourceIdx": 12121,
+      "sourceBytes": 1715600,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-tsedeno-stapka-6.webp": {
+      "sourceName": "Rustic Yogurt, Honey, and Walnuts-17.webp",
+      "sourceSha256": "504ff2bd8ad945363740ec462ad7a60c29deec95577c5ef30d45ce24331f13a1",
+      "sourceIdx": 12122,
+      "sourceBytes": 1770654,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Rustic Yogurt Straining with Walnuts-7.webp",
+      "sourceSha256": "30b330ebb34583a0f1816759432dbcea05d38403497e240f34de8378c5ff2c0a",
+      "sourceIdx": 12112,
+      "sourceBytes": 1833052,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Honey-Walnut Yogurt Delight-9.webp",
+      "sourceSha256": "1826af03ec01df45d9dd724f90510b96ccacd9ecf8e0ffe568a6ed4db0cf4687",
+      "sourceIdx": 12114,
+      "sourceBytes": 1650974,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Golden Honey Walnut Yogurt Bowl-14.webp",
+      "sourceSha256": "5fc0a5dd1d0082765685b6767a36c23d833183d3bf6422c08a291099f43144d4",
+      "sourceIdx": 12119,
+      "sourceBytes": 1336898,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 12,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "9a9a5750b036a293e440e6753844a06411285969e218312820828e26b765db1b",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:56:35.959Z"
+}
