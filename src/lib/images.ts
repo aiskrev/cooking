@@ -18,12 +18,12 @@ export function fitWidths(ladder: number[], max: number): number[] {
 export async function lightboxData(photo: Photo) {
   const max = photo.image.width;
   const widths = fitWidths([800, 1120, 1600], max);
-  const set = async (format: 'avif' | 'webp' | 'jpeg') => {
+  const set = async (format: 'avif' | 'webp') => {
     const img = await getImage({ src: photo.image, widths, format, width: widths[widths.length - 1] });
     return { srcset: img.srcSet.attribute, src: img.src, width: img.attributes.width as number, height: img.attributes.height as number };
   };
-  const [avif, webp, jpeg] = await Promise.all([set('avif'), set('webp'), set('jpeg')]);
-  return { avif: avif.srcset, webp: webp.srcset, jpeg: jpeg.srcset, href: webp.src, width: jpeg.width, height: jpeg.height };
+  const [avif, webp] = await Promise.all([set('avif'), set('webp')]);
+  return { avif: avif.srcset, webp: webp.srcset, href: webp.src, width: webp.width, height: webp.height };
 }
 
 /** Три съотношения (1:1, 4:3, 16:9), както препоръчва Google за Recipe; без увеличаване над оригинала. */
@@ -35,7 +35,7 @@ export async function schemaImages(photo: Photo, site: URL | undefined): Promise
     let w = Math.min(1200, sw);
     let h = Math.round((w * rh) / rw);
     if (h > sh) { h = sh; w = Math.round((h * rw) / rh); }
-    const img = await getImage({ src: photo.image, width: w, height: h, fit: 'cover', format: 'jpeg' });
+    const img = await getImage({ src: photo.image, width: w, height: h, fit: 'cover', format: 'webp' });
     urls.push(new URL(img.src, site).href);
   }
   return urls;
@@ -44,7 +44,7 @@ export async function schemaImages(photo: Photo, site: URL | undefined): Promise
 /** Оптимизирана снимка (JPEG) за стъпка в структурираните данни. */
 export async function stepImageUrl(photo: Photo, site: URL | undefined): Promise<string> {
   const w = Math.min(1000, photo.image.width);
-  const img = await getImage({ src: photo.image, width: w, format: 'jpeg' });
+  const img = await getImage({ src: photo.image, width: w, format: 'webp' });
   return new URL(img.src, site).href;
 }
 
