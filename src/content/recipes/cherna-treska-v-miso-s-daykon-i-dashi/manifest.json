@@ -1,0 +1,173 @@
+{
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "photos": {
+    "01-cherna-stapka-1.webp": {
+      "sourceName": "Japanese Ingredient Still Life-1.webp",
+      "sourceSha256": "5c52556a5d5cdf8cf3d11ec488dd1cbb19b9d6400249f0e383f2ac3604e1488e",
+      "sourceIdx": 16001,
+      "sourceBytes": 2061218,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-cherna-stapka-2.webp": {
+      "sourceName": "Japanese Miso-Marinated Fish Ingredients-2.webp",
+      "sourceSha256": "eea67b78af4fc9b3c3c5577abb11aba1edecc843772008de1fef41d3b1bf0f60",
+      "sourceIdx": 16002,
+      "sourceBytes": 1864066,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-cherna-stapka-3.webp": {
+      "sourceName": "Miso-Glazed Black Cod Preparation-5.webp",
+      "sourceSha256": "adbd07f4f656254f02af8661ef7f22b9ca4b5f7687c001af428c4b8a956411c6",
+      "sourceIdx": 16005,
+      "sourceBytes": 1793372,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-cherna-stapka-4.webp": {
+      "sourceName": "Steaming Golden Dashi in a Japanese Kitchen-11.webp",
+      "sourceSha256": "e9e9c313b64404d80a71cca1a0f2ae7f20d731aa004dacc691d503c67e10f912",
+      "sourceIdx": 16011,
+      "sourceBytes": 1827002,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-cherna-stapka-5.webp": {
+      "sourceName": "Simmering Daikon in Golden Dashi-9.webp",
+      "sourceSha256": "7383cea156cf310733ffd17dac57bbd8395709770a48d3ad6bb7565ad4334328",
+      "sourceIdx": 16009,
+      "sourceBytes": 1766400,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-cherna-stapka-6.webp": {
+      "sourceName": "Lacquered Miso-Glazed Fish with Pickled Shoots-7.webp",
+      "sourceSha256": "a0801bd4bc2a6f88915e9f02bc3104a7a6de14df5514acb817f75218c2705d48",
+      "sourceIdx": 16007,
+      "sourceBytes": 2119086,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Japanese Cod Miso Mise en Place-3.webp",
+      "sourceSha256": "65f383140c0d9b11e61d7e4cb2824ffebb884e25bd7d4d7695db7e2932ebb4b0",
+      "sourceIdx": 16003,
+      "sourceBytes": 2023822,
+      "sourceSize": "1672x941",
+      "role": "extra",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Saikyo Miso Black Cod Mise en Place-4.webp",
+      "sourceSha256": "9ad0feb60d276dcebfec148b16ca1f745a2c46b19cc27abd09b75e11f2b47a43",
+      "sourceIdx": 16004,
+      "sourceBytes": 2102126,
+      "sourceSize": "1672x941",
+      "role": "extra",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Miso-Glazed Black Cod Preparation-6.webp",
+      "sourceSha256": "1d427181606b8d1e3ba4bcfb3243b60002682b6c46c0be12574b40c6a4066833",
+      "sourceIdx": 16006,
+      "sourceBytes": 1686064,
+      "sourceSize": "1672x941",
+      "role": "extra",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-4.webp": {
+      "sourceName": "Miso-Glazed Black Cod on Sasa Leaf-8.webp",
+      "sourceSha256": "690aaea397cec36ea2a96d966e679e5eecc760ef7129f98a80125bc3ab2b1f0b",
+      "sourceIdx": 16008,
+      "sourceBytes": 1754978,
+      "sourceSize": "1672x941",
+      "role": "extra",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-5.webp": {
+      "sourceName": "Traditional Dashi Straining in a Japanese Kitchen-12.webp",
+      "sourceSha256": "817352c2b271d4d0928653398f0c391efe15c07f18892c8bb9cbac74b0187879",
+      "sourceIdx": 16012,
+      "sourceBytes": 1800316,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-6.webp": {
+      "sourceName": "Japanese Fish Dish Mise en Place-3.webp",
+      "sourceSha256": "7d87aa6f0860306b2c7ec831950c80372e3edea40304f253184ea9477315a66f",
+      "sourceIdx": 16015,
+      "sourceBytes": 1763634,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-7.webp": {
+      "sourceName": "Japanese Miso Cod Mise En Place-6.webp",
+      "sourceSha256": "fcd6d392b36bf3228d9ec81e241b3fedaaf205edab2a5161ddeb2235002a9ef7",
+      "sourceIdx": 16018,
+      "sourceBytes": 1730860,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-8.webp": {
+      "sourceName": "Japanese Miso Fish Mise en Place-12.webp",
+      "sourceSha256": "8f43129cd4fd3aef3c94e432731b5869671f9e86c9e6e0502937e126df3010a0",
+      "sourceIdx": 16024,
+      "sourceBytes": 1674852,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-gotovo-yastie.webp": {
+      "sourceName": "Miso-Glazed Black Cod with Dashi-10.webp",
+      "sourceSha256": "43bb29b8183f0fb2d76cc8b8955e2d6f3371f7b919bcab466e5e146fc7d55c69",
+      "sourceIdx": 16010,
+      "sourceBytes": 1977166,
+      "sourceSize": "1672x941",
+      "role": "hero",
+      "batch": 16,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "c6364a712776e3bf701d4f40384bacb43bd58a6fa462ad891cb1e63d2d355ba2",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T11:26:22.632Z"
+}
