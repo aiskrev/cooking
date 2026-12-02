@@ -31,6 +31,9 @@
 	redir @legacy /bg{uri} 301
 	@legacyRss path /rss.xml
 	redir @legacyRss /bg/rss.xml 301
+	# Етикетът „фино ресторантско“ е преименуван на „авторска кухня“ (02.12.2026)
+	@oldFineTag path /bg/etiketi/fino-restorantsko /bg/etiketi/fino-restorantsko/
+	redir @oldFineTag /bg/etiketi/avtorska-kuhnya/ 301
 
 	# Администрация и API (/admin е недостъпен отвън – блокира се в Caddy на хоста; отваря се само през SSH тунел)
 	@cms path /admin /admin/* /api/*
