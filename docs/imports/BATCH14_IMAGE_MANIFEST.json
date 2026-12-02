@@ -1,0 +1,3067 @@
+{
+  "source": "D:CookingNew folder (2)",
+  "date": "2026-12-02",
+  "recipes": [
+    {
+      "slug": "agneshko-butche-na-shish-nad-zhar-s-morska-sol",
+      "titleBg": "Агнешко бутче на шиш над жар с морска сол",
+      "titleEn": "Spit-Roasted Leg of Lamb over Embers with Sea Salt",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 8,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/agneshko-butche-na-shish-nad-zhar-s-morska-sol/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/agneshko-butche-na-shish-nad-zhar-s-morska-sol/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-1.webp",
+          "source": "Rustic Raw Lamb Cut with Salt and Embers-2.webp",
+          "role": "extra",
+          "sha256": "fa2c818e100bc1c6d4532e39d20a29bde60fdb65ef3c9b2bad9b96d059c9684e"
+        },
+        {
+          "file": "12-dopalnitelen-2.webp",
+          "source": "Fire-Roasted Lamb with Salt and Embers-3.webp",
+          "role": "extra",
+          "sha256": "9fe377b3c51b3acca8af5dce9e17e04be8bbb5aa60894f6091d12fb0b5ae9c49"
+        },
+        {
+          "file": "13-dopalnitelen-3.webp",
+          "source": "Rustic Hearth Lamb Preparation-5.webp",
+          "role": "extra",
+          "sha256": "a988f6896d386505391685092ddcb79f0fa536722ab395b2479cfaf05afb0fdb"
+        },
+        {
+          "file": "14-dopalnitelen-4.webp",
+          "source": "Salt-Crusted Lamb on the Hearth-7.webp",
+          "role": "extra",
+          "sha256": "c816ab80a662145e5d162493d4c41120a191c6346bcc1f40ead4f4b26c0a8553"
+        },
+        {
+          "file": "15-dopalnitelen-5.webp",
+          "source": "Fire-Roasted Lamb on the Grill-10.webp",
+          "role": "extra",
+          "sha256": "3f3d3b454c3c446b8eb06ceb42fcb84db8dfa128d5afc3c270d95da9a3fb3193"
+        },
+        {
+          "file": "16-dopalnitelen-6.webp",
+          "source": "Rustic Rotisserie Roast Over Glowing Coals-11.webp",
+          "role": "extra",
+          "sha256": "8d6dd942d6679a83299fe7a384426078c81e55136461f37e4e44076bf4f1c358"
+        },
+        {
+          "file": "17-dopalnitelen-7.webp",
+          "source": "Golden Basted Roast Over Glowing Coals-13.webp",
+          "role": "extra",
+          "sha256": "318d9c5cac6f50ede81b1f00eb3868961b9f02d7798bdd01563cd1b1da870422"
+        },
+        {
+          "file": "18-dopalnitelen-8.webp",
+          "source": "Smoky Rotisserie Lamb Roast-15.webp",
+          "role": "extra",
+          "sha256": "f66f646c3442e3a539d07f6fd7d0f0eee3758e17255d2753f3f08c91f69ed413"
+        }
+      ]
+    },
+    {
+      "slug": "agneshko-s-drob-sarma",
+      "titleBg": "Печено агнешко с дроб сарма",
+      "titleEn": "Roast Lamb with Drob Sarma (Liver and Rice Bake)",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/agneshko-s-drob-sarma/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/agneshko-s-drob-sarma/"
+      },
+      "photos": [
+        {
+          "file": "21-dopalnitelen-12.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_43_26 AM-1.webp",
+          "role": "extra",
+          "sha256": "04d268d34618df6ed675ada7d71e5532846f985f8187581d60f140d67410aaa0"
+        },
+        {
+          "file": "22-dopalnitelen-13.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_43_27 AM-2.webp",
+          "role": "extra",
+          "sha256": "8dfa3df1abb0fb6bd86c9dd90a674e9bf767046608a9c81a440f2de26b586896"
+        },
+        {
+          "file": "23-dopalnitelen-14.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_43_28 AM-3.webp",
+          "role": "extra",
+          "sha256": "f0d0089833bfa4decd80d1dc94e28eea5d8ad8807eae3bc92beeb87bccf7e5f3"
+        },
+        {
+          "file": "24-dopalnitelen-15.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_43_28 AM-4.webp",
+          "role": "extra",
+          "sha256": "96450819eb7b73833dcbee60a2d45ced304f25ca4587b0fe0623631c05c5bc32"
+        },
+        {
+          "file": "25-dopalnitelen-16.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_43_29 AM-5.webp",
+          "role": "extra",
+          "sha256": "c155394df55781cd2ab85e812c2a9038d6c9cb589260ca6621712400d46c6993"
+        },
+        {
+          "file": "26-dopalnitelen-17.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_43_30 AM-6.webp",
+          "role": "extra",
+          "sha256": "af95f66cb304928760938218b646933e539be5491eab207f806e5f9c1d1ab220"
+        },
+        {
+          "file": "27-dopalnitelen-18.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_43_31 AM-7.webp",
+          "role": "extra",
+          "sha256": "0f080a8b838bbf76e7ef2a2d5cd39abe501770e326a6a56a05803a4ac3da9156"
+        },
+        {
+          "file": "28-dopalnitelen-19.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_43_31 AM-8.webp",
+          "role": "extra",
+          "sha256": "660e1205a408c901de77180f3011286ece4b7ead8736b170b5e0cff4eec8ee17"
+        },
+        {
+          "file": "29-dopalnitelen-20.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_43_32 AM-9.webp",
+          "role": "extra",
+          "sha256": "4fe21cd59fa986cc36063466bb8a805c1e0ec6f768ff488c35ab1729c450a182"
+        },
+        {
+          "file": "30-dopalnitelen-21.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_43_33 AM-10.webp",
+          "role": "extra",
+          "sha256": "438834e8173be47f777d634bb89b2c15c6b2cd65c7bcf43a9b749687d465f556"
+        }
+      ]
+    },
+    {
+      "slug": "arkticheska-pastarva-s-krastavitsa-kopar-surovatka-i-hayver",
+      "titleBg": "Арктическа пъстърва с краставица, копър, суроватка и хайвер",
+      "titleEn": "Arctic Char with Cucumber, Dill, Cultured Whey and Roe",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 5,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/arkticheska-pastarva-s-krastavitsa-kopar-surovatka-i-hayver/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/arkticheska-pastarva-s-krastavitsa-kopar-surovatka-i-hayver/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-3.webp",
+          "source": "Nordic Arctic Char Ingredient Still Life-2.webp",
+          "role": "extra",
+          "sha256": "92226e7522b8a323376edcfb91b0726530758f483b3a1431b2c98e6dbd160df2"
+        },
+        {
+          "file": "12-dopalnitelen-4.webp",
+          "source": "Arctic Char Mise en Place-6.webp",
+          "role": "extra",
+          "sha256": "f287c5673db10f5ed0ca1a14ff6608bae4946e63fe5cc3d0e0835508b71caed8"
+        },
+        {
+          "file": "13-dopalnitelen-5.webp",
+          "source": "Butter-Basted Crispy Arctic Char-10.webp",
+          "role": "extra",
+          "sha256": "a39ff78cc22de828fb7ca19eed0a673fc4f13ff9871d617de467b4a9ce00da98"
+        },
+        {
+          "file": "14-dopalnitelen-6.webp",
+          "source": "Cucumber Ribbons and Dill Mise en Place-12.webp",
+          "role": "extra",
+          "sha256": "6b94b051892e95152fc4088dc7290073688a03fe71c7e4ff72fd863b422a1bdc"
+        },
+        {
+          "file": "15-dopalnitelen-7.webp",
+          "source": "Whisked Cream Sauce with Dill Oil-14.webp",
+          "role": "extra",
+          "sha256": "f281837f9725450d524b9488d328fae4a697ac435761e5ef90214ceed676183d"
+        }
+      ]
+    },
+    {
+      "slug": "banitsa-sas-sirene",
+      "titleBg": "Баница със сирене",
+      "titleEn": "Banitsa with Sirene — Bulgarian Cheese Pastry",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 26,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/banitsa-sas-sirene/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/banitsa-sas-sirene/"
+      },
+      "photos": [
+        {
+          "file": "19-dopalnitelen-9.webp",
+          "source": "Rustic Phyllo Baking Ingredients-1.webp",
+          "role": "extra",
+          "sha256": "2ec06fd3b8a0bf35f4b6d1a2db79df269d471daed86104f25b27f9c21d7ca2fc"
+        },
+        {
+          "file": "20-dopalnitelen-10.webp",
+          "source": "Rustic Phyllo Pastry Mise en Place-6.webp",
+          "role": "extra",
+          "sha256": "27d2d8796ba13272524055d9474144203d0cc94a6161e2ba8a7b29743f518852"
+        },
+        {
+          "file": "21-dopalnitelen-11.webp",
+          "source": "Rustic Banitsa Ingredients Still Life-7.webp",
+          "role": "extra",
+          "sha256": "c63389dd38657c3cb6c3cd9ef7c39b5d9f10a2ab446ff44704f55f518e6cdf01"
+        },
+        {
+          "file": "22-dopalnitelen-12.webp",
+          "source": "Phyllo Pastry Preparation with Cheese Filling-8.webp",
+          "role": "extra",
+          "sha256": "b631f8873fecc8afc97864cf7122dee0c716f81ebb35e15e1a871e227b4691a4"
+        },
+        {
+          "file": "23-dopalnitelen-13.webp",
+          "source": "Rustic Spiral Filo Pastry Preparation-9.webp",
+          "role": "extra",
+          "sha256": "65238ce610ef8fd4ccfea6485138109a64651a9f394582ce8bbc306333fd783c"
+        },
+        {
+          "file": "24-dopalnitelen-14.webp",
+          "source": "Golden Spiral Banitsa in the Oven-10.webp",
+          "role": "extra",
+          "sha256": "999ad12f5f785308dadb9404fa383fe632abe8239356616f27ea2f7c178f344b"
+        },
+        {
+          "file": "25-dopalnitelen-15.webp",
+          "source": "Bulgarian Banitsa Mise en Place-1.webp",
+          "role": "extra",
+          "sha256": "cf5d778f27842b84ea5d4d7d31c596a9b3b898a30664d461a9398130c7c52a93"
+        },
+        {
+          "file": "26-dopalnitelen-16.webp",
+          "source": "Bulgarian Banitsa Ingredients Still Life-2.webp",
+          "role": "extra",
+          "sha256": "3c08eb862dfe07ecfdf3754102771ee3153c1ed7b74c11d4b521271c29154254"
+        },
+        {
+          "file": "27-dopalnitelen-17.webp",
+          "source": "Bulgarian Banitsa Mise en Place-3.webp",
+          "role": "extra",
+          "sha256": "7f0417a1a3630f1acdf1a973c79e3cb09b63f6425e856d238ea9b27dd9be4ba8"
+        },
+        {
+          "file": "28-dopalnitelen-18.webp",
+          "source": "Rustic Banitsa Preparation Still Life-5.webp",
+          "role": "extra",
+          "sha256": "88078aaded269e648b69a1dcb9a1c04ee52dd818b5136519bd445ad849d152db"
+        },
+        {
+          "file": "29-dopalnitelen-19.webp",
+          "source": "Golden Spiral Banitsa Feast-6.webp",
+          "role": "extra",
+          "sha256": "4aa52d9862025b52602bde5b5cb25cfcabfc36fd006f37aa4cc768d4d2b5b641"
+        },
+        {
+          "file": "30-dopalnitelen-20.webp",
+          "source": "Hands Crafting a Bulgarian Banitsa Spiral-7.webp",
+          "role": "extra",
+          "sha256": "e51b9f19f0b9c5e1f9b30a5ba2f6ab65908afe5cb1451d4f3c14e9ffe736119a"
+        },
+        {
+          "file": "31-dopalnitelen-21.webp",
+          "source": "Golden Spiral Banitsa with Cheese-9.webp",
+          "role": "extra",
+          "sha256": "113bd92a1449f9c9ff7ec1b1d7abfd9c0f4cf5e968e29e65b8b7fcd0f8575ae2"
+        },
+        {
+          "file": "32-dopalnitelen-22.webp",
+          "source": "Spiral Phyllo Pastry Preparation-10.webp",
+          "role": "extra",
+          "sha256": "196b4bd32fcd1babd47633e14843093eddb00d74c19f92e330fda52af888012e"
+        },
+        {
+          "file": "33-dopalnitelen-23.webp",
+          "source": "Golden Bulgarian Banitsa with Cheese Layers-11.webp",
+          "role": "extra",
+          "sha256": "c668e08b51931b169101cd33c28df6eae07bd16e1a339472134d2161379d037b"
+        },
+        {
+          "file": "34-dopalnitelen-24.webp",
+          "source": "Golden Bulgarian Banitsa Slice-12.webp",
+          "role": "extra",
+          "sha256": "aaba6ee6209e5113aae2a78218e28085ceca13770de7b63c7498da613d4b5edb"
+        },
+        {
+          "file": "35-dopalnitelen-25.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_32_06 AM-1.webp",
+          "role": "extra",
+          "sha256": "91e8a01e1c76d499ee6ba857c8a15fcb9440ae80f3f333383fbcfc1cc22aa26e"
+        },
+        {
+          "file": "36-dopalnitelen-26.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_32_07 AM-2.webp",
+          "role": "extra",
+          "sha256": "8ad2f150c3dd493b8b71e89c0c7d0f28d5999ce9b02dfd765697817ce7801fc7"
+        },
+        {
+          "file": "37-dopalnitelen-27.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_32_08 AM-3.webp",
+          "role": "extra",
+          "sha256": "d74a425ee5bbcac1d948f9d381016066cfa8206e33cd6cae5e2149ed5749a5f2"
+        },
+        {
+          "file": "38-dopalnitelen-28.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_32_08 AM-4.webp",
+          "role": "extra",
+          "sha256": "74b78b3bc52b17698735a00d5e8ae83d3bc3d461fdec4de7e982364d946eb726"
+        },
+        {
+          "file": "39-dopalnitelen-29.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_32_09 AM-5.webp",
+          "role": "extra",
+          "sha256": "65fc518601b482c7826b36d6405d3925790aa12c33810c7adbf884611aca5191"
+        },
+        {
+          "file": "40-dopalnitelen-30.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_32_10 AM-6.webp",
+          "role": "extra",
+          "sha256": "4ffd3c710d532b41408ba7d70d28721f808f0d2b98aafb9165e5256c141af801"
+        },
+        {
+          "file": "41-dopalnitelen-31.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_32_12 AM-7.webp",
+          "role": "extra",
+          "sha256": "f20db1559338298ef0236e0605938d74e82bee52805831b5153fea98a531477f"
+        },
+        {
+          "file": "42-dopalnitelen-32.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_32_13 AM-8.webp",
+          "role": "extra",
+          "sha256": "98c6b394f6176ec37cd934b61baf2d76fc4c665bd637d07dba1305bd8e3f3683"
+        },
+        {
+          "file": "43-dopalnitelen-33.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_32_13 AM-9.webp",
+          "role": "extra",
+          "sha256": "ad5131480a12b548de5ab86afa7d193a39378247e81e0adb1c2499435f5e0c7b"
+        },
+        {
+          "file": "44-dopalnitelen-34.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_32_14 AM-10.webp",
+          "role": "extra",
+          "sha256": "0ca3d268a0a005227e76af909c4658c3625c64dde934732f9788387007571eff"
+        }
+      ]
+    },
+    {
+      "slug": "bulgarski-buhti-s-kiselo-mlyako-i-sirene",
+      "titleBg": "Български бухти с кисело мляко и сирене",
+      "titleEn": "Bulgarian buhti with yoghurt and cheese",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 14,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/bulgarski-buhti-s-kiselo-mlyako-i-sirene/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/bulgarski-buhti-s-kiselo-mlyako-i-sirene/"
+      },
+      "photos": [
+        {
+          "file": "07-dopalnitelen-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_37_28 AM-1.webp",
+          "role": "extra",
+          "sha256": "9fa43eb06ae8a715314172f9eeffa9b795df0a72a882df842e18bc32dee423c6"
+        },
+        {
+          "file": "08-dopalnitelen-7.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_37_29 AM-2.webp",
+          "role": "extra",
+          "sha256": "8310e2abf954e3a29715fc36d1efba013b0b1a7d5c569dc9106d44fe737aad8a"
+        },
+        {
+          "file": "09-dopalnitelen-8.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_37_30 AM-3.webp",
+          "role": "extra",
+          "sha256": "98b4d0fdf58c091bfa68466c757bb6339a427c6123e5b20460a1a3069acff7b2"
+        },
+        {
+          "file": "10-dopalnitelen-9.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_37_31 AM-4.webp",
+          "role": "extra",
+          "sha256": "469f1464c49fcf95649c85c0c260f2eca1fbddd4c7502aae022dd575fa1a514d"
+        },
+        {
+          "file": "11-dopalnitelen-10.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_37_32 AM-5.webp",
+          "role": "extra",
+          "sha256": "e593a02cb2cf54c1f6e64609b4d878b37fbfeff15b246e30f039dd8bebc22852"
+        },
+        {
+          "file": "12-dopalnitelen-11.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_37_33 AM-6.webp",
+          "role": "extra",
+          "sha256": "b8fdfa9c8fccd33d5f6fc05de9fc44b22532e22ad308fd737f2947bbd6355a60"
+        },
+        {
+          "file": "13-dopalnitelen-12.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_37_33 AM-7.webp",
+          "role": "extra",
+          "sha256": "bed751489d2f030341c1d978c675809a5d4a201373862ee1560da0b150da7db4"
+        },
+        {
+          "file": "14-dopalnitelen-13.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_37_34 AM-8.webp",
+          "role": "extra",
+          "sha256": "9e4e36713382933aa876d5e1e1af585b2a28af1556c38d82e40465c5cafc1eff"
+        },
+        {
+          "file": "15-dopalnitelen-14.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_37_35 AM-9.webp",
+          "role": "extra",
+          "sha256": "07ec4f11330596af38a9f8fc9d16427ffa8afe40c6959ab131ecd860f6db8589"
+        },
+        {
+          "file": "16-dopalnitelen-15.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_37_35 AM-10.webp",
+          "role": "extra",
+          "sha256": "5aa7d9877e846d20a46eafc401353616485532228296242f03dcb7312d07f79b"
+        },
+        {
+          "file": "17-dopalnitelen-16.webp",
+          "source": "Bulgarian Buhti Ingredients Still Life-2.webp",
+          "role": "extra",
+          "sha256": "51710bbca6654cd157fe87686a07da9a5f2eee2e463495dd16db8f4ffd9bf473"
+        },
+        {
+          "file": "18-dopalnitelen-17.webp",
+          "source": "Traditional Bulgarian Buhti Ingredients-4.webp",
+          "role": "extra",
+          "sha256": "9adc81d03088a9a6b5deced8b0600f19a5dec43b71fb7fadaca879cb0ffd4752"
+        },
+        {
+          "file": "19-dopalnitelen-18.webp",
+          "source": "Rustic Bulgarian Buhti Ingredients-6.webp",
+          "role": "extra",
+          "sha256": "642e36d4a6a7d10fcbd41a50cf2f840438bde703f5ebd199667962014e81c756"
+        },
+        {
+          "file": "20-dopalnitelen-19.webp",
+          "source": "Rustic Bulgarian Buhti Ingredients-8.webp",
+          "role": "extra",
+          "sha256": "0a03b45ff8ea0c0475457b38bc34153dc0cc02b25fa7f5e5e7e922f5ba1753e8"
+        }
+      ]
+    },
+    {
+      "slug": "byala-asperzha-sas-smurchkuli",
+      "titleBg": "Бяла аспержа с масло, смръчкули и лешници",
+      "titleEn": "White Asparagus with Butter, Morels and Hazelnuts",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 13,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/byala-asperzha-sas-smurchkuli/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/byala-asperzha-sas-smurchkuli/"
+      },
+      "photos": [
+        {
+          "file": "01-byala-stapka-1.webp",
+          "source": "Gourmet Asparagus and Morel Ingredients-6.webp",
+          "role": "extra",
+          "sha256": "f2a6c6bae5d47789bc9e13f32d27aebe1b0ca02c5fb821ae5317a5509f8ea7fb"
+        },
+        {
+          "file": "02-byala-stapka-2.webp",
+          "source": "Professional Asparagus Peeling Prep-8.webp",
+          "role": "extra",
+          "sha256": "159840154139663329b53e0d205973b539abe8273596b1d9150de3fb766d79ac"
+        },
+        {
+          "file": "03-byala-stapka-3.webp",
+          "source": "Gourmet White Asparagus Preparation-9.webp",
+          "role": "extra",
+          "sha256": "a02ebfbb6c0f8f206720a40bc967df74717bba0109304d751149051794adab46"
+        },
+        {
+          "file": "04-byala-stapka-4.webp",
+          "source": "Golden Buttered Asparagus Broth-10.webp",
+          "role": "extra",
+          "sha256": "4b70690354431860cc774dd4eaf0b12f71bbe13d3826460c2a0108b0e2049171"
+        },
+        {
+          "file": "05-byala-stapka-5.webp",
+          "source": "Golden Butter-Sautéed Morels with Tarragon-13.webp",
+          "role": "extra",
+          "sha256": "d0f49edf4e7e764612e6d0ae3c566c54a9eed7efa1ab7ecac10bcff6955f445c"
+        },
+        {
+          "file": "06-byala-stapka-6.webp",
+          "source": "Creamy Morel Mushroom Sauce-14.webp",
+          "role": "extra",
+          "sha256": "39f4d4fe2bb955027ae510dba0f5ea30697bb529e4882678b3a1466aa42cea4a"
+        },
+        {
+          "file": "07-byala-stapka-7.webp",
+          "source": "Buttery White Asparagus with Tarragon-11.webp",
+          "role": "extra",
+          "sha256": "c30324a51979e76aa25304bcc508f82873d5baf73d7f4a422f0a668009c5c4ac"
+        },
+        {
+          "file": "08-dopalnitelen-1.webp",
+          "source": "Rustic Asparagus Mise en Place-1.webp",
+          "role": "extra",
+          "sha256": "19dd3b6cccdf705123a6b8454bfedb308f92a2d2f70bb54bad7ba89398c63e9e"
+        },
+        {
+          "file": "09-dopalnitelen-2.webp",
+          "source": "Golden Wine Pour Over Morels-2.webp",
+          "role": "extra",
+          "sha256": "a730b0ea51bb5c5dcfcbc79fec019323e834e381cb1420d7f84017bdc9ef5e56"
+        },
+        {
+          "file": "10-dopalnitelen-3.webp",
+          "source": "Gourmet Asparagus and Morel Still Life-4.webp",
+          "role": "extra",
+          "sha256": "88d31035f4e79f43940fa53e5b09da9ef0ad5ab3c47b81b44e346889ee8229ae"
+        },
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Buttery Morels with Fresh Herbs-12.webp",
+          "role": "extra",
+          "sha256": "380a74f12544796bd3d608aecedf1e355471f00ead369e40f66f65250220d34a"
+        },
+        {
+          "file": "12-dopalnitelen-5.webp",
+          "source": "Creamy Morels in Copper Pan-15.webp",
+          "role": "extra",
+          "sha256": "57d3bf539a7d2df9b3b500a99f7e1d1aaf5f083733623cdf9cf933a67266f55d"
+        },
+        {
+          "file": "13-gotovo-yastie.webp",
+          "source": "Rustic Asparagus and Morel Mise en Place-7.webp",
+          "role": "extra",
+          "sha256": "b6485ceaa27ade62f8a37e835c1d15308a34695ee6851d14c19668964b590be2"
+        }
+      ]
+    },
+    {
+      "slug": "chushki-byurek",
+      "titleBg": "Чушки бюрек",
+      "titleEn": "Chushki Byurek — Breaded Peppers Stuffed with Cheese",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 22,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/chushki-byurek/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/chushki-byurek/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-1.webp",
+          "source": "Rustic Stuffed Pepper Ingredients Spread-1.webp",
+          "role": "extra",
+          "sha256": "43c57dd7a0edb829e150b62b65c0f33f78cb9896163757d90c37c07367b0896c"
+        },
+        {
+          "file": "12-dopalnitelen-2.webp",
+          "source": "Rustic Bulgarian Ingredient Spread-2.webp",
+          "role": "extra",
+          "sha256": "7a2b4de9a0801b3550b4d0617b75fb006be14a7cfb2ddfcff7c334921110244e"
+        },
+        {
+          "file": "13-dopalnitelen-3.webp",
+          "source": "Rustic Red Pepper Recipe Mise en Place-6.webp",
+          "role": "extra",
+          "sha256": "b6c7d999a5e1dd551d4273cb53506959f04efc5f196baa23a9f33f6c6fc10174"
+        },
+        {
+          "file": "14-dopalnitelen-4.webp",
+          "source": "Rustic Red Pepper Ingredient Spread-7.webp",
+          "role": "extra",
+          "sha256": "73a090371028f6cb638a8c39bbf599e768cbacdaea52b5d5440a2a04784f605e"
+        },
+        {
+          "file": "15-dopalnitelen-5.webp",
+          "source": "Charred Red Peppers on the Grill-8.webp",
+          "role": "extra",
+          "sha256": "4987dd3e3acceedcd86de9c50177a595abaeae7fcf0f1b6725edeabb1696ad97"
+        },
+        {
+          "file": "16-dopalnitelen-6.webp",
+          "source": "Peeling Charred Roasted Peppers-9.webp",
+          "role": "extra",
+          "sha256": "3817aa7fb6f7932f877586d426bd0d9c15010911deb836fde13b44f7104bd6ee"
+        },
+        {
+          "file": "17-dopalnitelen-7.webp",
+          "source": "Rustic Chushki Burek Filling Prep-10.webp",
+          "role": "extra",
+          "sha256": "01c83e475cda173ca896f4038b7e7750b750c7fdca9a780bd6f8cc159da8fba1"
+        },
+        {
+          "file": "18-dopalnitelen-8.webp",
+          "source": "Rustic Stuffed Pepper Preparation-11.webp",
+          "role": "extra",
+          "sha256": "f4c605dd9f92effe1675306442d718e63eea024607e8a7b4acbde14036c41d71"
+        },
+        {
+          "file": "19-dopalnitelen-9.webp",
+          "source": "Stuffed Roasted Pepper with Herbs-12.webp",
+          "role": "extra",
+          "sha256": "73c6bbc9188650b81f4842b7524acff58726645070e46f06fa4348e522c43815"
+        },
+        {
+          "file": "20-dopalnitelen-10.webp",
+          "source": "Roasted Pepper Roll Preparation-13.webp",
+          "role": "extra",
+          "sha256": "645455067955a9ed0fb5c1d3ae2c338243d27a5b18d9cb7e8374f56b7be48b70"
+        },
+        {
+          "file": "21-dopalnitelen-11.webp",
+          "source": "Bulgarian Stuffed Pepper Breading Process-14.webp",
+          "role": "extra",
+          "sha256": "6eaac5f9a274f411712a1f30e92bd4149e7b5f02f20dbe7d43ee0c358886ef4d"
+        },
+        {
+          "file": "22-dopalnitelen-12.webp",
+          "source": "Breaded Stuffed Pepper Preparation-15.webp",
+          "role": "extra",
+          "sha256": "c10a1c2fc57195ebfc1fa3644b58c906b3194e511fd512cb517e03964a88ae69"
+        },
+        {
+          "file": "23-dopalnitelen-13.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_39_20 AM-1.webp",
+          "role": "extra",
+          "sha256": "7898bb919066f4942e1fa7dbb7c84169e27e9fcc461d9440d655dd96c3ddd5b7"
+        },
+        {
+          "file": "24-dopalnitelen-14.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_39_21 AM-2.webp",
+          "role": "extra",
+          "sha256": "1169dc6b44a73139b3520faa170a89a4193b05560a4549c5ab5d90b49d71ec9f"
+        },
+        {
+          "file": "25-dopalnitelen-15.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_39_21 AM-3.webp",
+          "role": "extra",
+          "sha256": "a39f7df49bb4de35f49baa8de8e74a3f6aaf61829535a669216f3f9007bf340b"
+        },
+        {
+          "file": "26-dopalnitelen-16.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_39_22 AM-4.webp",
+          "role": "extra",
+          "sha256": "cfeb9f7f4a10cefbd1c49df4891122e2d28f5f8d07e6f994234199a35a1736f4"
+        },
+        {
+          "file": "27-dopalnitelen-17.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_39_23 AM-5.webp",
+          "role": "extra",
+          "sha256": "7aa53c209bd185a9a2ce398b7e35e75b37ceb9e555838f444a0bd2fc2f9af384"
+        },
+        {
+          "file": "28-dopalnitelen-18.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_39_24 AM-6.webp",
+          "role": "extra",
+          "sha256": "18de6e82fe8bc834ceb7928c58cd714541bac3d10381ab62bbff63c5dd43d8b0"
+        },
+        {
+          "file": "29-dopalnitelen-19.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_39_25 AM-7.webp",
+          "role": "extra",
+          "sha256": "26eb8a60dde36c1a8f93a919d7e3d99314b60f69babb4a13e4815ed9f617896f"
+        },
+        {
+          "file": "30-dopalnitelen-20.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_39_26 AM-8.webp",
+          "role": "extra",
+          "sha256": "7524ac3c8b90f611df561c963296176efaf0bbb8d6ed017d33b456c2f483ab14"
+        },
+        {
+          "file": "31-dopalnitelen-21.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_39_26 AM-9.webp",
+          "role": "extra",
+          "sha256": "f55c611e2035715388c0477af16e3c701c6c571f816fd07f20f7f7f72fd38c76"
+        },
+        {
+          "file": "32-dopalnitelen-22.webp",
+          "source": "ChatGPT Image Dec 1, 2026, 07_39_27 AM-10.webp",
+          "role": "extra",
+          "sha256": "7e888fde052a8f393b691d4331877d92c0277e21dff5dcc8e8d281e084cd000a"
+        }
+      ]
+    },
+    {
+      "slug": "dagova-pastarva-s-kiselets-bademi-kafyavo-maslo-i-hayver",
+      "titleBg": "Дъгова пъстърва с киселец, бадеми, кафяво масло и хайвер",
+      "titleEn": "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 5,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/dagova-pastarva-s-kiselets-bademi-kafyavo-maslo-i-hayver/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/dagova-pastarva-s-kiselets-bademi-kafyavo-maslo-i-hayver/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Rustic Trout Dish Ingredients Still Life-3.webp",
+          "role": "extra",
+          "sha256": "90effd905aaa48bb81589dd58f3286d7015b2e5de61810ac51fb81517331cf55"
+        },
+        {
+          "file": "12-dopalnitelen-5.webp",
+          "source": "Chef Filleting Trout Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "fbd2c3bb2600ee40c5605c61b253425effe4c6f3233b41abc865acd4873be105"
+        },
+        {
+          "file": "13-dopalnitelen-6.webp",
+          "source": "Elegant Trout Mise en Place-7.webp",
+          "role": "extra",
+          "sha256": "5b35ee74cb1df04ad9b3014b23cb69d729d123ab4e7dbb2b8fde3d046780a404"
+        },
+        {
+          "file": "14-dopalnitelen-7.webp",
+          "source": "Fresh Trout Fillets with Herbs and Lemon-8.webp",
+          "role": "extra",
+          "sha256": "19506e3721145b2941571cbfcdadd23c14a04f3bb555c58f37e79be475a3d60a"
+        },
+        {
+          "file": "15-dopalnitelen-8.webp",
+          "source": "Gourmet Trout Fillets and Fresh Ingredients-9.webp",
+          "role": "extra",
+          "sha256": "5ae9ef6d39dcb856ccf77e6ad501dddba35e8ea84e09a30556aec1ef3db0bd0c"
+        }
+      ]
+    },
+    {
+      "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+      "titleBg": "Дюля с лайка, лешник, култивиран йогурт и мед",
+      "titleEn": "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 4,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/dyulya-s-layka-leshnik-kultiviran-yogurt-i-med/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/dyulya-s-layka-leshnik-kultiviran-yogurt-i-med/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-2.webp",
+          "source": "Golden Quince, Honey, and Chamomile Still Life-2.webp",
+          "role": "extra",
+          "sha256": "4f4818579811e3c5296fad7699aaf064eae6444c332fca13a08825cffb7df607"
+        },
+        {
+          "file": "12-dopalnitelen-3.webp",
+          "source": "Quince Dessert Ingredient Still Life-5.webp",
+          "role": "extra",
+          "sha256": "0270cb53ad886cd40e1fc9caf303b8221a1d86a201e1b91db265a799ab27690c"
+        },
+        {
+          "file": "13-dopalnitelen-4.webp",
+          "source": "Quince Preparation in a Warm Kitchen-9.webp",
+          "role": "extra",
+          "sha256": "165c3a9cafac7029dc518d393e4e596343df168356dedbcc4852a78497b6b3cf"
+        },
+        {
+          "file": "14-dopalnitelen-5.webp",
+          "source": "Quince and Hazelnut Dessert Mise en Place-13.webp",
+          "role": "extra",
+          "sha256": "1d4f120d58c838fa9d88f8f43fad71f80509f1368b838e2fef675d68fc7f4e89"
+        }
+      ]
+    },
+    {
+      "slug": "file-ot-divech-s-shvedska-ryapa-borovinki-i-hvoyna",
+      "titleBg": "Филе от дивеч с пюре и глазирана шведска ряпа, сос от боровинки и хвойна и смърчови връхчета",
+      "titleEn": "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 8,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/file-ot-divech-s-shvedska-ryapa-borovinki-i-hvoyna/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/file-ot-divech-s-shvedska-ryapa-borovinki-i-hvoyna/"
+      },
+      "photos": [
+        {
+          "file": "01-file-stapka-1.webp",
+          "source": "Gourmet Bison Mise en Place-4 (1).webp",
+          "role": "extra",
+          "sha256": "db50c283a840d3b87e964b699cc2b915d42984b7468512f1f1093ec0266f02fd"
+        },
+        {
+          "file": "08-dopalnitelen-1.webp",
+          "source": "Gourmet Game Meat Preparation Still Life-1 (1).webp",
+          "role": "extra",
+          "sha256": "0bc71eb2b1d00c0fa1f0040f41449e2fdb3c3238bf877545ff3902855d329032"
+        },
+        {
+          "file": "09-dopalnitelen-2.webp",
+          "source": "Gourmet Bison Roast Preparation-8 (1).webp",
+          "role": "extra",
+          "sha256": "b5bfa7b75e37d570026f5cd2ad36e67b50cb7768c75a75d468d94ee20d82be2a"
+        },
+        {
+          "file": "12-dopalnitelen-4.webp",
+          "source": "Gourmet Beef Tenderloin with Rustic Ingredients-1.webp",
+          "role": "extra",
+          "sha256": "d3f6a3c119266f1557aec50e60a692632346d004d2a8dd3ec6fc0477c7bdfd7f"
+        },
+        {
+          "file": "13-dopalnitelen-5.webp",
+          "source": "Venison Tenderloin Mise en Place-2.webp",
+          "role": "extra",
+          "sha256": "053abea7ea12031407235b068c9d4f819fc6820fd717854cf8044200a058b3c5"
+        },
+        {
+          "file": "14-dopalnitelen-6.webp",
+          "source": "Gourmet Bison Tenderloin Mise en Place-3.webp",
+          "role": "extra",
+          "sha256": "b6f78b1b23b4c7cc1e4ea1b0c4a3d19530eddaac6c0df68bb64560ef4195813f"
+        },
+        {
+          "file": "15-dopalnitelen-7.webp",
+          "source": "Rustic Bison Tenderloin Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "fce048e2c0b4ba582d104c7eb9c430f98ab1410550e389e639e290f80a139c03"
+        },
+        {
+          "file": "16-dopalnitelen-8.webp",
+          "source": "Gourmet Steak Mise en Place-6.webp",
+          "role": "extra",
+          "sha256": "86624fccc3a618e138448720606d1b73b99b9b317b121a43941c5523a090efbc"
+        }
+      ]
+    },
+    {
+      "slug": "globus-artishok-s-parmidzhano-limon-menta-i-bulon-ot-artishok",
+      "titleBg": "Глобус артишок с Пармиджано Реджано, лимон, мента и бульон от артишок",
+      "titleEn": "Globe Artichoke with Parmigiano Reggiano, Lemon, Mint & Artichoke Brodo",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 3,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/globus-artishok-s-parmidzhano-limon-menta-i-bulon-ot-artishok/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/globus-artishok-s-parmidzhano-limon-menta-i-bulon-ot-artishok/"
+      },
+      "photos": [
+        {
+          "file": "10-dopalnitelen-4.webp",
+          "source": "Mediterranean Artichoke Prep Still Life-2.webp",
+          "role": "extra",
+          "sha256": "9f33ce9d6552ffb20f80efda3a5adc8fac7f03f072e10ed559e5cc636f703f22"
+        },
+        {
+          "file": "11-dopalnitelen-5.webp",
+          "source": "Artichoke Trimming on a Wooden Board-7.webp",
+          "role": "extra",
+          "sha256": "3d491dbbcd0c3def662b4a4c69da80d279367f5d34097d5d530f4f62565cef54"
+        },
+        {
+          "file": "12-dopalnitelen-6.webp",
+          "source": "Artichoke Consommé with Rustic Charm-13.webp",
+          "role": "extra",
+          "sha256": "13f9bf939a06f20511241afdb60b949c39f4323be319145239d8542ca8b72649"
+        }
+      ]
+    },
+    {
+      "slug": "kachamak-sas-sirene-i-cherven-piper",
+      "titleBg": "Качамак със сирене и червен пипер",
+      "titleEn": "Kachamak with White Cheese and Paprika",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 1,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/kachamak-sas-sirene-i-cherven-piper/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/kachamak-sas-sirene-i-cherven-piper/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Rustic Bulgarian Kachamak Ingredients-10.webp",
+          "role": "extra",
+          "sha256": "77df288d39f112e691338ce27b0117530ba7de444bc1324d4db69226c31ecf7a"
+        }
+      ]
+    },
+    {
+      "slug": "karameliziran-banan-s-rom-byalo-miso-fastak-i-shokolad",
+      "titleBg": "Карамелизиран банан с ром, бяло мисо, фъстък и тъмен шоколад",
+      "titleEn": "Caramelised Banana with Aged Rum, White Miso, Peanut and Dark Chocolate",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 2,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/karameliziran-banan-s-rom-byalo-miso-fastak-i-shokolad/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/karameliziran-banan-s-rom-byalo-miso-fastak-i-shokolad/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-3.webp",
+          "source": "Banana Rum Miso Dessert Ingredients-17.webp",
+          "role": "extra",
+          "sha256": "b4109996262b716adc8ec2144cb2bf36d570678ed80114d2495517e7241a7af4"
+        },
+        {
+          "file": "12-dopalnitelen-4.webp",
+          "source": "Rustic Banana Chocolate Dessert Spread-20.webp",
+          "role": "extra",
+          "sha256": "74919127f40ceb12f95c9d4488dabb39551ab92a85f04d11a5696fa308620689"
+        }
+      ]
+    },
+    {
+      "slug": "kartof-s-prepechena-maya-matenitsa-div-luk-i-bulon-ot-obelki",
+      "titleBg": "Картоф с препечена мая, мътеница, див лук и бистър бульон от картофени обелки",
+      "titleEn": "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 6,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/kartof-s-prepechena-maya-matenitsa-div-luk-i-bulon-ot-obelki/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/kartof-s-prepechena-maya-matenitsa-div-luk-i-bulon-ot-obelki/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-3.webp",
+          "source": "Rustic Potato Stock Ingredients-2.webp",
+          "role": "extra",
+          "sha256": "3e0e62d51a89b43bf98ecc1b5166e71037360497f30b4ff3700f2d0245a7e7dd"
+        },
+        {
+          "file": "12-dopalnitelen-4.webp",
+          "source": "Rustic Potato Mise en Place-3.webp",
+          "role": "extra",
+          "sha256": "825e4b136ea814c364e7e2bd6fa0e331901bbd628b79fe79d6dbcaffedc73c3c"
+        },
+        {
+          "file": "13-dopalnitelen-5.webp",
+          "source": "Cinematic Chef Slicing Potatoes-6.webp",
+          "role": "extra",
+          "sha256": "0b9fe434c38763c4b45b9fb717584d1cb08dc24fb7939464a0650d2219c7d9ee"
+        },
+        {
+          "file": "14-dopalnitelen-6.webp",
+          "source": "Rustic Mise en Place with Chives and Stock-12.webp",
+          "role": "extra",
+          "sha256": "4f81eff89e453de5a069ca63b707fe75792c204a24794b2735d817fbf064345d"
+        },
+        {
+          "file": "15-dopalnitelen-7.webp",
+          "source": "Rustic Potato Ingredients Still Life-5.webp",
+          "role": "extra",
+          "sha256": "0cb1d0be4596edb9e710dfd52a4810f627c4d0c3d7c90377c147524e0efaea22"
+        },
+        {
+          "file": "16-dopalnitelen-8.webp",
+          "source": "Rustic Potato Dish Ingredients Spread-8.webp",
+          "role": "extra",
+          "sha256": "a27845d7b1fc1464559ef6a6321d805f278b9c7e52a93a505a982e1b4ac5e82e"
+        }
+      ]
+    },
+    {
+      "slug": "kesten-s-krusha-krushova-rakiya-gorchiv-karamel-i-krem-fresh",
+      "titleBg": "Кестен с круша, плодова ракия, горчив карамел, дафинов лист и крем фреш",
+      "titleEn": "Chestnut with Pear Eau-de-Vie, Burnt Caramel, Bay Leaf & Crème Fraîche",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 1,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/kesten-s-krusha-krushova-rakiya-gorchiv-karamel-i-krem-fresh/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/kesten-s-krusha-krushova-rakiya-gorchiv-karamel-i-krem-fresh/"
+      },
+      "photos": [
+        {
+          "file": "08-dopalnitelen-3.webp",
+          "source": "Autumn Chestnut Pear Dessert Mise en Place-3.webp",
+          "role": "extra",
+          "sha256": "6a19ff4f9fdde93c6d5684b46fa3c8bdcfd86c920aa1c1e727d3ba5ea2ab1c73"
+        }
+      ]
+    },
+    {
+      "slug": "kokos-s-pandan-makrut-laym-i-kashu",
+      "titleBg": "Кокос с пандан, макрут лайм и кашу",
+      "titleEn": "Coconut with Pandan, Makrut Lime and Cashew",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 15,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/kokos-s-pandan-makrut-laym-i-kashu/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/kokos-s-pandan-makrut-laym-i-kashu/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-2.webp",
+          "source": "Coconut, Pandan, Lime, and Cashews-2.webp",
+          "role": "extra",
+          "sha256": "be60afbd323dff98cca2029ac6875190e5b69bffd059949f85c361584092fa8a"
+        },
+        {
+          "file": "12-dopalnitelen-3.webp",
+          "source": "Coconut, Lime, and Pandan Preparation Flat Lay-3.webp",
+          "role": "extra",
+          "sha256": "90051057b2e5e7288ca5a1bc4304b0b557919291ac7bd875df99a779eb414051"
+        },
+        {
+          "file": "13-dopalnitelen-4.webp",
+          "source": "Tropical Coconut Ingredient Still Life-4.webp",
+          "role": "extra",
+          "sha256": "8d211050859854677a441ec7791db53f15c1dfe7d5935387d68480ce8ef134a8"
+        },
+        {
+          "file": "14-dopalnitelen-5.webp",
+          "source": "Tropical Coconut and Lime Ingredient Spread-5.webp",
+          "role": "extra",
+          "sha256": "4531052ca165c085f2e40ab1a61b2974f514c301455967f014f3f1a01a0c4771"
+        },
+        {
+          "file": "15-dopalnitelen-6.webp",
+          "source": "Coconut Pandan Lime Dessert Mise en Place-7.webp",
+          "role": "extra",
+          "sha256": "534d03e4f5fbf6ae6f4076cfb3d4949242666ba312e5c5a4a2a51794108ff31e"
+        },
+        {
+          "file": "16-dopalnitelen-7.webp",
+          "source": "Coconut Pandan Dessert Still Life-8.webp",
+          "role": "extra",
+          "sha256": "68954dcfd356c3fa73e1b50716b2b1883b8a92abe4a285477f4eb37cb7e5ed69"
+        },
+        {
+          "file": "17-dopalnitelen-8.webp",
+          "source": "Coconut Pandan Lime Dessert Mise en Place-9.webp",
+          "role": "extra",
+          "sha256": "4009cc57422c53960a0c5360a75da6fdc22913d492a4f41b7721dfe71455092f"
+        },
+        {
+          "file": "18-dopalnitelen-9.webp",
+          "source": "Fresh Coconut Preparation in a Professional Kitchen-13.webp",
+          "role": "extra",
+          "sha256": "303ff9b422f753f7eb82bed27e80ceb37b86b955aea03e047751c154c4bd8b44"
+        },
+        {
+          "file": "19-dopalnitelen-10.webp",
+          "source": "Fresh Coconut Preparation-14.webp",
+          "role": "extra",
+          "sha256": "fef681c490bcc84fc954669b336b4c02a7bc91acf8923bccac2004a87fcdff5b"
+        },
+        {
+          "file": "20-dopalnitelen-11.webp",
+          "source": "Precision Coconut Preparation-15.webp",
+          "role": "extra",
+          "sha256": "7af5efd1b2c63690dd33676a39e6430e5bb49c1e73261614f253cb0c91490be5"
+        },
+        {
+          "file": "21-dopalnitelen-12.webp",
+          "source": "Coconut Prep with Pandan and Limes-16.webp",
+          "role": "extra",
+          "sha256": "67cfadd6f9f694f021fcc8d3576c46e3361f12a67b1ca878b161f25f6c7f673a"
+        },
+        {
+          "file": "22-dopalnitelen-13.webp",
+          "source": "Pandan Custard Infusion in Progress-17.webp",
+          "role": "extra",
+          "sha256": "2046663f0ceb83bf31247dbbeeef3281efe8b376747fa8077603367d311c43c3"
+        },
+        {
+          "file": "23-dopalnitelen-14.webp",
+          "source": "Pandan Coconut Custard with Lime-18.webp",
+          "role": "extra",
+          "sha256": "7b20f6be6cc6319f3ade7959402a63eee798ca63a6cf839fcfcfc2831642ef8a"
+        },
+        {
+          "file": "24-dopalnitelen-15.webp",
+          "source": "Whisking Glossy Pandan Custard-21.webp",
+          "role": "extra",
+          "sha256": "367cb2547e59b6d8c50608a07d730a62c4788a8b762a0daf4513eb7dcff10145"
+        },
+        {
+          "file": "25-dopalnitelen-16.webp",
+          "source": "Cashew Praline Prep Still Life-23.webp",
+          "role": "extra",
+          "sha256": "a5395ef29eb79825ccb7f8e587c60e6b843fc74d2204b64ce378e09b67514e4b"
+        }
+      ]
+    },
+    {
+      "slug": "konfi-pateshko-butche-s-leshta-cheren-chesan-i-cherven-kasis",
+      "titleBg": "Конфи патешко бутче с леща Пюи, черен чесън и червен касис",
+      "titleEn": "Confit Duck Leg with Puy Lentil, Black Garlic and Redcurrant",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 1,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/konfi-pateshko-butche-s-leshta-cheren-chesan-i-cherven-kasis/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/konfi-pateshko-butche-s-leshta-cheren-chesan-i-cherven-kasis/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-3.webp",
+          "source": "Rustic Duck Confit Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "b1344c1061476748240e2b1c6486c65a14c70a277af031e9ee3fbb8211e9a208"
+        }
+      ]
+    },
+    {
+      "slug": "kyufteta-na-skara-s-kimion-i-magdanoz",
+      "titleBg": "Кюфтета на скара с кимион и магданоз",
+      "titleEn": "Grilled Bulgarian Kyufte with Cumin and Parsley",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 5,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/kyufteta-na-skara-s-kimion-i-magdanoz/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/kyufteta-na-skara-s-kimion-i-magdanoz/"
+      },
+      "photos": [
+        {
+          "file": "10-dopalnitelen-1.webp",
+          "source": "Bulgarian Kyufte Mise en Place-1.webp",
+          "role": "extra",
+          "sha256": "6f53819049d58cd791f5f90b9eb5596450aa30836faba1aeef1ae3d663cc6705"
+        },
+        {
+          "file": "11-dopalnitelen-2.webp",
+          "source": "Rustic Kefta Mixture Preparation-5.webp",
+          "role": "extra",
+          "sha256": "91e1ad1dcb169a5f72682d586fe1cde7d9f4c7d973815b16e613ae72f7e5ac14"
+        },
+        {
+          "file": "12-dopalnitelen-3.webp",
+          "source": "Chef Mixing Seasoned Ground Meat-7.webp",
+          "role": "extra",
+          "sha256": "a72a5816f0720a35cdefdfc26e66ac0eedf35c4ce1abf29635ddbbd3c89b4aa4"
+        },
+        {
+          "file": "13-dopalnitelen-4.webp",
+          "source": "Hands Kneading Herbed Ground Meat Mixture-9.webp",
+          "role": "extra",
+          "sha256": "c4b08f839fcdcfd61115c9295bc976363d51c10374d15f602aa9cfc05a4667ed"
+        },
+        {
+          "file": "14-dopalnitelen-5.webp",
+          "source": "Rustic Balkan Meat Patty Preparation-12.webp",
+          "role": "extra",
+          "sha256": "13082ac73e144594fd8cc0c8e8567be8084f0130df599e5d9bf132cd997cd2e2"
+        }
+      ]
+    },
+    {
+      "slug": "leko-osolena-syomga-s-kiselets-tsvekle-i-hayver",
+      "titleBg": "Леко осолена сьомга с киселец, цвекло, ферментирала сметана и хайвер от сьомга",
+      "titleEn": "Lightly Cured Salmon with Sorrel, Beetroot, Cultured Cream and Salmon Roe",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/leko-osolena-syomga-s-kiselets-tsvekle-i-hayver/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/leko-osolena-syomga-s-kiselets-tsvekle-i-hayver/"
+      },
+      "photos": [
+        {
+          "file": "01-leko-stapka-1.webp",
+          "source": "ChatGPT Image Nov 24, 2026, 10_01_45 AM-1.webp",
+          "role": "extra",
+          "sha256": "2a9d49766a9cfea1f675a9e2f621850099ff15267f335f846a79b53e5b043b6e"
+        },
+        {
+          "file": "02-leko-stapka-2.webp",
+          "source": "ChatGPT Image Nov 24, 2026, 10_01_46 AM-2.webp",
+          "role": "extra",
+          "sha256": "81c2fe3b5d7a1053c2d447221b0cdfc26612ce591d22042c3df598ecc6910156"
+        },
+        {
+          "file": "03-leko-stapka-3.webp",
+          "source": "ChatGPT Image Nov 24, 2026, 10_01_47 AM-3.webp",
+          "role": "extra",
+          "sha256": "0a0ea4aba6c53c8dd1b0dfa4766ac2cddf6b1ccdc20701b989dd6e6d51e0a26b"
+        },
+        {
+          "file": "04-leko-stapka-4.webp",
+          "source": "ChatGPT Image Nov 24, 2026, 10_01_48 AM-4.webp",
+          "role": "extra",
+          "sha256": "eda2de239cbfbe7d6803c578efa3331fb4af214bd917b1719da65157cd3cc639"
+        },
+        {
+          "file": "05-leko-stapka-5.webp",
+          "source": "ChatGPT Image Nov 24, 2026, 10_01_49 AM-5.webp",
+          "role": "extra",
+          "sha256": "02cf9c895d4cddf27e0161bc86c9f61dccda14ca209efa4c61dd288b18ed0725"
+        },
+        {
+          "file": "06-leko-stapka-6.webp",
+          "source": "ChatGPT Image Nov 24, 2026, 10_01_51 AM-6.webp",
+          "role": "extra",
+          "sha256": "0fd50c73743020aa045bebfeb1d7b14ae87150bb6babd55a9dae089d5dd431aa"
+        },
+        {
+          "file": "07-leko-stapka-7.webp",
+          "source": "ChatGPT Image Nov 24, 2026, 10_01_52 AM-7.webp",
+          "role": "extra",
+          "sha256": "8d51eb3f5a562286442c643e98e18d1c0a54b84d2437aac18761d2325a1a426d"
+        },
+        {
+          "file": "08-leko-stapka-8.webp",
+          "source": "ChatGPT Image Nov 24, 2026, 10_01_53 AM-8.webp",
+          "role": "extra",
+          "sha256": "17845846d3f7e813ac93fb6c053ef6206261eda2d2c1c819010a0cd6be2eec24"
+        },
+        {
+          "file": "09-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Nov 24, 2026, 10_01_55 AM-10.webp",
+          "role": "extra",
+          "sha256": "0907852f63a68aa29b0854a1c688ffda0d68c968dd30b7f6ca83bf22856e9f95"
+        },
+        {
+          "file": "10-gotovo-yastie.webp",
+          "source": "ChatGPT Image Nov 24, 2026, 10_01_54 AM-9.webp",
+          "role": "extra",
+          "sha256": "9650b595fee59825ab7f13b260741bd54e3f23a411cbc98d59d1b869b7b61a59"
+        }
+      ]
+    },
+    {
+      "slug": "mekitsi",
+      "titleBg": "Мекици",
+      "titleEn": "Mekitsi — Bulgarian Fried Dough Puffs",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 9,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/mekitsi/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/mekitsi/"
+      },
+      "photos": [
+        {
+          "file": "41-dopalnitelen-32.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 07_03_59 AM-2.webp",
+          "role": "extra",
+          "sha256": "73d2ecc52d70932d3afce2664d6d3a39354f8b5afaf0f09a5db0d5d140a74d78"
+        },
+        {
+          "file": "42-dopalnitelen-33.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 07_04_00 AM-3.webp",
+          "role": "extra",
+          "sha256": "e1599e5448c86a5e5dced15a55d2e3e86dc57f4d99a77bcc672f0e5a621c14c2"
+        },
+        {
+          "file": "43-dopalnitelen-34.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 07_04_01 AM-4.webp",
+          "role": "extra",
+          "sha256": "085f88d4cea1f7666c06002e41c636409f82645eb031e23b88a2aa8cb8e68b4e"
+        },
+        {
+          "file": "44-dopalnitelen-35.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 07_04_02 AM-5.webp",
+          "role": "extra",
+          "sha256": "17487ac939d841d4737c9bbaa92226b599c2c44089527b7d80f5913089b85b2b"
+        },
+        {
+          "file": "45-dopalnitelen-36.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 07_04_02 AM-6.webp",
+          "role": "extra",
+          "sha256": "93436ff94bb9e8f30e61f1ff94596aa163a5faae9f8ee34befe139f1f9b178c5"
+        },
+        {
+          "file": "46-dopalnitelen-37.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 07_04_03 AM-7.webp",
+          "role": "extra",
+          "sha256": "4ef3e6d983723a784779bb64bc26315d00910e98c856f2467d6fed38d8980382"
+        },
+        {
+          "file": "47-dopalnitelen-38.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 07_04_04 AM-8.webp",
+          "role": "extra",
+          "sha256": "f729e6044d27445b8e23ff36d8177e23ab904a67e3cb34f1ab37bb50c57194a9"
+        },
+        {
+          "file": "48-dopalnitelen-39.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 07_04_04 AM-9.webp",
+          "role": "extra",
+          "sha256": "597117c42a877a1043f6d6e1d887a431f2b81ee55caa7543de744fcf1809aee4"
+        },
+        {
+          "file": "49-dopalnitelen-40.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 07_04_05 AM-10.webp",
+          "role": "extra",
+          "sha256": "8af6810a4915a74c8d2affd60f33d11fdaa74587adfebb1232089c2490bd0123"
+        }
+      ]
+    },
+    {
+      "slug": "midi-s-tselina-suh-sayder-i-devesil",
+      "titleBg": "Миди с целина, сух сайдер и девесил",
+      "titleEn": "Mussels with Celery, Dry Cider and Lovage",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 4,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/midi-s-tselina-suh-sayder-i-devesil/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/midi-s-tselina-suh-sayder-i-devesil/"
+      },
+      "photos": [
+        {
+          "file": "10-dopalnitelen-3.webp",
+          "source": "Gourmet Mussel Mise en Place-2.webp",
+          "role": "extra",
+          "sha256": "09156677680162aeaf69ac11ca4214d3c6718367e5a7e812b0788149927a6765"
+        },
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Mise en Place for Creamy Mussels-3.webp",
+          "role": "extra",
+          "sha256": "c13f6e79133a0f4229ac561381df61bf4944f1c68f30405a36d2033a3ac4db94"
+        },
+        {
+          "file": "12-dopalnitelen-5.webp",
+          "source": "Mussels Mise en Place Still Life-5.webp",
+          "role": "extra",
+          "sha256": "7622bfee2cfb6c2b35e47b395060a47dbe547561c3f37c8455dce03cf5b39a62"
+        },
+        {
+          "file": "13-dopalnitelen-6.webp",
+          "source": "Chef Preparing Fresh Mussels and Ingredients-7.webp",
+          "role": "extra",
+          "sha256": "823faae437a628f84f479133686a09eb46417132793ab2efba1e13aacf1289aa"
+        }
+      ]
+    },
+    {
+      "slug": "nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda",
+      "titleBg": "Наследствени домати с диня, зряло фета сирене, черна маслина и доматена вода",
+      "titleEn": "Heirloom Tomato with Watermelon, Aged Feta, Black Olive and Tomato Water",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 3,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda/"
+      },
+      "photos": [
+        {
+          "file": "10-dopalnitelen-2.webp",
+          "source": "Mediterranean Summer Ingredients Still Life-2.webp",
+          "role": "extra",
+          "sha256": "080c1245f3e15d6518d17fdbcd2aaae7becc7920c6cfa7cce87aebff89e3b1d7"
+        },
+        {
+          "file": "11-dopalnitelen-3.webp",
+          "source": "Heirloom Tomato and Watermelon Mise en Place-4.webp",
+          "role": "extra",
+          "sha256": "eafcbee5a130476d28858fcee0f26ec3565b41a4269f53d7e6b7e4168c589465"
+        },
+        {
+          "file": "12-dopalnitelen-4.webp",
+          "source": "Tomato Water Clarification Station-12.webp",
+          "role": "extra",
+          "sha256": "4d940adea74b3eab9fa1d358bfe163ece528edafa1105c854735b8588e28af36"
+        }
+      ]
+    },
+    {
+      "slug": "omarova-gaba-s-tsarevitsa-pushen-zhaltak-prepechena-maya-i-gaben-sos",
+      "titleBg": "Омарова гъба с царевица, пушен жълтък, препечена мая и гъбен сос",
+      "titleEn": "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/omarova-gaba-s-tsarevitsa-pushen-zhaltak-prepechena-maya-i-gaben-sos/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/omarova-gaba-s-tsarevitsa-pushen-zhaltak-prepechena-maya-i-gaben-sos/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 10_50_13 AM-1.webp",
+          "role": "extra",
+          "sha256": "d659b98e82008da805573f42f0cac5a7bb3bbe57be3c8a82bf44f49e122cc97d"
+        },
+        {
+          "file": "12-dopalnitelen-5.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 10_50_14 AM-2.webp",
+          "role": "extra",
+          "sha256": "0f9e59133d7dfe4d6f0452921e8e9500b6b295c016002772ba3e2abec66360b7"
+        },
+        {
+          "file": "13-dopalnitelen-6.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 10_50_16 AM-3.webp",
+          "role": "extra",
+          "sha256": "5e037769bfb7ca3008964dd232f68715841c6809738441a315fa1335bab8f18d"
+        },
+        {
+          "file": "14-dopalnitelen-7.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 10_50_18 AM-4.webp",
+          "role": "extra",
+          "sha256": "bb3f0b407a0720b1539c30d3866e864bfc218dc49296a0432619af51c87df170"
+        },
+        {
+          "file": "15-dopalnitelen-8.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 10_50_20 AM-5.webp",
+          "role": "extra",
+          "sha256": "d870fe078677d4fee72c292b21b738ab5e491d41d974c2be7b2a29722de4fa86"
+        },
+        {
+          "file": "16-dopalnitelen-9.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 10_50_22 AM-6.webp",
+          "role": "extra",
+          "sha256": "1b7bc1eb5200c1758061466dbf844e3a6d8d686de1772bdccc205cac5ee81b95"
+        },
+        {
+          "file": "17-dopalnitelen-10.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 10_50_24 AM-7.webp",
+          "role": "extra",
+          "sha256": "f9a354b1c8d0a3d57c647e3b9756bfa9fc757031aacc1029d1d7460663dd1183"
+        },
+        {
+          "file": "18-dopalnitelen-11.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 10_50_27 AM-8.webp",
+          "role": "extra",
+          "sha256": "e94b989e39fe89e4adfbaf7112a4453993228bc55641a2df7e7357434592575a"
+        },
+        {
+          "file": "19-dopalnitelen-12.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 10_50_30 AM-9.webp",
+          "role": "extra",
+          "sha256": "bf5e0001330401cc1899883701bc17eafb7d14b67999b97b95bd51e1e9984818"
+        },
+        {
+          "file": "20-dopalnitelen-13.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 10_50_31 AM-10.webp",
+          "role": "extra",
+          "sha256": "b6d4d0c2d7d55a4bd24d59dcce96f446ff029b7d5d1a0877d17bbfddbb19c4e9"
+        }
+      ]
+    },
+    {
+      "slug": "opushen-praz-s-pushena-piksha-mek-zhaltak-i-gorchitsa",
+      "titleBg": "Опушен праз с пушена пикша, мек яйчен жълтък и горчица",
+      "titleEn": "Charred Leek with Smoked Haddock, Soft Egg Yolk & Mustard",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 15,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/opushen-praz-s-pushena-piksha-mek-zhaltak-i-gorchitsa/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/opushen-praz-s-pushena-piksha-mek-zhaltak-i-gorchitsa/"
+      },
+      "photos": [
+        {
+          "file": "10-dopalnitelen-3.webp",
+          "source": "Rustic Leek and Smoked Haddock Mise en Place-2.webp",
+          "role": "extra",
+          "sha256": "a20d83934abc1b7254269f597086b397a164f6231a41051c944e959a65104345"
+        },
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Smoked Haddock Mise en Place-3.webp",
+          "role": "extra",
+          "sha256": "ad46b17166e87f6c550e03e13a57b429531ec0d7e3306ec8ebe7c2f9b2e55eaa"
+        },
+        {
+          "file": "12-dopalnitelen-5.webp",
+          "source": "Gourmet Leek and Smoked Fish Mise en Place-4.webp",
+          "role": "extra",
+          "sha256": "1b6268928d2794e49e59e164193a55cfa4612d099f8e6071d8a7467e5ad9b660"
+        },
+        {
+          "file": "13-dopalnitelen-6.webp",
+          "source": "Smoked Haddock Mise en Place-6.webp",
+          "role": "extra",
+          "sha256": "10df3df47f6e25b68aa3bdf4412d1a8763289ad4a8e16b49562e8d5b3a3261bb"
+        },
+        {
+          "file": "14-dopalnitelen-7.webp",
+          "source": "Rustic Leek and Smoked Fish Ingredients-1.webp",
+          "role": "extra",
+          "sha256": "b93d0e9c8ba90781125eb12fa5abb9599b7b782d928c574dc80e0a2f9a3673e8"
+        },
+        {
+          "file": "15-dopalnitelen-8.webp",
+          "source": "Rustic Smoked Fish Recipe Ingredients-2.webp",
+          "role": "extra",
+          "sha256": "6b58216f2e4d86622c8ce9208986d3bf34456dad2dcbf4fa08c582823986036e"
+        },
+        {
+          "file": "16-dopalnitelen-9.webp",
+          "source": "Rustic Smoked Fish Mise en Place-3.webp",
+          "role": "extra",
+          "sha256": "4d22215fa7b73ba642621b54ec130c0a5f522c050f26d557b109fcc1f934059b"
+        },
+        {
+          "file": "17-dopalnitelen-10.webp",
+          "source": "Gourmet Leeks and Smoked Fish Still Life-4.webp",
+          "role": "extra",
+          "sha256": "917846316034c4acfe6cb1978598e219cf7ddf3347b19303499629e2c0d59bfe"
+        },
+        {
+          "file": "18-dopalnitelen-11.webp",
+          "source": "Rustic Leek and Smoked Fish Mise en Place-6.webp",
+          "role": "extra",
+          "sha256": "5e23317d3aacb61813de4d392a4d54a938f4b536d5049c303395144edb1ca42f"
+        },
+        {
+          "file": "19-dopalnitelen-12.webp",
+          "source": "Rustic Smoked Fish Mise en Place-7.webp",
+          "role": "extra",
+          "sha256": "37589f3e8049c6fdd4c53dc2715378c7a1043ce50c6856855674875e564872a1"
+        },
+        {
+          "file": "20-dopalnitelen-13.webp",
+          "source": "Chef’s Mise en Place_ Leeks and Smoked Fish-10.webp",
+          "role": "extra",
+          "sha256": "ed2402afdcb4851467191dc8804b71700ffd90fe577a923d301bf86174bdcb93"
+        },
+        {
+          "file": "21-dopalnitelen-14.webp",
+          "source": "Gourmet Charred Leek Mise en Place-18.webp",
+          "role": "extra",
+          "sha256": "d4ec18d94a1f5b08b711cf5a4928cd52eedcb3903c9ca43bab87dcaa5820e68e"
+        },
+        {
+          "file": "22-dopalnitelen-15.webp",
+          "source": "Smoked Fish and Leek Mise en Place-19.webp",
+          "role": "extra",
+          "sha256": "38fcc98c9a916e5a1561c721479afe1f319bd0c7d3625f2bdaa80469550f7821"
+        },
+        {
+          "file": "23-dopalnitelen-16.webp",
+          "source": "Rustic Leek and Smoked Fish Mise en Place-21.webp",
+          "role": "extra",
+          "sha256": "b2921d0275820a23df4ae4fdc6ed7489885f7865c6f338c7606f6640453bf8ac"
+        },
+        {
+          "file": "24-dopalnitelen-17.webp",
+          "source": "Leek Sauce Mise en Place-23.webp",
+          "role": "extra",
+          "sha256": "26d5b81a1fe23c40cd8e6abf34c2e0aa84f292f457055be8ecc68abe2027d182"
+        }
+      ]
+    },
+    {
+      "slug": "ovaglen-kalmar-s-byal-bob-mastilo-i-konfi-limon",
+      "titleBg": "Овъглен калмар с бял боб, мастило, конфи лимон и магданоз",
+      "titleEn": "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 5,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/ovaglen-kalmar-s-byal-bob-mastilo-i-konfi-limon/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/ovaglen-kalmar-s-byal-bob-mastilo-i-konfi-limon/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-2.webp",
+          "source": "Seafood Mise en Place Still Life-2 (1).webp",
+          "role": "extra",
+          "sha256": "09091b262aaf45500c596316be471ed9cf09e482f9bb861c9808233253238c68"
+        },
+        {
+          "file": "12-dopalnitelen-3.webp",
+          "source": "Gourmet Calamari Mise en Place-5 (1).webp",
+          "role": "extra",
+          "sha256": "73fd71b8baca94c1b52258fb106c3a729672013b47b49907eb6e4a12fd100f44"
+        },
+        {
+          "file": "13-dopalnitelen-4.webp",
+          "source": "Flame-Seared Garlic Calamari-9 (1).webp",
+          "role": "extra",
+          "sha256": "5ebce5a44bb2c81a001fc8933fc945ae807858e215245ec71c5b07c150b2cfb8"
+        },
+        {
+          "file": "14-dopalnitelen-5.webp",
+          "source": "Whisking Glossy Black Garlic Sauce-12 (1).webp",
+          "role": "extra",
+          "sha256": "f94be1c91124563e4fe27af8936cd35a7d2fc772b8367f76e73612074ac2f0c0"
+        },
+        {
+          "file": "15-dopalnitelen-6.webp",
+          "source": "Charred Squid with Ink Sauce and Herb Oil-2.webp",
+          "role": "extra",
+          "sha256": "9ee0db65a5f606e3b312d06aedd5cda7c4b631e904eb21f5f45618b972b44fa1"
+        }
+      ]
+    },
+    {
+      "slug": "ovcharska-salata-s-pechena-chushka-yaytse-i-dve-sirena",
+      "titleBg": "Овчарска салата с печена чушка, яйце и две български сирена",
+      "titleEn": "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 6,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/ovcharska-salata-s-pechena-chushka-yaytse-i-dve-sirena/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/ovcharska-salata-s-pechena-chushka-yaytse-i-dve-sirena/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-3.webp",
+          "source": "Bulgarian Shepherd’s Salad Ingredients-2.webp",
+          "role": "extra",
+          "sha256": "798234f7e15ac4797a497427c69f6c8a04f7e0cd1bab1bc567546fa3d8e68ccb"
+        },
+        {
+          "file": "12-dopalnitelen-4.webp",
+          "source": "Rustic Bulgarian Salad Ingredients-4.webp",
+          "role": "extra",
+          "sha256": "53fb855964ec3a3348522720523e419dcd65c96868fa98a958cd0deae2173d30"
+        },
+        {
+          "file": "13-dopalnitelen-5.webp",
+          "source": "Rustic Salad Ingredient Spread-6.webp",
+          "role": "extra",
+          "sha256": "dd086c6e85c6b7865e65db45f36702eb6f0823655f79c4b3eb43db1d197ddf7e"
+        },
+        {
+          "file": "14-dopalnitelen-6.webp",
+          "source": "Rustic Mediterranean Mise en Place-7.webp",
+          "role": "extra",
+          "sha256": "eb26ce51aefb8baf0060636e62592d2e02e9d756cc61a11daa3cdc82bea1f8dc"
+        },
+        {
+          "file": "15-dopalnitelen-7.webp",
+          "source": "Peeling Charred Peppers with Mushrooms-12.webp",
+          "role": "extra",
+          "sha256": "cbf74d9a88c03c9a1b756fd92e76a03851694c68131edf7db300f2bb83f2b53c"
+        },
+        {
+          "file": "16-dopalnitelen-8.webp",
+          "source": "Whisked Vinaigrette with Tomatoes and Herbs-16.webp",
+          "role": "extra",
+          "sha256": "2e6f7e99254066f64ed74d5b4a86e538ebd2514c5c96b7faf3d63fd6b9de5058"
+        }
+      ]
+    },
+    {
+      "slug": "pechen-ananas-s-estragon-cheren-laym-makadamiya-i-kokosova-voda",
+      "titleBg": "Печен ананас с естрагон, черен лайм, макадамия и кокосова вода",
+      "titleEn": "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 7,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pechen-ananas-s-estragon-cheren-laym-makadamiya-i-kokosova-voda/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/pechen-ananas-s-estragon-cheren-laym-makadamiya-i-kokosova-voda/"
+      },
+      "photos": [
+        {
+          "file": "10-dopalnitelen-3.webp",
+          "source": "Rustic Pineapple and Tropical Ingredients Still Life-3.webp",
+          "role": "extra",
+          "sha256": "8990bbc3bfb2558d750606960d7436d643b599e082c5d9e3defb591f306ed302"
+        },
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Tropical Pineapple Gourmet Still Life-4.webp",
+          "role": "extra",
+          "sha256": "1fe17919e70c73296e14f59fad4ad1800c9077e9b6bf30cc7ee74dbe04bc0448"
+        },
+        {
+          "file": "12-dopalnitelen-5.webp",
+          "source": "Rustic Pineapple and Coconut Still Life-5.webp",
+          "role": "extra",
+          "sha256": "bfc2c2674fe4b27876edcc5dcd5d23afc107f5678414c4a9c1638e57c57a5da8"
+        },
+        {
+          "file": "13-dopalnitelen-6.webp",
+          "source": "Tropical Pineapple Ingredient Still Life-6.webp",
+          "role": "extra",
+          "sha256": "0f94494658cc11c7e39284f463e8a3fbc3abe529c8b80bc3769085be54e034aa"
+        },
+        {
+          "file": "14-dopalnitelen-7.webp",
+          "source": "Tropical Dessert Mise en Place-8.webp",
+          "role": "extra",
+          "sha256": "f289f87ed5f56ac24cb7c5361a77646be985fe35ed6a138602bf3c3a9d154dd5"
+        },
+        {
+          "file": "15-dopalnitelen-8.webp",
+          "source": "Chef Slicing Pineapple with Gourmet Garnishes-10.webp",
+          "role": "extra",
+          "sha256": "44f7244f4d6b079b1a558d2e16a3f5b181d2eb9edfc4b9d948dec7e650597fb0"
+        },
+        {
+          "file": "16-dopalnitelen-9.webp",
+          "source": "Sparkling Lime Granita in Metal Tray-14.webp",
+          "role": "extra",
+          "sha256": "5f296805b06c60f2cb31aa7b0464b79169cbc602360f9f69320b4e072d3bbd4d"
+        }
+      ]
+    },
+    {
+      "slug": "pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme",
+      "titleBg": "Печено червено зеле с касис, ръж и синапено семе",
+      "titleEn": "Roasted Red Cabbage with Blackcurrant, Rye and Mustard Seed",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 2,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-3.webp",
+          "source": "Moody Red Cabbage Ingredient Still Life-9.webp",
+          "role": "extra",
+          "sha256": "01268f0f7e9c79bdd2a0d3e87246a4c2fa141b41b811e0bbaa58ed66a21bb1d4"
+        },
+        {
+          "file": "12-dopalnitelen-4.webp",
+          "source": "Rustic Red Cabbage and Blackcurrant Mise en Place-12.webp",
+          "role": "extra",
+          "sha256": "c00b1031e46d756873065eb5a00cfc4c789de4e912b6d3fd967d34a305f3f15b"
+        }
+      ]
+    },
+    {
+      "slug": "pecheno-rezene-s-kedrovi-yadki-zelena-maslina-i-portokalov-tsvyat",
+      "titleBg": "Печено резене с кедрови ядки, зелена маслина и портокалов цвят",
+      "titleEn": "Roasted Fennel with Pine Nut, Green Olive and Orange Blossom",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 2,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pecheno-rezene-s-kedrovi-yadki-zelena-maslina-i-portokalov-tsvyat/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/pecheno-rezene-s-kedrovi-yadki-zelena-maslina-i-portokalov-tsvyat/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Rustic Fennel and Citrus Mise en Place-2.webp",
+          "role": "extra",
+          "sha256": "37a812f4a6e1cab532103f1a4c14369732b5da71136082964cff45f4be8c498f"
+        },
+        {
+          "file": "12-dopalnitelen-5.webp",
+          "source": "Rustic Fennel and Olive Feast-9.webp",
+          "role": "extra",
+          "sha256": "ec5f856cea1a562a9aa615e82c6f0fa9a532b2b42e83fb9c7506407326f9b6fb"
+        }
+      ]
+    },
+    {
+      "slug": "pile-s-oriz-na-furna-s-morkov-i-cherven-piper",
+      "titleBg": "Пиле с ориз на фурна с морков и червен пипер",
+      "titleEn": "Oven-Baked Chicken with Rice, Carrot and Paprika",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 2,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pile-s-oriz-na-furna-s-morkov-i-cherven-piper/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/pile-s-oriz-na-furna-s-morkov-i-cherven-piper/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-1.webp",
+          "source": "Chicken and Rice Ingredients Still Life-2.webp",
+          "role": "extra",
+          "sha256": "fc8e89b3013e4535e9049e0b40559a4f4fd39136fdf8ea80b5601fc2fb391c71"
+        },
+        {
+          "file": "12-dopalnitelen-2.webp",
+          "source": "Rustic Chicken and Rice Mise en Place-4.webp",
+          "role": "extra",
+          "sha256": "b965288161093997d6e11fd98b0fe2780776d15036724e19a304963fe7f1aedb"
+        }
+      ]
+    },
+    {
+      "slug": "pileshka-supa-sas-zastroyka-i-fide",
+      "titleBg": "Пилешка супа със застройка и фиде",
+      "titleEn": "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pileshka-supa-sas-zastroyka-i-fide/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/pileshka-supa-sas-zastroyka-i-fide/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_11_38 AM-1.webp",
+          "role": "extra",
+          "sha256": "30a9ce901e5ba3523888bd69f2411660c6b4493af4f35667f7cc2be37bbe9b62"
+        },
+        {
+          "file": "12-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_11_38 AM-2.webp",
+          "role": "extra",
+          "sha256": "c74b587ad546b7702a51fb222b0670c0e1f7b26451dfd2a5611f93c8ce46ba50"
+        },
+        {
+          "file": "13-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_11_39 AM-3.webp",
+          "role": "extra",
+          "sha256": "92b85efdbae3118b4ea3d255bf526847feb23fc524e091b095eb92093c90b22a"
+        },
+        {
+          "file": "14-dopalnitelen-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_11_40 AM-4.webp",
+          "role": "extra",
+          "sha256": "1a78a452c0f83bfa7f07b2b16cbba8a5edf1f439ea2c138ae96e6153039c3336"
+        },
+        {
+          "file": "15-dopalnitelen-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_11_40 AM-5.webp",
+          "role": "extra",
+          "sha256": "99381a0a1d48bbcf40b6cf9248792df57100b34967ed88c9c06299c1f544f4f7"
+        },
+        {
+          "file": "16-dopalnitelen-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_11_41 AM-6.webp",
+          "role": "extra",
+          "sha256": "d4121fb03a4e79de5bdd1799a0700baf46b388584d627097d794445ae678e96b"
+        },
+        {
+          "file": "17-dopalnitelen-7.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_11_42 AM-7.webp",
+          "role": "extra",
+          "sha256": "2c8cf2b5ed8a0b96a519316723e562d71a5c7c18b264e43bc9b71b09512be80c"
+        },
+        {
+          "file": "18-dopalnitelen-8.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_11_42 AM-8.webp",
+          "role": "extra",
+          "sha256": "8f2976f1d4f9ec3b45fcfe6ca84eb3d89f3ba5d5a25f4163bb6b71c498015a3c"
+        },
+        {
+          "file": "19-dopalnitelen-9.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_11_43 AM-9.webp",
+          "role": "extra",
+          "sha256": "7fccbdf23b4d51657806f6c9c36cba2053be24db76eae225319d7d6a312484af"
+        },
+        {
+          "file": "20-dopalnitelen-10.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_11_44 AM-10.webp",
+          "role": "extra",
+          "sha256": "4ef216ab4680cd876e943fbef0e206dbfe00507ea886b56d44a2fb955a611072"
+        }
+      ]
+    },
+    {
+      "slug": "prazenik-banitsa-s-praz-i-sirene",
+      "titleBg": "Празеник – баница с праз и сирене",
+      "titleEn": "Prazenik – Bulgarian Leek and Cheese Banitsa",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 9,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/prazenik-banitsa-s-praz-i-sirene/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/prazenik-banitsa-s-praz-i-sirene/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Rustic Zelnik Ingredients on Marble Countertop-3.webp",
+          "role": "extra",
+          "sha256": "05ec8ead8beb697827b885bb46f237fac32174d2a1debf189b3dc697e1d21c2d"
+        },
+        {
+          "file": "12-dopalnitelen-5.webp",
+          "source": "Golden Leek and Feta Börek Slice-4.webp",
+          "role": "extra",
+          "sha256": "d1ad45030acda670fb85c05738512482402fb0c34f180706068b234f7e17cea5"
+        },
+        {
+          "file": "13-dopalnitelen-6.webp",
+          "source": "Bulgarian Zeln̄ik Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "eacea233c209f526a5927b519d06b835c70eb769dd1bb100b112533f8ecf90c8"
+        },
+        {
+          "file": "14-dopalnitelen-7.webp",
+          "source": "Bulgarian Zelnik Mise en Place-7.webp",
+          "role": "extra",
+          "sha256": "33828b2980923e4fff5539c34308ef187492e792e3ae8d1daf0045462341a66b"
+        },
+        {
+          "file": "15-dopalnitelen-8.webp",
+          "source": "Rustic Leek, Cheese, and Egg Prep-8.webp",
+          "role": "extra",
+          "sha256": "84a14d49bc174e382cf405826d74500b6223e5a0f73e499f77d3ce93fa0c4e58"
+        },
+        {
+          "file": "16-dopalnitelen-9.webp",
+          "source": "Bulgarian Zelnik Filling Preparation-9.webp",
+          "role": "extra",
+          "sha256": "d1489c41d503df4101f5747ee585775a9f91fff90588b6a500a29bad0a071c56"
+        },
+        {
+          "file": "17-dopalnitelen-10.webp",
+          "source": "Traditional Bulgarian Zelnik Preparation-12.webp",
+          "role": "extra",
+          "sha256": "2bd409c9d939d369ca72f257551364b58ecbc82e35facfa2d88f21b585447d51"
+        },
+        {
+          "file": "18-dopalnitelen-11.webp",
+          "source": "Rustic Bulgarian Zelnik Preparation-14.webp",
+          "role": "extra",
+          "sha256": "f4ae01140d410b3097283db5143a11dd0de87a530e520e97daa488b0a9bbf07b"
+        },
+        {
+          "file": "19-dopalnitelen-12.webp",
+          "source": "Golden Spiral Filo Cheese Pie-19.webp",
+          "role": "extra",
+          "sha256": "71d1d674871788f5372cddbaff58082318b42dc44a619e02e63427a5026cf8d8"
+        }
+      ]
+    },
+    {
+      "slug": "pueshko-rulo-s-manatarki-briosh-i-chervena-borovinka",
+      "titleBg": "Пуешко руло с манатарки, бриош и червени боровинки и сос от печено",
+      "titleEn": "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 7,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pueshko-rulo-s-manatarki-briosh-i-chervena-borovinka/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/pueshko-rulo-s-manatarki-briosh-i-chervena-borovinka/"
+      },
+      "photos": [
+        {
+          "file": "15-dopalnitelen-4.webp",
+          "source": "Rustic Poultry Feast Still Life-2.webp",
+          "role": "extra",
+          "sha256": "1b623177f16c69e9df2e6b475750c891a13bc2091f6443e11bd8933e1424f7fb"
+        },
+        {
+          "file": "16-dopalnitelen-5.webp",
+          "source": "Rustic Poultry Feast with Autumn Garnishes-3.webp",
+          "role": "extra",
+          "sha256": "c6a4887a1a491d08dc2cac1d79c15a364062bd18e67935151c521e0948ffe021"
+        },
+        {
+          "file": "17-dopalnitelen-6.webp",
+          "source": "Autumn Turkey Mise en Place-4.webp",
+          "role": "extra",
+          "sha256": "f8c01a4a740ad669503c8ba65dbc89a17b9a620714c762c2791a843116957e32"
+        },
+        {
+          "file": "18-dopalnitelen-7.webp",
+          "source": "Rustic Poultry Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "e09df0e620c71c80612b19c0325c58bc3006769f3f52e584c1df154297605291"
+        },
+        {
+          "file": "19-dopalnitelen-8.webp",
+          "source": "Rustic Gourmet Poultry Mise en Place-6.webp",
+          "role": "extra",
+          "sha256": "356e2a1e0ebbfe634466a6bf39ed6c0762a835d954eebf26e50746c7e0fe5982"
+        },
+        {
+          "file": "20-dopalnitelen-9.webp",
+          "source": "Moody Turkey Roast Mise en Place-7.webp",
+          "role": "extra",
+          "sha256": "8afec4a133de52458111d3f822023205cd4c17d10750cf939ebad444062bb372"
+        },
+        {
+          "file": "21-dopalnitelen-10.webp",
+          "source": "Bubbling Browned Herb Gravy-21.webp",
+          "role": "extra",
+          "sha256": "0df074bc0c35986f119a55f2bf95610c3436e9816f40da1885788c106373e851"
+        }
+      ]
+    },
+    {
+      "slug": "riba-mech-s-pushen-patladzhan-kapersi-bosilek-i-domatena-voda",
+      "titleBg": "Риба меч с пушен патладжан, каперси, босилек и бистра доматена вода",
+      "titleEn": "Grilled Swordfish with Smoked Aubergine, Caper, Basil and Tomato Water",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 3,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/riba-mech-s-pushen-patladzhan-kapersi-bosilek-i-domatena-voda/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/riba-mech-s-pushen-patladzhan-kapersi-bosilek-i-domatena-voda/"
+      },
+      "photos": [
+        {
+          "file": "10-dopalnitelen-3.webp",
+          "source": "Mediterranean Swordfish Ingredient Still Life-2.webp",
+          "role": "extra",
+          "sha256": "625b33530dd4675d4eee80c517b9b01fff212c9de002b3e9cc67cc48e9fd9aec"
+        },
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Mediterranean Swordfish Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "7623b8c6cf5d649b95be95fc2fbd4f633d4b4f2bdc071a666588ac737dd64f0b"
+        },
+        {
+          "file": "12-dopalnitelen-5.webp",
+          "source": "Mediterranean Fish Prep Mise en Place-7.webp",
+          "role": "extra",
+          "sha256": "b1a0df00d9a1265329e6af5a30b10ba4a003f9e3e6207ee52fa9a0092a9a0f75"
+        }
+      ]
+    },
+    {
+      "slug": "ribena-chorba-sas-skumriya-i-barbunya",
+      "titleBg": "Рибена чорба със скумрия и барбуня",
+      "titleEn": "Bulgarian Fish Soup with Mackerel and Red Mullet",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/ribena-chorba-sas-skumriya-i-barbunya/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/ribena-chorba-sas-skumriya-i-barbunya/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_14_29 AM-1.webp",
+          "role": "extra",
+          "sha256": "837c155960b300b03fd3c319b71bd6c25e72f162710092065988cfab70ed931f"
+        },
+        {
+          "file": "12-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_14_30 AM-2.webp",
+          "role": "extra",
+          "sha256": "17bd7475cf7e533c90a1e8a2a5129e223e027aa9c30089d4e58af2cfefc4d7e7"
+        },
+        {
+          "file": "13-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_14_31 AM-3.webp",
+          "role": "extra",
+          "sha256": "2478690d73ee67a1c56f728686d9cc374c9269b4cfe8206c440e672f5bfcad30"
+        },
+        {
+          "file": "14-dopalnitelen-4.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_14_31 AM-4.webp",
+          "role": "extra",
+          "sha256": "3685d821e0c5c4e1a05f24e56b95700f67bb7a781114158a6af04db7abad2ee1"
+        },
+        {
+          "file": "15-dopalnitelen-5.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_14_32 AM-5.webp",
+          "role": "extra",
+          "sha256": "cb34fdc5a9b7a3055b03099a6f99838e0dbc7631f5435edbaec1784d8f913cfc"
+        },
+        {
+          "file": "16-dopalnitelen-6.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_14_33 AM-6.webp",
+          "role": "extra",
+          "sha256": "0dab23c49aa60ac4883815f55c5bf6b828467da56425916f3e34054aac2a9eda"
+        },
+        {
+          "file": "17-dopalnitelen-7.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_14_34 AM-7.webp",
+          "role": "extra",
+          "sha256": "bfede7801e7b2ea7c54b2946fd2a506c49c43f34aacc453e01c63e87020b1f64"
+        },
+        {
+          "file": "18-dopalnitelen-8.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_14_34 AM-8.webp",
+          "role": "extra",
+          "sha256": "d7078763937539ab0b0f22172351112adc46760d997718254c6ec2fad6402c64"
+        },
+        {
+          "file": "19-dopalnitelen-9.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_14_35 AM-9.webp",
+          "role": "extra",
+          "sha256": "30d1a700026487a660015e8a8a2eb5f9950ff18a1b6e45fb0ba356a3a130dd14"
+        },
+        {
+          "file": "20-dopalnitelen-10.webp",
+          "source": "ChatGPT Image Dec 2, 2026, 06_14_36 AM-10.webp",
+          "role": "extra",
+          "sha256": "93b88aa2f751a0dc17f2f3b08cba9ae47ee073a2d8cf85fb7b2ba89007eccfe8"
+        }
+      ]
+    },
+    {
+      "slug": "roz-greypfrut-s-kampari-zehtin-rozmarin-i-byal-shokolad",
+      "titleBg": "Розов грейпфрут с Кампари, зехтин, розмарин и бял шоколад",
+      "titleEn": "Pink Grapefruit with Campari, Extra-Virgin Olive Oil, Rosemary and White Chocolate",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 3,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/roz-greypfrut-s-kampari-zehtin-rozmarin-i-byal-shokolad/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/roz-greypfrut-s-kampari-zehtin-rozmarin-i-byal-shokolad/"
+      },
+      "photos": [
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "Grapefruit-Inspired Dessert Mise en Place-2.webp",
+          "role": "extra",
+          "sha256": "d7b04c8848511798fa4fd792d631f00ab8dbae208b99fee33b69bdc9e13d6fc6"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "Rustic Grapefruit Kitchen Still Life-4.webp",
+          "role": "extra",
+          "sha256": "a5c703914617cb7184d615e591b7fb342b9d2146004d2c013f017be52b8bc61a"
+        },
+        {
+          "file": "10-dopalnitelen-4.webp",
+          "source": "Grapefruit Curd Citrus Still Life-7.webp",
+          "role": "extra",
+          "sha256": "c1a81f9f7bb00d1e9419c664596f052cb9e8e7b649fc771a0ee25c3647c6a88a"
+        }
+      ]
+    },
+    {
+      "slug": "sardini-s-pecheni-domati-bademov-krem-i-domatena-esentsiya",
+      "titleBg": "Сардини с опечени домати, бадемов крем, доматена есенция и босилеково олио",
+      "titleEn": "Sardines with Roasted Tomatoes, Almond Cream, Tomato Essence and Basil Oil",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 1,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/sardini-s-pecheni-domati-bademov-krem-i-domatena-esentsiya/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/sardini-s-pecheni-domati-bademov-krem-i-domatena-esentsiya/"
+      },
+      "photos": [
+        {
+          "file": "12-dopalnitelen-3.webp",
+          "source": "Rustic Sardine and Tomato Mise en Place-4.webp",
+          "role": "extra",
+          "sha256": "106eef04d4ddc7a39f341caa88fbf71394b9b5e3d1ee69269182cd5d9fd2b18c"
+        }
+      ]
+    },
+    {
+      "slug": "selski-gyuvech-v-zidana-pesht",
+      "titleBg": "Селски гювеч в зидана пещ",
+      "titleEn": "Village Guvech Baked in a Masonry Oven",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 2,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/selski-gyuvech-v-zidana-pesht/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/selski-gyuvech-v-zidana-pesht/"
+      },
+      "photos": [
+        {
+          "file": "02-selski-stapka-2.webp",
+          "source": "ChatGPT Image Jun 10, 2026, 11_35_56 AM.png",
+          "role": "extra",
+          "sha256": "4731059e92ebebcc7b077cc729df3a56c84ad167c82c5d9420b4a7c171e84348"
+        },
+        {
+          "file": "03-selski-stapka-3.webp",
+          "source": "ChatGPT Image Jun 10, 2026, 11_35_51 AM.png",
+          "role": "extra",
+          "sha256": "ad81376ac514f162f3e3b29878d5bb9d985d3540906b5ca67ec154ea0df343b4"
+        }
+      ]
+    },
+    {
+      "slug": "sirene-po-shopski",
+      "titleBg": "Сирене по шопски в гювече",
+      "titleEn": "Sirene po Shopski — Baked White Cheese in a Clay Pot",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 12,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/sirene-po-shopski/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/sirene-po-shopski/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-1.webp",
+          "source": "Rustic Mediterranean Ingredient Still Life-1.webp",
+          "role": "extra",
+          "sha256": "df8063d391e0431d98b6979342c38509020179a402c34bc08c4b7ae82fd29e8f"
+        },
+        {
+          "file": "12-dopalnitelen-2.webp",
+          "source": "Rustic Mediterranean Ingredients Still Life-2.webp",
+          "role": "extra",
+          "sha256": "e1ee38dc932adbec7bf7066213a2dc94c7dcfb627cb447718da5d40618e12376"
+        },
+        {
+          "file": "13-dopalnitelen-3.webp",
+          "source": "Rustic Mediterranean Ingredient Still Life-4.webp",
+          "role": "extra",
+          "sha256": "3feb3ef230059d61bc0f1dfb08680cc6aeaf2d2819ac28afe4c2b09d5604b0e9"
+        },
+        {
+          "file": "14-dopalnitelen-4.webp",
+          "source": "Rustic Balkan Cheese and Vegetables-5.webp",
+          "role": "extra",
+          "sha256": "ec3d00a997a63dca197881461026b6260b2391a095de761eac4d50e993f86655"
+        },
+        {
+          "file": "15-dopalnitelen-5.webp",
+          "source": "Rustic Tomato and Pepper Feast-6.webp",
+          "role": "extra",
+          "sha256": "0e6e6b5eb5f7f9e56758bed188971f494c5b64c705f6c207b6afcb27b088863a"
+        },
+        {
+          "file": "16-dopalnitelen-6.webp",
+          "source": "Rustic Roasted Pepper Preparation-7.webp",
+          "role": "extra",
+          "sha256": "63563931d6c8e8c7a4fc7713e0af404538decd4552ed8765f4b0c46064c22c3c"
+        },
+        {
+          "file": "17-dopalnitelen-7.webp",
+          "source": "Herb-Roasted Feta with Tomatoes and Peppers-8.webp",
+          "role": "extra",
+          "sha256": "aecb27b2f64854083e1b3768577d01dcfd7f938700c002aa55e42aa2592ce514"
+        },
+        {
+          "file": "18-dopalnitelen-8.webp",
+          "source": "Rustic Baked Feta with Tomatoes and Peppers-9.webp",
+          "role": "extra",
+          "sha256": "5906d78182ec0838d4cd605b6d50d7373fb2c65299ff230d6e5ea1852bb0db1d"
+        },
+        {
+          "file": "19-dopalnitelen-9.webp",
+          "source": "Rustic Tomato Feta Egg Bake-10.webp",
+          "role": "extra",
+          "sha256": "33a12a4af4c77a7c6f525ab59edc9fbfd0166c33445a2026936a7a16121f9ea6"
+        },
+        {
+          "file": "20-dopalnitelen-10.webp",
+          "source": "Herb-Roasted Feta With Egg and Peppers-11.webp",
+          "role": "extra",
+          "sha256": "cecf4994f71815d84f99f57c8228d8ed5136f65983b206fb1993fb9c59518cdf"
+        },
+        {
+          "file": "21-dopalnitelen-11.webp",
+          "source": "Baked Tomato Cheese Egg Casserole-12.webp",
+          "role": "extra",
+          "sha256": "7014022775aa7dd002567bd152d740acef73c4b934255d7d6e5aef4452b52768"
+        },
+        {
+          "file": "22-dopalnitelen-12.webp",
+          "source": "Rustic Skillet Tomato Reduction with Feta-13.webp",
+          "role": "extra",
+          "sha256": "9bb917654cccb8f2f22e2180334813b5c117f65668860337c3f2d3178d1563c5"
+        }
+      ]
+    },
+    {
+      "slug": "skumriya-s-tsarigradsko-grozde-krastavitsa-i-hryan",
+      "titleBg": "Осолена и опалена скумрия с цариградско грозде, краставица и крем с хрян и копър",
+      "titleEn": "Cured and Torched Mackerel with Gooseberries, Cucumber and Horseradish-Dill Cream",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/skumriya-s-tsarigradsko-grozde-krastavitsa-i-hryan/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/skumriya-s-tsarigradsko-grozde-krastavitsa-i-hryan/"
+      },
+      "photos": [
+        {
+          "file": "01-skumriya-stapka-1.webp",
+          "source": "ChatGPT Image Nov 21, 2026, 10_09_03 AM-1.webp",
+          "role": "extra",
+          "sha256": "0e9398d1d470b2cd6e2082100cdc1f05aae9b798060b4c9190d13f14aa46d641"
+        },
+        {
+          "file": "02-skumriya-stapka-2.webp",
+          "source": "ChatGPT Image Nov 21, 2026, 10_09_04 AM-2.webp",
+          "role": "extra",
+          "sha256": "a363652e941cf0f22df21ab11ec2e145fa887f8c9dd8ac0aa7f6c63246223a1e"
+        },
+        {
+          "file": "04-skumriya-stapka-4.webp",
+          "source": "ChatGPT Image Nov 21, 2026, 10_09_05 AM-3.webp",
+          "role": "extra",
+          "sha256": "287bffe04ffc1ade6646fe5c07ee703bf7d52279020bb6d09d6a2baa2ce7f079"
+        },
+        {
+          "file": "06-skumriya-stapka-6.webp",
+          "source": "ChatGPT Image Nov 21, 2026, 10_09_07 AM-5.webp",
+          "role": "extra",
+          "sha256": "b39bf4ee483ea8d01071805dfc4d049f448a2bb0ccb90dc465a373ba7e50633c"
+        },
+        {
+          "file": "07-skumriya-stapka-7.webp",
+          "source": "ChatGPT Image Nov 21, 2026, 10_09_10 AM-6.webp",
+          "role": "extra",
+          "sha256": "b6ab208eafe881e5411c68be40e02628785c31716cc9a7b9245c61e1929999c1"
+        },
+        {
+          "file": "08-skumriya-stapka-8.webp",
+          "source": "ChatGPT Image Nov 21, 2026, 10_09_06 AM-4.webp",
+          "role": "extra",
+          "sha256": "fb8504b6ad9e2c6dcd7ad3d79d24a2a36195c7ce1e3c631e931385ca9fb5fb81"
+        },
+        {
+          "file": "09-skumriya-stapka-9.webp",
+          "source": "ChatGPT Image Nov 21, 2026, 10_09_12 AM-8.webp",
+          "role": "extra",
+          "sha256": "ace4e4115619c6b7386bc9d7764dc1340892d5151fd93049564573b328ea0ced"
+        },
+        {
+          "file": "10-dopalnitelen-1.webp",
+          "source": "ChatGPT Image Nov 21, 2026, 10_09_14 AM-10.webp",
+          "role": "extra",
+          "sha256": "45cdb36d223fff835a8e67fb473f89c746040a5cc0ce02f9aec7c37c6c9e53cb"
+        },
+        {
+          "file": "11-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Nov 21, 2026, 10_09_11 AM-7.webp",
+          "role": "extra",
+          "sha256": "de945a7dc240931ef144cb1739ea53a1ad97378c3f75f4e691438240b6af127f"
+        },
+        {
+          "file": "22-gotovo-yastie.webp",
+          "source": "ChatGPT Image Nov 21, 2026, 10_09_13 AM-9.webp",
+          "role": "extra",
+          "sha256": "12dab1fbfbbfa13a0758138f37d898245ebcae5f6887d34d6f00c10971526bd3"
+        }
+      ]
+    },
+    {
+      "slug": "sliva-sas-sake-shiso-badem-i-kultivirana-smetana",
+      "titleBg": "Слива със саке, шисо, бадем и култивирана сметана",
+      "titleEn": "Plum with Sake, Shiso, Almond and Cultured Cream",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 1,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/sliva-sas-sake-shiso-badem-i-kultivirana-smetana/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/sliva-sas-sake-shiso-badem-i-kultivirana-smetana/"
+      },
+      "photos": [
+        {
+          "file": "10-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Nov 28, 2026, 10_32_44 AM-6.webp",
+          "role": "extra",
+          "sha256": "bda60c73b357380af678e628385a5dec7e9de3359a7ca211032b35f787c3bb5c"
+        }
+      ]
+    },
+    {
+      "slug": "smilyanski-bob-s-chushka-domat-i-dzhodzhen",
+      "titleBg": "Смилянски боб с чушка, домат и джоджен",
+      "titleEn": "Smilyan Beans with Pepper, Tomato and Mint",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/smilyanski-bob-s-chushka-domat-i-dzhodzhen/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/smilyanski-bob-s-chushka-domat-i-dzhodzhen/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Nov 28, 2026, 06_15_31 PM-1.webp",
+          "role": "extra",
+          "sha256": "2e4fc4c47b5932431c88864526802fc61b59a2c8794098fafc7c7aa47ad1b407"
+        },
+        {
+          "file": "12-dopalnitelen-4.webp",
+          "source": "ChatGPT Image Nov 28, 2026, 06_15_33 PM-2.webp",
+          "role": "extra",
+          "sha256": "f30cfdba80bfd9713e93c8ed9694148aa3da26d6be96fee728724024fb5d9cd0"
+        },
+        {
+          "file": "13-dopalnitelen-5.webp",
+          "source": "ChatGPT Image Nov 28, 2026, 06_15_36 PM-3.webp",
+          "role": "extra",
+          "sha256": "75f38c1ed03307e8ed70d142d9f614748d8df0be2c00800de843676d9fff0261"
+        },
+        {
+          "file": "14-dopalnitelen-6.webp",
+          "source": "ChatGPT Image Nov 28, 2026, 06_15_39 PM-4.webp",
+          "role": "extra",
+          "sha256": "69b6df9cbe0742d0daaa8e7aad57b63f5f4165d0a06263bf7ee6765a2752a88c"
+        },
+        {
+          "file": "15-dopalnitelen-7.webp",
+          "source": "ChatGPT Image Nov 28, 2026, 06_15_42 PM-5.webp",
+          "role": "extra",
+          "sha256": "b4721745550a9e5c7e62cf233698dc0632d2dc99df0f88f5726cdc25e034fd41"
+        },
+        {
+          "file": "16-dopalnitelen-8.webp",
+          "source": "ChatGPT Image Nov 28, 2026, 06_15_45 PM-6.webp",
+          "role": "extra",
+          "sha256": "2c91c20b2fddf6d9bab2570b56e57cee3df0ba50cb83214b83065e112ab4f885"
+        },
+        {
+          "file": "17-dopalnitelen-9.webp",
+          "source": "ChatGPT Image Nov 28, 2026, 06_15_47 PM-7.webp",
+          "role": "extra",
+          "sha256": "bfaaab712a32f37a40521b6c08a573c837f4f5b8c063f96dba87f2dd6d9dab3d"
+        },
+        {
+          "file": "18-dopalnitelen-10.webp",
+          "source": "ChatGPT Image Nov 28, 2026, 06_15_50 PM-8.webp",
+          "role": "extra",
+          "sha256": "03f60bc7f9a9d2e196c74f5f2a9293c2e7fef632fa55dff873ff1fb1371a5de6"
+        },
+        {
+          "file": "19-dopalnitelen-11.webp",
+          "source": "ChatGPT Image Nov 28, 2026, 06_15_53 PM-9.webp",
+          "role": "extra",
+          "sha256": "452073ebd83e9358874582ce82f6f83c84e15028e6ca7ffde14403af82b73a26"
+        },
+        {
+          "file": "20-dopalnitelen-12.webp",
+          "source": "ChatGPT Image Nov 28, 2026, 06_15_55 PM-10.webp",
+          "role": "extra",
+          "sha256": "8bc29050078500e3c002b5b3ef8ce8584e2a86a1684a6d9129f9e7b37c32eb83"
+        }
+      ]
+    },
+    {
+      "slug": "svinska-kavarma",
+      "titleBg": "Свинска кавърма с гъби и чушки",
+      "titleEn": "Pork Kavarma with Mushrooms and Peppers",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 24,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/svinska-kavarma/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/svinska-kavarma/"
+      },
+      "photos": [
+        {
+          "file": "18-dopalnitelen-8.webp",
+          "source": "Rustic Pork Kavarma Ingredients-1.webp",
+          "role": "extra",
+          "sha256": "ef205e973c154fb99ed4df250c661d7304777528423d14924d85de7b7b0c6a4f"
+        },
+        {
+          "file": "19-dopalnitelen-9.webp",
+          "source": "Rustic Pork and Vegetable Mise en Place-2.webp",
+          "role": "extra",
+          "sha256": "864f352cdb8a6da4e10fd0e3c3063d92897ae8d7f72c211b1562ce692ab55ef5"
+        },
+        {
+          "file": "20-dopalnitelen-10.webp",
+          "source": "Rustic Pork Roast Mise en Place-3.webp",
+          "role": "extra",
+          "sha256": "c9828b99fea6848875370169c7346b973d743b6ad4a6159c531e0d4514fc19bc"
+        },
+        {
+          "file": "21-dopalnitelen-11.webp",
+          "source": "Bulgarian Pork Kavarma Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "6168fe10d49b22d9105adcf0ad9bb951d5668fcd1f79295b10009355e34a544b"
+        },
+        {
+          "file": "22-dopalnitelen-12.webp",
+          "source": "Bulgarian Pork Kavarma Mise en Place-6.webp",
+          "role": "extra",
+          "sha256": "6f64fc9c1a4f434c8feddf83410a68c325caa67c7c3411455f098deabc9840a4"
+        },
+        {
+          "file": "23-dopalnitelen-13.webp",
+          "source": "Bulgarian Pork Kavarma Mise en Place-7.webp",
+          "role": "extra",
+          "sha256": "312c55f7a07db27326cf6b57de98894f5d6824bb6cc94dda80c20bd5b5afc915"
+        },
+        {
+          "file": "24-dopalnitelen-14.webp",
+          "source": "Bulgarian Pork Kavarma Mise en Place-8.webp",
+          "role": "extra",
+          "sha256": "e1146f887001dc9bb86c2fb92050278464664f6a8c4ccb77ea181f5d7ce2b2f5"
+        },
+        {
+          "file": "25-dopalnitelen-15.webp",
+          "source": "Rustic Bulgarian Kavarma Mise en Place-9.webp",
+          "role": "extra",
+          "sha256": "eecf1ebf6f16b4218b9af11041f412a318bfed818d0e60224b02cb32ee94d56d"
+        },
+        {
+          "file": "26-dopalnitelen-16.webp",
+          "source": "Rustic Bulgarian Pork Kavarma in the Making-10.webp",
+          "role": "extra",
+          "sha256": "80ff600b67c47c875b039d066c202b8efd5a62caaeb34998cb1e481fede4dd3d"
+        },
+        {
+          "file": "27-dopalnitelen-17.webp",
+          "source": "Sizzling Pork in a Rustic Earthenware Pot-11.webp",
+          "role": "extra",
+          "sha256": "33e42540da0cd31c473e8a54d30bde2a834524d40a181078225a2842beaf7500"
+        },
+        {
+          "file": "28-dopalnitelen-18.webp",
+          "source": "Rustic Skillet of Sizzling Pork-12.webp",
+          "role": "extra",
+          "sha256": "23c39adeb91e9f11ee85c1d31b469e797f3336999c016bf09b632f8ee17e99dd"
+        },
+        {
+          "file": "29-dopalnitelen-19.webp",
+          "source": "Rustic Pork Stew Mise en Place-13.webp",
+          "role": "extra",
+          "sha256": "df773c2ff80565a0612512942f2278235d6dfa9d2cef3a40f6422be777feb75d"
+        },
+        {
+          "file": "30-dopalnitelen-20.webp",
+          "source": "Sizzling Pork Kavarma with Peppers and Mushrooms-14.webp",
+          "role": "extra",
+          "sha256": "95379137a88c713cac02424c426d0ce16bb08ae1aaab72bcbb8f33d3cb9e6080"
+        },
+        {
+          "file": "31-dopalnitelen-21.webp",
+          "source": "Sizzling Meat and Vegetable Skillet-15.webp",
+          "role": "extra",
+          "sha256": "de40f32b3383b28e2fbf5c8140d0f74e51a7f6e6e7b6b8589392cec7662acc87"
+        },
+        {
+          "file": "32-dopalnitelen-22.webp",
+          "source": "Sizzling Bulgarian Pork Kavarma-16.webp",
+          "role": "extra",
+          "sha256": "6a152acab6870d0688d35df1b8942002ccd9d73e7e102cfb8ced922512faacee"
+        },
+        {
+          "file": "33-dopalnitelen-23.webp",
+          "source": "Sizzling Pork, Mushrooms, and Peppers-17.webp",
+          "role": "extra",
+          "sha256": "adb290992cfbfc71f298a30710420f43325a2e25ab5d20706c6d5b7928a45f1a"
+        },
+        {
+          "file": "34-dopalnitelen-24.webp",
+          "source": "Rustic Pork Goulash in the Making-18.webp",
+          "role": "extra",
+          "sha256": "1240336e0695c812e0ba9e757f73ba2fe836e28d18a64393397be5d2ee2df66b"
+        },
+        {
+          "file": "35-dopalnitelen-25.webp",
+          "source": "Rustic Stew with Tomatoes and Mushrooms-19.webp",
+          "role": "extra",
+          "sha256": "fb6cff656be781106f9d0a2f10876b2e34cfd7c1e38a6dd0936cb968350e9c4b"
+        },
+        {
+          "file": "36-dopalnitelen-26.webp",
+          "source": "Sizzling Paprika Pork Skillet-20.webp",
+          "role": "extra",
+          "sha256": "097682c0e3cdd7c7026994cafa9ab750adfecb5254d28c6905eb6a2ff6ecbc57"
+        },
+        {
+          "file": "37-dopalnitelen-27.webp",
+          "source": "Sizzling Pork Skillet with Tomatoes-21.webp",
+          "role": "extra",
+          "sha256": "e9226beeb9214385dbda925336886120584e21d518a79f278fe3bf6c935459de"
+        },
+        {
+          "file": "38-dopalnitelen-28.webp",
+          "source": "Rustic Bulgarian Pork Kavarma with Red Wine-22.webp",
+          "role": "extra",
+          "sha256": "c63c26b32387663eacaf1c9af86a64ecf612a395ebf6d43d870c264ccec970b5"
+        },
+        {
+          "file": "39-dopalnitelen-29.webp",
+          "source": "Red Wine Pork Kavarma Stew-23.webp",
+          "role": "extra",
+          "sha256": "a58f1200f6d751e0acb9d203cb6ba9e5a096b48b50783c40cd584b111cd163b0"
+        },
+        {
+          "file": "40-dopalnitelen-30.webp",
+          "source": "Red Wine-Infused Rustic Meat Stew-24.webp",
+          "role": "extra",
+          "sha256": "a9449dd9096e9d77f4fb0b8a0d3b5a77eb02491fcb523e522ec85b30fa7d3951"
+        },
+        {
+          "file": "41-dopalnitelen-31.webp",
+          "source": "Red Wine Pork and Mushroom Stew-25.webp",
+          "role": "extra",
+          "sha256": "5b1e41cef977cb932fb970062d15194ca10f60c42a61e73d6dc4e94a4bda1e56"
+        }
+      ]
+    },
+    {
+      "slug": "svinsko-bonfile-s-tselina-krusha-sinapeno-seme-i-sos-ot-sayder",
+      "titleBg": "Свинско бонфиле с целина, круша, синапено семе и сос от сайдер",
+      "titleEn": "Pork Tenderloin with Celeriac, Pear, Mustard Seed & Cider Jus",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 3,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/svinsko-bonfile-s-tselina-krusha-sinapeno-seme-i-sos-ot-sayder/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/svinsko-bonfile-s-tselina-krusha-sinapeno-seme-i-sos-ot-sayder/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-5.webp",
+          "source": "Rustic Pork Tenderloin Mise en Place-2.webp",
+          "role": "extra",
+          "sha256": "5416af1145d991717ef4eac1ae88462509cad9965f4d69338bb7f8d144ebdcbc"
+        },
+        {
+          "file": "12-dopalnitelen-6.webp",
+          "source": "Rustic Pork and Pear Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "b4a36a41ecd92643ba636dcf8c22f5a3299d1bfc3213a7ec8c8027847025e3a0"
+        },
+        {
+          "file": "13-dopalnitelen-7.webp",
+          "source": "Rustic Pork Tenderloin Mise en Place-7.webp",
+          "role": "extra",
+          "sha256": "50fc955c047fe445c92a0693f041d597429e9f50beae1b221928f074415800d0"
+        }
+      ]
+    },
+    {
+      "slug": "teleshka-buza-s-topinambur-madeyra-i-leshnik",
+      "titleBg": "Телешка буза с йерусалимски артишок, мадейра и лешник",
+      "titleEn": "Braised Veal Cheek with Jerusalem Artichoke, Madeira & Hazelnut",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 1,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/teleshka-buza-s-topinambur-madeyra-i-leshnik/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/teleshka-buza-s-topinambur-madeyra-i-leshnik/"
+      },
+      "photos": [
+        {
+          "file": "10-dopalnitelen-4.webp",
+          "source": "Rustic Veal Braise Ingredient Still Life-4.webp",
+          "role": "extra",
+          "sha256": "1677ab4bfcb837b647b78744e89682fa3d2306c416ce010d5ba8fbb82ee20001"
+        }
+      ]
+    },
+    {
+      "slug": "teleshka-supa",
+      "titleBg": "Телешка супа с картофи и моркови",
+      "titleEn": "Clear Beef Soup with Potatoes and Carrots",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 18,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/teleshka-supa/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/teleshka-supa/"
+      },
+      "photos": [
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "Stew Mise en Place with Beef Shank-2.webp",
+          "role": "extra",
+          "sha256": "fb8ea7d5c2c458e521c2a63b237b9ec38a423e950cc8edb90feb8b5b340fb3af"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "Skimming a Rustic Beef Bone Broth-3.webp",
+          "role": "extra",
+          "sha256": "5abe1db64c37d7c737d2b5305fe16a72610629025eb2de5bfcd25e9ece29459f"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "Rustic Beef Stew Ingredients Still Life-1 (1).webp",
+          "role": "extra",
+          "sha256": "ebb80489b2148e2067643f194707ef9d13d0234c61b68f1c9c60e92a57315d6f"
+        },
+        {
+          "file": "10-dopalnitelen-4.webp",
+          "source": "Rustic Osso Buco Ingredient Still Life-2.webp",
+          "role": "extra",
+          "sha256": "e1d05430d27d30adbdd7f6f6b9236c3ebb988833b028eb3c4ac0b442def5d20e"
+        },
+        {
+          "file": "11-dopalnitelen-5.webp",
+          "source": "Rustic Ossobuco Ingredients Still Life-3.webp",
+          "role": "extra",
+          "sha256": "0b89384c51921c9615155ac93b83d4fcd6b4bc93f7f0ed24c1df3475ebda2020"
+        },
+        {
+          "file": "12-dopalnitelen-6.webp",
+          "source": "Rustic Beef Stew Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "60c8fb7363991f638e58e4e119394de5bfbd406cc6651a80f7bb0dba3cff8367"
+        },
+        {
+          "file": "13-dopalnitelen-7.webp",
+          "source": "Rustic Beef Shank Soup Ingredients-6.webp",
+          "role": "extra",
+          "sha256": "62861334e51e8738c0e9d4c91602201bde3ca1b6b27268de862af9d29d465c5a"
+        },
+        {
+          "file": "14-dopalnitelen-8.webp",
+          "source": "Rustic Beef Shank Soup Preparation-8.webp",
+          "role": "extra",
+          "sha256": "dbaffb1805a3f0ae442c19114af801c4b66c611447a3acc8e091d61c6a9d0c9c"
+        },
+        {
+          "file": "15-dopalnitelen-9.webp",
+          "source": "Rustic Clear Broth Preparation-9.webp",
+          "role": "extra",
+          "sha256": "4f3e4e89c3ce473a50f34e0ecb24346806a8cca887132163803ab28cfe13d8db"
+        },
+        {
+          "file": "16-dopalnitelen-10.webp",
+          "source": "Hearty Beef Marrow Bone Broth-10.webp",
+          "role": "extra",
+          "sha256": "e162eafc1ca886c860ec46b86013b74620f46b6da5f12362ead8da1bf6bff7b4"
+        },
+        {
+          "file": "17-dopalnitelen-11.webp",
+          "source": "Steaming Beef Shank Vegetable Soup-11.webp",
+          "role": "extra",
+          "sha256": "3320a87db9cbdc2ae38804b9630cb8a285bd1937372378b887c2f9d66bcc9a28"
+        },
+        {
+          "file": "18-dopalnitelen-12.webp",
+          "source": "Simmering Bulgarian Beef Soup-12.webp",
+          "role": "extra",
+          "sha256": "e9e3f2a597c1c1b54d351f4da89180180f9f4f50fce3842b39c1ecbd52942420"
+        },
+        {
+          "file": "19-dopalnitelen-13.webp",
+          "source": "Steaming Copper Pots and Vegetables-13.webp",
+          "role": "extra",
+          "sha256": "5044ac2648abbf33c501d41e9da00d6ed1371daee827512554539410035f1bc4"
+        },
+        {
+          "file": "20-dopalnitelen-14.webp",
+          "source": "Rustic Beef Stew Ingredients Board-14.webp",
+          "role": "extra",
+          "sha256": "8dce35d54cb6da3990f9f781f77f4e45f7b37ddce9e7cfb3af63608f65812f54"
+        },
+        {
+          "file": "21-dopalnitelen-15.webp",
+          "source": "Copper Pots and Simmering Vegetables-15.webp",
+          "role": "extra",
+          "sha256": "ed7fbc9637f3706537ef81a388651a507ed2eb110b9716b119dbad0472f82a68"
+        },
+        {
+          "file": "22-dopalnitelen-16.webp",
+          "source": "Straining Golden Broth with Vegetables-16.webp",
+          "role": "extra",
+          "sha256": "034cb00db54b15a2d9b4ce224cf9c7fe12f20bd6cb5bb69f2fae38e5c2ea012c"
+        },
+        {
+          "file": "23-dopalnitelen-17.webp",
+          "source": "Straining Golden Beef Broth-17.webp",
+          "role": "extra",
+          "sha256": "ebbf6e558c4a540f439ef2b8bd6c3bcde88928148613bf9a72859b47ee23ce6b"
+        },
+        {
+          "file": "24-dopalnitelen-18.webp",
+          "source": "Golden Broth Strained Over Rustic Ingredients-18.webp",
+          "role": "extra",
+          "sha256": "f3c22443e2768137dd833bca014d798f71dedbc442d22ead6c8e2b479654835d"
+        }
+      ]
+    },
+    {
+      "slug": "teleshki-gyuvech-s-kartofi-i-morkovi",
+      "titleBg": "Телешки гювеч с картофи и моркови",
+      "titleEn": "Beef Guvech with Potatoes and Carrots",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 1,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/teleshki-gyuvech-s-kartofi-i-morkovi/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/teleshki-gyuvech-s-kartofi-i-morkovi/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-1.webp",
+          "source": "ChatGPT Image May 28, 2026, 09_57_09 AM.png",
+          "role": "extra",
+          "sha256": "ace1faaa997ba2bc2a8f7b3b568ed7ddb40c7d97366ccb03a519dbb3610af3a2"
+        }
+      ]
+    },
+    {
+      "slug": "tikvenik",
+      "titleBg": "Тиквеник с орехи",
+      "titleEn": "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 13,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/tikvenik/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/tikvenik/"
+      },
+      "photos": [
+        {
+          "file": "07-dopalnitelen-1.webp",
+          "source": "Rustic Bulgarian Pumpkin Banitsa Ingredients-1.webp",
+          "role": "extra",
+          "sha256": "7d1b07d20857d6c7beb4ce808f0279fd31d7a02217d4049f2dc04c1cb370d9c3"
+        },
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "Pumpkin Walnut Pastry Ingredients-2.webp",
+          "role": "extra",
+          "sha256": "6ea968e6ff6d507e272575abe8574c387d604be33cccda9728714dc30acef6bf"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "Golden Pumpkin Walnut Pastry Slice-4.webp",
+          "role": "extra",
+          "sha256": "5a11db692c769c8669ac99f66b4a730b2d01ab2163f732950ce278dc0fdad6c0"
+        },
+        {
+          "file": "10-dopalnitelen-4.webp",
+          "source": "Bulgarian Tikvenik Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "8d3b20117582daaccf7041aa402036a7cf1d09ff54c1949f10275d0cc3b2ea2e"
+        },
+        {
+          "file": "11-dopalnitelen-5.webp",
+          "source": "Rustic Bulgarian Tikvenik Preparation-7.webp",
+          "role": "extra",
+          "sha256": "3106d8f86fe6775aa6f506d5a13ad11baddde531d6b854f7e002837c68546f78"
+        },
+        {
+          "file": "12-dopalnitelen-6.webp",
+          "source": "Steaming Pumpkin Walnut Filling-8.webp",
+          "role": "extra",
+          "sha256": "3b102bb458ceddd6b8ae0bfbcfb835addc9bdb31b6a4d8050091aa6e9821e1f4"
+        },
+        {
+          "file": "13-dopalnitelen-7.webp",
+          "source": "Bulgarian Tikvenik Ingredient Mise en Place-6.webp",
+          "role": "extra",
+          "sha256": "1134c44c74caf386ee5cca01434e490741c2553fe8b29c7cc20f467b58fcd485"
+        },
+        {
+          "file": "14-dopalnitelen-8.webp",
+          "source": "Pumpkin Phyllo Pastry Preparation-9.webp",
+          "role": "extra",
+          "sha256": "eef7b9904c3aa9012c244d2557570b00aa0ddce95c6f8eefc07f4a528dd9f80d"
+        },
+        {
+          "file": "15-dopalnitelen-9.webp",
+          "source": "Pumpkin Walnut Phyllo Filling-10.webp",
+          "role": "extra",
+          "sha256": "e7f914cd9723004f23e3b8cf4b2387e174b1be46d26fd79750a7ccc45bafc91e"
+        },
+        {
+          "file": "16-dopalnitelen-10.webp",
+          "source": "Rustic Pumpkin Spiral Pastry Preparation-11.webp",
+          "role": "extra",
+          "sha256": "5e49b702c6f62499d7cdbff7ced4e2ec21943fd2b80c55fd43cd43ff4b865b27"
+        },
+        {
+          "file": "17-dopalnitelen-11.webp",
+          "source": "Artisanal Pumpkin Phyllo Spiral Pastry-12.webp",
+          "role": "extra",
+          "sha256": "5d9fcba8658aa58f8a23c74bc9ad5274744a6bdd6b62a96d2f72aaf24b9f4099"
+        },
+        {
+          "file": "18-dopalnitelen-12.webp",
+          "source": "Golden Pumpkin Pastry in the Oven-13.webp",
+          "role": "extra",
+          "sha256": "46b18d6db94aa241373511c09240133ea3f8bd52bad7e8dfae9182fe148379c1"
+        },
+        {
+          "file": "19-dopalnitelen-13.webp",
+          "source": "Golden Flaky Phyllo Rolls in the Oven-14.webp",
+          "role": "extra",
+          "sha256": "f4de73322d704ebfec2b041ca9e2e088c16443988c2ea0f8df11370ee6496116"
+        }
+      ]
+    },
+    {
+      "slug": "tsedeno-kiselo-mlyako-s-med-i-orehi",
+      "titleBg": "Цедено кисело мляко с мед и орехи",
+      "titleEn": "Strained Yoghurt with Honey and Walnuts",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 2,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/tsedeno-kiselo-mlyako-s-med-i-orehi/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/tsedeno-kiselo-mlyako-s-med-i-orehi/"
+      },
+      "photos": [
+        {
+          "file": "10-dopalnitelen-3.webp",
+          "source": "Bulgarian Yogurt, Honey, and Walnuts-3.webp",
+          "role": "extra",
+          "sha256": "d84c840eab8cba31277e79743375c16d6ca6a5cf07dd409e2c46fab81e706706"
+        },
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Toasted Walnuts with Honey and Yogurt-15.webp",
+          "role": "extra",
+          "sha256": "23139a6b16a744bf916195959b5f564fc3c9c40b60a5d1269e849aaf2f57273b"
+        }
+      ]
+    },
+    {
+      "slug": "tsvyat-ot-tikvichka-s-ovcha-rikota-shafran-i-kedrovi-yadki",
+      "titleBg": "Цвят от тиквичка с овча рикота, шафран, кедрови ядки и сос от тиквичка",
+      "titleEn": "Courgette Flower with Sheep Ricotta, Saffron, Pine Nut & Courgette Jus",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 2,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/tsvyat-ot-tikvichka-s-ovcha-rikota-shafran-i-kedrovi-yadki/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/tsvyat-ot-tikvichka-s-ovcha-rikota-shafran-i-kedrovi-yadki/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-5.webp",
+          "source": "Rustic Zucchini Blossom Ingredients-3.webp",
+          "role": "extra",
+          "sha256": "3385745e27b5bf6355143da948e0b1c24544a6bad0eb97911d577f9640a50585"
+        },
+        {
+          "file": "12-dopalnitelen-6.webp",
+          "source": "Gourmet Zucchini Blossom Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "1f68f601f0a21c8861d4502602377ae188f3e89e0b1789676db5948aa59a1c96"
+        }
+      ]
+    },
+    {
+      "slug": "unagi-glazirana-zmiorka-na-zhar-s-oriz-i-umeboshi",
+      "titleBg": "Унаги – змиорка, глазирана на жар, с ориз и умебоши",
+      "titleEn": "Unagi – Eel Glazed over Charcoal with Rice and Umeboshi",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/unagi-glazirana-zmiorka-na-zhar-s-oriz-i-umeboshi/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/unagi-glazirana-zmiorka-na-zhar-s-oriz-i-umeboshi/"
+      },
+      "photos": [
+        {
+          "file": "08-dopalnitelen-2.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 08_14_32 AM-1.webp",
+          "role": "extra",
+          "sha256": "4c234bef041b66b379b35952b166474bd9506241f3d5e132df4287775b198e35"
+        },
+        {
+          "file": "09-dopalnitelen-3.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 08_14_33 AM-2.webp",
+          "role": "extra",
+          "sha256": "5953aadbec0a12990c74273537fc8f2c5fdb6f4c6e9f6ee420b5aa12bd49dd44"
+        },
+        {
+          "file": "10-dopalnitelen-4.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 08_14_36 AM-3.webp",
+          "role": "extra",
+          "sha256": "6a84ab3ddc971869056858e4c0dc13c650fe656c08720883fece2309cd800bf0"
+        },
+        {
+          "file": "11-dopalnitelen-5.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 08_14_38 AM-4.webp",
+          "role": "extra",
+          "sha256": "15680f066825fa62172242a1fe3b238282b1c8164e6f1369ef468f0669d54b42"
+        },
+        {
+          "file": "12-dopalnitelen-6.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 08_14_39 AM-5.webp",
+          "role": "extra",
+          "sha256": "4338970157061357ff3b041b6d8d383bca730729dad2e9aa161c75d99429d2d9"
+        },
+        {
+          "file": "13-dopalnitelen-7.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 08_14_41 AM-6.webp",
+          "role": "extra",
+          "sha256": "e41b9393779b5ab3f1399b17c8bb6515760833714c56a714d0e71d5bca993dea"
+        },
+        {
+          "file": "14-dopalnitelen-8.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 08_14_42 AM-7.webp",
+          "role": "extra",
+          "sha256": "291f7b5e1bad142cfbbf3f9b6c92b2aaa1b1f38673574e5ba879562af31d415e"
+        },
+        {
+          "file": "15-dopalnitelen-9.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 08_14_44 AM-8.webp",
+          "role": "extra",
+          "sha256": "2250a3bde6356cfa01dbe36af376d6316f9b879b4adac62033d9828fd405a825"
+        },
+        {
+          "file": "16-dopalnitelen-10.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 08_14_45 AM-9.webp",
+          "role": "extra",
+          "sha256": "f2cce0c125b5a61befd441137626fb335eaef34411b86dd57de554e84f840aa9"
+        },
+        {
+          "file": "17-dopalnitelen-11.webp",
+          "source": "ChatGPT Image Nov 27, 2026, 08_14_47 AM-10.webp",
+          "role": "extra",
+          "sha256": "17ff7cdb343cf30e2c5cd210b58d7af181876f334b6405e9b961d6840545db9f"
+        }
+      ]
+    },
+    {
+      "slug": "vishna-s-makovo-seme-zakvasena-smetana-tamna-raz-i-badem",
+      "titleBg": "Вишна с маково семе, заквасена сметана, тъмна ръж и ванилия-бадем",
+      "titleEn": "Sour Cherry with Poppy Seed, Sour Cream, Dark Rye and Vanilla-Almond",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 2,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/vishna-s-makovo-seme-zakvasena-smetana-tamna-raz-i-badem/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/vishna-s-makovo-seme-zakvasena-smetana-tamna-raz-i-badem/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Rustic Cherry Almond Dessert Ingredients-3.webp",
+          "role": "extra",
+          "sha256": "6abacabaf4d385ff22fe4f2d9f7dc7e23228eee29452c88b4b7df6ab171c56c0"
+        },
+        {
+          "file": "12-dopalnitelen-5.webp",
+          "source": "Vanilla Mousse, Cherry and Almond Still Life-10.webp",
+          "role": "extra",
+          "sha256": "3b3aab392a674f2c38358bee149e40aa1b057a8750e15cde16acf1cea13b7466"
+        }
+      ]
+    },
+    {
+      "slug": "zaeshko-sedlo-s-morkov-estragon-i-gorchichen-sos",
+      "titleBg": "Заешко седло с морков, естрагон и горчичен сос",
+      "titleEn": "Rabbit Saddle with Carrot, Tarragon and Mustard Jus",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 1,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/zaeshko-sedlo-s-morkov-estragon-i-gorchichen-sos/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/zaeshko-sedlo-s-morkov-estragon-i-gorchichen-sos/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-4.webp",
+          "source": "Rustic Rabbit, Carrots, and Tarragon Mise en Place-2.webp",
+          "role": "extra",
+          "sha256": "b9893c7da75150838df4a312894932bc87ef5505b569e456d1a55e1d77e9f75d"
+        }
+      ]
+    },
+    {
+      "slug": "zeleni-asperzhi-s-shamfastak-konserviran-limon-i-div-chesan",
+      "titleBg": "Зелени аспержи с шамфъстък, консервиран лимон и див чесън",
+      "titleEn": "Green Asparagus with Pistachio, Preserved Lemon and Wild Garlic",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 2,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/zeleni-asperzhi-s-shamfastak-konserviran-limon-i-div-chesan/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/zeleni-asperzhi-s-shamfastak-konserviran-limon-i-div-chesan/"
+      },
+      "photos": [
+        {
+          "file": "11-dopalnitelen-3.webp",
+          "source": "Spring Asparagus with Pistachios and Lemon-13.webp",
+          "role": "extra",
+          "sha256": "685bce294a89da4fe0742d0781d225abb999c18066baac9aba4242fe586b2a99"
+        },
+        {
+          "file": "12-dopalnitelen-4.webp",
+          "source": "Rustic Asparagus Mise en Place-16.webp",
+          "role": "extra",
+          "sha256": "6224ab91dbb01ca0882822541b6b1936015ed37ba42cc6a3df2528fd44021657"
+        }
+      ]
+    },
+    {
+      "slug": "zhabeshki-butcheta-v-bilkovo-maslo-s-pyure-ot-kreson",
+      "titleBg": "Жабешки бутчета в билково масло с пюре от кресон и сос от кафяво масло и каперси",
+      "titleEn": "Frog Legs in Herb Butter with Watercress Purée and a Brown Butter and Caper Sauce",
+      "status": "OWNER_REQUESTED_EXTRA_FRAMES",
+      "imageCount": 10,
+      "urls": {
+        "bg": "https://recipes.ai-commercestudio.com/bg/recepti/zhabeshki-butcheta-v-bilkovo-maslo-s-pyure-ot-kreson/",
+        "en": "https://recipes.ai-commercestudio.com/en/recipes/zhabeshki-butcheta-v-bilkovo-maslo-s-pyure-ot-kreson/"
+      },
+      "photos": [
+        {
+          "file": "15-dopalnitelen-4.webp",
+          "source": "Gourmet Frog Legs Mise en Place-2.webp",
+          "role": "extra",
+          "sha256": "76221e5de6a13c0543e705f0939f704807b0d7588630e211e114175632a5dc59"
+        },
+        {
+          "file": "16-dopalnitelen-5.webp",
+          "source": "Gourmet Frog Legs Mise en Place-3.webp",
+          "role": "extra",
+          "sha256": "f5bb67b9e7aa6b16b95980b53fd35546c0d6dd9a323174df3bca7124cf98cb88"
+        },
+        {
+          "file": "17-dopalnitelen-6.webp",
+          "source": "Gourmet Frog Leg Mise en Place-4.webp",
+          "role": "extra",
+          "sha256": "9e3a27d8b2e0fc77493fe89278f1798690313896f6308972015ba458837ecdbf"
+        },
+        {
+          "file": "18-dopalnitelen-7.webp",
+          "source": "Gourmet Frog Leg Mise en Place-5.webp",
+          "role": "extra",
+          "sha256": "4c691a197681017c2b0113bcf8ddcefd4374c4e3a460dd51f0e811dfc2448d24"
+        },
+        {
+          "file": "19-dopalnitelen-8.webp",
+          "source": "Gourmet Frog Leg Mise en Place-7.webp",
+          "role": "extra",
+          "sha256": "33fe5b4ea34a0f003bd4241774aa1a15eede16ffb31b6f1e721e3551ed5b6d57"
+        },
+        {
+          "file": "20-dopalnitelen-9.webp",
+          "source": "Gourmet Frog Leg Mise en Place-8.webp",
+          "role": "extra",
+          "sha256": "00c85b75b02f24d2b9d9e7e932081ce6efd8180cc86e4ca62123a64d6b218478"
+        },
+        {
+          "file": "21-dopalnitelen-10.webp",
+          "source": "Chef Trimming Seasoned Frog Legs-10.webp",
+          "role": "extra",
+          "sha256": "488821beb28044bec6bad8ff159fbf70f7b84c0d80c6d9bbb5ec03e61d7983fd"
+        },
+        {
+          "file": "22-dopalnitelen-11.webp",
+          "source": "Gourmet Green Purée Preparation-17.webp",
+          "role": "extra",
+          "sha256": "5b3652b73efd1d25946499ab2a84b191dd30219e48903b26c740a9ae96519cb7"
+        },
+        {
+          "file": "23-dopalnitelen-12.webp",
+          "source": "Golden Caper Butter Sauce Drizzle-21.webp",
+          "role": "extra",
+          "sha256": "57c38a439bb7f99cab257a8c4af6f84078fd1fdaa0724c1601393841ae62c4cd"
+        },
+        {
+          "file": "24-dopalnitelen-13.webp",
+          "source": "Whisked Brown Butter Caper Sauce-23.webp",
+          "role": "extra",
+          "sha256": "262f16a7da770209aee456f567d227c51de6b4b1aff94b61a0e0c1b59f57e150"
+        }
+      ]
+    }
+  ]
+}
