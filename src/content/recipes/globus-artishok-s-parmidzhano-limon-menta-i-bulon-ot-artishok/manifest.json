@@ -1,0 +1,98 @@
+{
+  "slug": "globus-artishok-s-parmidzhano-limon-menta-i-bulon-ot-artishok",
+  "photos": {
+    "01-globus-stapka-1.webp": {
+      "sourceName": "Italian Artichoke Still Life-1.webp",
+      "sourceSha256": "de4724e1195cb84e38bde5a2e74d2a51e9dcd9d053abfb3e8bef314384ebcf3b",
+      "sourceIdx": 7658,
+      "sourceBytes": 1781996,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-globus-stapka-2.webp": {
+      "sourceName": "Rustic Artichoke Hearts Still Life-5.webp",
+      "sourceSha256": "6d73c7be0cf6c245a6ba7ac2764b12eedda3e46933afad96cf0a35709a5a8b4f",
+      "sourceIdx": 7724,
+      "sourceBytes": 1726852,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-globus-stapka-3.webp": {
+      "sourceName": "Artichoke Preparation in Warm Kitchen Light-6.webp",
+      "sourceSha256": "bc004d14dd86141cdc91390e17e9704bfea6baf2460223c078b0eefe9b419b53",
+      "sourceIdx": 7008,
+      "sourceBytes": 1507200,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-globus-stapka-4.webp": {
+      "sourceName": "Gourmet Artichoke with Cream and Citrus Gel-10.webp",
+      "sourceSha256": "ec79e725e6774d2b6a0ebbf0c8a00fcbcf5556f416c441a323086c352ce5dc75",
+      "sourceIdx": 7567,
+      "sourceBytes": 1424730,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-globus-stapka-5.webp": {
+      "sourceName": "Golden Artichoke Mint Soup Still Life-12.webp",
+      "sourceSha256": "fadc25e912a34821e5a4303d90160ab7d670d0646f20acfc1d4e8d6e533a159f",
+      "sourceIdx": 7553,
+      "sourceBytes": 1711402,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Artichoke Mise en Place on Marble-4.webp",
+      "sourceSha256": "4577a2e6dd5798d542df949822e259841e46129a6a832d7a94af81625705046d",
+      "sourceIdx": 7007,
+      "sourceBytes": 1887380,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Golden Seared Artichoke Heart-9.webp",
+      "sourceSha256": "8e7bf28cb8be7e7dbdd40a5bacde2474caebf15ff1d022736278459fb86d794b",
+      "sourceIdx": 7562,
+      "sourceBytes": 1607902,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Gourmet Artichokes with Lemon and Parmesan-8.webp",
+      "sourceSha256": "20fe83541d6e84a5b924551c4af0fa1a7ddcc629676fdaab7106bd39fc785245",
+      "sourceIdx": 7568,
+      "sourceBytes": 1626204,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Artichoke Velouté with Lemon Gel-11.webp",
+      "sourceSha256": "5cd1f993eede9ca90ecd8aab26906d2c6edad4ff1845766d9ea4c1b9338987de",
+      "sourceIdx": 7010,
+      "sourceBytes": 1607230,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "b0e64798ff0d41bb5741e73a6175ecd9964a316daa04890be11520b0e0d38e5d",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T04:41:37.755Z"
+}

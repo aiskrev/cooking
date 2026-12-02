@@ -1,0 +1,108 @@
+{
+  "slug": "tsvyat-ot-tikvichka-s-ovcha-rikota-shafran-i-kedrovi-yadki",
+  "photos": {
+    "01-tsvyat-stapka-1.webp": {
+      "sourceName": "Gourmet Zucchini Blossom Ingredient Spread-1.webp",
+      "sourceSha256": "757107b019ea7186f50ba116c9a88051f1ab9d956bbd8ee6086091571f991d16",
+      "sourceIdx": 7640,
+      "sourceBytes": 1913960,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-tsvyat-stapka-2.webp": {
+      "sourceName": "Gourmet Squash Blossom Mise en Place-4.webp",
+      "sourceSha256": "bd86e11c73eef17e7af7c88cee920285a4ae3e08e14be4d9ffca37fc8773f1d2",
+      "sourceIdx": 7623,
+      "sourceBytes": 1967190,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-tsvyat-stapka-3.webp": {
+      "sourceName": "Stuffed Zucchini Blossoms in Preparation-6.webp",
+      "sourceSha256": "5597f4d81975a4b831768eddf9c6828b1684aa2c212c8a4866cd3d8a8d33487b",
+      "sourceIdx": 7870,
+      "sourceBytes": 1643698,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-tsvyat-stapka-5.webp": {
+      "sourceName": "Saffron Purée and Herb Oil Prep-12.webp",
+      "sourceSha256": "28e9c89e52ab6bf7c67640a0a9dac260ba13a726c94f015955e78c181b176a6d",
+      "sourceIdx": 7827,
+      "sourceBytes": 1728280,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-tsvyat-stapka-6.webp": {
+      "sourceName": "Sautéed Zucchini Blossom in Butter-8.webp",
+      "sourceSha256": "aa3916bfffc72bf3cd4ca3dcdbf835f4bd152ef8ff2fb6d767e9c0afbdfd3fdb",
+      "sourceIdx": 7830,
+      "sourceBytes": 1657636,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Stuffed Squash Blossoms with Ricotta-7.webp",
+      "sourceSha256": "48c5ffad90eb1a9e79fe7f6a25e70d60fbd9fdbc9479f99b491856e1f6bb82d0",
+      "sourceIdx": 7869,
+      "sourceBytes": 1589498,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Saffron Sauce with Green Courgette Jus-13.webp",
+      "sourceSha256": "d1f036e21c1f8fb15e83652c1a1eb172cbb3ef5d016acecb6d906ad4a631494a",
+      "sourceIdx": 7828,
+      "sourceBytes": 1603886,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Butter-Basted Stuffed Squash Blossom-9.webp",
+      "sourceSha256": "5dc19d7d1eac0758b14421b3997951b32d9e3ef6e94c8791f51687366c1459cb",
+      "sourceIdx": 7043,
+      "sourceBytes": 1754720,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-4.webp": {
+      "sourceName": "Gourmet Grilled Zucchini with Herb Oil-11.webp",
+      "sourceSha256": "27457a7e692fe7feb84ad1cda26f9e2db77ed7f6ed096fdcec162a66baf3dfe7",
+      "sourceIdx": 7599,
+      "sourceBytes": 1600444,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Charred Zucchini with Herb Oil and Purée-10.webp",
+      "sourceSha256": "0c934caaebd204870a1af4816a9d28443b07734b200df53dbe0667833da54b26",
+      "sourceIdx": 7075,
+      "sourceBytes": 1726082,
+      "sourceSize": "1535x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "77f3bca3c24da841953c21cf5b759d458522e017a08dd66f781fb6d985cdfc90",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T04:41:40.429Z"
+}

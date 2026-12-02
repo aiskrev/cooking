@@ -1,0 +1,108 @@
+{
+  "slug": "svinsko-bonfile-s-tselina-krusha-sinapeno-seme-i-sos-ot-sayder",
+  "photos": {
+    "01-svinsko-stapka-1.webp": {
+      "sourceName": "Rustic Pork Mise en Place-1.webp",
+      "sourceSha256": "12d9a551a4c81d02c0122a8842a03dc9306815bb26d4af244443df3b30b20a42",
+      "sourceIdx": 7782,
+      "sourceBytes": 1784448,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-svinsko-stapka-2.webp": {
+      "sourceName": "Rustic Pork Dish Mise en Place-4.webp",
+      "sourceSha256": "ad75b51e0f77dfa1da434284655c26ec7ddce49c11db399c04a74e991b18f4e4",
+      "sourceIdx": 7779,
+      "sourceBytes": 1760492,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-svinsko-stapka-3.webp": {
+      "sourceName": "Rustic Celeriac and Poached Pear Mise en Scène-10.webp",
+      "sourceSha256": "8dd8ebebbf96c2c57dea7ba4790e4b03c5481069e1facf4646214951d3f75a6a",
+      "sourceIdx": 7738,
+      "sourceBytes": 1619652,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-svinsko-stapka-5.webp": {
+      "sourceName": "Butter-Basted Sage Pork Roast-8.webp",
+      "sourceSha256": "2a3f1351bbaebe2e6489b9b9ef4b2d194d2b8f7714970b7c3e5398594a10ad41",
+      "sourceIdx": 7041,
+      "sourceBytes": 1828094,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-svinsko-stapka-6.webp": {
+      "sourceName": "Simmering Mustard Jus with Sage and Butter-12.webp",
+      "sourceSha256": "711b4a3170d08927180de81903e69131aad1be0b43db9a93934780305990c3c0",
+      "sourceIdx": 7843,
+      "sourceBytes": 1615370,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Rustic Chef Tying Herb-Seasoned Pork Loin-6.webp",
+      "sourceSha256": "c7fff4b79625e9fb29cf34940ef9ef7024d08e09819da16aa067e8a259f0de7f",
+      "sourceIdx": 7743,
+      "sourceBytes": 1640840,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Butter-Basted Sage Skillet Roast-9.webp",
+      "sourceSha256": "4959b06b0970e5f45cfe21050c692a4b2e6e3376332c3b25d5167b0972ea98a3",
+      "sourceIdx": 7042,
+      "sourceBytes": 1869312,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Gourmet Roast Mise en Place-11.webp",
+      "sourceSha256": "6053daaaa9a264085a05013c7ce30337c752b0f18f3b8f58f442443b62d56bfd",
+      "sourceIdx": 7617,
+      "sourceBytes": 1894132,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-4.webp": {
+      "sourceName": "Simmering Sage Cider Gravy-13.webp",
+      "sourceSha256": "38d15f4c78d6bc94621aa5241f75e69f81dc58abc52957e5ef1f531699750d5d",
+      "sourceIdx": 7844,
+      "sourceBytes": 1745360,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Gourmet Pork with Pear and Sage-3.webp",
+      "sourceSha256": "3859d6e105b5ae09d6ad27a42f65cb49b584452732b6d45bebdeeeeff29d3a2c",
+      "sourceIdx": 7613,
+      "sourceBytes": 1792016,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "464a46280b26db0e63340032919b0be79138298699de9d78b77427c02ff776bd",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T04:41:46.076Z"
+}

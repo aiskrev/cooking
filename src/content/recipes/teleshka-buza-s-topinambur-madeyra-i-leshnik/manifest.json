@@ -1,0 +1,98 @@
+{
+  "slug": "teleshka-buza-s-topinambur-madeyra-i-leshnik",
+  "photos": {
+    "01-teleshka-stapka-1.webp": {
+      "sourceName": "Rustic Braised Beef Ingredients Spread-1.webp",
+      "sourceSha256": "495b989d297dac00db5110a663fefae4f9176aed469396d5d13240c2de3637f2",
+      "sourceIdx": 7731,
+      "sourceBytes": 1886564,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-teleshka-stapka-2.webp": {
+      "sourceName": "Braised Veal Cheek Mise en Place-6.webp",
+      "sourceSha256": "808ff4ec912b130898a0ba25b4d084f8c56fb9318b4485487c1cffdc4c7d7fb2",
+      "sourceIdx": 7023,
+      "sourceBytes": 1809968,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-teleshka-stapka-3.webp": {
+      "sourceName": "Butter-Basted Caramelized Beef in a Skillet-8.webp",
+      "sourceSha256": "ac4bc4e229a9c5ffa565781198c4913105f43c5287c89e598ea2346c2c5b98cc",
+      "sourceIdx": 7037,
+      "sourceBytes": 1930128,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-teleshka-stapka-5.webp": {
+      "sourceName": "Rustic Sunchoke and Braised Beef Mise en Place-9.webp",
+      "sourceSha256": "cc12f650631cbde0a1ce9cf0e3cc1949dc1cf776542e6e7439ff3e844daf5882",
+      "sourceIdx": 7818,
+      "sourceBytes": 1765612,
+      "sourceSize": "1535x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-teleshka-stapka-6.webp": {
+      "sourceName": "Simmering Sauce and Rustic Ingredients-10.webp",
+      "sourceSha256": "aafe4be0d4bde6289e0f2ec5c0f4bbf8cccdf7e759c2d4f3e69c752f424057e4",
+      "sourceIdx": 7845,
+      "sourceBytes": 1765632,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Rustic Chef’s Braise Preparation-7.webp",
+      "sourceSha256": "2fc5b40bc2f115a2fbaa85d929e724dde71e06ce2f88fc67e801b15d06aa3e01",
+      "sourceIdx": 7744,
+      "sourceBytes": 1609850,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Glazed Beef with Hazelnuts and Root Vegetables-3.webp",
+      "sourceSha256": "3563015cd3e12dfdc0ee96b98407bd0082ad4187f84c69d9543378b0cf835a2f",
+      "sourceIdx": 7540,
+      "sourceBytes": 1747630,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Glazed Braised Meat with Hazelnuts-5.webp",
+      "sourceSha256": "402e08045de815a0735b85596883beaba610b4a9314a19310fb9436a16582203",
+      "sourceIdx": 7542,
+      "sourceBytes": 1622418,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Glazed Braised Meat with Hazelnuts-2.webp",
+      "sourceSha256": "47db06466d0f0a230418367ad1a75811956d79dce8f4d3a9a10a2461ba577e97",
+      "sourceIdx": 7541,
+      "sourceBytes": 1747910,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "fb3deeb8c40315e8134f2eb2e12c86a2cbd4d655042d9742304656ab9f95b0b3",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T04:41:48.414Z"
+}

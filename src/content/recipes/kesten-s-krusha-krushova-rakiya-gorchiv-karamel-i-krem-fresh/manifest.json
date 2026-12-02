@@ -1,0 +1,78 @@
+{
+  "slug": "kesten-s-krusha-krushova-rakiya-gorchiv-karamel-i-krem-fresh",
+  "photos": {
+    "01-kesten-stapka-1.webp": {
+      "sourceName": "Rustic Chestnut, Pear, and Chocolate Still Life-1.webp",
+      "sourceSha256": "c985d77f336042a621c70ff49967239b9f1e93c53c3b792328ba37128dae2adb",
+      "sourceIdx": 7751,
+      "sourceBytes": 1847292,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kesten-stapka-2.webp": {
+      "sourceName": "Gourmet Chestnut and Pear Ingredients-4.webp",
+      "sourceSha256": "1e4cd97f4eae11aa6a9cbad89cb7fc202ad558466f0671c4af98c6dc3f3057b4",
+      "sourceIdx": 7579,
+      "sourceBytes": 1839140,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kesten-stapka-3.webp": {
+      "sourceName": "Rustic Chestnut Cream with Crunchy Toppings-6.webp",
+      "sourceSha256": "ba7c200895b2d6cbbbc74b94a6eea3877cc1005d750c8c04e4e39e6be01d2663",
+      "sourceIdx": 7750,
+      "sourceBytes": 1671896,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kesten-stapka-4.webp": {
+      "sourceName": "Chestnut and Pear Dessert Mise en Scène-5.webp",
+      "sourceSha256": "6a6c582544491eee43296fe83f6b5e1eef216ea037252ff7b423907463d0e424",
+      "sourceIdx": 7476,
+      "sourceBytes": 1796530,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-1.webp": {
+      "sourceName": "Gourmet Pear and Chestnut Dessert Ingredients-2.webp",
+      "sourceSha256": "6839320e915b13837aaf67257558fa3f59db34486d7e0810a5c18fbba8960121",
+      "sourceIdx": 7610,
+      "sourceBytes": 1950226,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-2.webp": {
+      "sourceName": "Autumn Pear and Chestnut Dessert-7.webp",
+      "sourceSha256": "9cca25f4a828e27af631ab4dee6f27d066d7f0d7d8854b871f95afde3742b445",
+      "sourceIdx": 7014,
+      "sourceBytes": 1925014,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-gotovo-yastie.webp": {
+      "sourceName": "Gourmet Caramel Chocolate Dessert Plating-8.webp",
+      "sourceSha256": "ef698825b68c65653a17e520cfc0b685182d175458f219ddbff31484797603ea",
+      "sourceIdx": 7576,
+      "sourceBytes": 1640446,
+      "sourceSize": "1535x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "a49e4947fc0717eb5829a91bbfda43b374d79270cee8d2dc1e652d4bc249dab9",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T04:41:53.168Z"
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "fazan-s-pashtarnak-muskatovo-grozde-i-konyachen-sos",
+  "photos": {
+    "01-fazan-stapka-1.webp": {
+      "sourceName": "Rustic Pheasant Kitchen Mise en Place-3.webp",
+      "sourceSha256": "dc458e3b3470557867798412ac5e12b71e71086e51e428f0df75cb9327436c57",
+      "sourceIdx": 7774,
+      "sourceBytes": 1994718,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-fazan-stapka-2.webp": {
+      "sourceName": "Gourmet Pheasant Mise en Place-6.webp",
+      "sourceSha256": "41a1b87eae4cd6240a3f3723b66221391b4d8b2d8180c1d6b4df6265adf777b4",
+      "sourceIdx": 7611,
+      "sourceBytes": 2006896,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-fazan-stapka-3.webp": {
+      "sourceName": "Gourmet Pheasant Preparation Mise en Place-7.webp",
+      "sourceSha256": "8624201dac0377d262680bc21e0c87b5ff48d1a883b297083c656f911b143b12",
+      "sourceIdx": 7612,
+      "sourceBytes": 1764530,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-fazan-stapka-5.webp": {
+      "sourceName": "Sizzling Golden-Crusted Roast in Skillet-8.webp",
+      "sourceSha256": "5c4ec3ed651c01299f55a1300e9fd09b7e8d4ec6d38f9e0a6f6c822c97d4b559",
+      "sourceIdx": 7851,
+      "sourceBytes": 1884352,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-fazan-stapka-6.webp": {
+      "sourceName": "Simmering Shallot and Thyme Jus-10.webp",
+      "sourceSha256": "252ef7a000f3cedc44605da43ed2ec2b0e068d7bced5d0ca2ee86f79eea28d7b",
+      "sourceIdx": 7846,
+      "sourceBytes": 1567584,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Gourmet Roasted Game Bird Plating-2.webp",
+      "sourceSha256": "a06a1174e38466a7d245020b3a0b16c06fd9f1606f1e9dd3f16923532bb728cd",
+      "sourceIdx": 7618,
+      "sourceBytes": 1816746,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Seared Game Bird with Parsnip and Grapes-4.webp",
+      "sourceSha256": "83bfc0ee692046abe45b6f078b0ac4c7f98a7859f9ee533cb036c1beb1de92bb",
+      "sourceIdx": 7837,
+      "sourceBytes": 1746392,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Crispy Confit Leg with Parsnip Purée-9.webp",
+      "sourceSha256": "c1bce49dde71adcd38680c4e7eaf32c63ff796b7e19af80df32edcb24363cc76",
+      "sourceIdx": 7505,
+      "sourceBytes": 1792906,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-4.webp": {
+      "sourceName": "Gourmet Game Bird with Grapes and Jus-5.webp",
+      "sourceSha256": "caef2b82c623f9198d9d38cec70b76219a3d2fe95abe5316758df5d1b82d1ee7",
+      "sourceIdx": 7594,
+      "sourceBytes": 1700680,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Gourmet Roasted Poultry with Parsnip Purée-1.webp",
+      "sourceSha256": "faadef30ad16019eb9493262ca9faeeb046692c3ed33671003c1c82ecc632773",
+      "sourceIdx": 7619,
+      "sourceBytes": 1775104,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "ab22627dfc4d4fe8c89b39e54bf9642deac47279ceced98d943680c1886b3d40",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T04:41:51.241Z"
+}

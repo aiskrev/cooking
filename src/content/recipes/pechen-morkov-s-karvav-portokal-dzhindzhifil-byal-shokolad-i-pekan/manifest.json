@@ -1,0 +1,98 @@
+{
+  "slug": "pechen-morkov-s-karvav-portokal-dzhindzhifil-byal-shokolad-i-pekan",
+  "photos": {
+    "01-pechen-stapka-1.webp": {
+      "sourceName": "Gourmet Carrot and Blood Orange Ingredients-4.webp",
+      "sourceSha256": "459dae16b9d45cfbcc594afe7fcc3eea9ff6b9074231120b3f1b179ef0466c76",
+      "sourceIdx": 7577,
+      "sourceBytes": 2131160,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-pechen-stapka-2.webp": {
+      "sourceName": "Roasted Carrot and Blood Orange Mise en Place-7.webp",
+      "sourceSha256": "7eff99544cdfab642ac1f3bab7ccf2206f2d481983485ea29d4b755364744d1d",
+      "sourceIdx": 7719,
+      "sourceBytes": 2223092,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-pechen-stapka-3.webp": {
+      "sourceName": "Honey-Glazed Roasted Baby Carrots-9.webp",
+      "sourceSha256": "c31c41dce8ad24f1c7e1aa1bf4d93476448b86b17d094ffb237e2f77e7c80bb3",
+      "sourceIdx": 7657,
+      "sourceBytes": 1859836,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-pechen-stapka-5.webp": {
+      "sourceName": "Blood Orange Sorbet Mise en Place-10.webp",
+      "sourceSha256": "94aa59324f4afe22e3a687700dcf6745db344777ada796c63a92d2cd720ad0c5",
+      "sourceIdx": 7022,
+      "sourceBytes": 1726210,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-1.webp": {
+      "sourceName": "Chef Peeling Baby Carrots-8.webp",
+      "sourceSha256": "2b5c051587d16c4f36e9d8e1db886a2dc7bca764ab992dc33c9d0af78098deb0",
+      "sourceIdx": 7460,
+      "sourceBytes": 1799404,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-2.webp": {
+      "sourceName": "Carrot and Blood Orange Dessert Plating-1.webp",
+      "sourceSha256": "3c34f748749b5f320bf8047d82ac868acdb5ec5a7e36a6ffe6b051d633a483c6",
+      "sourceIdx": 7056,
+      "sourceBytes": 1799474,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-3.webp": {
+      "sourceName": "Roasted Carrot and Blood Orange Dessert-2.webp",
+      "sourceSha256": "b83ce6aef35a3780940791b3288489dfec7dea6979b1f69807202ff31afa5393",
+      "sourceIdx": 7718,
+      "sourceBytes": 1784804,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-4.webp": {
+      "sourceName": "Carrot, Blood Orange and Pecan Dessert-11.webp",
+      "sourceSha256": "8c3b95be6de1af20d6553c7e3ae76d63bedffbc2bb5fce9f045c6ae2a440614a",
+      "sourceIdx": 7058,
+      "sourceBytes": 1731762,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Carrot and Blood Orange Dessert Plating-5.webp",
+      "sourceSha256": "8e2cf0baa748b3f1c2ed9d57d2cbb96b2946cc5aa3791f4eeb553117062f7df1",
+      "sourceIdx": 7057,
+      "sourceBytes": 1890460,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "4d37685497c4a0b4c6b75c049d6ddd9e66926c3fd9d9fd956b5204c2fa8f97ca",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T04:41:32.978Z"
+}
