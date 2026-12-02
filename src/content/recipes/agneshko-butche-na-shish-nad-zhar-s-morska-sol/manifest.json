@@ -110,6 +110,94 @@
       "batch": 8,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-1.webp": {
+      "sourceName": "Rustic Raw Lamb Cut with Salt and Embers-2.webp",
+      "sourceSha256": "fa2c818e100bc1c6d4532e39d20a29bde60fdb65ef3c9b2bad9b96d059c9684e",
+      "sourceIdx": 14934,
+      "sourceBytes": 1867980,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-2.webp": {
+      "sourceName": "Fire-Roasted Lamb with Salt and Embers-3.webp",
+      "sourceSha256": "9fe377b3c51b3acca8af5dce9e17e04be8bbb5aa60894f6091d12fb0b5ae9c49",
+      "sourceIdx": 14935,
+      "sourceBytes": 1713312,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-3.webp": {
+      "sourceName": "Rustic Hearth Lamb Preparation-5.webp",
+      "sourceSha256": "a988f6896d386505391685092ddcb79f0fa536722ab395b2479cfaf05afb0fdb",
+      "sourceIdx": 14937,
+      "sourceBytes": 1678952,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-4.webp": {
+      "sourceName": "Salt-Crusted Lamb on the Hearth-7.webp",
+      "sourceSha256": "c816ab80a662145e5d162493d4c41120a191c6346bcc1f40ead4f4b26c0a8553",
+      "sourceIdx": 14939,
+      "sourceBytes": 1861996,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-5.webp": {
+      "sourceName": "Fire-Roasted Lamb on the Grill-10.webp",
+      "sourceSha256": "3f3d3b454c3c446b8eb06ceb42fcb84db8dfa128d5afc3c270d95da9a3fb3193",
+      "sourceIdx": 14942,
+      "sourceBytes": 1917498,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-6.webp": {
+      "sourceName": "Rustic Rotisserie Roast Over Glowing Coals-11.webp",
+      "sourceSha256": "8d6dd942d6679a83299fe7a384426078c81e55136461f37e4e44076bf4f1c358",
+      "sourceIdx": 14943,
+      "sourceBytes": 1811444,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "17-dopalnitelen-7.webp": {
+      "sourceName": "Golden Basted Roast Over Glowing Coals-13.webp",
+      "sourceSha256": "318d9c5cac6f50ede81b1f00eb3868961b9f02d7798bdd01563cd1b1da870422",
+      "sourceIdx": 14945,
+      "sourceBytes": 1939838,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "18-dopalnitelen-8.webp": {
+      "sourceName": "Smoky Rotisserie Lamb Roast-15.webp",
+      "sourceSha256": "f66f646c3442e3a539d07f6fd7d0f0eee3758e17255d2753f3f08c91f69ed413",
+      "sourceIdx": 14947,
+      "sourceBytes": 1813576,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "03ebae387a8dfd2a1be1049c934d135327dfd5449c9737549a96271b871629c0",

@@ -69,6 +69,66 @@ photos:
     alt: "Coconut with pandan: The finished dessert: coconut crémeux, pandan, granita and cashew"
     caption: "The finished dessert: coconut crémeux, pandan, granita and cashew"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-2.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Coconut, pandan, lime and cashews"
+    caption: "Coconut, pandan, lime and cashews"
+    session: "Additional session"
+  12-dopalnitelen-3.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Coconut, pandan, lime and cashews (2)"
+    caption: "Coconut, pandan, lime and cashews (2)"
+    session: "Additional session"
+  13-dopalnitelen-4.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Coconut, pandan, lime and cashews (3)"
+    caption: "Coconut, pandan, lime and cashews (3)"
+    session: "Additional session"
+  14-dopalnitelen-5.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Coconut, pandan, lime and cashews (4)"
+    caption: "Coconut, pandan, lime and cashews (4)"
+    session: "Additional session"
+  15-dopalnitelen-6.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Coconut, pandan, lime and cashews (5)"
+    caption: "Coconut, pandan, lime and cashews (5)"
+    session: "Additional session"
+  16-dopalnitelen-7.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Coconut, pandan, lime and cashews (6)"
+    caption: "Coconut, pandan, lime and cashews (6)"
+    session: "Additional session"
+  17-dopalnitelen-8.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Coconut, pandan, lime and cashews (7)"
+    caption: "Coconut, pandan, lime and cashews (7)"
+    session: "Additional session"
+  18-dopalnitelen-9.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Opening and preparing the fresh coconut"
+    caption: "Opening and preparing the fresh coconut"
+    session: "Additional session"
+  19-dopalnitelen-10.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Opening and preparing the fresh coconut (2)"
+    caption: "Opening and preparing the fresh coconut (2)"
+    session: "Additional session"
+  20-dopalnitelen-11.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Opening and preparing the fresh coconut (3)"
+    caption: "Opening and preparing the fresh coconut (3)"
+    session: "Additional session"
+  21-dopalnitelen-12.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Opening and preparing the fresh coconut (4)"
+    caption: "Opening and preparing the fresh coconut (4)"
+    session: "Additional session"
+  22-dopalnitelen-13.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Infusing the pandan custard"
+    caption: "Infusing the pandan custard"
+    session: "Additional session"
+  23-dopalnitelen-14.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Infusing the pandan custard (2)"
+    caption: "Infusing the pandan custard (2)"
+    session: "Additional session"
+  24-dopalnitelen-15.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: Whisking the glossy pandan custard"
+    caption: "Whisking the glossy pandan custard"
+    session: "Additional session"
+  25-dopalnitelen-16.webp:
+    alt: "Coconut with Pandan, Makrut Lime and Cashew: The caramelised cashews"
+    caption: "The caramelised cashews"
+    session: "Additional session"
 mise:
   - Finely chop the white chocolate.
   - Cut the pandan leaves into pieces.

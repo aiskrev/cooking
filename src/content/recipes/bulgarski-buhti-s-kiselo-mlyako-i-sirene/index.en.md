@@ -49,6 +49,62 @@ photos:
     alt: "Bulgarian buhti: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)
+  07-dopalnitelen-6.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: Flour, yogurt, honey and cheese for the buhti"
+    caption: "Flour, yogurt, honey and cheese for the buhti"
+    session: "Additional session"
+  08-dopalnitelen-7.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: Flour, yogurt, honey and cheese for the buhti (2)"
+    caption: "Flour, yogurt, honey and cheese for the buhti (2)"
+    session: "Additional session"
+  09-dopalnitelen-8.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: Kneading the dough"
+    caption: "Kneading the dough"
+    session: "Additional session"
+  10-dopalnitelen-9.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: Kneading the dough (2)"
+    caption: "Kneading the dough (2)"
+    session: "Additional session"
+  11-dopalnitelen-10.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: The risen dough"
+    caption: "The risen dough"
+    session: "Additional session"
+  12-dopalnitelen-11.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: Shaping the flatbreads"
+    caption: "Shaping the flatbreads"
+    session: "Additional session"
+  13-dopalnitelen-12.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: Frying in hot oil"
+    caption: "Frying in hot oil"
+    session: "Additional session"
+  14-dopalnitelen-13.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: The torn crumb inside"
+    caption: "The torn crumb inside"
+    session: "Additional session"
+  15-dopalnitelen-14.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: Buhti with cheese and honey"
+    caption: "Buhti with cheese and honey"
+    session: "Additional session"
+  16-dopalnitelen-15.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: Buhti with cheese and honey (2)"
+    caption: "Buhti with cheese and honey (2)"
+    session: "Additional session"
+  17-dopalnitelen-16.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: The ingredients for the buhti"
+    caption: "The ingredients for the buhti"
+    session: "Additional session"
+  18-dopalnitelen-17.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: The ingredients for the buhti (2)"
+    caption: "The ingredients for the buhti (2)"
+    session: "Additional session"
+  19-dopalnitelen-18.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: The ingredients for the buhti (3)"
+    caption: "The ingredients for the buhti (3)"
+    session: "Additional session"
+  20-dopalnitelen-19.webp:
+    alt: "Bulgarian buhti with yoghurt and cheese: The ingredients for the buhti (4)"
+    caption: "The ingredients for the buhti (4)"
+    session: "Additional session"
 ingredients:
   - items:
       - name: flour

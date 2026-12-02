@@ -64,6 +64,34 @@ photos:
     alt: "Roasted Pineapple: The caramelised pineapple"
     caption: The caramelised pineapple
     session: Photo session 7 (November 2026)
+  10-dopalnitelen-3.webp:
+    alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  11-dopalnitelen-4.webp:
+    alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  12-dopalnitelen-5.webp:
+    alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
+  13-dopalnitelen-6.webp:
+    alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The ingredients laid out for cooking (4)"
+    caption: "The ingredients laid out for cooking (4)"
+    session: "Additional session"
+  14-dopalnitelen-7.webp:
+    alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The ingredients laid out for cooking (5)"
+    caption: "The ingredients laid out for cooking (5)"
+    session: "Additional session"
+  15-dopalnitelen-8.webp:
+    alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: Preparing the ingredients"
+    caption: "Preparing the ingredients"
+    session: "Additional session"
+  16-dopalnitelen-9.webp:
+    alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The granita in a metal tray"
+    caption: "The granita in a metal tray"
+    session: "Additional session"
 ingredients:
   - items:
       - name: ripe pineapple

@@ -68,6 +68,14 @@ photos:
     alt: "Roasted red cabbage: The finished dish: roasted red cabbage with blackcurrant, mustard and rye"
     caption: "The finished dish: roasted red cabbage with blackcurrant, mustard and rye"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-3.webp:
+    alt: "Roasted Red Cabbage with Blackcurrant, Rye and Mustard Seed: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-4.webp:
+    alt: "Roasted Red Cabbage with Blackcurrant, Rye and Mustard Seed: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
 mise:
   - Heat the oven to 200 °C.
   - Slice the rye bread very thinly.

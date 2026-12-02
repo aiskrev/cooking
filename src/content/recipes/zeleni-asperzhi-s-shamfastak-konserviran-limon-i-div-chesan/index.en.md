@@ -68,6 +68,14 @@ photos:
     alt: "Green asparagus with pistachio: The finished dish: asparagus with pistachio cream and preserved lemon"
     caption: "The finished dish: asparagus with pistachio cream and preserved lemon"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-3.webp:
+    alt: "Green Asparagus with Pistachio, Preserved Lemon and Wild Garlic: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  12-dopalnitelen-4.webp:
+    alt: "Green Asparagus with Pistachio, Preserved Lemon and Wild Garlic: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
 mise:
   - Bring salted water to the boil for poaching.
   - Finely chop the preserved lemon.

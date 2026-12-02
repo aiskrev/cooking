@@ -74,6 +74,26 @@ photos:
     alt: "Game fillet with swede and blueberries: The finished dish: game medallions with swede purée and blueberry sauce"
     caption: "The finished dish: game medallions with swede purée and blueberry sauce"
     session: Photo session 6 (November 2026)
+  12-dopalnitelen-4.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  13-dopalnitelen-5.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  14-dopalnitelen-6.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
+  15-dopalnitelen-7.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (4)"
+    caption: "The ingredients laid out for cooking (4)"
+    session: "Additional session"
+  16-dopalnitelen-8.webp:
+    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (5)"
+    caption: "The ingredients laid out for cooking (5)"
+    session: "Additional session"
 mise:
   - Take the meat out of the refrigerator 40 minutes before cooking.
   - Peel the swede; cut three quarters into pieces for the purée and the rest into 1.5 cm cubes.

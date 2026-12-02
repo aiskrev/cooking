@@ -68,6 +68,10 @@ photos:
     alt: "Rabbit saddle with carrot: The finished dish: rabbit saddle medallions with carrots and jus"
     caption: "The finished dish: rabbit saddle medallions with carrots and jus"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-4.webp:
+    alt: "Rabbit Saddle with Carrot, Tarragon and Mustard Jus: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
 mise:
   - Prepare kitchen string for tying.
   - Heat the oven to 180 °C.

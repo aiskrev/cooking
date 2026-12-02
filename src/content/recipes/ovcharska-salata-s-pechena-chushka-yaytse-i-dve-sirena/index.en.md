@@ -70,6 +70,30 @@ photos:
     alt: "Shepherd’s salad: The finished shepherd’s salad"
     caption: The finished shepherd’s salad
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-3.webp:
+    alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: Tomatoes, cucumber, cheese and eggs for the salad"
+    caption: "Tomatoes, cucumber, cheese and eggs for the salad"
+    session: "Additional session"
+  12-dopalnitelen-4.webp:
+    alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: Tomatoes, cucumber, cheese and eggs for the salad (2)"
+    caption: "Tomatoes, cucumber, cheese and eggs for the salad (2)"
+    session: "Additional session"
+  13-dopalnitelen-5.webp:
+    alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: Tomatoes, cucumber, cheese and eggs for the salad (3)"
+    caption: "Tomatoes, cucumber, cheese and eggs for the salad (3)"
+    session: "Additional session"
+  14-dopalnitelen-6.webp:
+    alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: Tomatoes, cucumber, cheese and eggs for the salad (4)"
+    caption: "Tomatoes, cucumber, cheese and eggs for the salad (4)"
+    session: "Additional session"
+  15-dopalnitelen-7.webp:
+    alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: Peeling the charred peppers"
+    caption: "Peeling the charred peppers"
+    session: "Additional session"
+  16-dopalnitelen-8.webp:
+    alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: The vinaigrette for the salad"
+    caption: "The vinaigrette for the salad"
+    session: "Additional session"
 mise:
   - Bring water to the boil for the eggs and prepare a bowl of cold water.
   - Heat a grill or oven for the pepper.

@@ -68,6 +68,26 @@ photos:
     alt: "Arctic char with cucumber: The finished dish: Arctic char with cucumber and roe"
     caption: "The finished dish: Arctic char with cucumber and roe"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-3.webp:
+    alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-4.webp:
+    alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  13-dopalnitelen-5.webp:
+    alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  14-dopalnitelen-6.webp:
+    alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
+  15-dopalnitelen-7.webp:
+    alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: Making the sauce"
+    caption: "Making the sauce"
+    session: "Additional session"
 mise:
   - Take the fish out of the refrigerator 15 minutes before cooking and dry the skin.
   - Chill the cucumber well.

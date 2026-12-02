@@ -58,6 +58,46 @@ photos:
     alt: "Unagi – charcoal-glazed eel: Glazed eel fillets"
     caption: Glazed eel fillets
     session: Photo session 6 (November 2026)
+  08-dopalnitelen-2.webp:
+    alt: "Unagi – Eel Glazed over Charcoal with Rice and Umeboshi: The ingredients: grilled eel, rice, spring onion and umeboshi"
+    caption: "The ingredients: grilled eel, rice, spring onion and umeboshi"
+    session: "Additional session"
+  09-dopalnitelen-3.webp:
+    alt: "Unagi – Eel Glazed over Charcoal with Rice and Umeboshi: The ingredients: grilled eel, rice, spring onion and umeboshi (2)"
+    caption: "The ingredients: grilled eel, rice, spring onion and umeboshi (2)"
+    session: "Additional session"
+  10-dopalnitelen-4.webp:
+    alt: "Unagi – Eel Glazed over Charcoal with Rice and Umeboshi: Slicing the glazed eel"
+    caption: "Slicing the glazed eel"
+    session: "Additional session"
+  11-dopalnitelen-5.webp:
+    alt: "Unagi – Eel Glazed over Charcoal with Rice and Umeboshi: Brushing with glaze on the grill"
+    caption: "Brushing with glaze on the grill"
+    session: "Additional session"
+  12-dopalnitelen-6.webp:
+    alt: "Unagi – Eel Glazed over Charcoal with Rice and Umeboshi: Eel with crisp rice cakes and umeboshi"
+    caption: "Eel with crisp rice cakes and umeboshi"
+    session: "Additional session"
+  13-dopalnitelen-7.webp:
+    alt: "Unagi – Eel Glazed over Charcoal with Rice and Umeboshi: Whisking the glaze sauce"
+    caption: "Whisking the glaze sauce"
+    session: "Additional session"
+  14-dopalnitelen-8.webp:
+    alt: "Unagi – Eel Glazed over Charcoal with Rice and Umeboshi: The glossy glaze up close"
+    caption: "The glossy glaze up close"
+    session: "Additional session"
+  15-dopalnitelen-9.webp:
+    alt: "Unagi – Eel Glazed over Charcoal with Rice and Umeboshi: Plating with tweezers"
+    caption: "Plating with tweezers"
+    session: "Additional session"
+  16-dopalnitelen-10.webp:
+    alt: "Unagi – Eel Glazed over Charcoal with Rice and Umeboshi: Plating with tweezers (2)"
+    caption: "Plating with tweezers (2)"
+    session: "Additional session"
+  17-dopalnitelen-11.webp:
+    alt: "Unagi – Eel Glazed over Charcoal with Rice and Umeboshi: The finished dish up close"
+    caption: "The finished dish up close"
+    session: "Additional session"
 mise:
   - Ask the fishmonger to fillet and butterfly the eel – its blood is toxic when raw and must be handled carefully, with gloves.
   - Rinse the rice until the water runs clear and leave it to drain for 30 minutes.

@@ -42,6 +42,58 @@ photos:
   06-tikvenik-stapka-6.webp:
     alt: "Tikvenik: A piece of tikvenik with a cup of tea"
     caption: A piece of tikvenik with a cup of tea
+  07-dopalnitelen-1.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry"
+    caption: "Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry"
+    session: "Additional session"
+  08-dopalnitelen-2.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (2)"
+    caption: "Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (2)"
+    session: "Additional session"
+  09-dopalnitelen-3.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (3)"
+    caption: "Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (3)"
+    session: "Additional session"
+  10-dopalnitelen-4.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (4)"
+    caption: "Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (4)"
+    session: "Additional session"
+  11-dopalnitelen-5.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Cooking the grated pumpkin with walnuts"
+    caption: "Cooking the grated pumpkin with walnuts"
+    session: "Additional session"
+  12-dopalnitelen-6.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Cooking the grated pumpkin with walnuts (2)"
+    caption: "Cooking the grated pumpkin with walnuts (2)"
+    session: "Additional session"
+  13-dopalnitelen-7.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Cooking the grated pumpkin with walnuts (3)"
+    caption: "Cooking the grated pumpkin with walnuts (3)"
+    session: "Additional session"
+  14-dopalnitelen-8.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Spreading the filling on the sheet"
+    caption: "Spreading the filling on the sheet"
+    session: "Additional session"
+  15-dopalnitelen-9.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Spreading the filling on the sheet (2)"
+    caption: "Spreading the filling on the sheet (2)"
+    session: "Additional session"
+  16-dopalnitelen-10.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Rolling the spiral"
+    caption: "Rolling the spiral"
+    session: "Additional session"
+  17-dopalnitelen-11.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Rolling the spiral (2)"
+    caption: "Rolling the spiral (2)"
+    session: "Additional session"
+  18-dopalnitelen-12.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: The pumpkin pastry in the oven"
+    caption: "The pumpkin pastry in the oven"
+    session: "Additional session"
+  19-dopalnitelen-13.webp:
+    alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: The pumpkin pastry in the oven (2)"
+    caption: "The pumpkin pastry in the oven (2)"
+    session: "Additional session"
 mise:
   - Peel the pumpkin, remove the seeds and grate it on a coarse grater.
   - Chop the walnuts coarsely and melt the butter.

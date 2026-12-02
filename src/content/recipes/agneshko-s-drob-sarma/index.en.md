@@ -95,6 +95,46 @@ photos:
     alt: "Roast lamb with drob sarma: A festive table with lamb, drob sarma and salads (second photo session)"
     caption: A festive table with lamb, drob sarma and salads (second photo session)
     session: Photo session 2 (May–June 2026)
+  21-dopalnitelen-12.webp:
+    alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): Offal, rice, spring onion and eggs for the filling"
+    caption: "Offal, rice, spring onion and eggs for the filling"
+    session: "Additional session"
+  22-dopalnitelen-13.webp:
+    alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): Offal, rice, spring onion and eggs for the filling (2)"
+    caption: "Offal, rice, spring onion and eggs for the filling (2)"
+    session: "Additional session"
+  23-dopalnitelen-14.webp:
+    alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): Rinsing and cutting the livers"
+    caption: "Rinsing and cutting the livers"
+    session: "Additional session"
+  24-dopalnitelen-15.webp:
+    alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): Sautéing with the rice"
+    caption: "Sautéing with the rice"
+    session: "Additional session"
+  25-dopalnitelen-16.webp:
+    alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): Spreading the filling in the dish"
+    caption: "Spreading the filling in the dish"
+    session: "Additional session"
+  26-dopalnitelen-17.webp:
+    alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): The egg and yogurt topping"
+    caption: "The egg and yogurt topping"
+    session: "Additional session"
+  27-dopalnitelen-18.webp:
+    alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): The golden bake from the oven"
+    caption: "The golden bake from the oven"
+    session: "Additional session"
+  28-dopalnitelen-19.webp:
+    alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): The golden bake from the oven (2)"
+    caption: "The golden bake from the oven (2)"
+    session: "Additional session"
+  29-dopalnitelen-20.webp:
+    alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): A portion with yogurt sauce"
+    caption: "A portion with yogurt sauce"
+    session: "Additional session"
+  30-dopalnitelen-21.webp:
+    alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): A portion with yogurt sauce (2)"
+    caption: "A portion with yogurt sauce (2)"
+    session: "Additional session"
 mise:
   - Take the leg of lamb out of the refrigerator an hour before roasting.
   - Cut the garlic into thick slivers and finely chop the spring onions and the herbs.

@@ -87,6 +87,34 @@ photos:
     alt: "Turkey roulade with porcini: The turkey roulade roasted to a glossy crust"
     caption: The turkey roulade roasted to a glossy crust
     session: Photo session 6 (November 2026)
+  15-dopalnitelen-4.webp:
+    alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  16-dopalnitelen-5.webp:
+    alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  17-dopalnitelen-6.webp:
+    alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
+  18-dopalnitelen-7.webp:
+    alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking (4)"
+    caption: "The ingredients laid out for cooking (4)"
+    session: "Additional session"
+  19-dopalnitelen-8.webp:
+    alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking (5)"
+    caption: "The ingredients laid out for cooking (5)"
+    session: "Additional session"
+  20-dopalnitelen-9.webp:
+    alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking (6)"
+    caption: "The ingredients laid out for cooking (6)"
+    session: "Additional session"
+  21-dopalnitelen-10.webp:
+    alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: Making the sauce"
+    caption: "Making the sauce"
+    session: "Additional session"
 mise:
   - Cut the brioche into cubes and toast it in the oven until golden.
   - Clean the porcini with a brush and slice them.

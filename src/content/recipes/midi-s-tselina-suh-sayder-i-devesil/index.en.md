@@ -65,6 +65,22 @@ photos:
     alt: "Mussels with cider: The finished dish: mussels in cider emulsion with lovage"
     caption: "The finished dish: mussels in cider emulsion with lovage"
     session: Photo session 7 (November 2026)
+  10-dopalnitelen-3.webp:
+    alt: "Mussels with Celery, Dry Cider and Lovage: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  11-dopalnitelen-4.webp:
+    alt: "Mussels with Celery, Dry Cider and Lovage: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  12-dopalnitelen-5.webp:
+    alt: "Mussels with Celery, Dry Cider and Lovage: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
+  13-dopalnitelen-6.webp:
+    alt: "Mussels with Celery, Dry Cider and Lovage: Preparing the ingredients"
+    caption: "Preparing the ingredients"
+    session: "Additional session"
 mise:
   - Soak the mussels in cold water for 20 minutes and remove the beards.
   - Chop the shallot finely.

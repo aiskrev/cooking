@@ -64,6 +64,18 @@ photos:
     alt: "Globe Artichoke: The finished dish: artichoke, crisp leaf and Parmesan"
     caption: "The finished dish: artichoke, crisp leaf and Parmesan"
     session: Photo session 7 (November 2026)
+  10-dopalnitelen-4.webp:
+    alt: "Globe Artichoke with Parmigiano Reggiano, Lemon, Mint & Artichoke Brodo: Artichokes, lemon, parmesan and mint"
+    caption: "Artichokes, lemon, parmesan and mint"
+    session: "Additional session"
+  11-dopalnitelen-5.webp:
+    alt: "Globe Artichoke with Parmigiano Reggiano, Lemon, Mint & Artichoke Brodo: Trimming the artichoke"
+    caption: "Trimming the artichoke"
+    session: "Additional session"
+  12-dopalnitelen-6.webp:
+    alt: "Globe Artichoke with Parmigiano Reggiano, Lemon, Mint & Artichoke Brodo: The artichoke broth"
+    caption: "The artichoke broth"
+    session: "Additional session"
 ingredients:
   - items:
       - name: large globe artichokes

@@ -100,6 +100,39 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-5.webp": {
+      "sourceName": "Rustic Pork Tenderloin Mise en Place-2.webp",
+      "sourceSha256": "5416af1145d991717ef4eac1ae88462509cad9965f4d69338bb7f8d144ebdcbc",
+      "sourceIdx": 14418,
+      "sourceBytes": 1884580,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-6.webp": {
+      "sourceName": "Rustic Pork and Pear Mise en Place-5.webp",
+      "sourceSha256": "b4a36a41ecd92643ba636dcf8c22f5a3299d1bfc3213a7ec8c8027847025e3a0",
+      "sourceIdx": 14421,
+      "sourceBytes": 2075388,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-7.webp": {
+      "sourceName": "Rustic Pork Tenderloin Mise en Place-7.webp",
+      "sourceSha256": "50fc955c047fe445c92a0693f041d597429e9f50beae1b221928f074415800d0",
+      "sourceIdx": 14423,
+      "sourceBytes": 1783038,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "464a46280b26db0e63340032919b0be79138298699de9d78b77427c02ff776bd",

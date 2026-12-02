@@ -86,6 +86,110 @@ photos:
     alt: "Cheese banitsa: Cheese banitsa with a glass of milk, yogurt, honey and preserve"
     caption: Cheese banitsa with a glass of milk, yogurt, honey and preserve
     session: Photo session 1 (June 2026)
+  19-dopalnitelen-9.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Phyllo, cheese, eggs and yogurt for the banitsa"
+    caption: "Phyllo, cheese, eggs and yogurt for the banitsa"
+    session: "Additional session"
+  20-dopalnitelen-10.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Phyllo, cheese, eggs and yogurt for the banitsa (2)"
+    caption: "Phyllo, cheese, eggs and yogurt for the banitsa (2)"
+    session: "Additional session"
+  21-dopalnitelen-11.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Mixing the filling"
+    caption: "Mixing the filling"
+    session: "Additional session"
+  22-dopalnitelen-12.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Brushing the sheets with butter and filling"
+    caption: "Brushing the sheets with butter and filling"
+    session: "Additional session"
+  23-dopalnitelen-13.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: The spiral in the pan"
+    caption: "The spiral in the pan"
+    session: "Additional session"
+  24-dopalnitelen-14.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: The golden banitsa in the oven"
+    caption: "The golden banitsa in the oven"
+    session: "Additional session"
+  25-dopalnitelen-15.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Phyllo, cheese, eggs and yogurt"
+    caption: "Phyllo, cheese, eggs and yogurt"
+    session: "Additional session"
+  26-dopalnitelen-16.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Phyllo, cheese, eggs and yogurt (2)"
+    caption: "Phyllo, cheese, eggs and yogurt (2)"
+    session: "Additional session"
+  27-dopalnitelen-17.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Phyllo, cheese, eggs and yogurt (3)"
+    caption: "Phyllo, cheese, eggs and yogurt (3)"
+    session: "Additional session"
+  28-dopalnitelen-18.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: The banitsa cut and served"
+    caption: "The banitsa cut and served"
+    session: "Additional session"
+  29-dopalnitelen-19.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Brushing the sheets with butter"
+    caption: "Brushing the sheets with butter"
+    session: "Additional session"
+  30-dopalnitelen-20.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: The golden banitsa up close"
+    caption: "The golden banitsa up close"
+    session: "Additional session"
+  31-dopalnitelen-21.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: The golden banitsa up close (2)"
+    caption: "The golden banitsa up close (2)"
+    session: "Additional session"
+  32-dopalnitelen-22.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: The spiral before baking"
+    caption: "The spiral before baking"
+    session: "Additional session"
+  33-dopalnitelen-23.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: A slice of cheese banitsa"
+    caption: "A slice of cheese banitsa"
+    session: "Additional session"
+  34-dopalnitelen-24.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: A slice of cheese banitsa (2)"
+    caption: "A slice of cheese banitsa (2)"
+    session: "Additional session"
+  35-dopalnitelen-25.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Phyllo, cheese and eggs for the village banitsa"
+    caption: "Phyllo, cheese and eggs for the village banitsa"
+    session: "Additional session"
+  36-dopalnitelen-26.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Phyllo, cheese and eggs for the village banitsa (2)"
+    caption: "Phyllo, cheese and eggs for the village banitsa (2)"
+    session: "Additional session"
+  37-dopalnitelen-27.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Laying the sheets over the filling"
+    caption: "Laying the sheets over the filling"
+    session: "Additional session"
+  38-dopalnitelen-28.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: Laying the sheets over the filling (2)"
+    caption: "Laying the sheets over the filling (2)"
+    session: "Additional session"
+  39-dopalnitelen-29.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: The banitsa in a wood-fired oven"
+    caption: "The banitsa in a wood-fired oven"
+    session: "Additional session"
+  40-dopalnitelen-30.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: The banitsa in a wood-fired oven (2)"
+    caption: "The banitsa in a wood-fired oven (2)"
+    session: "Additional session"
+  41-dopalnitelen-31.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: The crisp layers up close"
+    caption: "The crisp layers up close"
+    session: "Additional session"
+  42-dopalnitelen-32.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: The crisp layers up close (2)"
+    caption: "The crisp layers up close (2)"
+    session: "Additional session"
+  43-dopalnitelen-33.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: A slice of village cheese banitsa"
+    caption: "A slice of village cheese banitsa"
+    session: "Additional session"
+  44-dopalnitelen-34.webp:
+    alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: A slice of village cheese banitsa (2)"
+    caption: "A slice of village cheese banitsa (2)"
+    session: "Additional session"
 mise:
   - Take the filo out of the refrigerator 30 minutes ahead – cold sheets break when unfolded.
   - Melt half of the butter and let it cool slightly; you will need the other half at the end.

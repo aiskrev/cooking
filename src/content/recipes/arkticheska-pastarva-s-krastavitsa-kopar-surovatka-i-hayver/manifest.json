@@ -100,6 +100,61 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-3.webp": {
+      "sourceName": "Nordic Arctic Char Ingredient Still Life-2.webp",
+      "sourceSha256": "92226e7522b8a323376edcfb91b0726530758f483b3a1431b2c98e6dbd160df2",
+      "sourceIdx": 14546,
+      "sourceBytes": 1983944,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-4.webp": {
+      "sourceName": "Arctic Char Mise en Place-6.webp",
+      "sourceSha256": "f287c5673db10f5ed0ca1a14ff6608bae4946e63fe5cc3d0e0835508b71caed8",
+      "sourceIdx": 14548,
+      "sourceBytes": 1884800,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-5.webp": {
+      "sourceName": "Butter-Basted Crispy Arctic Char-10.webp",
+      "sourceSha256": "a39ff78cc22de828fb7ca19eed0a673fc4f13ff9871d617de467b4a9ce00da98",
+      "sourceIdx": 14552,
+      "sourceBytes": 1673102,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-6.webp": {
+      "sourceName": "Cucumber Ribbons and Dill Mise en Place-12.webp",
+      "sourceSha256": "6b94b051892e95152fc4088dc7290073688a03fe71c7e4ff72fd863b422a1bdc",
+      "sourceIdx": 14554,
+      "sourceBytes": 1578802,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-7.webp": {
+      "sourceName": "Whisked Cream Sauce with Dill Oil-14.webp",
+      "sourceSha256": "f281837f9725450d524b9488d328fae4a697ac435761e5ef90214ceed676183d",
+      "sourceIdx": 14556,
+      "sourceBytes": 1630036,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "48f23456f141d4820cd47e4665e7138eccc0efd94081edf6260aae60d0be62c9",

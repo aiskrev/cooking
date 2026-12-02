@@ -110,6 +110,138 @@
       "batch": 112,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-1.webp": {
+      "sourceName": "Rustic Mediterranean Ingredient Still Life-1.webp",
+      "sourceSha256": "df8063d391e0431d98b6979342c38509020179a402c34bc08c4b7ae82fd29e8f",
+      "sourceIdx": 14793,
+      "sourceBytes": 1788570,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-2.webp": {
+      "sourceName": "Rustic Mediterranean Ingredients Still Life-2.webp",
+      "sourceSha256": "e1ee38dc932adbec7bf7066213a2dc94c7dcfb627cb447718da5d40618e12376",
+      "sourceIdx": 14794,
+      "sourceBytes": 1766162,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-3.webp": {
+      "sourceName": "Rustic Mediterranean Ingredient Still Life-4.webp",
+      "sourceSha256": "3feb3ef230059d61bc0f1dfb08680cc6aeaf2d2819ac28afe4c2b09d5604b0e9",
+      "sourceIdx": 14795,
+      "sourceBytes": 1675994,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Balkan Cheese and Vegetables-5.webp",
+      "sourceSha256": "ec3d00a997a63dca197881461026b6260b2391a095de761eac4d50e993f86655",
+      "sourceIdx": 14796,
+      "sourceBytes": 1939482,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-5.webp": {
+      "sourceName": "Rustic Tomato and Pepper Feast-6.webp",
+      "sourceSha256": "0e6e6b5eb5f7f9e56758bed188971f494c5b64c705f6c207b6afcb27b088863a",
+      "sourceIdx": 14797,
+      "sourceBytes": 2034492,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-6.webp": {
+      "sourceName": "Rustic Roasted Pepper Preparation-7.webp",
+      "sourceSha256": "63563931d6c8e8c7a4fc7713e0af404538decd4552ed8765f4b0c46064c22c3c",
+      "sourceIdx": 14798,
+      "sourceBytes": 1706396,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "17-dopalnitelen-7.webp": {
+      "sourceName": "Herb-Roasted Feta with Tomatoes and Peppers-8.webp",
+      "sourceSha256": "aecb27b2f64854083e1b3768577d01dcfd7f938700c002aa55e42aa2592ce514",
+      "sourceIdx": 14799,
+      "sourceBytes": 1822970,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "18-dopalnitelen-8.webp": {
+      "sourceName": "Rustic Baked Feta with Tomatoes and Peppers-9.webp",
+      "sourceSha256": "5906d78182ec0838d4cd605b6d50d7373fb2c65299ff230d6e5ea1852bb0db1d",
+      "sourceIdx": 14800,
+      "sourceBytes": 2038668,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "19-dopalnitelen-9.webp": {
+      "sourceName": "Rustic Tomato Feta Egg Bake-10.webp",
+      "sourceSha256": "33a12a4af4c77a7c6f525ab59edc9fbfd0166c33445a2026936a7a16121f9ea6",
+      "sourceIdx": 14801,
+      "sourceBytes": 1813024,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "20-dopalnitelen-10.webp": {
+      "sourceName": "Herb-Roasted Feta With Egg and Peppers-11.webp",
+      "sourceSha256": "cecf4994f71815d84f99f57c8228d8ed5136f65983b206fb1993fb9c59518cdf",
+      "sourceIdx": 14802,
+      "sourceBytes": 1676850,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "21-dopalnitelen-11.webp": {
+      "sourceName": "Baked Tomato Cheese Egg Casserole-12.webp",
+      "sourceSha256": "7014022775aa7dd002567bd152d740acef73c4b934255d7d6e5aef4452b52768",
+      "sourceIdx": 14803,
+      "sourceBytes": 1960334,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "22-dopalnitelen-12.webp": {
+      "sourceName": "Rustic Skillet Tomato Reduction with Feta-13.webp",
+      "sourceSha256": "9bb917654cccb8f2f22e2180334813b5c117f65668860337c3f2d3178d1563c5",
+      "sourceIdx": 14804,
+      "sourceBytes": 1929414,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "9453fb736628622958fcbe45335007e28b22b18b312d040e04aa7f1149bdca97",

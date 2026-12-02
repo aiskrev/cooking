@@ -110,6 +110,17 @@
       "batch": 12,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Bulgarian Kachamak Ingredients-10.webp",
+      "sourceSha256": "77df288d39f112e691338ce27b0117530ba7de444bc1324d4db69226c31ecf7a",
+      "sourceIdx": 15124,
+      "sourceBytes": 1892530,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "9085c70392337352d7bd83982d29de2407f68b9300cb94d5e23dd5c9cb14bc23",

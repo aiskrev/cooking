@@ -100,6 +100,28 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Fennel and Citrus Mise en Place-2.webp",
+      "sourceSha256": "37a812f4a6e1cab532103f1a4c14369732b5da71136082964cff45f4be8c498f",
+      "sourceIdx": 14183,
+      "sourceBytes": 1936180,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-5.webp": {
+      "sourceName": "Rustic Fennel and Olive Feast-9.webp",
+      "sourceSha256": "ec5f856cea1a562a9aa615e82c6f0fa9a532b2b42e83fb9c7506407326f9b6fb",
+      "sourceIdx": 14190,
+      "sourceBytes": 2108078,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "e812114f27d28bfff380457a8b12f658cbb1c1d7d46bb760def86948414843cb",

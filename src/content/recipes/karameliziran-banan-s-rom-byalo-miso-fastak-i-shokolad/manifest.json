@@ -100,6 +100,28 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-3.webp": {
+      "sourceName": "Banana Rum Miso Dessert Ingredients-17.webp",
+      "sourceSha256": "b4109996262b716adc8ec2144cb2bf36d570678ed80114d2495517e7241a7af4",
+      "sourceIdx": 14252,
+      "sourceBytes": 1796184,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Banana Chocolate Dessert Spread-20.webp",
+      "sourceSha256": "74919127f40ceb12f95c9d4488dabb39551ab92a85f04d11a5696fa308620689",
+      "sourceIdx": 14255,
+      "sourceBytes": 1867972,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "7dc0f0b7b9350f3138eb2c0bed6715d01203871fca8575f690b0190ae17ca61a",

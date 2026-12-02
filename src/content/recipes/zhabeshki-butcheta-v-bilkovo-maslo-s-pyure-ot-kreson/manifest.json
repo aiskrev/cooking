@@ -154,6 +154,116 @@
       "batch": 22,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-4.webp": {
+      "sourceName": "Gourmet Frog Legs Mise en Place-2.webp",
+      "sourceSha256": "76221e5de6a13c0543e705f0939f704807b0d7588630e211e114175632a5dc59",
+      "sourceIdx": 14049,
+      "sourceBytes": 1901436,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-5.webp": {
+      "sourceName": "Gourmet Frog Legs Mise en Place-3.webp",
+      "sourceSha256": "f5bb67b9e7aa6b16b95980b53fd35546c0d6dd9a323174df3bca7124cf98cb88",
+      "sourceIdx": 14050,
+      "sourceBytes": 1874056,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "17-dopalnitelen-6.webp": {
+      "sourceName": "Gourmet Frog Leg Mise en Place-4.webp",
+      "sourceSha256": "9e3a27d8b2e0fc77493fe89278f1798690313896f6308972015ba458837ecdbf",
+      "sourceIdx": 14051,
+      "sourceBytes": 1865464,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "18-dopalnitelen-7.webp": {
+      "sourceName": "Gourmet Frog Leg Mise en Place-5.webp",
+      "sourceSha256": "4c691a197681017c2b0113bcf8ddcefd4374c4e3a460dd51f0e811dfc2448d24",
+      "sourceIdx": 14052,
+      "sourceBytes": 1986790,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "19-dopalnitelen-8.webp": {
+      "sourceName": "Gourmet Frog Leg Mise en Place-7.webp",
+      "sourceSha256": "33fe5b4ea34a0f003bd4241774aa1a15eede16ffb31b6f1e721e3551ed5b6d57",
+      "sourceIdx": 14054,
+      "sourceBytes": 2004538,
+      "sourceSize": "1184x1328",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "20-dopalnitelen-9.webp": {
+      "sourceName": "Gourmet Frog Leg Mise en Place-8.webp",
+      "sourceSha256": "00c85b75b02f24d2b9d9e7e932081ce6efd8180cc86e4ca62123a64d6b218478",
+      "sourceIdx": 14055,
+      "sourceBytes": 1801756,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "21-dopalnitelen-10.webp": {
+      "sourceName": "Chef Trimming Seasoned Frog Legs-10.webp",
+      "sourceSha256": "488821beb28044bec6bad8ff159fbf70f7b84c0d80c6d9bbb5ec03e61d7983fd",
+      "sourceIdx": 14057,
+      "sourceBytes": 1806956,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "22-dopalnitelen-11.webp": {
+      "sourceName": "Gourmet Green Purée Preparation-17.webp",
+      "sourceSha256": "5b3652b73efd1d25946499ab2a84b191dd30219e48903b26c740a9ae96519cb7",
+      "sourceIdx": 14064,
+      "sourceBytes": 1757980,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "23-dopalnitelen-12.webp": {
+      "sourceName": "Golden Caper Butter Sauce Drizzle-21.webp",
+      "sourceSha256": "57c38a439bb7f99cab257a8c4af6f84078fd1fdaa0724c1601393841ae62c4cd",
+      "sourceIdx": 14068,
+      "sourceBytes": 1771312,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "24-dopalnitelen-13.webp": {
+      "sourceName": "Whisked Brown Butter Caper Sauce-23.webp",
+      "sourceSha256": "262f16a7da770209aee456f567d227c51de6b4b1aff94b61a0e0c1b59f57e150",
+      "sourceIdx": 14070,
+      "sourceBytes": 1894752,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "228b57522c6e0e6e775f32b6bf7c7d887d6484aef31d25c120c22e494a4f6314",

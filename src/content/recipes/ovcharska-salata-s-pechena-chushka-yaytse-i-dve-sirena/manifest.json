@@ -100,6 +100,72 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-3.webp": {
+      "sourceName": "Bulgarian Shepherd’s Salad Ingredients-2.webp",
+      "sourceSha256": "798234f7e15ac4797a497427c69f6c8a04f7e0cd1bab1bc567546fa3d8e68ccb",
+      "sourceIdx": 14746,
+      "sourceBytes": 1928016,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Bulgarian Salad Ingredients-4.webp",
+      "sourceSha256": "53fb855964ec3a3348522720523e419dcd65c96868fa98a958cd0deae2173d30",
+      "sourceIdx": 14748,
+      "sourceBytes": 1946022,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-5.webp": {
+      "sourceName": "Rustic Salad Ingredient Spread-6.webp",
+      "sourceSha256": "dd086c6e85c6b7865e65db45f36702eb6f0823655f79c4b3eb43db1d197ddf7e",
+      "sourceIdx": 14750,
+      "sourceBytes": 1999890,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-dopalnitelen-6.webp": {
+      "sourceName": "Rustic Mediterranean Mise en Place-7.webp",
+      "sourceSha256": "eb26ce51aefb8baf0060636e62592d2e02e9d756cc61a11daa3cdc82bea1f8dc",
+      "sourceIdx": 14751,
+      "sourceBytes": 1875416,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-7.webp": {
+      "sourceName": "Peeling Charred Peppers with Mushrooms-12.webp",
+      "sourceSha256": "cbf74d9a88c03c9a1b756fd92e76a03851694c68131edf7db300f2bb83f2b53c",
+      "sourceIdx": 14756,
+      "sourceBytes": 1624664,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-8.webp": {
+      "sourceName": "Whisked Vinaigrette with Tomatoes and Herbs-16.webp",
+      "sourceSha256": "2e6f7e99254066f64ed74d5b4a86e538ebd2514c5c96b7faf3d63fd6b9de5058",
+      "sourceIdx": 14760,
+      "sourceBytes": 1911788,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "55dfe9a45d116d71a1a0fa2d28929c6cd122e1bd1ee0b70d652841283449e21b",

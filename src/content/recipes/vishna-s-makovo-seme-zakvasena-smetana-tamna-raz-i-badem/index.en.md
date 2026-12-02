@@ -68,6 +68,14 @@ photos:
     alt: "Sour cherry with poppy seed: The finished dessert: sour cherries, sour-cream mousse and rye crumble"
     caption: "The finished dessert: sour cherries, sour-cream mousse and rye crumble"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-4.webp:
+    alt: "Sour Cherry with Poppy Seed, Sour Cream, Dark Rye and Vanilla-Almond: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-5.webp:
+    alt: "Sour Cherry with Poppy Seed, Sour Cream, Dark Rye and Vanilla-Almond: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
 mise:
   - Chill the bowl for whipping the cream.
   - Slice the rye bread thinly.

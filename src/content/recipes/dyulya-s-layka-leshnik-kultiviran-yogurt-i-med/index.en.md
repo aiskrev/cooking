@@ -69,6 +69,22 @@ photos:
     alt: "Quince with chamomile: The finished dessert: quince, yogurt, hazelnut and granita"
     caption: "The finished dessert: quince, yogurt, hazelnut and granita"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-2.webp:
+    alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  12-dopalnitelen-3.webp:
+    alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  13-dopalnitelen-4.webp:
+    alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  14-dopalnitelen-5.webp:
+    alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
 mise:
   - Prepare a bowl of water and lemon juice for the peeled quince.
   - Split the vanilla pod and scrape out the seeds.

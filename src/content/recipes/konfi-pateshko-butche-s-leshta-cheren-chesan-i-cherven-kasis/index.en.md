@@ -71,6 +71,10 @@ photos:
     alt: "Confit duck leg: The finished dish: confit duck leg on lentils"
     caption: "The finished dish: confit duck leg on lentils"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-3.webp:
+    alt: "Confit Duck Leg with Puy Lentil, Black Garlic and Redcurrant: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
 mise:
   - Dice the carrot and shallot finely.
   - Rinse the lentils.

@@ -54,6 +54,54 @@ photos:
   10-sirene-stapka-10.webp:
     alt: "Sirene po shopski: The finished sirene po shopski in the pot"
     caption: The finished sirene po shopski in the pot
+  11-dopalnitelen-1.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers"
+    caption: "The ingredients for the baked cheese with tomatoes and peppers"
+    session: "Additional session"
+  12-dopalnitelen-2.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers (2)"
+    caption: "The ingredients for the baked cheese with tomatoes and peppers (2)"
+    session: "Additional session"
+  13-dopalnitelen-3.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers (3)"
+    caption: "The ingredients for the baked cheese with tomatoes and peppers (3)"
+    session: "Additional session"
+  14-dopalnitelen-4.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers (4)"
+    caption: "The ingredients for the baked cheese with tomatoes and peppers (4)"
+    session: "Additional session"
+  15-dopalnitelen-5.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers (5)"
+    caption: "The ingredients for the baked cheese with tomatoes and peppers (5)"
+    session: "Additional session"
+  16-dopalnitelen-6.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers (6)"
+    caption: "The ingredients for the baked cheese with tomatoes and peppers (6)"
+    session: "Additional session"
+  17-dopalnitelen-7.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot"
+    caption: "The baked cheese in a clay pot"
+    session: "Additional session"
+  18-dopalnitelen-8.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot (2)"
+    caption: "The baked cheese in a clay pot (2)"
+    session: "Additional session"
+  19-dopalnitelen-9.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot (3)"
+    caption: "The baked cheese in a clay pot (3)"
+    session: "Additional session"
+  20-dopalnitelen-10.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot (4)"
+    caption: "The baked cheese in a clay pot (4)"
+    session: "Additional session"
+  21-dopalnitelen-11.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot (5)"
+    caption: "The baked cheese in a clay pot (5)"
+    session: "Additional session"
+  22-dopalnitelen-12.webp:
+    alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot (6)"
+    caption: "The baked cheese in a clay pot (6)"
+    session: "Additional session"
 mise:
   - Prepare two clay pots with lids, one per serving.
   - If the cheese is very salty, soak it for 20 minutes in cold water.

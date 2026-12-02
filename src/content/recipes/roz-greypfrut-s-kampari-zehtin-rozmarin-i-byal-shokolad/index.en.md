@@ -56,6 +56,18 @@ photos:
     alt: "Pink grapefruit with Campari: The finished dessert: grapefruit, white chocolate crémeux and Campari granita"
     caption: "The finished dessert: grapefruit, white chocolate crémeux and Campari granita"
     session: Photo session 7 (November 2026)
+  08-dopalnitelen-2.webp:
+    alt: "Pink Grapefruit with Campari, Extra-Virgin Olive Oil, Rosemary and White Chocolate: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
+  09-dopalnitelen-3.webp:
+    alt: "Pink Grapefruit with Campari, Extra-Virgin Olive Oil, Rosemary and White Chocolate: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  10-dopalnitelen-4.webp:
+    alt: "Pink Grapefruit with Campari, Extra-Virgin Olive Oil, Rosemary and White Chocolate: The ingredients laid out for cooking (3)"
+    caption: "The ingredients laid out for cooking (3)"
+    session: "Additional session"
 mise:
   - Put a shallow metal tray in the freezer for the granita.
   - Chill the serving plates.

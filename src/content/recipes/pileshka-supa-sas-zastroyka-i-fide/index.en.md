@@ -61,6 +61,46 @@ photos:
   10-gotovo-yastie.webp:
     alt: "Chicken soup: The finished chicken soup with liaison, lemon and parsley"
     caption: The finished chicken soup with liaison, lemon and parsley
+  11-dopalnitelen-1.webp:
+    alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Chicken thighs and vegetables for the soup"
+    caption: "Chicken thighs and vegetables for the soup"
+    session: "Additional session"
+  12-dopalnitelen-2.webp:
+    alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Chicken thighs and vegetables for the soup (2)"
+    caption: "Chicken thighs and vegetables for the soup (2)"
+    session: "Additional session"
+  13-dopalnitelen-3.webp:
+    alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: The soup simmers in a clay pot"
+    caption: "The soup simmers in a clay pot"
+    session: "Additional session"
+  14-dopalnitelen-4.webp:
+    alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: The chicken soup in the pot"
+    caption: "The chicken soup in the pot"
+    session: "Additional session"
+  15-dopalnitelen-5.webp:
+    alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Shredding the cooked chicken"
+    caption: "Shredding the cooked chicken"
+    session: "Additional session"
+  16-dopalnitelen-6.webp:
+    alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Making the egg and yogurt liaison"
+    caption: "Making the egg and yogurt liaison"
+    session: "Additional session"
+  17-dopalnitelen-7.webp:
+    alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: The soup up close"
+    caption: "The soup up close"
+    session: "Additional session"
+  18-dopalnitelen-8.webp:
+    alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Serving the soup with the liaison"
+    caption: "Serving the soup with the liaison"
+    session: "Additional session"
+  19-dopalnitelen-9.webp:
+    alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Serving the soup with the liaison (2)"
+    caption: "Serving the soup with the liaison (2)"
+    session: "Additional session"
+  20-dopalnitelen-10.webp:
+    alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: A bowl of soup with lemon"
+    caption: "A bowl of soup with lemon"
+    session: "Additional session"
 mise:
   - Rinse the chicken and put it into a pot with the cold water.
   - Finely dice one onion, one carrot and the celery; keep the others whole for the stock.

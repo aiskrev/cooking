@@ -53,6 +53,94 @@ photos:
   10-chushki-stapka-10.webp:
     alt: "Chushki byurek: The chushki byurek, served"
     caption: The chushki byurek, served
+  11-dopalnitelen-1.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Red peppers, cheese, flour, eggs and breadcrumbs"
+    caption: "Red peppers, cheese, flour, eggs and breadcrumbs"
+    session: "Additional session"
+  12-dopalnitelen-2.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Red peppers, cheese, flour, eggs and breadcrumbs (2)"
+    caption: "Red peppers, cheese, flour, eggs and breadcrumbs (2)"
+    session: "Additional session"
+  13-dopalnitelen-3.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Red peppers, cheese, flour, eggs and breadcrumbs (3)"
+    caption: "Red peppers, cheese, flour, eggs and breadcrumbs (3)"
+    session: "Additional session"
+  14-dopalnitelen-4.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Red peppers, cheese, flour, eggs and breadcrumbs (4)"
+    caption: "Red peppers, cheese, flour, eggs and breadcrumbs (4)"
+    session: "Additional session"
+  15-dopalnitelen-5.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Charring the peppers on the grill"
+    caption: "Charring the peppers on the grill"
+    session: "Additional session"
+  16-dopalnitelen-6.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Peeling the charred peppers"
+    caption: "Peeling the charred peppers"
+    session: "Additional session"
+  17-dopalnitelen-7.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: The cheese, egg and parsley filling"
+    caption: "The cheese, egg and parsley filling"
+    session: "Additional session"
+  18-dopalnitelen-8.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: The cheese, egg and parsley filling (2)"
+    caption: "The cheese, egg and parsley filling (2)"
+    session: "Additional session"
+  19-dopalnitelen-9.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Stuffing and rolling the peppers"
+    caption: "Stuffing and rolling the peppers"
+    session: "Additional session"
+  20-dopalnitelen-10.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Stuffing and rolling the peppers (2)"
+    caption: "Stuffing and rolling the peppers (2)"
+    session: "Additional session"
+  21-dopalnitelen-11.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Breading: flour, egg, breadcrumbs"
+    caption: "Breading: flour, egg, breadcrumbs"
+    session: "Additional session"
+  22-dopalnitelen-12.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Breading: flour, egg, breadcrumbs (2)"
+    caption: "Breading: flour, egg, breadcrumbs (2)"
+    session: "Additional session"
+  23-dopalnitelen-13.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Charring and peeling the peppers"
+    caption: "Charring and peeling the peppers"
+    session: "Additional session"
+  24-dopalnitelen-14.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: The cheese and egg filling, stuffing the peppers"
+    caption: "The cheese and egg filling, stuffing the peppers"
+    session: "Additional session"
+  25-dopalnitelen-15.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: The cheese and egg filling, stuffing the peppers (2)"
+    caption: "The cheese and egg filling, stuffing the peppers (2)"
+    session: "Additional session"
+  26-dopalnitelen-16.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: The breaded peppers"
+    caption: "The breaded peppers"
+    session: "Additional session"
+  27-dopalnitelen-17.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: The breaded peppers (2)"
+    caption: "The breaded peppers (2)"
+    session: "Additional session"
+  28-dopalnitelen-18.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Frying until golden"
+    caption: "Frying until golden"
+    session: "Additional session"
+  29-dopalnitelen-19.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Frying until golden (2)"
+    caption: "Frying until golden (2)"
+    session: "Additional session"
+  30-dopalnitelen-20.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: The crisp pepper with its sauce"
+    caption: "The crisp pepper with its sauce"
+    session: "Additional session"
+  31-dopalnitelen-21.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Cut open to show the filling"
+    caption: "Cut open to show the filling"
+    session: "Additional session"
+  32-dopalnitelen-22.webp:
+    alt: "Chushki Byurek — Breaded Peppers Stuffed with Cheese: Cut open to show the filling (2)"
+    caption: "Cut open to show the filling (2)"
+    session: "Additional session"
 mise:
   - Choose straight peppers with firm walls – they are easier to stuff.
   - "Prepare three shallow plates: one with the flour, one with the beaten eggs and one with the breadcrumbs."

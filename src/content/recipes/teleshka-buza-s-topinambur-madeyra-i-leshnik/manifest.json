@@ -90,6 +90,17 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Veal Braise Ingredient Still Life-4.webp",
+      "sourceSha256": "1677ab4bfcb837b647b78744e89682fa3d2306c416ce010d5ba8fbb82ee20001",
+      "sourceIdx": 14410,
+      "sourceBytes": 1810628,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "fb3deeb8c40315e8134f2eb2e12c86a2cbd4d655042d9742304656ab9f95b0b3",

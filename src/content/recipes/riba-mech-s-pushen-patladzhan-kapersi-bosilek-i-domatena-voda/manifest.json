@@ -90,6 +90,39 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-3.webp": {
+      "sourceName": "Mediterranean Swordfish Ingredient Still Life-2.webp",
+      "sourceSha256": "625b33530dd4675d4eee80c517b9b01fff212c9de002b3e9cc67cc48e9fd9aec",
+      "sourceIdx": 14462,
+      "sourceBytes": 1841394,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-4.webp": {
+      "sourceName": "Mediterranean Swordfish Mise en Place-5.webp",
+      "sourceSha256": "7623b8c6cf5d649b95be95fc2fbd4f633d4b4f2bdc071a666588ac737dd64f0b",
+      "sourceIdx": 14465,
+      "sourceBytes": 1830480,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-5.webp": {
+      "sourceName": "Mediterranean Fish Prep Mise en Place-7.webp",
+      "sourceSha256": "b1a0df00d9a1265329e6af5a30b10ba4a003f9e3e6207ee52fa9a0092a9a0f75",
+      "sourceIdx": 14467,
+      "sourceBytes": 1697778,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "5cb5a18f2fd89958a9c497f65694c132f1ce2c4af183402d67502d5533363fab",

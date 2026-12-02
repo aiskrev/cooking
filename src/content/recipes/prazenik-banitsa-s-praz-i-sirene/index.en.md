@@ -61,6 +61,42 @@ photos:
   10-gotovo-yastie.webp:
     alt: "Leek banitsa: The finished leek banitsa, cut into pieces"
     caption: The finished leek banitsa, cut into pieces
+  11-dopalnitelen-4.webp:
+    alt: "Prazenik – Bulgarian Leek and Cheese Banitsa: Leek, cheese and eggs for the pie"
+    caption: "Leek, cheese and eggs for the pie"
+    session: "Additional session"
+  12-dopalnitelen-5.webp:
+    alt: "Prazenik – Bulgarian Leek and Cheese Banitsa: A slice with leek and cheese"
+    caption: "A slice with leek and cheese"
+    session: "Additional session"
+  13-dopalnitelen-6.webp:
+    alt: "Prazenik – Bulgarian Leek and Cheese Banitsa: Leek, cheese and eggs for the pie (2)"
+    caption: "Leek, cheese and eggs for the pie (2)"
+    session: "Additional session"
+  14-dopalnitelen-7.webp:
+    alt: "Prazenik – Bulgarian Leek and Cheese Banitsa: Leek, cheese and eggs for the pie (3)"
+    caption: "Leek, cheese and eggs for the pie (3)"
+    session: "Additional session"
+  15-dopalnitelen-8.webp:
+    alt: "Prazenik – Bulgarian Leek and Cheese Banitsa: Sweating the leeks"
+    caption: "Sweating the leeks"
+    session: "Additional session"
+  16-dopalnitelen-9.webp:
+    alt: "Prazenik – Bulgarian Leek and Cheese Banitsa: Sweating the leeks (2)"
+    caption: "Sweating the leeks (2)"
+    session: "Additional session"
+  17-dopalnitelen-10.webp:
+    alt: "Prazenik – Bulgarian Leek and Cheese Banitsa: Laying out the sheets and filling"
+    caption: "Laying out the sheets and filling"
+    session: "Additional session"
+  18-dopalnitelen-11.webp:
+    alt: "Prazenik – Bulgarian Leek and Cheese Banitsa: Laying out the sheets and filling (2)"
+    caption: "Laying out the sheets and filling (2)"
+    session: "Additional session"
+  19-dopalnitelen-12.webp:
+    alt: "Prazenik – Bulgarian Leek and Cheese Banitsa: The pie in the oven"
+    caption: "The pie in the oven"
+    session: "Additional session"
 mise:
   - Heat the oven to 190 °C and grease a tin of about 30 cm.
   - Melt the butter.

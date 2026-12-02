@@ -440,6 +440,105 @@
       "batch": 40,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "41-dopalnitelen-32.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_03_59 AM-2.webp",
+      "sourceSha256": "73d2ecc52d70932d3afce2664d6d3a39354f8b5afaf0f09a5db0d5d140a74d78",
+      "sourceIdx": 15096,
+      "sourceBytes": 2056460,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "42-dopalnitelen-33.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_04_00 AM-3.webp",
+      "sourceSha256": "e1599e5448c86a5e5dced15a55d2e3e86dc57f4d99a77bcc672f0e5a621c14c2",
+      "sourceIdx": 15097,
+      "sourceBytes": 2115338,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "43-dopalnitelen-34.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_04_01 AM-4.webp",
+      "sourceSha256": "085f88d4cea1f7666c06002e41c636409f82645eb031e23b88a2aa8cb8e68b4e",
+      "sourceIdx": 15098,
+      "sourceBytes": 2133570,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "44-dopalnitelen-35.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_04_02 AM-5.webp",
+      "sourceSha256": "17487ac939d841d4737c9bbaa92226b599c2c44089527b7d80f5913089b85b2b",
+      "sourceIdx": 15099,
+      "sourceBytes": 2163898,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "45-dopalnitelen-36.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_04_02 AM-6.webp",
+      "sourceSha256": "93436ff94bb9e8f30e61f1ff94596aa163a5faae9f8ee34befe139f1f9b178c5",
+      "sourceIdx": 15100,
+      "sourceBytes": 1987644,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "46-dopalnitelen-37.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_04_03 AM-7.webp",
+      "sourceSha256": "4ef3e6d983723a784779bb64bc26315d00910e98c856f2467d6fed38d8980382",
+      "sourceIdx": 15101,
+      "sourceBytes": 1948878,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "47-dopalnitelen-38.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_04_04 AM-8.webp",
+      "sourceSha256": "f729e6044d27445b8e23ff36d8177e23ab904a67e3cb34f1ab37bb50c57194a9",
+      "sourceIdx": 15102,
+      "sourceBytes": 1935644,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "48-dopalnitelen-39.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_04_04 AM-9.webp",
+      "sourceSha256": "597117c42a877a1043f6d6e1d887a431f2b81ee55caa7543de744fcf1809aee4",
+      "sourceIdx": 15103,
+      "sourceBytes": 2029568,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "49-dopalnitelen-40.webp": {
+      "sourceName": "ChatGPT Image Dec 2, 2026, 07_04_05 AM-10.webp",
+      "sourceSha256": "8af6810a4915a74c8d2affd60f33d11fdaa74587adfebb1232089c2490bd0123",
+      "sourceIdx": 15104,
+      "sourceBytes": 2135576,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "60e5b99594e4a3bd497386d078c8473f98e8b53f55eed382125aedbdab0eb40b",

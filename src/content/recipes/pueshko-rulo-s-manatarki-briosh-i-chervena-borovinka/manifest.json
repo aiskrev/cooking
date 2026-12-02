@@ -154,6 +154,83 @@
       "batch": 19,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-4.webp": {
+      "sourceName": "Rustic Poultry Feast Still Life-2.webp",
+      "sourceSha256": "1b623177f16c69e9df2e6b475750c891a13bc2091f6443e11bd8933e1424f7fb",
+      "sourceIdx": 14022,
+      "sourceBytes": 1782010,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-5.webp": {
+      "sourceName": "Rustic Poultry Feast with Autumn Garnishes-3.webp",
+      "sourceSha256": "c6a4887a1a491d08dc2cac1d79c15a364062bd18e67935151c521e0948ffe021",
+      "sourceIdx": 14023,
+      "sourceBytes": 1785488,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "17-dopalnitelen-6.webp": {
+      "sourceName": "Autumn Turkey Mise en Place-4.webp",
+      "sourceSha256": "f8c01a4a740ad669503c8ba65dbc89a17b9a620714c762c2791a843116957e32",
+      "sourceIdx": 14024,
+      "sourceBytes": 1899916,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "18-dopalnitelen-7.webp": {
+      "sourceName": "Rustic Poultry Mise en Place-5.webp",
+      "sourceSha256": "e09df0e620c71c80612b19c0325c58bc3006769f3f52e584c1df154297605291",
+      "sourceIdx": 14025,
+      "sourceBytes": 1766230,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "19-dopalnitelen-8.webp": {
+      "sourceName": "Rustic Gourmet Poultry Mise en Place-6.webp",
+      "sourceSha256": "356e2a1e0ebbfe634466a6bf39ed6c0762a835d954eebf26e50746c7e0fe5982",
+      "sourceIdx": 14026,
+      "sourceBytes": 1776678,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "20-dopalnitelen-9.webp": {
+      "sourceName": "Moody Turkey Roast Mise en Place-7.webp",
+      "sourceSha256": "8afec4a133de52458111d3f822023205cd4c17d10750cf939ebad444062bb372",
+      "sourceIdx": 14027,
+      "sourceBytes": 1804146,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "21-dopalnitelen-10.webp": {
+      "sourceName": "Bubbling Browned Herb Gravy-21.webp",
+      "sourceSha256": "0df074bc0c35986f119a55f2bf95610c3436e9816f40da1885788c106373e851",
+      "sourceIdx": 14041,
+      "sourceBytes": 1687602,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 14,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "b744e4adc2bed68fdb19c41d130c2b2c00fa64eb418c84a01847e427f6943582",

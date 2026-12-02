@@ -68,6 +68,46 @@ photos:
     alt: "Lobster mushroom with corn: The finished dish: lobster mushroom on corn purée with mushroom jus"
     caption: "The finished dish: lobster mushroom on corn purée with mushroom jus"
     session: Photo session 7 (November 2026)
+  11-dopalnitelen-4.webp:
+    alt: "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus: Prawns with sweetcorn and lime"
+    caption: "Prawns with sweetcorn and lime"
+    session: "Additional session"
+  12-dopalnitelen-5.webp:
+    alt: "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus: Prawns with sweetcorn and lime (2)"
+    caption: "Prawns with sweetcorn and lime (2)"
+    session: "Additional session"
+  13-dopalnitelen-6.webp:
+    alt: "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus: Preparing the tail"
+    caption: "Preparing the tail"
+    session: "Additional session"
+  14-dopalnitelen-7.webp:
+    alt: "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus: Pan-searing in butter"
+    caption: "Pan-searing in butter"
+    session: "Additional session"
+  15-dopalnitelen-8.webp:
+    alt: "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus: Sweetcorn purée and sautéed corn"
+    caption: "Sweetcorn purée and sautéed corn"
+    session: "Additional session"
+  16-dopalnitelen-9.webp:
+    alt: "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus: Glazing with the sauce in a copper pan"
+    caption: "Glazing with the sauce in a copper pan"
+    session: "Additional session"
+  17-dopalnitelen-10.webp:
+    alt: "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus: The tail in a glossy sauce"
+    caption: "The tail in a glossy sauce"
+    session: "Additional session"
+  18-dopalnitelen-11.webp:
+    alt: "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus: Plating the dish"
+    caption: "Plating the dish"
+    session: "Additional session"
+  19-dopalnitelen-12.webp:
+    alt: "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus: The finished dish on sweetcorn purée"
+    caption: "The finished dish on sweetcorn purée"
+    session: "Additional session"
+  20-dopalnitelen-13.webp:
+    alt: "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus: The finished dish on sweetcorn purée (2)"
+    caption: "The finished dish on sweetcorn purée (2)"
+    session: "Additional session"
 mise:
   - Husk the corn and cut the kernels off the cobs.
   - Finely chop the shallot.
