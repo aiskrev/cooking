@@ -1,0 +1,85 @@
+{
+  "slug": "roz-greypfrut-s-kampari-zehtin-rozmarin-i-byal-shokolad",
+  "photos": {
+    "01-roz-stapka-1.webp": {
+      "sourceName": "Gourmet Grapefruit Mise en Place-1.webp",
+      "sourceSha256": "8fb9145349ae64c4fe33db3da3fb189a13345f33aa665b7a9138cef3ff5ac3b1",
+      "sourceIdx": 9213,
+      "sourceBytes": 1656978,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 9,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-roz-stapka-2.webp": {
+      "sourceName": "Grapefruit and Campari Mise en Place-3.webp",
+      "sourceSha256": "b63381d21fd956ba38a3eb3875629e7ff26cfb47a281a4003e7418388f1620ef",
+      "sourceIdx": 9215,
+      "sourceBytes": 1791086,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 9,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-roz-stapka-3.webp": {
+      "sourceName": "Chef Segmenting Pink Grapefruit-5.webp",
+      "sourceSha256": "be9e91787c5ac156f8066e76333e8d5a3b74e2f8c62c0101932c88903a8cb238",
+      "sourceIdx": 9217,
+      "sourceBytes": 1500944,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 9,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-roz-stapka-4.webp": {
+      "sourceName": "Ruby Granita with Citrus Zest-8.webp",
+      "sourceSha256": "eacae3eddc435c57d3ade92ff4dd3a549802150ef2b65cc710766bb68067d0cc",
+      "sourceIdx": 9220,
+      "sourceBytes": 1498278,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 9,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-roz-stapka-6.webp": {
+      "sourceName": "Gourmet Grapefruit and White Chocolate Mise-en-Scène-6.webp",
+      "sourceSha256": "06dccdb0ff4b2e2abc5edbccd482e9fa17120661a0dc3ba48b7357489a06f65d",
+      "sourceIdx": 9218,
+      "sourceBytes": 1755198,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "batch": 9,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Citrus Granita Dessert with Cream and Mint-10.webp",
+      "sourceSha256": "c05867c0ed19c20c9f1875e904cb172e732b60cf46f3dd6fbb5cbb5a9895ab59",
+      "sourceIdx": 9222,
+      "sourceBytes": 1640890,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 9,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-gotovo-yastie.webp": {
+      "sourceName": "Citrus Sorbet Panna Cotta Elegance-9.webp",
+      "sourceSha256": "099840af5bec23177444bb102b4ea82b7889acb844b61ed180850456bd56851d",
+      "sourceIdx": 9221,
+      "sourceBytes": 1617640,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 9,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "e2d7b049e8f3e709a69662bd900d4181aa608421c87c93ba6901efcfc50c5772",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T03:50:39.177Z"
+}
