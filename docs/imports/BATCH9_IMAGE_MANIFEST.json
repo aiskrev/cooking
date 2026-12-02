@@ -1,0 +1,140 @@
+{
+ "source": {
+  "facebook": "https://www.facebook.com/profile.php?id=61590916282328",
+  "photos": "D:\\Cooking\\New folder",
+  "text": "дословно от публикациите на собственика във Facebook"
+ },
+ "date": "2026-12-02",
+ "recipes": [
+  {
+   "slug": "roz-greypfrut-s-kampari-zehtin-rozmarin-i-byal-shokolad",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137219881363876&id=61590916282328",
+   "titleBg": "Розов грейпфрут с Кампари, зехтин, розмарин и бял шоколад",
+   "titleEn": "Pink Grapefruit with Campari, Extra-Virgin Olive Oil, Rosemary and White Chocolate",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 7,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/roz-greypfrut-s-kampari-zehtin-rozmarin-i-byal-shokolad/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/roz-greypfrut-s-kampari-zehtin-rozmarin-i-byal-shokolad/"
+   },
+   "photos": [
+    {
+     "file": "01-roz-stapka-1.webp",
+     "source": "Gourmet Grapefruit Mise en Place-1.webp",
+     "role": "step",
+     "sha256": "8fb9145349ae64c4fe33db3da3fb189a13345f33aa665b7a9138cef3ff5ac3b1"
+    },
+    {
+     "file": "02-roz-stapka-2.webp",
+     "source": "Grapefruit and Campari Mise en Place-3.webp",
+     "role": "step",
+     "sha256": "b63381d21fd956ba38a3eb3875629e7ff26cfb47a281a4003e7418388f1620ef"
+    },
+    {
+     "file": "03-roz-stapka-3.webp",
+     "source": "Chef Segmenting Pink Grapefruit-5.webp",
+     "role": "step",
+     "sha256": "be9e91787c5ac156f8066e76333e8d5a3b74e2f8c62c0101932c88903a8cb238"
+    },
+    {
+     "file": "04-roz-stapka-4.webp",
+     "source": "Ruby Granita with Citrus Zest-8.webp",
+     "role": "step",
+     "sha256": "eacae3eddc435c57d3ade92ff4dd3a549802150ef2b65cc710766bb68067d0cc"
+    },
+    {
+     "file": "05-roz-stapka-6.webp",
+     "source": "Gourmet Grapefruit and White Chocolate Mise-en-Scène-6.webp",
+     "role": "step",
+     "sha256": "06dccdb0ff4b2e2abc5edbccd482e9fa17120661a0dc3ba48b7357489a06f65d"
+    },
+    {
+     "file": "06-dopalnitelen-1.webp",
+     "source": "Citrus Granita Dessert with Cream and Mint-10.webp",
+     "role": "extra",
+     "sha256": "c05867c0ed19c20c9f1875e904cb172e732b60cf46f3dd6fbb5cbb5a9895ab59"
+    },
+    {
+     "file": "07-gotovo-yastie.webp",
+     "source": "Citrus Sorbet Panna Cotta Elegance-9.webp",
+     "role": "hero",
+     "sha256": "099840af5bec23177444bb102b4ea82b7889acb844b61ed180850456bd56851d"
+    }
+   ]
+  },
+  {
+   "slug": "omarova-gaba-s-tsarevitsa-pushen-zhaltak-prepechena-maya-i-gaben-sos",
+   "facebook": "https://www.facebook.com/permalink.php?story_fbid=122137323723363876&id=61590916282328",
+   "titleBg": "Омарова гъба с царевица, пушен жълтък, препечена мая и гъбен сос",
+   "titleEn": "Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus",
+   "status": "NEW_AND_ELIGIBLE",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/omarova-gaba-s-tsarevitsa-pushen-zhaltak-prepechena-maya-i-gaben-sos/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/omarova-gaba-s-tsarevitsa-pushen-zhaltak-prepechena-maya-i-gaben-sos/"
+   },
+   "photos": [
+    {
+     "file": "01-omarova-stapka-1.webp",
+     "source": "ChatGPT Image Nov 27, 2026, 06_04_36 PM-1.webp",
+     "role": "step",
+     "sha256": "1ad458219fbfcb12ec3802fdc7a56c34b25196b62dda215dc42492f421423b56"
+    },
+    {
+     "file": "02-omarova-stapka-2.webp",
+     "source": "ChatGPT Image Nov 27, 2026, 06_04_39 PM-2.webp",
+     "role": "step",
+     "sha256": "9d7daf235ad3ed8db49ee4d2b3350a6d7d43c12b59eaec3c82f2e075aac7ebbe"
+    },
+    {
+     "file": "03-omarova-stapka-3.webp",
+     "source": "ChatGPT Image Nov 27, 2026, 06_04_42 PM-3.webp",
+     "role": "step",
+     "sha256": "5e7f3bb64f2a1ea03e8b4190c3c83c0601b60b8b1d4b991d1527b4e46bbaf459"
+    },
+    {
+     "file": "04-omarova-stapka-4.webp",
+     "source": "ChatGPT Image Nov 27, 2026, 06_04_46 PM-5.webp",
+     "role": "step",
+     "sha256": "494ee97fc478bb84dd6f5a6faf835eaa9fb094909ecf10b8556a063db2aadfe5"
+    },
+    {
+     "file": "05-omarova-stapka-5.webp",
+     "source": "ChatGPT Image Nov 27, 2026, 06_04_48 PM-6.webp",
+     "role": "step",
+     "sha256": "e52e1549cac89aca3a7d706c1e4656b359d995190ac51dc6d445cdae397a8eb0"
+    },
+    {
+     "file": "06-omarova-stapka-6.webp",
+     "source": "ChatGPT Image Nov 27, 2026, 06_04_51 PM-7.webp",
+     "role": "step",
+     "sha256": "fd833e0a685948eab8aeba2c7f4979c4cdabd384690f9150bc7940f8aad91e0b"
+    },
+    {
+     "file": "07-dopalnitelen-1.webp",
+     "source": "ChatGPT Image Nov 27, 2026, 06_04_53 PM-8.webp",
+     "role": "extra",
+     "sha256": "b558346404d51758c5c39a105e83c92701c29c3a19b87ab317bc877d28659137"
+    },
+    {
+     "file": "08-dopalnitelen-2.webp",
+     "source": "ChatGPT Image Nov 27, 2026, 06_04_44 PM-4.webp",
+     "role": "extra",
+     "sha256": "31eb05c16aedf3df8108b80f23c8eab0f6fb9c6657c6e753cc230e815fee117e"
+    },
+    {
+     "file": "09-dopalnitelen-3.webp",
+     "source": "ChatGPT Image Nov 27, 2026, 06_04_58 PM-10.webp",
+     "role": "extra",
+     "sha256": "cff380bfcb8aa1991996e3e876bdd1ca28ae944b694a8a815ddd216b3eedb354"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "ChatGPT Image Nov 27, 2026, 06_04_55 PM-9.webp",
+     "role": "hero",
+     "sha256": "5a7677b77facc3031d55399a45650a948eda7f008db368f6b8877f6eaba3cab3"
+    }
+   ]
+  }
+ ]
+}
