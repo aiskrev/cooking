@@ -1,0 +1,74 @@
+{
+  "slug": "agneshko-pecheno-klasichesko",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "agneshko-pecheno-klasichesko--02.jpg",
+      "sourceSha256": "abcdab7453b5c76992f184bf5d85106975aab8f5764cb5dbd902c6e75a9b3be9",
+      "sourceIdx": 11027,
+      "sourceBytes": 236965,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "agneshko-pecheno-klasichesko--03.jpg",
+      "sourceSha256": "5ee0a39c2c702c07d9dc5793650f87801931795a17047d1e3171bb49e1936870",
+      "sourceIdx": 11028,
+      "sourceBytes": 295035,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "agneshko-pecheno-klasichesko--04.jpg",
+      "sourceSha256": "8d4e899eff8ffb25ffa6208c9ca87f37caa2bd0ca6437bda209fafd2bb4c2cea",
+      "sourceIdx": 11029,
+      "sourceBytes": 253956,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-4.webp": {
+      "sourceName": "agneshko-pecheno-klasichesko--05.jpg",
+      "sourceSha256": "7c130ef90815ca1bc16c45fc69b3d9369430ebe83dbd8af0d7bf31b6f3bec65e",
+      "sourceIdx": 11030,
+      "sourceBytes": 262511,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-5.webp": {
+      "sourceName": "agneshko-pecheno-klasichesko--06.jpg",
+      "sourceSha256": "79d797bcc708ae06d137ec7b7e6914b375c22b7b944b5badb20d70358b5874a9",
+      "sourceIdx": 11031,
+      "sourceBytes": 304521,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-gotovo-yastie.webp": {
+      "sourceName": "agneshko-pecheno-klasichesko--01.jpg",
+      "sourceSha256": "30a977f9575a7ade3f551b1c4b8f53a1bdd7cb56115f70d3fac015e4c1c48ed2",
+      "sourceIdx": 11026,
+      "sourceBytes": 244773,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "c01a2cc9a02ecd2813e5c92ab72b3e2027ab3731128692867c164d6f3641a5e6",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:55.164Z"
+}

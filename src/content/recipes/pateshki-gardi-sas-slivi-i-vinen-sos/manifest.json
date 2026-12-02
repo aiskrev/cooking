@@ -1,0 +1,30 @@
+{
+  "slug": "pateshki-gardi-sas-slivi-i-vinen-sos",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "pateshki-gardi-sas-slivi-i-vinen-sos--02.jpg",
+      "sourceSha256": "e4903d10d056fe98ba00298f5f60c6ce608a09f3a948305edcff7538f220f6b7",
+      "sourceIdx": 11109,
+      "sourceBytes": 333721,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-gotovo-yastie.webp": {
+      "sourceName": "pateshki-gardi-sas-slivi-i-vinen-sos--01.jpg",
+      "sourceSha256": "f6425305b45bb15107f51fc57758f1f39c5e40b0c54f14f1a30aebb67e0b6f13",
+      "sourceIdx": 11108,
+      "sourceBytes": 222352,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "d86d498b1565e235bf8f7bf797f5de0b8ac1d927a7414a6f22156a8e2a8389cc",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.577Z"
+}

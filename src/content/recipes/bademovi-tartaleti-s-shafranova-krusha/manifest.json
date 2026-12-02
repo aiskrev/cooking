@@ -1,0 +1,41 @@
+{
+  "slug": "bademovi-tartaleti-s-shafranova-krusha",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "bademovi-tartaleti-s-shafranova-krusha--02.jpg",
+      "sourceSha256": "5cb638299b093acdabc613891f747e72524fcec534e7891c1983eb20de52b64d",
+      "sourceIdx": 11033,
+      "sourceBytes": 241601,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "bademovi-tartaleti-s-shafranova-krusha--03.jpg",
+      "sourceSha256": "7f82ed08041602e9c7b30562ee539653dd17f68eb8a11d736414f4be1b1b084c",
+      "sourceIdx": 11034,
+      "sourceBytes": 150488,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-gotovo-yastie.webp": {
+      "sourceName": "bademovi-tartaleti-s-shafranova-krusha--01.jpg",
+      "sourceSha256": "c1c1c4b9757de8086c4df616c31279e12088991fb0711852b94fc985d8ffbfce",
+      "sourceIdx": 11032,
+      "sourceBytes": 161585,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "21badc610e103f54aaaf00a22bf8a6e571beef6809f4efccd6baa2a0ac95dd09",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.676Z"
+}

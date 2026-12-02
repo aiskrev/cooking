@@ -1,0 +1,41 @@
+{
+  "slug": "pechena-tikva-s-konte-salviya-i-krokant",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "pechena-tikva-s-konte-salviya-i-krokant--02.jpg",
+      "sourceSha256": "e27152972308dc09316a07f714218cfcc46100ea12becca7b6b63620d86d6461",
+      "sourceIdx": 11119,
+      "sourceBytes": 257293,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "pechena-tikva-s-konte-salviya-i-krokant--03.jpg",
+      "sourceSha256": "d5ff6d8c11251d7845853e907f99f7646080c10b731ace1189ddf214be3aa288",
+      "sourceIdx": 11120,
+      "sourceBytes": 280057,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-gotovo-yastie.webp": {
+      "sourceName": "pechena-tikva-s-konte-salviya-i-krokant--01.jpg",
+      "sourceSha256": "5b5629271f0aa2db7b83aa9be6b897a4d93b31c358349b2f0df38b430da139c3",
+      "sourceIdx": 11118,
+      "sourceBytes": 219116,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "ceeb7ff51a14592548b9ad27b7a92dcd2a8b15fe1f3356a2e2eb75a337602ee6",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.711Z"
+}

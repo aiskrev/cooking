@@ -1,0 +1,30 @@
+{
+  "slug": "shopska-salata-s-pechena-chushka",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "shopska-salata-s-pechena-chushka--02.jpg",
+      "sourceSha256": "d1392ecd09adc3794b112d0c5ab9c20b9c34a2b18dafe86ecf3a70ad329fa1f8",
+      "sourceIdx": 11125,
+      "sourceBytes": 260626,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-gotovo-yastie.webp": {
+      "sourceName": "shopska-salata-s-pechena-chushka--01.jpg",
+      "sourceSha256": "c2109f912742b3bfe7c7f5a5993354b51d7567776b2529e4e2086b1adc6d5de7",
+      "sourceIdx": 11124,
+      "sourceBytes": 230486,
+      "sourceSize": "1448x1086",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "b6b6c228bcd274ae01bf0e6ebe7acba5ead1894c369c9e34379ffc76e999b0ac",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.641Z"
+}

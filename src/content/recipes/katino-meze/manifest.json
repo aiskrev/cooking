@@ -1,0 +1,85 @@
+{
+  "slug": "katino-meze",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "katino-meze--02.jpg",
+      "sourceSha256": "78b8af5b1fc5961a49409c6f08c0cc0b9ad6b09e938740919c89f0c43c7387b3",
+      "sourceIdx": 11071,
+      "sourceBytes": 277233,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "katino-meze--03.jpg",
+      "sourceSha256": "49209aeff16e38563def9ac4ae62203d6ad4aea9728fe596c90c786cb1838296",
+      "sourceIdx": 11072,
+      "sourceBytes": 277170,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "katino-meze--04.jpg",
+      "sourceSha256": "d4fe31fb4600b887192c7db675f7803ffb82436ee2298afc1b834bd5c0ace680",
+      "sourceIdx": 11073,
+      "sourceBytes": 298179,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-4.webp": {
+      "sourceName": "katino-meze--05.jpg",
+      "sourceSha256": "11d39d56f3b1b696c3b529591ae020db6ee8cd4dc5a62e74a8887bd901f70393",
+      "sourceIdx": 11074,
+      "sourceBytes": 271277,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-5.webp": {
+      "sourceName": "katino-meze--06.jpg",
+      "sourceSha256": "fdae06317323f41f2398462bb11b3cdddbda7c9695e2c1fc397916447f5b136d",
+      "sourceIdx": 11075,
+      "sourceBytes": 263033,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-6.webp": {
+      "sourceName": "katino-meze--07.jpg",
+      "sourceSha256": "5a1cee793f0c69873d37c6adec4a6a465fc99bdf99dc33c6bdb04759e3fcebf1",
+      "sourceIdx": 11076,
+      "sourceBytes": 266388,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-gotovo-yastie.webp": {
+      "sourceName": "katino-meze--01.jpg",
+      "sourceSha256": "e735e55de321f725b665d471558ede11666a779deb6c7ccf9b295c2851a2a306",
+      "sourceIdx": 11070,
+      "sourceBytes": 262367,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "fafcfd382101a3ae481eec99566dd1d869a086b736e427b50dbaebfe3432503a",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.934Z"
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "pileshko-file-s-gaben-sos-i-oriz",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "pileshko-file-s-gaben-sos-i-oriz--02.jpg",
+      "sourceSha256": "64a20fbceba6caac77f5ce35612781abe323921fbce8ef4d742723e0bb2b7332",
+      "sourceIdx": 11123,
+      "sourceBytes": 244326,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-gotovo-yastie.webp": {
+      "sourceName": "pileshko-file-s-gaben-sos-i-oriz--01.jpg",
+      "sourceSha256": "be40263dbff5ea515334b37accaff45f9e48fa99eb8094d92a31ec70fd5f9c80",
+      "sourceIdx": 11122,
+      "sourceBytes": 250302,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "01835cdd271d791d5ce73b61651a5cf40453e333797f4af66c13acecbe6f0637",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.278Z"
+}

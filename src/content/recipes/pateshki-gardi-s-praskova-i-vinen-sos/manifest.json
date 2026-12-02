@@ -1,0 +1,19 @@
+{
+  "slug": "pateshki-gardi-s-praskova-i-vinen-sos",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "pateshki-gardi-s-praskova-i-vinen-sos--01.jpg",
+      "sourceSha256": "58f5cbc62f4bfe76710c4df5a08a3f378435f4a5c40576d6e8dc55b835459359",
+      "sourceIdx": 11107,
+      "sourceBytes": 234704,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "0694ba36cee0cb9691a93ce9cbd99029b1db9177e0639236a68f3da6c4d4ae8d",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:53.991Z"
+}

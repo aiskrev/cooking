@@ -1,0 +1,30 @@
+{
+  "slug": "govezhdi-medalyoni-s-gabi-i-mashterka",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "govezhdi-medalyoni-s-gabi-i-mashterka--02.jpg",
+      "sourceSha256": "e687990b4e41a345ee8387f4106abeb682ac756da346438d7a535058f8efe7ea",
+      "sourceIdx": 11065,
+      "sourceBytes": 242641,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-gotovo-yastie.webp": {
+      "sourceName": "govezhdi-medalyoni-s-gabi-i-mashterka--01.jpg",
+      "sourceSha256": "e6754bd590e1f86abe4a2c02bdfc451821146587321b3d184bb69f5ea73ff2c5",
+      "sourceIdx": 11064,
+      "sourceBytes": 223516,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "409a9b5ecee52dfc7a02e31fdaf437410bbc94efd9125ff2aa8f6096ad257590",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:53.864Z"
+}

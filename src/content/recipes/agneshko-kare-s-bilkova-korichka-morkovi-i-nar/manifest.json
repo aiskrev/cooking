@@ -1,0 +1,41 @@
+{
+  "slug": "agneshko-kare-s-bilkova-korichka-morkovi-i-nar",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "agneshko-kare-s-bilkova-korichka-morkovi-i-nar--02.jpg",
+      "sourceSha256": "ab38cfa8829b750d6bdc9f59650273b8c29dc0201996f53aa30b3873c4c98bb1",
+      "sourceIdx": 11024,
+      "sourceBytes": 256968,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "agneshko-kare-s-bilkova-korichka-morkovi-i-nar--03.jpg",
+      "sourceSha256": "f22ce85b1a5c1c37450787ac3d96ea4ca47e126db50050ec4e27e809dbb04de9",
+      "sourceIdx": 11025,
+      "sourceBytes": 245008,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-gotovo-yastie.webp": {
+      "sourceName": "agneshko-kare-s-bilkova-korichka-morkovi-i-nar--01.jpg",
+      "sourceSha256": "e3e674d528a1a749dde037bd3e75aa583c1073ee72cb774a224ed4c36bc5850f",
+      "sourceIdx": 11023,
+      "sourceBytes": 219886,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "842f3fe3a85d1b7366e8011450aa00e460a8a33b372567aae500c98d198c3062",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.233Z"
+}

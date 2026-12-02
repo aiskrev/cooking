@@ -1,0 +1,19 @@
+{
+  "slug": "byala-riba-s-bilkovo-rizoto",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "byala-riba-s-bilkovo-rizoto--01.jpg",
+      "sourceSha256": "deda9a885b8952e9fa1b2e10404b9e843f2ff34ac797a8dfe21fe3d92c655745",
+      "sourceIdx": 11059,
+      "sourceBytes": 277666,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "4a640fde1b48015d582d698afea492379dc6d367a89ecfea1f80a7b529aced36",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:53.896Z"
+}

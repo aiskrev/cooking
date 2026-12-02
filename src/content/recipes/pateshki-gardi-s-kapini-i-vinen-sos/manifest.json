@@ -1,0 +1,41 @@
+{
+  "slug": "pateshki-gardi-s-kapini-i-vinen-sos",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "pateshki-gardi-s-kapini-i-vinen-sos--02.jpg",
+      "sourceSha256": "17aa0336b09fc671e1aaee5d56112ff478ee69b336339177317e0cdb43099669",
+      "sourceIdx": 11103,
+      "sourceBytes": 243969,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "pateshki-gardi-s-kapini-i-vinen-sos--03.jpg",
+      "sourceSha256": "8df4abf9c82e5f7b29afef40ea57502af75b29f8bbc73e39fb82a777384fccc5",
+      "sourceIdx": 11104,
+      "sourceBytes": 291773,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-gotovo-yastie.webp": {
+      "sourceName": "pateshki-gardi-s-kapini-i-vinen-sos--01.jpg",
+      "sourceSha256": "ac7e8c251423de5af689486e5ccb18fa9f0d4915544a92e0a22f67513f91f604",
+      "sourceIdx": 11102,
+      "sourceBytes": 204266,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "b48749d1c3c2efd05ff9888ffa842dc3906369d6301b5e9a8c490a81c7a8f1b2",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.545Z"
+}

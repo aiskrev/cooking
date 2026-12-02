@@ -1,0 +1,19 @@
+{
+  "slug": "bavno-zadusheno-govezhdo-s-perlen-echemik",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "bavno-zadusheno-govezhdo-s-perlen-echemik--01.jpg",
+      "sourceSha256": "7ee32886a2a6de395e6897ae4128db45683cfbdc2ec2a6eb4d115372c683e8f8",
+      "sourceIdx": 11045,
+      "sourceBytes": 223839,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "b6af6063a03c54be6a2d3648f678c3e597a4b43672541fa2ff98683bf7fbaaec",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:53.928Z"
+}

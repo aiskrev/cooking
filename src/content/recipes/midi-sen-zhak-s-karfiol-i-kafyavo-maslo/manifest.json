@@ -1,0 +1,52 @@
+{
+  "slug": "midi-sen-zhak-s-karfiol-i-kafyavo-maslo",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "midi-sen-zhak-s-karfiol-i-kafyavo-maslo--02.jpg",
+      "sourceSha256": "2d817fb6df2e855941234208137f20546a81688828f175b388f1382ec901009f",
+      "sourceIdx": 11090,
+      "sourceBytes": 226626,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "midi-sen-zhak-s-karfiol-i-kafyavo-maslo--03.jpg",
+      "sourceSha256": "179b1499f193cf09221e4315c183b298592352a6272ebc67ecbaddf973f5bb3d",
+      "sourceIdx": 11091,
+      "sourceBytes": 236518,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "midi-sen-zhak-s-karfiol-i-kafyavo-maslo--04.jpg",
+      "sourceSha256": "78ac51e7c0743b77ad4b2d6890bc12d5f08e34a5105505695b01295b698ee626",
+      "sourceIdx": 11092,
+      "sourceBytes": 212976,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-gotovo-yastie.webp": {
+      "sourceName": "midi-sen-zhak-s-karfiol-i-kafyavo-maslo--01.jpg",
+      "sourceSha256": "038355cd7b5f556ef079e44f0ad7e699b26a41a7a64b2f0787fb2d9ea0ad3a1a",
+      "sourceIdx": 11089,
+      "sourceBytes": 218264,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "f790d317b98a7eb55201fe54c2fac7567ce12e5709e52bb06d945c7044acaed3",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.833Z"
+}

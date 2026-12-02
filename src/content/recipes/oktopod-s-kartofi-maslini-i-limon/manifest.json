@@ -1,0 +1,41 @@
+{
+  "slug": "oktopod-s-kartofi-maslini-i-limon",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "oktopod-s-kartofi-maslini-i-limon--02.jpg",
+      "sourceSha256": "6ff47be2ab3c3fa60d5cc2e17711cf9ac5902f9e3629ae8d5edcccc156924873",
+      "sourceIdx": 11096,
+      "sourceBytes": 274902,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "oktopod-s-kartofi-maslini-i-limon--03.jpg",
+      "sourceSha256": "c647fd414b8763c998697ac17b8ab94951109e58cd9b758b9a9e633a8e107bf9",
+      "sourceIdx": 11097,
+      "sourceBytes": 206322,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-gotovo-yastie.webp": {
+      "sourceName": "oktopod-s-kartofi-maslini-i-limon--01.jpg",
+      "sourceSha256": "e54d6deb1b3140465fe0bd9705dd238051cd93f2c104735a7f878ec6f9eedb2f",
+      "sourceIdx": 11095,
+      "sourceBytes": 257201,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "ac9e3e489e6daff898bfe795f5f0820458cff7f6711c45367b324cc7f5094623",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.188Z"
+}

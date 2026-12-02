@@ -1,0 +1,1260 @@
+{
+ "source": {
+  "facebook": "https://www.facebook.com/profile.php?id=61590916282328",
+  "photos": "Facebook (публикациите на страницата), изтеглени с изричното съгласие на собственика",
+  "text": "редакционни текстове от 26.11.2026 (reports/facebook/normalize/extra)"
+ },
+ "date": "2026-12-02",
+ "recipes": [
+  {
+   "slug": "agneshki-kotleti-s-pyure-ot-pashtarnak",
+   "facebook": null,
+   "titleBg": "Агнешки котлети с пюре от пащърнак",
+   "titleEn": "Lamb cutlets with parsnip purée",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 2,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/agneshki-kotleti-s-pyure-ot-pashtarnak/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/agneshki-kotleti-s-pyure-ot-pashtarnak/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "agneshki-kotleti-s-pyure-ot-pashtarnak--02.jpg",
+     "role": "extra",
+     "sha256": "c9266d747138cada839c8b53415b36be7ddbd7c1dc9e550a96c3afbf57f52f55"
+    },
+    {
+     "file": "02-gotovo-yastie.webp",
+     "source": "agneshki-kotleti-s-pyure-ot-pashtarnak--01.jpg",
+     "role": "hero",
+     "sha256": "0440ab04dc2d78d214bd095a726d9a1bb39ff2fbab2e26290ea56ebbb3f2d626"
+    }
+   ]
+  },
+  {
+   "slug": "govezhdi-medalyoni-s-gabi-i-mashterka",
+   "facebook": null,
+   "titleBg": "Говежди медальони с гъби и мащерка",
+   "titleEn": "Beef medallions with mushrooms and thyme",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 2,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/govezhdi-medalyoni-s-gabi-i-mashterka/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/govezhdi-medalyoni-s-gabi-i-mashterka/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "govezhdi-medalyoni-s-gabi-i-mashterka--02.jpg",
+     "role": "extra",
+     "sha256": "e687990b4e41a345ee8387f4106abeb682ac756da346438d7a535058f8efe7ea"
+    },
+    {
+     "file": "02-gotovo-yastie.webp",
+     "source": "govezhdi-medalyoni-s-gabi-i-mashterka--01.jpg",
+     "role": "hero",
+     "sha256": "e6754bd590e1f86abe4a2c02bdfc451821146587321b3d184bb69f5ea73ff2c5"
+    }
+   ]
+  },
+  {
+   "slug": "byala-riba-s-bilkovo-rizoto",
+   "facebook": null,
+   "titleBg": "Бяла риба с билково ризото",
+   "titleEn": "White fish with herb risotto",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 1,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/byala-riba-s-bilkovo-rizoto/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/byala-riba-s-bilkovo-rizoto/"
+   },
+   "photos": [
+    {
+     "file": "01-gotovo-yastie.webp",
+     "source": "byala-riba-s-bilkovo-rizoto--01.jpg",
+     "role": "hero",
+     "sha256": "deda9a885b8952e9fa1b2e10404b9e843f2ff34ac797a8dfe21fe3d92c655745"
+    }
+   ]
+  },
+  {
+   "slug": "bavno-zadusheno-govezhdo-s-perlen-echemik",
+   "facebook": null,
+   "titleBg": "Бавно задушено говеждо с перлен ечемик",
+   "titleEn": "Slow-braised beef with pearl barley",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 1,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/bavno-zadusheno-govezhdo-s-perlen-echemik/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/bavno-zadusheno-govezhdo-s-perlen-echemik/"
+   },
+   "photos": [
+    {
+     "file": "01-gotovo-yastie.webp",
+     "source": "bavno-zadusheno-govezhdo-s-perlen-echemik--01.jpg",
+     "role": "hero",
+     "sha256": "7ee32886a2a6de395e6897ae4128db45683cfbdc2ec2a6eb4d115372c683e8f8"
+    }
+   ]
+  },
+  {
+   "slug": "pateshki-gardi-s-nar-i-vinen-sos",
+   "facebook": null,
+   "titleBg": "Патешки гърди с нар и винен сос",
+   "titleEn": "Duck breast with pomegranate and red wine sauce",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 1,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pateshki-gardi-s-nar-i-vinen-sos/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pateshki-gardi-s-nar-i-vinen-sos/"
+   },
+   "photos": [
+    {
+     "file": "01-gotovo-yastie.webp",
+     "source": "pateshki-gardi-s-nar-i-vinen-sos--01.jpg",
+     "role": "hero",
+     "sha256": "4b41a5ede30d94f9f321eb804644509191a0a0f718ab8fa5e366e3d4c0ea35f5"
+    }
+   ]
+  },
+  {
+   "slug": "pateshki-gardi-s-praskova-i-vinen-sos",
+   "facebook": null,
+   "titleBg": "Патешки гърди с праскова и винен сос",
+   "titleEn": "Duck breast with peach and white wine sauce",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 1,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pateshki-gardi-s-praskova-i-vinen-sos/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pateshki-gardi-s-praskova-i-vinen-sos/"
+   },
+   "photos": [
+    {
+     "file": "01-gotovo-yastie.webp",
+     "source": "pateshki-gardi-s-praskova-i-vinen-sos--01.jpg",
+     "role": "hero",
+     "sha256": "58f5cbc62f4bfe76710c4df5a08a3f378435f4a5c40576d6e8dc55b835459359"
+    }
+   ]
+  },
+  {
+   "slug": "pateshki-gardi-s-krusha-i-vinen-sos",
+   "facebook": null,
+   "titleBg": "Патешки гърди с круша и винен сос",
+   "titleEn": "Duck breast with pear and red wine sauce",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 1,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pateshki-gardi-s-krusha-i-vinen-sos/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pateshki-gardi-s-krusha-i-vinen-sos/"
+   },
+   "photos": [
+    {
+     "file": "01-gotovo-yastie.webp",
+     "source": "pateshki-gardi-s-krusha-i-vinen-sos--01.jpg",
+     "role": "hero",
+     "sha256": "dd2c4cd5b57986fef634a1edf4435f8f230ba3fa1129f4a294d5ccf9f4ddb6e9"
+    }
+   ]
+  },
+  {
+   "slug": "pecheno-tsveklo-s-mlechen-krem-i-orehi",
+   "facebook": null,
+   "titleBg": "Печено цвекло с млечен крем и орехи",
+   "titleEn": "Roasted beetroot with yoghurt cream and walnuts",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 1,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pecheno-tsveklo-s-mlechen-krem-i-orehi/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pecheno-tsveklo-s-mlechen-krem-i-orehi/"
+   },
+   "photos": [
+    {
+     "file": "01-gotovo-yastie.webp",
+     "source": "pecheno-tsveklo-s-mlechen-krem-i-orehi--01.jpg",
+     "role": "hero",
+     "sha256": "2b6f440bfcd8b700b6aff0f76d5ae79f2436ec75121007bab720ae4efeb1d39d"
+    }
+   ]
+  },
+  {
+   "slug": "midi-sen-zhak-s-karfiol-i-magdanozeno-olio",
+   "facebook": null,
+   "titleBg": "Миди Сен Жак с карфиол и магданозено олио",
+   "titleEn": "Scallops with cauliflower and parsley oil",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 2,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/midi-sen-zhak-s-karfiol-i-magdanozeno-olio/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/midi-sen-zhak-s-karfiol-i-magdanozeno-olio/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "midi-sen-zhak-s-karfiol-i-magdanozeno-olio--02.jpg",
+     "role": "extra",
+     "sha256": "9d0d779d10fc864d67a2c8b5930997053289b49332d9a3115fb0ae98d37ef4a6"
+    },
+    {
+     "file": "02-gotovo-yastie.webp",
+     "source": "midi-sen-zhak-s-karfiol-i-magdanozeno-olio--01.jpg",
+     "role": "hero",
+     "sha256": "991441f008517e73ce601675e806a0951a6ecf07ce53a35d77d47c6f9fdf2545"
+    }
+   ]
+  },
+  {
+   "slug": "kalmari-na-skara-s-limonovi-kartofi",
+   "facebook": null,
+   "titleBg": "Калмари на скара с лимонови картофи",
+   "titleEn": "Grilled squid with lemon potatoes",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 1,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/kalmari-na-skara-s-limonovi-kartofi/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/kalmari-na-skara-s-limonovi-kartofi/"
+   },
+   "photos": [
+    {
+     "file": "01-gotovo-yastie.webp",
+     "source": "kalmari-na-skara-s-limonovi-kartofi--01.jpg",
+     "role": "hero",
+     "sha256": "e26745efca0d257790aac8258756fffa165c2bfefd7f58f54930907d54d513fa"
+    }
+   ]
+  },
+  {
+   "slug": "oktopod-s-kartofi-maslini-i-limon",
+   "facebook": null,
+   "titleBg": "Октопод с картофи, маслини и лимон",
+   "titleEn": "Octopus with potatoes, olives and lemon",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 3,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/oktopod-s-kartofi-maslini-i-limon/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/oktopod-s-kartofi-maslini-i-limon/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "oktopod-s-kartofi-maslini-i-limon--02.jpg",
+     "role": "extra",
+     "sha256": "6ff47be2ab3c3fa60d5cc2e17711cf9ac5902f9e3629ae8d5edcccc156924873"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "oktopod-s-kartofi-maslini-i-limon--03.jpg",
+     "role": "extra",
+     "sha256": "c647fd414b8763c998697ac17b8ab94951109e58cd9b758b9a9e633a8e107bf9"
+    },
+    {
+     "file": "03-gotovo-yastie.webp",
+     "source": "oktopod-s-kartofi-maslini-i-limon--01.jpg",
+     "role": "hero",
+     "sha256": "e54d6deb1b3140465fe0bd9705dd238051cd93f2c104735a7f878ec6f9eedb2f"
+    }
+   ]
+  },
+  {
+   "slug": "agneshko-kare-s-bilkova-korichka-morkovi-i-nar",
+   "facebook": null,
+   "titleBg": "Агнешко каре с билкова коричка, моркови и нар",
+   "titleEn": "Rack of lamb with herb crust, carrots and pomegranate",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 3,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/agneshko-kare-s-bilkova-korichka-morkovi-i-nar/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/agneshko-kare-s-bilkova-korichka-morkovi-i-nar/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "agneshko-kare-s-bilkova-korichka-morkovi-i-nar--02.jpg",
+     "role": "extra",
+     "sha256": "ab38cfa8829b750d6bdc9f59650273b8c29dc0201996f53aa30b3873c4c98bb1"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "agneshko-kare-s-bilkova-korichka-morkovi-i-nar--03.jpg",
+     "role": "extra",
+     "sha256": "f22ce85b1a5c1c37450787ac3d96ea4ca47e126db50050ec4e27e809dbb04de9"
+    },
+    {
+     "file": "03-gotovo-yastie.webp",
+     "source": "agneshko-kare-s-bilkova-korichka-morkovi-i-nar--01.jpg",
+     "role": "hero",
+     "sha256": "e3e674d528a1a749dde037bd3e75aa583c1073ee72cb774a224ed4c36bc5850f"
+    }
+   ]
+  },
+  {
+   "slug": "pileshko-file-s-gaben-sos-i-oriz",
+   "facebook": null,
+   "titleBg": "Пилешко филе с гъбен сос и ориз",
+   "titleEn": "Chicken fillet with mushroom sauce and rice",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 2,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pileshko-file-s-gaben-sos-i-oriz/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pileshko-file-s-gaben-sos-i-oriz/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "pileshko-file-s-gaben-sos-i-oriz--02.jpg",
+     "role": "extra",
+     "sha256": "64a20fbceba6caac77f5ce35612781abe323921fbce8ef4d742723e0bb2b7332"
+    },
+    {
+     "file": "02-gotovo-yastie.webp",
+     "source": "pileshko-file-s-gaben-sos-i-oriz--01.jpg",
+     "role": "hero",
+     "sha256": "be40263dbff5ea515334b37accaff45f9e48fa99eb8094d92a31ec70fd5f9c80"
+    }
+   ]
+  },
+  {
+   "slug": "pechen-patladzhan-s-tahan-nahut-i-nar",
+   "facebook": null,
+   "titleBg": "Печен патладжан с тахан, нахут и нар",
+   "titleEn": "Roasted aubergine with tahini, chickpeas and pomegranate",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 6,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pechen-patladzhan-s-tahan-nahut-i-nar/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pechen-patladzhan-s-tahan-nahut-i-nar/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "pechen-patladzhan-s-tahan-nahut-i-nar--02.jpg",
+     "role": "extra",
+     "sha256": "aa35838bd79fb096db53568e2838e7013ec180b359bf93a5260069679560e19e"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "pechen-patladzhan-s-tahan-nahut-i-nar--03.jpg",
+     "role": "extra",
+     "sha256": "cc052ad984190c983e0e4979f934b268def2cc4272cce0b0b3205c2f4bcba06c"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "pechen-patladzhan-s-tahan-nahut-i-nar--04.jpg",
+     "role": "extra",
+     "sha256": "482836ecf53957c13a692f41661d3676c0786b4fc02c4efaf30780da0aa96c27"
+    },
+    {
+     "file": "04-dopalnitelen-4.webp",
+     "source": "pechen-patladzhan-s-tahan-nahut-i-nar--05.jpg",
+     "role": "extra",
+     "sha256": "863f433f8524582d62d908e0790c85c3f5cd3c417b7408a160347fc330e4812d"
+    },
+    {
+     "file": "05-dopalnitelen-5.webp",
+     "source": "pechen-patladzhan-s-tahan-nahut-i-nar--06.jpg",
+     "role": "extra",
+     "sha256": "bb8d2e5733b8e28f76fb0460b6d8dfdadb87da8df3ce5182a914532467a16d92"
+    },
+    {
+     "file": "06-gotovo-yastie.webp",
+     "source": "pechen-patladzhan-s-tahan-nahut-i-nar--01.jpg",
+     "role": "hero",
+     "sha256": "4d89f86882d48a6c8047c70e3ccc6a898c9f5c94bbfddc457e76da0fbc10a7c7"
+    }
+   ]
+  },
+  {
+   "slug": "elensko-file-s-tselina-i-sos-ot-kapini",
+   "facebook": null,
+   "titleBg": "Еленско филе с целина и сос от къпини",
+   "titleEn": "Venison loin with celeriac and blackberry sauce",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 4,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/elensko-file-s-tselina-i-sos-ot-kapini/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/elensko-file-s-tselina-i-sos-ot-kapini/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "elensko-file-s-tselina-i-sos-ot-kapini--02.jpg",
+     "role": "extra",
+     "sha256": "53ab5adb5c369da1e63049a51f35f40311c11c70dee63ea738dfc61c6308f981"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "elensko-file-s-tselina-i-sos-ot-kapini--03.jpg",
+     "role": "extra",
+     "sha256": "9dd82e82c35835e4be4a70813e6402a9d5b1844c7b2a9b29e738319aa6a65b11"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "elensko-file-s-tselina-i-sos-ot-kapini--04.jpg",
+     "role": "extra",
+     "sha256": "802dc6d863f7cce3356c277305fc5cfeaf8ebdb36f90a8e2e5b97c06676ebc73"
+    },
+    {
+     "file": "04-gotovo-yastie.webp",
+     "source": "elensko-file-s-tselina-i-sos-ot-kapini--01.jpg",
+     "role": "hero",
+     "sha256": "53902063af02bbea8704436208598a82285543a5d4e9230c9f6c4ab6c1bd9f18"
+    }
+   ]
+  },
+  {
+   "slug": "pateshki-gardi-s-kapini-i-vinen-sos",
+   "facebook": null,
+   "titleBg": "Патешки гърди с къпини и винен сос",
+   "titleEn": "Duck breast with blackberries and red wine sauce",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 3,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pateshki-gardi-s-kapini-i-vinen-sos/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pateshki-gardi-s-kapini-i-vinen-sos/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "pateshki-gardi-s-kapini-i-vinen-sos--02.jpg",
+     "role": "extra",
+     "sha256": "17aa0336b09fc671e1aaee5d56112ff478ee69b336339177317e0cdb43099669"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "pateshki-gardi-s-kapini-i-vinen-sos--03.jpg",
+     "role": "extra",
+     "sha256": "8df4abf9c82e5f7b29afef40ea57502af75b29f8bbc73e39fb82a777384fccc5"
+    },
+    {
+     "file": "03-gotovo-yastie.webp",
+     "source": "pateshki-gardi-s-kapini-i-vinen-sos--01.jpg",
+     "role": "hero",
+     "sha256": "ac7e8c251423de5af689486e5ccb18fa9f0d4915544a92e0a22f67513f91f604"
+    }
+   ]
+  },
+  {
+   "slug": "pateshki-gardi-sas-slivi-i-vinen-sos",
+   "facebook": null,
+   "titleBg": "Патешки гърди със сливи и винен сос",
+   "titleEn": "Duck breast with plums and red wine sauce",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 2,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pateshki-gardi-sas-slivi-i-vinen-sos/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pateshki-gardi-sas-slivi-i-vinen-sos/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "pateshki-gardi-sas-slivi-i-vinen-sos--02.jpg",
+     "role": "extra",
+     "sha256": "e4903d10d056fe98ba00298f5f60c6ce608a09f3a948305edcff7538f220f6b7"
+    },
+    {
+     "file": "02-gotovo-yastie.webp",
+     "source": "pateshki-gardi-sas-slivi-i-vinen-sos--01.jpg",
+     "role": "hero",
+     "sha256": "f6425305b45bb15107f51fc57758f1f39c5e40b0c54f14f1a30aebb67e0b6f13"
+    }
+   ]
+  },
+  {
+   "slug": "pateshki-gardi-sas-smokini-i-vinen-sos",
+   "facebook": null,
+   "titleBg": "Патешки гърди със смокини и винен сос",
+   "titleEn": "Duck breast with figs and wine sauce",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 2,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pateshki-gardi-sas-smokini-i-vinen-sos/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pateshki-gardi-sas-smokini-i-vinen-sos/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "pateshki-gardi-sas-smokini-i-vinen-sos--02.jpg",
+     "role": "extra",
+     "sha256": "1699dcb0ea20c083b90238b2ac70c026ab778f0a6845b9621aeb835abd40a98a"
+    },
+    {
+     "file": "02-gotovo-yastie.webp",
+     "source": "pateshki-gardi-sas-smokini-i-vinen-sos--01.jpg",
+     "role": "hero",
+     "sha256": "ee709761fdc5d6205f77bfa4a12ffdc09e49f6d0f2510c20dff5bb446bed5978"
+    }
+   ]
+  },
+  {
+   "slug": "shopska-salata-s-pechena-chushka",
+   "facebook": null,
+   "titleBg": "Шопска салата с печена чушка и бяло сирене",
+   "titleEn": "Shopska salad with roasted pepper and white cheese",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 2,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/shopska-salata-s-pechena-chushka/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/shopska-salata-s-pechena-chushka/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "shopska-salata-s-pechena-chushka--02.jpg",
+     "role": "extra",
+     "sha256": "d1392ecd09adc3794b112d0c5ab9c20b9c34a2b18dafe86ecf3a70ad329fa1f8"
+    },
+    {
+     "file": "02-gotovo-yastie.webp",
+     "source": "shopska-salata-s-pechena-chushka--01.jpg",
+     "role": "hero",
+     "sha256": "c2109f912742b3bfe7c7f5a5993354b51d7567776b2529e4e2086b1adc6d5de7"
+    }
+   ]
+  },
+  {
+   "slug": "bademovi-tartaleti-s-shafranova-krusha",
+   "facebook": null,
+   "titleBg": "Бадемови тарталети с шафранова круша",
+   "titleEn": "Almond tartlets with saffron pear",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 3,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/bademovi-tartaleti-s-shafranova-krusha/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/bademovi-tartaleti-s-shafranova-krusha/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "bademovi-tartaleti-s-shafranova-krusha--02.jpg",
+     "role": "extra",
+     "sha256": "5cb638299b093acdabc613891f747e72524fcec534e7891c1983eb20de52b64d"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "bademovi-tartaleti-s-shafranova-krusha--03.jpg",
+     "role": "extra",
+     "sha256": "7f82ed08041602e9c7b30562ee539653dd17f68eb8a11d736414f4be1b1b084c"
+    },
+    {
+     "file": "03-gotovo-yastie.webp",
+     "source": "bademovi-tartaleti-s-shafranova-krusha--01.jpg",
+     "role": "hero",
+     "sha256": "c1c1c4b9757de8086c4df616c31279e12088991fb0711852b94fc985d8ffbfce"
+    }
+   ]
+  },
+  {
+   "slug": "pechena-tikva-s-konte-salviya-i-krokant",
+   "facebook": null,
+   "titleBg": "Печена тиква с Конте, салвия и крокант от тиквени семки",
+   "titleEn": "Roasted squash with Comté, sage and pumpkin seed brittle",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 3,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pechena-tikva-s-konte-salviya-i-krokant/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pechena-tikva-s-konte-salviya-i-krokant/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "pechena-tikva-s-konte-salviya-i-krokant--02.jpg",
+     "role": "extra",
+     "sha256": "e27152972308dc09316a07f714218cfcc46100ea12becca7b6b63620d86d6461"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "pechena-tikva-s-konte-salviya-i-krokant--03.jpg",
+     "role": "extra",
+     "sha256": "d5ff6d8c11251d7845853e907f99f7646080c10b731ace1189ddf214be3aa288"
+    },
+    {
+     "file": "03-gotovo-yastie.webp",
+     "source": "pechena-tikva-s-konte-salviya-i-krokant--01.jpg",
+     "role": "hero",
+     "sha256": "5b5629271f0aa2db7b83aa9be6b897a4d93b31c358349b2f0df38b430da139c3"
+    }
+   ]
+  },
+  {
+   "slug": "lavrak-s-artishok-rezene-i-skaridi",
+   "facebook": null,
+   "titleBg": "Лаврак с артишок, резене и скариди",
+   "titleEn": "Sea bass with artichoke, fennel and prawns",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 4,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/lavrak-s-artishok-rezene-i-skaridi/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/lavrak-s-artishok-rezene-i-skaridi/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "lavrak-s-artishok-rezene-i-skaridi--02.jpg",
+     "role": "extra",
+     "sha256": "1482b3bb5ef32e1a7ee88bb0c75aa39d0b41ccd9c1aab21618c30a13c01b441a"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "lavrak-s-artishok-rezene-i-skaridi--03.jpg",
+     "role": "extra",
+     "sha256": "2f87e122912cab8e568852e352df6bb96e069a714debea28e6a91e8e010019eb"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "lavrak-s-artishok-rezene-i-skaridi--04.jpg",
+     "role": "extra",
+     "sha256": "61e8dbfdde6244d24ff8b75d2cd97c44ef92db8bedb7a7a82e7965ada7c6b3d4"
+    },
+    {
+     "file": "04-gotovo-yastie.webp",
+     "source": "lavrak-s-artishok-rezene-i-skaridi--01.jpg",
+     "role": "hero",
+     "sha256": "552d7e3d7601f6f69b16f53fe8bf1eb370cc24ca4149c840bcb832645e036cce"
+    }
+   ]
+  },
+  {
+   "slug": "pateshki-gardi-s-chereshi-i-tsveklo",
+   "facebook": null,
+   "titleBg": "Патешки гърди с череши и цвекло",
+   "titleEn": "Duck breast with cherries and beetroot",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 4,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/pateshki-gardi-s-chereshi-i-tsveklo/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/pateshki-gardi-s-chereshi-i-tsveklo/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "pateshki-gardi-s-chereshi-i-tsveklo--02.jpg",
+     "role": "extra",
+     "sha256": "8362dd3120144af02b2f25bc59bfece1c03bf58a849216a6a2fe878b60c38c43"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "pateshki-gardi-s-chereshi-i-tsveklo--03.jpg",
+     "role": "extra",
+     "sha256": "c526f4d5838826018a60263f923b5d84bf28e09259c151d559826d663cda4b16"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "pateshki-gardi-s-chereshi-i-tsveklo--04.jpg",
+     "role": "extra",
+     "sha256": "be36fe5fdf2ad33309aaad4045f71eb90d8b52ad6eaeca021ec0e123b2cf4fe3"
+    },
+    {
+     "file": "04-gotovo-yastie.webp",
+     "source": "pateshki-gardi-s-chereshi-i-tsveklo--01.jpg",
+     "role": "hero",
+     "sha256": "77cf38da3bcbb7a3ac56fc618710b95f6b8d211e86a902b657d04a4001be69f6"
+    }
+   ]
+  },
+  {
+   "slug": "midi-sen-zhak-s-karfiol-i-kafyavo-maslo",
+   "facebook": null,
+   "titleBg": "Миди Сен Жак с карфиол и кафяво масло",
+   "titleEn": "Scallops with cauliflower and brown butter",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 4,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/midi-sen-zhak-s-karfiol-i-kafyavo-maslo/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/midi-sen-zhak-s-karfiol-i-kafyavo-maslo/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "midi-sen-zhak-s-karfiol-i-kafyavo-maslo--02.jpg",
+     "role": "extra",
+     "sha256": "2d817fb6df2e855941234208137f20546a81688828f175b388f1382ec901009f"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "midi-sen-zhak-s-karfiol-i-kafyavo-maslo--03.jpg",
+     "role": "extra",
+     "sha256": "179b1499f193cf09221e4315c183b298592352a6272ebc67ecbaddf973f5bb3d"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "midi-sen-zhak-s-karfiol-i-kafyavo-maslo--04.jpg",
+     "role": "extra",
+     "sha256": "78ac51e7c0743b77ad4b2d6890bc12d5f08e34a5105505695b01295b698ee626"
+    },
+    {
+     "file": "04-gotovo-yastie.webp",
+     "source": "midi-sen-zhak-s-karfiol-i-kafyavo-maslo--01.jpg",
+     "role": "hero",
+     "sha256": "038355cd7b5f556ef079e44f0ad7e699b26a41a7a64b2f0787fb2d9ea0ad3a1a"
+    }
+   ]
+  },
+  {
+   "slug": "hrupkavi-svinski-gardi-s-ananas",
+   "facebook": null,
+   "titleBg": "Хрупкави свински гърди с ананас",
+   "titleEn": "Crispy pork belly with pineapple",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 3,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/hrupkavi-svinski-gardi-s-ananas/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/hrupkavi-svinski-gardi-s-ananas/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "hrupkavi-svinski-gardi-s-ananas--02.jpg",
+     "role": "extra",
+     "sha256": "9040cdead20f5e806fbf263b03d272b6ff6f014f893cff797f30fa14bc4493c0"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "hrupkavi-svinski-gardi-s-ananas--03.jpg",
+     "role": "extra",
+     "sha256": "1c2a2bfb8d7caf6c00a0b41e6b61d1435b07f9aba06215f36574b58c63897f47"
+    },
+    {
+     "file": "03-gotovo-yastie.webp",
+     "source": "hrupkavi-svinski-gardi-s-ananas--01.jpg",
+     "role": "hero",
+     "sha256": "88e213c911986595c974f9f08ff00b6c48bde199878e6909c5ea5f4f0ffcf269"
+    }
+   ]
+  },
+  {
+   "slug": "katino-meze",
+   "facebook": null,
+   "titleBg": "Катино мезе със свинско, гъби и винен сос",
+   "titleEn": "Katino meze with pork, mushrooms and wine sauce",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 7,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/katino-meze/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/katino-meze/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "katino-meze--02.jpg",
+     "role": "extra",
+     "sha256": "78b8af5b1fc5961a49409c6f08c0cc0b9ad6b09e938740919c89f0c43c7387b3"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "katino-meze--03.jpg",
+     "role": "extra",
+     "sha256": "49209aeff16e38563def9ac4ae62203d6ad4aea9728fe596c90c786cb1838296"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "katino-meze--04.jpg",
+     "role": "extra",
+     "sha256": "d4fe31fb4600b887192c7db675f7803ffb82436ee2298afc1b834bd5c0ace680"
+    },
+    {
+     "file": "04-dopalnitelen-4.webp",
+     "source": "katino-meze--05.jpg",
+     "role": "extra",
+     "sha256": "11d39d56f3b1b696c3b529591ae020db6ee8cd4dc5a62e74a8887bd901f70393"
+    },
+    {
+     "file": "05-dopalnitelen-5.webp",
+     "source": "katino-meze--06.jpg",
+     "role": "extra",
+     "sha256": "fdae06317323f41f2398462bb11b3cdddbda7c9695e2c1fc397916447f5b136d"
+    },
+    {
+     "file": "06-dopalnitelen-6.webp",
+     "source": "katino-meze--07.jpg",
+     "role": "extra",
+     "sha256": "5a1cee793f0c69873d37c6adec4a6a465fc99bdf99dc33c6bdb04759e3fcebf1"
+    },
+    {
+     "file": "07-gotovo-yastie.webp",
+     "source": "katino-meze--01.jpg",
+     "role": "hero",
+     "sha256": "e735e55de321f725b665d471558ede11666a779deb6c7ccf9b295c2851a2a306"
+    }
+   ]
+  },
+  {
+   "slug": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen",
+   "facebook": null,
+   "titleBg": "Бавно печено агнешко бутче с чесън и джоджен",
+   "titleEn": "Slow-roasted leg of lamb with garlic and mint",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--03.jpg",
+     "role": "extra",
+     "sha256": "47d23bec743e36de3f116dcf9bf4a2d47205da8caa6aa0294c8679ee3d0fad3d"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--05.jpg",
+     "role": "extra",
+     "sha256": "c181801060730c53606c09d3f5fb56aa89d3ebc9e152d3064dd4af36457d597a"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--06.jpg",
+     "role": "extra",
+     "sha256": "7fd91c75f28cdc4763924cbea57488c9780a32a4d5f1f4d00b9432e65002a59f"
+    },
+    {
+     "file": "04-dopalnitelen-4.webp",
+     "source": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--07.jpg",
+     "role": "extra",
+     "sha256": "b17a87ada55b3d6a0d0654ec8f01d7cbc418a53074549e8b6da41ec50f1e31ea"
+    },
+    {
+     "file": "05-dopalnitelen-5.webp",
+     "source": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--08.jpg",
+     "role": "extra",
+     "sha256": "adb9aaae73c1fad819998225fb79b0f3561e7fe66d86a8aba7de42db1c82dbeb"
+    },
+    {
+     "file": "06-dopalnitelen-6.webp",
+     "source": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--09.jpg",
+     "role": "extra",
+     "sha256": "809c2fad43b954184eb400358fb10d53e282d8cc978162b3b1b6a5aaf7cbcd86"
+    },
+    {
+     "file": "07-dopalnitelen-7.webp",
+     "source": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--10.jpg",
+     "role": "extra",
+     "sha256": "5fc294e8dfd34596f8d6aeeb725e70671fd777bcf894b6fb334439d2345aa2e2"
+    },
+    {
+     "file": "08-dopalnitelen-8.webp",
+     "source": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--11.jpg",
+     "role": "extra",
+     "sha256": "380216d39772d8e14cd8ae12afb1a14d614630c18815413bdc1163215e0cc6f8"
+    },
+    {
+     "file": "09-dopalnitelen-9.webp",
+     "source": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--12.jpg",
+     "role": "extra",
+     "sha256": "42a93a610aa6369cabdadd5b1ad1ca794f116c7c6cb30078950501990b7f4b05"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen--01.jpg",
+     "role": "hero",
+     "sha256": "429c8c17c50c507a14a75cbd273b8522b46302c088f8362e1609b5756a84e5ed"
+    }
+   ]
+  },
+  {
+   "slug": "wagyu-stek-s-yuzu-i-morska-sol",
+   "facebook": null,
+   "titleBg": "Японски Wagyu стек с юзу и морска сол",
+   "titleEn": "Japanese wagyu steak with yuzu and sea salt",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 10,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/wagyu-stek-s-yuzu-i-morska-sol/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/wagyu-stek-s-yuzu-i-morska-sol/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "wagyu-stek-s-yuzu-i-morska-sol--02.jpg",
+     "role": "extra",
+     "sha256": "c8f60a8d344b264fa16b7624b012c08f172478ca0b890d27ea9bdc49d45b3a18"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "wagyu-stek-s-yuzu-i-morska-sol--03.jpg",
+     "role": "extra",
+     "sha256": "36e0e7b59465e27d6e82fe516ebf559ae82d60cfbbed54027a33bec98445be4b"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "wagyu-stek-s-yuzu-i-morska-sol--04.jpg",
+     "role": "extra",
+     "sha256": "223a6bd01f2e1b4c2f2ea5e541cbb8d7ea467dd1c4a15ef399f77c8707c34430"
+    },
+    {
+     "file": "04-dopalnitelen-4.webp",
+     "source": "wagyu-stek-s-yuzu-i-morska-sol--05.jpg",
+     "role": "extra",
+     "sha256": "a7a44b26c7f15456b5fcb15551675d514d41d83256535e26131f653848e40178"
+    },
+    {
+     "file": "05-dopalnitelen-5.webp",
+     "source": "wagyu-stek-s-yuzu-i-morska-sol--06.jpg",
+     "role": "extra",
+     "sha256": "967c879f072511e2946bdab17b274b73ed5b0ecf2c993ca1180daaf6507e1725"
+    },
+    {
+     "file": "06-dopalnitelen-6.webp",
+     "source": "wagyu-stek-s-yuzu-i-morska-sol--07.jpg",
+     "role": "extra",
+     "sha256": "8cc98d35c806ce3c24d7bdae743fb7e4c5f690c33f5f45d6152054366ba15e4b"
+    },
+    {
+     "file": "07-dopalnitelen-7.webp",
+     "source": "wagyu-stek-s-yuzu-i-morska-sol--08.jpg",
+     "role": "extra",
+     "sha256": "94d13a6539cd7a7b00352bdacfd2892fec2a095a6683fdf9fd2435f1e0da7acd"
+    },
+    {
+     "file": "08-dopalnitelen-8.webp",
+     "source": "wagyu-stek-s-yuzu-i-morska-sol--09.jpg",
+     "role": "extra",
+     "sha256": "5204a39e6951a78a45570d2480c540f074ae098d931e27f745a746fe7f4451f0"
+    },
+    {
+     "file": "09-dopalnitelen-9.webp",
+     "source": "wagyu-stek-s-yuzu-i-morska-sol--10.jpg",
+     "role": "extra",
+     "sha256": "a6faf107a0c9017334c85d3fd521e67253b9e0472e52d7781fec757850311ee3"
+    },
+    {
+     "file": "10-gotovo-yastie.webp",
+     "source": "wagyu-stek-s-yuzu-i-morska-sol--01.jpg",
+     "role": "hero",
+     "sha256": "3719a8ad901414edc6b0fe8b50e629ef0e1c469845dc8e3ad682cba3004ef7c8"
+    }
+   ]
+  },
+  {
+   "slug": "bulgarski-buhti-s-kiselo-mlyako-i-sirene",
+   "facebook": null,
+   "titleBg": "Български бухти с кисело мляко и сирене",
+   "titleEn": "Bulgarian buhti with yoghurt and cheese",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 6,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/bulgarski-buhti-s-kiselo-mlyako-i-sirene/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/bulgarski-buhti-s-kiselo-mlyako-i-sirene/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--08.jpg",
+     "role": "extra",
+     "sha256": "84185ff64d04c13921b986136b7fcf94a5299cb728f0de2433c4b42640b6bc5d"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--09.jpg",
+     "role": "extra",
+     "sha256": "48cf4a891b981e38acc611f9d7720507d8dd374bd0960844b86818c3b0da9372"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--10.jpg",
+     "role": "extra",
+     "sha256": "187dd2dba8cecc822f6bd8911a2d86ce5247d409f5be8c9458bc19d83c2a125f"
+    },
+    {
+     "file": "04-dopalnitelen-4.webp",
+     "source": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--11.jpg",
+     "role": "extra",
+     "sha256": "97955d8190b5d3bba42a16c9c80899794650553a9a8018bc8a5ac36ce64b6828"
+    },
+    {
+     "file": "05-dopalnitelen-5.webp",
+     "source": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--12.jpg",
+     "role": "extra",
+     "sha256": "61d19b6a2d067a63dfe69f2863c325eb24db3d684adcd42f19947915bc66f5e9"
+    },
+    {
+     "file": "06-gotovo-yastie.webp",
+     "source": "bulgarski-buhti-s-kiselo-mlyako-i-sirene--07.jpg",
+     "role": "hero",
+     "sha256": "37a201010d045eff945742f42c056d14620b5e59c621ad053ab44848cfcab802"
+    }
+   ]
+  },
+  {
+   "slug": "vit-tutmanik-sas-sirene",
+   "facebook": null,
+   "titleBg": "Вит тутманик със сирене, масло и златиста коричка",
+   "titleEn": "Coiled tutmanik with cheese, butter and a golden crust",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 7,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/vit-tutmanik-sas-sirene/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/vit-tutmanik-sas-sirene/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "vit-tutmanik-sas-sirene--02.jpg",
+     "role": "extra",
+     "sha256": "07a4a195650d8e7603f94b7d5a40d24f63f00ee45798820739b65d41645e96e2"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "vit-tutmanik-sas-sirene--03.jpg",
+     "role": "extra",
+     "sha256": "cf43888c57b2d763924b6fcbd8491b7696b17b26c8fa6af349cd0f9fe0af8a33"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "vit-tutmanik-sas-sirene--04.jpg",
+     "role": "extra",
+     "sha256": "5f34653b2e5275c05f0f178e0e4b939e6354d2d8fad242d01f4aada4d4be7752"
+    },
+    {
+     "file": "04-dopalnitelen-4.webp",
+     "source": "vit-tutmanik-sas-sirene--05.jpg",
+     "role": "extra",
+     "sha256": "8d6b24012c09e3c581b2d971701ef489b7d574a69527ff2fd7dc96a72016ad4e"
+    },
+    {
+     "file": "05-dopalnitelen-5.webp",
+     "source": "vit-tutmanik-sas-sirene--06.jpg",
+     "role": "extra",
+     "sha256": "2073917758202d765c7b4544dd762b46f29ccedb54b5fbaa2f2e9524ce642675"
+    },
+    {
+     "file": "06-dopalnitelen-6.webp",
+     "source": "vit-tutmanik-sas-sirene--07.jpg",
+     "role": "extra",
+     "sha256": "13bdf1d8e5dddd4ce226d4af2e06d58e81b092cd77fd696aeb33818b659d57cc"
+    },
+    {
+     "file": "07-gotovo-yastie.webp",
+     "source": "vit-tutmanik-sas-sirene--01.jpg",
+     "role": "hero",
+     "sha256": "e5c18ddec1f07823751d49380c69f9ff8bc7b50ce924f8c9179abf0d211f0208"
+    }
+   ]
+  },
+  {
+   "slug": "agneshko-pecheno-klasichesko",
+   "facebook": null,
+   "titleBg": "Агнешко печено – класическа българска рецепта",
+   "titleEn": "Roast lamb – a classic Bulgarian recipe",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 6,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/agneshko-pecheno-klasichesko/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/agneshko-pecheno-klasichesko/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "agneshko-pecheno-klasichesko--02.jpg",
+     "role": "extra",
+     "sha256": "abcdab7453b5c76992f184bf5d85106975aab8f5764cb5dbd902c6e75a9b3be9"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "agneshko-pecheno-klasichesko--03.jpg",
+     "role": "extra",
+     "sha256": "5ee0a39c2c702c07d9dc5793650f87801931795a17047d1e3171bb49e1936870"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "agneshko-pecheno-klasichesko--04.jpg",
+     "role": "extra",
+     "sha256": "8d4e899eff8ffb25ffa6208c9ca87f37caa2bd0ca6437bda209fafd2bb4c2cea"
+    },
+    {
+     "file": "04-dopalnitelen-4.webp",
+     "source": "agneshko-pecheno-klasichesko--05.jpg",
+     "role": "extra",
+     "sha256": "7c130ef90815ca1bc16c45fc69b3d9369430ebe83dbd8af0d7bf31b6f3bec65e"
+    },
+    {
+     "file": "05-dopalnitelen-5.webp",
+     "source": "agneshko-pecheno-klasichesko--06.jpg",
+     "role": "extra",
+     "sha256": "79d797bcc708ae06d137ec7b7e6914b375c22b7b944b5badb20d70358b5874a9"
+    },
+    {
+     "file": "06-gotovo-yastie.webp",
+     "source": "agneshko-pecheno-klasichesko--01.jpg",
+     "role": "hero",
+     "sha256": "30a977f9575a7ade3f551b1c4b8f53a1bdd7cb56115f70d3fac015e4c1c48ed2"
+    }
+   ]
+  },
+  {
+   "slug": "manastirski-gyuvech-s-meso",
+   "facebook": null,
+   "titleBg": "Манастирски гювеч с месо",
+   "titleEn": "Monastery guvech with meat",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 8,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/manastirski-gyuvech-s-meso/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/manastirski-gyuvech-s-meso/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "manastirski-gyuvech-s-meso--02.jpg",
+     "role": "extra",
+     "sha256": "a8ad7748ceee1b80e33ccb16c0a57a53b4c25dd1a65dcaa48445ba4521be6798"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "manastirski-gyuvech-s-meso--03.jpg",
+     "role": "extra",
+     "sha256": "e3800dfb8777efbb728c7176e97542aa51076ebfd5de2881007f6a1d3d9fb910"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "manastirski-gyuvech-s-meso--04.jpg",
+     "role": "extra",
+     "sha256": "884cd330839a702bdac87847b546305aee7bd991f991c3f450a91b6b051000ba"
+    },
+    {
+     "file": "04-dopalnitelen-4.webp",
+     "source": "manastirski-gyuvech-s-meso--05.jpg",
+     "role": "extra",
+     "sha256": "ef7ed8a4ea738715641ba25818e68d718e6de7351d277e509713664c8a00021b"
+    },
+    {
+     "file": "05-dopalnitelen-5.webp",
+     "source": "manastirski-gyuvech-s-meso--06.jpg",
+     "role": "extra",
+     "sha256": "5c5ad4832c4942b95cd0a4f5c1cd8afbeea70f457500170f0915ea61daf80152"
+    },
+    {
+     "file": "06-dopalnitelen-6.webp",
+     "source": "manastirski-gyuvech-s-meso--07.jpg",
+     "role": "extra",
+     "sha256": "f27b785148ef598f9dbedebb5e39fda40c8057f639f58d66c4b1f5b64934891c"
+    },
+    {
+     "file": "07-dopalnitelen-7.webp",
+     "source": "manastirski-gyuvech-s-meso--08.jpg",
+     "role": "extra",
+     "sha256": "5cf010f66ab9727db1057648b86fc43469623f9f673755917a9e0a5e41c90845"
+    },
+    {
+     "file": "08-gotovo-yastie.webp",
+     "source": "manastirski-gyuvech-s-meso--01.jpg",
+     "role": "hero",
+     "sha256": "7586ab087db77a147c4f85bcb42a997646b61a95c01cf2ae28ea874e962747cf"
+    }
+   ]
+  },
+  {
+   "slug": "buhti-traditsionna-retsepta",
+   "facebook": null,
+   "titleBg": "Бухти – традиционна българска рецепта",
+   "titleEn": "Buhti – a traditional Bulgarian recipe",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 7,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/buhti-traditsionna-retsepta/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/buhti-traditsionna-retsepta/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "buhti-traditsionna-retsepta--02.jpg",
+     "role": "extra",
+     "sha256": "b0e12415bd40a45522efbcae486990b4da1a89a119f06b4d07b28c380b6f54ac"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "buhti-traditsionna-retsepta--03.jpg",
+     "role": "extra",
+     "sha256": "fee25048efe3715f31d41e47431c736e80ce57e3077c4508663076863148dcba"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "buhti-traditsionna-retsepta--04.jpg",
+     "role": "extra",
+     "sha256": "666591efbf3dfff07f1d4110122227e1f75972f1fce34fe08c75cdc73b4da409"
+    },
+    {
+     "file": "04-dopalnitelen-4.webp",
+     "source": "buhti-traditsionna-retsepta--05.jpg",
+     "role": "extra",
+     "sha256": "5ed68d8a0c1122423014c2e58761a06510df753d11d6963c500c8cd633d9d776"
+    },
+    {
+     "file": "05-dopalnitelen-5.webp",
+     "source": "buhti-traditsionna-retsepta--06.jpg",
+     "role": "extra",
+     "sha256": "5176d4483e92fd85ab73726e80bb4866dd2707a8feb5404e0eb223ffd1e5e861"
+    },
+    {
+     "file": "06-dopalnitelen-6.webp",
+     "source": "buhti-traditsionna-retsepta--07.jpg",
+     "role": "extra",
+     "sha256": "e2bb262c07adac7b852e54d69f733d40b075e5880e66fc3c9f145947c33d7953"
+    },
+    {
+     "file": "07-gotovo-yastie.webp",
+     "source": "buhti-traditsionna-retsepta--01.jpg",
+     "role": "hero",
+     "sha256": "6f0245dc09921ecb21dca322ffa80c6d41e3ce17e3e4404b16a7281a308f4bc2"
+    }
+   ]
+  },
+  {
+   "slug": "tutmanik-sas-sirene",
+   "facebook": null,
+   "titleBg": "Тутманик със сирене",
+   "titleEn": "Tutmanik with cheese",
+   "status": "OWNER_REQUESTED_FB_ONLY",
+   "imageCount": 7,
+   "urls": {
+    "bg": "https://recipes.ai-commercestudio.com/bg/recepti/tutmanik-sas-sirene/",
+    "en": "https://recipes.ai-commercestudio.com/en/recipes/tutmanik-sas-sirene/"
+   },
+   "photos": [
+    {
+     "file": "01-dopalnitelen-1.webp",
+     "source": "tutmanik-sas-sirene--02.jpg",
+     "role": "extra",
+     "sha256": "b3350d128520b513d947d1df11f0684c55e31d820a4bf4e9f071d4be12f23417"
+    },
+    {
+     "file": "02-dopalnitelen-2.webp",
+     "source": "tutmanik-sas-sirene--03.jpg",
+     "role": "extra",
+     "sha256": "934b1b46cba7b172742dc98596ed6fd12902ec9fc87a5a6d01bd8289dfd01ba5"
+    },
+    {
+     "file": "03-dopalnitelen-3.webp",
+     "source": "tutmanik-sas-sirene--04.jpg",
+     "role": "extra",
+     "sha256": "016477aae662fbcf2683f95c8867f0416599ca1b23515c0b9e1f5bc76582f61e"
+    },
+    {
+     "file": "04-dopalnitelen-4.webp",
+     "source": "tutmanik-sas-sirene--05.jpg",
+     "role": "extra",
+     "sha256": "9f7ff63aaca33b9d46371dfba81877fba1bc8bba30f42a8cc0f5c8a83f4a33ef"
+    },
+    {
+     "file": "05-dopalnitelen-5.webp",
+     "source": "tutmanik-sas-sirene--06.jpg",
+     "role": "extra",
+     "sha256": "f3fd669a94d00f3d73e9ba687f655e2c5245b6cfd38039499b28d8836ccc1fba"
+    },
+    {
+     "file": "06-dopalnitelen-6.webp",
+     "source": "tutmanik-sas-sirene--07.jpg",
+     "role": "extra",
+     "sha256": "15e122d862a03f517e6b2927a9a1eba56ef8dc25212eefb68ddc230a51701b09"
+    },
+    {
+     "file": "07-gotovo-yastie.webp",
+     "source": "tutmanik-sas-sirene--01.jpg",
+     "role": "hero",
+     "sha256": "e652b4a91102a26c279aec1cf718b38c74d8f093b46ee0a72d117405b68ba936"
+    }
+   ]
+  }
+ ]
+}

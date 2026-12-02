@@ -1,0 +1,41 @@
+{
+  "slug": "hrupkavi-svinski-gardi-s-ananas",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "hrupkavi-svinski-gardi-s-ananas--02.jpg",
+      "sourceSha256": "9040cdead20f5e806fbf263b03d272b6ff6f014f893cff797f30fa14bc4493c0",
+      "sourceIdx": 11067,
+      "sourceBytes": 203628,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "hrupkavi-svinski-gardi-s-ananas--03.jpg",
+      "sourceSha256": "1c2a2bfb8d7caf6c00a0b41e6b61d1435b07f9aba06215f36574b58c63897f47",
+      "sourceIdx": 11068,
+      "sourceBytes": 216949,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-gotovo-yastie.webp": {
+      "sourceName": "hrupkavi-svinski-gardi-s-ananas--01.jpg",
+      "sourceSha256": "88e213c911986595c974f9f08ff00b6c48bde199878e6909c5ea5f4f0ffcf269",
+      "sourceIdx": 11066,
+      "sourceBytes": 211465,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "073dbbf2698947d21b3740ce37c0b016d3c5de6c05df9072c56da752e02f77e3",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.881Z"
+}

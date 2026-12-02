@@ -1,0 +1,19 @@
+{
+  "slug": "kalmari-na-skara-s-limonovi-kartofi",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "kalmari-na-skara-s-limonovi-kartofi--01.jpg",
+      "sourceSha256": "e26745efca0d257790aac8258756fffa165c2bfefd7f58f54930907d54d513fa",
+      "sourceIdx": 11069,
+      "sourceBytes": 244483,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "a9945d7767cbf603aa0812abfe52f63cfc8fee883a6c3e1330835443d93a8f7f",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.145Z"
+}

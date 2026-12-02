@@ -1,0 +1,52 @@
+{
+  "slug": "lavrak-s-artishok-rezene-i-skaridi",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "lavrak-s-artishok-rezene-i-skaridi--02.jpg",
+      "sourceSha256": "1482b3bb5ef32e1a7ee88bb0c75aa39d0b41ccd9c1aab21618c30a13c01b441a",
+      "sourceIdx": 11078,
+      "sourceBytes": 262389,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "lavrak-s-artishok-rezene-i-skaridi--03.jpg",
+      "sourceSha256": "2f87e122912cab8e568852e352df6bb96e069a714debea28e6a91e8e010019eb",
+      "sourceIdx": 11079,
+      "sourceBytes": 215251,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "lavrak-s-artishok-rezene-i-skaridi--04.jpg",
+      "sourceSha256": "61e8dbfdde6244d24ff8b75d2cd97c44ef92db8bedb7a7a82e7965ada7c6b3d4",
+      "sourceIdx": 11080,
+      "sourceBytes": 189417,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-gotovo-yastie.webp": {
+      "sourceName": "lavrak-s-artishok-rezene-i-skaridi--01.jpg",
+      "sourceSha256": "552d7e3d7601f6f69b16f53fe8bf1eb370cc24ca4149c840bcb832645e036cce",
+      "sourceIdx": 11077,
+      "sourceBytes": 198250,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "197baf38fc75db0ece1c54bd55c1909f09ca77a15bb18bf2244bcd08b3ab490a",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.754Z"
+}

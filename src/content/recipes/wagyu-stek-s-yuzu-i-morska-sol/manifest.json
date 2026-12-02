@@ -1,0 +1,118 @@
+{
+  "slug": "wagyu-stek-s-yuzu-i-morska-sol",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "wagyu-stek-s-yuzu-i-morska-sol--02.jpg",
+      "sourceSha256": "c8f60a8d344b264fa16b7624b012c08f172478ca0b890d27ea9bdc49d45b3a18",
+      "sourceIdx": 11141,
+      "sourceBytes": 129784,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "wagyu-stek-s-yuzu-i-morska-sol--03.jpg",
+      "sourceSha256": "36e0e7b59465e27d6e82fe516ebf559ae82d60cfbbed54027a33bec98445be4b",
+      "sourceIdx": 11142,
+      "sourceBytes": 121220,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "wagyu-stek-s-yuzu-i-morska-sol--04.jpg",
+      "sourceSha256": "223a6bd01f2e1b4c2f2ea5e541cbb8d7ea467dd1c4a15ef399f77c8707c34430",
+      "sourceIdx": 11143,
+      "sourceBytes": 138813,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-4.webp": {
+      "sourceName": "wagyu-stek-s-yuzu-i-morska-sol--05.jpg",
+      "sourceSha256": "a7a44b26c7f15456b5fcb15551675d514d41d83256535e26131f653848e40178",
+      "sourceIdx": 11144,
+      "sourceBytes": 106008,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-5.webp": {
+      "sourceName": "wagyu-stek-s-yuzu-i-morska-sol--06.jpg",
+      "sourceSha256": "967c879f072511e2946bdab17b274b73ed5b0ecf2c993ca1180daaf6507e1725",
+      "sourceIdx": 11145,
+      "sourceBytes": 152515,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-6.webp": {
+      "sourceName": "wagyu-stek-s-yuzu-i-morska-sol--07.jpg",
+      "sourceSha256": "8cc98d35c806ce3c24d7bdae743fb7e4c5f690c33f5f45d6152054366ba15e4b",
+      "sourceIdx": 11146,
+      "sourceBytes": 141881,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-7.webp": {
+      "sourceName": "wagyu-stek-s-yuzu-i-morska-sol--08.jpg",
+      "sourceSha256": "94d13a6539cd7a7b00352bdacfd2892fec2a095a6683fdf9fd2435f1e0da7acd",
+      "sourceIdx": 11147,
+      "sourceBytes": 99538,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-8.webp": {
+      "sourceName": "wagyu-stek-s-yuzu-i-morska-sol--09.jpg",
+      "sourceSha256": "5204a39e6951a78a45570d2480c540f074ae098d931e27f745a746fe7f4451f0",
+      "sourceIdx": 11148,
+      "sourceBytes": 116231,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-9.webp": {
+      "sourceName": "wagyu-stek-s-yuzu-i-morska-sol--10.jpg",
+      "sourceSha256": "a6faf107a0c9017334c85d3fd521e67253b9e0472e52d7781fec757850311ee3",
+      "sourceIdx": 11149,
+      "sourceBytes": 128936,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "wagyu-stek-s-yuzu-i-morska-sol--01.jpg",
+      "sourceSha256": "3719a8ad901414edc6b0fe8b50e629ef0e1c469845dc8e3ad682cba3004ef7c8",
+      "sourceIdx": 11140,
+      "sourceBytes": 156427,
+      "sourceSize": "1254x1254",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "f3e212766eab6f21ce7b736f062be9f775948891f50cff905ba68ce1d14859e1",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:55.035Z"
+}

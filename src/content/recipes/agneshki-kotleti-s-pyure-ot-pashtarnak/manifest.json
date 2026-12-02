@@ -1,0 +1,30 @@
+{
+  "slug": "agneshki-kotleti-s-pyure-ot-pashtarnak",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "agneshki-kotleti-s-pyure-ot-pashtarnak--02.jpg",
+      "sourceSha256": "c9266d747138cada839c8b53415b36be7ddbd7c1dc9e550a96c3afbf57f52f55",
+      "sourceIdx": 11022,
+      "sourceBytes": 242759,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-gotovo-yastie.webp": {
+      "sourceName": "agneshki-kotleti-s-pyure-ot-pashtarnak--01.jpg",
+      "sourceSha256": "0440ab04dc2d78d214bd095a726d9a1bb39ff2fbab2e26290ea56ebbb3f2d626",
+      "sourceIdx": 11021,
+      "sourceBytes": 176197,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "bf5c3f09ec2dc562e50c319e712b9fc5712631e55c95c2ec6ec45f0836926cd7",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:53.830Z"
+}

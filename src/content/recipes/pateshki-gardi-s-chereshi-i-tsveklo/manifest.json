@@ -1,0 +1,52 @@
+{
+  "slug": "pateshki-gardi-s-chereshi-i-tsveklo",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "pateshki-gardi-s-chereshi-i-tsveklo--02.jpg",
+      "sourceSha256": "8362dd3120144af02b2f25bc59bfece1c03bf58a849216a6a2fe878b60c38c43",
+      "sourceIdx": 11099,
+      "sourceBytes": 231816,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "pateshki-gardi-s-chereshi-i-tsveklo--03.jpg",
+      "sourceSha256": "c526f4d5838826018a60263f923b5d84bf28e09259c151d559826d663cda4b16",
+      "sourceIdx": 11100,
+      "sourceBytes": 235124,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "pateshki-gardi-s-chereshi-i-tsveklo--04.jpg",
+      "sourceSha256": "be36fe5fdf2ad33309aaad4045f71eb90d8b52ad6eaeca021ec0e123b2cf4fe3",
+      "sourceIdx": 11101,
+      "sourceBytes": 198970,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-gotovo-yastie.webp": {
+      "sourceName": "pateshki-gardi-s-chereshi-i-tsveklo--01.jpg",
+      "sourceSha256": "77cf38da3bcbb7a3ac56fc618710b95f6b8d211e86a902b657d04a4001be69f6",
+      "sourceIdx": 11098,
+      "sourceBytes": 156279,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "904308bdeaf5099f245529f0d9f5851b2a1515058a66fd8ce06bfab060918159",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.791Z"
+}

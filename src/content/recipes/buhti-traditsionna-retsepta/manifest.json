@@ -1,0 +1,85 @@
+{
+  "slug": "buhti-traditsionna-retsepta",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "buhti-traditsionna-retsepta--02.jpg",
+      "sourceSha256": "b0e12415bd40a45522efbcae486990b4da1a89a119f06b4d07b28c380b6f54ac",
+      "sourceIdx": 11047,
+      "sourceBytes": 179126,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "buhti-traditsionna-retsepta--03.jpg",
+      "sourceSha256": "fee25048efe3715f31d41e47431c736e80ce57e3077c4508663076863148dcba",
+      "sourceIdx": 11048,
+      "sourceBytes": 165859,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "buhti-traditsionna-retsepta--04.jpg",
+      "sourceSha256": "666591efbf3dfff07f1d4110122227e1f75972f1fce34fe08c75cdc73b4da409",
+      "sourceIdx": 11049,
+      "sourceBytes": 189877,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-4.webp": {
+      "sourceName": "buhti-traditsionna-retsepta--05.jpg",
+      "sourceSha256": "5ed68d8a0c1122423014c2e58761a06510df753d11d6963c500c8cd633d9d776",
+      "sourceIdx": 11050,
+      "sourceBytes": 200334,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-5.webp": {
+      "sourceName": "buhti-traditsionna-retsepta--06.jpg",
+      "sourceSha256": "5176d4483e92fd85ab73726e80bb4866dd2707a8feb5404e0eb223ffd1e5e861",
+      "sourceIdx": 11051,
+      "sourceBytes": 210520,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-6.webp": {
+      "sourceName": "buhti-traditsionna-retsepta--07.jpg",
+      "sourceSha256": "e2bb262c07adac7b852e54d69f733d40b075e5880e66fc3c9f145947c33d7953",
+      "sourceIdx": 11052,
+      "sourceBytes": 256991,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-gotovo-yastie.webp": {
+      "sourceName": "buhti-traditsionna-retsepta--01.jpg",
+      "sourceSha256": "6f0245dc09921ecb21dca322ffa80c6d41e3ce17e3e4404b16a7281a308f4bc2",
+      "sourceIdx": 11046,
+      "sourceBytes": 265094,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "0153d83849af4b069a8b37c3a9d349291bf8e3e6fd74ec57af67e175f67e192a",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:55.255Z"
+}

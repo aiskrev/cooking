@@ -1,0 +1,96 @@
+{
+  "slug": "manastirski-gyuvech-s-meso",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "manastirski-gyuvech-s-meso--02.jpg",
+      "sourceSha256": "a8ad7748ceee1b80e33ccb16c0a57a53b4c25dd1a65dcaa48445ba4521be6798",
+      "sourceIdx": 11082,
+      "sourceBytes": 203551,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "manastirski-gyuvech-s-meso--03.jpg",
+      "sourceSha256": "e3800dfb8777efbb728c7176e97542aa51076ebfd5de2881007f6a1d3d9fb910",
+      "sourceIdx": 11083,
+      "sourceBytes": 186849,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "manastirski-gyuvech-s-meso--04.jpg",
+      "sourceSha256": "884cd330839a702bdac87847b546305aee7bd991f991c3f450a91b6b051000ba",
+      "sourceIdx": 11084,
+      "sourceBytes": 214640,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-4.webp": {
+      "sourceName": "manastirski-gyuvech-s-meso--05.jpg",
+      "sourceSha256": "ef7ed8a4ea738715641ba25818e68d718e6de7351d277e509713664c8a00021b",
+      "sourceIdx": 11085,
+      "sourceBytes": 198332,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-5.webp": {
+      "sourceName": "manastirski-gyuvech-s-meso--06.jpg",
+      "sourceSha256": "5c5ad4832c4942b95cd0a4f5c1cd8afbeea70f457500170f0915ea61daf80152",
+      "sourceIdx": 11086,
+      "sourceBytes": 187261,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-6.webp": {
+      "sourceName": "manastirski-gyuvech-s-meso--07.jpg",
+      "sourceSha256": "f27b785148ef598f9dbedebb5e39fda40c8057f639f58d66c4b1f5b64934891c",
+      "sourceIdx": 11087,
+      "sourceBytes": 219263,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-7.webp": {
+      "sourceName": "manastirski-gyuvech-s-meso--08.jpg",
+      "sourceSha256": "5cf010f66ab9727db1057648b86fc43469623f9f673755917a9e0a5e41c90845",
+      "sourceIdx": 11088,
+      "sourceBytes": 249183,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-gotovo-yastie.webp": {
+      "sourceName": "manastirski-gyuvech-s-meso--01.jpg",
+      "sourceSha256": "7586ab087db77a147c4f85bcb42a997646b61a95c01cf2ae28ea874e962747cf",
+      "sourceIdx": 11081,
+      "sourceBytes": 219707,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "919c0993e891cb445fe7a1ae4d8b0e4018521d4ff4df4b2f199c6c93d4a87f69",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:55.209Z"
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "pechen-patladzhan-s-tahan-nahut-i-nar",
+  "photos": {
+    "01-dopalnitelen-1.webp": {
+      "sourceName": "pechen-patladzhan-s-tahan-nahut-i-nar--02.jpg",
+      "sourceSha256": "aa35838bd79fb096db53568e2838e7013ec180b359bf93a5260069679560e19e",
+      "sourceIdx": 11113,
+      "sourceBytes": 242774,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-dopalnitelen-2.webp": {
+      "sourceName": "pechen-patladzhan-s-tahan-nahut-i-nar--03.jpg",
+      "sourceSha256": "cc052ad984190c983e0e4979f934b268def2cc4272cce0b0b3205c2f4bcba06c",
+      "sourceIdx": 11114,
+      "sourceBytes": 320087,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-dopalnitelen-3.webp": {
+      "sourceName": "pechen-patladzhan-s-tahan-nahut-i-nar--04.jpg",
+      "sourceSha256": "482836ecf53957c13a692f41661d3676c0786b4fc02c4efaf30780da0aa96c27",
+      "sourceIdx": 11115,
+      "sourceBytes": 227001,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-dopalnitelen-4.webp": {
+      "sourceName": "pechen-patladzhan-s-tahan-nahut-i-nar--05.jpg",
+      "sourceSha256": "863f433f8524582d62d908e0790c85c3f5cd3c417b7408a160347fc330e4812d",
+      "sourceIdx": 11116,
+      "sourceBytes": 233577,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-dopalnitelen-5.webp": {
+      "sourceName": "pechen-patladzhan-s-tahan-nahut-i-nar--06.jpg",
+      "sourceSha256": "bb8d2e5733b8e28f76fb0460b6d8dfdadb87da8df3ce5182a914532467a16d92",
+      "sourceIdx": 11117,
+      "sourceBytes": 252878,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-gotovo-yastie.webp": {
+      "sourceName": "pechen-patladzhan-s-tahan-nahut-i-nar--01.jpg",
+      "sourceSha256": "4d89f86882d48a6c8047c70e3ccc6a898c9f5c94bbfddc457e76da0fbc10a7c7",
+      "sourceIdx": 11112,
+      "sourceBytes": 229151,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "batch": 11,
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "b73d826eb84b67d9512ab52fae9f7d47e2356927f4bc185416525af854f45466",
+  "excludedSources": [],
+  "importedAt": "2026-12-02T05:37:54.390Z"
+}
