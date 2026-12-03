@@ -81,16 +81,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "09-dopalnitelen-2.webp": {
-      "sourceName": "ChatGPT Image Nov 28, 2026, 11_33_05 AM-9.webp",
-      "sourceSha256": "162526c08b59386523e998fab7738fa5297ec1e1dd727b23f59d3c8c73e3e179",
-      "sourceIdx": 7404,
-      "sourceBytes": 1724498,
-      "sourceSize": "1122x1402",
-      "role": "extra",
-      "confidence": "HIGH",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "10-gotovo-yastie.webp": {
       "sourceName": "ChatGPT Image Nov 28, 2026, 11_33_08 AM-10.webp",
       "sourceSha256": "483bb9ac8d7342521e132d61180d05f56a905cf6330aacd652a5ae3c4eac99d8",
@@ -104,5 +94,13 @@
   },
   "generatedHash": "cf68ea709b672796335a8e4be16ed2e032aeb11ba13eaae1b0145de16609d7f2",
   "excludedSources": [],
-  "importedAt": "2026-12-01T06:49:50.927Z"
+  "importedAt": "2026-12-01T06:49:50.927Z",
+  "removedDuplicates": [
+    {
+      "file": "09-dopalnitelen-2.webp",
+      "sourceName": "ChatGPT Image Nov 28, 2026, 11_33_05 AM-9.webp",
+      "sourceSha256": "162526c08b59386523e998fab7738fa5297ec1e1dd727b23f59d3c8c73e3e179",
+      "duplicateOf": "07-shopska-stapka-7.webp"
+    }
+  ]
 }

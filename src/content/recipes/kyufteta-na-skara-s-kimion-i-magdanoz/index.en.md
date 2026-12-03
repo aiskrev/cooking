@@ -31,49 +31,63 @@ difficulty: Easy
 cover: 09-gotovo-yastie.webp
 photos:
   01-kyufteta-stapka-1.webp:
+    order: 2
     alt: "Grilled kyufte: The ingredients: minced pork and beef, onion, parsley, cumin, black pepper and salt"
     caption: "The ingredients: minced pork and beef, onion, parsley, cumin, black pepper and salt"
   02-kyufteta-stapka-2.webp:
+    order: 3
     alt: "Grilled kyufte: Finely chopped onion beside the meat and spices"
     caption: Finely chopped onion beside the meat and spices
   03-kyufteta-stapka-3.webp:
+    order: 4
     alt: "Grilled kyufte: The meat, onion and spices before mixing"
     caption: The meat, onion and spices before mixing
   04-kyufteta-stapka-4.webp:
+    order: 10
     alt: "Grilled kyufte: The seasoned mixture with onion and parsley"
     caption: The seasoned mixture with onion and parsley
   05-kyufteta-stapka-5.webp:
+    order: 9
     alt: "Grilled kyufte: Kneading the mixture by hand"
     caption: Kneading the mixture by hand
   06-kyufteta-stapka-6.webp:
+    order: 8
     alt: "Grilled kyufte: Shaping the patties with damp hands"
     caption: Shaping the patties with damp hands
   07-kyufteta-stapka-7.webp:
+    order: 11
     alt: "Grilled kyufte: The shaped kyufte, ready for the grill"
     caption: The shaped kyufte, ready for the grill
   08-kyufteta-stapka-8.webp:
+    order: 14
     alt: "Grilled kyufte: Grilling the kyufte over embers"
     caption: Grilling the kyufte over embers
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Grilled kyufte: The finished kyufte, grilled over embers"
     caption: The finished kyufte, grilled over embers
   10-dopalnitelen-1.webp:
+    order: 5
     alt: "Grilled Bulgarian Kyufte with Cumin and Parsley: Minced meat, onion and spices for the kyufte"
     caption: "Minced meat, onion and spices for the kyufte"
     session: "Additional session"
   11-dopalnitelen-2.webp:
+    order: 6
     alt: "Grilled Bulgarian Kyufte with Cumin and Parsley: A bowl of seasoned mince"
     caption: "A bowl of seasoned mince"
     session: "Additional session"
   12-dopalnitelen-3.webp:
+    order: 7
     alt: "Grilled Bulgarian Kyufte with Cumin and Parsley: Mixing the mince"
     caption: "Mixing the mince"
     session: "Additional session"
   13-dopalnitelen-4.webp:
+    order: 12
     alt: "Grilled Bulgarian Kyufte with Cumin and Parsley: Kneading the mince by hand"
     caption: "Kneading the mince by hand"
     session: "Additional session"
   14-dopalnitelen-5.webp:
+    order: 13
     alt: "Grilled Bulgarian Kyufte with Cumin and Parsley: Shaping the kyufte"
     caption: "Shaping the kyufte"
     session: "Additional session"

@@ -28,42 +28,52 @@ difficulty: Intermediate
 cover: 09-dopalnitelen-2.webp
 photos:
   01-svinski-stapka-1.webp:
+    order: 2
     alt: "Roast pork with apple: Mise en place: marbled meat, celeriac, apple, butter and mustard"
     caption: "Mise en place: marbled meat, celeriac, apple, butter and mustard"
     session: Photo session 3 (November 2026)
   02-svinski-stapka-2.webp:
+    order: 4
     alt: "Roast pork with apple: Seasoning the meat before searing"
     caption: Seasoning the meat before searing
     session: Photo session 3 (November 2026)
   03-svinski-stapka-3.webp:
+    order: 6
     alt: "Roast pork with apple: Celeriac purée, diced cucumber and mustard seeds"
     caption: Celeriac purée, diced cucumber and mustard seeds
     session: Photo session 3 (November 2026)
   04-svinski-stapka-4.webp:
+    order: 5
     alt: "Roast pork with apple: Meat in the pan, basted with butter and thyme"
     caption: Meat in the pan, basted with butter and thyme
     session: Photo session 3 (November 2026)
   05-svinski-stapka-5.webp:
+    order: 7
     alt: "Roast pork with apple: Glossy amber sauce in a copper pot"
     caption: Glossy amber sauce in a copper pot
     session: Photo session 3 (November 2026)
   06-svinski-stapka-6.webp:
+    order: 8
     alt: "Roast pork with apple: Sliced meat in a pan with butter"
     caption: Sliced meat in a pan with butter
     session: Photo session 3 (November 2026)
   07-svinski-stapka-7.webp:
+    order: 10
     alt: "Roast pork with apple: Arranging the meat with tweezers on the purée"
     caption: Arranging the meat with tweezers on the purée
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 3
     alt: "Roast pork with apple: Mise en place with meat, butter and seasonings"
     caption: Mise en place with meat, butter and seasonings
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 1
     alt: "Roast pork with apple: The finished plate with pork, purée and mustard seeds"
     caption: The finished plate with pork, purée and mustard seeds
     session: Photo session 3 (November 2026)
   10-gotovo-yastie.webp:
+    order: 9
     alt: "Roast pork with apple: Sliced pork with creamy purée, apple and mustard seeds"
     caption: Sliced pork with creamy purée, apple and mustard seeds
     session: Photo session 3 (November 2026)

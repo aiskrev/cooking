@@ -26,33 +26,43 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-sarmi-stapka-1.webp:
+    order: 2
     alt: "Vine leaf sarmi: The ingredients for the sarmi"
     caption: The ingredients for the sarmi
   02-sarmi-stapka-2.webp:
+    order: 3
     alt: "Vine leaf sarmi: Blanching the vine leaves"
     caption: Blanching the vine leaves
   03-sarmi-stapka-3.webp:
+    order: 4
     alt: "Vine leaf sarmi: Mixing the filling"
     caption: Mixing the filling
   04-sarmi-stapka-4.webp:
+    order: 5
     alt: "Vine leaf sarmi: Putting the filling on the vine leaf"
     caption: Putting the filling on the vine leaf
   05-sarmi-stapka-5.webp:
+    order: 6
     alt: "Vine leaf sarmi: Rolling the sarmi"
     caption: Rolling the sarmi
   06-sarmi-stapka-6.webp:
+    order: 7
     alt: "Vine leaf sarmi: The sarmi arranged in the pot"
     caption: The sarmi arranged in the pot
   07-sarmi-stapka-7.webp:
+    order: 8
     alt: "Vine leaf sarmi: The sarmi simmering in a copper pot"
     caption: The sarmi simmering in a copper pot
   08-sarmi-stapka-8.webp:
+    order: 9
     alt: "Vine leaf sarmi: Stirring the yogurt sauce"
     caption: Stirring the yogurt sauce
   09-sarmi-stapka-9.webp:
+    order: 10
     alt: "Vine leaf sarmi: Sarmi with yogurt sauce"
     caption: Sarmi with yogurt sauce
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Vine leaf sarmi: The finished dish"
     caption: The finished dish
 mise:

@@ -25,24 +25,31 @@ difficulty: Intermediate
 cover: 07-kordon-stapka-7.webp
 photos:
   01-kordon-stapka-1.webp:
+    order: 2
     alt: "Chicken cordon bleu: The ingredients for the cordon bleu"
     caption: The ingredients for the cordon bleu
   02-kordon-stapka-2.webp:
+    order: 3
     alt: "Chicken cordon bleu: Pounding the chicken"
     caption: Pounding the chicken
   03-kordon-stapka-3.webp:
+    order: 4
     alt: "Chicken cordon bleu: Rolling the cordon bleu"
     caption: Rolling the cordon bleu
   04-kordon-stapka-4.webp:
+    order: 5
     alt: "Chicken cordon bleu: Breading the rolls"
     caption: Breading the rolls
   05-kordon-stapka-5.webp:
+    order: 7
     alt: "Chicken cordon bleu: The rolls in the oven"
     caption: The rolls in the oven
   06-kordon-stapka-6.webp:
+    order: 6
     alt: "Chicken cordon bleu: The sliced rolls on the sauce"
     caption: The sliced rolls on the sauce
   07-kordon-stapka-7.webp:
+    order: 1
     alt: "Chicken cordon bleu: The cordon bleu, served"
     caption: The cordon bleu, served
 mise:

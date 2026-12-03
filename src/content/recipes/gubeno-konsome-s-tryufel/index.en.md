@@ -25,49 +25,60 @@ cookTime: 90
 restTime: 0
 servings: 4
 difficulty: Advanced
-cover: 11-gotovo-yastie.webp
+cover: "04-gubeno-stapka-4.webp"
 photos:
   01-gubeno-stapka-1.webp:
+    order: 2
     alt: "Mushroom consommé with truffle: Mise en place: wild mushrooms, Jerusalem artichoke, truffle and broth"
     caption: "Mise en place: wild mushrooms, Jerusalem artichoke, truffle and broth"
     session: Photo session 3 (November 2026)
   02-gubeno-stapka-2.webp:
+    order: 4
     alt: "Mushroom consommé with truffle: Slicing mushrooms on the board"
     caption: Slicing mushrooms on the board
     session: Photo session 3 (November 2026)
   03-gubeno-stapka-3.webp:
+    order: 3
     alt: "Mushroom consommé with truffle: Mushrooms, broth and seasonings on the mise en place for the consommé"
     caption: Mushrooms, broth and seasonings on the mise en place for the consommé
     session: Photo session 3 (November 2026)
   04-gubeno-stapka-4.webp:
+    order: 1
     alt: "Mushroom consommé with truffle: Jerusalem artichoke purée on a plate with mushrooms"
     caption: Jerusalem artichoke purée on a plate with mushrooms
     session: Photo session 3 (November 2026)
   05-gubeno-stapka-5.webp:
+    order: 11
     alt: "Mushroom consommé with truffle: Seared wild mushrooms in a pan beside the purée"
     caption: Seared wild mushrooms in a pan beside the purée
     session: Photo session 3 (November 2026)
   06-gubeno-stapka-6.webp:
+    order: 6
     alt: "Mushroom consommé with truffle: Pouring the consommé over the mushrooms"
     caption: Pouring the consommé over the mushrooms
     session: Photo session 3 (November 2026)
   07-gubeno-stapka-7.webp:
+    order: 9
     alt: "Mushroom consommé with truffle: Mushrooms with truffle and herbs in the consommé"
     caption: Mushrooms with truffle and herbs in the consommé
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 5
     alt: "Mushroom consommé with truffle: Mushrooms and truffle in consommé – a wide shot"
     caption: Mushrooms and truffle in consommé – a wide shot
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 8
     alt: "Mushroom consommé with truffle: Mushrooms and purée in consommé with truffle – close-up"
     caption: Mushrooms and purée in consommé with truffle – close-up
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 10
     alt: "Mushroom consommé with truffle: Mushrooms in consommé, being poured with broth"
     caption: Mushrooms in consommé, being poured with broth
     session: Photo session 3 (November 2026)
   11-gotovo-yastie.webp:
+    order: 7
     alt: "Mushroom consommé with truffle: Consommé with wild mushrooms and truffle on creamy purée"
     caption: Consommé with wild mushrooms and truffle on creamy purée
     session: Photo session 3 (November 2026)

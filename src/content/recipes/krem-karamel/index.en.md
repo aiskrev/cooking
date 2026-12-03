@@ -27,36 +27,46 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-krem-stapka-1.webp:
+    order: 2
     alt: "Crème caramel: The ingredients: milk, eggs, sugar and vanilla"
     caption: "The ingredients: milk, eggs, sugar and vanilla"
   02-krem-stapka-2.webp:
+    order: 6
     alt: "Crème caramel: The caramel in the pan"
     caption: The caramel in the pan
   03-krem-stapka-3.webp:
+    order: 7
     alt: "Crème caramel: The caramel in the dishes"
     caption: The caramel in the dishes
   04-krem-stapka-4.webp:
+    order: 4
     alt: "Crème caramel: Whisking the custard"
     caption: Whisking the custard
   05-krem-stapka-5.webp:
+    order: 5
     alt: "Crème caramel: The dishes in the water bath"
     caption: The dishes in the water bath
   06-krem-stapka-6.webp:
+    order: 9
     alt: "Crème caramel: Turning out the crème caramel"
     caption: Turning out the crème caramel
   07-dopalnitelen-1.webp:
+    order: 3
     alt: "Crème caramel: Eggs, sugar and vanilla"
     caption: Eggs, sugar and vanilla
     session: Additional session
   08-dopalnitelen-2.webp:
+    order: 8
     alt: "Crème caramel: The baked custard"
     caption: The baked custard
     session: Additional session
   09-dopalnitelen-3.webp:
+    order: 10
     alt: "Crème caramel: The crème caramel on a plate"
     caption: The crème caramel on a plate
     session: Additional session
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Crème caramel: The finished crème caramel"
     caption: The finished crème caramel
 mise:

@@ -29,42 +29,52 @@ difficulty: Easy
 cover: 10-gotovo-yastie.webp
 photos:
   01-balgarski-stapka-1.webp:
+    order: 2
     alt: "Bulgarian Gyuvech: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-balgarski-stapka-2.webp:
+    order: 3
     alt: "Bulgarian Gyuvech: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-balgarski-stapka-3.webp:
+    order: 5
     alt: "Bulgarian Gyuvech: Brown the meat"
     caption: Brown the meat
     session: Photo session 7 (November 2026)
   04-balgarski-stapka-5.webp:
+    order: 6
     alt: "Bulgarian Gyuvech: Layer the clay pot"
     caption: Layer the clay pot
     session: Photo session 7 (November 2026)
   05-balgarski-stapka-6.webp:
+    order: 7
     alt: "Bulgarian Gyuvech: Bake"
     caption: Bake
     session: Photo session 7 (November 2026)
   06-dopalnitelen-1.webp:
+    order: 4
     alt: "Bulgarian Gyuvech: The cut vegetables"
     caption: The cut vegetables
     session: Photo session 7 (November 2026)
   07-dopalnitelen-2.webp:
+    order: 8
     alt: "Bulgarian Gyuvech: Layering the clay pot"
     caption: Layering the clay pot
     session: Photo session 7 (November 2026)
   08-dopalnitelen-3.webp:
+    order: 9
     alt: "Bulgarian Gyuvech: Serving from the clay pot"
     caption: Serving from the clay pot
     session: Photo session 7 (November 2026)
   09-dopalnitelen-4.webp:
+    order: 10
     alt: "Bulgarian Gyuvech: The gyuvech on the plate"
     caption: The gyuvech on the plate
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Bulgarian Gyuvech: The finished gyuvech with meat and vegetables"
     caption: The finished gyuvech with meat and vegetables
     session: Photo session 7 (November 2026)

@@ -29,46 +29,57 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-zaeshko-stapka-1.webp:
+    order: 3
     alt: "Rabbit saddle with carrot: The ingredients: rabbit saddle, carrots, tarragon and mustard"
     caption: "The ingredients: rabbit saddle, carrots, tarragon and mustard"
     session: Photo session 7 (November 2026)
   02-zaeshko-stapka-2.webp:
+    order: 2
     alt: "Rabbit saddle with carrot: Mise en place: saddle, carrots and stock"
     caption: "Mise en place: saddle, carrots and stock"
     session: Photo session 7 (November 2026)
   03-zaeshko-stapka-3.webp:
+    order: 6
     alt: "Rabbit saddle with carrot: Rolling the rabbit saddle"
     caption: Rolling the rabbit saddle
     session: Photo session 7 (November 2026)
   04-zaeshko-stapka-4.webp:
+    order: 10
     alt: "Rabbit saddle with carrot: Searing the rolled saddle"
     caption: Searing the rolled saddle
     session: Photo session 7 (November 2026)
   05-zaeshko-stapka-5.webp:
+    order: 9
     alt: "Rabbit saddle with carrot: Carrot purée and glazed carrots"
     caption: Carrot purée and glazed carrots
     session: Photo session 7 (November 2026)
   06-zaeshko-stapka-6.webp:
+    order: 11
     alt: "Rabbit saddle with carrot: The jus with tarragon"
     caption: The jus with tarragon
     session: Photo session 7 (November 2026)
   07-dopalnitelen-1.webp:
+    order: 7
     alt: "Rabbit saddle with carrot: The trimmed saddle ready to roll"
     caption: The trimmed saddle ready to roll
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 5
     alt: "Rabbit saddle with carrot: Tying the saddle"
     caption: Tying the saddle
     session: Photo session 7 (November 2026)
   09-dopalnitelen-3.webp:
+    order: 8
     alt: "Rabbit saddle with carrot: Basting the saddle with foaming butter"
     caption: Basting the saddle with foaming butter
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Rabbit saddle with carrot: The finished dish: rabbit saddle medallions with carrots and jus"
     caption: "The finished dish: rabbit saddle medallions with carrots and jus"
     session: Photo session 7 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 4
     alt: "Rabbit Saddle with Carrot, Tarragon and Mustard Jus: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"

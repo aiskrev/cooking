@@ -30,42 +30,52 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-zadusheno-stapka-1.webp:
+    order: 2
     alt: "Braised abalone: The ingredients: abalone, kombu, baby turnips, daikon and sake"
     caption: "The ingredients: abalone, kombu, baby turnips, daikon and sake"
     session: Photo session 7 (November 2026)
   02-zadusheno-stapka-2.webp:
+    order: 3
     alt: "Braised abalone: Mise en place: abalone, turnips, kombu and ginger"
     caption: "Mise en place: abalone, turnips, kombu and ginger"
     session: Photo session 7 (November 2026)
   03-zadusheno-stapka-3.webp:
+    order: 4
     alt: "Braised abalone: Cleaning the abalone"
     caption: Cleaning the abalone
     session: Photo session 7 (November 2026)
   04-zadusheno-stapka-4.webp:
+    order: 5
     alt: "Braised abalone: The abalone braising with kombu and ginger"
     caption: The abalone braising with kombu and ginger
     session: Photo session 7 (November 2026)
   05-zadusheno-stapka-5.webp:
+    order: 6
     alt: "Braised abalone: Glazed baby turnips and daikon"
     caption: Glazed baby turnips and daikon
     session: Photo session 7 (November 2026)
   06-zadusheno-stapka-6.webp:
+    order: 7
     alt: "Braised abalone: Reducing the aromatic broth"
     caption: Reducing the aromatic broth
     session: Photo session 7 (November 2026)
   07-zadusheno-stapka-7.webp:
+    order: 9
     alt: "Braised abalone: Spooning the broth over the abalone"
     caption: Spooning the broth over the abalone
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Braised abalone: Close-up: the sliced abalone"
     caption: "Close-up: the sliced abalone"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Braised abalone: The finished dish up close"
     caption: The finished dish up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Braised abalone: The finished dish: sliced abalone with baby turnips and broth"
     caption: "The finished dish: sliced abalone with baby turnips and broth"
     session: Photo session 7 (November 2026)

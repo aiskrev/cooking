@@ -27,50 +27,62 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-tsvyat-stapka-1.webp:
+    order: 3
     alt: "Courgette Flower: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-tsvyat-stapka-2.webp:
+    order: 2
     alt: "Courgette Flower: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-tsvyat-stapka-3.webp:
+    order: 6
     alt: "Courgette Flower: Filling"
     caption: Filling
     session: Photo session 7 (November 2026)
   04-tsvyat-stapka-5.webp:
+    order: 9
     alt: "Courgette Flower: Sauce"
     caption: Sauce
     session: Photo session 7 (November 2026)
   05-tsvyat-stapka-6.webp:
+    order: 11
     alt: "Courgette Flower: Flowers and service"
     caption: Flowers and service
     session: Photo session 7 (November 2026)
   06-dopalnitelen-1.webp:
+    order: 12
     alt: "Courgette Flower: Filling the flowers"
     caption: Filling the flowers
     session: Photo session 7 (November 2026)
   07-dopalnitelen-2.webp:
+    order: 10
     alt: "Courgette Flower: The saffron sauce"
     caption: The saffron sauce
     session: Photo session 7 (November 2026)
   08-dopalnitelen-3.webp:
+    order: 7
     alt: "Courgette Flower: The flower in the pan"
     caption: The flower in the pan
     session: Photo session 7 (November 2026)
   09-dopalnitelen-4.webp:
+    order: 8
     alt: "Courgette Flower: The courgettes with sauce"
     caption: The courgettes with sauce
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Courgette Flower: The finished courgette flower dish"
     caption: The finished courgette flower dish
     session: Photo session 7 (November 2026)
   11-dopalnitelen-5.webp:
+    order: 4
     alt: "Courgette Flower with Sheep Ricotta, Saffron, Pine Nut & Courgette Jus: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-6.webp:
+    order: 5
     alt: "Courgette Flower with Sheep Ricotta, Saffron, Pine Nut & Courgette Jus: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"

@@ -26,45 +26,55 @@ cookTime: 25
 restTime: 0
 servings: 4
 difficulty: Intermediate
-cover: 10-gotovo-yastie.webp
+cover: "09-dopalnitelen-2.webp"
 photos:
   01-morski-stapka-1.webp:
+    order: 2
     alt: "Dover sole with brown shrimp and capers: Mise en place: whole Dover sole, potatoes, shrimp, capers, butter and lemon"
     caption: "Mise en place: whole Dover sole, potatoes, shrimp, capers, butter and lemon"
     session: Photo session 4 (November 2026)
   02-morski-stapka-2.webp:
+    order: 8
     alt: "Dover sole with brown shrimp and capers: Skinning and filleting the Dover sole"
     caption: Skinning and filleting the Dover sole
     session: Photo session 4 (November 2026)
   03-morski-stapka-3.webp:
+    order: 4
     alt: "Dover sole with brown shrimp and capers: Dover sole fillets, shrimp, capers and butter ready for cooking"
     caption: Dover sole fillets, shrimp, capers and butter ready for cooking
     session: Photo session 4 (November 2026)
   04-morski-stapka-4.webp:
+    order: 5
     alt: "Dover sole with brown shrimp and capers: New potatoes in butter and shrimp in pans"
     caption: New potatoes in butter and shrimp in pans
     session: Photo session 4 (November 2026)
   05-morski-stapka-5.webp:
+    order: 6
     alt: "Dover sole with brown shrimp and capers: Basting the Dover sole fillets with butter in the pan"
     caption: Basting the Dover sole fillets with butter in the pan
     session: Photo session 4 (November 2026)
   06-morski-stapka-6.webp:
+    order: 3
     alt: "Dover sole with brown shrimp and capers: Brown butter with lemon zest and capers in a copper pan"
     caption: Brown butter with lemon zest and capers in a copper pan
     session: Photo session 4 (November 2026)
   07-morski-stapka-7.webp:
+    order: 9
     alt: "Dover sole with brown shrimp and capers: Plating the Dover sole with tweezers"
     caption: Plating the Dover sole with tweezers
     session: Photo session 4 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 10
     alt: "Dover sole with brown shrimp and capers: Close-up of Dover sole with shrimp and capers"
     caption: Close-up of Dover sole with shrimp and capers
     session: Photo session 4 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 1
     alt: "Dover sole with brown shrimp and capers: Close-up of a golden Dover sole fillet"
     caption: Close-up of a golden Dover sole fillet
     session: Photo session 4 (November 2026)
   10-gotovo-yastie.webp:
+    order: 7
     alt: "Dover sole with brown shrimp and capers: Dover sole fillets with brown butter, shrimp, capers and new potatoes"
     caption: Dover sole fillets with brown butter, shrimp, capers and new potatoes
     session: Photo session 4 (November 2026)

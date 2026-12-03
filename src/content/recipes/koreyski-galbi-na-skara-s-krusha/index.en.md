@@ -27,42 +27,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-koreyski-stapka-1.webp:
+    order: 2
     alt: "Korean Galbi on the Grill: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-koreyski-stapka-2.webp:
+    order: 3
     alt: "Korean Galbi on the Grill: Make the marinade"
     caption: Make the marinade
     session: Photo session 8 (December 2026)
   03-koreyski-stapka-3.webp:
+    order: 4
     alt: "Korean Galbi on the Grill: Cut the ribs"
     caption: Cut the ribs
     session: Photo session 8 (December 2026)
   04-koreyski-stapka-4.webp:
+    order: 5
     alt: "Korean Galbi on the Grill: Marinate the meat"
     caption: Marinate the meat
     session: Photo session 8 (December 2026)
   05-koreyski-stapka-5.webp:
+    order: 6
     alt: "Korean Galbi on the Grill: Grill over embers"
     caption: Grill over embers
     session: Photo session 8 (December 2026)
   06-dopalnitelen-1.webp:
+    order: 7
     alt: "Korean Galbi on the Grill: The sauce from the marinade"
     caption: The sauce from the marinade
     session: Photo session 8 (December 2026)
   07-dopalnitelen-2.webp:
+    order: 9
     alt: "Korean Galbi on the Grill: The caramelised ribs up close"
     caption: The caramelised ribs up close
     session: Photo session 8 (December 2026)
   08-dopalnitelen-3.webp:
+    order: 8
     alt: "Korean Galbi on the Grill: A rib with sauce and radish"
     caption: A rib with sauce and radish
     session: Photo session 8 (December 2026)
   09-dopalnitelen-4.webp:
+    order: 10
     alt: "Korean Galbi on the Grill: A portion of galbi with perilla"
     caption: A portion of galbi with perilla
     session: Photo session 8 (December 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Korean Galbi on the Grill: The finished galbi"
     caption: The finished galbi
     session: Photo session 8 (December 2026)

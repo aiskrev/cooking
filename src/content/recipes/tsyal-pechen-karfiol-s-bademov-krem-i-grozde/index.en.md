@@ -31,42 +31,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-tsyal-stapka-1.webp:
+    order: 2
     alt: "Whole roasted cauliflower: The ingredients: cauliflower, grapes, almonds, spices and curry leaves"
     caption: "The ingredients: cauliflower, grapes, almonds, spices and curry leaves"
     session: Photo session 6 (November 2026)
   02-tsyal-stapka-2.webp:
+    order: 3
     alt: "Whole roasted cauliflower: Mise en place: spices, almonds, grapes and shallots"
     caption: "Mise en place: spices, almonds, grapes and shallots"
     session: Photo session 6 (November 2026)
   03-tsyal-stapka-3.webp:
+    order: 4
     alt: "Whole roasted cauliflower: Trimming the cauliflower"
     caption: Trimming the cauliflower
     session: Photo session 6 (November 2026)
   04-tsyal-stapka-4.webp:
+    order: 5
     alt: "Whole roasted cauliflower: Basting the cauliflower with spiced butter in a copper pan"
     caption: Basting the cauliflower with spiced butter in a copper pan
     session: Photo session 6 (November 2026)
   05-tsyal-stapka-5.webp:
+    order: 6
     alt: "Whole roasted cauliflower: The almond cream"
     caption: The almond cream
     session: Photo session 6 (November 2026)
   06-tsyal-stapka-6.webp:
+    order: 7
     alt: "Whole roasted cauliflower: Straining the sauce, with herb oil alongside"
     caption: Straining the sauce, with herb oil alongside
     session: Photo session 6 (November 2026)
   07-tsyal-stapka-7.webp:
+    order: 10
     alt: "Whole roasted cauliflower: Spooning over the sauce while plating"
     caption: Spooning over the sauce while plating
     session: Photo session 6 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Whole roasted cauliflower: Close-up of the roasted cauliflower"
     caption: Close-up of the roasted cauliflower
     session: Photo session 6 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 9
     alt: "Whole roasted cauliflower: The cauliflower with grapes, almonds and sauce"
     caption: The cauliflower with grapes, almonds and sauce
     session: Photo session 6 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Whole roasted cauliflower: The finished dish: roasted cauliflower on almond cream with grapes"
     caption: "The finished dish: roasted cauliflower on almond cream with grapes"
     session: Photo session 6 (November 2026)

@@ -26,21 +26,27 @@ difficulty: "средна"
 cover: "06-rodopski-stapka-6.webp"
 photos:
   01-rodopski-stapka-1.webp:
+    order: 2
     alt: "Родопски пататник: Съставките за пататника"
     caption: "Съставките за пататника"
   02-rodopski-stapka-2.webp:
+    order: 3
     alt: "Родопски пататник: Настъргване на картофите"
     caption: "Настъргване на картофите"
   03-rodopski-stapka-3.webp:
+    order: 4
     alt: "Родопски пататник: Изцеждане на настърганите картофи"
     caption: "Изцеждане на настърганите картофи"
   04-rodopski-stapka-4.webp:
+    order: 5
     alt: "Родопски пататник: Смесване със сиренето и джоджена"
     caption: "Смесване със сиренето и джоджена"
   05-rodopski-stapka-5.webp:
+    order: 6
     alt: "Родопски пататник: Притискане на сместа в чугунения тиган"
     caption: "Притискане на сместа в чугунения тиган"
   06-rodopski-stapka-6.webp:
+    order: 1
     alt: "Родопски пататник: Хрупкавият пататник"
     caption: "Хрупкавият пататник"
 mise:

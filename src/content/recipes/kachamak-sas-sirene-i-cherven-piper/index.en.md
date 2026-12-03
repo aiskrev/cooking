@@ -27,39 +27,50 @@ difficulty: Easy
 cover: 10-gotovo-yastie.webp
 photos:
   01-kachamak-stapka-1.webp:
+    order: 2
     alt: "Kachamak: The ingredients: cornmeal, cheese, butter and paprika"
     caption: "The ingredients: cornmeal, cheese, butter and paprika"
   02-kachamak-stapka-2.webp:
+    order: 3
     alt: "Kachamak: Mise en place"
     caption: Mise en place
   03-kachamak-stapka-3.webp:
+    order: 4
     alt: "Kachamak: Pouring in the cornmeal"
     caption: Pouring in the cornmeal
   04-kachamak-stapka-4.webp:
+    order: 5
     alt: "Kachamak: Stirring the kachamak"
     caption: Stirring the kachamak
   05-kachamak-stapka-5.webp:
+    order: 6
     alt: "Kachamak: Paprika in melted butter"
     caption: Paprika in melted butter
   06-kachamak-stapka-6.webp:
+    order: 9
     alt: "Kachamak: Pouring over the paprika butter"
     caption: Pouring over the paprika butter
   07-dopalnitelen-1.webp:
+    order: 7
     alt: "Kachamak: The crumbled cheese"
     caption: The crumbled cheese
     session: Additional session
   08-dopalnitelen-2.webp:
+    order: 11
     alt: "Kachamak: The smooth kachamak"
     caption: The smooth kachamak
     session: Additional session
   09-dopalnitelen-3.webp:
+    order: 10
     alt: "Kachamak: The kachamak up close"
     caption: The kachamak up close
     session: Additional session
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Kachamak: The finished kachamak with cheese and paprika"
     caption: The finished kachamak with cheese and paprika
   11-dopalnitelen-4.webp:
+    order: 8
     alt: "Kachamak with White Cheese and Paprika: The ingredients for the polenta"
     caption: "The ingredients for the polenta"
     session: "Additional session"

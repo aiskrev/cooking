@@ -24,18 +24,23 @@ difficulty: Easy
 cover: 05-pile-stapka-6.webp
 photos:
   01-pile-stapka-1.webp:
+    order: 2
     alt: "Beer-roasted chicken: The ingredients for the beer chicken"
     caption: The ingredients for the beer chicken
   02-pile-stapka-2.webp:
+    order: 3
     alt: "Beer-roasted chicken: Rubbing the chicken with the spices"
     caption: Rubbing the chicken with the spices
   03-pile-stapka-3.webp:
+    order: 4
     alt: "Beer-roasted chicken: Pouring the beer into the tin"
     caption: Pouring the beer into the tin
   04-pile-stapka-5.webp:
+    order: 5
     alt: "Beer-roasted chicken: The pan-crisped potatoes"
     caption: The pan-crisped potatoes
   05-pile-stapka-6.webp:
+    order: 1
     alt: "Beer-roasted chicken: The chicken, served"
     caption: The chicken, served
 mise:

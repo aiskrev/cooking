@@ -56,17 +56,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "06-bosam-stapka-6.webp": {
-      "sourceName": "ChatGPT Image Dec 2, 2026, 11_31_09 AM-8.webp",
-      "sourceSha256": "cd0563d64e205da5313a3f3a17d19f39110c637d0dfe8d5a314ad1de5384b657",
-      "sourceIdx": 16082,
-      "sourceBytes": 1895494,
-      "sourceSize": "1448x1086",
-      "role": "step",
-      "batch": 16,
-      "confidence": "HIGH",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "07-dopalnitelen-1.webp": {
       "sourceName": "ChatGPT Image Dec 2, 2026, 11_31_04 AM-3.webp",
       "sourceSha256": "23f0069a78ae666e9e8de393060a110f3afe50e79c3e384911ba5b73b1561b05",
@@ -89,17 +78,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "09-dopalnitelen-3.webp": {
-      "sourceName": "ChatGPT Image Dec 2, 2026, 11_31_10 AM-9.webp",
-      "sourceSha256": "89731559162492cafaea72270ddf5798a1a124ab9a094773421705ea4f1dd1a8",
-      "sourceIdx": 16083,
-      "sourceBytes": 1906804,
-      "sourceSize": "1448x1086",
-      "role": "extra",
-      "batch": 16,
-      "confidence": "HIGH",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "10-gotovo-yastie.webp": {
       "sourceName": "ChatGPT Image Dec 2, 2026, 11_31_11 AM-10.webp",
       "sourceSha256": "152f7e3e271db174a6d2144ac74273766b7457990e4ee60c1f4fc27dd9a91b2a",
@@ -114,5 +92,19 @@
   },
   "generatedHash": "a86868573438862fcd4db5a449a75af40f030737063cf84c32b4db3eefe8b3e9",
   "excludedSources": [],
-  "importedAt": "2026-12-02T11:26:22.866Z"
+  "importedAt": "2026-12-02T11:26:22.866Z",
+  "removedDuplicates": [
+    {
+      "file": "06-bosam-stapka-6.webp",
+      "sourceName": "ChatGPT Image Dec 2, 2026, 11_31_09 AM-8.webp",
+      "sourceSha256": "cd0563d64e205da5313a3f3a17d19f39110c637d0dfe8d5a314ad1de5384b657",
+      "duplicateOf": "10-gotovo-yastie.webp"
+    },
+    {
+      "file": "09-dopalnitelen-3.webp",
+      "sourceName": "ChatGPT Image Dec 2, 2026, 11_31_10 AM-9.webp",
+      "sourceSha256": "89731559162492cafaea72270ddf5798a1a124ab9a094773421705ea4f1dd1a8",
+      "duplicateOf": "10-gotovo-yastie.webp"
+    }
+  ]
 }

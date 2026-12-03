@@ -25,6 +25,7 @@ difficulty: Intermediate
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Sarmi — sauerkraut rolls with chicken mince and yogurt: Cabbage rolls in an orange sauce in an orange clay bowl, topped with cold yogurt and garnished with dill and a long stalk of spring onion"
     caption: The finished dish
     provenance: Снимка с непотвърден произход (интернет/Facebook), добавена по решение на собственика; не е генерирана с ИИ; авторът и правата не са потвърдени

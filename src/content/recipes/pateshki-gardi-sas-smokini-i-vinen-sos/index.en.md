@@ -26,21 +26,15 @@ difficulty: Intermediate
 cover: 02-gotovo-yastie.webp
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Duck breast: Photograph from the post (2)"
     caption: Photograph from the post (2)
     session: Photo session 7 (November 2026)
   02-gotovo-yastie.webp:
+    order: 1
     alt: "Duck breast: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)
-  03-dopalnitelen-2.webp:
-    alt: "Duck breast with figs and wine sauce: The finished dish on the plate"
-    caption: "The finished dish on the plate"
-    session: "Additional session"
-  04-dopalnitelen-3.webp:
-    alt: "Duck breast with figs and wine sauce: The finished dish on the plate (2)"
-    caption: "The finished dish on the plate (2)"
-    session: "Additional session"
 ingredients:
   - items:
       - name: duck breasts

@@ -24,21 +24,27 @@ difficulty: Intermediate
 cover: 06-kartofeno-stapka-6.webp
 photos:
   01-kartofeno-stapka-1.webp:
+    order: 2
     alt: "French-style mashed potatoes: The ingredients for the mash"
     caption: The ingredients for the mash
   02-kartofeno-stapka-2.webp:
+    order: 3
     alt: "French-style mashed potatoes: Boiling the potatoes"
     caption: Boiling the potatoes
   03-kartofeno-stapka-3.webp:
+    order: 4
     alt: "French-style mashed potatoes: Ricing the potatoes"
     caption: Ricing the potatoes
   04-kartofeno-stapka-4.webp:
+    order: 5
     alt: "French-style mashed potatoes: Beating in the butter"
     caption: Beating in the butter
   05-kartofeno-stapka-5.webp:
+    order: 6
     alt: "French-style mashed potatoes: Pouring in the hot milk"
     caption: Pouring in the hot milk
   06-kartofeno-stapka-6.webp:
+    order: 1
     alt: "French-style mashed potatoes: The mash, served"
     caption: The mash, served
 mise:

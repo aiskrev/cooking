@@ -26,36 +26,47 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-teleshki-stapka-1.webp:
+    order: 2
     alt: "Beef guvech: The ingredients for the beef guvech"
     caption: The ingredients for the beef guvech
   02-teleshki-stapka-2.webp:
+    order: 3
     alt: "Beef guvech: Cutting the beef"
     caption: Cutting the beef
   03-teleshki-stapka-3.webp:
+    order: 4
     alt: "Beef guvech: The chopped vegetables"
     caption: The chopped vegetables
   04-teleshki-stapka-4.webp:
+    order: 11
     alt: "Beef guvech: Searing the pieces of beef"
     caption: Searing the pieces of beef
   05-teleshki-stapka-5.webp:
+    order: 6
     alt: "Beef guvech: The meat and the vegetables in the guvech"
     caption: The meat and the vegetables in the guvech
   06-teleshki-stapka-6.webp:
+    order: 7
     alt: "Beef guvech: Pouring in the wine and the stock"
     caption: Pouring in the wine and the stock
   07-teleshki-stapka-7.webp:
+    order: 8
     alt: "Beef guvech: The guvech in the oven"
     caption: The guvech in the oven
   08-teleshki-stapka-8.webp:
+    order: 5
     alt: "Beef guvech: Opening the hot guvech"
     caption: Opening the hot guvech
   09-teleshki-stapka-9.webp:
+    order: 10
     alt: "Beef guvech: The guvech, served with the sauce"
     caption: The guvech, served with the sauce
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Beef guvech: The finished dish"
     caption: The finished dish
   11-dopalnitelen-1.webp:
+    order: 9
     alt: "Beef guvech: Beef with carrots and peppers in a clay pot, with red wine (second photo session)"
     caption: Beef with carrots and peppers in a clay pot, with red wine (second photo session)
     session: Photo session 2 (May–June 2026)

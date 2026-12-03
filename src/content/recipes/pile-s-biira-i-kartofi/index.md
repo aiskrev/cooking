@@ -24,18 +24,23 @@ difficulty: "лесна"
 cover: "05-pile-stapka-6.webp"
 photos:
   01-pile-stapka-1.webp:
+    order: 2
     alt: "Пиле с бира и картофи: Съставките за пилето с бира"
     caption: "Съставките за пилето с бира"
   02-pile-stapka-2.webp:
+    order: 3
     alt: "Пиле с бира и картофи: Натриване на пилето с подправките"
     caption: "Натриване на пилето с подправките"
   03-pile-stapka-3.webp:
+    order: 4
     alt: "Пиле с бира и картофи: Наливане на бирата в тавата"
     caption: "Наливане на бирата в тавата"
   04-pile-stapka-5.webp:
+    order: 5
     alt: "Пиле с бира и картофи: Запечените картофи"
     caption: "Запечените картофи"
   05-pile-stapka-6.webp:
+    order: 1
     alt: "Пиле с бира и картофи: Сервираното пиле"
     caption: "Сервираното пиле"
 mise:

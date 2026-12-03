@@ -26,21 +26,27 @@ difficulty: Intermediate
 cover: 06-rodopski-stapka-6.webp
 photos:
   01-rodopski-stapka-1.webp:
+    order: 2
     alt: "Rhodope patatnik: The ingredients for the patatnik"
     caption: The ingredients for the patatnik
   02-rodopski-stapka-2.webp:
+    order: 3
     alt: "Rhodope patatnik: Grating the potatoes"
     caption: Grating the potatoes
   03-rodopski-stapka-3.webp:
+    order: 4
     alt: "Rhodope patatnik: Squeezing the grated potatoes"
     caption: Squeezing the grated potatoes
   04-rodopski-stapka-4.webp:
+    order: 5
     alt: "Rhodope patatnik: Mixing with the cheese and the spearmint"
     caption: Mixing with the cheese and the spearmint
   05-rodopski-stapka-5.webp:
+    order: 6
     alt: "Rhodope patatnik: Pressing the mixture into the cast-iron pan"
     caption: Pressing the mixture into the cast-iron pan
   06-rodopski-stapka-6.webp:
+    order: 1
     alt: "Rhodope patatnik: The crisp patatnik"
     caption: The crisp patatnik
 mise:

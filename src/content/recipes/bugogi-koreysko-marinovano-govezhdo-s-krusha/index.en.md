@@ -27,42 +27,47 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-bugogi-stapka-1.webp:
+    order: 2
     alt: "Bulgogi – Korean Marinated Beef: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-bugogi-stapka-2.webp:
+    order: 3
     alt: "Bulgogi – Korean Marinated Beef: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-bugogi-stapka-3.webp:
+    order: 4
     alt: "Bulgogi – Korean Marinated Beef: Make the marinade"
     caption: Make the marinade
     session: Photo session 8 (December 2026)
   04-bugogi-stapka-4.webp:
+    order: 5
     alt: "Bulgogi – Korean Marinated Beef: Marinate the meat"
     caption: Marinate the meat
     session: Photo session 8 (December 2026)
   05-bugogi-stapka-5.webp:
+    order: 6
     alt: "Bulgogi – Korean Marinated Beef: Stir-fry over high heat"
     caption: Stir-fry over high heat
     session: Photo session 8 (December 2026)
   06-bugogi-stapka-6.webp:
+    order: 7
     alt: "Bulgogi – Korean Marinated Beef: Plate and serve"
     caption: Plate and serve
     session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 8
     alt: "Bulgogi – Korean Marinated Beef: The caramelised meat up close"
     caption: The caramelised meat up close
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 9
     alt: "Bulgogi – Korean Marinated Beef: A portion of bulgogi"
     caption: A portion of bulgogi
     session: Photo session 8 (December 2026)
-  09-dopalnitelen-3.webp:
-    alt: "Bulgogi – Korean Marinated Beef: Sprinkling with spring onion"
-    caption: Sprinkling with spring onion
-    session: Photo session 8 (December 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Bulgogi – Korean Marinated Beef: The finished bulgogi"
     caption: The finished bulgogi
     session: Photo session 8 (December 2026)

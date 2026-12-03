@@ -29,42 +29,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-pecheno-stapka-1.webp:
+    order: 3
     alt: "Whole roasted celeriac with wild mushrooms: Mise en place: celeriac root, wild mushrooms, hazelnuts and truffle"
     caption: "Mise en place: celeriac root, wild mushrooms, hazelnuts and truffle"
     session: Photo session 3 (November 2026)
   02-pecheno-stapka-2.webp:
+    order: 4
     alt: "Whole roasted celeriac with wild mushrooms: The chef peeling a celeriac root on the board"
     caption: The chef peeling a celeriac root on the board
     session: Photo session 3 (November 2026)
   03-pecheno-stapka-3.webp:
+    order: 5
     alt: "Whole roasted celeriac with wild mushrooms: Roast celeriac in a tray with mushrooms"
     caption: Roast celeriac in a tray with mushrooms
     session: Photo session 3 (November 2026)
   04-pecheno-stapka-4.webp:
+    order: 6
     alt: "Whole roasted celeriac with wild mushrooms: Mushrooms and hazelnuts on the counter"
     caption: Mushrooms and hazelnuts on the counter
     session: Photo session 3 (November 2026)
   05-pecheno-stapka-5.webp:
+    order: 7
     alt: "Whole roasted celeriac with wild mushrooms: Mushroom and stock sauce in a copper pot"
     caption: Mushroom and stock sauce in a copper pot
     session: Photo session 3 (November 2026)
   06-pecheno-stapka-6.webp:
+    order: 8
     alt: "Whole roasted celeriac with wild mushrooms: A cut of the roasted celeriac – fibrous centre"
     caption: A cut of the roasted celeriac – fibrous centre
     session: Photo session 3 (November 2026)
   07-pecheno-stapka-7.webp:
+    order: 10
     alt: "Whole roasted celeriac with wild mushrooms: Plating the roasted celeriac with mushrooms and truffle"
     caption: Plating the roasted celeriac with mushrooms and truffle
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 2
     alt: "Whole roasted celeriac with wild mushrooms: Celeriac root with wild mushrooms and seasonings"
     caption: Celeriac root with wild mushrooms and seasonings
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 9
     alt: "Whole roasted celeriac with wild mushrooms: Close-up of roasted celeriac with mushrooms"
     caption: Close-up of roasted celeriac with mushrooms
     session: Photo session 3 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Whole roasted celeriac with wild mushrooms: Roasted celeriac with wild mushrooms and truffle on a dark plate"
     caption: Roasted celeriac with wild mushrooms and truffle on a dark plate
     session: Photo session 3 (November 2026)

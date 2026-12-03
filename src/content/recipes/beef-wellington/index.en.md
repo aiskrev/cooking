@@ -26,27 +26,35 @@ difficulty: Advanced
 cover: 08-beef-stapka-8.webp
 photos:
   01-beef-stapka-1.webp:
+    order: 2
     alt: "Beef Wellington: The ingredients for the Beef Wellington"
     caption: The ingredients for the Beef Wellington
   02-beef-stapka-2.webp:
+    order: 3
     alt: "Beef Wellington: Searing the fillet"
     caption: Searing the fillet
   03-beef-stapka-3.webp:
+    order: 4
     alt: "Beef Wellington: The mushroom duxelles in the pan"
     caption: The mushroom duxelles in the pan
   04-beef-stapka-4.webp:
+    order: 5
     alt: "Beef Wellington: Wrapping in prosciutto and duxelles"
     caption: Wrapping in prosciutto and duxelles
   05-beef-stapka-5.webp:
+    order: 6
     alt: "Beef Wellington: The roll wrapped in pastry"
     caption: The roll wrapped in pastry
   06-beef-stapka-6.webp:
+    order: 7
     alt: "Beef Wellington: The baked roll"
     caption: The baked roll
   07-beef-stapka-7.webp:
+    order: 8
     alt: "Beef Wellington: The sliced roll on the board"
     caption: The sliced roll on the board
   08-beef-stapka-8.webp:
+    order: 1
     alt: "Beef Wellington: The Beef Wellington, served with the wine sauce"
     caption: The Beef Wellington, served with the wine sauce
 mise:

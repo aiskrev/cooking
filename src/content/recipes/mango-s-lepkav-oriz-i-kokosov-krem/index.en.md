@@ -26,42 +26,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-mango-stapka-1.webp:
+    order: 2
     alt: "Mango Sticky Rice: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-mango-stapka-2.webp:
+    order: 3
     alt: "Mango Sticky Rice: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-mango-stapka-3.webp:
+    order: 4
     alt: "Mango Sticky Rice: Steam the rice"
     caption: Steam the rice
     session: Photo session 8 (December 2026)
   04-mango-stapka-4.webp:
+    order: 5
     alt: "Mango Sticky Rice: Soak the rice in coconut milk"
     caption: Soak the rice in coconut milk
     session: Photo session 8 (December 2026)
   05-mango-stapka-5.webp:
+    order: 6
     alt: "Mango Sticky Rice: Slice the mango"
     caption: Slice the mango
     session: Photo session 8 (December 2026)
   06-mango-stapka-6.webp:
+    order: 8
     alt: "Mango Sticky Rice: Plate and serve"
     caption: Plate and serve
     session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 9
     alt: "Mango Sticky Rice: The sticky rice up close"
     caption: The sticky rice up close
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 10
     alt: "Mango Sticky Rice: The mango and rice up close"
     caption: The mango and rice up close
     session: Photo session 8 (December 2026)
   09-dopalnitelen-3.webp:
+    order: 7
     alt: "Mango Sticky Rice: Drizzling with coconut cream"
     caption: Drizzling with coconut cream
     session: Photo session 8 (December 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Mango Sticky Rice: The finished dessert"
     caption: The finished dessert
     session: Photo session 8 (December 2026)

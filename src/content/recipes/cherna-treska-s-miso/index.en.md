@@ -25,21 +25,27 @@ difficulty: Intermediate
 cover: 06-cherna-stapka-6.webp
 photos:
   01-cherna-stapka-1.webp:
+    order: 2
     alt: "Miso-glazed black cod: The ingredients for the miso cod"
     caption: The ingredients for the miso cod
   02-cherna-stapka-2.webp:
+    order: 3
     alt: "Miso-glazed black cod: The miso marinade on the hob"
     caption: The miso marinade on the hob
   03-cherna-stapka-3.webp:
+    order: 4
     alt: "Miso-glazed black cod: Marinating the fish"
     caption: Marinating the fish
   04-cherna-stapka-4.webp:
+    order: 5
     alt: "Miso-glazed black cod: The fish under the grill"
     caption: The fish under the grill
   05-cherna-stapka-5.webp:
+    order: 6
     alt: "Miso-glazed black cod: Arranging the fish"
     caption: Arranging the fish
   06-cherna-stapka-6.webp:
+    order: 1
     alt: "Miso-glazed black cod: The finished miso cod, served"
     caption: The finished miso cod, served
 mise:

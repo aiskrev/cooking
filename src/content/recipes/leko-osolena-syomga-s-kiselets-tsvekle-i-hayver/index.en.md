@@ -30,42 +30,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-leko-stapka-1.webp:
+    order: 2
     alt: "Lightly cured salmon: The ingredients: salmon fillet, beetroot, sorrel, cream and salmon roe"
     caption: "The ingredients: salmon fillet, beetroot, sorrel, cream and salmon roe"
     session: Photo session 5 (November 2026)
   02-leko-stapka-2.webp:
+    order: 3
     alt: "Lightly cured salmon: Mise en place: the cure, salmon on a tray, beetroot, cream and roe"
     caption: "Mise en place: the cure, salmon on a tray, beetroot, cream and roe"
     session: Photo session 5 (November 2026)
   03-leko-stapka-3.webp:
+    order: 4
     alt: "Lightly cured salmon: Sprinkling the cure over the fillet"
     caption: Sprinkling the cure over the fillet
     session: Photo session 5 (November 2026)
   04-leko-stapka-4.webp:
+    order: 5
     alt: "Lightly cured salmon: Roasted beetroot, slices and a velvety beetroot purée"
     caption: Roasted beetroot, slices and a velvety beetroot purée
     session: Photo session 5 (November 2026)
   05-leko-stapka-5.webp:
+    order: 6
     alt: "Lightly cured salmon: Piping the cultured cream, and the salmon roe"
     caption: Piping the cultured cream, and the salmon roe
     session: Photo session 5 (November 2026)
   06-leko-stapka-6.webp:
+    order: 7
     alt: "Lightly cured salmon: The base: beetroot purée, beetroot wedges and cream"
     caption: "The base: beetroot purée, beetroot wedges and cream"
     session: Photo session 5 (November 2026)
   07-leko-stapka-7.webp:
+    order: 8
     alt: "Lightly cured salmon: Placing the salmon on the base"
     caption: Placing the salmon on the base
     session: Photo session 5 (November 2026)
   08-leko-stapka-8.webp:
+    order: 9
     alt: "Lightly cured salmon: Salmon roe, cream and sorrel on the fish"
     caption: Salmon roe, cream and sorrel on the fish
     session: Photo session 5 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 10
     alt: "Lightly cured salmon: Close-up of the salmon with roe, cream and beetroot"
     caption: Close-up of the salmon with roe, cream and beetroot
     session: Photo session 5 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Lightly cured salmon: The finished plate: lightly cured salmon with beetroot, sorrel, cream and roe"
     caption: "The finished plate: lightly cured salmon with beetroot, sorrel, cream and roe"
     session: Photo session 5 (November 2026)

@@ -24,21 +24,27 @@ difficulty: Intermediate
 cover: 06-banitsa-stapka-6.webp
 photos:
   01-banitsa-stapka-1.webp:
+    order: 2
     alt: "Onion banitsa: The ingredients for the onion banitsa"
     caption: The ingredients for the onion banitsa
   02-banitsa-stapka-2.webp:
+    order: 4
     alt: "Onion banitsa: The balls of dough, ready for rolling"
     caption: The balls of dough, ready for rolling
   03-banitsa-stapka-3.webp:
+    order: 5
     alt: "Onion banitsa: The onion filling"
     caption: The onion filling
   04-banitsa-stapka-4.webp:
+    order: 3
     alt: "Onion banitsa: The filling on the sheet"
     caption: The filling on the sheet
   05-banitsa-stapka-5.webp:
+    order: 6
     alt: "Onion banitsa: The banitsa in the masonry oven"
     caption: The banitsa in the masonry oven
   06-banitsa-stapka-6.webp:
+    order: 1
     alt: "Onion banitsa: A piece of onion banitsa"
     caption: A piece of onion banitsa
 mise:

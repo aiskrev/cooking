@@ -29,26 +29,32 @@ difficulty: Intermediate
 cover: 06-ohlyuvi-stapka-6.webp
 photos:
   01-ohlyuvi-stapka-1.webp:
+    order: 3
     alt: "Burgundy-style snails: The ingredients: snails, butter, lemon, garlic and parsley"
     caption: "The ingredients: snails, butter, lemon, garlic and parsley"
     session: Photo session 6 (November 2026)
   02-ohlyuvi-stapka-2.webp:
+    order: 2
     alt: "Burgundy-style snails: Cleaned snails, brioche and white wine"
     caption: Cleaned snails, brioche and white wine
     session: Photo session 6 (November 2026)
   03-ohlyuvi-stapka-3.webp:
+    order: 4
     alt: "Burgundy-style snails: Drying the snails"
     caption: Drying the snails
     session: Photo session 6 (November 2026)
   04-ohlyuvi-stapka-4.webp:
+    order: 5
     alt: "Burgundy-style snails: Roasted garlic purée, herb oil and toasted brioche"
     caption: Roasted garlic purée, herb oil and toasted brioche
     session: Photo session 6 (November 2026)
   05-ohlyuvi-stapka-5.webp:
+    order: 6
     alt: "Burgundy-style snails: Whisking the brown butter sauce"
     caption: Whisking the brown butter sauce
     session: Photo session 6 (November 2026)
   06-ohlyuvi-stapka-6.webp:
+    order: 1
     alt: "Burgundy-style snails: The snails in butter with garlic and parsley"
     caption: The snails in butter with garlic and parsley
     session: Photo session 6 (November 2026)

@@ -32,50 +32,62 @@ difficulty: Intermediate
 cover: 11-gotovo-yastie.webp
 photos:
   01-sardini-stapka-1.webp:
+    order: 2
     alt: "Sardines with tomato essence: The ingredients: sardines on ice, tomatoes, almonds and herbs"
     caption: "The ingredients: sardines on ice, tomatoes, almonds and herbs"
     session: Photo session 6 (November 2026)
   02-sardini-stapka-2.webp:
+    order: 8
     alt: "Sardines with tomato essence: The tomato essence and the basil oil"
     caption: The tomato essence and the basil oil
     session: Photo session 6 (November 2026)
   03-sardini-stapka-3.webp:
+    order: 12
     alt: "Sardines with tomato essence: Straining the essence through muslin"
     caption: Straining the essence through muslin
     session: Photo session 6 (November 2026)
   04-sardini-stapka-4.webp:
+    order: 4
     alt: "Sardines with tomato essence: Mise en place for the sardines"
     caption: Mise en place for the sardines
     session: Photo session 6 (November 2026)
   05-sardini-stapka-5.webp:
+    order: 5
     alt: "Sardines with tomato essence: Filleting the sardines"
     caption: Filleting the sardines
     session: Photo session 6 (November 2026)
   06-sardini-stapka-6.webp:
+    order: 6
     alt: "Sardines with tomato essence: Trimming the fillets"
     caption: Trimming the fillets
     session: Photo session 6 (November 2026)
   07-sardini-stapka-7.webp:
+    order: 11
     alt: "Sardines with tomato essence: Roasted tomatoes and almond cream"
     caption: Roasted tomatoes and almond cream
     session: Photo session 6 (November 2026)
   08-sardini-stapka-8.webp:
+    order: 10
     alt: "Sardines with tomato essence: Searing the sardines in hot olive oil"
     caption: Searing the sardines in hot olive oil
     session: Photo session 6 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 3
     alt: "Sardines with tomato essence: Fresh sardines with tomatoes and almonds"
     caption: Fresh sardines with tomatoes and almonds
     session: Photo session 6 (November 2026)
   10-dopalnitelen-2.webp:
+    order: 7
     alt: "Sardines with tomato essence: Smoky tomatoes and almond cream"
     caption: Smoky tomatoes and almond cream
     session: Photo session 6 (November 2026)
   11-gotovo-yastie.webp:
+    order: 1
     alt: "Sardines with tomato essence: Sardines with crisp skin in the pan"
     caption: Sardines with crisp skin in the pan
     session: Photo session 6 (November 2026)
   12-dopalnitelen-3.webp:
+    order: 9
     alt: "Sardines with Roasted Tomatoes, Almond Cream, Tomato Essence and Basil Oil: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"

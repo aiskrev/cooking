@@ -25,53 +25,68 @@ difficulty: "средна"
 cover: "15-gotovo-yastie.webp"
 photos:
   01-kebapcheta-stapka-1.webp:
+    order: 2
     alt: "Кебапчета на скара: Съставките за кебапчетата"
     caption: "Съставките за кебапчетата"
   02-kebapcheta-stapka-2.webp:
+    order: 6
     alt: "Кебапчета на скара: Подправяне на каймата"
     caption: "Подправяне на каймата"
   03-kebapcheta-stapka-3.webp:
+    order: 8
     alt: "Кебапчета на скара: Месене на каймата с ръце"
     caption: "Месене на каймата с ръце"
   04-kebapcheta-stapka-4.webp:
+    order: 10
     alt: "Кебапчета на скара: Оформените кебапчета"
     caption: "Оформените кебапчета"
   05-kebapcheta-stapka-5.webp:
+    order: 11
     alt: "Кебапчета на скара: Кебапчетата в тавата, готови за скарата"
     caption: "Кебапчетата в тавата, готови за скарата"
   06-kebapcheta-stapka-6.webp:
+    order: 12
     alt: "Кебапчета на скара: Жарта под скарата"
     caption: "Жарта под скарата"
   07-kebapcheta-stapka-7.webp:
+    order: 13
     alt: "Кебапчета на скара: Нагорещената решетка над въглените"
     caption: "Нагорещената решетка над въглените"
   08-kebapcheta-stapka-8.webp:
+    order: 14
     alt: "Кебапчета на скара: Кебапчетата на скарата"
     caption: "Кебапчетата на скарата"
   09-kebapcheta-stapka-9.webp:
+    order: 15
     alt: "Кебапчета на скара: Изпечените кебапчета над жарта"
     caption: "Изпечените кебапчета над жарта"
   10-dopalnitelen-1.webp:
+    order: 3
     alt: "Кебапчета на скара: Съставките – втори кадър"
     caption: "Съставките – втори кадър"
     session: "Дубъл на същата сесия"
   11-dopalnitelen-2.webp:
+    order: 4
     alt: "Кебапчета на скара: Съставките – трети кадър"
     caption: "Съставките – трети кадър"
     session: "Дубъл на същата сесия"
   12-dopalnitelen-3.webp:
+    order: 5
     alt: "Кебапчета на скара: Подготовка за скарата"
     caption: "Подготовка за скарата"
     session: "Дубъл на същата сесия"
   13-dopalnitelen-4.webp:
+    order: 7
     alt: "Кебапчета на скара: Подправянето – втори кадър"
     caption: "Подправянето – втори кадър"
     session: "Дубъл на същата сесия"
   14-dopalnitelen-5.webp:
+    order: 9
     alt: "Кебапчета на скара: Месенето – втори кадър"
     caption: "Месенето – втори кадър"
     session: "Дубъл на същата сесия"
   15-gotovo-yastie.webp:
+    order: 1
     alt: "Кебапчета на скара: Готовото ястие"
     caption: "Готовото ястие"
 mise:

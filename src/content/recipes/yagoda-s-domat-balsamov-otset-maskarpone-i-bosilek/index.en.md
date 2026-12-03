@@ -27,42 +27,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-yagoda-stapka-1.webp:
+    order: 2
     alt: "Strawberry: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-yagoda-stapka-2.webp:
+    order: 3
     alt: "Strawberry: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-yagoda-stapka-3.webp:
+    order: 4
     alt: "Strawberry: Strawberries"
     caption: Strawberries
     session: Photo session 7 (November 2026)
   04-yagoda-stapka-4.webp:
+    order: 5
     alt: "Strawberry: Tomato"
     caption: Tomato
     session: Photo session 7 (November 2026)
   05-yagoda-stapka-5.webp:
+    order: 6
     alt: "Strawberry: Mascarpone"
     caption: Mascarpone
     session: Photo session 7 (November 2026)
   06-yagoda-stapka-6.webp:
+    order: 8
     alt: "Strawberry: Serve"
     caption: Serve
     session: Photo session 7 (November 2026)
   07-dopalnitelen-1.webp:
+    order: 7
     alt: "Strawberry: Balsamic and basil oil"
     caption: Balsamic and basil oil
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 9
     alt: "Strawberry: The tomato gel up close"
     caption: The tomato gel up close
     session: Photo session 7 (November 2026)
   09-dopalnitelen-3.webp:
+    order: 10
     alt: "Strawberry: Strawberry and mascarpone up close"
     caption: Strawberry and mascarpone up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Strawberry: The finished strawberry and tomato dessert"
     caption: The finished strawberry and tomato dessert
     session: Photo session 7 (November 2026)

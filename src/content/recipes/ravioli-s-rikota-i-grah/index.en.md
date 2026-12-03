@@ -24,21 +24,27 @@ difficulty: Advanced
 cover: 06-ravioli-stapka-6.webp
 photos:
   01-ravioli-stapka-1.webp:
+    order: 2
     alt: "Ricotta and pea ravioli: The ingredients for the ravioli"
     caption: The ingredients for the ravioli
   02-ravioli-stapka-2.webp:
+    order: 3
     alt: "Ricotta and pea ravioli: Rolling out the pasta dough"
     caption: Rolling out the pasta dough
   03-ravioli-stapka-3.webp:
+    order: 4
     alt: "Ricotta and pea ravioli: Shaping the ravioli"
     caption: Shaping the ravioli
   04-ravioli-stapka-4.webp:
+    order: 5
     alt: "Ricotta and pea ravioli: Cooking the ravioli"
     caption: Cooking the ravioli
   05-ravioli-stapka-5.webp:
+    order: 6
     alt: "Ricotta and pea ravioli: The brown butter in the pan"
     caption: The brown butter in the pan
   06-ravioli-stapka-6.webp:
+    order: 1
     alt: "Ricotta and pea ravioli: The ravioli, served with the peas"
     caption: The ravioli, served with the peas
 mise:

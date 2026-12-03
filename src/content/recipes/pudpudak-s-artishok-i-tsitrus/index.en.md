@@ -27,50 +27,62 @@ difficulty: Intermediate
 cover: 07-pudpudak-stapka-7.webp
 photos:
   01-pudpudak-stapka-1.webp:
+    order: 2
     alt: "Roast quail with artichoke: Mise en place: quails, artichokes, citrus and butter"
     caption: "Mise en place: quails, artichokes, citrus and butter"
     session: Photo session 3 (November 2026)
   02-pudpudak-stapka-2.webp:
+    order: 5
     alt: "Roast quail with artichoke: The chef preparing the quails on the board"
     caption: The chef preparing the quails on the board
     session: Photo session 3 (November 2026)
   03-pudpudak-stapka-3.webp:
+    order: 6
     alt: "Roast quail with artichoke: Quails, butter and seasonings on the board"
     caption: Quails, butter and seasonings on the board
     session: Photo session 3 (November 2026)
   04-pudpudak-stapka-4.webp:
+    order: 7
     alt: "Roast quail with artichoke: Quails seared with herb butter"
     caption: Quails seared with herb butter
     session: Photo session 3 (November 2026)
   05-pudpudak-stapka-5.webp:
+    order: 8
     alt: "Roast quail with artichoke: Basting the quails with butter in the pan"
     caption: Basting the quails with butter in the pan
     session: Photo session 3 (November 2026)
   06-pudpudak-stapka-6.webp:
+    order: 12
     alt: "Roast quail with artichoke: Glossy sauce in a pot, spooned over roasted artichoke"
     caption: Glossy sauce in a pot, spooned over roasted artichoke
     session: Photo session 3 (November 2026)
   07-pudpudak-stapka-7.webp:
+    order: 1
     alt: "Roast quail with artichoke: Roast quail and artichoke arranged on a dark plate"
     caption: Roast quail and artichoke arranged on a dark plate
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 3
     alt: "Roast quail with artichoke: Mise en place with quails and citrus"
     caption: Mise en place with quails and citrus
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 4
     alt: "Roast quail with artichoke: Quails with vegetables and herbs on a tray"
     caption: Quails with vegetables and herbs on a tray
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 9
     alt: "Roast quail with artichoke: Two quails in butter with garlic"
     caption: Two quails in butter with garlic
     session: Photo session 3 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 10
     alt: "Roast quail with artichoke: A quail basted with butter in a pan"
     caption: A quail basted with butter in a pan
     session: Photo session 3 (November 2026)
   12-dopalnitelen-5.webp:
+    order: 11
     alt: "Roast quail with artichoke: Citrus sauce and orange in a copper pot"
     caption: Citrus sauce and orange in a copper pot
     session: Photo session 3 (November 2026)

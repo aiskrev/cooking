@@ -26,6 +26,7 @@ difficulty: Intermediate
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Lamb with spring greens: Lamb with spring greens and liaison, garnished with edible flowers"
     caption: Lamb with spring greens and liaison, garnished with edible flowers
 mise:

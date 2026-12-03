@@ -27,45 +27,55 @@ cookTime: 40
 restTime: 5
 servings: 2
 difficulty: Advanced
-cover: 10-gotovo-yastie.webp
+cover: "09-dopalnitelen-2.webp"
 photos:
   01-agneshko-stapka-1.webp:
+    order: 2
     alt: "Lamb loin with artichoke: The ingredients: lamb loin, artichoke, peas, anchovy and rosemary"
     caption: "The ingredients: lamb loin, artichoke, peas, anchovy and rosemary"
     session: Photo session 7 (November 2026)
   02-agneshko-stapka-2.webp:
+    order: 3
     alt: "Lamb loin with artichoke: Trimmed artichoke hearts, portioned lamb and peas"
     caption: Trimmed artichoke hearts, portioned lamb and peas
     session: Photo session 7 (November 2026)
   03-agneshko-stapka-3.webp:
+    order: 4
     alt: "Lamb loin with artichoke: Drying the lamb loin"
     caption: Drying the lamb loin
     session: Photo session 7 (November 2026)
   04-agneshko-stapka-4.webp:
+    order: 7
     alt: "Lamb loin with artichoke: Searing the lamb loin"
     caption: Searing the lamb loin
     session: Photo session 7 (November 2026)
   05-agneshko-stapka-5.webp:
+    order: 8
     alt: "Lamb loin with artichoke: Braising the artichoke and blending the peas"
     caption: Braising the artichoke and blending the peas
     session: Photo session 7 (November 2026)
   06-agneshko-stapka-6.webp:
+    order: 5
     alt: "Lamb loin with artichoke: The rosemary jus with shallot and anchovy"
     caption: The rosemary jus with shallot and anchovy
     session: Photo session 7 (November 2026)
   07-agneshko-stapka-7.webp:
+    order: 10
     alt: "Lamb loin with artichoke: Spooning the jus around the lamb"
     caption: Spooning the jus around the lamb
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 9
     alt: "Lamb loin with artichoke: Basting the lamb with foaming butter"
     caption: Basting the lamb with foaming butter
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 1
     alt: "Lamb loin with artichoke: The finished dish up close"
     caption: The finished dish up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 6
     alt: "Lamb loin with artichoke: The finished dish: lamb loin with artichoke, peas and rosemary jus"
     caption: "The finished dish: lamb loin with artichoke, peas and rosemary jus"
     session: Photo session 7 (November 2026)

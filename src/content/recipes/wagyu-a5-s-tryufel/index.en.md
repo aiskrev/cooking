@@ -29,86 +29,107 @@ difficulty: Advanced
 cover: 09-wagyu-stapka-9.webp
 photos:
   01-wagyu-stapka-1.webp:
+    order: 2
     alt: "A5 Wagyu with black truffle: The ingredients for the wagyu: meat, celeriac, leek, bone marrow, truffle, shallot and wine"
     caption: "The ingredients for the wagyu: meat, celeriac, leek, bone marrow, truffle, shallot and wine"
     session: Photo session 3 (November 2026)
   02-wagyu-stapka-2.webp:
+    order: 16
     alt: "A5 Wagyu with black truffle: Trimming the wagyu steak on the chopping board"
     caption: Trimming the wagyu steak on the chopping board
     session: Photo session 3 (November 2026)
   03-wagyu-stapka-3.webp:
+    order: 7
     alt: "A5 Wagyu with black truffle: Celeriac purée in a copper pot against the background of the mise en place"
     caption: Celeriac purée in a copper pot against the background of the mise en place
     session: Photo session 3 (November 2026)
   04-wagyu-stapka-4.webp:
+    order: 6
     alt: "A5 Wagyu with black truffle: Charred leek, celeriac purée and the ingredients for the sauce"
     caption: Charred leek, celeriac purée and the ingredients for the sauce
     session: Photo session 3 (November 2026)
   05-wagyu-stapka-5.webp:
+    order: 14
     alt: "A5 Wagyu with black truffle: Mise en place: celeriac purée, leeks in the pan and the black-garlic cream"
     caption: "Mise en place: celeriac purée, leeks in the pan and the black-garlic cream"
     session: Photo session 3 (November 2026)
   06-wagyu-stapka-6.webp:
+    order: 19
     alt: "A5 Wagyu with black truffle: Reducing the sauce with bone marrow in a steel pot"
     caption: Reducing the sauce with bone marrow in a steel pot
     session: Photo session 3 (November 2026)
   07-wagyu-stapka-7.webp:
+    order: 17
     alt: "A5 Wagyu with black truffle: The wagyu in the pan, basted with butter and thyme"
     caption: The wagyu in the pan, basted with butter and thyme
     session: Photo session 3 (November 2026)
   08-wagyu-stapka-8.webp:
+    order: 18
     alt: "A5 Wagyu with black truffle: The wagyu, basted with butter during searing"
     caption: The wagyu, basted with butter during searing
     session: Photo session 3 (November 2026)
   09-wagyu-stapka-9.webp:
+    order: 1
     alt: "A5 Wagyu with black truffle: The finished plate: wagyu, celeriac purée, leek, black-garlic purée, bordelaise and truffle"
     caption: "The finished plate: wagyu, celeriac purée, leek, black-garlic purée, bordelaise and truffle"
     session: Photo session 3 (November 2026)
   10-dopalnitelen-1.webp:
+    order: 3
     alt: "A5 Wagyu with black truffle: Wagyu with the ingredients for the garnishes and sauce – another angle on the mise en place"
     caption: Wagyu with the ingredients for the garnishes and sauce – another angle on the mise en place
     session: Photo session 3 (November 2026)
   11-dopalnitelen-2.webp:
+    order: 4
     alt: "A5 Wagyu with black truffle: Ingredients for the wagyu and garnishes laid out in metal trays"
     caption: Ingredients for the wagyu and garnishes laid out in metal trays
     session: Photo session 3 (November 2026)
   12-dopalnitelen-3.webp:
+    order: 5
     alt: "A5 Wagyu with black truffle: Mise en place from above: meat, truffle, butter and a kitchen knife"
     caption: "Mise en place from above: meat, truffle, butter and a kitchen knife"
     session: Photo session 3 (November 2026)
   13-dopalnitelen-4.webp:
+    order: 15
     alt: "A5 Wagyu with black truffle: Seasoning the steak with salt before searing"
     caption: Seasoning the steak with salt before searing
     session: Photo session 3 (November 2026)
   14-dopalnitelen-5.webp:
+    order: 20
     alt: "A5 Wagyu with black truffle: Glossy sauce with bone marrow, spooned"
     caption: Glossy sauce with bone marrow, spooned
     session: Photo session 3 (November 2026)
   15-dopalnitelen-6.webp:
+    order: 8
     alt: "A5 Wagyu with black truffle: Meat, bone marrow, truffle and vegetables on the counter – a wide shot"
     caption: Meat, bone marrow, truffle and vegetables on the counter – a wide shot
     session: Photo session 3 (November 2026)
   16-dopalnitelen-7.webp:
+    order: 9
     alt: "A5 Wagyu with black truffle: Mise en place with a salt cellar and a bowl of butter"
     caption: Mise en place with a salt cellar and a bowl of butter
     session: Photo session 3 (November 2026)
   17-dopalnitelen-8.webp:
+    order: 10
     alt: "A5 Wagyu with black truffle: Mise en place on a dark work surface"
     caption: Mise en place on a dark work surface
     session: Photo session 3 (November 2026)
   18-dopalnitelen-9.webp:
+    order: 11
     alt: "A5 Wagyu with black truffle: Meat, leeks and bone marrow laid out on the counter"
     caption: Meat, leeks and bone marrow laid out on the counter
     session: Photo session 3 (November 2026)
   19-dopalnitelen-10.webp:
+    order: 12
     alt: "A5 Wagyu with black truffle: Mise en place with shallot and truffle"
     caption: Mise en place with shallot and truffle
     session: Photo session 3 (November 2026)
   20-dopalnitelen-11.webp:
+    order: 13
     alt: "A5 Wagyu with black truffle: Salt over the meat in the mise en place"
     caption: Salt over the meat in the mise en place
     session: Photo session 3 (November 2026)
   21-dopalnitelen-12.webp:
+    order: 21
     alt: "A5 Wagyu with black truffle: Glossy sauce with bone marrow in a large pot"
     caption: Glossy sauce with bone marrow in a large pot
     session: Photo session 3 (November 2026)

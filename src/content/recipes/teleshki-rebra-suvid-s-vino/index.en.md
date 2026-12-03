@@ -25,21 +25,27 @@ difficulty: Advanced
 cover: 06-teleshki-stapka-6.webp
 photos:
   01-teleshki-stapka-1.webp:
+    order: 2
     alt: "Sous-vide beef ribs: The ingredients for the beef ribs"
     caption: The ingredients for the beef ribs
   02-teleshki-stapka-2.webp:
+    order: 4
     alt: "Sous-vide beef ribs: Sealing the ribs"
     caption: Sealing the ribs
   03-teleshki-stapka-3.webp:
+    order: 5
     alt: "Sous-vide beef ribs: The water bath at 68 °C"
     caption: The water bath at 68 °C
   04-teleshki-stapka-4.webp:
+    order: 3
     alt: "Sous-vide beef ribs: Searing the ribs"
     caption: Searing the ribs
   05-teleshki-stapka-5.webp:
+    order: 6
     alt: "Sous-vide beef ribs: Reducing the wine sauce"
     caption: Reducing the wine sauce
   06-teleshki-stapka-6.webp:
+    order: 1
     alt: "Sous-vide beef ribs: The ribs, served with the sauce and the mash"
     caption: The ribs, served with the sauce and the mash
 mise:

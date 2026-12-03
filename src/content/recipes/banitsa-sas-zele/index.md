@@ -26,6 +26,7 @@ difficulty: "средна"
 cover: "01-gotovo-yastie.webp"
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Баница със зеле: Разрязана баница със зелева плънка"
     caption: "Разрязана баница със зелева плънка"
 mise:

@@ -24,26 +24,32 @@ difficulty: Intermediate
 cover: 06-gotovo-yastie.webp
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Roast lamb – a classic Bulgarian recipe: Photograph from the post (2)"
     caption: Photograph from the post (2)
     session: Photo session 7 (November 2026)
   02-dopalnitelen-2.webp:
+    order: 3
     alt: "Roast lamb – a classic Bulgarian recipe: Photograph from the post (3)"
     caption: Photograph from the post (3)
     session: Photo session 7 (November 2026)
   03-dopalnitelen-3.webp:
+    order: 4
     alt: "Roast lamb – a classic Bulgarian recipe: Photograph from the post (4)"
     caption: Photograph from the post (4)
     session: Photo session 7 (November 2026)
   04-dopalnitelen-4.webp:
+    order: 5
     alt: "Roast lamb – a classic Bulgarian recipe: Photograph from the post (5)"
     caption: Photograph from the post (5)
     session: Photo session 7 (November 2026)
   05-dopalnitelen-5.webp:
+    order: 6
     alt: "Roast lamb – a classic Bulgarian recipe: Photograph from the post (6)"
     caption: Photograph from the post (6)
     session: Photo session 7 (November 2026)
   06-gotovo-yastie.webp:
+    order: 1
     alt: "Roast lamb – a classic Bulgarian recipe: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)

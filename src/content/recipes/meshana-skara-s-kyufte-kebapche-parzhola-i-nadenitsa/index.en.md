@@ -31,33 +31,43 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-meshana-stapka-1.webp:
+    order: 2
     alt: "Mixed grill: The ingredients: kyufte, kebapche, pork steak, sausage, pepper, onion and lyutenitsa"
     caption: "The ingredients: kyufte, kebapche, pork steak, sausage, pepper, onion and lyutenitsa"
   02-meshana-stapka-2.webp:
+    order: 3
     alt: "Mixed grill: The meat on a board with green pepper and lyutenitsa"
     caption: The meat on a board with green pepper and lyutenitsa
   03-meshana-stapka-3.webp:
+    order: 4
     alt: "Mixed grill: Shaping the kebapche"
     caption: Shaping the kebapche
   04-meshana-stapka-4.webp:
+    order: 5
     alt: "Mixed grill: Lighting the grill"
     caption: Lighting the grill
   05-meshana-stapka-5.webp:
+    order: 6
     alt: "Mixed grill: The meat and green pepper on the grill"
     caption: The meat and green pepper on the grill
   06-meshana-stapka-6.webp:
+    order: 7
     alt: "Mixed grill: Roasted peppers and onion beside the lyutenitsa"
     caption: Roasted peppers and onion beside the lyutenitsa
   07-meshana-stapka-7.webp:
+    order: 8
     alt: "Mixed grill: The steak, kyufte and kebapche almost done"
     caption: The steak, kyufte and kebapche almost done
   08-meshana-stapka-8.webp:
+    order: 9
     alt: "Mixed grill: The grilled meat on a painted ceramic plate"
     caption: The grilled meat on a painted ceramic plate
   09-meshana-stapka-9.webp:
+    order: 10
     alt: "Mixed grill: The mixed grill with roasted red peppers, lyutenitsa and onion"
     caption: The mixed grill with roasted red peppers, lyutenitsa and onion
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Mixed grill: The finished mixed grill with lyutenitsa, roasted pepper and onion"
     caption: The finished mixed grill with lyutenitsa, roasted pepper and onion
 mise:

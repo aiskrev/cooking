@@ -29,50 +29,62 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-pecheno-stapka-1.webp:
+    order: 2
     alt: "Roasted red cabbage: The ingredients: red cabbage, blackcurrants, rye bread and mustard seeds"
     caption: "The ingredients: red cabbage, blackcurrants, rye bread and mustard seeds"
     session: Photo session 7 (November 2026)
   02-pecheno-stapka-2.webp:
+    order: 3
     alt: "Roasted red cabbage: Mise en place: cabbage wedges, blackcurrants, rye and mustard"
     caption: "Mise en place: cabbage wedges, blackcurrants, rye and mustard"
     session: Photo session 7 (November 2026)
   03-pecheno-stapka-3.webp:
+    order: 6
     alt: "Roasted red cabbage: Cutting thick wedges with the core attached"
     caption: Cutting thick wedges with the core attached
     session: Photo session 7 (November 2026)
   04-pecheno-stapka-4.webp:
+    order: 8
     alt: "Roasted red cabbage: The roasted cabbage with caramelised edges"
     caption: The roasted cabbage with caramelised edges
     session: Photo session 7 (November 2026)
   05-pecheno-stapka-5.webp:
+    order: 7
     alt: "Roasted red cabbage: Blackcurrant, pickled mustard seeds and crisp rye"
     caption: Blackcurrant, pickled mustard seeds and crisp rye
     session: Photo session 7 (November 2026)
   06-pecheno-stapka-6.webp:
+    order: 9
     alt: "Roasted red cabbage: Reducing the vegetable jus"
     caption: Reducing the vegetable jus
     session: Photo session 7 (November 2026)
   07-pecheno-stapka-7.webp:
+    order: 11
     alt: "Roasted red cabbage: Finishing with crisp rye"
     caption: Finishing with crisp rye
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 10
     alt: "Roasted red cabbage: Close-up: the caramelised leaves"
     caption: "Close-up: the caramelised leaves"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 12
     alt: "Roasted red cabbage: The finished dish up close"
     caption: The finished dish up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Roasted red cabbage: The finished dish: roasted red cabbage with blackcurrant, mustard and rye"
     caption: "The finished dish: roasted red cabbage with blackcurrant, mustard and rye"
     session: Photo session 7 (November 2026)
   11-dopalnitelen-3.webp:
+    order: 4
     alt: "Roasted Red Cabbage with Blackcurrant, Rye and Mustard Seed: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-4.webp:
+    order: 5
     alt: "Roasted Red Cabbage with Blackcurrant, Rye and Mustard Seed: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"

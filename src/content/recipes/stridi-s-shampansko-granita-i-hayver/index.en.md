@@ -26,73 +26,90 @@ cookTime: 0
 restTime: 180
 servings: 4
 difficulty: Intermediate
-cover: 07-stridi-stapka-7.webp
+cover: "11-dopalnitelen-4.webp"
 photos:
   01-stridi-stapka-1.webp:
+    order: 2
     alt: "Oysters with champagne granita: Mise en place: oysters on ice, apple, caviar and champagne"
     caption: "Mise en place: oysters on ice, apple, caviar and champagne"
     session: Photo session 3 (November 2026)
   02-stridi-stapka-2.webp:
+    order: 6
     alt: "Oysters with champagne granita: Scraping champagne granita with a fork"
     caption: Scraping champagne granita with a fork
     session: Photo session 3 (November 2026)
   03-stridi-stapka-3.webp:
+    order: 7
     alt: "Oysters with champagne granita: Diced and sliced apple, seaweed and lemon"
     caption: Diced and sliced apple, seaweed and lemon
     session: Photo session 3 (November 2026)
   04-stridi-stapka-4.webp:
+    order: 10
     alt: "Oysters with champagne granita: The chef opening oysters over a bowl of ice"
     caption: The chef opening oysters over a bowl of ice
     session: Photo session 3 (November 2026)
   05-stridi-stapka-5.webp:
+    order: 5
     alt: "Oysters with champagne granita: Mise en place with an oyster, apple and seaweed"
     caption: Mise en place with an oyster, apple and seaweed
     session: Photo session 3 (November 2026)
   06-stridi-stapka-6.webp:
+    order: 11
     alt: "Oysters with champagne granita: An oyster with apple and dill on ice"
     caption: An oyster with apple and dill on ice
     session: Photo session 3 (November 2026)
   07-stridi-stapka-7.webp:
+    order: 4
     alt: "Oysters with champagne granita: Oysters with caviar and granita on crushed ice"
     caption: Oysters with caviar and granita on crushed ice
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 3
     alt: "Oysters with champagne granita: Mise en place with shells, green apples and champagne"
     caption: Mise en place with shells, green apples and champagne
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 12
     alt: "Oysters with champagne granita: An oyster with dill beside a whole horseradish root"
     caption: An oyster with dill beside a whole horseradish root
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 17
     alt: "Oysters with champagne granita: Oysters and a bowl of granita on ice"
     caption: Oysters and a bowl of granita on ice
     session: Photo session 3 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 1
     alt: "Oysters with champagne granita: Champagne granita with a spoon over oysters"
     caption: Champagne granita with a spoon over oysters
     session: Photo session 3 (November 2026)
   12-dopalnitelen-5.webp:
+    order: 14
     alt: "Oysters with champagne granita: Crisp green garnishes and oysters"
     caption: Crisp green garnishes and oysters
     session: Photo session 3 (November 2026)
   13-dopalnitelen-6.webp:
+    order: 15
     alt: "Oysters with champagne granita: Caviar, which goes on top of an oyster"
     caption: Caviar, which goes on top of an oyster
     session: Photo session 3 (November 2026)
   14-dopalnitelen-7.webp:
+    order: 9
     alt: "Oysters with champagne granita: Opening oysters – a scene on the counter"
     caption: Opening oysters – a scene on the counter
     session: Photo session 3 (November 2026)
   15-dopalnitelen-8.webp:
+    order: 16
     alt: "Oysters with champagne granita: An oyster on ice with caviar and champagne"
     caption: An oyster on ice with caviar and champagne
     session: Photo session 3 (November 2026)
   16-dopalnitelen-9.webp:
+    order: 13
     alt: "Oysters with champagne granita: Opening an oyster with a metal glove"
     caption: Opening an oyster with a metal glove
     session: Photo session 3 (November 2026)
   17-dopalnitelen-10.webp:
+    order: 8
     alt: "Oysters with champagne granita: Two oysters with caviar on ice"
     caption: Two oysters with caviar on ice
     session: Photo session 3 (November 2026)

@@ -28,42 +28,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-fazan-stapka-1.webp:
+    order: 4
     alt: "Pheasant: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-fazan-stapka-2.webp:
+    order: 2
     alt: "Pheasant: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-fazan-stapka-3.webp:
+    order: 3
     alt: "Pheasant: Legs"
     caption: Legs
     session: Photo session 7 (November 2026)
   04-fazan-stapka-5.webp:
+    order: 9
     alt: "Pheasant: Breast and jus"
     caption: Breast and jus
     session: Photo session 7 (November 2026)
   05-fazan-stapka-6.webp:
+    order: 10
     alt: "Pheasant: Serve"
     caption: Serve
     session: Photo session 7 (November 2026)
   06-dopalnitelen-1.webp:
+    order: 8
     alt: "Pheasant: Breast and croquette"
     caption: Breast and croquette
     session: Photo session 7 (November 2026)
   07-dopalnitelen-2.webp:
+    order: 5
     alt: "Pheasant: Pheasant with grapes"
     caption: Pheasant with grapes
     session: Photo session 7 (November 2026)
   08-dopalnitelen-3.webp:
+    order: 6
     alt: "Pheasant: The leg croquette"
     caption: The leg croquette
     session: Photo session 7 (November 2026)
   09-dopalnitelen-4.webp:
+    order: 7
     alt: "Pheasant: Pheasant with the jus"
     caption: Pheasant with the jus
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Pheasant: The finished pheasant with parsnip and grapes"
     caption: The finished pheasant with parsnip and grapes
     session: Photo session 7 (November 2026)

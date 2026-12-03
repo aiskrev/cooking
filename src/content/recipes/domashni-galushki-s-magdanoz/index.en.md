@@ -25,6 +25,7 @@ difficulty: Easy
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Homemade galushki with butter and parsley: Small yellow egg dumplings with butter and fresh parsley in a white bowl set on a linen cloth, with a wooden spoon beside it"
     caption: The finished dish
     provenance: Снимка с непотвърден произход (интернет/Facebook), добавена по решение на собственика; не е генерирана с ИИ; авторът и правата не са потвърдени

@@ -28,58 +28,72 @@ difficulty: Advanced
 cover: 14-gotovo-yastie.webp
 photos:
   01-pile-stapka-1.webp:
+    order: 2
     alt: "Chicken with truffle mousse and salsify: Mise en place: chicken breasts, black truffle, salsify, butter and stock"
     caption: "Mise en place: chicken breasts, black truffle, salsify, butter and stock"
     session: Photo session 4 (November 2026)
   02-pile-stapka-2.webp:
+    order: 6
     alt: "Chicken with truffle mousse and salsify: Chicken, cream and truffle prepared for the mousse"
     caption: Chicken, cream and truffle prepared for the mousse
     session: Photo session 4 (November 2026)
   03-pile-stapka-3.webp:
+    order: 7
     alt: "Chicken with truffle mousse and salsify: Mousse in a piping bag and chicken breasts ready for filling"
     caption: Mousse in a piping bag and chicken breasts ready for filling
     session: Photo session 4 (November 2026)
   04-pile-stapka-4.webp:
+    order: 14
     alt: "Chicken with truffle mousse and salsify: Piping the truffle mousse under the skin of the breasts"
     caption: Piping the truffle mousse under the skin of the breasts
     session: Photo session 4 (November 2026)
   05-pile-stapka-5.webp:
+    order: 13
     alt: "Chicken with truffle mousse and salsify: Spooning the truffle sauce in a copper pan"
     caption: Spooning the truffle sauce in a copper pan
     session: Photo session 4 (November 2026)
   06-pile-stapka-6.webp:
+    order: 11
     alt: "Chicken with truffle mousse and salsify: Salsify batons sautéing in butter"
     caption: Salsify batons sautéing in butter
     session: Photo session 4 (November 2026)
   07-pile-stapka-7.webp:
+    order: 12
     alt: "Chicken with truffle mousse and salsify: Caramelised salsify in brown butter"
     caption: Caramelised salsify in brown butter
     session: Photo session 4 (November 2026)
   08-pile-stapka-8.webp:
+    order: 10
     alt: "Chicken with truffle mousse and salsify: Basting the chicken breasts with foaming butter"
     caption: Basting the chicken breasts with foaming butter
     session: Photo session 4 (November 2026)
   09-pile-stapka-9.webp:
+    order: 9
     alt: "Chicken with truffle mousse and salsify: Whisking butter into the sauce in a copper pan"
     caption: Whisking butter into the sauce in a copper pan
     session: Photo session 4 (November 2026)
   10-dopalnitelen-1.webp:
+    order: 3
     alt: "Chicken with truffle mousse and salsify: Chicken breasts, black truffle and salsify on a marble counter"
     caption: Chicken breasts, black truffle and salsify on a marble counter
     session: Photo session 4 (November 2026)
   11-dopalnitelen-2.webp:
+    order: 4
     alt: "Chicken with truffle mousse and salsify: Mise en place with truffle, butter and stock"
     caption: Mise en place with truffle, butter and stock
     session: Photo session 4 (November 2026)
   12-dopalnitelen-3.webp:
+    order: 5
     alt: "Chicken with truffle mousse and salsify: Chicken breasts, truffle and tarragon – another angle"
     caption: Chicken breasts, truffle and tarragon – another angle
     session: Photo session 4 (November 2026)
   13-dopalnitelen-4.webp:
+    order: 8
     alt: "Chicken with truffle mousse and salsify: Preparing the mousse and the breasts in a professional kitchen"
     caption: Preparing the mousse and the breasts in a professional kitchen
     session: Photo session 4 (November 2026)
   14-gotovo-yastie.webp:
+    order: 1
     alt: "Chicken with truffle mousse and salsify: Crisp-skinned chicken breasts basted with butter and thyme in the pan"
     caption: Crisp-skinned chicken breasts basted with butter and thyme in the pan
     session: Photo session 4 (November 2026)

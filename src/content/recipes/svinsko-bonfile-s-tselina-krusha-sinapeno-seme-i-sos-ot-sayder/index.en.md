@@ -29,54 +29,67 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-svinsko-stapka-1.webp:
+    order: 4
     alt: "Pork Tenderloin: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-svinsko-stapka-2.webp:
+    order: 3
     alt: "Pork Tenderloin: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-svinsko-stapka-3.webp:
+    order: 2
     alt: "Pork Tenderloin: Celeriac"
     caption: Celeriac
     session: Photo session 7 (November 2026)
   04-svinsko-stapka-5.webp:
+    order: 9
     alt: "Pork Tenderloin: Pork"
     caption: Pork
     session: Photo session 7 (November 2026)
   05-svinsko-stapka-6.webp:
+    order: 13
     alt: "Pork Tenderloin: Jus and service"
     caption: Jus and service
     session: Photo session 7 (November 2026)
   06-dopalnitelen-1.webp:
+    order: 8
     alt: "Pork Tenderloin: Trimming the tenderloin"
     caption: Trimming the tenderloin
     session: Photo session 7 (November 2026)
   07-dopalnitelen-2.webp:
+    order: 10
     alt: "Pork Tenderloin: Basting with butter and sage"
     caption: Basting with butter and sage
     session: Photo session 7 (November 2026)
   08-dopalnitelen-3.webp:
+    order: 11
     alt: "Pork Tenderloin: The tenderloin after roasting"
     caption: The tenderloin after roasting
     session: Photo session 7 (November 2026)
   09-dopalnitelen-4.webp:
+    order: 12
     alt: "Pork Tenderloin: The cider jus"
     caption: The cider jus
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Pork Tenderloin: The finished pork tenderloin with celeriac and pear"
     caption: The finished pork tenderloin with celeriac and pear
     session: Photo session 7 (November 2026)
   11-dopalnitelen-5.webp:
+    order: 5
     alt: "Pork Tenderloin with Celeriac, Pear, Mustard Seed & Cider Jus: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-6.webp:
+    order: 6
     alt: "Pork Tenderloin with Celeriac, Pear, Mustard Seed & Cider Jus: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   13-dopalnitelen-7.webp:
+    order: 7
     alt: "Pork Tenderloin with Celeriac, Pear, Mustard Seed & Cider Jus: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"

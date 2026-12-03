@@ -31,42 +31,52 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-skarida-stapka-1.webp:
+    order: 2
     alt: "Carabinero prawn with saffron rice: The ingredients: red carabinero prawns, tomatoes, saffron, rice and brandy"
     caption: "The ingredients: red carabinero prawns, tomatoes, saffron, rice and brandy"
     session: Photo session 5 (November 2026)
   02-skarida-stapka-2.webp:
+    order: 3
     alt: "Carabinero prawn with saffron rice: Mise en place: prawns, saffron, rice, tomatoes, butter and seasonings"
     caption: "Mise en place: prawns, saffron, rice, tomatoes, butter and seasonings"
     session: Photo session 5 (November 2026)
   03-skarida-stapka-3.webp:
+    order: 4
     alt: "Carabinero prawn with saffron rice: Removing the heads and cleaning the prawns"
     caption: Removing the heads and cleaning the prawns
     session: Photo session 5 (November 2026)
   04-skarida-stapka-4.webp:
+    order: 7
     alt: "Carabinero prawn with saffron rice: The saffron rice in a copper pan"
     caption: The saffron rice in a copper pan
     session: Photo session 5 (November 2026)
   05-skarida-stapka-5.webp:
+    order: 5
     alt: "Carabinero prawn with saffron rice: Flambéing the heads with brandy and whisking the emulsion"
     caption: Flambéing the heads with brandy and whisking the emulsion
     session: Photo session 5 (November 2026)
   06-skarida-stapka-6.webp:
+    order: 6
     alt: "Carabinero prawn with saffron rice: Searing the prawn in foaming butter"
     caption: Searing the prawn in foaming butter
     session: Photo session 5 (November 2026)
   07-skarida-stapka-8.webp:
+    order: 8
     alt: "Carabinero prawn with saffron rice: Pouring the emulsion and placing the rice"
     caption: Pouring the emulsion and placing the rice
     session: Photo session 5 (November 2026)
   08-skarida-stapka-9.webp:
+    order: 9
     alt: "Carabinero prawn with saffron rice: Placing the prawn with tweezers"
     caption: Placing the prawn with tweezers
     session: Photo session 5 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 10
     alt: "Carabinero prawn with saffron rice: Close-up of the prawn, saffron rice and emulsion"
     caption: Close-up of the prawn, saffron rice and emulsion
     session: Photo session 5 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Carabinero prawn with saffron rice: The finished plate: carabinero on saffron rice with head-juice emulsion and tomatoes"
     caption: "The finished plate: carabinero on saffron rice with head-juice emulsion and tomatoes"
     session: Photo session 5 (November 2026)

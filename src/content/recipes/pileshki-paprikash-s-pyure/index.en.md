@@ -27,12 +27,9 @@ difficulty: Intermediate
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Chicken paprikash: Chicken paprikash with peppers on mashed potatoes"
     caption: Chicken paprikash with peppers on mashed potatoes
-  02-dopalnitelen-1.webp:
-    alt: "Chicken Paprikash with Peppers on Mashed Potatoes: The finished dish on the plate"
-    caption: "The finished dish on the plate"
-    session: "Additional session"
 mise:
   - Pat the drumsticks dry and salt them 20 minutes before searing.
   - Cut the onion into thin half-moons, the peppers into strips and the garlic finely.

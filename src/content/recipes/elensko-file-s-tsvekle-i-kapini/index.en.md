@@ -29,42 +29,52 @@ difficulty: Advanced
 cover: 09-dopalnitelen-2.webp
 photos:
   01-elensko-stapka-1.webp:
+    order: 2
     alt: "Venison loin with beetroot: Mise en place: venison loin, beetroot, blackberries, celeriac and red wine"
     caption: "Mise en place: venison loin, beetroot, blackberries, celeriac and red wine"
     session: Photo session 3 (November 2026)
   02-elensko-stapka-2.webp:
+    order: 4
     alt: "Venison loin with beetroot: Slicing and seasoning the loin on the board"
     caption: Slicing and seasoning the loin on the board
     session: Photo session 3 (November 2026)
   03-elensko-stapka-3.webp:
+    order: 6
     alt: "Venison loin with beetroot: Beetroot on a tray, purée in a pot and blackberries"
     caption: Beetroot on a tray, purée in a pot and blackberries
     session: Photo session 3 (November 2026)
   04-elensko-stapka-4.webp:
+    order: 5
     alt: "Venison loin with beetroot: Searing the loin in a pan with butter and thyme"
     caption: Searing the loin in a pan with butter and thyme
     session: Photo session 3 (November 2026)
   05-elensko-stapka-5.webp:
+    order: 7
     alt: "Venison loin with beetroot: Red wine sauce with blackberries in a copper pot"
     caption: Red wine sauce with blackberries in a copper pot
     session: Photo session 3 (November 2026)
   06-elensko-stapka-6.webp:
+    order: 8
     alt: "Venison loin with beetroot: Basting the loin with butter in the pan"
     caption: Basting the loin with butter in the pan
     session: Photo session 3 (November 2026)
   07-elensko-stapka-7.webp:
+    order: 9
     alt: "Venison loin with beetroot: Plating with tweezers"
     caption: Plating with tweezers
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 3
     alt: "Venison loin with beetroot: Mise en place with beetroot, blackberries and red wine"
     caption: Mise en place with beetroot, blackberries and red wine
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 1
     alt: "Venison loin with beetroot: The finished plate of venison loin and beetroot"
     caption: The finished plate of venison loin and beetroot
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 10
     alt: "Venison loin with beetroot: Close-up of the sliced loin with blackberries"
     caption: Close-up of the sliced loin with blackberries
     session: Photo session 3 (November 2026)

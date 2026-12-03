@@ -27,42 +27,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-shtrausovo-stapka-1.webp:
+    order: 3
     alt: "Ostrich Fillet: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-shtrausovo-stapka-2.webp:
+    order: 2
     alt: "Ostrich Fillet: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-shtrausovo-stapka-3.webp:
+    order: 7
     alt: "Ostrich Fillet: Cook the chicory"
     caption: Cook the chicory
     session: Photo session 7 (November 2026)
   04-shtrausovo-stapka-4.webp:
+    order: 8
     alt: "Ostrich Fillet: Cook the ostrich"
     caption: Cook the ostrich
     session: Photo session 7 (November 2026)
   05-shtrausovo-stapka-5.webp:
+    order: 6
     alt: "Ostrich Fillet: Make the Port jus"
     caption: Make the Port jus
     session: Photo session 7 (November 2026)
   06-shtrausovo-stapka-6.webp:
+    order: 10
     alt: "Ostrich Fillet: Plate"
     caption: Plate
     session: Photo session 7 (November 2026)
   07-dopalnitelen-1.webp:
+    order: 4
     alt: "Ostrich Fillet: Slicing the fillet"
     caption: Slicing the fillet
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 5
     alt: "Ostrich Fillet: Basting with butter"
     caption: Basting with butter
     session: Photo session 7 (November 2026)
   09-dopalnitelen-3.webp:
+    order: 9
     alt: "Ostrich Fillet: The plated dish"
     caption: The plated dish
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Ostrich Fillet: The finished ostrich fillet with sour cherry and chicory"
     caption: The finished ostrich fillet with sour cherry and chicory
     session: Photo session 7 (November 2026)

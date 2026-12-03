@@ -24,6 +24,7 @@ difficulty: Easy
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Chicken drumsticks stewed with vegetables: Chicken drumsticks in a red vegetable sauce with carrots, peppers and potatoes, sprinkled with parsley, in a white bowl"
     caption: The finished dish
     provenance: Снимка с непотвърден произход (интернет/Facebook), добавена по решение на собственика; не е генерирана с ИИ; авторът и правата не са потвърдени (на снимката е изписано име на автор – „Анушка Кирова“)

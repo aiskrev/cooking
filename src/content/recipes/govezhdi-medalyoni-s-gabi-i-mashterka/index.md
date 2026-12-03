@@ -26,10 +26,12 @@ difficulty: "средна"
 cover: "02-gotovo-yastie.webp"
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Говежди медальони с гъби и мащерка: Кадър от публикацията (2)"
     caption: "Кадър от публикацията (2)"
     session: "Фотосесия 7 (ноември 2026)"
   02-gotovo-yastie.webp:
+    order: 1
     alt: "Говежди медальони с гъби и мащерка: Готовото ястие"
     caption: "Готовото ястие"
     session: "Фотосесия 7 (ноември 2026)"

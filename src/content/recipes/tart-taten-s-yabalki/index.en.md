@@ -26,6 +26,7 @@ difficulty: Advanced
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Tarte Tatin: Tarte Tatin with apples, vanilla ice cream and caramel"
     caption: Tarte Tatin with apples, vanilla ice cream and caramel
 mise:

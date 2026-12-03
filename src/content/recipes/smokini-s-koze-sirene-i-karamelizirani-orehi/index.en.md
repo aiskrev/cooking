@@ -28,54 +28,67 @@ difficulty: Intermediate
 cover: 12-dopalnitelen-5.webp
 photos:
   01-smokini-stapka-1.webp:
+    order: 2
     alt: "Figs with goat's cheese: Mise en place: figs, goat's cheese, honey, walnuts and seasonings"
     caption: "Mise en place: figs, goat's cheese, honey, walnuts and seasonings"
     session: Photo session 3 (November 2026)
   02-smokini-stapka-2.webp:
+    order: 3
     alt: "Figs with goat's cheese: Mise en place with small bowls and trays of figs"
     caption: Mise en place with small bowls and trays of figs
     session: Photo session 3 (November 2026)
   03-smokini-stapka-3.webp:
+    order: 5
     alt: "Figs with goat's cheese: Cutting figs on a tray"
     caption: Cutting figs on a tray
     session: Photo session 3 (November 2026)
   04-smokini-stapka-4.webp:
+    order: 6
     alt: "Figs with goat's cheese: Caramelised figs with honey"
     caption: Caramelised figs with honey
     session: Photo session 3 (November 2026)
   05-smokini-stapka-5.webp:
+    order: 13
     alt: "Figs with goat's cheese: Goat's cheese cream in a bowl with a spoon"
     caption: Goat's cheese cream in a bowl with a spoon
     session: Photo session 3 (November 2026)
   06-smokini-stapka-6.webp:
+    order: 8
     alt: "Figs with goat's cheese: Walnuts caramelised in a pot"
     caption: Walnuts caramelised in a pot
     session: Photo session 3 (November 2026)
   07-smokini-stapka-7.webp:
+    order: 10
     alt: "Figs with goat's cheese: Plated figs with caramelised walnuts"
     caption: Plated figs with caramelised walnuts
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 12
     alt: "Figs with goat's cheese: Figs, goat's cheese and walnuts on a plate"
     caption: Figs, goat's cheese and walnuts on a plate
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 4
     alt: "Figs with goat's cheese: Mise en place with walnuts, figs and cream"
     caption: Mise en place with walnuts, figs and cream
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 7
     alt: "Figs with goat's cheese: Goat's cheese in a piping bag"
     caption: Goat's cheese in a piping bag
     session: Photo session 3 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 9
     alt: "Figs with goat's cheese: Walnut praline on cream"
     caption: Walnut praline on cream
     session: Photo session 3 (November 2026)
   12-dopalnitelen-5.webp:
+    order: 1
     alt: "Figs with goat's cheese: Goat's cheese with figs and honey – close-up"
     caption: Goat's cheese with figs and honey – close-up
     session: Photo session 3 (November 2026)
   13-dopalnitelen-6.webp:
+    order: 11
     alt: "Figs with goat's cheese: Honey and syrup beside figs"
     caption: Honey and syrup beside figs
     session: Photo session 3 (November 2026)

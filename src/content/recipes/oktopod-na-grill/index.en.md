@@ -25,21 +25,27 @@ difficulty: Advanced
 cover: 06-oktopod-stapka-6.webp
 photos:
   01-oktopod-stapka-1.webp:
+    order: 2
     alt: "Grilled octopus: The ingredients for the octopus"
     caption: The ingredients for the octopus
   02-oktopod-stapka-2.webp:
+    order: 3
     alt: "Grilled octopus: Preparing the octopus"
     caption: Preparing the octopus
   03-oktopod-stapka-3.webp:
+    order: 4
     alt: "Grilled octopus: The octopus in the vacuum bag"
     caption: The octopus in the vacuum bag
   04-oktopod-stapka-4.webp:
+    order: 5
     alt: "Grilled octopus: The octopus in the water bath"
     caption: The octopus in the water bath
   05-oktopod-stapka-5.webp:
+    order: 6
     alt: "Grilled octopus: The seared octopus on the grill"
     caption: The seared octopus on the grill
   06-oktopod-stapka-6.webp:
+    order: 1
     alt: "Grilled octopus: The octopus on the mashed potatoes"
     caption: The octopus on the mashed potatoes
 mise:

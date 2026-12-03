@@ -31,82 +31,102 @@ difficulty: Easy
 cover: 10-gotovo-yastie.webp
 photos:
   01-smilyanski-stapka-1.webp:
+    order: 2
     alt: "Smilyan beans: The ingredients: Smilyan beans, onion, carrot, red pepper, tomatoes and spices"
     caption: "The ingredients: Smilyan beans, onion, carrot, red pepper, tomatoes and spices"
     session: Photo session 7 (November 2026)
   02-smilyanski-stapka-2.webp:
+    order: 3
     alt: "Smilyan beans: Mise en place: soaked beans and chopped vegetables"
     caption: "Mise en place: soaked beans and chopped vegetables"
     session: Photo session 7 (November 2026)
   03-smilyanski-stapka-3.webp:
+    order: 4
     alt: "Smilyan beans: The large beans simmering very gently"
     caption: The large beans simmering very gently
     session: Photo session 7 (November 2026)
   04-smilyanski-stapka-4.webp:
+    order: 5
     alt: "Smilyan beans: Chopped onion, carrot, red pepper and tomatoes"
     caption: Chopped onion, carrot, red pepper and tomatoes
     session: Photo session 7 (November 2026)
   05-smilyanski-stapka-5.webp:
+    order: 6
     alt: "Smilyan beans: The vegetable base with tomatoes and paprika"
     caption: The vegetable base with tomatoes and paprika
     session: Photo session 7 (November 2026)
   06-smilyanski-stapka-6.webp:
+    order: 9
     alt: "Smilyan beans: The beans simmering with the vegetable base"
     caption: The beans simmering with the vegetable base
     session: Photo session 7 (November 2026)
   07-smilyanski-stapka-7.webp:
+    order: 18
     alt: "Smilyan beans: Serving into a deep ceramic bowl"
     caption: Serving into a deep ceramic bowl
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 10
     alt: "Smilyan beans: Close-up: whole beans in the thick sauce"
     caption: "Close-up: whole beans in the thick sauce"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 19
     alt: "Smilyan beans: The Smilyan beans served in a bowl"
     caption: The Smilyan beans served in a bowl
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Smilyan beans: The finished Smilyan beans with mint in a painted Rhodope bowl"
     caption: The finished Smilyan beans with mint in a painted Rhodope bowl
     session: Photo session 7 (November 2026)
   11-dopalnitelen-3.webp:
+    order: 7
     alt: "Smilyan Beans with Pepper, Tomato and Mint: The ingredients for the beans in a clay pot"
     caption: "The ingredients for the beans in a clay pot"
     session: "Additional session"
   12-dopalnitelen-4.webp:
+    order: 8
     alt: "Smilyan Beans with Pepper, Tomato and Mint: The ingredients for the beans in a clay pot (2)"
     caption: "The ingredients for the beans in a clay pot (2)"
     session: "Additional session"
   13-dopalnitelen-5.webp:
+    order: 11
     alt: "Smilyan Beans with Pepper, Tomato and Mint: The beans simmer in the pot"
     caption: "The beans simmer in the pot"
     session: "Additional session"
   14-dopalnitelen-6.webp:
+    order: 12
     alt: "Smilyan Beans with Pepper, Tomato and Mint: Chopped onion, carrot and pepper"
     caption: "Chopped onion, carrot and pepper"
     session: "Additional session"
   15-dopalnitelen-7.webp:
+    order: 13
     alt: "Smilyan Beans with Pepper, Tomato and Mint: The beans with the red vegetable base"
     caption: "The beans with the red vegetable base"
     session: "Additional session"
   16-dopalnitelen-8.webp:
+    order: 14
     alt: "Smilyan Beans with Pepper, Tomato and Mint: The beans with the red vegetable base (2)"
     caption: "The beans with the red vegetable base (2)"
     session: "Additional session"
   17-dopalnitelen-9.webp:
+    order: 15
     alt: "Smilyan Beans with Pepper, Tomato and Mint: The beans with the red vegetable base (3)"
     caption: "The beans with the red vegetable base (3)"
     session: "Additional session"
   18-dopalnitelen-10.webp:
+    order: 16
     alt: "Smilyan Beans with Pepper, Tomato and Mint: Serving the beans"
     caption: "Serving the beans"
     session: "Additional session"
   19-dopalnitelen-11.webp:
+    order: 17
     alt: "Smilyan Beans with Pepper, Tomato and Mint: Serving the beans (2)"
     caption: "Serving the beans (2)"
     session: "Additional session"
   20-dopalnitelen-12.webp:
+    order: 20
     alt: "Smilyan Beans with Pepper, Tomato and Mint: The finished bowl of beans"
     caption: "The finished bowl of beans"
     session: "Additional session"

@@ -67,17 +67,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "07-shokoladov-stapka-7.webp": {
-      "sourceName": "ChatGPT Image Nov 25, 2026, 09_52_02 AM-8.webp",
-      "sourceSha256": "7048e327ec5170fe0a0963c29a0f0aba4341e14c2b239966cfe6a80543ad6220",
-      "sourceIdx": 5129,
-      "sourceBytes": 1610876,
-      "sourceSize": "1122x1402",
-      "role": "step",
-      "batch": 10,
-      "confidence": "HIGH",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "08-dopalnitelen-1.webp": {
       "sourceName": "ChatGPT Image Nov 25, 2026, 09_51_52 AM-2.webp",
       "sourceSha256": "981580548de4b4fc0d41942134224265d3a58a476103ae1e9e2d7ba3e5e56de0",
@@ -114,5 +103,13 @@
   },
   "generatedHash": "50b3e1123f9c9d0025add3eccce3f3a3e03b70662ba1ca4e72e2d127ed27fcf7",
   "excludedSources": [],
-  "importedAt": "2026-11-25T15:42:58.494Z"
+  "importedAt": "2026-11-25T15:42:58.494Z",
+  "removedDuplicates": [
+    {
+      "file": "07-shokoladov-stapka-7.webp",
+      "sourceName": "ChatGPT Image Nov 25, 2026, 09_52_02 AM-8.webp",
+      "sourceSha256": "7048e327ec5170fe0a0963c29a0f0aba4341e14c2b239966cfe6a80543ad6220",
+      "duplicateOf": "10-gotovo-yastie.webp"
+    }
+  ]
 }

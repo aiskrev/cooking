@@ -61,16 +61,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "07-alabash-stapka-7.webp": {
-      "sourceName": "ChatGPT Image Nov 27, 2026, 08_25_42 AM-8.webp",
-      "sourceSha256": "71e5da16a108a6587adcf3925b3c769051697ecf1e38f2b7d7ce324556bf5c0a",
-      "sourceIdx": 7153,
-      "sourceBytes": 1661928,
-      "sourceSize": "1448x1086",
-      "role": "step",
-      "confidence": "HIGH",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "08-dopalnitelen-1.webp": {
       "sourceName": "ChatGPT Image Nov 27, 2026, 08_25_40 AM-7.webp",
       "sourceSha256": "c1b4b96b6fc8448c8f51b68a70bc18b69a00dce7dd8d7b18b7fb34df19bf33e1",
@@ -104,5 +94,13 @@
   },
   "generatedHash": "52b61ef05524b22d50082f99247a9e583627830336512499011530017bbabd59",
   "excludedSources": [],
-  "importedAt": "2026-12-01T06:49:52.240Z"
+  "importedAt": "2026-12-01T06:49:52.240Z",
+  "removedDuplicates": [
+    {
+      "file": "07-alabash-stapka-7.webp",
+      "sourceName": "ChatGPT Image Nov 27, 2026, 08_25_42 AM-8.webp",
+      "sourceSha256": "71e5da16a108a6587adcf3925b3c769051697ecf1e38f2b7d7ce324556bf5c0a",
+      "duplicateOf": "10-gotovo-yastie.webp"
+    }
+  ]
 }

@@ -25,24 +25,31 @@ difficulty: Intermediate
 cover: 06-teleshko-stapka-6.webp
 photos:
   01-teleshko-stapka-1.webp:
+    order: 2
     alt: "Beef fillet with mushroom sauce: The ingredients for the beef fillet"
     caption: The ingredients for the beef fillet
   02-teleshko-stapka-2.webp:
+    order: 3
     alt: "Beef fillet with mushroom sauce: Seasoning the fillet"
     caption: Seasoning the fillet
   03-teleshko-stapka-3.webp:
+    order: 4
     alt: "Beef fillet with mushroom sauce: Searing with the butter and thyme"
     caption: Searing with the butter and thyme
   04-teleshko-stapka-4.webp:
+    order: 5
     alt: "Beef fillet with mushroom sauce: The tray coming out of the oven"
     caption: The tray coming out of the oven
   05-teleshko-stapka-5.webp:
+    order: 6
     alt: "Beef fillet with mushroom sauce: The mushroom sauce in the pan"
     caption: The mushroom sauce in the pan
   06-teleshko-stapka-6.webp:
+    order: 1
     alt: "Beef fillet with mushroom sauce: The fillet, served with the mushroom sauce"
     caption: The fillet, served with the mushroom sauce
   07-dopalnitelen-1.webp:
+    order: 7
     alt: "Beef fillet with mushroom sauce: A separate frame: fillet on mash"
     caption: "A separate frame: fillet on mash"
     session: Single frames

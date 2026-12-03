@@ -27,39 +27,50 @@ difficulty: Easy
 cover: 09-gotovo-yastie.webp
 photos:
   01-tsedeno-stapka-1.webp:
+    order: 2
     alt: "Yoghurt with honey: The ingredients: yoghurt, honey and walnuts"
     caption: "The ingredients: yoghurt, honey and walnuts"
   02-tsedeno-stapka-2.webp:
+    order: 3
     alt: "Yoghurt with honey: Straining the yoghurt"
     caption: Straining the yoghurt
   03-tsedeno-stapka-3.webp:
+    order: 6
     alt: "Yoghurt with honey: Whisking the strained yoghurt"
     caption: Whisking the strained yoghurt
   04-tsedeno-stapka-4.webp:
+    order: 7
     alt: "Yoghurt with honey: Toasting the walnuts"
     caption: Toasting the walnuts
   05-tsedeno-stapka-5.webp:
+    order: 11
     alt: "Yoghurt with honey: Warming the honey"
     caption: Warming the honey
   06-tsedeno-stapka-6.webp:
+    order: 8
     alt: "Yoghurt with honey: Shaping the yoghurt with a spoon"
     caption: Shaping the yoghurt with a spoon
   07-dopalnitelen-1.webp:
+    order: 4
     alt: "Yoghurt with honey: The yoghurt in the cloth"
     caption: The yoghurt in the cloth
     session: Additional session
   08-dopalnitelen-2.webp:
+    order: 5
     alt: "Yoghurt with honey: In a glass with honey and walnuts"
     caption: In a glass with honey and walnuts
     session: Additional session
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Yoghurt with honey: The finished strained yoghurt with honey and walnuts"
     caption: The finished strained yoghurt with honey and walnuts
   10-dopalnitelen-3.webp:
+    order: 9
     alt: "Strained Yoghurt with Honey and Walnuts: Yogurt, honey and walnuts"
     caption: "Yogurt, honey and walnuts"
     session: "Additional session"
   11-dopalnitelen-4.webp:
+    order: 10
     alt: "Strained Yoghurt with Honey and Walnuts: Toasted walnuts with honey and yogurt"
     caption: "Toasted walnuts with honey and yogurt"
     session: "Additional session"

@@ -25,21 +25,27 @@ difficulty: Easy
 cover: 05-kyufteta-stapka-5.webp
 photos:
   01-kyufteta-stapka-1.webp:
+    order: 2
     alt: "Kyufteta in tomato sauce: The ingredients for the kyufteta"
     caption: The ingredients for the kyufteta
   02-kyufteta-stapka-2.webp:
+    order: 3
     alt: "Kyufteta in tomato sauce: Shaping the kyufteta"
     caption: Shaping the kyufteta
   03-kyufteta-stapka-3.webp:
+    order: 4
     alt: "Kyufteta in tomato sauce: The tomato sauce with the spices"
     caption: The tomato sauce with the spices
   04-kyufteta-stapka-4.webp:
+    order: 5
     alt: "Kyufteta in tomato sauce: Pouring the sauce over the kyufteta"
     caption: Pouring the sauce over the kyufteta
   05-kyufteta-stapka-5.webp:
+    order: 1
     alt: "Kyufteta in tomato sauce: The kyufteta in the tomato sauce"
     caption: The kyufteta in the tomato sauce
   06-dopalnitelen-1.webp:
+    order: 6
     alt: "Kyufteta in Tomato Sauce: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"

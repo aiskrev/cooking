@@ -25,77 +25,98 @@ difficulty: Easy
 cover: 09-tarator-stapka-9.webp
 photos:
   01-tarator-stapka-1.webp:
+    order: 3
     alt: "Tarator: The ingredients for the tarator"
     caption: The ingredients for the tarator
   02-tarator-stapka-2.webp:
+    order: 9
     alt: "Tarator: Cutting the cucumbers"
     caption: Cutting the cucumbers
   03-tarator-stapka-3.webp:
+    order: 19
     alt: "Tarator: Garlic and salt in a stone mortar"
     caption: Garlic and salt in a stone mortar
   04-tarator-stapka-4.webp:
+    order: 15
     alt: "Tarator: The toasted walnuts in the pan"
     caption: The toasted walnuts in the pan
   05-tarator-stapka-5.webp:
+    order: 12
     alt: "Tarator: Chopping the walnuts"
     caption: Chopping the walnuts
   06-tarator-stapka-6.webp:
+    order: 14
     alt: "Tarator: Whisking the yogurt"
     caption: Whisking the yogurt
   07-tarator-stapka-7.webp:
+    order: 16
     alt: "Tarator: Adding the cold water"
     caption: Adding the cold water
   08-tarator-stapka-8.webp:
+    order: 8
     alt: "Tarator: Combining the tarator (second series)"
     caption: Combining the tarator (second series)
   09-tarator-stapka-9.webp:
+    order: 1
     alt: "Tarator: The finished tarator with egg and dill (second series)"
     caption: The finished tarator with egg and dill (second series)
   10-dopalnitelen-1.webp:
+    order: 4
     alt: "Tarator: The ingredients – second frame"
     caption: The ingredients – second frame
     session: Alternate takes from the same session
   11-dopalnitelen-2.webp:
+    order: 5
     alt: "Tarator: The ingredients – third frame"
     caption: The ingredients – third frame
     session: Alternate takes from the same session
   12-dopalnitelen-3.webp:
+    order: 10
     alt: "Tarator: The chopping – second frame"
     caption: The chopping – second frame
     session: Alternate takes from the same session
   13-dopalnitelen-4.webp:
+    order: 11
     alt: "Tarator: The chopping – third frame"
     caption: The chopping – third frame
     session: Alternate takes from the same session
   14-dopalnitelen-5.webp:
+    order: 20
     alt: "Tarator: The mortar – second frame"
     caption: The mortar – second frame
     session: Alternate takes from the same session
   15-dopalnitelen-6.webp:
+    order: 21
     alt: "Tarator: The mortar – third frame"
     caption: The mortar – third frame
     session: Alternate takes from the same session
   16-dopalnitelen-7.webp:
+    order: 13
     alt: "Tarator: The walnuts – second frame"
     caption: The walnuts – second frame
     session: Alternate takes from the same session
   17-dopalnitelen-8.webp:
+    order: 2
     alt: "Tarator: The ingredients (second series)"
     caption: The ingredients (second series)
     session: Photo session 1 (June 2026)
   18-dopalnitelen-9.webp:
+    order: 6
     alt: "Tarator: Grating the cucumber (second series)"
     caption: Grating the cucumber (second series)
     session: Photo session 1 (June 2026)
   19-dopalnitelen-10.webp:
+    order: 7
     alt: "Tarator: Whisking the yogurt (second series)"
     caption: Whisking the yogurt (second series)
     session: Photo session 1 (June 2026)
   20-dopalnitelen-11.webp:
+    order: 18
     alt: "Tarator: Tarator with bread and fried courgettes (second series)"
     caption: Tarator with bread and fried courgettes (second series)
     session: Photo session 1 (June 2026)
   21-dopalnitelen-12.webp:
+    order: 17
     alt: "Tarator: Tarator with a boiled egg at a table with bread and salad (second photo session)"
     caption: Tarator with a boiled egg at a table with bread and salad (second photo session)
     session: Photo session 2 (May–June 2026)

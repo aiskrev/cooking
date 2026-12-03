@@ -26,6 +26,7 @@ difficulty: "лесна"
 cover: "01-gotovo-yastie.webp"
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Палачинки с орехи и мед: Палачинки с орехи, мед и топка сладолед"
     caption: "Палачинки с орехи, мед и топка сладолед"
 mise:

@@ -24,25 +24,30 @@ cookTime: 55
 restTime: 15
 servings: 4
 difficulty: Advanced
-cover: 05-gotovo-yastie.webp
+cover: "03-dopalnitelen-3.webp"
 photos:
   01-dopalnitelen-1.webp:
+    order: 3
     alt: "Pork roulade: Pork roulade with mushroom stuffing and roasted carrot on purée"
     caption: Pork roulade with mushroom stuffing and roasted carrot on purée
     session: Photo session 2 (May–June 2026)
   02-dopalnitelen-2.webp:
+    order: 4
     alt: "Pork roulade: A cross-section of the roulade – a dense dark mushroom stuffing"
     caption: A cross-section of the roulade – a dense dark mushroom stuffing
     session: Photo session 2 (May–June 2026)
   03-dopalnitelen-3.webp:
+    order: 1
     alt: "Pork roulade: The roulade, served on purée with sauce and truffle"
     caption: The roulade, served on purée with sauce and truffle
     session: Photo session 2 (May–June 2026)
   04-dopalnitelen-4.webp:
+    order: 5
     alt: "Pork roulade: The roulade, served at the table with a candle and a glass of red wine"
     caption: The roulade, served at the table with a candle and a glass of red wine
     session: Photo session 2 (May–June 2026)
   05-gotovo-yastie.webp:
+    order: 2
     alt: "Pork roulade: Pork roulade with mushroom and truffle stuffing on purée and wine sauce"
     caption: Pork roulade with mushroom and truffle stuffing on purée and wine sauce
 mise:

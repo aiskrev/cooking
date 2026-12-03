@@ -45,17 +45,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "05-chavanmushi-stapka-5.webp": {
-      "sourceName": "ChatGPT Image Dec 2, 2026, 10_05_38 AM-5.webp",
-      "sourceSha256": "39ae4aa6a4784139b6e44ea7d3d008cae944d5a8c1d4cf15258fd9c374fd372d",
-      "sourceIdx": 16029,
-      "sourceBytes": 1497732,
-      "sourceSize": "1448x1086",
-      "role": "step",
-      "batch": 16,
-      "confidence": "HIGH",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "06-chavanmushi-stapka-6.webp": {
       "sourceName": "ChatGPT Image Dec 2, 2026, 10_05_39 AM-6.webp",
       "sourceSha256": "20836a15b4642e43df68a9b011abe4106e6d8a26e1f671fbcd0419a8b3a83264",
@@ -114,5 +103,13 @@
   },
   "generatedHash": "73aea34d15cbb4ceb733218de35f11a5753fb858b8119398fe9cf9a278637aae",
   "excludedSources": [],
-  "importedAt": "2026-12-02T11:26:22.719Z"
+  "importedAt": "2026-12-02T11:26:22.719Z",
+  "removedDuplicates": [
+    {
+      "file": "05-chavanmushi-stapka-5.webp",
+      "sourceName": "ChatGPT Image Dec 2, 2026, 10_05_38 AM-5.webp",
+      "sourceSha256": "39ae4aa6a4784139b6e44ea7d3d008cae944d5a8c1d4cf15258fd9c374fd372d",
+      "duplicateOf": "10-gotovo-yastie.webp"
+    }
+  ]
 }

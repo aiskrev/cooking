@@ -24,21 +24,27 @@ difficulty: "средна"
 cover: "05-skaridi-stapka-6.webp"
 photos:
   01-skaridi-stapka-1.webp:
+    order: 2
     alt: "Скариди с маслен сос: Съставките за скаридите"
     caption: "Съставките за скаридите"
   02-skaridi-stapka-2.webp:
+    order: 3
     alt: "Скариди с маслен сос: Почистване на скаридите"
     caption: "Почистване на скаридите"
   03-skaridi-stapka-4.webp:
+    order: 4
     alt: "Скариди с маслен сос: Запичане на скаридите"
     caption: "Запичане на скаридите"
   04-skaridi-stapka-5.webp:
+    order: 5
     alt: "Скариди с маслен сос: Поливане със соса"
     caption: "Поливане със соса"
   05-skaridi-stapka-6.webp:
+    order: 1
     alt: "Скариди с маслен сос: Скаридите, сервирани със соса"
     caption: "Скаридите, сервирани със соса"
   06-dopalnitelen-1.webp:
+    order: 6
     alt: "Скариди с маслен сос: Допълнителен кадър от приготвянето"
     caption: "Допълнителен кадър от приготвянето"
     session: "Допълнителна сесия"

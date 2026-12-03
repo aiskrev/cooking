@@ -32,42 +32,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-treska-stapka-1.webp:
+    order: 2
     alt: "Cod with mussels and saffron: The ingredients: cod, mussels, fennel, kumquats and saffron"
     caption: "The ingredients: cod, mussels, fennel, kumquats and saffron"
     session: Photo session 6 (November 2026)
   02-treska-stapka-2.webp:
+    order: 3
     alt: "Cod with mussels and saffron: The portions of fish and the sliced fennel"
     caption: The portions of fish and the sliced fennel
     session: Photo session 6 (November 2026)
   03-treska-stapka-3.webp:
+    order: 4
     alt: "Cod with mussels and saffron: Salting the fillets"
     caption: Salting the fillets
     session: Photo session 6 (November 2026)
   04-treska-stapka-4.webp:
+    order: 6
     alt: "Cod with mussels and saffron: Fennel braised in butter and caramelised kumquats"
     caption: Fennel braised in butter and caramelised kumquats
     session: Photo session 6 (November 2026)
   05-treska-stapka-5.webp:
+    order: 7
     alt: "Cod with mussels and saffron: The saffron sauce with mussels"
     caption: The saffron sauce with mussels
     session: Photo session 6 (November 2026)
   06-treska-stapka-6.webp:
+    order: 5
     alt: "Cod with mussels and saffron: Searing and basting the fish"
     caption: Searing and basting the fish
     session: Photo session 6 (November 2026)
   07-treska-stapka-7.webp:
+    order: 10
     alt: "Cod with mussels and saffron: Plating the dish"
     caption: Plating the dish
     session: Photo session 6 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Cod with mussels and saffron: Close-up of the seared cod"
     caption: Close-up of the seared cod
     session: Photo session 6 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 9
     alt: "Cod with mussels and saffron: Cod with mussels, kumquat and saffron sauce"
     caption: Cod with mussels, kumquat and saffron sauce
     session: Photo session 6 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Cod with mussels and saffron: The finished dish: cod with mussels, fennel and saffron sauce"
     caption: "The finished dish: cod with mussels, fennel and saffron sauce"
     session: Photo session 6 (November 2026)

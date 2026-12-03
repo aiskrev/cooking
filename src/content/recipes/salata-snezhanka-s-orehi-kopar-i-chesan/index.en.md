@@ -29,42 +29,52 @@ difficulty: Easy
 cover: 10-gotovo-yastie.webp
 photos:
   01-salata-stapka-1.webp:
+    order: 2
     alt: "Snezhanka salad: The ingredients: yogurt, cucumber, walnuts, garlic, dill and oil"
     caption: "The ingredients: yogurt, cucumber, walnuts, garlic, dill and oil"
     session: Photo session 7 (November 2026)
   02-salata-stapka-2.webp:
+    order: 3
     alt: "Snezhanka salad: The yogurt draining through muslin"
     caption: The yogurt draining through muslin
     session: Photo session 7 (November 2026)
   03-salata-stapka-3.webp:
+    order: 4
     alt: "Snezhanka salad: Cutting the cucumber"
     caption: Cutting the cucumber
     session: Photo session 7 (November 2026)
   04-salata-stapka-4.webp:
+    order: 5
     alt: "Snezhanka salad: Garlic crushed to a paste and chopped dill"
     caption: Garlic crushed to a paste and chopped dill
     session: Photo session 7 (November 2026)
   05-salata-stapka-5.webp:
+    order: 9
     alt: "Snezhanka salad: Lightly toasted walnuts in a pan"
     caption: Lightly toasted walnuts in a pan
     session: Photo session 7 (November 2026)
   06-salata-stapka-6.webp:
+    order: 6
     alt: "Snezhanka salad: Mixing the yogurt with the cucumber, garlic and dill"
     caption: Mixing the yogurt with the cucumber, garlic and dill
     session: Photo session 7 (November 2026)
   07-salata-stapka-7.webp:
+    order: 8
     alt: "Snezhanka salad: Finishing the salad with walnuts and drops of oil"
     caption: Finishing the salad with walnuts and drops of oil
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 7
     alt: "Snezhanka salad: Close-up: cucumber, walnuts and dill in the yogurt"
     caption: "Close-up: cucumber, walnuts and dill in the yogurt"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Snezhanka salad: The Snezhanka served on a white plate"
     caption: The Snezhanka served on a white plate
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Snezhanka salad: The finished Snezhanka shaped into a soft round with walnuts and dill"
     caption: The finished Snezhanka shaped into a soft round with walnuts and dill
     session: Photo session 7 (November 2026)

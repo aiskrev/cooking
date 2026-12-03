@@ -25,21 +25,27 @@ difficulty: "средна"
 cover: "06-pileshko-stapka-6.webp"
 photos:
   01-pileshko-stapka-1.webp:
+    order: 2
     alt: "Пилешки гърди с гъбен сметанов сос: Съставките за пилешкото"
     caption: "Съставките за пилешкото"
   02-pileshko-stapka-2.webp:
+    order: 3
     alt: "Пилешки гърди с гъбен сметанов сос: Подправяне на пилешкото"
     caption: "Подправяне на пилешкото"
   03-pileshko-stapka-3.webp:
+    order: 4
     alt: "Пилешки гърди с гъбен сметанов сос: Запичане на кожата"
     caption: "Запичане на кожата"
   04-pileshko-stapka-4.webp:
+    order: 6
     alt: "Пилешки гърди с гъбен сметанов сос: Пилешкото във фурната"
     caption: "Пилешкото във фурната"
   05-pileshko-stapka-5.webp:
+    order: 5
     alt: "Пилешки гърди с гъбен сметанов сос: Гъбеният сос със сметаната"
     caption: "Гъбеният сос със сметаната"
   06-pileshko-stapka-6.webp:
+    order: 1
     alt: "Пилешки гърди с гъбен сметанов сос: Сервираното пилешко"
     caption: "Сервираното пилешко"
 mise:

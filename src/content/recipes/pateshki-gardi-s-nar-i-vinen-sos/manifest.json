@@ -11,20 +11,17 @@
       "batch": 11,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "02-dopalnitelen-1.webp": {
-      "sourceName": "Seared Duck with Pomegranate Jus-13.webp",
-      "sourceSha256": "3f4793879067042eacbc91943c72b1125cacb5239a0efef7fc630cbc2c4861c4",
-      "sourceIdx": 16479,
-      "sourceBytes": 1908594,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "278122dedd1468a453e9f3148b3b1a314e214cf8aa95a6d9ffaf61879d7a8b60",
   "excludedSources": [],
-  "importedAt": "2026-12-02T05:37:53.959Z"
+  "importedAt": "2026-12-02T05:37:53.959Z",
+  "removedDuplicates": [
+    {
+      "file": "02-dopalnitelen-1.webp",
+      "sourceName": "Seared Duck with Pomegranate Jus-13.webp",
+      "sourceSha256": "3f4793879067042eacbc91943c72b1125cacb5239a0efef7fc630cbc2c4861c4",
+      "duplicateOf": "01-gotovo-yastie.webp"
+    }
+  ]
 }

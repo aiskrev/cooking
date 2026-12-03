@@ -29,42 +29,52 @@ difficulty: Intermediate
 cover: 06-fuagra-stapka-6.webp
 photos:
   01-fuagra-stapka-1.webp:
+    order: 2
     alt: "Seared foie gras with figs: Mise en place: foie gras, figs, hazelnuts, brioche and wine"
     caption: "Mise en place: foie gras, figs, hazelnuts, brioche and wine"
     session: Photo session 3 (November 2026)
   02-fuagra-stapka-2.webp:
+    order: 6
     alt: "Seared foie gras with figs: Slicing foie gras and brioche on the board"
     caption: Slicing foie gras and brioche on the board
     session: Photo session 3 (November 2026)
   03-fuagra-stapka-3.webp:
+    order: 5
     alt: "Seared foie gras with figs: Cutting crisp bread and preparing figs"
     caption: Cutting crisp bread and preparing figs
     session: Photo session 3 (November 2026)
   04-fuagra-stapka-4.webp:
+    order: 8
     alt: "Seared foie gras with figs: Foie gras seared in a pan with butter"
     caption: Foie gras seared in a pan with butter
     session: Photo session 3 (November 2026)
   05-fuagra-stapka-5.webp:
+    order: 9
     alt: "Seared foie gras with figs: Sauternes sauce in a copper pot"
     caption: Sauternes sauce in a copper pot
     session: Photo session 3 (November 2026)
   06-fuagra-stapka-6.webp:
+    order: 1
     alt: "Seared foie gras with figs: A plated dish of foie gras with crisp tuile"
     caption: A plated dish of foie gras with crisp tuile
     session: Photo session 3 (November 2026)
   07-fuagra-stapka-7.webp:
+    order: 7
     alt: "Seared foie gras with figs: Seared foie gras with hazelnuts and figs – close-up"
     caption: Seared foie gras with hazelnuts and figs – close-up
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 3
     alt: "Seared foie gras with figs: Mise en place with bread, foie gras and figs"
     caption: Mise en place with bread, foie gras and figs
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 4
     alt: "Seared foie gras with figs: Mise en place with bread, wine and hazelnuts"
     caption: Mise en place with bread, wine and hazelnuts
     session: Photo session 3 (November 2026)
   10-gotovo-yastie.webp:
+    order: 10
     alt: "Seared foie gras with figs: Seared foie gras with figs, hazelnuts and a crisp tuile"
     caption: Seared foie gras with figs, hazelnuts and a crisp tuile
     session: Photo session 3 (November 2026)

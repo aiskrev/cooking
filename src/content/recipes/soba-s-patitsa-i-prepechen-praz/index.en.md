@@ -27,42 +27,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-soba-stapka-1.webp:
+    order: 2
     alt: "Duck Soba: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-soba-stapka-2.webp:
+    order: 3
     alt: "Duck Soba: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-soba-stapka-3.webp:
+    order: 4
     alt: "Duck Soba: Knead and cut the soba"
     caption: Knead and cut the soba
     session: Photo session 8 (December 2026)
   04-soba-stapka-4.webp:
+    order: 7
     alt: "Duck Soba: Sear the duck"
     caption: Sear the duck
     session: Photo session 8 (December 2026)
   05-soba-stapka-5.webp:
+    order: 5
     alt: "Duck Soba: Prepare the leeks and broth"
     caption: Prepare the leeks and broth
     session: Photo session 8 (December 2026)
   06-soba-stapka-6.webp:
+    order: 6
     alt: "Duck Soba: Assemble the bowls"
     caption: Assemble the bowls
     session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 8
     alt: "Duck Soba: The leeks over the embers"
     caption: The leeks over the embers
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 10
     alt: "Duck Soba: The pink duck up close"
     caption: The pink duck up close
     session: Photo session 8 (December 2026)
   09-dopalnitelen-3.webp:
+    order: 9
     alt: "Duck Soba: The bowl with broth and duck"
     caption: The bowl with broth and duck
     session: Photo session 8 (December 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Duck Soba: The finished duck soba"
     caption: The finished duck soba
     session: Photo session 8 (December 2026)

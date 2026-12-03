@@ -31,42 +31,52 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-bergamot-stapka-1.webp:
+    order: 2
     alt: "Bergamot with Earl Grey: The ingredients: bergamot, Earl Grey tea, yogurt, honey and almonds"
     caption: "The ingredients: bergamot, Earl Grey tea, yogurt, honey and almonds"
     session: Photo session 7 (November 2026)
   02-bergamot-stapka-2.webp:
+    order: 3
     alt: "Bergamot with Earl Grey: Mise en place: weighed ingredients"
     caption: "Mise en place: weighed ingredients"
     session: Photo session 7 (November 2026)
   03-bergamot-stapka-3.webp:
+    order: 4
     alt: "Bergamot with Earl Grey: Zesting the bergamot"
     caption: Zesting the bergamot
     session: Photo session 7 (November 2026)
   04-bergamot-stapka-4.webp:
+    order: 5
     alt: "Bergamot with Earl Grey: Thickening the bergamot curd"
     caption: Thickening the bergamot curd
     session: Photo session 7 (November 2026)
   05-bergamot-stapka-5.webp:
+    order: 6
     alt: "Bergamot with Earl Grey: Earl Grey mousse and yogurt sorbet"
     caption: Earl Grey mousse and yogurt sorbet
     session: Photo session 7 (November 2026)
   06-bergamot-stapka-6.webp:
+    order: 7
     alt: "Bergamot with Earl Grey: A thin almond crisp and honey"
     caption: A thin almond crisp and honey
     session: Photo session 7 (November 2026)
   07-bergamot-stapka-7.webp:
+    order: 9
     alt: "Bergamot with Earl Grey: Finishing the dessert with the almond crisp"
     caption: Finishing the dessert with the almond crisp
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Bergamot with Earl Grey: Close-up: curd, mousse and sorbet"
     caption: "Close-up: curd, mousse and sorbet"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Bergamot with Earl Grey: The finished dessert up close"
     caption: The finished dessert up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Bergamot with Earl Grey: The finished dessert: bergamot curd, Earl Grey mousse and sorbet"
     caption: "The finished dessert: bergamot curd, Earl Grey mousse and sorbet"
     session: Photo session 7 (November 2026)

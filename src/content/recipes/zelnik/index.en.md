@@ -25,43 +25,55 @@ difficulty: Advanced
 cover: 07-zelnik-stapka-7.webp
 photos:
   01-zelnik-stapka-1.webp:
+    order: 3
     alt: "Zelnik: The ingredients for the zelnik"
     caption: The ingredients for the zelnik
   02-zelnik-stapka-2.webp:
+    order: 4
     alt: "Zelnik: Mixing the dough"
     caption: Mixing the dough
   03-zelnik-stapka-3.webp:
+    order: 6
     alt: "Zelnik: Kneading the dough"
     caption: Kneading the dough
   04-zelnik-stapka-4.webp:
+    order: 11
     alt: "Zelnik: Sweating the spinach and the leek in the pan"
     caption: Sweating the spinach and the leek in the pan
   05-zelnik-stapka-5.webp:
+    order: 9
     alt: "Zelnik: Mixing the filling"
     caption: Mixing the filling
   06-zelnik-stapka-6.webp:
+    order: 10
     alt: "Zelnik: Rolling out the dough"
     caption: Rolling out the dough
   07-zelnik-stapka-7.webp:
+    order: 1
     alt: "Zelnik: Stretching the dough by hand"
     caption: Stretching the dough by hand
   08-dopalnitelen-1.webp:
+    order: 2
     alt: "Zelnik: The ingredients – second frame"
     caption: The ingredients – second frame
     session: Alternate takes from the same session
   09-dopalnitelen-2.webp:
+    order: 5
     alt: "Zelnik: The kneading – second frame"
     caption: The kneading – second frame
     session: Alternate takes from the same session
   10-dopalnitelen-3.webp:
+    order: 7
     alt: "Zelnik: The kneading – third frame"
     caption: The kneading – third frame
     session: Alternate takes from the same session
   11-dopalnitelen-4.webp:
+    order: 12
     alt: "Zelnik: The greens – second frame"
     caption: The greens – second frame
     session: Alternate takes from the same session
   12-dopalnitelen-5.webp:
+    order: 8
     alt: "Zelnik: The filling – second frame"
     caption: The filling – second frame
     session: Alternate takes from the same session

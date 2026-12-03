@@ -28,30 +28,37 @@ difficulty: Intermediate
 cover: 07-gotovo-yastie.webp
 photos:
   01-bizonsko-stapka-1.webp:
+    order: 4
     alt: "Bison Tenderloin: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-bizonsko-stapka-2.webp:
+    order: 2
     alt: "Bison Tenderloin: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-bizonsko-stapka-3.webp:
+    order: 7
     alt: "Bison Tenderloin: Make the rutabaga purée"
     caption: Make the rutabaga purée
     session: Photo session 7 (November 2026)
   04-bizonsko-stapka-5.webp:
+    order: 6
     alt: "Bison Tenderloin: Make the jus"
     caption: Make the jus
     session: Photo session 7 (November 2026)
   05-dopalnitelen-1.webp:
+    order: 5
     alt: "Bison Tenderloin: Trimming the tenderloin"
     caption: Trimming the tenderloin
     session: Photo session 7 (November 2026)
   06-dopalnitelen-2.webp:
+    order: 3
     alt: "Bison Tenderloin: Mise en place with blueberries and butter"
     caption: Mise en place with blueberries and butter
     session: Photo session 7 (November 2026)
   07-gotovo-yastie.webp:
+    order: 1
     alt: "Bison Tenderloin: The seared bison tenderloin in the pan"
     caption: The seared bison tenderloin in the pan
     session: Photo session 7 (November 2026)

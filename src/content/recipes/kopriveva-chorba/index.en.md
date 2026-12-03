@@ -26,6 +26,7 @@ difficulty: Easy
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Nettle soup: Nettle soup with yogurt and herbs"
     caption: Nettle soup with yogurt and herbs
 mise:

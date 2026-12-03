@@ -30,58 +30,72 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-dyulya-stapka-1.webp:
+    order: 4
     alt: "Quince with chamomile: The ingredients: quinces, chamomile, hazelnuts, yogurt and honey"
     caption: "The ingredients: quinces, chamomile, hazelnuts, yogurt and honey"
     session: Photo session 7 (November 2026)
   02-dyulya-stapka-2.webp:
+    order: 2
     alt: "Quince with chamomile: Mise en place: quinces, honey, hazelnuts and syrup"
     caption: "Mise en place: quinces, honey, hazelnuts and syrup"
     session: Photo session 7 (November 2026)
   03-dyulya-stapka-3.webp:
+    order: 10
     alt: "Quince with chamomile: Peeling and cutting the quince"
     caption: Peeling and cutting the quince
     session: Photo session 7 (November 2026)
   04-dyulya-stapka-4.webp:
+    order: 14
     alt: "Quince with chamomile: The quince poaching in amber syrup"
     caption: The quince poaching in amber syrup
     session: Photo session 7 (November 2026)
   05-dyulya-stapka-5.webp:
+    order: 5
     alt: "Quince with chamomile: Ruby poached quince with vanilla"
     caption: Ruby poached quince with vanilla
     session: Photo session 7 (November 2026)
   06-dyulya-stapka-6.webp:
+    order: 3
     alt: "Quince with chamomile: The components: quince, hazelnut praline and yogurt"
     caption: "The components: quince, hazelnut praline and yogurt"
     session: Photo session 7 (November 2026)
   07-dyulya-stapka-7.webp:
+    order: 12
     alt: "Quince with chamomile: Granita and chamomile-honey syrup"
     caption: Granita and chamomile-honey syrup
     session: Photo session 7 (November 2026)
   08-dyulya-stapka-8.webp:
+    order: 13
     alt: "Quince with chamomile: The plated dessert"
     caption: The plated dessert
     session: Photo session 7 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 11
     alt: "Quince with chamomile: Quince with granita, yogurt and honey"
     caption: Quince with granita, yogurt and honey
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Quince with chamomile: The finished dessert: quince, yogurt, hazelnut and granita"
     caption: "The finished dessert: quince, yogurt, hazelnut and granita"
     session: Photo session 7 (November 2026)
   11-dopalnitelen-2.webp:
+    order: 6
     alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-3.webp:
+    order: 7
     alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   13-dopalnitelen-4.webp:
+    order: 8
     alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   14-dopalnitelen-5.webp:
+    order: 9
     alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"

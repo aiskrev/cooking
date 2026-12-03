@@ -28,62 +28,77 @@ difficulty: Intermediate
 cover: 15-gotovo-yastie.webp
 photos:
   01-cherna-stapka-1.webp:
+    order: 2
     alt: "Miso-Marinated Black Cod: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-cherna-stapka-2.webp:
+    order: 3
     alt: "Miso-Marinated Black Cod: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-cherna-stapka-3.webp:
+    order: 8
     alt: "Miso-Marinated Black Cod: Marinate the fish"
     caption: Marinate the fish
     session: Photo session 8 (December 2026)
   04-cherna-stapka-4.webp:
+    order: 9
     alt: "Miso-Marinated Black Cod: Make the dashi"
     caption: Make the dashi
     session: Photo session 8 (December 2026)
   05-cherna-stapka-5.webp:
+    order: 11
     alt: "Miso-Marinated Black Cod: Simmer the daikon"
     caption: Simmer the daikon
     session: Photo session 8 (December 2026)
   06-cherna-stapka-6.webp:
+    order: 14
     alt: "Miso-Marinated Black Cod: Roast and serve"
     caption: Roast and serve
     session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 4
     alt: "Miso-Marinated Black Cod: The ingredients on a ceramic tray"
     caption: The ingredients on a ceramic tray
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 5
     alt: "Miso-Marinated Black Cod: Mise en place with miso, daikon and yuzu"
     caption: Mise en place with miso, daikon and yuzu
     session: Photo session 8 (December 2026)
   09-dopalnitelen-3.webp:
+    order: 10
     alt: "Miso-Marinated Black Cod: Coating the fish with miso"
     caption: Coating the fish with miso
     session: Photo session 8 (December 2026)
   10-dopalnitelen-4.webp:
+    order: 15
     alt: "Miso-Marinated Black Cod: The fish on a sasa leaf"
     caption: The fish on a sasa leaf
     session: Photo session 8 (December 2026)
   11-dopalnitelen-5.webp:
+    order: 12
     alt: "Miso-Marinated Black Cod: Straining the dashi"
     caption: Straining the dashi
     session: Photo session 8 (December 2026)
   12-dopalnitelen-6.webp:
+    order: 13
     alt: "Miso-Marinated Black Cod: The fish and daikon before cooking"
     caption: The fish and daikon before cooking
     session: Photo session 8 (December 2026)
   13-dopalnitelen-7.webp:
+    order: 6
     alt: "Miso-Marinated Black Cod: Mise en place with spring onion and miso"
     caption: Mise en place with spring onion and miso
     session: Photo session 8 (December 2026)
   14-dopalnitelen-8.webp:
+    order: 7
     alt: "Miso-Marinated Black Cod: The ingredients for dashi and fish"
     caption: The ingredients for dashi and fish
     session: Photo session 8 (December 2026)
   15-gotovo-yastie.webp:
+    order: 1
     alt: "Miso-Marinated Black Cod: The finished cod with daikon in dashi"
     caption: The finished cod with daikon in dashi
     session: Photo session 8 (December 2026)

@@ -29,38 +29,47 @@ difficulty: Intermediate
 cover: 09-gotovo-yastie.webp
 photos:
   01-pechen-stapka-1.webp:
+    order: 3
     alt: "Roasted Carrot: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-pechen-stapka-2.webp:
+    order: 4
     alt: "Roasted Carrot: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-pechen-stapka-3.webp:
+    order: 6
     alt: "Roasted Carrot: Carrot"
     caption: Carrot
     session: Photo session 7 (November 2026)
   04-pechen-stapka-5.webp:
+    order: 2
     alt: "Roasted Carrot: White chocolate and pecan"
     caption: White chocolate and pecan
     session: Photo session 7 (November 2026)
   05-dopalnitelen-1.webp:
+    order: 5
     alt: "Roasted Carrot: Peeling the carrots"
     caption: Peeling the carrots
     session: Photo session 7 (November 2026)
   06-dopalnitelen-2.webp:
+    order: 8
     alt: "Roasted Carrot: The plated dessert"
     caption: The plated dessert
     session: Photo session 7 (November 2026)
   07-dopalnitelen-3.webp:
+    order: 7
     alt: "Roasted Carrot: The dessert with orange and pecan"
     caption: The dessert with orange and pecan
     session: Photo session 7 (November 2026)
   08-dopalnitelen-4.webp:
+    order: 9
     alt: "Roasted Carrot: Carrot, mousse and pecan up close"
     caption: Carrot, mousse and pecan up close
     session: Photo session 7 (November 2026)
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Roasted Carrot: The finished roasted carrot dessert"
     caption: The finished roasted carrot dessert
     session: Photo session 7 (November 2026)

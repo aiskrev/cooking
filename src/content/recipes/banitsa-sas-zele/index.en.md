@@ -26,6 +26,7 @@ difficulty: Intermediate
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Cabbage banitsa: A cut banitsa with a cabbage filling"
     caption: A cut banitsa with a cabbage filling
 mise:

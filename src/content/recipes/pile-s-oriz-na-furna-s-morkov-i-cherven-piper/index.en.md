@@ -31,40 +31,52 @@ difficulty: Easy
 cover: 10-gotovo-yastie.webp
 photos:
   01-pile-stapka-1.webp:
+    order: 2
     alt: "Chicken with rice: The ingredients: chicken thighs, rice, stock, onion, carrot and red pepper"
     caption: "The ingredients: chicken thighs, rice, stock, onion, carrot and red pepper"
   02-pile-stapka-2.webp:
+    order: 3
     alt: "Chicken with rice: Mise en place: chopped vegetables, rice, stock and spices"
     caption: "Mise en place: chopped vegetables, rice, stock and spices"
   03-pile-stapka-3.webp:
+    order: 11
     alt: "Chicken with rice: Searing the thighs with paprika"
     caption: Searing the thighs with paprika
   04-pile-stapka-4.webp:
+    order: 12
     alt: "Chicken with rice: The golden thighs in the pan"
     caption: The golden thighs in the pan
   05-pile-stapka-5.webp:
+    order: 9
     alt: "Chicken with rice: Sautéing the rice with the vegetables"
     caption: Sautéing the rice with the vegetables
   06-pile-stapka-6.webp:
+    order: 6
     alt: "Chicken with rice: The rice with vegetables, ready for the dish"
     caption: The rice with vegetables, ready for the dish
   07-pile-stapka-7.webp:
+    order: 10
     alt: "Chicken with rice: The chicken arranged on the rice"
     caption: The chicken arranged on the rice
   08-pile-stapka-8.webp:
+    order: 7
     alt: "Chicken with rice: Pouring in the hot stock"
     caption: Pouring in the hot stock
   09-pile-stapka-9.webp:
+    order: 8
     alt: "Chicken with rice: The dish in the oven"
     caption: The dish in the oven
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Chicken with rice: The finished chicken with rice in the clay dish"
     caption: The finished chicken with rice in the clay dish
   11-dopalnitelen-1.webp:
+    order: 4
     alt: "Oven-Baked Chicken with Rice, Carrot and Paprika: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-2.webp:
+    order: 5
     alt: "Oven-Baked Chicken with Rice, Carrot and Paprika: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"

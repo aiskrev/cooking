@@ -32,42 +32,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-oktopod-stapka-1.webp:
+    order: 2
     alt: "Octopus with chorizo: The ingredients: octopus, potatoes, chorizo, peppers and spring onions"
     caption: "The ingredients: octopus, potatoes, chorizo, peppers and spring onions"
     session: Photo session 6 (November 2026)
   02-oktopod-stapka-2.webp:
+    order: 3
     alt: "Octopus with chorizo: Mise en place: a cooked tentacle, roasted peppers, chorizo and spices"
     caption: "Mise en place: a cooked tentacle, roasted peppers, chorizo and spices"
     session: Photo session 6 (November 2026)
   03-oktopod-stapka-3.webp:
+    order: 4
     alt: "Octopus with chorizo: Brushing the tentacle with paprika oil"
     caption: Brushing the tentacle with paprika oil
     session: Photo session 6 (November 2026)
   04-oktopod-stapka-4.webp:
+    order: 5
     alt: "Octopus with chorizo: The tentacle and spring onions on the grill"
     caption: The tentacle and spring onions on the grill
     session: Photo session 6 (November 2026)
   05-oktopod-stapka-5.webp:
+    order: 6
     alt: "Octopus with chorizo: Mashed potato and crisp chorizo crumbs"
     caption: Mashed potato and crisp chorizo crumbs
     session: Photo session 6 (November 2026)
   06-oktopod-stapka-6.webp:
+    order: 7
     alt: "Octopus with chorizo: Straining the chorizo oil"
     caption: Straining the chorizo oil
     session: Photo session 6 (November 2026)
   07-oktopod-stapka-7.webp:
+    order: 10
     alt: "Octopus with chorizo: Plating with tweezers"
     caption: Plating with tweezers
     session: Photo session 6 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Octopus with chorizo: Close-up: octopus with chorizo and roasted pepper"
     caption: "Close-up: octopus with chorizo and roasted pepper"
     session: Photo session 6 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 9
     alt: "Octopus with chorizo: Octopus on mash with spring onion"
     caption: Octopus on mash with spring onion
     session: Photo session 6 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Octopus with chorizo: The finished dish: octopus with chorizo, peppers and purée"
     caption: "The finished dish: octopus with chorizo, peppers and purée"
     session: Photo session 6 (November 2026)

@@ -27,42 +27,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Japanese wagyu steak: Photograph from the post (2)"
     caption: Photograph from the post (2)
     session: Photo session 7 (November 2026)
   02-dopalnitelen-2.webp:
+    order: 3
     alt: "Japanese wagyu steak: Photograph from the post (3)"
     caption: Photograph from the post (3)
     session: Photo session 7 (November 2026)
   03-dopalnitelen-3.webp:
+    order: 4
     alt: "Japanese wagyu steak: Photograph from the post (4)"
     caption: Photograph from the post (4)
     session: Photo session 7 (November 2026)
   04-dopalnitelen-4.webp:
+    order: 5
     alt: "Japanese wagyu steak: Photograph from the post (5)"
     caption: Photograph from the post (5)
     session: Photo session 7 (November 2026)
   05-dopalnitelen-5.webp:
+    order: 6
     alt: "Japanese wagyu steak: Photograph from the post (6)"
     caption: Photograph from the post (6)
     session: Photo session 7 (November 2026)
   06-dopalnitelen-6.webp:
+    order: 7
     alt: "Japanese wagyu steak: Photograph from the post (7)"
     caption: Photograph from the post (7)
     session: Photo session 7 (November 2026)
   07-dopalnitelen-7.webp:
+    order: 8
     alt: "Japanese wagyu steak: Photograph from the post (8)"
     caption: Photograph from the post (8)
     session: Photo session 7 (November 2026)
   08-dopalnitelen-8.webp:
+    order: 9
     alt: "Japanese wagyu steak: Photograph from the post (9)"
     caption: Photograph from the post (9)
     session: Photo session 7 (November 2026)
   09-dopalnitelen-9.webp:
+    order: 10
     alt: "Japanese wagyu steak: Photograph from the post (10)"
     caption: Photograph from the post (10)
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Japanese wagyu steak: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)

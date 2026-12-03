@@ -25,42 +25,47 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-chavanmushi-stapka-1.webp:
+    order: 2
     alt: "Chawanmushi: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-chavanmushi-stapka-2.webp:
+    order: 3
     alt: "Chawanmushi: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-chavanmushi-stapka-3.webp:
+    order: 4
     alt: "Chawanmushi: Make the dashi"
     caption: Make the dashi
     session: Photo session 8 (December 2026)
   04-chavanmushi-stapka-4.webp:
+    order: 5
     alt: "Chawanmushi: Mix and strain the eggs"
     caption: Mix and strain the eggs
     session: Photo session 8 (December 2026)
-  05-chavanmushi-stapka-5.webp:
-    alt: "Chawanmushi: Fill the cups"
-    caption: Fill the cups
-    session: Photo session 8 (December 2026)
   06-chavanmushi-stapka-6.webp:
+    order: 6
     alt: "Chawanmushi: Steam"
     caption: Steam
     session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 8
     alt: "Chawanmushi: The custard up close, with crab and ginkgo"
     caption: The custard up close, with crab and ginkgo
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 7
     alt: "Chawanmushi: Garnishing with yuzu zest"
     caption: Garnishing with yuzu zest
     session: Photo session 8 (December 2026)
   09-dopalnitelen-3.webp:
+    order: 9
     alt: "Chawanmushi: The first spoonful"
     caption: The first spoonful
     session: Photo session 8 (December 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Chawanmushi: The finished chawanmushi"
     caption: The finished chawanmushi
     session: Photo session 8 (December 2026)
@@ -110,7 +115,7 @@ steps:
     photo: 04-chavanmushi-stapka-4.webp
   - title: Fill the cups
     text: Put the crab, sliced mushrooms and ginkgo into two cups and fill them with the egg mixture. Remove the bubbles from the surface.
-    photo: 05-chavanmushi-stapka-5.webp
+    photo: 10-gotovo-yastie.webp
   - title: Steam
     text: Cover the cups and steam gently for 12–15 minutes until the custard trembles like jelly. Serve with yuzu zest.
     photo: 06-chavanmushi-stapka-6.webp

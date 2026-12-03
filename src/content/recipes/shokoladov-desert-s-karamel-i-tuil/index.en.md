@@ -27,42 +27,52 @@ difficulty: Advanced
 cover: 10-dopalnitelen-3.webp
 photos:
   01-shokoladov-stapka-1.webp:
+    order: 2
     alt: "Chocolate dessert with salted caramel: Mise en place for a chocolate dessert: chocolate, butter, salt, caramel and ice cream"
     caption: "Mise en place for a chocolate dessert: chocolate, butter, salt, caramel and ice cream"
     session: Photo session 3 (November 2026)
   02-shokoladov-stapka-2.webp:
+    order: 3
     alt: "Chocolate dessert with salted caramel: Mise en place for the chocolate dessert with bowls and metal moulds"
     caption: Mise en place for the chocolate dessert with bowls and metal moulds
     session: Photo session 3 (November 2026)
   03-shokoladov-stapka-3.webp:
+    order: 4
     alt: "Chocolate dessert with salted caramel: Tempering chocolate on a marble counter"
     caption: Tempering chocolate on a marble counter
     session: Photo session 3 (November 2026)
   04-shokoladov-stapka-4.webp:
+    order: 5
     alt: "Chocolate dessert with salted caramel: Piping chocolate mousse with a bag"
     caption: Piping chocolate mousse with a bag
     session: Photo session 3 (November 2026)
   05-shokoladov-stapka-5.webp:
+    order: 6
     alt: "Chocolate dessert with salted caramel: Glossy caramel dripping in a copper pot"
     caption: Glossy caramel dripping in a copper pot
     session: Photo session 3 (November 2026)
   06-shokoladov-stapka-6.webp:
+    order: 7
     alt: "Chocolate dessert with salted caramel: Crisp chocolate tuile and cocoa crumb on a tray"
     caption: Crisp chocolate tuile and cocoa crumb on a tray
     session: Photo session 3 (November 2026)
   07-shokoladov-stapka-7.webp:
+    order: 9
     alt: "Chocolate dessert with salted caramel: The plated chocolate dessert with salted caramel"
     caption: The plated chocolate dessert with salted caramel
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Chocolate dessert with salted caramel: Chocolate dessert with a crisp tuile"
     caption: Chocolate dessert with a crisp tuile
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Chocolate dessert with salted caramel: The chocolate dessert – a second angle"
     caption: The chocolate dessert – a second angle
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 1
     alt: "Chocolate dessert with salted caramel: The finished chocolate dessert – close-up"
     caption: The finished chocolate dessert – close-up
     session: Photo session 3 (November 2026)

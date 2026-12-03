@@ -27,42 +27,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-kao-stapka-1.webp:
+    order: 2
     alt: "Khao Soi – Northern Thai Curry Noodles: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-kao-stapka-2.webp:
+    order: 3
     alt: "Khao Soi – Northern Thai Curry Noodles: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-kao-stapka-3.webp:
+    order: 4
     alt: "Khao Soi – Northern Thai Curry Noodles: Cut the chicken"
     caption: Cut the chicken
     session: Photo session 8 (December 2026)
   04-kao-stapka-4.webp:
+    order: 8
     alt: "Khao Soi – Northern Thai Curry Noodles: Fry the paste"
     caption: Fry the paste
     session: Photo session 8 (December 2026)
   05-kao-stapka-5.webp:
+    order: 5
     alt: "Khao Soi – Northern Thai Curry Noodles: Prepare the noodles"
     caption: Prepare the noodles
     session: Photo session 8 (December 2026)
   06-kao-stapka-6.webp:
+    order: 6
     alt: "Khao Soi – Northern Thai Curry Noodles: Assemble the bowls"
     caption: Assemble the bowls
     session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 9
     alt: "Khao Soi – Northern Thai Curry Noodles: The chicken in the curry sauce"
     caption: The chicken in the curry sauce
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 10
     alt: "Khao Soi – Northern Thai Curry Noodles: The crisp noodles up close"
     caption: The crisp noodles up close
     session: Photo session 8 (December 2026)
   09-dopalnitelen-3.webp:
+    order: 7
     alt: "Khao Soi – Northern Thai Curry Noodles: A bowl of khao soi with its garnishes"
     caption: A bowl of khao soi with its garnishes
     session: Photo session 8 (December 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Khao Soi – Northern Thai Curry Noodles: The finished khao soi"
     caption: The finished khao soi
     session: Photo session 8 (December 2026)

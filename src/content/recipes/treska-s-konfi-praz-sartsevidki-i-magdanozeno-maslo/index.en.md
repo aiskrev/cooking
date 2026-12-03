@@ -31,42 +31,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-treska-stapka-1.webp:
+    order: 2
     alt: "Cod with leek and cockles: The ingredients: cod, cockles, leek, parsley and butter"
     caption: "The ingredients: cod, cockles, leek, parsley and butter"
     session: Photo session 7 (November 2026)
   02-treska-stapka-2.webp:
+    order: 3
     alt: "Cod with leek and cockles: Mise en place: cod, leek, cockles, butter and parsley"
     caption: "Mise en place: cod, leek, cockles, butter and parsley"
     session: Photo session 7 (November 2026)
   03-treska-stapka-3.webp:
+    order: 4
     alt: "Cod with leek and cockles: Cleaning the cockles and portioning the cod"
     caption: Cleaning the cockles and portioning the cod
     session: Photo session 7 (November 2026)
   04-treska-stapka-4.webp:
+    order: 6
     alt: "Cod with leek and cockles: The leek cooking slowly in butter"
     caption: The leek cooking slowly in butter
     session: Photo session 7 (November 2026)
   05-treska-stapka-5.webp:
+    order: 5
     alt: "Cod with leek and cockles: The cod finishing on the leek"
     caption: The cod finishing on the leek
     session: Photo session 7 (November 2026)
   06-treska-stapka-6.webp:
+    order: 7
     alt: "Cod with leek and cockles: The butter sauce with the cockles and parsley"
     caption: The butter sauce with the cockles and parsley
     session: Photo session 7 (November 2026)
   07-treska-stapka-7.webp:
+    order: 9
     alt: "Cod with leek and cockles: Spooning the sauce around the fish"
     caption: Spooning the sauce around the fish
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Cod with leek and cockles: Close-up: the pearly flakes of the cod"
     caption: "Close-up: the pearly flakes of the cod"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Cod with leek and cockles: The finished dish up close"
     caption: The finished dish up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Cod with leek and cockles: The finished dish: cod on leek with cockles and butter sauce"
     caption: "The finished dish: cod on leek with cockles and butter sauce"
     session: Photo session 7 (November 2026)

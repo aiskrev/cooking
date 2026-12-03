@@ -29,42 +29,52 @@ difficulty: Intermediate
 cover: 08-dopalnitelen-1.webp
 photos:
   01-lavrak-stapka-1.webp:
+    order: 2
     alt: "Sea bass with mussels and fennel: Mise en place: fillets, mussels, fennel, lemon and butter"
     caption: "Mise en place: fillets, mussels, fennel, lemon and butter"
     session: Photo session 3 (November 2026)
   02-lavrak-stapka-2.webp:
+    order: 3
     alt: "Sea bass with mussels and fennel: Fillets, mussels and fennel on the mise en place"
     caption: Fillets, mussels and fennel on the mise en place
     session: Photo session 3 (November 2026)
   03-lavrak-stapka-3.webp:
+    order: 4
     alt: "Sea bass with mussels and fennel: Drying the skin of the fish with a cloth"
     caption: Drying the skin of the fish with a cloth
     session: Photo session 3 (November 2026)
   04-lavrak-stapka-4.webp:
+    order: 5
     alt: "Sea bass with mussels and fennel: Sea bass in a pan, skin side down"
     caption: Sea bass in a pan, skin side down
     session: Photo session 3 (November 2026)
   05-lavrak-stapka-5.webp:
+    order: 7
     alt: "Sea bass with mussels and fennel: Mussels, fennel and wine in a pan"
     caption: Mussels, fennel and wine in a pan
     session: Photo session 3 (November 2026)
   06-lavrak-stapka-6.webp:
+    order: 6
     alt: "Sea bass with mussels and fennel: Beurre blanc sauce spooned in a pan"
     caption: Beurre blanc sauce spooned in a pan
     session: Photo session 3 (November 2026)
   07-lavrak-stapka-7.webp:
+    order: 9
     alt: "Sea bass with mussels and fennel: Plating the sea bass with mussels"
     caption: Plating the sea bass with mussels
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 1
     alt: "Sea bass with mussels and fennel: A plated dish of sea bass and mussels"
     caption: A plated dish of sea bass and mussels
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Sea bass with mussels and fennel: Close-up of crisp-skinned sea bass"
     caption: Close-up of crisp-skinned sea bass
     session: Photo session 3 (November 2026)
   10-gotovo-yastie.webp:
+    order: 8
     alt: "Sea bass with mussels and fennel: Crisp sea bass with fennel and mussels on a light sauce"
     caption: Crisp sea bass with fennel and mussels on a light sauce
     session: Photo session 3 (November 2026)

@@ -32,86 +32,107 @@ difficulty: Advanced
 cover: 14-gotovo-yastie.webp
 photos:
   01-pueshko-stapka-1.webp:
+    order: 2
     alt: "Turkey roulade with porcini: The ingredients: turkey breast, porcini, cranberries and herbs"
     caption: "The ingredients: turkey breast, porcini, cranberries and herbs"
     session: Photo session 6 (November 2026)
   02-pueshko-stapka-2.webp:
+    order: 3
     alt: "Turkey roulade with porcini: Mise en place: mushrooms, cranberries, brioche and turkey"
     caption: "Mise en place: mushrooms, cranberries, brioche and turkey"
     session: Photo session 6 (November 2026)
   03-pueshko-stapka-3.webp:
+    order: 18
     alt: "Turkey roulade with porcini: Cranberry compote, toasted brioche and sautéed mushrooms"
     caption: Cranberry compote, toasted brioche and sautéed mushrooms
     session: Photo session 6 (November 2026)
   04-pueshko-stapka-4.webp:
+    order: 11
     alt: "Turkey roulade with porcini: Spreading the stuffing over the butterflied breast"
     caption: Spreading the stuffing over the butterflied breast
     session: Photo session 6 (November 2026)
   05-pueshko-stapka-5.webp:
+    order: 12
     alt: "Turkey roulade with porcini: Rolling the roulade"
     caption: Rolling the roulade
     session: Photo session 6 (November 2026)
   06-pueshko-stapka-6.webp:
+    order: 13
     alt: "Turkey roulade with porcini: Tying the roulade with string"
     caption: Tying the roulade with string
     session: Photo session 6 (November 2026)
   07-pueshko-stapka-7.webp:
+    order: 16
     alt: "Turkey roulade with porcini: Basting the roulade with butter and thyme"
     caption: Basting the roulade with butter and thyme
     session: Photo session 6 (November 2026)
   08-pueshko-stapka-8.webp:
+    order: 17
     alt: "Turkey roulade with porcini: The roulade roasted golden"
     caption: The roulade roasted golden
     session: Photo session 6 (November 2026)
   09-pueshko-stapka-9.webp:
+    order: 20
     alt: "Turkey roulade with porcini: The gravy simmering with shallots and thyme"
     caption: The gravy simmering with shallots and thyme
     session: Photo session 6 (November 2026)
   10-pueshko-stapka-10.webp:
+    order: 19
     alt: "Turkey roulade with porcini: The glossy gravy"
     caption: The glossy gravy
     session: Photo session 6 (November 2026)
   11-dopalnitelen-1.webp:
+    order: 14
     alt: "Turkey roulade with porcini: A cut through the roulade and its stuffing before roasting"
     caption: A cut through the roulade and its stuffing before roasting
     session: Photo session 6 (November 2026)
   12-dopalnitelen-2.webp:
+    order: 10
     alt: "Turkey roulade with porcini: Tying the stuffed roulade"
     caption: Tying the stuffed roulade
     session: Photo session 6 (November 2026)
   13-dopalnitelen-3.webp:
+    order: 15
     alt: "Turkey roulade with porcini: The roulade next to the stuffing and sautéed mushrooms"
     caption: The roulade next to the stuffing and sautéed mushrooms
     session: Photo session 6 (November 2026)
   14-gotovo-yastie.webp:
+    order: 1
     alt: "Turkey roulade with porcini: The turkey roulade roasted to a glossy crust"
     caption: The turkey roulade roasted to a glossy crust
     session: Photo session 6 (November 2026)
   15-dopalnitelen-4.webp:
+    order: 4
     alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   16-dopalnitelen-5.webp:
+    order: 5
     alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   17-dopalnitelen-6.webp:
+    order: 6
     alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"
   18-dopalnitelen-7.webp:
+    order: 7
     alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking (4)"
     caption: "The ingredients laid out for cooking (4)"
     session: "Additional session"
   19-dopalnitelen-8.webp:
+    order: 8
     alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking (5)"
     caption: "The ingredients laid out for cooking (5)"
     session: "Additional session"
   20-dopalnitelen-9.webp:
+    order: 9
     alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: The ingredients laid out for cooking (6)"
     caption: "The ingredients laid out for cooking (6)"
     session: "Additional session"
   21-dopalnitelen-10.webp:
+    order: 21
     alt: "Turkey Roulade with Porcini, Brioche and Cranberries with Pan Gravy: Making the sauce"
     caption: "Making the sauce"
     session: "Additional session"

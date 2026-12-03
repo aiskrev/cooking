@@ -26,6 +26,7 @@ difficulty: Easy
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Potato yahniya: Potato yahniya in a clay bowl with garlic flatbread"
     caption: Potato yahniya in a clay bowl with garlic flatbread
 mise:

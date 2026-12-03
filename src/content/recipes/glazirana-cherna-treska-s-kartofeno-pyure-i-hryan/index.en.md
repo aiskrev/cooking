@@ -27,45 +27,55 @@ cookTime: 25
 restTime: 120
 servings: 4
 difficulty: Intermediate
-cover: 08-glazirana-stapka-8.webp
+cover: "10-dopalnitelen-2.webp"
 photos:
   01-glazirana-stapka-1.webp:
+    order: 2
     alt: "Glazed black cod with potato purée: Mise en place: fillet, potatoes, apple, horseradish, caviar and green oil"
     caption: "Mise en place: fillet, potatoes, apple, horseradish, caviar and green oil"
     session: Photo session 3 (November 2026)
   02-glazirana-stapka-2.webp:
+    order: 4
     alt: "Glazed black cod with potato purée: Prepared small plates with purée, apple and horseradish"
     caption: Prepared small plates with purée, apple and horseradish
     session: Photo session 3 (November 2026)
   03-glazirana-stapka-3.webp:
+    order: 3
     alt: "Glazed black cod with potato purée: The chef slicing a glazed fillet on the board"
     caption: The chef slicing a glazed fillet on the board
     session: Photo session 3 (November 2026)
   04-glazirana-stapka-4.webp:
+    order: 5
     alt: "Glazed black cod with potato purée: Sieving potato purée through a sieve"
     caption: Sieving potato purée through a sieve
     session: Photo session 3 (November 2026)
   05-glazirana-stapka-5.webp:
+    order: 6
     alt: "Glazed black cod with potato purée: Apple, cut into thin strips"
     caption: Apple, cut into thin strips
     session: Photo session 3 (November 2026)
   06-glazirana-stapka-6.webp:
+    order: 7
     alt: "Glazed black cod with potato purée: Green dill oil, poured through a strainer"
     caption: Green dill oil, poured through a strainer
     session: Photo session 3 (November 2026)
   07-glazirana-stapka-7.webp:
+    order: 8
     alt: "Glazed black cod with potato purée: Glazed fish – close-up"
     caption: Glazed fish – close-up
     session: Photo session 3 (November 2026)
   08-glazirana-stapka-8.webp:
+    order: 9
     alt: "Glazed black cod with potato purée: A plated dish with fish, purée and caviar"
     caption: A plated dish with fish, purée and caviar
     session: Photo session 3 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 10
     alt: "Glazed black cod with potato purée: The chef decorating the fish with tweezers"
     caption: The chef decorating the fish with tweezers
     session: Photo session 3 (November 2026)
   10-dopalnitelen-2.webp:
+    order: 1
     alt: "Glazed black cod with potato purée: Fish with apple and purée on a plate"
     caption: Fish with apple and purée on a plate
     session: Photo session 3 (November 2026)

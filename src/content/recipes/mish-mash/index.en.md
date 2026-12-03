@@ -22,118 +22,148 @@ cookTime: 25
 restTime: 0
 servings: 3
 difficulty: Easy
-cover: 07-mish-stapka-7.webp
+cover: "30-dopalnitelen-23.webp"
 photos:
   01-mish-stapka-1.webp:
+    order: 3
     alt: "Mish-mash: The ingredients for the mish-mash"
     caption: The ingredients for the mish-mash
   02-mish-stapka-2.webp:
+    order: 12
     alt: "Mish-mash: Roasting the peppers over an open flame"
     caption: Roasting the peppers over an open flame
   03-mish-stapka-3.webp:
+    order: 13
     alt: "Mish-mash: Turning the peppers over the flame"
     caption: Turning the peppers over the flame
   04-mish-stapka-4.webp:
+    order: 7
     alt: "Mish-mash: Peeling the roasted peppers"
     caption: Peeling the roasted peppers
   05-mish-stapka-5.webp:
+    order: 15
     alt: "Mish-mash: Sweating the onion in a cast-iron pan"
     caption: Sweating the onion in a cast-iron pan
   06-mish-stapka-6.webp:
+    order: 19
     alt: "Mish-mash: The tomato and pepper sauce simmering"
     caption: The tomato and pepper sauce simmering
   07-mish-stapka-7.webp:
+    order: 23
     alt: "Mish-mash: Crumbling the cheese over the sauce"
     caption: Crumbling the cheese over the sauce
   08-dopalnitelen-1.webp:
+    order: 2
     alt: "Mish-mash: The ingredients – second frame"
     caption: The ingredients – second frame
     session: Alternate takes from the same session
   09-dopalnitelen-2.webp:
+    order: 4
     alt: "Mish-mash: The ingredients – third frame"
     caption: The ingredients – third frame
     session: Alternate takes from the same session
   10-dopalnitelen-3.webp:
+    order: 5
     alt: "Mish-mash: The ingredients – fourth frame"
     caption: The ingredients – fourth frame
     session: Alternate takes from the same session
   11-dopalnitelen-4.webp:
+    order: 11
     alt: "Mish-mash: The roasting – second frame"
     caption: The roasting – second frame
     session: Alternate takes from the same session
   12-dopalnitelen-5.webp:
+    order: 14
     alt: "Mish-mash: The roasting – third frame"
     caption: The roasting – third frame
     session: Alternate takes from the same session
   13-dopalnitelen-6.webp:
+    order: 6
     alt: "Mish-mash: The peeling – second frame"
     caption: The peeling – second frame
     session: Alternate takes from the same session
   14-dopalnitelen-7.webp:
+    order: 8
     alt: "Mish-mash: The peeling – third frame"
     caption: The peeling – third frame
     session: Alternate takes from the same session
   15-dopalnitelen-8.webp:
+    order: 9
     alt: "Mish-mash: The peeling – fourth frame"
     caption: The peeling – fourth frame
     session: Alternate takes from the same session
   16-dopalnitelen-9.webp:
+    order: 10
     alt: "Mish-mash: The onion – second frame"
     caption: The onion – second frame
     session: Alternate takes from the same session
   17-dopalnitelen-10.webp:
+    order: 16
     alt: "Mish-mash: The onion – third frame"
     caption: The onion – third frame
     session: Alternate takes from the same session
   18-dopalnitelen-11.webp:
+    order: 17
     alt: "Mish-mash: The onion – fourth frame"
     caption: The onion – fourth frame
     session: Alternate takes from the same session
   19-dopalnitelen-12.webp:
+    order: 18
     alt: "Mish-mash: The sauce – second frame"
     caption: The sauce – second frame
     session: Alternate takes from the same session
   20-dopalnitelen-13.webp:
+    order: 20
     alt: "Mish-mash: The sauce – third frame"
     caption: The sauce – third frame
     session: Alternate takes from the same session
   21-dopalnitelen-14.webp:
+    order: 21
     alt: "Mish-mash: The sauce – fourth frame"
     caption: The sauce – fourth frame
     session: Alternate takes from the same session
   22-dopalnitelen-15.webp:
+    order: 22
     alt: "Mish-mash: The cheese – second frame"
     caption: The cheese – second frame
     session: Alternate takes from the same session
   23-dopalnitelen-16.webp:
+    order: 24
     alt: "Mish-mash: The cheese – third frame"
     caption: The cheese – third frame
     session: Alternate takes from the same session
   24-dopalnitelen-17.webp:
+    order: 25
     alt: "Mish-mash: The cheese – fourth frame"
     caption: The cheese – fourth frame
     session: Alternate takes from the same session
   25-dopalnitelen-18.webp:
+    order: 26
     alt: "Mish-mash: Mish-mash on a table with courgettes and salad (second photo session)"
     caption: Mish-mash on a table with courgettes and salad (second photo session)
     session: Photo session 2 (May–June 2026)
   26-dopalnitelen-19.webp:
+    order: 27
     alt: "Mish-mash: Mish-mash in a clay dish (second photo session)"
     caption: Mish-mash in a clay dish (second photo session)
     session: Photo session 2 (May–June 2026)
   27-dopalnitelen-20.webp:
+    order: 28
     alt: "Mish-mash: Mish-mash with bread and salad (second photo session)"
     caption: Mish-mash with bread and salad (second photo session)
     session: Photo session 2 (May–June 2026)
   28-dopalnitelen-21.webp:
+    order: 29
     alt: "Mish-mash: Mish-mash with fried courgettes and salad (second photo session)"
     caption: Mish-mash with fried courgettes and salad (second photo session)
     session: Photo session 2 (May–June 2026)
   29-dopalnitelen-22.webp:
+    order: 30
     alt: "Mish-mash: Mish-mash on a wooden table with flowers (second photo session)"
     caption: Mish-mash on a wooden table with flowers (second photo session)
     session: Photo session 2 (May–June 2026)
   30-dopalnitelen-23.webp:
+    order: 1
     alt: "Mish-mash: Mish-mash up close – melted cheese, tomato and parsley (second photo session)"
     caption: Mish-mash up close – melted cheese, tomato and parsley (second photo session)
     session: Photo session 2 (May–June 2026)

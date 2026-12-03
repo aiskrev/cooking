@@ -25,157 +25,195 @@ cookTime: 180
 restTime: 720
 servings: 4
 difficulty: Intermediate
-cover: 15-gotovo-yastie.webp
+cover: "29-dopalnitelen-19.webp"
 photos:
   01-svinska-stapka-1.webp:
+    order: 2
     alt: "Crisp pork belly with pineapple: Mise en place: pork belly, pineapple, ginger, lime and spices"
     caption: "Mise en place: pork belly, pineapple, ginger, lime and spices"
     session: Photo session 4 (November 2026)
   02-svinska-stapka-2.webp:
+    order: 6
     alt: "Crisp pork belly with pineapple: Scoring the skin of the pork belly"
     caption: Scoring the skin of the pork belly
     session: Photo session 4 (November 2026)
   03-svinska-stapka-3.webp:
+    order: 8
     alt: "Crisp pork belly with pineapple: The pork belly braised in an aromatic liquid"
     caption: The pork belly braised in an aromatic liquid
     session: Photo session 4 (November 2026)
   04-svinska-stapka-4.webp:
+    order: 12
     alt: "Crisp pork belly with pineapple: The braised belly in the pot before pressing"
     caption: The braised belly in the pot before pressing
     session: Photo session 4 (November 2026)
   05-svinska-stapka-5.webp:
+    order: 16
     alt: "Crisp pork belly with pineapple: Caramelised pineapple and the glossy glaze in a copper pan"
     caption: Caramelised pineapple and the glossy glaze in a copper pan
     session: Photo session 4 (November 2026)
   06-svinska-stapka-6.webp:
+    order: 15
     alt: "Crisp pork belly with pineapple: Caramelised pineapple in a pan with glaze and lime"
     caption: Caramelised pineapple in a pan with glaze and lime
     session: Photo session 4 (November 2026)
   07-svinska-stapka-7.webp:
+    order: 13
     alt: "Crisp pork belly with pineapple: Basting the pork belly with hot oil in the pan"
     caption: Basting the pork belly with hot oil in the pan
     session: Photo session 4 (November 2026)
   08-svinska-stapka-8.webp:
+    order: 14
     alt: "Crisp pork belly with pineapple: The crisp belly with clearly visible layers in the pan"
     caption: The crisp belly with clearly visible layers in the pan
     session: Photo session 4 (November 2026)
   09-svinska-stapka-9.webp:
+    order: 10
     alt: "Crisp pork belly with pineapple: Finished plate: pork belly, pineapple, glaze, coriander and chilli"
     caption: "Finished plate: pork belly, pineapple, glaze, coriander and chilli"
     session: Photo session 4 (November 2026)
   10-dopalnitelen-1.webp:
+    order: 11
     alt: "Crisp pork belly with pineapple: The pork belly with pineapple and glaze – another angle"
     caption: The pork belly with pineapple and glaze – another angle
     session: Photo session 4 (November 2026)
   11-dopalnitelen-2.webp:
+    order: 3
     alt: "Crisp pork belly with pineapple: Mise en place: pork belly, pineapple, ginger and lime"
     caption: "Mise en place: pork belly, pineapple, ginger and lime"
     session: Photo session 4 (November 2026)
   12-dopalnitelen-3.webp:
+    order: 4
     alt: "Crisp pork belly with pineapple: Pork belly with dried fruit, spices and pineapple"
     caption: Pork belly with dried fruit, spices and pineapple
     session: Photo session 4 (November 2026)
   13-dopalnitelen-4.webp:
+    order: 5
     alt: "Crisp pork belly with pineapple: Mise en place with tropical fruit and spices"
     caption: Mise en place with tropical fruit and spices
     session: Photo session 4 (November 2026)
   14-dopalnitelen-5.webp:
+    order: 7
     alt: "Crisp pork belly with pineapple: Scoring the belly with a chef’s knife"
     caption: Scoring the belly with a chef’s knife
     session: Photo session 4 (November 2026)
   15-gotovo-yastie.webp:
+    order: 9
     alt: "Crisp pork belly with pineapple: Pork belly with crackling, caramelised pineapple and tamarind glaze"
     caption: Pork belly with crackling, caramelised pineapple and tamarind glaze
     session: Photo session 4 (November 2026)
   16-dopalnitelen-6.webp:
+    order: 18
     alt: "Crisp pork belly with pineapple: Serving variation: crisp belly with pineapple and coriander"
     caption: "Serving variation: crisp belly with pineapple and coriander"
     session: Photo session 5 (November 2026)
   17-dopalnitelen-7.webp:
+    order: 19
     alt: "Crisp pork belly with pineapple: Serving variation on a dark plate"
     caption: "Serving variation on a dark plate"
     session: Photo session 5 (November 2026)
   18-dopalnitelen-8.webp:
+    order: 17
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   19-dopalnitelen-9.webp:
+    order: 20
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate"
     caption: "The finished dish on the plate"
     session: "Additional session"
   20-dopalnitelen-10.webp:
+    order: 21
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (2)"
     caption: "The finished dish on the plate (2)"
     session: "Additional session"
   21-dopalnitelen-11.webp:
+    order: 22
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (3)"
     caption: "The finished dish on the plate (3)"
     session: "Additional session"
   22-dopalnitelen-12.webp:
+    order: 23
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (4)"
     caption: "The finished dish on the plate (4)"
     session: "Additional session"
   23-dopalnitelen-13.webp:
+    order: 24
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (5)"
     caption: "The finished dish on the plate (5)"
     session: "Additional session"
   24-dopalnitelen-14.webp:
+    order: 25
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (6)"
     caption: "The finished dish on the plate (6)"
     session: "Additional session"
   25-dopalnitelen-15.webp:
+    order: 26
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (7)"
     caption: "The finished dish on the plate (7)"
     session: "Additional session"
   26-dopalnitelen-16.webp:
+    order: 27
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (8)"
     caption: "The finished dish on the plate (8)"
     session: "Additional session"
   27-dopalnitelen-17.webp:
+    order: 28
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (9)"
     caption: "The finished dish on the plate (9)"
     session: "Additional session"
   28-dopalnitelen-18.webp:
+    order: 29
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (10)"
     caption: "The finished dish on the plate (10)"
     session: "Additional session"
   29-dopalnitelen-19.webp:
+    order: 1
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (11)"
     caption: "The finished dish on the plate (11)"
     session: "Additional session"
   30-dopalnitelen-20.webp:
+    order: 30
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (12)"
     caption: "The finished dish on the plate (12)"
     session: "Additional session"
   31-dopalnitelen-21.webp:
+    order: 31
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (13)"
     caption: "The finished dish on the plate (13)"
     session: "Additional session"
   32-dopalnitelen-22.webp:
+    order: 32
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (14)"
     caption: "The finished dish on the plate (14)"
     session: "Additional session"
   33-dopalnitelen-23.webp:
+    order: 33
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (15)"
     caption: "The finished dish on the plate (15)"
     session: "Additional session"
   34-dopalnitelen-24.webp:
+    order: 34
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (16)"
     caption: "The finished dish on the plate (16)"
     session: "Additional session"
   35-dopalnitelen-25.webp:
+    order: 35
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (17)"
     caption: "The finished dish on the plate (17)"
     session: "Additional session"
   36-dopalnitelen-26.webp:
+    order: 36
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (18)"
     caption: "The finished dish on the plate (18)"
     session: "Additional session"
   37-dopalnitelen-27.webp:
+    order: 37
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (19)"
     caption: "The finished dish on the plate (19)"
     session: "Additional session"
   38-dopalnitelen-28.webp:
+    order: 38
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (20)"
     caption: "The finished dish on the plate (20)"
     session: "Additional session"

@@ -26,34 +26,42 @@ difficulty: Intermediate
 cover: 08-gotovo-yastie.webp
 photos:
   01-zeleno-stapka-1.webp:
+    order: 2
     alt: "Green Curry: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-zeleno-stapka-2.webp:
+    order: 3
     alt: "Green Curry: Slice the chicken"
     caption: Slice the chicken
     session: Photo session 8 (December 2026)
   03-zeleno-stapka-3.webp:
+    order: 4
     alt: "Green Curry: Fry the paste"
     caption: Fry the paste
     session: Photo session 8 (December 2026)
   04-zeleno-stapka-4.webp:
+    order: 5
     alt: "Green Curry: Cook the curry"
     caption: Cook the curry
     session: Photo session 8 (December 2026)
   05-zeleno-stapka-5.webp:
+    order: 6
     alt: "Green Curry: Serve"
     caption: Serve
     session: Photo session 8 (December 2026)
   06-dopalnitelen-1.webp:
+    order: 8
     alt: "Green Curry: The chicken in the sauce up close"
     caption: The chicken in the sauce up close
     session: Photo session 8 (December 2026)
   07-dopalnitelen-2.webp:
+    order: 7
     alt: "Green Curry: A bowl of green curry"
     caption: A bowl of green curry
     session: Photo session 8 (December 2026)
   08-gotovo-yastie.webp:
+    order: 1
     alt: "Green Curry: The finished green curry"
     caption: The finished green curry
     session: Photo session 8 (December 2026)

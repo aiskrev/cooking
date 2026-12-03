@@ -27,10 +27,10 @@ const url = new URL(Astro.url.pathname, Astro.site).href;
 const statusKey = recipe.bg.status;
 
 // ---- Снимки: една заглавна (най-силният кадър на готовото ястие) + карусел с всички кадри на рецептата ----
-// Каруселът започва със заглавната снимка, после кадрите на стъпките по реда на приготвяне и накрая останалите кадри.
+// Каруселът започва със заглавната снимка (представянето на ястието), после следват кадрите в подредената последователност
+// (поле order в photos:): съставки → подготовка → готвене → сервиране → готово ястие.
 // Всеки кадър е с подпис на езика на страницата. Снимките не се повтарят до стъпките – всичко е в карусела.
-const stepPhotoFiles = d.steps.flatMap((s) => (s.photo ? [s.photo] : []));
-const storyFiles = [...new Set([cover?.file, ...stepPhotoFiles, ...allPhotos.map((p) => p.file)].filter((f): f is string => !!f))];
+const storyFiles = [...new Set([cover?.file, ...allPhotos.map((p) => p.file)].filter((f): f is string => !!f))];
 const storyPhotos = storyFiles.map((f) => photos.get(f)).filter((p): p is PhotoT => !!p);
 const showStory = storyPhotos.length >= 2;
 

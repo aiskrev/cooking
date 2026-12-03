@@ -28,42 +28,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-bibimbap-stapka-1.webp:
+    order: 2
     alt: "Bibimbap: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-bibimbap-stapka-2.webp:
+    order: 3
     alt: "Bibimbap: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-bibimbap-stapka-3.webp:
+    order: 4
     alt: "Bibimbap: Marinate the beef"
     caption: Marinate the beef
     session: Photo session 8 (December 2026)
   04-bibimbap-stapka-4.webp:
+    order: 9
     alt: "Bibimbap: Sauté the vegetables"
     caption: Sauté the vegetables
     session: Photo session 8 (December 2026)
   05-bibimbap-stapka-5.webp:
+    order: 5
     alt: "Bibimbap: Make the sauce"
     caption: Make the sauce
     session: Photo session 8 (December 2026)
   06-bibimbap-stapka-6.webp:
+    order: 7
     alt: "Bibimbap: Assemble the bowl"
     caption: Assemble the bowl
     session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 10
     alt: "Bibimbap: The hot rice"
     caption: The hot rice
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 6
     alt: "Bibimbap: The vegetables and meat, ready to assemble"
     caption: The vegetables and meat, ready to assemble
     session: Photo session 8 (December 2026)
   09-dopalnitelen-3.webp:
+    order: 8
     alt: "Bibimbap: The bowl before mixing"
     caption: The bowl before mixing
     session: Photo session 8 (December 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Bibimbap: The finished bibimbap with a fried egg"
     caption: The finished bibimbap with a fried egg
     session: Photo session 8 (December 2026)

@@ -31,42 +31,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-konfitiran-stapka-1.webp:
+    order: 2
     alt: "Confit egg yolk with sweetcorn: The ingredients: corn, chanterelles, eggs, butter and chives"
     caption: "The ingredients: corn, chanterelles, eggs, butter and chives"
     session: Photo session 6 (November 2026)
   02-konfitiran-stapka-2.webp:
+    order: 3
     alt: "Confit egg yolk with sweetcorn: Mise en place: corn kernels, a yolk, butter and chopped chives"
     caption: "Mise en place: corn kernels, a yolk, butter and chopped chives"
     session: Photo session 6 (November 2026)
   03-konfitiran-stapka-3.webp:
+    order: 4
     alt: "Confit egg yolk with sweetcorn: Cutting the corn and cleaning the chanterelles"
     caption: Cutting the corn and cleaning the chanterelles
     session: Photo session 6 (November 2026)
   04-konfitiran-stapka-4.webp:
+    order: 6
     alt: "Confit egg yolk with sweetcorn: Straining the sweetcorn purée"
     caption: Straining the sweetcorn purée
     session: Photo session 6 (November 2026)
   05-konfitiran-stapka-5.webp:
+    order: 7
     alt: "Confit egg yolk with sweetcorn: The brown butter strained through muslin"
     caption: The brown butter strained through muslin
     session: Photo session 6 (November 2026)
   06-konfitiran-stapka-6.webp:
+    order: 8
     alt: "Confit egg yolk with sweetcorn: The yolk in butter among the chanterelles and corn"
     caption: The yolk in butter among the chanterelles and corn
     session: Photo session 6 (November 2026)
   07-konfitiran-stapka-7.webp:
+    order: 5
     alt: "Confit egg yolk with sweetcorn: Chanterelles and corn in foaming butter"
     caption: Chanterelles and corn in foaming butter
     session: Photo session 6 (November 2026)
   08-konfitiran-stapka-8.webp:
+    order: 9
     alt: "Confit egg yolk with sweetcorn: Spooning over the brown butter while plating"
     caption: Spooning over the brown butter while plating
     session: Photo session 6 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 10
     alt: "Confit egg yolk with sweetcorn: Close-up: yolk, chanterelles and corn"
     caption: "Close-up: yolk, chanterelles and corn"
     session: Photo session 6 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Confit egg yolk with sweetcorn: The finished dish: egg yolk, chanterelles and corn on a sweetcorn purée"
     caption: "The finished dish: egg yolk, chanterelles and corn on a sweetcorn purée"
     session: Photo session 6 (November 2026)

@@ -27,21 +27,27 @@ difficulty: Easy
 cover: 01-palnene-na-chushkite.webp
 photos:
   01-palnene-na-chushkite.webp:
+    order: 1
     alt: Hands filling a red pepper with a spoonful of the mince-and-rice filling; more stuffed peppers are arranged in a copper tin.
     caption: The peppers are filled with the stuffing and arranged in the tin.
   02-gotova-palnezh.webp:
+    order: 5
     alt: The finished filling of mince, rice and tomatoes in a copper pan on the hob, with steam rising from it.
     caption: The finished filling – with mince, rice and tomatoes.
   03-zadushavane-luk-morkov.webp:
+    order: 6
     alt: Finely chopped onion and carrot being sweated in a copper pot with a wooden spoon.
     caption: The onion and the carrot are sweated until soft.
   04-narezani-luk-i-morkov.webp:
+    order: 4
     alt: Finely chopped onion and carrot on a wooden board, with small bowls of rice, mince, tomatoes, paprika and spices around it.
     caption: The onion and the carrot, cut into small dice.
   05-izchistvane-na-chushkite.webp:
+    order: 3
     alt: A knife removing the seeds and the white pith from a red pepper.
     caption: The peppers are cleaned of seeds and white pith.
   06-sastavki.webp:
+    order: 2
     alt: The ingredients laid out – red peppers, mince, rice, onion, carrot, tomatoes, egg, spices, parsley and yogurt.
     caption: The ingredients for six peppers.
 mise:

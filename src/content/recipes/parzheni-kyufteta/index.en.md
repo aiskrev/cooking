@@ -24,6 +24,7 @@ difficulty: Easy
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Fried kyufteta: Finished fried kyufteta piled on a white plate, with fried potatoes and shopska salad behind them"
     caption: The finished dish
     provenance: Снимка с непотвърден произход (интернет/Facebook), добавена по решение на собственика; не е генерирана с ИИ; авторът и правата не са потвърдени

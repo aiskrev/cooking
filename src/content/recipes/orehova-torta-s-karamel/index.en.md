@@ -25,21 +25,27 @@ difficulty: Intermediate
 cover: 06-orehova-stapka-6.webp
 photos:
   01-orehova-stapka-1.webp:
+    order: 2
     alt: "Walnut cake with caramel: The ingredients for the walnut cake"
     caption: The ingredients for the walnut cake
   02-orehova-stapka-2.webp:
+    order: 3
     alt: "Walnut cake with caramel: The vanilla cream in the copper pot"
     caption: The vanilla cream in the copper pot
   03-orehova-stapka-3.webp:
+    order: 4
     alt: "Walnut cake with caramel: The ladyfingers with the caramel"
     caption: The ladyfingers with the caramel
   04-orehova-stapka-4.webp:
+    order: 5
     alt: "Walnut cake with caramel: The walnuts on the cake"
     caption: The walnuts on the cake
   05-orehova-stapka-5.webp:
+    order: 6
     alt: "Walnut cake with caramel: The caramel glaze"
     caption: The caramel glaze
   06-orehova-stapka-6.webp:
+    order: 1
     alt: "Walnut cake with caramel: A slice of cake with orange"
     caption: A slice of cake with orange
 mise:

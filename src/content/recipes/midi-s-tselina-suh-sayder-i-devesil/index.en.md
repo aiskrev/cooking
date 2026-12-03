@@ -30,54 +30,67 @@ difficulty: Intermediate
 cover: 09-gotovo-yastie.webp
 photos:
   01-midi-stapka-1.webp:
+    order: 2
     alt: "Mussels with cider: The ingredients: mussels, celery, apple, cider and cream"
     caption: "The ingredients: mussels, celery, apple, cider and cream"
     session: Photo session 7 (November 2026)
   02-midi-stapka-2.webp:
+    order: 3
     alt: "Mussels with cider: Mise en place: mussels, cut celery and shallot"
     caption: "Mise en place: mussels, cut celery and shallot"
     session: Photo session 7 (November 2026)
   03-midi-stapka-3.webp:
+    order: 9
     alt: "Mussels with cider: Cleaning the mussels"
     caption: Cleaning the mussels
     session: Photo session 7 (November 2026)
   04-midi-stapka-4.webp:
+    order: 11
     alt: "Mussels with cider: The mussels opening in cider"
     caption: The mussels opening in cider
     session: Photo session 7 (November 2026)
   05-midi-stapka-5.webp:
+    order: 13
     alt: "Mussels with cider: The emulsion with lovage oil"
     caption: The emulsion with lovage oil
     session: Photo session 7 (November 2026)
   06-midi-stapka-6.webp:
+    order: 4
     alt: "Mussels with cider: Celery, apple and lovage oil"
     caption: Celery, apple and lovage oil
     session: Photo session 7 (November 2026)
   07-dopalnitelen-1.webp:
+    order: 12
     alt: "Mussels with cider: The opened mussels with celery"
     caption: The opened mussels with celery
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 8
     alt: "Mussels with cider: The components: celery, apple and lovage oil"
     caption: "The components: celery, apple and lovage oil"
     session: Photo session 7 (November 2026)
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Mussels with cider: The finished dish: mussels in cider emulsion with lovage"
     caption: "The finished dish: mussels in cider emulsion with lovage"
     session: Photo session 7 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 5
     alt: "Mussels with Celery, Dry Cider and Lovage: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   11-dopalnitelen-4.webp:
+    order: 6
     alt: "Mussels with Celery, Dry Cider and Lovage: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   12-dopalnitelen-5.webp:
+    order: 7
     alt: "Mussels with Celery, Dry Cider and Lovage: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"
   13-dopalnitelen-6.webp:
+    order: 10
     alt: "Mussels with Celery, Dry Cider and Lovage: Preparing the ingredients"
     caption: "Preparing the ingredients"
     session: "Additional session"

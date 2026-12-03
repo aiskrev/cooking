@@ -28,38 +28,47 @@ difficulty: Intermediate
 cover: 09-gotovo-yastie.webp
 photos:
   01-tom-stapka-1.webp:
+    order: 2
     alt: "Tom Yum Goong – Hot and Sour Thai Prawn Soup: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-tom-stapka-2.webp:
+    order: 3
     alt: "Tom Yum Goong – Hot and Sour Thai Prawn Soup: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-tom-stapka-3.webp:
+    order: 4
     alt: "Tom Yum Goong – Hot and Sour Thai Prawn Soup: Peel the prawns"
     caption: Peel the prawns
     session: Photo session 8 (December 2026)
   04-tom-stapka-4.webp:
+    order: 5
     alt: "Tom Yum Goong – Hot and Sour Thai Prawn Soup: Make the broth"
     caption: Make the broth
     session: Photo session 8 (December 2026)
   05-tom-stapka-5.webp:
+    order: 9
     alt: "Tom Yum Goong – Hot and Sour Thai Prawn Soup: Add the prawns"
     caption: Add the prawns
     session: Photo session 8 (December 2026)
   06-tom-stapka-6.webp:
+    order: 6
     alt: "Tom Yum Goong – Hot and Sour Thai Prawn Soup: Serve"
     caption: Serve
     session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 8
     alt: "Tom Yum Goong – Hot and Sour Thai Prawn Soup: The prawns in the broth up close"
     caption: The prawns in the broth up close
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 7
     alt: "Tom Yum Goong – Hot and Sour Thai Prawn Soup: A bowl of tom yum"
     caption: A bowl of tom yum
     session: Photo session 8 (December 2026)
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Tom Yum Goong – Hot and Sour Thai Prawn Soup: The finished tom yum goong"
     caption: The finished tom yum goong
     session: Photo session 8 (December 2026)

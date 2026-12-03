@@ -27,141 +27,175 @@ cookTime: 70
 restTime: 0
 servings: 4
 difficulty: Advanced
-cover: 00-gotovo-yastie.webp
+cover: "31-dopalnitelen-21.webp"
 photos:
   00-gotovo-yastie.webp:
+    order: 19
     alt: "Red mullet with bouillabaisse sauce: Crisp-skinned red mullet with fennel, saffron rouille and bouillabaisse sauce"
     caption: Crisp-skinned red mullet with fennel, saffron rouille and bouillabaisse sauce
     session: Photo session 4 (November 2026)
   01-barbunya-stapka-1.webp:
+    order: 2
     alt: "Red mullet with bouillabaisse sauce: Mise en place: red mullet, fennel, potatoes, saffron, orange peel and tomatoes"
     caption: "Mise en place: red mullet, fennel, potatoes, saffron, orange peel and tomatoes"
     session: Photo session 4 (November 2026)
   02-barbunya-stapka-2.webp:
+    order: 5
     alt: "Red mullet with bouillabaisse sauce: Filleting red mullet on the counter"
     caption: Filleting red mullet on the counter
     session: Photo session 4 (November 2026)
   03-barbunya-stapka-3.webp:
+    order: 17
     alt: "Red mullet with bouillabaisse sauce: Stock of fish bones, tomatoes and fennel in a copper pot"
     caption: Stock of fish bones, tomatoes and fennel in a copper pot
     session: Photo session 4 (November 2026)
   04-barbunya-stapka-4.webp:
+    order: 16
     alt: "Red mullet with bouillabaisse sauce: Straining the bouillabaisse stock"
     caption: Straining the bouillabaisse stock
     session: Photo session 4 (November 2026)
   05-barbunya-stapka-5.webp:
+    order: 18
     alt: "Red mullet with bouillabaisse sauce: The strained golden stock in a glass bowl"
     caption: The strained golden stock in a glass bowl
     session: Photo session 4 (November 2026)
   06-barbunya-stapka-6.webp:
+    order: 23
     alt: "Red mullet with bouillabaisse sauce: Saffron rouille being whisked in a bowl, with crisp potatoes"
     caption: Saffron rouille being whisked in a bowl, with crisp potatoes
     session: Photo session 4 (November 2026)
   07-barbunya-stapka-7.webp:
+    order: 24
     alt: "Red mullet with bouillabaisse sauce: Saffron rouille and golden potato wafers"
     caption: Saffron rouille and golden potato wafers
     session: Photo session 4 (November 2026)
   08-barbunya-stapka-9.webp:
+    order: 13
     alt: "Red mullet with bouillabaisse sauce: Red mullet fillets skin-side down in a copper pan"
     caption: Red mullet fillets skin-side down in a copper pan
     session: Photo session 4 (November 2026)
   09-barbunya-stapka-10.webp:
+    order: 14
     alt: "Red mullet with bouillabaisse sauce: Basting the crisp fillets with butter"
     caption: Basting the crisp fillets with butter
     session: Photo session 4 (November 2026)
   10-dopalnitelen-1.webp:
+    order: 21
     alt: "Red mullet with bouillabaisse sauce: Close-up of the crisp red mullet skin and the sauce"
     caption: Close-up of the crisp red mullet skin and the sauce
     session: Photo session 4 (November 2026)
   11-dopalnitelen-2.webp:
+    order: 20
     alt: "Red mullet with bouillabaisse sauce: Close-up of the crisp red mullet fillet"
     caption: Close-up of the crisp red mullet fillet
     session: Photo session 4 (November 2026)
   12-dopalnitelen-3.webp:
+    order: 22
     alt: "Red mullet with bouillabaisse sauce: Close-up of a seared fillet with herb sauce"
     caption: Close-up of a seared fillet with herb sauce
     session: Photo session 4 (November 2026)
   13-dopalnitelen-4.webp:
+    order: 15
     alt: "Red mullet with bouillabaisse sauce: Red mullet in golden butter in the pan"
     caption: Red mullet in golden butter in the pan
     session: Photo session 4 (November 2026)
   14-dopalnitelen-5.webp:
+    order: 3
     alt: "Red mullet with bouillabaisse sauce: Mise en place for the bouillabaisse: fish, shellfish, fennel and potatoes"
     caption: "Mise en place for the bouillabaisse: fish, shellfish, fennel and potatoes"
     session: Photo session 4 (November 2026)
   15-dopalnitelen-6.webp:
+    order: 4
     alt: "Red mullet with bouillabaisse sauce: Bouillabaisse ingredients on a dark counter"
     caption: Bouillabaisse ingredients on a dark counter
     session: Photo session 4 (November 2026)
   16-dopalnitelen-7.webp:
+    order: 6
     alt: "Red mullet with bouillabaisse sauce: Filleting the red mullet and arranged fillets"
     caption: Filleting the red mullet and arranged fillets
     session: Photo session 4 (November 2026)
   17-dopalnitelen-8.webp:
+    order: 12
     alt: "Red mullet with bouillabaisse sauce: A chef filleting red mullet by the sea"
     caption: A chef filleting red mullet by the sea
     session: Photo session 4 (November 2026)
   18-dopalnitelen-9.webp:
+    order: 7
     alt: "Red mullet with bouillabaisse sauce: Mise en place from above: fillets, mussels, tomatoes and saffron"
     caption: "Mise en place from above: fillets, mussels, tomatoes and saffron"
     session: Photo session 4 (November 2026)
   19-dopalnitelen-10.webp:
+    order: 8
     alt: "Red mullet with bouillabaisse sauce: Mediterranean mise en place with red mullet and citrus"
     caption: Mediterranean mise en place with red mullet and citrus
     session: Photo session 4 (November 2026)
   20-dopalnitelen-11.webp:
+    order: 9
     alt: "Red mullet with bouillabaisse sauce: Bouillabaisse mise en place with a sea view"
     caption: Bouillabaisse mise en place with a sea view
     session: Photo session 4 (November 2026)
   21-dopalnitelen-12.webp:
+    order: 10
     alt: "Red mullet with bouillabaisse sauce: Rouille and crisp potatoes with a sea view"
     caption: Rouille and crisp potatoes with a sea view
     session: Photo session 4 (November 2026)
   22-gotovo-yastie.webp:
+    order: 11
     alt: "Red mullet with bouillabaisse sauce: Crisp-skinned red mullet with fennel, saffron rouille and bouillabaisse sauce"
     caption: Crisp-skinned red mullet with fennel, saffron rouille and bouillabaisse sauce
     session: Photo session 4 (November 2026)
   23-dopalnitelen-13.webp:
+    order: 25
     alt: "Red mullet with bouillabaisse sauce: Serving variation: red mullet with rouille and crisp potato"
     caption: "Serving variation: red mullet with rouille and crisp potato"
     session: Photo session 5 (November 2026)
   24-dopalnitelen-14.webp:
+    order: 26
     alt: "Red mullet with bouillabaisse sauce: Serving variation on a dark plate"
     caption: "Serving variation on a dark plate"
     session: Photo session 5 (November 2026)
   25-dopalnitelen-15.webp:
+    order: 28
     alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   26-dopalnitelen-16.webp:
+    order: 29
     alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: An additional frame from the preparation (2)"
     caption: "An additional frame from the preparation (2)"
     session: "Additional session"
   27-dopalnitelen-17.webp:
+    order: 30
     alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: An additional frame from the preparation (3)"
     caption: "An additional frame from the preparation (3)"
     session: "Additional session"
   28-dopalnitelen-18.webp:
+    order: 31
     alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: An additional frame from the preparation (4)"
     caption: "An additional frame from the preparation (4)"
     session: "Additional session"
   29-dopalnitelen-19.webp:
+    order: 27
     alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: The finished dish on the plate"
     caption: "The finished dish on the plate"
     session: "Additional session"
   30-dopalnitelen-20.webp:
+    order: 32
     alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: The finished dish on the plate (2)"
     caption: "The finished dish on the plate (2)"
     session: "Additional session"
   31-dopalnitelen-21.webp:
+    order: 1
     alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: The finished dish on the plate (3)"
     caption: "The finished dish on the plate (3)"
     session: "Additional session"
   32-dopalnitelen-22.webp:
+    order: 33
     alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: The finished dish on the plate (4)"
     caption: "The finished dish on the plate (4)"
     session: "Additional session"
   33-dopalnitelen-23.webp:
+    order: 34
     alt: "Red Mullet with Bouillabaisse Sauce, Saffron Rouille and Crisp Potato Wafers: The finished dish on the plate (5)"
     caption: "The finished dish on the plate (5)"
     session: "Additional session"

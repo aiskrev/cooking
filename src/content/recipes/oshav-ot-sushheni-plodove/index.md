@@ -29,33 +29,42 @@ difficulty: "лесна"
 cover: "09-gotovo-yastie.webp"
 photos:
   01-oshav-stapka-1.webp:
+    order: 2
     alt: "Ошав от сушени плодове: Продуктите: сушени ябълки, круши, сливи и кайсии"
     caption: "Продуктите: сушени ябълки, круши, сливи и кайсии"
   02-oshav-stapka-2.webp:
+    order: 5
     alt: "Ошав от сушени плодове: Измиване на сушените плодове"
     caption: "Измиване на сушените плодове"
   03-oshav-stapka-3.webp:
+    order: 6
     alt: "Ошав от сушени плодове: Подреждане на плодовете"
     caption: "Подреждане на плодовете"
   04-oshav-stapka-4.webp:
+    order: 3
     alt: "Ошав от сушени плодове: Наливане на водата"
     caption: "Наливане на водата"
   05-oshav-stapka-5.webp:
+    order: 7
     alt: "Ошав от сушени плодове: Ошавът в съда"
     caption: "Ошавът в съда"
   06-dopalnitelen-1.webp:
+    order: 4
     alt: "Ошав от сушени плодове: Ошавът на пара"
     caption: "Ошавът на пара"
     session: "Допълнителна сесия"
   07-dopalnitelen-2.webp:
+    order: 8
     alt: "Ошав от сушени плодове: Ошавът в купа"
     caption: "Ошавът в купа"
     session: "Допълнителна сесия"
   08-dopalnitelen-3.webp:
+    order: 9
     alt: "Ошав от сушени плодове: Плодовете отблизо"
     caption: "Плодовете отблизо"
     session: "Допълнителна сесия"
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Ошав от сушени плодове: Готовият ошав"
     caption: "Готовият ошав"
 mise:

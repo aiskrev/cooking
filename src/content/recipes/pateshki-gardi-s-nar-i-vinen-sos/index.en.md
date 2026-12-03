@@ -24,13 +24,10 @@ difficulty: Intermediate
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Duck breast: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)
-  02-dopalnitelen-1.webp:
-    alt: "Duck breast with pomegranate and red wine sauce: The finished dish on the plate"
-    caption: "The finished dish on the plate"
-    session: "Additional session"
 ingredients:
   - items:
       - name: duck breasts

@@ -24,21 +24,27 @@ difficulty: Intermediate
 cover: 05-skaridi-stapka-6.webp
 photos:
   01-skaridi-stapka-1.webp:
+    order: 2
     alt: "Prawns with beurre blanc: The ingredients for the prawns"
     caption: The ingredients for the prawns
   02-skaridi-stapka-2.webp:
+    order: 3
     alt: "Prawns with beurre blanc: Cleaning the prawns"
     caption: Cleaning the prawns
   03-skaridi-stapka-4.webp:
+    order: 4
     alt: "Prawns with beurre blanc: Searing the prawns"
     caption: Searing the prawns
   04-skaridi-stapka-5.webp:
+    order: 5
     alt: "Prawns with beurre blanc: Spooning over the sauce"
     caption: Spooning over the sauce
   05-skaridi-stapka-6.webp:
+    order: 1
     alt: "Prawns with beurre blanc: The prawns, served with the sauce"
     caption: The prawns, served with the sauce
   06-dopalnitelen-1.webp:
+    order: 6
     alt: "Seared Prawns with Beurre Blanc: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"

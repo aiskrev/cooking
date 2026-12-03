@@ -209,20 +209,17 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "20-dopalnitelen-12.webp": {
-      "sourceName": "ChatGPT Image Nov 24, 2026, 09_31_41 AM-10.webp",
-      "sourceSha256": "03f86fa9d02f8c33e5680a86ecb3e729c9066bf5cc603d23d8384c1d6bea9c49",
-      "sourceIdx": 16291,
-      "sourceBytes": 1821170,
-      "sourceSize": "1122x1402",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "ff13aed311a8791eeac0b973f230cfdbdc6c6d5fe519de092504645ef50a4c41",
   "excludedSources": [],
-  "importedAt": "2026-11-21T06:46:55.799Z"
+  "importedAt": "2026-11-21T06:46:55.799Z",
+  "removedDuplicates": [
+    {
+      "file": "20-dopalnitelen-12.webp",
+      "sourceName": "ChatGPT Image Nov 24, 2026, 09_31_41 AM-10.webp",
+      "sourceSha256": "03f86fa9d02f8c33e5680a86ecb3e729c9066bf5cc603d23d8384c1d6bea9c49",
+      "duplicateOf": "19-dopalnitelen-11.webp"
+    }
+  ]
 }

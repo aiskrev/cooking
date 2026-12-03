@@ -30,42 +30,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-banski-stapka-1.webp:
+    order: 2
     alt: "Bansko chomlek: The ingredients: beef shank, potatoes, onions, carrots, garlic, tomatoes and red wine"
     caption: "The ingredients: beef shank, potatoes, onions, carrots, garlic, tomatoes and red wine"
     session: Photo session 7 (November 2026)
   02-banski-stapka-2.webp:
+    order: 9
     alt: "Bansko chomlek: The beef cut into large pieces"
     caption: The beef cut into large pieces
     session: Photo session 7 (November 2026)
   03-banski-stapka-3.webp:
+    order: 3
     alt: "Bansko chomlek: Searing the beef to a dark crust"
     caption: Searing the beef to a dark crust
     session: Photo session 7 (November 2026)
   04-banski-stapka-4.webp:
+    order: 4
     alt: "Bansko chomlek: The meat and vegetables in the clay pot, pouring in the wine"
     caption: The meat and vegetables in the clay pot, pouring in the wine
     session: Photo session 7 (November 2026)
   05-banski-stapka-5.webp:
+    order: 5
     alt: "Bansko chomlek: The tightly sealed clay pot cooking slowly"
     caption: The tightly sealed clay pot cooking slowly
     session: Photo session 7 (November 2026)
   06-banski-stapka-6.webp:
+    order: 6
     alt: "Bansko chomlek: The strained liquid reducing to a concentrated sauce"
     caption: The strained liquid reducing to a concentrated sauce
     session: Photo session 7 (November 2026)
   07-banski-stapka-7.webp:
+    order: 8
     alt: "Bansko chomlek: Serving the tender meat from the clay pot"
     caption: Serving the tender meat from the clay pot
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 7
     alt: "Bansko chomlek: The tender meat after slow cooking"
     caption: The tender meat after slow cooking
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Bansko chomlek: The chomlek on a plate beside the clay pot"
     caption: The chomlek on a plate beside the clay pot
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Bansko chomlek: The finished chomlek: tender beef with potatoes, small onions and carrots"
     caption: "The finished chomlek: tender beef with potatoes, small onions and carrots"
     session: Photo session 7 (November 2026)

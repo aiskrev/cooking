@@ -27,21 +27,25 @@ cookTime: 70
 restTime: 0
 servings: 4
 difficulty: Intermediate
-cover: 01-pechena-stapka-1.webp
+cover: "04-dopalnitelen-1.webp"
 photos:
   01-pechena-stapka-1.webp:
+    order: 2
     alt: "Roasted pumpkin with Comté: The ingredients: pumpkin, Comté, sage, pumpkin seeds and vegetables"
     caption: "The ingredients: pumpkin, Comté, sage, pumpkin seeds and vegetables"
     session: Photo session 5 (November 2026)
   02-pechena-stapka-2.webp:
+    order: 4
     alt: "Roasted pumpkin with Comté: The dark vegetable jus in a copper saucepan"
     caption: The dark vegetable jus in a copper saucepan
     session: Photo session 5 (November 2026)
   03-pechena-stapka-3.webp:
+    order: 3
     alt: "Roasted pumpkin with Comté: The pumpkin-seed praline in caramel"
     caption: The pumpkin-seed praline in caramel
     session: Photo session 5 (November 2026)
   04-dopalnitelen-1.webp:
+    order: 1
     alt: "Roasted pumpkin with Comté: Ingredient variation: pumpkin, Comté and vegetables"
     caption: "Ingredient variation: pumpkin, Comté and vegetables"
     session: Photo session 5 (November 2026)

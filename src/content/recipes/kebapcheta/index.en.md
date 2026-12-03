@@ -25,53 +25,68 @@ difficulty: Intermediate
 cover: 15-gotovo-yastie.webp
 photos:
   01-kebapcheta-stapka-1.webp:
+    order: 2
     alt: "Kebapcheta: The ingredients for the kebapcheta"
     caption: The ingredients for the kebapcheta
   02-kebapcheta-stapka-2.webp:
+    order: 6
     alt: "Kebapcheta: Seasoning the mince"
     caption: Seasoning the mince
   03-kebapcheta-stapka-3.webp:
+    order: 8
     alt: "Kebapcheta: Kneading the mince by hand"
     caption: Kneading the mince by hand
   04-kebapcheta-stapka-4.webp:
+    order: 10
     alt: "Kebapcheta: The shaped kebapcheta"
     caption: The shaped kebapcheta
   05-kebapcheta-stapka-5.webp:
+    order: 11
     alt: "Kebapcheta: The kebapcheta in the tray, ready for the grill"
     caption: The kebapcheta in the tray, ready for the grill
   06-kebapcheta-stapka-6.webp:
+    order: 12
     alt: "Kebapcheta: The embers under the grill"
     caption: The embers under the grill
   07-kebapcheta-stapka-7.webp:
+    order: 13
     alt: "Kebapcheta: The heated grate over the coals"
     caption: The heated grate over the coals
   08-kebapcheta-stapka-8.webp:
+    order: 14
     alt: "Kebapcheta: The kebapcheta on the grill"
     caption: The kebapcheta on the grill
   09-kebapcheta-stapka-9.webp:
+    order: 15
     alt: "Kebapcheta: The grilled kebapcheta over the embers"
     caption: The grilled kebapcheta over the embers
   10-dopalnitelen-1.webp:
+    order: 3
     alt: "Kebapcheta: The ingredients – second frame"
     caption: The ingredients – second frame
     session: Alternate takes from the same session
   11-dopalnitelen-2.webp:
+    order: 4
     alt: "Kebapcheta: The ingredients – third frame"
     caption: The ingredients – third frame
     session: Alternate takes from the same session
   12-dopalnitelen-3.webp:
+    order: 5
     alt: "Kebapcheta: Preparing for the grill"
     caption: Preparing for the grill
     session: Alternate takes from the same session
   13-dopalnitelen-4.webp:
+    order: 7
     alt: "Kebapcheta: The seasoning – second frame"
     caption: The seasoning – second frame
     session: Alternate takes from the same session
   14-dopalnitelen-5.webp:
+    order: 9
     alt: "Kebapcheta: The kneading – second frame"
     caption: The kneading – second frame
     session: Alternate takes from the same session
   15-gotovo-yastie.webp:
+    order: 1
     alt: "Kebapcheta: The finished dish"
     caption: The finished dish
 mise:

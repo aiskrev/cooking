@@ -32,42 +32,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-karamelizirani-stapka-1.webp:
+    order: 2
     alt: "Caramelised peaches with verbena granita: The ingredients: peaches, cream, almonds and lemon verbena"
     caption: "The ingredients: peaches, cream, almonds and lemon verbena"
     session: Photo session 6 (November 2026)
   02-karamelizirani-stapka-2.webp:
+    order: 8
     alt: "Caramelised peaches with verbena granita: Scraping the lemon verbena granita"
     caption: Scraping the lemon verbena granita
     session: Photo session 6 (November 2026)
   03-karamelizirani-stapka-3.webp:
+    order: 3
     alt: "Caramelised peaches with verbena granita: Mise en place: sliced peaches, tuile batter and cream in a piping bag"
     caption: "Mise en place: sliced peaches, tuile batter and cream in a piping bag"
     session: Photo session 6 (November 2026)
   04-karamelizirani-stapka-4.webp:
+    order: 5
     alt: "Caramelised peaches with verbena granita: Cooling the tuiles and shaping quenelles of cream"
     caption: Cooling the tuiles and shaping quenelles of cream
     session: Photo session 6 (November 2026)
   05-karamelizirani-stapka-5.webp:
+    order: 4
     alt: "Caramelised peaches with verbena granita: Slicing the peaches"
     caption: Slicing the peaches
     session: Photo session 6 (November 2026)
   06-karamelizirani-stapka-6.webp:
+    order: 7
     alt: "Caramelised peaches with verbena granita: Caramelising the peaches in butter"
     caption: Caramelising the peaches in butter
     session: Photo session 6 (November 2026)
   07-karamelizirani-stapka-7.webp:
+    order: 9
     alt: "Caramelised peaches with verbena granita: Plating the dessert"
     caption: Plating the dessert
     session: Photo session 6 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 6
     alt: "Caramelised peaches with verbena granita: Caramelised peach with cream, granita and tuile"
     caption: Caramelised peach with cream, granita and tuile
     session: Photo session 6 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Caramelised peaches with verbena granita: Close-up of the dessert"
     caption: Close-up of the dessert
     session: Photo session 6 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Caramelised peaches with verbena granita: The finished dessert: peaches, granita, tuile and cream"
     caption: "The finished dessert: peaches, granita, tuile and cream"
     session: Photo session 6 (November 2026)

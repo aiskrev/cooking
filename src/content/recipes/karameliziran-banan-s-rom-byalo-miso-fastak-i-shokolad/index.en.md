@@ -30,50 +30,62 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-karameliziran-stapka-1.webp:
+    order: 2
     alt: "Caramelised banana with miso: The ingredients: bananas, dark rum, miso, peanuts and dark chocolate"
     caption: "The ingredients: bananas, dark rum, miso, peanuts and dark chocolate"
     session: Photo session 7 (November 2026)
   02-karameliziran-stapka-2.webp:
+    order: 3
     alt: "Caramelised banana with miso: Mise en place: sliced banana, chocolate, peanuts and miso"
     caption: "Mise en place: sliced banana, chocolate, peanuts and miso"
     session: Photo session 7 (November 2026)
   03-karameliziran-stapka-3.webp:
+    order: 6
     alt: "Caramelised banana with miso: Cutting the bananas"
     caption: Cutting the bananas
     session: Photo session 7 (November 2026)
   04-karameliziran-stapka-4.webp:
+    order: 7
     alt: "Caramelised banana with miso: Caramelising the banana and adding the rum"
     caption: Caramelising the banana and adding the rum
     session: Photo session 7 (November 2026)
   05-karameliziran-stapka-5.webp:
+    order: 8
     alt: "Caramelised banana with miso: Miso caramel and peanut praline"
     caption: Miso caramel and peanut praline
     session: Photo session 7 (November 2026)
   06-karameliziran-stapka-6.webp:
+    order: 9
     alt: "Caramelised banana with miso: Thin chocolate crisps and vanilla ice cream"
     caption: Thin chocolate crisps and vanilla ice cream
     session: Photo session 7 (November 2026)
   07-karameliziran-stapka-7.webp:
+    order: 11
     alt: "Caramelised banana with miso: Plating the dessert"
     caption: Plating the dessert
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 10
     alt: "Caramelised banana with miso: Close-up: the caramelised banana"
     caption: "Close-up: the caramelised banana"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 12
     alt: "Caramelised banana with miso: The finished dessert up close"
     caption: The finished dessert up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Caramelised banana with miso: The finished dessert: caramelised banana, miso caramel and chocolate"
     caption: "The finished dessert: caramelised banana, miso caramel and chocolate"
     session: Photo session 7 (November 2026)
   11-dopalnitelen-3.webp:
+    order: 4
     alt: "Caramelised Banana with Aged Rum, White Miso, Peanut and Dark Chocolate: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-4.webp:
+    order: 5
     alt: "Caramelised Banana with Aged Rum, White Miso, Peanut and Dark Chocolate: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"

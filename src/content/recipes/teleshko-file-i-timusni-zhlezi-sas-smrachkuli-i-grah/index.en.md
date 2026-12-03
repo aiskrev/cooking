@@ -30,82 +30,102 @@ difficulty: Advanced
 cover: 07-teleshko-stapka-9.webp
 photos:
   01-teleshko-stapka-1.webp:
+    order: 2
     alt: "Veal fillet and sweetbreads with morels: Mise en place: veal fillet, sweetbreads, peas, morels, butter and stock"
     caption: "Mise en place: veal fillet, sweetbreads, peas, morels, butter and stock"
     session: Photo session 4 (November 2026)
   02-teleshko-stapka-2.webp:
+    order: 8
     alt: "Veal fillet and sweetbreads with morels: Trimming the veal fillet and sweetbreads on the counter"
     caption: Trimming the veal fillet and sweetbreads on the counter
     session: Photo session 4 (November 2026)
   03-teleshko-stapka-3.webp:
+    order: 14
     alt: "Veal fillet and sweetbreads with morels: Pea purée in a blender, morels in a pan and sauce in a copper pot"
     caption: Pea purée in a blender, morels in a pan and sauce in a copper pot
     session: Photo session 4 (November 2026)
   04-teleshko-stapka-6.webp:
+    order: 11
     alt: "Veal fillet and sweetbreads with morels: Portioned veal fillet and sweetbreads, ready for searing"
     caption: Portioned veal fillet and sweetbreads, ready for searing
     session: Photo session 4 (November 2026)
   05-teleshko-stapka-7.webp:
+    order: 12
     alt: "Veal fillet and sweetbreads with morels: Sweetbread medallions seared golden in butter"
     caption: Sweetbread medallions seared golden in butter
     session: Photo session 4 (November 2026)
   06-teleshko-stapka-8.webp:
+    order: 13
     alt: "Veal fillet and sweetbreads with morels: Basting the crisp sweetbreads with butter and thyme"
     caption: Basting the crisp sweetbreads with butter and thyme
     session: Photo session 4 (November 2026)
   07-teleshko-stapka-9.webp:
+    order: 1
     alt: "Veal fillet and sweetbreads with morels: The finished plate: veal fillet, sweetbread, pea purée, morels and jus"
     caption: "The finished plate: veal fillet, sweetbread, pea purée, morels and jus"
     session: Photo session 4 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 3
     alt: "Veal fillet and sweetbreads with morels: Mise en place for the veal: fillet, sweetbreads, morels and peas – another angle"
     caption: "Mise en place for the veal: fillet, sweetbreads, morels and peas – another angle"
     session: Photo session 4 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 4
     alt: "Veal fillet and sweetbreads with morels: Ingredients for the veal fillet and sweetbreads on a dark counter"
     caption: Ingredients for the veal fillet and sweetbreads on a dark counter
     session: Photo session 4 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 5
     alt: "Veal fillet and sweetbreads with morels: Mise en place with butter, shallot, peas and stock"
     caption: Mise en place with butter, shallot, peas and stock
     session: Photo session 4 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 6
     alt: "Veal fillet and sweetbreads with morels: The ingredients: veal fillet, sweetbreads, morels, peas and butter"
     caption: "The ingredients: veal fillet, sweetbreads, morels, peas and butter"
     session: Photo session 5 (November 2026)
   12-dopalnitelen-5.webp:
+    order: 7
     alt: "Veal fillet and sweetbreads with morels: Mise en place: fillet, sweetbreads, peas, pods and morels"
     caption: "Mise en place: fillet, sweetbreads, peas, pods and morels"
     session: Photo session 5 (November 2026)
   13-dopalnitelen-6.webp:
+    order: 9
     alt: "Veal fillet and sweetbreads with morels: Trimming the veal fillet"
     caption: "Trimming the veal fillet"
     session: Photo session 5 (November 2026)
   14-dopalnitelen-7.webp:
+    order: 15
     alt: "Veal fillet and sweetbreads with morels: Searing and butter-basting the fillet"
     caption: "Searing and butter-basting the fillet"
     session: Photo session 5 (November 2026)
   15-dopalnitelen-8.webp:
+    order: 16
     alt: "Veal fillet and sweetbreads with morels: Sweetbreads in the pan, pea purée and morels"
     caption: "Sweetbreads in the pan, pea purée and morels"
     session: Photo session 5 (November 2026)
   16-dopalnitelen-9.webp:
+    order: 17
     alt: "Veal fillet and sweetbreads with morels: Straining the Madeira sauce"
     caption: "Straining the Madeira sauce"
     session: Photo session 5 (November 2026)
   17-dopalnitelen-10.webp:
+    order: 10
     alt: "Veal fillet and sweetbreads with morels: Slicing the pink fillet"
     caption: "Slicing the pink fillet"
     session: Photo session 5 (November 2026)
   18-dopalnitelen-11.webp:
+    order: 18
     alt: "Veal fillet and sweetbreads with morels: Plating: fillet, sweetbread, morels and sauce"
     caption: "Plating: fillet, sweetbread, morels and sauce"
     session: Photo session 5 (November 2026)
   19-dopalnitelen-12.webp:
+    order: 19
     alt: "Veal fillet and sweetbreads with morels: The finished plate with pea purée"
     caption: "The finished plate with pea purée"
     session: Photo session 5 (November 2026)
   20-dopalnitelen-13.webp:
+    order: 20
     alt: "Veal fillet and sweetbreads with morels: Close-up: fillet, morels and crisp sweetbread"
     caption: "Close-up: fillet, morels and crisp sweetbread"
     session: Photo session 5 (November 2026)

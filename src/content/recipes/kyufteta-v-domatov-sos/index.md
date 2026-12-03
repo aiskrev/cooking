@@ -25,21 +25,27 @@ difficulty: "лесна"
 cover: "05-kyufteta-stapka-5.webp"
 photos:
   01-kyufteta-stapka-1.webp:
+    order: 2
     alt: "Кюфтета в доматен сос: Съставките за кюфтетата"
     caption: "Съставките за кюфтетата"
   02-kyufteta-stapka-2.webp:
+    order: 3
     alt: "Кюфтета в доматен сос: Оформяне на кюфтетата"
     caption: "Оформяне на кюфтетата"
   03-kyufteta-stapka-3.webp:
+    order: 4
     alt: "Кюфтета в доматен сос: Доматеният сос с подправките"
     caption: "Доматеният сос с подправките"
   04-kyufteta-stapka-4.webp:
+    order: 5
     alt: "Кюфтета в доматен сос: Заливане на кюфтетата със соса"
     caption: "Заливане на кюфтетата със соса"
   05-kyufteta-stapka-5.webp:
+    order: 1
     alt: "Кюфтета в доматен сос: Кюфтетата в доматения сос"
     caption: "Кюфтетата в доматения сос"
   06-dopalnitelen-1.webp:
+    order: 6
     alt: "Кюфтета в доматен сос: Допълнителен кадър от приготвянето"
     caption: "Допълнителен кадър от приготвянето"
     session: "Допълнителна сесия"

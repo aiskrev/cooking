@@ -29,42 +29,52 @@ difficulty: Intermediate
 cover: 07-gotovo-yastie.webp
 photos:
   01-roz-stapka-1.webp:
+    order: 2
     alt: "Pink grapefruit with Campari: The ingredients: pink grapefruit, Campari, olive oil, white chocolate, cream and rosemary"
     caption: "The ingredients: pink grapefruit, Campari, olive oil, white chocolate, cream and rosemary"
     session: Photo session 7 (November 2026)
   02-roz-stapka-2.webp:
+    order: 3
     alt: "Pink grapefruit with Campari: Mise en place: grapefruit, Campari, olive oil and white chocolate"
     caption: "Mise en place: grapefruit, Campari, olive oil and white chocolate"
     session: Photo session 7 (November 2026)
   03-roz-stapka-3.webp:
+    order: 4
     alt: "Pink grapefruit with Campari: Cutting the grapefruit segments"
     caption: Cutting the grapefruit segments
     session: Photo session 7 (November 2026)
   04-roz-stapka-4.webp:
+    order: 9
     alt: "Pink grapefruit with Campari: The Campari granita"
     caption: The Campari granita
     session: Photo session 7 (November 2026)
   05-roz-stapka-6.webp:
+    order: 8
     alt: "Pink grapefruit with Campari: The segments, crémeux and white chocolate ready for plating"
     caption: The segments, crémeux and white chocolate ready for plating
     session: Photo session 7 (November 2026)
   06-dopalnitelen-1.webp:
+    order: 10
     alt: "Pink grapefruit with Campari: Grapefruit, crémeux and granita up close"
     caption: Grapefruit, crémeux and granita up close
     session: Photo session 7 (November 2026)
   07-gotovo-yastie.webp:
+    order: 1
     alt: "Pink grapefruit with Campari: The finished dessert: grapefruit, white chocolate crémeux and Campari granita"
     caption: "The finished dessert: grapefruit, white chocolate crémeux and Campari granita"
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 5
     alt: "Pink Grapefruit with Campari, Extra-Virgin Olive Oil, Rosemary and White Chocolate: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   09-dopalnitelen-3.webp:
+    order: 6
     alt: "Pink Grapefruit with Campari, Extra-Virgin Olive Oil, Rosemary and White Chocolate: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   10-dopalnitelen-4.webp:
+    order: 7
     alt: "Pink Grapefruit with Campari, Extra-Virgin Olive Oil, Rosemary and White Chocolate: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"

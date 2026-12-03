@@ -24,60 +24,77 @@ difficulty: Easy
 cover: 10-bob-stapka-10.webp
 photos:
   01-bob-stapka-1.webp:
+    order: 6
     alt: "Bean soup: The ingredients for the bean soup"
     caption: The ingredients for the bean soup
   02-bob-stapka-2.webp:
+    order: 7
     alt: "Bean soup: Washing the beans"
     caption: Washing the beans
   03-bob-stapka-3.webp:
+    order: 8
     alt: "Bean soup: The chopped vegetables"
     caption: The chopped vegetables
   04-bob-stapka-4.webp:
+    order: 9
     alt: "Bean soup: Sweating the vegetables"
     caption: Sweating the vegetables
   05-bob-stapka-5.webp:
+    order: 10
     alt: "Bean soup: Adding the beans and the water"
     caption: Adding the beans and the water
   06-bob-stapka-6.webp:
+    order: 11
     alt: "Bean soup: The soup simmering"
     caption: The soup simmering
   07-bob-stapka-7.webp:
+    order: 12
     alt: "Bean soup: Adding the tomatoes and the spices"
     caption: Adding the tomatoes and the spices
   08-bob-stapka-8.webp:
+    order: 13
     alt: "Bean soup: The paprika zaprazhka"
     caption: The paprika zaprazhka
   09-bob-stapka-9.webp:
+    order: 14
     alt: "Bean soup: Pouring in the zaprazhka"
     caption: Pouring in the zaprazhka
   10-bob-stapka-10.webp:
+    order: 1
     alt: "Bean soup: The finished bean soup"
     caption: The finished bean soup
   11-dopalnitelen-1.webp:
+    order: 2
     alt: "Bean soup: The ingredients (first series)"
     caption: The ingredients (first series)
     session: Photo session 1 (June 2026)
   12-dopalnitelen-2.webp:
+    order: 3
     alt: "Bean soup: Draining the beans (first series)"
     caption: Draining the beans (first series)
     session: Photo session 1 (June 2026)
   13-dopalnitelen-3.webp:
+    order: 4
     alt: "Bean soup: The sweated vegetables (first series)"
     caption: The sweated vegetables (first series)
     session: Photo session 1 (June 2026)
   14-dopalnitelen-4.webp:
+    order: 5
     alt: "Bean soup: Adding the vegetables (first series)"
     caption: Adding the vegetables (first series)
     session: Photo session 1 (June 2026)
   15-dopalnitelen-5.webp:
+    order: 17
     alt: "Bean soup: The finished soup (first series)"
     caption: The finished soup (first series)
     session: Photo session 1 (June 2026)
   16-dopalnitelen-6.webp:
+    order: 16
     alt: "Bean soup: Served with bread and cheese (first series)"
     caption: Served with bread and cheese (first series)
     session: Photo session 1 (June 2026)
   17-dopalnitelen-7.webp:
+    order: 15
     alt: "Bean soup: Beans in a red sauce in a clay bowl, with bread and hot peppers (second photo session)"
     caption: Beans in a red sauce in a clay bowl, with bread and hot peppers (second photo session)
     session: Photo session 2 (May–June 2026)

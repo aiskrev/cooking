@@ -25,57 +25,73 @@ difficulty: Intermediate
 cover: 16-gotovo-yastie.webp
 photos:
   01-gyuvech-stapka-1.webp:
+    order: 3
     alt: "Guvech with beef: The ingredients for the guvech"
     caption: The ingredients for the guvech
   02-gyuvech-stapka-2.webp:
+    order: 5
     alt: "Guvech with beef: Cutting the vegetables"
     caption: Cutting the vegetables
   03-gyuvech-stapka-3.webp:
+    order: 8
     alt: "Guvech with beef: Searing the beef"
     caption: Searing the beef
   04-gyuvech-stapka-4.webp:
+    order: 11
     alt: "Guvech with beef: The onion and the peppers in the pan"
     caption: The onion and the peppers in the pan
   05-gyuvech-stapka-5.webp:
+    order: 12
     alt: "Guvech with beef: Layering in the clay pot"
     caption: Layering in the clay pot
   06-gyuvech-stapka-6.webp:
+    order: 14
     alt: "Guvech with beef: Pouring in the stock"
     caption: Pouring in the stock
   07-gyuvech-stapka-7.webp:
+    order: 6
     alt: "Guvech with beef: The guvech in the oven"
     caption: The guvech in the oven
   08-gyuvech-stapka-8.webp:
+    order: 9
     alt: "Guvech with beef: Dishing up the guvech"
     caption: Dishing up the guvech
   09-gyuvech-stapka-9.webp:
+    order: 15
     alt: "Guvech with beef: The finished guvech in a deep plate"
     caption: The finished guvech in a deep plate
   10-dopalnitelen-1.webp:
+    order: 2
     alt: "Guvech with beef: The ingredients – second frame"
     caption: The ingredients – second frame
     session: Alternate takes from the same session
   11-dopalnitelen-2.webp:
+    order: 4
     alt: "Guvech with beef: The cutting – second frame"
     caption: The cutting – second frame
     session: Alternate takes from the same session
   12-dopalnitelen-3.webp:
+    order: 7
     alt: "Guvech with beef: The searing – second frame"
     caption: The searing – second frame
     session: Alternate takes from the same session
   13-dopalnitelen-4.webp:
+    order: 10
     alt: "Guvech with beef: The vegetables in the pan – second frame"
     caption: The vegetables in the pan – second frame
     session: Alternate takes from the same session
   14-dopalnitelen-5.webp:
+    order: 16
     alt: "Guvech with beef: The layering – second frame"
     caption: The layering – second frame
     session: Alternate takes from the same session
   15-dopalnitelen-6.webp:
+    order: 13
     alt: "Guvech with beef: The pouring – second frame"
     caption: The pouring – second frame
     session: Alternate takes from the same session
   16-gotovo-yastie.webp:
+    order: 1
     alt: "Guvech with beef: The finished dish"
     caption: The finished dish
 mise:

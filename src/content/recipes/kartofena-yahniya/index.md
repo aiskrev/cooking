@@ -26,6 +26,7 @@ difficulty: "лесна"
 cover: "01-gotovo-yastie.webp"
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Картофена яхния: Картофена яхния в глинена купа с чеснова питка"
     caption: "Картофена яхния в глинена купа с чеснова питка"
 mise:

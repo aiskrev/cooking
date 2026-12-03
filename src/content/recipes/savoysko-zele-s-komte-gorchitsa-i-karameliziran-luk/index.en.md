@@ -29,42 +29,52 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-savoysko-stapka-1.webp:
+    order: 2
     alt: "Pressed Savoy cabbage: The ingredients: Savoy cabbage, Comté, onions, mustard and vegetables for the stock"
     caption: "The ingredients: Savoy cabbage, Comté, onions, mustard and vegetables for the stock"
     session: Photo session 7 (November 2026)
   02-savoysko-stapka-2.webp:
+    order: 3
     alt: "Pressed Savoy cabbage: Mise en place: cabbage leaves, grated Comté and onion"
     caption: "Mise en place: cabbage leaves, grated Comté and onion"
     session: Photo session 7 (November 2026)
   03-savoysko-stapka-3.webp:
+    order: 4
     alt: "Pressed Savoy cabbage: Layering the blanched leaves with Comté"
     caption: Layering the blanched leaves with Comté
     session: Photo session 7 (November 2026)
   04-savoysko-stapka-4.webp:
+    order: 6
     alt: "Pressed Savoy cabbage: Searing the pressed cabbage under a weight"
     caption: Searing the pressed cabbage under a weight
     session: Photo session 7 (November 2026)
   05-savoysko-stapka-5.webp:
+    order: 5
     alt: "Pressed Savoy cabbage: Caramelised onion cream and pickled mustard seeds"
     caption: Caramelised onion cream and pickled mustard seeds
     session: Photo session 7 (November 2026)
   06-savoysko-stapka-6.webp:
+    order: 7
     alt: "Pressed Savoy cabbage: Reducing the vegetable jus"
     caption: Reducing the vegetable jus
     session: Photo session 7 (November 2026)
   07-savoysko-stapka-7.webp:
+    order: 9
     alt: "Pressed Savoy cabbage: Spooning over the vegetable jus"
     caption: Spooning over the vegetable jus
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Pressed Savoy cabbage: Close-up: the cabbage layers with melted Comté"
     caption: "Close-up: the cabbage layers with melted Comté"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Pressed Savoy cabbage: The finished dish up close"
     caption: The finished dish up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Pressed Savoy cabbage: The finished dish: seared Savoy cabbage with onion cream and mustard seeds"
     caption: "The finished dish: seared Savoy cabbage with onion cream and mustard seeds"
     session: Photo session 7 (November 2026)

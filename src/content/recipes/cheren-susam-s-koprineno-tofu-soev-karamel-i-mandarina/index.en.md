@@ -26,42 +26,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-cheren-stapka-1.webp:
+    order: 6
     alt: "Black Sesame: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-cheren-stapka-2.webp:
+    order: 2
     alt: "Black Sesame: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-cheren-stapka-3.webp:
+    order: 4
     alt: "Black Sesame: Sesame crémeux"
     caption: Sesame crémeux
     session: Photo session 7 (November 2026)
   04-cheren-stapka-4.webp:
+    order: 10
     alt: "Black Sesame: Tofu mousse"
     caption: Tofu mousse
     session: Photo session 7 (November 2026)
   05-cheren-stapka-5.webp:
+    order: 5
     alt: "Black Sesame: Caramel and mandarin"
     caption: Caramel and mandarin
     session: Photo session 7 (November 2026)
   06-dopalnitelen-1.webp:
+    order: 9
     alt: "Black Sesame: Sesame, tofu and mandarins"
     caption: Sesame, tofu and mandarins
     session: Photo session 7 (November 2026)
   07-dopalnitelen-2.webp:
+    order: 3
     alt: "Black Sesame: Mise en place with mandarin"
     caption: Mise en place with mandarin
     session: Photo session 7 (November 2026)
   08-dopalnitelen-3.webp:
+    order: 7
     alt: "Black Sesame: The sesame paste"
     caption: The sesame paste
     session: Photo session 7 (November 2026)
   09-dopalnitelen-4.webp:
+    order: 8
     alt: "Black Sesame: Tofu, sesame and white chocolate"
     caption: Tofu, sesame and white chocolate
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Black Sesame: The components: mandarin, gel and granita"
     caption: "The components: mandarin, gel and granita"
     session: Photo session 7 (November 2026)

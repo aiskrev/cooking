@@ -24,13 +24,10 @@ difficulty: "средна"
 cover: "01-gotovo-yastie.webp"
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Патешки гърди с нар и винен сос: Готовото ястие"
     caption: "Готовото ястие"
     session: "Фотосесия 7 (ноември 2026)"
-  02-dopalnitelen-1.webp:
-    alt: "Патешки гърди с нар и винен сос: Готовото ястие в чиния"
-    caption: "Готовото ястие в чиния"
-    session: "Допълнителна сесия"
 mise: []
 ingredients:
   - items:

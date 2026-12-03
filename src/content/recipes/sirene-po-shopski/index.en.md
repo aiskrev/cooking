@@ -25,80 +25,102 @@ difficulty: Easy
 cover: 10-sirene-stapka-10.webp
 photos:
   01-sirene-stapka-1.webp:
+    order: 2
     alt: "Sirene po shopski: The ingredients for the sirene po shopski"
     caption: The ingredients for the sirene po shopski
   02-sirene-stapka-2.webp:
+    order: 9
     alt: "Sirene po shopski: Peeling the roasted pepper"
     caption: Peeling the roasted pepper
   03-sirene-stapka-3.webp:
+    order: 10
     alt: "Sirene po shopski: Slicing the tomatoes"
     caption: Slicing the tomatoes
   04-sirene-stapka-4.webp:
+    order: 11
     alt: "Sirene po shopski: The tomatoes with butter in the pot"
     caption: The tomatoes with butter in the pot
   05-sirene-stapka-5.webp:
+    order: 22
     alt: "Sirene po shopski: The cheese on the vegetables"
     caption: The cheese on the vegetables
   06-sirene-stapka-6.webp:
+    order: 14
     alt: "Sirene po shopski: Pouring over the butter with paprika"
     caption: Pouring over the butter with paprika
   07-sirene-stapka-7.webp:
+    order: 12
     alt: "Sirene po shopski: The pot in the oven"
     caption: The pot in the oven
   08-sirene-stapka-8.webp:
+    order: 15
     alt: "Sirene po shopski: Breaking the egg onto the cheese"
     caption: Breaking the egg onto the cheese
   09-sirene-stapka-9.webp:
+    order: 13
     alt: "Sirene po shopski: The hot pot coming out of the oven"
     caption: The hot pot coming out of the oven
   10-sirene-stapka-10.webp:
+    order: 1
     alt: "Sirene po shopski: The finished sirene po shopski in the pot"
     caption: The finished sirene po shopski in the pot
   11-dopalnitelen-1.webp:
+    order: 3
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers"
     caption: "The ingredients for the baked cheese with tomatoes and peppers"
     session: "Additional session"
   12-dopalnitelen-2.webp:
+    order: 4
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers (2)"
     caption: "The ingredients for the baked cheese with tomatoes and peppers (2)"
     session: "Additional session"
   13-dopalnitelen-3.webp:
+    order: 5
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers (3)"
     caption: "The ingredients for the baked cheese with tomatoes and peppers (3)"
     session: "Additional session"
   14-dopalnitelen-4.webp:
+    order: 6
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers (4)"
     caption: "The ingredients for the baked cheese with tomatoes and peppers (4)"
     session: "Additional session"
   15-dopalnitelen-5.webp:
+    order: 7
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers (5)"
     caption: "The ingredients for the baked cheese with tomatoes and peppers (5)"
     session: "Additional session"
   16-dopalnitelen-6.webp:
+    order: 8
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The ingredients for the baked cheese with tomatoes and peppers (6)"
     caption: "The ingredients for the baked cheese with tomatoes and peppers (6)"
     session: "Additional session"
   17-dopalnitelen-7.webp:
+    order: 16
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot"
     caption: "The baked cheese in a clay pot"
     session: "Additional session"
   18-dopalnitelen-8.webp:
+    order: 17
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot (2)"
     caption: "The baked cheese in a clay pot (2)"
     session: "Additional session"
   19-dopalnitelen-9.webp:
+    order: 18
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot (3)"
     caption: "The baked cheese in a clay pot (3)"
     session: "Additional session"
   20-dopalnitelen-10.webp:
+    order: 19
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot (4)"
     caption: "The baked cheese in a clay pot (4)"
     session: "Additional session"
   21-dopalnitelen-11.webp:
+    order: 20
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot (5)"
     caption: "The baked cheese in a clay pot (5)"
     session: "Additional session"
   22-dopalnitelen-12.webp:
+    order: 21
     alt: "Sirene po Shopski — Baked White Cheese in a Clay Pot: The baked cheese in a clay pot (6)"
     caption: "The baked cheese in a clay pot (6)"
     session: "Additional session"

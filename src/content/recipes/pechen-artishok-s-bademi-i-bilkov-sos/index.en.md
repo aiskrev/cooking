@@ -28,42 +28,52 @@ difficulty: Intermediate
 cover: 10-dopalnitelen-2.webp
 photos:
   01-pechen-stapka-1.webp:
+    order: 2
     alt: "Roasted artichoke with almonds: Mise en place: artichokes, herbs, almonds and lemon"
     caption: "Mise en place: artichokes, herbs, almonds and lemon"
     session: Photo session 3 (November 2026)
   02-pechen-stapka-2.webp:
+    order: 8
     alt: "Roasted artichoke with almonds: Peeling artichokes on the board"
     caption: Peeling artichokes on the board
     session: Photo session 3 (November 2026)
   03-pechen-stapka-3.webp:
+    order: 3
     alt: "Roasted artichoke with almonds: Mise en place: artichokes, almonds, herbs and lemon"
     caption: "Mise en place: artichokes, almonds, herbs and lemon"
     session: Photo session 3 (November 2026)
   04-pechen-stapka-4.webp:
+    order: 6
     alt: "Roasted artichoke with almonds: Artichokes braised in a herb broth"
     caption: Artichokes braised in a herb broth
     session: Photo session 3 (November 2026)
   05-pechen-stapka-5.webp:
+    order: 5
     alt: "Roasted artichoke with almonds: Artichoke purée, almonds and lemon"
     caption: Artichoke purée, almonds and lemon
     session: Photo session 3 (November 2026)
   06-pechen-stapka-6.webp:
+    order: 4
     alt: "Roasted artichoke with almonds: Green herb sauce and a fragrant tray"
     caption: Green herb sauce and a fragrant tray
     session: Photo session 3 (November 2026)
   07-pechen-stapka-7.webp:
+    order: 7
     alt: "Roasted artichoke with almonds: Roasted artichoke – close-up"
     caption: Roasted artichoke – close-up
     session: Photo session 3 (November 2026)
   08-pechen-stapka-8.webp:
+    order: 10
     alt: "Roasted artichoke with almonds: Plating the artichoke with sauce"
     caption: Plating the artichoke with sauce
     session: Photo session 3 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 9
     alt: "Roasted artichoke with almonds: Roasted artichoke with purée and green sauce – close-up"
     caption: Roasted artichoke with purée and green sauce – close-up
     session: Photo session 3 (November 2026)
   10-dopalnitelen-2.webp:
+    order: 1
     alt: "Roasted artichoke with almonds: The finished plate with the artichoke"
     caption: The finished plate with the artichoke
     session: Photo session 3 (November 2026)

@@ -24,33 +24,43 @@ difficulty: Intermediate
 cover: 10-supa-stapka-10.webp
 photos:
   01-supa-stapka-1.webp:
+    order: 2
     alt: "Meatball soup: The ingredients for the meatball soup"
     caption: The ingredients for the meatball soup
   02-supa-stapka-2.webp:
+    order: 3
     alt: "Meatball soup: Mixing the mince with the rice"
     caption: Mixing the mince with the rice
   03-supa-stapka-3.webp:
+    order: 4
     alt: "Meatball soup: The shaped meatballs in the tray"
     caption: The shaped meatballs in the tray
   04-supa-stapka-4.webp:
+    order: 8
     alt: "Meatball soup: The vegetables in the pot"
     caption: The vegetables in the pot
   05-supa-stapka-5.webp:
+    order: 9
     alt: "Meatball soup: Dropping the meatballs into the broth"
     caption: Dropping the meatballs into the broth
   06-supa-stapka-6.webp:
+    order: 10
     alt: "Meatball soup: The soup simmering over low heat"
     caption: The soup simmering over low heat
   07-supa-stapka-7.webp:
+    order: 5
     alt: "Meatball soup: Whisking the liaison"
     caption: Whisking the liaison
   08-supa-stapka-8.webp:
+    order: 6
     alt: "Meatball soup: Tempering with hot broth"
     caption: Tempering with hot broth
   09-supa-stapka-9.webp:
+    order: 7
     alt: "Meatball soup: Pouring in the liaison"
     caption: Pouring in the liaison
   10-supa-stapka-10.webp:
+    order: 1
     alt: "Meatball soup: The finished meatball soup"
     caption: The finished meatball soup
 mise:

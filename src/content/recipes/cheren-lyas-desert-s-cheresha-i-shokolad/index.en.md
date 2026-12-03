@@ -29,50 +29,62 @@ difficulty: Advanced
 cover: 11-dopalnitelen-3.webp
 photos:
   01-cheren-stapka-1.webp:
+    order: 2
     alt: "Deconstructed Black Forest: Mise en place: cherries, chocolate, vanilla and butter"
     caption: "Mise en place: cherries, chocolate, vanilla and butter"
     session: Photo session 3 (November 2026)
   02-cheren-stapka-2.webp:
+    order: 3
     alt: "Deconstructed Black Forest: Mise en place: cherries, eggs and chocolate sponge"
     caption: "Mise en place: cherries, eggs and chocolate sponge"
     session: Photo session 3 (November 2026)
   03-cheren-stapka-3.webp:
+    order: 4
     alt: "Deconstructed Black Forest: Sponge, cherries and a piping bag on the counter"
     caption: Sponge, cherries and a piping bag on the counter
     session: Photo session 3 (November 2026)
   04-cheren-stapka-4.webp:
+    order: 7
     alt: "Deconstructed Black Forest: Tempering chocolate on a marble counter"
     caption: Tempering chocolate on a marble counter
     session: Photo session 3 (November 2026)
   05-cheren-stapka-5.webp:
+    order: 9
     alt: "Deconstructed Black Forest: Cherries and syrup for the jelly"
     caption: Cherries and syrup for the jelly
     session: Photo session 3 (November 2026)
   06-cheren-stapka-6.webp:
+    order: 6
     alt: "Deconstructed Black Forest: Red jelly in a tray with cherries"
     caption: Red jelly in a tray with cherries
     session: Photo session 3 (November 2026)
   07-cheren-stapka-7.webp:
+    order: 10
     alt: "Deconstructed Black Forest: Red sorbet in a bowl"
     caption: Red sorbet in a bowl
     session: Photo session 3 (November 2026)
   08-cheren-stapka-8.webp:
+    order: 11
     alt: "Deconstructed Black Forest: Vanilla cream whisked, with a chocolate tuile"
     caption: Vanilla cream whisked, with a chocolate tuile
     session: Photo session 3 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 5
     alt: "Deconstructed Black Forest: Mise en place of the Black Forest with sorbet and jelly"
     caption: Mise en place of the Black Forest with sorbet and jelly
     session: Photo session 3 (November 2026)
   10-dopalnitelen-2.webp:
+    order: 8
     alt: "Deconstructed Black Forest: Chocolate in a pot for ganache"
     caption: Chocolate in a pot for ganache
     session: Photo session 3 (November 2026)
   11-dopalnitelen-3.webp:
+    order: 1
     alt: "Deconstructed Black Forest: Cherry sorbet in a bowl"
     caption: Cherry sorbet in a bowl
     session: Photo session 3 (November 2026)
   12-dopalnitelen-4.webp:
+    order: 12
     alt: "Deconstructed Black Forest: Vanilla cream and chocolate crumbs"
     caption: Vanilla cream and chocolate crumbs
     session: Photo session 3 (November 2026)

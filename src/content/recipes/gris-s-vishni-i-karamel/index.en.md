@@ -26,27 +26,35 @@ difficulty: Intermediate
 cover: 07-gris-stapka-7.webp
 photos:
   01-gris-stapka-1.webp:
+    order: 2
     alt: "Semolina cake with sour cherries: The ingredients for the semolina cake"
     caption: The ingredients for the semolina cake
   02-gris-stapka-2.webp:
+    order: 5
     alt: "Semolina cake with sour cherries: Pouring in the caramel"
     caption: Pouring in the caramel
   03-gris-stapka-3.webp:
+    order: 6
     alt: "Semolina cake with sour cherries: The cherries in the tin"
     caption: The cherries in the tin
   04-gris-stapka-4.webp:
+    order: 7
     alt: "Semolina cake with sour cherries: The semolina with the vanilla"
     caption: The semolina with the vanilla
   05-gris-stapka-5.webp:
+    order: 3
     alt: "Semolina cake with sour cherries: Folding in the whipped egg whites"
     caption: Folding in the whipped egg whites
   06-gris-stapka-6.webp:
+    order: 4
     alt: "Semolina cake with sour cherries: Turning the cake out of the tin"
     caption: Turning the cake out of the tin
   07-gris-stapka-7.webp:
+    order: 1
     alt: "Semolina cake with sour cherries: The cake, served"
     caption: The cake, served
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Semolina Cake with Sour Cherries and Caramel: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
