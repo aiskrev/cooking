@@ -35,22 +35,22 @@ photos:
     caption: "The ingredients: cuttlefish, ink, green peas, lemon and roasted garlic"
     session: Photo session 5 (November 2026)
   02-sepiya-stapka-2.webp:
-    order: 5
+    order: 3
     alt: "Cuttlefish with black ink: Scoring the cuttlefish mantle in a diamond pattern"
     caption: Scoring the cuttlefish mantle in a diamond pattern
     session: Photo session 5 (November 2026)
   03-sepiya-stapka-3.webp:
-    order: 7
+    order: 5
     alt: "Cuttlefish with black ink: Pouring the ink into the sauce"
     caption: Pouring the ink into the sauce
     session: Photo session 5 (November 2026)
   04-sepiya-stapka-5.webp:
-    order: 6
+    order: 4
     alt: "Cuttlefish with black ink: Searing the cuttlefish quickly over high heat"
     caption: Searing the cuttlefish quickly over high heat
     session: Photo session 5 (November 2026)
   05-sepiya-stapka-6.webp:
-    order: 8
+    order: 6
     alt: "Cuttlefish with black ink: Adding the peas to the tentacles in the ink sauce"
     caption: Adding the peas to the tentacles in the ink sauce
     session: Photo session 5 (November 2026)
@@ -60,57 +60,47 @@ photos:
     caption: "The finished plate: cuttlefish on black sauce with peas, garlic and lemon"
     session: Photo session 5 (November 2026)
   07-dopalnitelen-1.webp:
-    order: 11
+    order: 9
     alt: "Cuttlefish with black ink: Serving variation: cuttlefish with a crisp ink tuile"
     caption: "Serving variation: cuttlefish with a crisp ink tuile"
     session: Photo session 5 (November 2026)
   08-dopalnitelen-2.webp:
-    order: 12
+    order: 10
     alt: "Cuttlefish with black ink: Serving variation with charred lemon and peas"
     caption: Serving variation with charred lemon and peas
     session: Photo session 5 (November 2026)
   09-dopalnitelen-3.webp:
-    order: 9
+    order: 7
     alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: Making the sauce"
     caption: "Making the sauce"
     session: "Additional session"
   10-dopalnitelen-4.webp:
-    order: 10
+    order: 8
     alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: Making the sauce (2)"
     caption: "Making the sauce (2)"
     session: "Additional session"
-  11-dopalnitelen-5.webp:
-    order: 3
-    alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The ingredients laid out for cooking"
-    caption: "The ingredients laid out for cooking"
-    session: "Additional session"
-  12-dopalnitelen-6.webp:
-    order: 4
-    alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The ingredients laid out for cooking (2)"
-    caption: "The ingredients laid out for cooking (2)"
-    session: "Additional session"
   13-dopalnitelen-7.webp:
-    order: 13
+    order: 11
     alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The finished dish on the plate"
     caption: "The finished dish on the plate"
     session: "Additional session"
   14-dopalnitelen-8.webp:
-    order: 14
+    order: 12
     alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The finished dish on the plate (2)"
     caption: "The finished dish on the plate (2)"
     session: "Additional session"
   15-dopalnitelen-9.webp:
-    order: 15
+    order: 13
     alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The finished dish on the plate (3)"
     caption: "The finished dish on the plate (3)"
     session: "Additional session"
   16-dopalnitelen-10.webp:
-    order: 16
+    order: 14
     alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The finished dish on the plate (4)"
     caption: "The finished dish on the plate (4)"
     session: "Additional session"
   17-dopalnitelen-11.webp:
-    order: 17
+    order: 15
     alt: "Cuttlefish with Black Ink Sauce, Green Peas, Roasted Garlic and Lemon: The finished dish on the plate (5)"
     caption: "The finished dish on the plate (5)"
     session: "Additional session"

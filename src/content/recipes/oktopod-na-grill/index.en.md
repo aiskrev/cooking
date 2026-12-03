@@ -29,25 +29,30 @@ photos:
     alt: "Grilled octopus: The ingredients for the octopus"
     caption: The ingredients for the octopus
   02-oktopod-stapka-2.webp:
-    order: 3
+    order: 4
     alt: "Grilled octopus: Preparing the octopus"
     caption: Preparing the octopus
   03-oktopod-stapka-3.webp:
-    order: 4
+    order: 5
     alt: "Grilled octopus: The octopus in the vacuum bag"
     caption: The octopus in the vacuum bag
   04-oktopod-stapka-4.webp:
-    order: 5
+    order: 6
     alt: "Grilled octopus: The octopus in the water bath"
     caption: The octopus in the water bath
   05-oktopod-stapka-5.webp:
-    order: 6
+    order: 7
     alt: "Grilled octopus: The seared octopus on the grill"
     caption: The seared octopus on the grill
   06-oktopod-stapka-6.webp:
     order: 1
     alt: "Grilled octopus: The octopus on the mashed potatoes"
     caption: The octopus on the mashed potatoes
+  07-dopalnitelen-1.webp:
+    order: 3
+    alt: "Grilled Octopus with Mashed Potatoes: The ingredients laid out for cooking"
+    caption: "The ingredients laid out for cooking"
+    session: "Additional session"
 mise:
   - Thaw the octopus in the refrigerator the day before – freezing makes it more tender.
   - Prepare the mashed potatoes (see the French-style mashed potatoes recipe) and keep them warm.

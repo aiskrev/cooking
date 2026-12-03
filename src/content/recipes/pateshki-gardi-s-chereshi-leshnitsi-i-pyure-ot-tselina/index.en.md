@@ -70,38 +70,28 @@ photos:
     alt: "Duck breast with cherries: Duck breast with cherries and hazelnuts on celeriac purée"
     caption: Duck breast with cherries and hazelnuts on celeriac purée
     session: Photo session 6 (November 2026)
-  09-dopalnitelen-8.webp:
-    order: 10
-    alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation"
-    caption: "An additional frame from the preparation"
-    session: "Additional session"
   10-dopalnitelen-9.webp:
-    order: 11
+    order: 10
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (2)"
     caption: "An additional frame from the preparation (2)"
     session: "Additional session"
   11-dopalnitelen-10.webp:
-    order: 12
+    order: 11
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (3)"
     caption: "An additional frame from the preparation (3)"
     session: "Additional session"
-  12-dopalnitelen-11.webp:
-    order: 13
-    alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (4)"
-    caption: "An additional frame from the preparation (4)"
-    session: "Additional session"
   13-dopalnitelen-12.webp:
-    order: 14
+    order: 12
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (5)"
     caption: "An additional frame from the preparation (5)"
     session: "Additional session"
   14-dopalnitelen-13.webp:
-    order: 15
+    order: 13
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (6)"
     caption: "An additional frame from the preparation (6)"
     session: "Additional session"
   15-dopalnitelen-14.webp:
-    order: 16
+    order: 14
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (7)"
     caption: "An additional frame from the preparation (7)"
     session: "Additional session"

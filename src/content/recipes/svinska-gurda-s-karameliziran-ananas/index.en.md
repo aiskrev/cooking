@@ -128,42 +128,42 @@ photos:
     caption: "The finished dish on the plate (2)"
     session: "Additional session"
   21-dopalnitelen-11.webp:
-    order: 22
+    order: 25
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (3)"
     caption: "The finished dish on the plate (3)"
     session: "Additional session"
   22-dopalnitelen-12.webp:
-    order: 23
+    order: 26
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (4)"
     caption: "The finished dish on the plate (4)"
     session: "Additional session"
   23-dopalnitelen-13.webp:
-    order: 24
+    order: 27
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (5)"
     caption: "The finished dish on the plate (5)"
     session: "Additional session"
   24-dopalnitelen-14.webp:
-    order: 25
+    order: 30
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (6)"
     caption: "The finished dish on the plate (6)"
     session: "Additional session"
   25-dopalnitelen-15.webp:
-    order: 26
+    order: 31
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (7)"
     caption: "The finished dish on the plate (7)"
     session: "Additional session"
   26-dopalnitelen-16.webp:
-    order: 27
+    order: 32
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (8)"
     caption: "The finished dish on the plate (8)"
     session: "Additional session"
   27-dopalnitelen-17.webp:
-    order: 28
+    order: 33
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (9)"
     caption: "The finished dish on the plate (9)"
     session: "Additional session"
   28-dopalnitelen-18.webp:
-    order: 29
+    order: 34
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (10)"
     caption: "The finished dish on the plate (10)"
     session: "Additional session"
@@ -173,49 +173,74 @@ photos:
     caption: "The finished dish on the plate (11)"
     session: "Additional session"
   30-dopalnitelen-20.webp:
-    order: 30
+    order: 35
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (12)"
     caption: "The finished dish on the plate (12)"
     session: "Additional session"
   31-dopalnitelen-21.webp:
-    order: 31
+    order: 36
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (13)"
     caption: "The finished dish on the plate (13)"
     session: "Additional session"
   32-dopalnitelen-22.webp:
-    order: 32
+    order: 37
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (14)"
     caption: "The finished dish on the plate (14)"
     session: "Additional session"
   33-dopalnitelen-23.webp:
-    order: 33
+    order: 38
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (15)"
     caption: "The finished dish on the plate (15)"
     session: "Additional session"
   34-dopalnitelen-24.webp:
-    order: 34
+    order: 39
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (16)"
     caption: "The finished dish on the plate (16)"
     session: "Additional session"
   35-dopalnitelen-25.webp:
-    order: 35
+    order: 40
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (17)"
     caption: "The finished dish on the plate (17)"
     session: "Additional session"
   36-dopalnitelen-26.webp:
-    order: 36
+    order: 41
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (18)"
     caption: "The finished dish on the plate (18)"
     session: "Additional session"
   37-dopalnitelen-27.webp:
-    order: 37
+    order: 42
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (19)"
     caption: "The finished dish on the plate (19)"
     session: "Additional session"
   38-dopalnitelen-28.webp:
-    order: 38
+    order: 43
     alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: The finished dish on the plate (20)"
     caption: "The finished dish on the plate (20)"
+    session: "Additional session"
+  39-dopalnitelen-29.webp:
+    order: 28
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  40-dopalnitelen-30.webp:
+    order: 29
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: An additional frame from the preparation (2)"
+    caption: "An additional frame from the preparation (2)"
+    session: "Additional session"
+  41-dopalnitelen-31.webp:
+    order: 22
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: An additional frame from the preparation"
+    caption: "An additional frame from the preparation"
+    session: "Additional session"
+  42-dopalnitelen-32.webp:
+    order: 23
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: An additional frame from the preparation (2)"
+    caption: "An additional frame from the preparation (2)"
+    session: "Additional session"
+  43-dopalnitelen-33.webp:
+    order: 24
+    alt: "Crisp Pork Belly with Caramelised Pineapple, Ginger and Tamarind Glaze: An additional frame from the preparation (3)"
+    caption: "An additional frame from the preparation (3)"
     session: "Additional session"
 mise:
   - Pat the skin of the belly dry and score it in a 1 cm diamond pattern without reaching the meat.

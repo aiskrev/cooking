@@ -188,17 +188,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "18-dopalnitelen-8.webp": {
-      "sourceName": "Crispy Pork Belly with Charred Pineapple-4 (1).webp",
-      "sourceSha256": "49d433887ecb1054a985502866a8d369ba46a828d4643a0b187b5b6ada974d4e",
-      "sourceIdx": 16305,
-      "sourceBytes": 1858122,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "19-dopalnitelen-9.webp": {
       "sourceName": "Gourmet Octopus Kitchen Still Life-5.webp",
       "sourceSha256": "e8b9a97cffbe406fc3bf157581e3d9fba1456f08d016aa7dc062d1a6a7b55e50",
@@ -210,34 +199,12 @@
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "20-dopalnitelen-10.webp": {
-      "sourceName": "Crispy Pork Belly with Charred Pineapple-6 (1).webp",
-      "sourceSha256": "0ccb5ee64727a291131501fd3b69993dc0bf633bf79e93aa41f0a949b334bba8",
-      "sourceIdx": 16307,
-      "sourceBytes": 1867558,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "21-dopalnitelen-11.webp": {
       "sourceName": "Mediterranean Octopus Kitchen Still Life-7.webp",
       "sourceSha256": "7dddae23c55fec33daffcdaa2f75fa6dd021a6e943b13d619bddd83916d7efd9",
       "sourceIdx": 16308,
       "sourceBytes": 1914320,
       "sourceSize": "1122x1402",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "22-dopalnitelen-12.webp": {
-      "sourceName": "Crispy Pork Belly with Charred Pineapple-8.webp",
-      "sourceSha256": "8630b74348328a348bb085cde8425b569923c5a62d350fa53e6cd759b52cf45d",
-      "sourceIdx": 16309,
-      "sourceBytes": 1930260,
-      "sourceSize": "1536x1024",
       "role": "extra",
       "batch": 15,
       "confidence": "MEDIUM",

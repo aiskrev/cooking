@@ -188,17 +188,6 @@
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "18-dopalnitelen-10.webp": {
-      "sourceName": "Gourmet Lamb Mise en Place-3 (1).webp",
-      "sourceSha256": "63250db1c30a545a51b1daf97abb03550265def3a9fcf725743dd1a3f6fdc114",
-      "sourceIdx": 16563,
-      "sourceBytes": 1966888,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "19-dopalnitelen-11.webp": {
       "sourceName": "Gourmet Tenderloin Mise en Place-5 (1).webp",
       "sourceSha256": "dcefcbac7cd6aa055d7ed6c439f27033369f9276adf103b1423e04cd38244a96",
@@ -238,28 +227,6 @@
       "sourceIdx": 16569,
       "sourceBytes": 1815532,
       "sourceSize": "1199x1312",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "23-dopalnitelen-15.webp": {
-      "sourceName": "Gourmet Lamb Rack Ingredient Spread-2.webp",
-      "sourceSha256": "96560b172cb412ca2e94a5ab04551200f6e1201305f68baffab56172738f97cc",
-      "sourceIdx": 16570,
-      "sourceBytes": 1902366,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "24-dopalnitelen-16.webp": {
-      "sourceName": "Gourmet Rack of Lamb Still Life-3.webp",
-      "sourceSha256": "c4b7060bd409d8fbbe944f25f723b3325b211c0898c5e24c97a243fde139c653",
-      "sourceIdx": 16571,
-      "sourceBytes": 1909676,
-      "sourceSize": "1536x1024",
       "role": "extra",
       "batch": 15,
       "confidence": "MEDIUM",

@@ -41,7 +41,7 @@ photos:
     caption: Mise en place around the fillet
     session: Photo session 6 (November 2026)
   03-file-stapka-3.webp:
-    order: 24
+    order: 21
     alt: "Game fillet with swede and blueberries: Trimming and cutting the fillet"
     caption: Trimming and cutting the fillet
     session: Photo session 6 (November 2026)
@@ -51,17 +51,17 @@ photos:
     caption: Tying the fillet
     session: Photo session 6 (November 2026)
   05-file-stapka-5.webp:
-    order: 26
+    order: 23
     alt: "Game fillet with swede and blueberries: Basting the fillet with foaming butter"
     caption: Basting the fillet with foaming butter
     session: Photo session 6 (November 2026)
   06-file-stapka-6.webp:
-    order: 27
+    order: 24
     alt: "Game fillet with swede and blueberries: Swede purée and glazed cubes"
     caption: Swede purée and glazed cubes
     session: Photo session 6 (November 2026)
   07-file-stapka-7.webp:
-    order: 28
+    order: 25
     alt: "Game fillet with swede and blueberries: The red wine, blueberry and juniper sauce"
     caption: The red wine, blueberry and juniper sauce
     session: Photo session 6 (November 2026)
@@ -71,7 +71,7 @@ photos:
     caption: "Ingredients for the game: fillet, bones, wine and blueberries"
     session: Photo session 6 (November 2026)
   09-dopalnitelen-2.webp:
-    order: 25
+    order: 22
     alt: "Game fillet with swede and blueberries: Bison fillet with stock, wine and vegetables"
     caption: Bison fillet with stock, wine and vegetables
     session: Photo session 6 (November 2026)
@@ -115,53 +115,38 @@ photos:
     alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
-  18-dopalnitelen-10.webp:
-    order: 14
-    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (2)"
-    caption: "The ingredients laid out for cooking (2)"
-    session: "Additional session"
   19-dopalnitelen-11.webp:
-    order: 15
+    order: 14
     alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"
   20-dopalnitelen-12.webp:
-    order: 16
+    order: 15
     alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (4)"
     caption: "The ingredients laid out for cooking (4)"
     session: "Additional session"
   21-dopalnitelen-13.webp:
-    order: 17
+    order: 16
     alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (5)"
     caption: "The ingredients laid out for cooking (5)"
     session: "Additional session"
   22-dopalnitelen-14.webp:
-    order: 18
+    order: 17
     alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (6)"
     caption: "The ingredients laid out for cooking (6)"
     session: "Additional session"
-  23-dopalnitelen-15.webp:
-    order: 19
-    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (7)"
-    caption: "The ingredients laid out for cooking (7)"
-    session: "Additional session"
-  24-dopalnitelen-16.webp:
-    order: 20
-    alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (8)"
-    caption: "The ingredients laid out for cooking (8)"
-    session: "Additional session"
   25-dopalnitelen-17.webp:
-    order: 21
+    order: 18
     alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (9)"
     caption: "The ingredients laid out for cooking (9)"
     session: "Additional session"
   26-dopalnitelen-18.webp:
-    order: 22
+    order: 19
     alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (10)"
     caption: "The ingredients laid out for cooking (10)"
     session: "Additional session"
   27-dopalnitelen-19.webp:
-    order: 23
+    order: 20
     alt: "Game Fillet with Swede Purée and Glazed Swede, Blueberry and Juniper Sauce and Spruce Tips: The ingredients laid out for cooking (11)"
     caption: "The ingredients laid out for cooking (11)"
     session: "Additional session"

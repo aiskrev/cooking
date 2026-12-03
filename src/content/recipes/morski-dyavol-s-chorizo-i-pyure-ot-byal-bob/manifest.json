@@ -144,28 +144,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "14-dopalnitelen-7.webp": {
-      "sourceName": "Crispy Pork Belly with Charred Pineapple-5.webp",
-      "sourceSha256": "4b0f2100d629c4334d7af2c499b285dcecfd2f67774ac80702158c0a0e587027",
-      "sourceIdx": 16317,
-      "sourceBytes": 1915170,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "15-dopalnitelen-8.webp": {
-      "sourceName": "Crispy Pork Belly with Charred Pineapple-7.webp",
-      "sourceSha256": "88f15d2d814443483b34d08e34d662644434c9bff0213ae018cb49626759e6f8",
-      "sourceIdx": 16319,
-      "sourceBytes": 1787112,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "16-dopalnitelen-9.webp": {
       "sourceName": "Seafood and Chorizo Mise en Scène-1.webp",
       "sourceSha256": "86a871b0e9775713b75e1ab1dc12d31205333eaa3419b4cfa76002306b07e789",

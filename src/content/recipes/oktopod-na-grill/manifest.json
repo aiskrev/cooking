@@ -66,6 +66,18 @@
       "batch": 76,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Mediterranean Grilled Octopus Feast-10.webp",
+      "sourceSha256": "ef0b4c2ee20cb507426e626f668f3e8658e3477e9fc0cb94f9a44328c1c9fd6c",
+      "sourceIdx": 16448,
+      "sourceBytes": 2024968,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "syomga-na-skara-s-limon-kopar-i-pecheni-kartofi/11-dopalnitelen-10.webp"
     }
   },
   "generatedHash": "991b6c07771e1ed017885ad5737e92f331f0f10684114dddd7329231abeaf0c6",

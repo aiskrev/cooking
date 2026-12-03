@@ -34,32 +34,32 @@ photos:
     caption: "Mise en place: monkfish, chorizo, fennel, white beans, tomatoes and saffron"
     session: Photo session 4 (November 2026)
   02-morski-stapka-2.webp:
-    order: 10
+    order: 8
     alt: "Monkfish with chorizo and white beans: Cutting the monkfish into medallions"
     caption: Cutting the monkfish into medallions
     session: Photo session 4 (November 2026)
   03-morski-stapka-3.webp:
-    order: 15
+    order: 13
     alt: "Monkfish with chorizo and white beans: Creamy white bean purée and crisp chorizo"
     caption: Creamy white bean purée and crisp chorizo
     session: Photo session 4 (November 2026)
   04-morski-stapka-4.webp:
-    order: 16
+    order: 14
     alt: "Monkfish with chorizo and white beans: Saffron broth simmering in a copper pot"
     caption: Saffron broth simmering in a copper pot
     session: Photo session 4 (November 2026)
   05-morski-stapka-6.webp:
-    order: 14
+    order: 12
     alt: "Monkfish with chorizo and white beans: Basting the monkfish medallions with butter"
     caption: Basting the monkfish medallions with butter
     session: Photo session 4 (November 2026)
   06-morski-stapka-7.webp:
-    order: 12
+    order: 10
     alt: "Monkfish with chorizo and white beans: Finished plate with monkfish, chorizo and saffron broth"
     caption: Finished plate with monkfish, chorizo and saffron broth
     session: Photo session 4 (November 2026)
   07-dopalnitelen-1.webp:
-    order: 13
+    order: 11
     alt: "Monkfish with chorizo and white beans: Monkfish with saffron sauce – another angle"
     caption: Monkfish with saffron sauce – another angle
     session: Photo session 4 (November 2026)
@@ -84,32 +84,22 @@ photos:
     caption: "The ingredients: monkfish, chorizo, white beans, saffron and prawns"
     session: Photo session 5 (November 2026)
   12-dopalnitelen-5.webp:
-    order: 11
+    order: 9
     alt: "Monkfish with chorizo and white beans: Trimming the monkfish fillet"
     caption: "Trimming the monkfish fillet"
     session: Photo session 5 (November 2026)
   13-dopalnitelen-6.webp:
-    order: 17
+    order: 15
     alt: "Monkfish with chorizo and white beans: Searing and butter-basting the fish"
     caption: "Searing and butter-basting the fish"
     session: Photo session 5 (November 2026)
-  14-dopalnitelen-7.webp:
-    order: 7
-    alt: "Monkfish with Crisp Chorizo, White Bean Purée and Saffron Broth: An additional frame from the preparation"
-    caption: "An additional frame from the preparation"
-    session: "Additional session"
-  15-dopalnitelen-8.webp:
-    order: 8
-    alt: "Monkfish with Crisp Chorizo, White Bean Purée and Saffron Broth: An additional frame from the preparation (2)"
-    caption: "An additional frame from the preparation (2)"
-    session: "Additional session"
   16-dopalnitelen-9.webp:
     order: 6
     alt: "Monkfish with Crisp Chorizo, White Bean Purée and Saffron Broth: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   17-dopalnitelen-10.webp:
-    order: 9
+    order: 7
     alt: "Monkfish with Crisp Chorizo, White Bean Purée and Saffron Broth: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"

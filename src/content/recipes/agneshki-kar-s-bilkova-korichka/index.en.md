@@ -33,17 +33,17 @@ photos:
     caption: "Mise en place: rack of lamb, aubergines, lemon, garlic and butter"
     session: Photo session 3 (November 2026)
   02-agneshki-stapka-2.webp:
-    order: 4
+    order: 7
     alt: "Herb-crusted rack of lamb: Seasoning the rack of lamb before searing"
     caption: Seasoning the rack of lamb before searing
     session: Photo session 3 (November 2026)
   03-agneshki-stapka-3.webp:
-    order: 9
+    order: 12
     alt: "Herb-crusted rack of lamb: Smoked aubergine purée in a copper pot with roasted vegetables"
     caption: Smoked aubergine purée in a copper pot with roasted vegetables
     session: Photo session 3 (November 2026)
   04-agneshki-stapka-4.webp:
-    order: 8
+    order: 11
     alt: "Herb-crusted rack of lamb: Rack of lamb basted with butter and rosemary in the pan"
     caption: Rack of lamb basted with butter and rosemary in the pan
     session: Photo session 3 (November 2026)
@@ -53,12 +53,12 @@ photos:
     caption: Mise en place for the lamb with onions, cherry tomatoes and lemon
     session: Photo session 3 (November 2026)
   06-agneshki-stapka-7.webp:
-    order: 5
+    order: 8
     alt: "Herb-crusted rack of lamb: Rosemary sauce simmering in a pot"
     caption: Rosemary sauce simmering in a pot
     session: Photo session 3 (November 2026)
   07-agneshki-stapka-8.webp:
-    order: 10
+    order: 13
     alt: "Herb-crusted rack of lamb: Rack of lamb with caramelised vegetables and sauce on a dark plate"
     caption: Rack of lamb with caramelised vegetables and sauce on a dark plate
     session: Photo session 3 (November 2026)
@@ -68,15 +68,30 @@ photos:
     caption: The finished rack with a herb crust, on the purée
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
-    order: 7
+    order: 10
     alt: "Herb-crusted rack of lamb: Rack of lamb with roasted vegetables and sauce"
     caption: Rack of lamb with roasted vegetables and sauce
     session: Photo session 3 (November 2026)
   10-gotovo-yastie.webp:
-    order: 6
+    order: 9
     alt: "Herb-crusted rack of lamb: Sliced herb-crusted rack of lamb on aubergine purée"
     caption: Sliced herb-crusted rack of lamb on aubergine purée
     session: Photo session 3 (November 2026)
+  11-dopalnitelen-3.webp:
+    order: 4
+    alt: "Herb-Crusted Rack of Lamb with Smoked Aubergine Purée and Rosemary Sauce: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
+  12-dopalnitelen-4.webp:
+    order: 5
+    alt: "Herb-Crusted Rack of Lamb with Smoked Aubergine Purée and Rosemary Sauce: The ingredients laid out for cooking (7)"
+    caption: "The ingredients laid out for cooking (7)"
+    session: "Additional session"
+  13-dopalnitelen-5.webp:
+    order: 6
+    alt: "Herb-Crusted Rack of Lamb with Smoked Aubergine Purée and Rosemary Sauce: The ingredients laid out for cooking (8)"
+    caption: "The ingredients laid out for cooking (8)"
+    session: "Additional session"
 mise:
   - Take the rack out of the refrigerator 40 minutes before cooking and pat it dry. The bones must be clean, with no scraps left on them.
   - Mix the herbs with the breadcrumbs, mustard and melted butter into a damp mixture that holds together; set aside.

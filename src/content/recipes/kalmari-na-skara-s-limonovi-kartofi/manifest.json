@@ -15,5 +15,13 @@
   },
   "generatedHash": "a9945d7767cbf603aa0812abfe52f63cfc8fee883a6c3e1330835443d93a8f7f",
   "excludedSources": [],
-  "importedAt": "2026-12-02T05:37:54.145Z"
+  "importedAt": "2026-12-02T05:37:54.145Z",
+  "removedDuplicates": [
+    {
+      "file": "02-dopalnitelen-1.webp",
+      "sourceName": "Mediterranean Grilled Calamari Plate-11.webp",
+      "sourceSha256": "67e8c7420554128cc374b612b7c1d7a86a1322cdfb64e794a1e1daabd11b96ed",
+      "duplicateOf": "01-gotovo-yastie.webp"
+    }
+  ]
 }
