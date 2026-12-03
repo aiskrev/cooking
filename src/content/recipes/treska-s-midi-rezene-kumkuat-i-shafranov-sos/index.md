@@ -124,7 +124,7 @@ ingredients:
         amount: 1
         unit: "щипка"
         scale: true
-      - name: "сметана 35%"
+      - name: "сметана 35 %"
         amount: 150
         unit: "мл"
         scale: true

@@ -115,13 +115,13 @@ const rows = recipes.map((r) => {
   if (!r.d.cover) missing.push('корица');
   if (r.stepPhotos < r.d.steps.length) missing.push(`${r.d.steps.length - r.stepPhotos} стъпки без снимка`);
   if (MEDIUM[r.slug]?.includes('липсва')) missing.push(MEDIUM[r.slug]);
-  return `| ${r.d.title} | ${r.d.collection === 'fine-dining' ? 'фино ядене' : 'традиционна'} | ${srcCount} | ${r.files.length} | ${r.sessions} | ${r.d.status} / ${r.d.review ? 'чернова' : 'публикувана'} | ${missing.join('; ') || '—'} |`;
+  return `| ${r.d.title} | ${r.d.collection === 'fine-dining' ? 'авторска кухня' : 'традиционна'} | ${srcCount} | ${r.files.length} | ${r.sessions} | ${r.d.status} / ${r.d.review ? 'чернова' : 'публикувана'} | ${missing.join('; ') || '—'} |`;
 });
 out('RECIPE_INVENTORY.md', `# Инвентар на рецептите
 
 Всички рецепти са **шеф-реконструкции** (status: reconstruction, review: true): в \`D:\\Cooking\` няма нито един текст, количество или бележка – текстът е разработен по снимките и е маркиран като чернова за проверка. Нищо не е „проверено по източник“.
 
-Общо рецепти: **${recipes.length}** (традиционни: ${recipes.filter((r) => r.d.collection === 'traditional').length}, фино ядене: ${recipes.filter((r) => r.d.collection === 'fine-dining').length}); снимки в рецептите: **${totalPhotos}**; на сайта (заглавни кадри): ${Object.keys(siteMan).length}.
+Общо рецепти: **${recipes.length}** (традиционни: ${recipes.filter((r) => r.d.collection === 'traditional').length}, авторска кухня: ${recipes.filter((r) => r.d.collection === 'fine-dining').length}); снимки в рецептите: **${totalPhotos}**; на сайта (заглавни кадри): ${Object.keys(siteMan).length}.
 
 | Ястие | Колекция | Изходни снимки | Внесени снимки | Фотосесии | Статус | Липсващи материали |
 |---|---|---:|---:|---:|---|---|
