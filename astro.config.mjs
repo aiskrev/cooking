@@ -14,6 +14,9 @@ export default defineConfig({
   outDir: process.env.ASTRO_OUT_DIR || './dist',
   trailingSlash: 'always',
   build: { format: 'directory' },
+  // Кодиране на снимките: същата резолюция, по-малко байтове (пести място на сървъра). AVIF е основният формат; WebP е само резервен.
+  // Проверено на 1:1 срещу оригинала – разликата не се вижда. Смяна на тези числа изисква изчистване на кеша на изображенията.
+  image: { service: { entrypoint: 'astro/assets/services/sharp', config: { webp: { quality: 72, effort: 5 }, avif: { quality: 45, effort: 4 } } } },
   compressHTML: true,
   // В карта на сайта: всички публикувани страници и на двата езика (/bg/…, /en/…). Не влизат: корен „/“ (само пренасочване),
   // „Любими“ (/bg/lyubimi/, /en/favorites/ – лични, noindex), страниците на профила (вход, регистрация, нова парола, потвърждаване,
