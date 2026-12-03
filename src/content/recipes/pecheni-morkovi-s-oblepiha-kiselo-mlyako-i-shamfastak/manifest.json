@@ -78,17 +78,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "08-dopalnitelen-7.webp": {
-      "sourceName": "Gourmet Braised Meat and Barley Bowl-6.webp",
-      "sourceSha256": "df001028083bf87ccbf89c159abd746b6e76f7377420aa88b713acb2120beaca",
-      "sourceIdx": 16459,
-      "sourceBytes": 1818798,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "12-dopalnitelen-11.webp": {
       "sourceName": "Elegant Lamb Rack with Pomegranate and Carrots-3.webp",
       "sourceSha256": "d66eef5bc815b530670b4f4f5fcee258c6794c1a0bac5a23440fd194876182b5",
@@ -103,5 +92,13 @@
   },
   "generatedHash": "42edddb191b8568e6cf9f76e277e45951c2a328da08298a7e81486b621998c78",
   "excludedSources": [],
-  "importedAt": "2026-11-25T13:16:38.046Z"
+  "importedAt": "2026-11-25T13:16:38.046Z",
+  "removedForeign": [
+    {
+      "file": "08-dopalnitelen-7.webp",
+      "sourceName": "Gourmet Braised Meat and Barley Bowl-6.webp",
+      "sourceSha256": "df001028083bf87ccbf89c159abd746b6e76f7377420aa88b713acb2120beaca",
+      "reason": "друго ястие – няма рецепта"
+    }
+  ]
 }

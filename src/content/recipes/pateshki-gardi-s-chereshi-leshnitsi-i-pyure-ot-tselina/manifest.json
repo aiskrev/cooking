@@ -100,39 +100,6 @@
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "11-dopalnitelen-10.webp": {
-      "sourceName": "Gourmet Glazed Meat with Mushrooms-7.webp",
-      "sourceSha256": "c6bf2d88ffc89c569ebf79cd534179653b1b4caf4882ebba1f2afe2d86ae41d5",
-      "sourceIdx": 16506,
-      "sourceBytes": 1840322,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "13-dopalnitelen-12.webp": {
-      "sourceName": "Gourmet Seared Fish with Herb Risotto-11.webp",
-      "sourceSha256": "3d889874e2c5eb256b1aa2255e5b7c752a191fafad865dfe2bcb22cae8418247",
-      "sourceIdx": 16510,
-      "sourceBytes": 2065076,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "14-dopalnitelen-13.webp": {
-      "sourceName": "Gourmet Seared Filet with Mushrooms and Herbs-12.webp",
-      "sourceSha256": "b6452897d1fe951bfad019ce980c94faf7fc5fe498539b99d9bdcd1bf155005f",
-      "sourceIdx": 16511,
-      "sourceBytes": 1881402,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "15-dopalnitelen-14.webp": {
       "sourceName": "Gourmet Duck with Pear and Hazelnuts-1.webp",
       "sourceSha256": "718da28f138fb0610daa7d4733f1cfedd30a1a721ee9a3386513755e8af7eb5c",
@@ -158,5 +125,25 @@
   },
   "generatedHash": "10df7d5ad08f62bcc974b26814356748ac58d8c284ffd0cafebaf733e52a586c",
   "excludedSources": [],
-  "importedAt": "2026-11-25T13:16:41.800Z"
+  "importedAt": "2026-11-25T13:16:41.800Z",
+  "removedForeign": [
+    {
+      "file": "11-dopalnitelen-10.webp",
+      "sourceName": "Gourmet Glazed Meat with Mushrooms-7.webp",
+      "sourceSha256": "c6bf2d88ffc89c569ebf79cd534179653b1b4caf4882ebba1f2afe2d86ae41d5",
+      "reason": "друго ястие – няма рецепта"
+    },
+    {
+      "file": "13-dopalnitelen-12.webp",
+      "sourceName": "Gourmet Seared Fish with Herb Risotto-11.webp",
+      "sourceSha256": "3d889874e2c5eb256b1aa2255e5b7c752a191fafad865dfe2bcb22cae8418247",
+      "reason": "друго ястие – няма рецепта"
+    },
+    {
+      "file": "14-dopalnitelen-13.webp",
+      "sourceName": "Gourmet Seared Filet with Mushrooms and Herbs-12.webp",
+      "sourceSha256": "b6452897d1fe951bfad019ce980c94faf7fc5fe498539b99d9bdcd1bf155005f",
+      "reason": "друго ястие – няма рецепта"
+    }
+  ]
 }

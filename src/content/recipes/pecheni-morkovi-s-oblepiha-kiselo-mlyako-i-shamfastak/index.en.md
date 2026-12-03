@@ -63,11 +63,6 @@ photos:
     alt: "Roasted carrots with sea buckthorn: Roasted carrots with sea buckthorn and pistachios on yoghurt"
     caption: Roasted carrots with sea buckthorn and pistachios on yoghurt
     session: Photo session 6 (November 2026)
-  08-dopalnitelen-7.webp:
-    order: 8
-    alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation"
-    caption: "An additional frame from the preparation"
-    session: "Additional session"
   12-dopalnitelen-11.webp:
     order: 9
     alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation (4)"
