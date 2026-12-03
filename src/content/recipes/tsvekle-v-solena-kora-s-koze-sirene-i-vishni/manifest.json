@@ -88,6 +88,18 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-8.webp": {
+      "sourceName": "Gourmet Beetroot with Cream and Herbs-2.webp",
+      "sourceSha256": "7171006e937d34f5e240638937acb335a5eeba2dcac741f79141a454e35058bc",
+      "sourceIdx": 16468,
+      "sourceBytes": 1761842,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "pecheni-morkovi-s-oblepiha-kiselo-mlyako-i-shamfastak/11-dopalnitelen-10.webp"
     }
   },
   "generatedHash": "76d9d4579b61258e55dd056c9b44fd334e750f35bd676d9fa15ceb5d520fc391",

@@ -418,6 +418,66 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "39-dopalnitelen-29.webp": {
+      "sourceName": "Crispy Pork Belly with Charred Pineapple-5.webp",
+      "sourceSha256": "4b0f2100d629c4334d7af2c499b285dcecfd2f67774ac80702158c0a0e587027",
+      "sourceIdx": 16317,
+      "sourceBytes": 1915170,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "morski-dyavol-s-chorizo-i-pyure-ot-byal-bob/14-dopalnitelen-7.webp"
+    },
+    "40-dopalnitelen-30.webp": {
+      "sourceName": "Crispy Pork Belly with Charred Pineapple-7.webp",
+      "sourceSha256": "88f15d2d814443483b34d08e34d662644434c9bff0213ae018cb49626759e6f8",
+      "sourceIdx": 16319,
+      "sourceBytes": 1787112,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "morski-dyavol-s-chorizo-i-pyure-ot-byal-bob/15-dopalnitelen-8.webp"
+    },
+    "41-dopalnitelen-31.webp": {
+      "sourceName": "Crispy Pork Belly with Charred Pineapple-4 (1).webp",
+      "sourceSha256": "49d433887ecb1054a985502866a8d369ba46a828d4643a0b187b5b6ada974d4e",
+      "sourceIdx": 16305,
+      "sourceBytes": 1858122,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "oktopod-s-romesko-i-shafranovi-kartofi/18-dopalnitelen-8.webp"
+    },
+    "42-dopalnitelen-32.webp": {
+      "sourceName": "Crispy Pork Belly with Charred Pineapple-6 (1).webp",
+      "sourceSha256": "0ccb5ee64727a291131501fd3b69993dc0bf633bf79e93aa41f0a949b334bba8",
+      "sourceIdx": 16307,
+      "sourceBytes": 1867558,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "oktopod-s-romesko-i-shafranovi-kartofi/20-dopalnitelen-10.webp"
+    },
+    "43-dopalnitelen-33.webp": {
+      "sourceName": "Crispy Pork Belly with Charred Pineapple-8.webp",
+      "sourceSha256": "8630b74348328a348bb085cde8425b569923c5a62d350fa53e6cd759b52cf45d",
+      "sourceIdx": 16309,
+      "sourceBytes": 1930260,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "oktopod-s-romesko-i-shafranovi-kartofi/22-dopalnitelen-12.webp"
     }
   },
   "generatedHash": "3c988ec76695ce1e6ecf94b8d65e50ad29b2e83fa4f677afb953cffaf916231c",

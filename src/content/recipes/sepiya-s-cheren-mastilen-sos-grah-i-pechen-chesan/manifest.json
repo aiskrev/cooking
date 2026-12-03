@@ -111,28 +111,6 @@
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "11-dopalnitelen-5.webp": {
-      "sourceName": "Pumpkin, Comté, and Sage Mise en Place-5.webp",
-      "sourceSha256": "ba49159fa0a4517dcd815f83cb0372578af9f3e6423b5ac068219a816644a18b",
-      "sourceIdx": 16403,
-      "sourceBytes": 2013138,
-      "sourceSize": "1122x1402",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "12-dopalnitelen-6.webp": {
-      "sourceName": "Rustic Pumpkin and Comté Still Life-7.webp",
-      "sourceSha256": "45286ff03cf9bbd75ef1e69cd27a8c43fe06ddbd198095716b9e568d7772ac9b",
-      "sourceIdx": 16405,
-      "sourceBytes": 1843584,
-      "sourceSize": "1122x1402",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "13-dopalnitelen-7.webp": {
       "sourceName": "Seared Cuttlefish with Ink and Peas-1.png",
       "sourceSha256": "cb07a3abaa6df86eb815f6b0d867a646ddf3031f68343c1518229d286e32fe6c",

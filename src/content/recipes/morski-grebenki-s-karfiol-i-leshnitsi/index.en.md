@@ -122,6 +122,16 @@ photos:
     alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: The finished dish on the plate (2)"
     caption: "The finished dish on the plate (2)"
     session: "Additional session"
+  20-dopalnitelen-12.webp:
+    order: 21
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: An additional frame from the preparation (4)"
+    caption: "An additional frame from the preparation (4)"
+    session: "Additional session"
+  21-dopalnitelen-13.webp:
+    order: 20
+    alt: "Seared Scallops with Cauliflower, Hazelnuts and Caviar: An additional frame from the preparation (2)"
+    caption: "An additional frame from the preparation (2)"
+    session: "Additional session"
 mise:
   - Pat the scallops dry with kitchen paper and leave them at room temperature for 10 minutes.
   - Break the cauliflower into small florets; boil half of it in milk for the purée.

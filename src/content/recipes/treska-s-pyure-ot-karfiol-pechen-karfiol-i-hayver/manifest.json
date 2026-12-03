@@ -77,6 +77,18 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-7.webp": {
+      "sourceName": "Gourmet Seared Fish with Herb Oil-5.webp",
+      "sourceSha256": "d347655381ca79ae88332ad9f973c383dc9c28a6cf63273061d8e0abc702333f",
+      "sourceIdx": 16504,
+      "sourceBytes": 1893548,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "pateshki-gardi-s-chereshi-leshnitsi-i-pyure-ot-tselina/09-dopalnitelen-8.webp"
     }
   },
   "generatedHash": "5cc9d8078dfdef4784a2631f3042e2f0c82c6fcdb8bea237be165dacf3a0f29b",

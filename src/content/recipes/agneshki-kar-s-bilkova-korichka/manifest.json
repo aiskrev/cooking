@@ -110,6 +110,42 @@
       "batch": 3,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-3.webp": {
+      "sourceName": "Gourmet Lamb Mise en Place-3 (1).webp",
+      "sourceSha256": "63250db1c30a545a51b1daf97abb03550265def3a9fcf725743dd1a3f6fdc114",
+      "sourceIdx": 16563,
+      "sourceBytes": 1966888,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "file-ot-divech-s-shvedska-ryapa-borovinki-i-hvoyna/18-dopalnitelen-10.webp"
+    },
+    "12-dopalnitelen-4.webp": {
+      "sourceName": "Gourmet Lamb Rack Ingredient Spread-2.webp",
+      "sourceSha256": "96560b172cb412ca2e94a5ab04551200f6e1201305f68baffab56172738f97cc",
+      "sourceIdx": 16570,
+      "sourceBytes": 1902366,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "file-ot-divech-s-shvedska-ryapa-borovinki-i-hvoyna/23-dopalnitelen-15.webp"
+    },
+    "13-dopalnitelen-5.webp": {
+      "sourceName": "Gourmet Rack of Lamb Still Life-3.webp",
+      "sourceSha256": "c4b7060bd409d8fbbe944f25f723b3325b211c0898c5e24c97a243fde139c653",
+      "sourceIdx": 16571,
+      "sourceBytes": 1909676,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "file-ot-divech-s-shvedska-ryapa-borovinki-i-hvoyna/24-dopalnitelen-16.webp"
     }
   },
   "generatedHash": "645590fa315bccaf62685e8191288b5edd3f5981918cae37dafd98d7d41de3ff",

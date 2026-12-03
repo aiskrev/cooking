@@ -89,17 +89,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "09-dopalnitelen-8.webp": {
-      "sourceName": "Gourmet Seared Fish with Herb Oil-5.webp",
-      "sourceSha256": "d347655381ca79ae88332ad9f973c383dc9c28a6cf63273061d8e0abc702333f",
-      "sourceIdx": 16504,
-      "sourceBytes": 1893548,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "10-dopalnitelen-9.webp": {
       "sourceName": "Gourmet Duck with Beet and Blackberry Glaze-6.webp",
       "sourceSha256": "de44199743074ec38bd7e64756ae60dd3fb4571af25fef30955f611d75e0e069",
@@ -116,17 +105,6 @@
       "sourceSha256": "c6bf2d88ffc89c569ebf79cd534179653b1b4caf4882ebba1f2afe2d86ae41d5",
       "sourceIdx": 16506,
       "sourceBytes": 1840322,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "12-dopalnitelen-11.webp": {
-      "sourceName": "Golden Seared Scallops with Herb Oil-9.webp",
-      "sourceSha256": "713704d0a3d5475bc4f8fb76285b1af1ff03af81952223c9ad851a611e096551",
-      "sourceIdx": 16508,
-      "sourceBytes": 2079580,
       "sourceSize": "1536x1024",
       "role": "extra",
       "batch": 15,

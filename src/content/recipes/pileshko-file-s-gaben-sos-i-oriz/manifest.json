@@ -33,6 +33,12 @@
       "sourceName": "Creamy Mushroom Chicken Feast-1.webp",
       "sourceSha256": "efd5685fad2fea684f907531cc228c4dea2e49d205d530c593dda3ec48c265db",
       "duplicateOf": "02-gotovo-yastie.webp"
+    },
+    {
+      "file": "03-dopalnitelen-2.webp",
+      "sourceName": "Creamy Mushroom Chicken with Rice and Salad-7.webp",
+      "sourceSha256": "c44734886e449d93ef107303d3fb2a3dd225997a134f31d726220c0aec106aeb",
+      "duplicateOf": "01-dopalnitelen-1.webp"
     }
   ]
 }

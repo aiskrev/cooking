@@ -27,12 +27,12 @@ difficulty: Intermediate
 cover: 03-gotovo-yastie.webp
 photos:
   01-dopalnitelen-1.webp:
-    order: 2
+    order: 3
     alt: "Roasted squash: Photograph from the post (2)"
     caption: Photograph from the post (2)
     session: Photo session 7 (November 2026)
   02-dopalnitelen-2.webp:
-    order: 3
+    order: 4
     alt: "Roasted squash: Photograph from the post (3)"
     caption: Photograph from the post (3)
     session: Photo session 7 (November 2026)
@@ -41,6 +41,11 @@ photos:
     alt: "Roasted squash: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)
+  05-dopalnitelen-4.webp:
+    order: 2
+    alt: "Roasted squash with Comté, sage and pumpkin seed brittle: The ingredients laid out for cooking (2)"
+    caption: "The ingredients laid out for cooking (2)"
+    session: "Additional session"
 ingredients:
   - items:
       - name: butternut squash

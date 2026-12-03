@@ -30,67 +30,52 @@ difficulty: Easy
 cover: "14-dopalnitelen-13.webp"
 photos:
   01-dopalnitelen-1.webp:
-    order: 3
+    order: 2
     alt: "Grilled salmon: Grilled salmon with potatoes and roasted vegetables"
     caption: Grilled salmon with potatoes and roasted vegetables
     session: Photo session 6 (November 2026)
   02-dopalnitelen-2.webp:
-    order: 6
+    order: 5
     alt: "Grilled salmon: Salmon with potatoes and asparagus"
     caption: Salmon with potatoes and asparagus
     session: Photo session 6 (November 2026)
   03-dopalnitelen-3.webp:
-    order: 13
+    order: 10
     alt: "Grilled salmon: Salmon with asparagus, potatoes and tomatoes"
     caption: Salmon with asparagus, potatoes and tomatoes
     session: Photo session 6 (November 2026)
   04-dopalnitelen-4.webp:
-    order: 7
+    order: 6
     alt: "Grilled salmon: Grilled salmon with roasted peppers and courgettes"
     caption: Grilled salmon with roasted peppers and courgettes
     session: Photo session 6 (November 2026)
   05-dopalnitelen-5.webp:
-    order: 4
+    order: 3
     alt: "Grilled salmon: Close-up: salmon with dill and potatoes"
     caption: "Close-up: salmon with dill and potatoes"
     session: Photo session 6 (November 2026)
   06-gotovo-yastie.webp:
-    order: 5
+    order: 4
     alt: "Grilled salmon: Grilled salmon with roast potatoes, asparagus and cherry tomatoes"
     caption: Grilled salmon with roast potatoes, asparagus and cherry tomatoes
     session: Photo session 6 (November 2026)
   07-dopalnitelen-6.webp:
-    order: 8
+    order: 7
     alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
-  08-dopalnitelen-7.webp:
-    order: 9
-    alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation (2)"
-    caption: "An additional frame from the preparation (2)"
-    session: "Additional session"
   09-dopalnitelen-8.webp:
-    order: 10
+    order: 8
     alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation (3)"
     caption: "An additional frame from the preparation (3)"
     session: "Additional session"
   10-dopalnitelen-9.webp:
-    order: 11
+    order: 9
     alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation (4)"
     caption: "An additional frame from the preparation (4)"
     session: "Additional session"
-  11-dopalnitelen-10.webp:
-    order: 2
-    alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: The ingredients laid out for cooking"
-    caption: "The ingredients laid out for cooking"
-    session: "Additional session"
-  12-dopalnitelen-11.webp:
-    order: 12
-    alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation (5)"
-    caption: "An additional frame from the preparation (5)"
-    session: "Additional session"
   13-dopalnitelen-12.webp:
-    order: 14
+    order: 11
     alt: "Grilled Salmon with Lemon, Dill, Roast Potatoes and Asparagus: An additional frame from the preparation (6)"
     caption: "An additional frame from the preparation (6)"
     session: "Additional session"

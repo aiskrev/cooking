@@ -89,6 +89,18 @@
       "sourceName": "Roasted Eggplant Mise-en-Scène-12.webp",
       "sourceSha256": "67e1cea951dc049777e12ef7670f007160e605b92a9e2f9be63c0472621f5fe9",
       "duplicateOf": "05-dopalnitelen-5.webp"
+    },
+    {
+      "file": "07-dopalnitelen-6.webp",
+      "sourceName": "Rustic Aubergine Mise en Place-1.webp",
+      "sourceSha256": "4ddc4e36b0d373b2e2e8d93df71e4c5e97f3e3cd23668d4482e6a133788f65a5",
+      "duplicateOf": "06-gotovo-yastie.webp"
+    },
+    {
+      "file": "08-dopalnitelen-7.webp",
+      "sourceName": "Rustic Eggplant Mezze Tableau-4.webp",
+      "sourceSha256": "3c0383354bb12ad77468d73b5cb646a96bd4471ecec5eb69ed631d0485082530",
+      "duplicateOf": "01-dopalnitelen-1.webp"
     }
   ]
 }

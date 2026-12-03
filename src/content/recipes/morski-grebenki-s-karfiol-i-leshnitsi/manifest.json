@@ -209,6 +209,30 @@
       "batch": 15,
       "confidence": "MEDIUM",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "20-dopalnitelen-12.webp": {
+      "sourceName": "Golden Seared Scallops with Herb Oil-9.webp",
+      "sourceSha256": "713704d0a3d5475bc4f8fb76285b1af1ff03af81952223c9ad851a611e096551",
+      "sourceIdx": 16508,
+      "sourceBytes": 2079580,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "pateshki-gardi-s-chereshi-leshnitsi-i-pyure-ot-tselina/12-dopalnitelen-11.webp"
+    },
+    "21-dopalnitelen-13.webp": {
+      "sourceName": "Gourmet Seared Scallops with Cauliflower-8.webp",
+      "sourceSha256": "6e53580853a6bde62f6517dd2a7798db6d173ccf00c80a1d50689ebdb9e8d272",
+      "sourceIdx": 16461,
+      "sourceBytes": 1811008,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "batch": 15,
+      "confidence": "MEDIUM",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)",
+      "movedFrom": "pecheni-morkovi-s-oblepiha-kiselo-mlyako-i-shamfastak/09-dopalnitelen-8.webp"
     }
   },
   "generatedHash": "ff13aed311a8791eeac0b973f230cfdbdc6c6d5fe519de092504645ef50a4c41",
