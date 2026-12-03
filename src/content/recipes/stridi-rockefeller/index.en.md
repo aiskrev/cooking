@@ -24,21 +24,27 @@ difficulty: Advanced
 cover: 06-stridi-stapka-6.webp
 photos:
   01-stridi-stapka-1.webp:
+    order: 2
     alt: "Oysters Rockefeller: The ingredients for the oysters Rockefeller"
     caption: The ingredients for the oysters Rockefeller
   02-stridi-stapka-2.webp:
+    order: 3
     alt: "Oysters Rockefeller: Opening an oyster"
     caption: Opening an oyster
   03-stridi-stapka-3.webp:
+    order: 4
     alt: "Oysters Rockefeller: The spinach topping"
     caption: The spinach topping
   04-stridi-stapka-4.webp:
+    order: 5
     alt: "Oysters Rockefeller: Topping the oysters"
     caption: Topping the oysters
   05-stridi-stapka-5.webp:
+    order: 6
     alt: "Oysters Rockefeller: The oysters in the oven"
     caption: The oysters in the oven
   06-stridi-stapka-6.webp:
+    order: 1
     alt: "Oysters Rockefeller: The oysters Rockefeller, served"
     caption: The oysters Rockefeller, served
 mise:

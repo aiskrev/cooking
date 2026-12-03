@@ -22,20 +22,17 @@
       "batch": 11,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "03-dopalnitelen-2.webp": {
-      "sourceName": "Creamy Mushroom Chicken Feast-1.webp",
-      "sourceSha256": "efd5685fad2fea684f907531cc228c4dea2e49d205d530c593dda3ec48c265db",
-      "sourceIdx": 16439,
-      "sourceBytes": 1982926,
-      "sourceSize": "1536x1024",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "01835cdd271d791d5ce73b61651a5cf40453e333797f4af66c13acecbe6f0637",
   "excludedSources": [],
-  "importedAt": "2026-12-02T05:37:54.278Z"
+  "importedAt": "2026-12-02T05:37:54.278Z",
+  "removedDuplicates": [
+    {
+      "file": "03-dopalnitelen-2.webp",
+      "sourceName": "Creamy Mushroom Chicken Feast-1.webp",
+      "sourceSha256": "efd5685fad2fea684f907531cc228c4dea2e49d205d530c593dda3ec48c265db",
+      "duplicateOf": "02-gotovo-yastie.webp"
+    }
+  ]
 }

@@ -26,10 +26,12 @@ difficulty: Advanced
 cover: 02-gotovo-yastie.webp
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Soufflé omelette: Soufflé omelette with warm sauce and spring onion (second frame)"
     caption: Soufflé omelette with warm sauce and spring onion (second frame)
     session: Photo session 2 (May–June 2026)
   02-gotovo-yastie.webp:
+    order: 1
     alt: "Soufflé omelette: Soufflé omelette with cream sauce and spring onion"
     caption: Soufflé omelette with cream sauce and spring onion
 mise:

@@ -24,18 +24,23 @@ difficulty: Easy
 cover: 05-bob-stapka-5.webp
 photos:
   01-bob-stapka-1.webp:
+    order: 2
     alt: "Bean stew with sausage: The ingredients for the beans with sausage"
     caption: The ingredients for the beans with sausage
   02-bob-stapka-2.webp:
+    order: 3
     alt: "Bean stew with sausage: The boiled beans in the clay pot"
     caption: The boiled beans in the clay pot
   03-bob-stapka-3.webp:
+    order: 4
     alt: "Bean stew with sausage: The sausage in the red sauce"
     caption: The sausage in the red sauce
   04-bob-stapka-4.webp:
+    order: 5
     alt: "Bean stew with sausage: Pouring over the zaprazhka"
     caption: Pouring over the zaprazhka
   05-bob-stapka-5.webp:
+    order: 1
     alt: "Bean stew with sausage: The finished bean stew with sausage"
     caption: The finished bean stew with sausage
 mise:

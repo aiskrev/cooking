@@ -24,21 +24,27 @@ difficulty: Intermediate
 cover: 06-gravlaks-stapka-6.webp
 photos:
   01-gravlaks-stapka-1.webp:
+    order: 2
     alt: "Salmon gravlax: The ingredients for the gravlax"
     caption: The ingredients for the gravlax
   02-gravlaks-stapka-2.webp:
+    order: 3
     alt: "Salmon gravlax: The mixture of salt, citrus zest and pepper"
     caption: The mixture of salt, citrus zest and pepper
   03-gravlaks-stapka-3.webp:
+    order: 4
     alt: "Salmon gravlax: Covering the fillet with the cure"
     caption: Covering the fillet with the cure
   04-gravlaks-stapka-4.webp:
+    order: 5
     alt: "Salmon gravlax: The fish under weight in the refrigerator"
     caption: The fish under weight in the refrigerator
   05-gravlaks-stapka-5.webp:
+    order: 6
     alt: "Salmon gravlax: Slicing the gravlax"
     caption: Slicing the gravlax
   06-gravlaks-stapka-6.webp:
+    order: 1
     alt: "Salmon gravlax: Gravlax with blinis and lemon"
     caption: Gravlax with blinis and lemon
 mise:

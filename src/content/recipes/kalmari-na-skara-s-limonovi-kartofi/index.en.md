@@ -29,6 +29,7 @@ difficulty: Intermediate
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Grilled squid: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)

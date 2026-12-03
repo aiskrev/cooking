@@ -24,41 +24,52 @@ difficulty: Easy
 cover: 05-pecheni-stapka-5.webp
 photos:
   01-pecheni-stapka-1.webp:
+    order: 2
     alt: "Roasted peppers in tomato sauce: The ingredients for the roasted peppers in tomato sauce"
     caption: The ingredients for the roasted peppers in tomato sauce
   02-pecheni-stapka-2.webp:
+    order: 4
     alt: "Roasted peppers in tomato sauce: The tomato sauce simmering"
     caption: The tomato sauce simmering
   03-pecheni-stapka-3.webp:
+    order: 5
     alt: "Roasted peppers in tomato sauce: Tipping the roasted peppers into the sauce"
     caption: Tipping the roasted peppers into the sauce
   04-pecheni-stapka-4.webp:
+    order: 11
     alt: "Roasted peppers in tomato sauce: The finished peppers with parsley"
     caption: The finished peppers with parsley
   05-pecheni-stapka-5.webp:
+    order: 1
     alt: "Roasted peppers in tomato sauce: The peppers, served with salad, cheese and yogurt"
     caption: The peppers, served with salad, cheese and yogurt
   06-dopalnitelen-1.webp:
+    order: 3
     alt: "Roasted peppers in tomato sauce: The ingredients (second series)"
     caption: The ingredients (second series)
     session: Photo session 1 (June 2026)
   07-dopalnitelen-2.webp:
+    order: 6
     alt: "Roasted peppers in tomato sauce: The tomato sauce (second series)"
     caption: The tomato sauce (second series)
     session: Photo session 1 (June 2026)
   08-dopalnitelen-3.webp:
+    order: 8
     alt: "Roasted peppers in tomato sauce: The onion with the spices (second series)"
     caption: The onion with the spices (second series)
     session: Photo session 1 (June 2026)
   09-dopalnitelen-4.webp:
+    order: 9
     alt: "Roasted peppers in tomato sauce: The roasted peppers in the pan (second series)"
     caption: The roasted peppers in the pan (second series)
     session: Photo session 1 (June 2026)
   10-dopalnitelen-5.webp:
+    order: 7
     alt: "Roasted peppers in tomato sauce: Tipping the peppers into the sauce (second series)"
     caption: Tipping the peppers into the sauce (second series)
     session: Photo session 1 (June 2026)
   11-dopalnitelen-6.webp:
+    order: 10
     alt: "Roasted peppers in tomato sauce: Served with cheese (second series)"
     caption: Served with cheese (second series)
     session: Photo session 1 (June 2026)

@@ -24,21 +24,27 @@ difficulty: "сложна"
 cover: "06-stridi-stapka-6.webp"
 photos:
   01-stridi-stapka-1.webp:
+    order: 2
     alt: "Стриди „Рокфелер“: Съставките за стридите „Рокфелер“"
     caption: "Съставките за стридите „Рокфелер“"
   02-stridi-stapka-2.webp:
+    order: 3
     alt: "Стриди „Рокфелер“: Отваряне на стрида"
     caption: "Отваряне на стрида"
   03-stridi-stapka-3.webp:
+    order: 4
     alt: "Стриди „Рокфелер“: Плънката от спанак"
     caption: "Плънката от спанак"
   04-stridi-stapka-4.webp:
+    order: 5
     alt: "Стриди „Рокфелер“: Покриване на стридите с плънката"
     caption: "Покриване на стридите с плънката"
   05-stridi-stapka-5.webp:
+    order: 6
     alt: "Стриди „Рокфелер“: Стридите във фурната"
     caption: "Стридите във фурната"
   06-stridi-stapka-6.webp:
+    order: 1
     alt: "Стриди „Рокфелер“: Сервираните стриди „Рокфелер“"
     caption: "Сервираните стриди „Рокфелер“"
 mise:

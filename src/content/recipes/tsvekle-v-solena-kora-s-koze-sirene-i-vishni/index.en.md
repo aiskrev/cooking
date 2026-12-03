@@ -29,34 +29,42 @@ difficulty: Intermediate
 cover: 01-tsvekle-stapka-6.webp
 photos:
   01-tsvekle-stapka-6.webp:
+    order: 1
     alt: "Salt-baked beetroot: The finished plate: beetroot, goat curd, cherries, caraway and beet jus"
     caption: "The finished plate: beetroot, goat curd, cherries, caraway and beet jus"
     session: Photo session 5 (November 2026)
   02-dopalnitelen-1.webp:
+    order: 4
     alt: "Salt-baked beetroot: Serving variation on a dark plate"
     caption: Serving variation on a dark plate
     session: Photo session 5 (November 2026)
   03-dopalnitelen-2.webp:
+    order: 5
     alt: "Salt-baked beetroot: Variation with whole cherries and beet leaves"
     caption: Variation with whole cherries and beet leaves
     session: Photo session 5 (November 2026)
   04-dopalnitelen-3.webp:
+    order: 6
     alt: "Salt-baked beetroot: Variation with golden and red beetroot"
     caption: Variation with golden and red beetroot
     session: Photo session 5 (November 2026)
   05-dopalnitelen-4.webp:
+    order: 7
     alt: "Salt-Baked Beetroot with Goat Curd, Sour Cherry, Caraway and Beet Jus: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   06-dopalnitelen-5.webp:
+    order: 2
     alt: "Salt-Baked Beetroot with Goat Curd, Sour Cherry, Caraway and Beet Jus: An additional frame from the preparation (2)"
     caption: "An additional frame from the preparation (2)"
     session: "Additional session"
   07-dopalnitelen-6.webp:
+    order: 3
     alt: "Salt-Baked Beetroot with Goat Curd, Sour Cherry, Caraway and Beet Jus: An additional frame from the preparation (3)"
     caption: "An additional frame from the preparation (3)"
     session: "Additional session"
   08-dopalnitelen-7.webp:
+    order: 8
     alt: "Salt-Baked Beetroot with Goat Curd, Sour Cherry, Caraway and Beet Jus: The finished dish on the plate"
     caption: "The finished dish on the plate"
     session: "Additional session"

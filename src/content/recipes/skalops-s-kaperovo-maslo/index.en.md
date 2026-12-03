@@ -24,21 +24,27 @@ difficulty: Intermediate
 cover: 06-skalops-stapka-6.webp
 photos:
   01-skalops-stapka-1.webp:
+    order: 2
     alt: "Seared scallops: The ingredients for the scallops"
     caption: The ingredients for the scallops
   02-skalops-stapka-2.webp:
+    order: 3
     alt: "Seared scallops: Drying and seasoning"
     caption: Drying and seasoning
   03-skalops-stapka-3.webp:
+    order: 4
     alt: "Seared scallops: Searing in the pan"
     caption: Searing in the pan
   04-skalops-stapka-4.webp:
+    order: 5
     alt: "Seared scallops: The butter with the capers in the pan"
     caption: The butter with the capers in the pan
   05-skalops-stapka-5.webp:
+    order: 6
     alt: "Seared scallops: The scallops on the purée"
     caption: The scallops on the purée
   06-skalops-stapka-6.webp:
+    order: 1
     alt: "Seared scallops: The scallops, served"
     caption: The scallops, served
 mise:

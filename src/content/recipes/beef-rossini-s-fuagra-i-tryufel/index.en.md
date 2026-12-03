@@ -29,62 +29,77 @@ difficulty: Advanced
 cover: 15-gotovo-yastie.webp
 photos:
   01-beef-stapka-1.webp:
+    order: 2
     alt: "Beef Rossini: The ingredients for Rossini: fillet, foie gras, brioche, truffle and sauce"
     caption: "The ingredients for Rossini: fillet, foie gras, brioche, truffle and sauce"
     session: Photo session 3 (November 2026)
   02-beef-stapka-2.webp:
+    order: 9
     alt: "Beef Rossini: The chef trimming the meat and cutting the brioche"
     caption: The chef trimming the meat and cutting the brioche
     session: Photo session 3 (November 2026)
   03-beef-stapka-3.webp:
+    order: 10
     alt: "Beef Rossini: Seasoning the medallions before searing"
     caption: Seasoning the medallions before searing
     session: Photo session 3 (November 2026)
   04-beef-stapka-4.webp:
+    order: 11
     alt: "Beef Rossini: Fillet basted with butter in a cast-iron pan"
     caption: Fillet basted with butter in a cast-iron pan
     session: Photo session 3 (November 2026)
   05-beef-stapka-5.webp:
+    order: 13
     alt: "Beef Rossini: Foie gras seared in a pan until golden"
     caption: Foie gras seared in a pan until golden
     session: Photo session 3 (November 2026)
   06-beef-stapka-6.webp:
+    order: 15
     alt: "Beef Rossini: Truffle sauce flavoured with Madeira, in a pot"
     caption: Truffle sauce flavoured with Madeira, in a pot
     session: Photo session 3 (November 2026)
   07-beef-stapka-7.webp:
+    order: 5
     alt: "Beef Rossini: The assembled Rossini fillet with truffle"
     caption: The assembled Rossini fillet with truffle
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 3
     alt: "Beef Rossini: Mise en place with fillet, foie gras, brioche and truffles"
     caption: Mise en place with fillet, foie gras, brioche and truffles
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 4
     alt: "Beef Rossini: Rossini fillet with its garnish – a second angle"
     caption: Rossini fillet with its garnish – a second angle
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 6
     alt: "Beef Rossini: Mise en place with steak, brioche and truffle"
     caption: Mise en place with steak, brioche and truffle
     session: Photo session 3 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 7
     alt: "Beef Rossini: Mise en place with thicker portions of fillet"
     caption: Mise en place with thicker portions of fillet
     session: Photo session 3 (November 2026)
   12-dopalnitelen-5.webp:
+    order: 12
     alt: "Beef Rossini: Butter over truffled fillet in a pan"
     caption: Butter over truffled fillet in a pan
     session: Photo session 3 (November 2026)
   13-dopalnitelen-6.webp:
+    order: 14
     alt: "Beef Rossini: Foie gras in a pan with butter and thyme"
     caption: Foie gras in a pan with butter and thyme
     session: Photo session 3 (November 2026)
   14-dopalnitelen-7.webp:
+    order: 8
     alt: "Beef Rossini: The ingredients for the truffle sauce on the counter"
     caption: The ingredients for the truffle sauce on the counter
     session: Photo session 3 (November 2026)
   15-gotovo-yastie.webp:
+    order: 1
     alt: "Beef Rossini: Fillet Rossini with foie gras, truffle and brioche on a dark plate"
     caption: Fillet Rossini with foie gras, truffle and brioche on a dark plate
     session: Photo session 3 (November 2026)

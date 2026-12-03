@@ -30,62 +30,77 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-ovaglen-stapka-1.webp:
+    order: 2
     alt: "Charred squid with white bean: The ingredients: squid, white beans, ink and lemon"
     caption: "The ingredients: squid, white beans, ink and lemon"
     session: Photo session 7 (November 2026)
   02-ovaglen-stapka-2.webp:
+    order: 3
     alt: "Charred squid with white bean: Mise en place: cleaned squid, beans and ink"
     caption: "Mise en place: cleaned squid, beans and ink"
     session: Photo session 7 (November 2026)
   03-ovaglen-stapka-3.webp:
+    order: 7
     alt: "Charred squid with white bean: Cleaning and drying the squid"
     caption: Cleaning and drying the squid
     session: Photo session 7 (November 2026)
   04-ovaglen-stapka-4.webp:
+    order: 15
     alt: "Charred squid with white bean: Scoring the squid diagonally"
     caption: Scoring the squid diagonally
     session: Photo session 7 (November 2026)
   05-ovaglen-stapka-5.webp:
+    order: 14
     alt: "Charred squid with white bean: The smooth white-bean cream"
     caption: The smooth white-bean cream
     session: Photo session 7 (November 2026)
   06-ovaglen-stapka-6.webp:
+    order: 11
     alt: "Charred squid with white bean: The glossy ink sauce"
     caption: The glossy ink sauce
     session: Photo session 7 (November 2026)
   07-ovaglen-stapka-7.webp:
+    order: 10
     alt: "Charred squid with white bean: The squid searing over fierce heat"
     caption: The squid searing over fierce heat
     session: Photo session 7 (November 2026)
   08-ovaglen-stapka-8.webp:
+    order: 9
     alt: "Charred squid with white bean: The squid on the bean cream"
     caption: The squid on the bean cream
     session: Photo session 7 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 8
     alt: "Charred squid with white bean: Preparing the bean cream with lemon"
     caption: Preparing the bean cream with lemon
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Charred squid with white bean: The finished dish: squid on white-bean cream with ink sauce"
     caption: "The finished dish: squid on white-bean cream with ink sauce"
     session: Photo session 7 (November 2026)
   11-dopalnitelen-2.webp:
+    order: 4
     alt: "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-3.webp:
+    order: 5
     alt: "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   13-dopalnitelen-4.webp:
+    order: 6
     alt: "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   14-dopalnitelen-5.webp:
+    order: 12
     alt: "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley: Making the sauce"
     caption: "Making the sauce"
     session: "Additional session"
   15-dopalnitelen-6.webp:
+    order: 13
     alt: "Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley: Making the sauce (2)"
     caption: "Making the sauce (2)"
     session: "Additional session"

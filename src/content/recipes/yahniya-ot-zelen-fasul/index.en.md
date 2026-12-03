@@ -24,40 +24,51 @@ difficulty: Easy
 cover: 06-yahniya-stapka-6.webp
 photos:
   01-yahniya-stapka-1.webp:
+    order: 2
     alt: "Green bean yahniya: The ingredients for the green bean yahniya"
     caption: The ingredients for the green bean yahniya
   02-yahniya-stapka-2.webp:
+    order: 3
     alt: "Green bean yahniya: The sweated onion and carrot"
     caption: The sweated onion and carrot
   03-yahniya-stapka-3.webp:
+    order: 4
     alt: "Green bean yahniya: Adding the green beans"
     caption: Adding the green beans
   04-yahniya-stapka-4.webp:
+    order: 6
     alt: "Green bean yahniya: The tomatoes and the spices in the pot"
     caption: The tomatoes and the spices in the pot
   05-yahniya-stapka-5.webp:
+    order: 10
     alt: "Green bean yahniya: The finished yahniya"
     caption: The finished yahniya
   06-yahniya-stapka-6.webp:
+    order: 1
     alt: "Green bean yahniya: The yahniya, served with salad and wine"
     caption: The yahniya, served with salad and wine
   07-dopalnitelen-1.webp:
+    order: 7
     alt: "Green bean yahniya: Green bean yahniya in a clay bowl (second photo session)"
     caption: Green bean yahniya in a clay bowl (second photo session)
     session: Photo session 2 (May–June 2026)
   08-dopalnitelen-2.webp:
+    order: 8
     alt: "Green bean yahniya: The yahniya on a table with salads and cheese (second photo session)"
     caption: The yahniya on a table with salads and cheese (second photo session)
     session: Photo session 2 (May–June 2026)
   09-dopalnitelen-3.webp:
+    order: 5
     alt: "Green bean yahniya: The ingredients: green beans, tomatoes, carrot, onion, dill and garlic (second photo session)"
     caption: "The ingredients: green beans, tomatoes, carrot, onion, dill and garlic (second photo session)"
     session: Photo session 2 (May–June 2026)
   10-dopalnitelen-4.webp:
+    order: 9
     alt: "Green bean yahniya: Serving the yahniya with a wooden spoon (second photo session)"
     caption: Serving the yahniya with a wooden spoon (second photo session)
     session: Photo session 2 (May–June 2026)
   11-dopalnitelen-5.webp:
+    order: 11
     alt: "Green bean yahniya: The yahniya up close – beans, carrot and dill (second photo session)"
     caption: The yahniya up close – beans, carrot and dill (second photo session)
     session: Photo session 2 (May–June 2026)

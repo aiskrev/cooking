@@ -31,66 +31,82 @@ difficulty: Easy
 cover: 10-gotovo-yastie.webp
 photos:
   01-ovcharska-stapka-1.webp:
+    order: 5
     alt: "Shepherd’s salad: The ingredients: vegetables, white cheese, kashkaval, eggs, mushrooms and ham"
     caption: "The ingredients: vegetables, white cheese, kashkaval, eggs, mushrooms and ham"
     session: Photo session 7 (November 2026)
   02-ovcharska-stapka-2.webp:
+    order: 6
     alt: "Shepherd’s salad: Mise en place: roasted peppers, cheese, eggs, ham and mushrooms"
     caption: "Mise en place: roasted peppers, cheese, eggs, ham and mushrooms"
     session: Photo session 7 (November 2026)
   03-ovcharska-stapka-3.webp:
+    order: 3
     alt: "Shepherd’s salad: Cut tomatoes, cucumber, peppers and red onion"
     caption: Cut tomatoes, cucumber, peppers and red onion
     session: Photo session 7 (November 2026)
   04-ovcharska-stapka-4.webp:
+    order: 13
     alt: "Shepherd’s salad: Peeling the roasted red pepper"
     caption: Peeling the roasted red pepper
     session: Photo session 7 (November 2026)
   05-ovcharska-stapka-5.webp:
+    order: 16
     alt: "Shepherd’s salad: Boiled eggs, ham and both cheeses"
     caption: Boiled eggs, ham and both cheeses
     session: Photo session 7 (November 2026)
   06-ovcharska-stapka-6.webp:
+    order: 14
     alt: "Shepherd’s salad: Whisking the dressing"
     caption: Whisking the dressing
     session: Photo session 7 (November 2026)
   07-ovcharska-stapka-7.webp:
+    order: 2
     alt: "Shepherd’s salad: The arranged salad with egg, ham and cheeses"
     caption: The arranged salad with egg, ham and cheeses
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 12
     alt: "Shepherd’s salad: The freshly cut vegetables"
     caption: The freshly cut vegetables
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 4
     alt: "Shepherd’s salad: Ham, kashkaval and eggs cut for the salad"
     caption: Ham, kashkaval and eggs cut for the salad
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Shepherd’s salad: The finished shepherd’s salad"
     caption: The finished shepherd’s salad
     session: Photo session 7 (November 2026)
   11-dopalnitelen-3.webp:
+    order: 7
     alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: Tomatoes, cucumber, cheese and eggs for the salad"
     caption: "Tomatoes, cucumber, cheese and eggs for the salad"
     session: "Additional session"
   12-dopalnitelen-4.webp:
+    order: 8
     alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: Tomatoes, cucumber, cheese and eggs for the salad (2)"
     caption: "Tomatoes, cucumber, cheese and eggs for the salad (2)"
     session: "Additional session"
   13-dopalnitelen-5.webp:
+    order: 9
     alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: Tomatoes, cucumber, cheese and eggs for the salad (3)"
     caption: "Tomatoes, cucumber, cheese and eggs for the salad (3)"
     session: "Additional session"
   14-dopalnitelen-6.webp:
+    order: 10
     alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: Tomatoes, cucumber, cheese and eggs for the salad (4)"
     caption: "Tomatoes, cucumber, cheese and eggs for the salad (4)"
     session: "Additional session"
   15-dopalnitelen-7.webp:
+    order: 15
     alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: Peeling the charred peppers"
     caption: "Peeling the charred peppers"
     session: "Additional session"
   16-dopalnitelen-8.webp:
+    order: 11
     alt: "Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses: The vinaigrette for the salad"
     caption: "The vinaigrette for the salad"
     session: "Additional session"

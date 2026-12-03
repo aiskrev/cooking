@@ -24,24 +24,31 @@ difficulty: Easy
 cover: 06-parzheni-stapka-6.webp
 photos:
   01-parzheni-stapka-1.webp:
+    order: 2
     alt: "Fried courgettes: The ingredients for the fried courgettes"
     caption: The ingredients for the fried courgettes
   02-parzheni-stapka-2.webp:
+    order: 3
     alt: "Fried courgettes: The sliced courgettes"
     caption: The sliced courgettes
   03-parzheni-stapka-3.webp:
+    order: 4
     alt: "Fried courgettes: Rolling in the flour"
     caption: Rolling in the flour
   04-parzheni-stapka-4.webp:
+    order: 5
     alt: "Fried courgettes: Frying the courgettes"
     caption: Frying the courgettes
   05-parzheni-stapka-5.webp:
+    order: 6
     alt: "Fried courgettes: The yogurt sauce"
     caption: The yogurt sauce
   06-parzheni-stapka-6.webp:
+    order: 1
     alt: "Fried courgettes: The fried courgettes, served with the sauce"
     caption: The fried courgettes, served with the sauce
   07-dopalnitelen-1.webp:
+    order: 7
     alt: "Fried courgettes: Fried courgettes arranged in a circle, with a cold dip (second photo session)"
     caption: Fried courgettes arranged in a circle, with a cold dip (second photo session)
     session: Photo session 2 (May–June 2026)

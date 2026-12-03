@@ -27,33 +27,40 @@ cookTime: 35
 restTime: 0
 servings: 4
 difficulty: Intermediate
-cover: 06-gotovo-yastie.webp
+cover: "07-dopalnitelen-6.webp"
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Cod with cauliflower purée: Cod with cauliflower purée, roe and roasted florets"
     caption: Cod with cauliflower purée, roe and roasted florets
     session: Photo session 6 (November 2026)
   02-dopalnitelen-2.webp:
+    order: 4
     alt: "Cod with cauliflower purée: The fish on cauliflower purée with herb oil"
     caption: The fish on cauliflower purée with herb oil
     session: Photo session 6 (November 2026)
   03-dopalnitelen-3.webp:
+    order: 5
     alt: "Cod with cauliflower purée: Cod with a herb crust and leeks"
     caption: Cod with a herb crust and leeks
     session: Photo session 6 (November 2026)
   04-dopalnitelen-4.webp:
+    order: 6
     alt: "Cod with cauliflower purée: The fish with fennel and purée"
     caption: The fish with fennel and purée
     session: Photo session 6 (November 2026)
   05-dopalnitelen-5.webp:
+    order: 7
     alt: "Cod with cauliflower purée: Cod with roasted cauliflower and capers"
     caption: Cod with roasted cauliflower and capers
     session: Photo session 6 (November 2026)
   06-gotovo-yastie.webp:
+    order: 3
     alt: "Cod with cauliflower purée: Crisp-skinned cod on cauliflower purée with roe"
     caption: Crisp-skinned cod on cauliflower purée with roe
     session: Photo session 6 (November 2026)
   07-dopalnitelen-6.webp:
+    order: 1
     alt: "Crisp-Skinned Cod with Cauliflower Purée, Roasted Cauliflower and Roe: The finished dish on the plate"
     caption: "The finished dish on the plate"
     session: "Additional session"

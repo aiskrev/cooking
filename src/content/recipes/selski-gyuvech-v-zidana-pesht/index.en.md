@@ -25,27 +25,35 @@ difficulty: Intermediate
 cover: 08-selski-stapka-8.webp
 photos:
   01-selski-stapka-1.webp:
+    order: 2
     alt: "Village guvech: The ingredients for the village guvech"
     caption: The ingredients for the village guvech
   02-selski-stapka-2.webp:
+    order: 3
     alt: "Village guvech: The chopped vegetables"
     caption: The chopped vegetables
   03-selski-stapka-3.webp:
+    order: 4
     alt: "Village guvech: The seared meat in the clay pot"
     caption: The seared meat in the clay pot
   04-selski-stapka-4.webp:
+    order: 5
     alt: "Village guvech: The layers in the guvech"
     caption: The layers in the guvech
   05-selski-stapka-5.webp:
+    order: 6
     alt: "Village guvech: Pouring over the tomato sauce"
     caption: Pouring over the tomato sauce
   06-selski-stapka-6.webp:
+    order: 7
     alt: "Village guvech: The guvech in the masonry oven"
     caption: The guvech in the masonry oven
   07-selski-stapka-7.webp:
+    order: 8
     alt: "Village guvech: The finished village guvech"
     caption: The finished village guvech
   08-selski-stapka-8.webp:
+    order: 1
     alt: "Village guvech: The guvech, served with salad and wine"
     caption: The guvech, served with salad and wine
 mise:

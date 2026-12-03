@@ -29,50 +29,62 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-pecheno-stapka-1.webp:
+    order: 2
     alt: "Roasted fennel: The ingredients: fennel, pine nuts, green olives and orange"
     caption: "The ingredients: fennel, pine nuts, green olives and orange"
     session: Photo session 7 (November 2026)
   02-pecheno-stapka-2.webp:
+    order: 3
     alt: "Roasted fennel: Mise en place: fennel, nuts, olives and olive oil"
     caption: "Mise en place: fennel, nuts, olives and olive oil"
     session: Photo session 7 (November 2026)
   03-pecheno-stapka-3.webp:
+    order: 7
     alt: "Roasted fennel: Cutting the fennel into wedges"
     caption: Cutting the fennel into wedges
     session: Photo session 7 (November 2026)
   04-pecheno-stapka-4.webp:
+    order: 9
     alt: "Roasted fennel: The fennel caramelising"
     caption: The fennel caramelising
     session: Photo session 7 (November 2026)
   05-pecheno-stapka-5.webp:
+    order: 12
     alt: "Roasted fennel: Fennel purée, pine-nut cream and olives"
     caption: Fennel purée, pine-nut cream and olives
     session: Photo session 7 (November 2026)
   06-pecheno-stapka-6.webp:
+    order: 11
     alt: "Roasted fennel: Reducing the fennel jus"
     caption: Reducing the fennel jus
     session: Photo session 7 (November 2026)
   07-dopalnitelen-1.webp:
+    order: 6
     alt: "Roasted fennel: Slicing the fennel thinly"
     caption: Slicing the fennel thinly
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 8
     alt: "Roasted fennel: The roasted fennel in the pan"
     caption: The roasted fennel in the pan
     session: Photo session 7 (November 2026)
   09-dopalnitelen-3.webp:
+    order: 10
     alt: "Roasted fennel: Spooning over the jus"
     caption: Spooning over the jus
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Roasted fennel: The finished dish: roasted fennel with pine nuts and olives"
     caption: "The finished dish: roasted fennel with pine nuts and olives"
     session: Photo session 7 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 4
     alt: "Roasted Fennel with Pine Nut, Green Olive and Orange Blossom: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-5.webp:
+    order: 5
     alt: "Roasted Fennel with Pine Nut, Green Olive and Orange Blossom: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"

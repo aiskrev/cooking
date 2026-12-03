@@ -29,42 +29,47 @@ difficulty: Easy
 cover: 10-gotovo-yastie.webp
 photos:
   01-svinsko-stapka-1.webp:
+    order: 2
     alt: "Bulgarian Pork: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-svinsko-stapka-2.webp:
+    order: 3
     alt: "Bulgarian Pork: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-svinsko-stapka-3.webp:
+    order: 4
     alt: "Bulgarian Pork: Brown the pork"
     caption: Brown the pork
     session: Photo session 7 (November 2026)
   04-svinsko-stapka-4.webp:
+    order: 5
     alt: "Bulgarian Pork: Cook the sauerkraut"
     caption: Cook the sauerkraut
     session: Photo session 7 (November 2026)
   05-svinsko-stapka-5.webp:
+    order: 6
     alt: "Bulgarian Pork: Layer"
     caption: Layer
     session: Photo session 7 (November 2026)
   06-svinsko-stapka-6.webp:
+    order: 7
     alt: "Bulgarian Pork: Bake"
     caption: Bake
     session: Photo session 7 (November 2026)
   07-dopalnitelen-1.webp:
+    order: 9
     alt: "Bulgarian Pork: Pork and cabbage up close"
     caption: Pork and cabbage up close
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 8
     alt: "Bulgarian Pork: Serving"
     caption: Serving
     session: Photo session 7 (November 2026)
-  09-dopalnitelen-3.webp:
-    alt: "Bulgarian Pork: A portion on the plate"
-    caption: A portion on the plate
-    session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Bulgarian Pork: The finished pork with sauerkraut"
     caption: The finished pork with sauerkraut
     session: Photo session 7 (November 2026)

@@ -28,42 +28,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-unadzhu-stapka-1.webp:
+    order: 2
     alt: "Unaju – Kabayaki Eel over Rice: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-unadzhu-stapka-2.webp:
+    order: 3
     alt: "Unaju – Kabayaki Eel over Rice: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-unadzhu-stapka-3.webp:
+    order: 7
     alt: "Unaju – Kabayaki Eel over Rice: Cook the rice and the glaze"
     caption: Cook the rice and the glaze
     session: Photo session 8 (December 2026)
   04-unadzhu-stapka-4.webp:
+    order: 4
     alt: "Unaju – Kabayaki Eel over Rice: Cut the eel"
     caption: Cut the eel
     session: Photo session 8 (December 2026)
   05-unadzhu-stapka-5.webp:
+    order: 5
     alt: "Unaju – Kabayaki Eel over Rice: Grill over charcoal"
     caption: Grill over charcoal
     session: Photo session 8 (December 2026)
   06-unadzhu-stapka-6.webp:
+    order: 8
     alt: "Unaju – Kabayaki Eel over Rice: Serve over the rice"
     caption: Serve over the rice
     session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 6
     alt: "Unaju – Kabayaki Eel over Rice: Glazing the eel"
     caption: Glazing the eel
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 10
     alt: "Unaju – Kabayaki Eel over Rice: The glossy crust up close"
     caption: The glossy crust up close
     session: Photo session 8 (December 2026)
   09-dopalnitelen-3.webp:
+    order: 9
     alt: "Unaju – Kabayaki Eel over Rice: The unaju box"
     caption: The unaju box
     session: Photo session 8 (December 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Unaju – Kabayaki Eel over Rice: The finished unaju"
     caption: The finished unaju
     session: Photo session 8 (December 2026)

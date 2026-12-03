@@ -28,10 +28,12 @@ difficulty: "средна"
 cover: "02-gotovo-yastie.webp"
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Агнешки котлети с пюре от пащърнак: Кадър от публикацията (2)"
     caption: "Кадър от публикацията (2)"
     session: "Фотосесия 7 (ноември 2026)"
   02-gotovo-yastie.webp:
+    order: 1
     alt: "Агнешки котлети с пюре от пащърнак: Готовото ястие"
     caption: "Готовото ястие"
     session: "Фотосесия 7 (ноември 2026)"

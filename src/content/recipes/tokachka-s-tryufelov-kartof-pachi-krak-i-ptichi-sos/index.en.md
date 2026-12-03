@@ -29,42 +29,52 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-tokachka-stapka-1.webp:
+    order: 2
     alt: "Guinea fowl with truffled potato: The ingredients: guinea fowl, potatoes, chanterelles, truffle and butter"
     caption: "The ingredients: guinea fowl, potatoes, chanterelles, truffle and butter"
     session: Photo session 7 (November 2026)
   02-tokachka-stapka-2.webp:
+    order: 3
     alt: "Guinea fowl with truffled potato: Mise en place: guinea-fowl breasts, potato cylinders and mushrooms"
     caption: "Mise en place: guinea-fowl breasts, potato cylinders and mushrooms"
     session: Photo session 7 (November 2026)
   03-tokachka-stapka-3.webp:
+    order: 4
     alt: "Guinea fowl with truffled potato: Drying the guinea-fowl skin"
     caption: Drying the guinea-fowl skin
     session: Photo session 7 (November 2026)
   04-tokachka-stapka-4.webp:
+    order: 6
     alt: "Guinea fowl with truffled potato: Fondant potatoes and chanterelles in butter"
     caption: Fondant potatoes and chanterelles in butter
     session: Photo session 7 (November 2026)
   05-tokachka-stapka-5.webp:
+    order: 5
     alt: "Guinea fowl with truffled potato: The guinea fowl cooking skin-side down"
     caption: The guinea fowl cooking skin-side down
     session: Photo session 7 (November 2026)
   06-tokachka-stapka-6.webp:
+    order: 7
     alt: "Guinea fowl with truffled potato: Reducing the poultry jus with thyme and garlic"
     caption: Reducing the poultry jus with thyme and garlic
     session: Photo session 7 (November 2026)
   07-tokachka-stapka-7.webp:
+    order: 9
     alt: "Guinea fowl with truffled potato: Plating and spooning over the jus"
     caption: Plating and spooning over the jus
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Guinea fowl with truffled potato: Basting the breast with foaming butter"
     caption: Basting the breast with foaming butter
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Guinea fowl with truffled potato: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Guinea fowl with truffled potato: The finished dish: guinea fowl, fondant potato and chanterelles"
     caption: "The finished dish: guinea fowl, fondant potato and chanterelles"
     session: Photo session 7 (November 2026)

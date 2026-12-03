@@ -26,101 +26,125 @@ cookTime: 100
 restTime: 0
 servings: 4
 difficulty: Intermediate
-cover: 15-gotovo-yastie.webp
+cover: "17-dopalnitelen-7.webp"
 photos:
   01-oktopod-stapka-1.webp:
+    order: 2
     alt: "Grilled octopus with romesco: Mise en place: octopus, roasted peppers, potatoes, olives, nuts, saffron and lemon"
     caption: "Mise en place: octopus, roasted peppers, potatoes, olives, nuts, saffron and lemon"
     session: Photo session 4 (November 2026)
   02-oktopod-stapka-2.webp:
+    order: 14
     alt: "Grilled octopus with romesco: Preparing the octopus on the counter"
     caption: Preparing the octopus on the counter
     session: Photo session 4 (November 2026)
   03-oktopod-stapka-3.webp:
+    order: 21
     alt: "Grilled octopus with romesco: Octopus simmering in a copper pot with lemon"
     caption: Octopus simmering in a copper pot with lemon
     session: Photo session 4 (November 2026)
   04-oktopod-stapka-4.webp:
+    order: 5
     alt: "Grilled octopus with romesco: Mise en place from above: octopus, romesco, saffron potatoes and spices"
     caption: "Mise en place from above: octopus, romesco, saffron potatoes and spices"
     session: Photo session 4 (November 2026)
   05-oktopod-stapka-5.webp:
+    order: 17
     alt: "Grilled octopus with romesco: Straining romesco sauce in a copper kitchen"
     caption: Straining romesco sauce in a copper kitchen
     session: Photo session 4 (November 2026)
   06-oktopod-stapka-6.webp:
+    order: 23
     alt: "Grilled octopus with romesco: Romesco and black-olive tapenade"
     caption: Romesco and black-olive tapenade
     session: Photo session 4 (November 2026)
   07-oktopod-stapka-7.webp:
+    order: 16
     alt: "Grilled octopus with romesco: Octopus smoking on a grill over embers"
     caption: Octopus smoking on a grill over embers
     session: Photo session 4 (November 2026)
   08-oktopod-stapka-8.webp:
+    order: 22
     alt: "Grilled octopus with romesco: Octopus tentacles over the embers"
     caption: Octopus tentacles over the embers
     session: Photo session 4 (November 2026)
   09-oktopod-stapka-9.webp:
+    order: 20
     alt: "Grilled octopus with romesco: Octopus on romesco with saffron potatoes"
     caption: Octopus on romesco with saffron potatoes
     session: Photo session 4 (November 2026)
   10-dopalnitelen-1.webp:
+    order: 24
     alt: "Grilled octopus with romesco: Octopus with saffron potatoes and romesco – another angle"
     caption: Octopus with saffron potatoes and romesco – another angle
     session: Photo session 4 (November 2026)
   11-dopalnitelen-2.webp:
+    order: 18
     alt: "Grilled octopus with romesco: Grilled octopus, romesco in a copper pan and olives"
     caption: Grilled octopus, romesco in a copper pan and olives
     session: Photo session 4 (November 2026)
   12-dopalnitelen-3.webp:
+    order: 3
     alt: "Grilled octopus with romesco: Mise en place for the octopus on a dark counter"
     caption: Mise en place for the octopus on a dark counter
     session: Photo session 4 (November 2026)
   13-dopalnitelen-4.webp:
+    order: 15
     alt: "Grilled octopus with romesco: Dipping the octopus into the simmering broth"
     caption: Dipping the octopus into the simmering broth
     session: Photo session 4 (November 2026)
   14-dopalnitelen-5.webp:
+    order: 4
     alt: "Grilled octopus with romesco: Octopus with red peppers, potatoes and olives"
     caption: Octopus with red peppers, potatoes and olives
     session: Photo session 4 (November 2026)
   15-gotovo-yastie.webp:
+    order: 19
     alt: "Grilled octopus with romesco: Char-grilled octopus on romesco with saffron potatoes and tapenade"
     caption: Char-grilled octopus on romesco with saffron potatoes and tapenade
     session: Photo session 4 (November 2026)
   16-dopalnitelen-6.webp:
+    order: 6
     alt: "Grilled octopus with romesco: The ingredients: octopus, red peppers, almonds, olives, potatoes and saffron"
     caption: "The ingredients: octopus, red peppers, almonds, olives, potatoes and saffron"
     session: Photo session 5 (November 2026)
   17-dopalnitelen-7.webp:
+    order: 1
     alt: "Grilled octopus with romesco: The finished plate: charred octopus with romesco and saffron potatoes"
     caption: "The finished plate: charred octopus with romesco and saffron potatoes"
     session: Photo session 5 (November 2026)
   18-dopalnitelen-8.webp:
+    order: 8
     alt: "Char-Grilled Octopus with Romesco, Saffron Potatoes and Black Olive Tapenade: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   19-dopalnitelen-9.webp:
+    order: 9
     alt: "Char-Grilled Octopus with Romesco, Saffron Potatoes and Black Olive Tapenade: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   20-dopalnitelen-10.webp:
+    order: 10
     alt: "Char-Grilled Octopus with Romesco, Saffron Potatoes and Black Olive Tapenade: An additional frame from the preparation (2)"
     caption: "An additional frame from the preparation (2)"
     session: "Additional session"
   21-dopalnitelen-11.webp:
+    order: 11
     alt: "Char-Grilled Octopus with Romesco, Saffron Potatoes and Black Olive Tapenade: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   22-dopalnitelen-12.webp:
+    order: 12
     alt: "Char-Grilled Octopus with Romesco, Saffron Potatoes and Black Olive Tapenade: An additional frame from the preparation (3)"
     caption: "An additional frame from the preparation (3)"
     session: "Additional session"
   23-dopalnitelen-13.webp:
+    order: 7
     alt: "Char-Grilled Octopus with Romesco, Saffron Potatoes and Black Olive Tapenade: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   24-dopalnitelen-14.webp:
+    order: 13
     alt: "Char-Grilled Octopus with Romesco, Saffron Potatoes and Black Olive Tapenade: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"

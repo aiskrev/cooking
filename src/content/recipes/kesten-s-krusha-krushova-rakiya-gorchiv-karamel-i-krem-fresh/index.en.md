@@ -28,34 +28,42 @@ difficulty: Intermediate
 cover: 07-gotovo-yastie.webp
 photos:
   01-kesten-stapka-1.webp:
+    order: 7
     alt: "Chestnut: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-kesten-stapka-2.webp:
+    order: 4
     alt: "Chestnut: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-kesten-stapka-3.webp:
+    order: 6
     alt: "Chestnut: Chestnut crémeux"
     caption: Chestnut crémeux
     session: Photo session 7 (November 2026)
   04-kesten-stapka-4.webp:
+    order: 3
     alt: "Chestnut: Pear"
     caption: Pear
     session: Photo session 7 (November 2026)
   05-dopalnitelen-1.webp:
+    order: 5
     alt: "Chestnut: Chestnuts, pears and eau-de-vie"
     caption: Chestnuts, pears and eau-de-vie
     session: Photo session 7 (November 2026)
   06-dopalnitelen-2.webp:
+    order: 2
     alt: "Chestnut: Poached pear with chestnut cream"
     caption: Poached pear with chestnut cream
     session: Photo session 7 (November 2026)
   07-gotovo-yastie.webp:
+    order: 1
     alt: "Chestnut: The finished chestnut, pear and bitter caramel dessert"
     caption: The finished chestnut, pear and bitter caramel dessert
     session: Photo session 7 (November 2026)
   08-dopalnitelen-3.webp:
+    order: 8
     alt: "Chestnut with Pear Eau-de-Vie, Burnt Caramel, Bay Leaf & Crème Fraîche: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"

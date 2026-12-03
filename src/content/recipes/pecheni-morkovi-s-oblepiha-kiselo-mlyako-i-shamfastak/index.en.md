@@ -29,54 +29,67 @@ difficulty: Easy
 cover: 07-gotovo-yastie.webp
 photos:
   01-dopalnitelen-1.webp:
+    order: 6
     alt: "Roasted carrots with sea buckthorn: Carrots with sea buckthorn, pistachios and dill"
     caption: Carrots with sea buckthorn, pistachios and dill
     session: Photo session 6 (November 2026)
   02-dopalnitelen-2.webp:
+    order: 7
     alt: "Roasted carrots with sea buckthorn: Ember-roasted carrots with pistachios"
     caption: Ember-roasted carrots with pistachios
     session: Photo session 6 (November 2026)
   03-dopalnitelen-3.webp:
+    order: 8
     alt: "Roasted carrots with sea buckthorn: Carrots with yoghurt and sea buckthorn"
     caption: Carrots with yoghurt and sea buckthorn
     session: Photo session 6 (November 2026)
   04-dopalnitelen-4.webp:
+    order: 9
     alt: "Roasted carrots with sea buckthorn: Carrots with pistachios on yoghurt"
     caption: Carrots with pistachios on yoghurt
     session: Photo session 6 (November 2026)
   05-dopalnitelen-5.webp:
+    order: 10
     alt: "Roasted carrots with sea buckthorn: Carrots with citrus and yoghurt"
     caption: Carrots with citrus and yoghurt
     session: Photo session 6 (November 2026)
   06-dopalnitelen-6.webp:
+    order: 11
     alt: "Roasted carrots with sea buckthorn: Carrots with sea buckthorn and herb oil"
     caption: Carrots with sea buckthorn and herb oil
     session: Photo session 6 (November 2026)
   07-gotovo-yastie.webp:
+    order: 1
     alt: "Roasted carrots with sea buckthorn: Roasted carrots with sea buckthorn and pistachios on yoghurt"
     caption: Roasted carrots with sea buckthorn and pistachios on yoghurt
     session: Photo session 6 (November 2026)
   08-dopalnitelen-7.webp:
+    order: 12
     alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   09-dopalnitelen-8.webp:
+    order: 13
     alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation (2)"
     caption: "An additional frame from the preparation (2)"
     session: "Additional session"
   10-dopalnitelen-9.webp:
+    order: 2
     alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   11-dopalnitelen-10.webp:
+    order: 3
     alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation (3)"
     caption: "An additional frame from the preparation (3)"
     session: "Additional session"
   12-dopalnitelen-11.webp:
+    order: 4
     alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation (4)"
     caption: "An additional frame from the preparation (4)"
     session: "Additional session"
   13-dopalnitelen-12.webp:
+    order: 5
     alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation (5)"
     caption: "An additional frame from the preparation (5)"
     session: "Additional session"

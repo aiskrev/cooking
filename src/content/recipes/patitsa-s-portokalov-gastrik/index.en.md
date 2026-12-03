@@ -25,44 +25,56 @@ difficulty: Advanced
 cover: 06-patitsa-stapka-6.webp
 photos:
   01-patitsa-stapka-1.webp:
+    order: 2
     alt: "Duck breast with orange gastrique: The ingredients for the duck with orange"
     caption: The ingredients for the duck with orange
   02-patitsa-stapka-2.webp:
+    order: 3
     alt: "Duck breast with orange gastrique: Scoring the duck skin"
     caption: Scoring the duck skin
   03-patitsa-stapka-3.webp:
+    order: 6
     alt: "Duck breast with orange gastrique: Rendering the skin"
     caption: Rendering the skin
   04-patitsa-stapka-4.webp:
+    order: 7
     alt: "Duck breast with orange gastrique: The duck in the oven"
     caption: The duck in the oven
   05-patitsa-stapka-5.webp:
+    order: 8
     alt: "Duck breast with orange gastrique: The gastrique in the saucepan"
     caption: The gastrique in the saucepan
   06-patitsa-stapka-6.webp:
+    order: 1
     alt: "Duck breast with orange gastrique: The duck, served with the orange"
     caption: The duck, served with the orange
   07-dopalnitelen-1.webp:
+    order: 4
     alt: "Duck breast with orange gastrique: The ingredients (second session)"
     caption: The ingredients (second session)
     session: Second session
   08-dopalnitelen-2.webp:
+    order: 5
     alt: "Duck breast with orange gastrique: Scoring the skin (second session)"
     caption: Scoring the skin (second session)
     session: Second session
   09-dopalnitelen-3.webp:
+    order: 9
     alt: "Duck breast with orange gastrique: The rendering (second session)"
     caption: The rendering (second session)
     session: Second session
   10-dopalnitelen-4.webp:
+    order: 10
     alt: "Duck breast with orange gastrique: In the oven (second session)"
     caption: In the oven (second session)
     session: Second session
   11-dopalnitelen-5.webp:
+    order: 11
     alt: "Duck breast with orange gastrique: The sauce in the pan (second session)"
     caption: The sauce in the pan (second session)
     session: Second session
   12-dopalnitelen-6.webp:
+    order: 12
     alt: "Duck breast with orange gastrique: The served duck (second session)"
     caption: The served duck (second session)
     session: Second session

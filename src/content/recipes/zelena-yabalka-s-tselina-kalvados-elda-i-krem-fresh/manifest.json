@@ -11,16 +11,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "02-zelena-stapka-2.webp": {
-      "sourceName": "ChatGPT Image Nov 27, 2026, 08_38_23 AM-2.webp",
-      "sourceSha256": "c867ef22ddccedb9403da139157269827881c0611e3b02ff1d0046b562cc4000",
-      "sourceIdx": 7207,
-      "sourceBytes": 1803912,
-      "sourceSize": "1122x1402",
-      "role": "step",
-      "confidence": "HIGH",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "03-zelena-stapka-3.webp": {
       "sourceName": "ChatGPT Image Nov 27, 2026, 08_38_24 AM-3.webp",
       "sourceSha256": "d69d9c1b64e3a91ebe2ff855d3653af6ea65534645441de4cd1a6dea26c33ed3",
@@ -104,5 +94,13 @@
   },
   "generatedHash": "4c3081a2b91e344938dc0b958c63b5e8634e2cb3662a6c11fab50fd266b0ce09",
   "excludedSources": [],
-  "importedAt": "2026-12-01T06:49:51.826Z"
+  "importedAt": "2026-12-01T06:49:51.826Z",
+  "removedDuplicates": [
+    {
+      "file": "02-zelena-stapka-2.webp",
+      "sourceName": "ChatGPT Image Nov 27, 2026, 08_38_23 AM-2.webp",
+      "sourceSha256": "c867ef22ddccedb9403da139157269827881c0611e3b02ff1d0046b562cc4000",
+      "duplicateOf": "01-zelena-stapka-1.webp"
+    }
+  ]
 }

@@ -28,42 +28,52 @@ difficulty: Advanced
 cover: 09-dopalnitelen-2.webp
 photos:
   01-omar-stapka-1.webp:
+    order: 2
     alt: "Lobster with saffron sauce: Mise en place: lobster, fennel, lemon, saffron and butter"
     caption: "Mise en place: lobster, fennel, lemon, saffron and butter"
     session: Photo session 3 (November 2026)
   02-omar-stapka-2.webp:
+    order: 3
     alt: "Lobster with saffron sauce: Blanched lobster tails on a tray, with fennel, lemon and stock"
     caption: Blanched lobster tails on a tray, with fennel, lemon and stock
     session: Photo session 3 (November 2026)
   03-omar-stapka-3.webp:
+    order: 4
     alt: "Lobster with saffron sauce: The chef removing the meat from the lobster on the board"
     caption: The chef removing the meat from the lobster on the board
     session: Photo session 3 (November 2026)
   04-omar-stapka-4.webp:
+    order: 5
     alt: "Lobster with saffron sauce: Lobster and fennel in a large copper pot"
     caption: Lobster and fennel in a large copper pot
     session: Photo session 3 (November 2026)
   05-omar-stapka-5.webp:
+    order: 6
     alt: "Lobster with saffron sauce: Lobster tail poached in butter with fennel and saffron"
     caption: Lobster tail poached in butter with fennel and saffron
     session: Photo session 3 (November 2026)
   06-omar-stapka-6.webp:
+    order: 7
     alt: "Lobster with saffron sauce: Saffron sauce in a copper pot, spooned"
     caption: Saffron sauce in a copper pot, spooned
     session: Photo session 3 (November 2026)
   07-omar-stapka-7.webp:
+    order: 10
     alt: "Lobster with saffron sauce: Plating the lobster with sauce and caviar, with tweezers"
     caption: Plating the lobster with sauce and caviar, with tweezers
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Lobster with saffron sauce: Saffron sauce and lobster – close-up"
     caption: Saffron sauce and lobster – close-up
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 1
     alt: "Lobster with saffron sauce: The lobster with sauce and caviar served on a white plate"
     caption: The lobster with sauce and caviar served on a white plate
     session: Photo session 3 (November 2026)
   10-gotovo-yastie.webp:
+    order: 9
     alt: "Lobster with saffron sauce: Lobster tail with saffron sauce, fennel and caviar"
     caption: Lobster tail with saffron sauce, fennel and caviar
     session: Photo session 3 (November 2026)

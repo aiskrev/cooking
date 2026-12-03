@@ -32,66 +32,82 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-kartof-stapka-1.webp:
+    order: 3
     alt: "Potato with toasted yeast: The ingredients: potatoes, fresh yeast, buttermilk, onion and butter"
     caption: "The ingredients: potatoes, fresh yeast, buttermilk, onion and butter"
     session: Photo session 7 (November 2026)
   02-kartof-stapka-2.webp:
+    order: 2
     alt: "Potato with toasted yeast: Mise en place: peeled potatoes, peelings, yeast and butter"
     caption: "Mise en place: peeled potatoes, peelings, yeast and butter"
     session: Photo session 7 (November 2026)
   03-kartof-stapka-3.webp:
+    order: 10
     alt: "Potato with toasted yeast: Cutting the potato cylinders"
     caption: Cutting the potato cylinders
     session: Photo session 7 (November 2026)
   04-kartof-stapka-4.webp:
+    order: 12
     alt: "Potato with toasted yeast: The fondant potatoes browning in butter"
     caption: The fondant potatoes browning in butter
     session: Photo session 7 (November 2026)
   05-kartof-stapka-5.webp:
+    order: 11
     alt: "Potato with toasted yeast: Silky potato purée and toasted yeast"
     caption: Silky potato purée and toasted yeast
     session: Photo session 7 (November 2026)
   06-kartof-stapka-6.webp:
+    order: 15
     alt: "Potato with toasted yeast: Straining the peel broth"
     caption: Straining the peel broth
     session: Photo session 7 (November 2026)
   07-kartof-stapka-7.webp:
+    order: 16
     alt: "Potato with toasted yeast: Buttermilk, chive oil and clear broth"
     caption: Buttermilk, chive oil and clear broth
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 13
     alt: "Potato with toasted yeast: The golden fondant potatoes in the pan"
     caption: The golden fondant potatoes in the pan
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 14
     alt: "Potato with toasted yeast: Purée, yeast and chives for the finish"
     caption: Purée, yeast and chives for the finish
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Potato with toasted yeast: The finished dish: fondant potato on purée with toasted yeast"
     caption: "The finished dish: fondant potato on purée with toasted yeast"
     session: Photo session 7 (November 2026)
   11-dopalnitelen-3.webp:
+    order: 4
     alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-4.webp:
+    order: 5
     alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   13-dopalnitelen-5.webp:
+    order: 9
     alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: Preparing the ingredients"
     caption: "Preparing the ingredients"
     session: "Additional session"
   14-dopalnitelen-6.webp:
+    order: 6
     alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"
   15-dopalnitelen-7.webp:
+    order: 7
     alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: The ingredients laid out for cooking (4)"
     caption: "The ingredients laid out for cooking (4)"
     session: "Additional session"
   16-dopalnitelen-8.webp:
+    order: 8
     alt: "Potato with Toasted Yeast, Buttermilk, Chive and Potato-Skin Consommé: The ingredients laid out for cooking (5)"
     caption: "The ingredients laid out for cooking (5)"
     session: "Additional session"

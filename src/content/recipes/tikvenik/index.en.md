@@ -25,72 +25,91 @@ difficulty: Intermediate
 cover: 06-tikvenik-stapka-6.webp
 photos:
   01-tikvenik-stapka-1.webp:
+    order: 2
     alt: "Tikvenik: The ingredients for the tikvenik"
     caption: The ingredients for the tikvenik
   02-tikvenik-stapka-2.webp:
+    order: 12
     alt: "Tikvenik: The sweated pumpkin with the walnuts in the pan"
     caption: The sweated pumpkin with the walnuts in the pan
   03-tikvenik-stapka-3.webp:
+    order: 7
     alt: "Tikvenik: Rolling up the tikvenik"
     caption: Rolling up the tikvenik
   04-tikvenik-stapka-4.webp:
+    order: 13
     alt: "Tikvenik: Brushing the spiral with butter"
     caption: Brushing the spiral with butter
   05-tikvenik-stapka-5.webp:
+    order: 14
     alt: "Tikvenik: The baked tikvenik"
     caption: The baked tikvenik
   06-tikvenik-stapka-6.webp:
+    order: 1
     alt: "Tikvenik: A piece of tikvenik with a cup of tea"
     caption: A piece of tikvenik with a cup of tea
   07-dopalnitelen-1.webp:
+    order: 3
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry"
     caption: "Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry"
     session: "Additional session"
   08-dopalnitelen-2.webp:
+    order: 4
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (2)"
     caption: "Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (2)"
     session: "Additional session"
   09-dopalnitelen-3.webp:
+    order: 5
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (3)"
     caption: "Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (3)"
     session: "Additional session"
   10-dopalnitelen-4.webp:
+    order: 6
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (4)"
     caption: "Pumpkin, walnuts, sugar and cinnamon for the pumpkin pastry (4)"
     session: "Additional session"
   11-dopalnitelen-5.webp:
+    order: 15
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Cooking the grated pumpkin with walnuts"
     caption: "Cooking the grated pumpkin with walnuts"
     session: "Additional session"
   12-dopalnitelen-6.webp:
+    order: 16
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Cooking the grated pumpkin with walnuts (2)"
     caption: "Cooking the grated pumpkin with walnuts (2)"
     session: "Additional session"
   13-dopalnitelen-7.webp:
+    order: 17
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Cooking the grated pumpkin with walnuts (3)"
     caption: "Cooking the grated pumpkin with walnuts (3)"
     session: "Additional session"
   14-dopalnitelen-8.webp:
+    order: 8
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Spreading the filling on the sheet"
     caption: "Spreading the filling on the sheet"
     session: "Additional session"
   15-dopalnitelen-9.webp:
+    order: 9
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Spreading the filling on the sheet (2)"
     caption: "Spreading the filling on the sheet (2)"
     session: "Additional session"
   16-dopalnitelen-10.webp:
+    order: 10
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Rolling the spiral"
     caption: "Rolling the spiral"
     session: "Additional session"
   17-dopalnitelen-11.webp:
+    order: 11
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: Rolling the spiral (2)"
     caption: "Rolling the spiral (2)"
     session: "Additional session"
   18-dopalnitelen-12.webp:
+    order: 18
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: The pumpkin pastry in the oven"
     caption: "The pumpkin pastry in the oven"
     session: "Additional session"
   19-dopalnitelen-13.webp:
+    order: 19
     alt: "Tikvenik — Bulgarian Pumpkin Pastry with Walnuts: The pumpkin pastry in the oven (2)"
     caption: "The pumpkin pastry in the oven (2)"
     session: "Additional session"

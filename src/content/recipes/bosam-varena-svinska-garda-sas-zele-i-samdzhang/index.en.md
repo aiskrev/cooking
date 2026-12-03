@@ -26,42 +26,42 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-bosam-stapka-1.webp:
+    order: 2
     alt: "Bossam – Boiled Pork Belly: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-bosam-stapka-2.webp:
+    order: 3
     alt: "Bossam – Boiled Pork Belly: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-bosam-stapka-3.webp:
+    order: 6
     alt: "Bossam – Boiled Pork Belly: Boil the meat"
     caption: Boil the meat
     session: Photo session 8 (December 2026)
   04-bosam-stapka-4.webp:
+    order: 4
     alt: "Bossam – Boiled Pork Belly: Slice the pork"
     caption: Slice the pork
     session: Photo session 8 (December 2026)
   05-bosam-stapka-5.webp:
+    order: 8
     alt: "Bossam – Boiled Pork Belly: Mix the ssamjang"
     caption: Mix the ssamjang
     session: Photo session 8 (December 2026)
-  06-bosam-stapka-6.webp:
-    alt: "Bossam – Boiled Pork Belly: Serve with the leaves"
-    caption: Serve with the leaves
-    session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 5
     alt: "Bossam – Boiled Pork Belly: The pork belly, tied for boiling"
     caption: The pork belly, tied for boiling
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 7
     alt: "Bossam – Boiled Pork Belly: The napa cabbage leaves"
     caption: The napa cabbage leaves
     session: Photo session 8 (December 2026)
-  09-dopalnitelen-3.webp:
-    alt: "Bossam – Boiled Pork Belly: A portion of bossam with ssamjang"
-    caption: A portion of bossam with ssamjang
-    session: Photo session 8 (December 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Bossam – Boiled Pork Belly: The finished bossam"
     caption: The finished bossam
     session: Photo session 8 (December 2026)
@@ -119,7 +119,7 @@ steps:
     photo: 05-bosam-stapka-5.webp
   - title: Serve with the leaves
     text: Separate the cabbage leaves and arrange them on a plate. Serve the meat with the leaves and ssamjang and wrap it into bites.
-    photo: 06-bosam-stapka-6.webp
+    photo: 10-gotovo-yastie.webp
 tips:
   - "The meat is sliced after resting: this keeps the juices inside."
 allergens:

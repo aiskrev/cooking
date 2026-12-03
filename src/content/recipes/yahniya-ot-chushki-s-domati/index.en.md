@@ -26,9 +26,11 @@ difficulty: Easy
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Pepper and tomato yahniya: Peppers with tomatoes in a frying pan, with cheese and fresh bread"
     caption: Peppers with tomatoes in a frying pan, with cheese and fresh bread
   02-dopalnitelen-1.webp:
+    order: 2
     alt: Braised green peppers with onion and tomatoes in a frying pan with a wooden spatula
     caption: Braised peppers with onion and tomatoes in a frying pan (a photo of unconfirmed origin, not AI-generated)
     session: Additional photo (unconfirmed origin)

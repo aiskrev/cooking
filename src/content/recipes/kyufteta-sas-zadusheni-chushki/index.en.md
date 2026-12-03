@@ -27,6 +27,7 @@ difficulty: Easy
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Kyufteta with braised peppers: Kyufteta with braised peppers and onion in a clay bowl, with bread and red wine"
     caption: Kyufteta with braised peppers and onion in a clay bowl, with bread and red wine
 mise:

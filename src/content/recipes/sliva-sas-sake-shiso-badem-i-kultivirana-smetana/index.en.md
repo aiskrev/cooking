@@ -29,42 +29,52 @@ difficulty: Intermediate
 cover: 09-gotovo-yastie.webp
 photos:
   01-sliva-stapka-1.webp:
+    order: 2
     alt: "Plum with sake and shiso: The ingredients: plums, sake, shiso, almonds and cultured cream"
     caption: "The ingredients: plums, sake, shiso, almonds and cultured cream"
     session: Photo session 7 (November 2026)
   02-sliva-stapka-2.webp:
+    order: 3
     alt: "Plum with sake and shiso: Mise en place: sliced plums, shiso, almonds and cream"
     caption: "Mise en place: sliced plums, shiso, almonds and cream"
     session: Photo session 7 (November 2026)
   03-sliva-stapka-3.webp:
+    order: 4
     alt: "Plum with sake and shiso: Halving the plums"
     caption: Halving the plums
     session: Photo session 7 (November 2026)
   04-sliva-stapka-4.webp:
+    order: 5
     alt: "Plum with sake and shiso: Roasted plums and poaching in sake syrup"
     caption: Roasted plums and poaching in sake syrup
     session: Photo session 7 (November 2026)
   05-sliva-stapka-5.webp:
+    order: 6
     alt: "Plum with sake and shiso: Almond praline and cultured-cream ice cream"
     caption: Almond praline and cultured-cream ice cream
     session: Photo session 7 (November 2026)
   06-sliva-stapka-6.webp:
+    order: 9
     alt: "Plum with sake and shiso: Plating the dessert"
     caption: Plating the dessert
     session: Photo session 7 (November 2026)
   07-dopalnitelen-1.webp:
+    order: 7
     alt: "Plum with sake and shiso: Close-up: roasted plum and ice cream"
     caption: "Close-up: roasted plum and ice cream"
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 10
     alt: "Plum with sake and shiso: The finished dessert up close"
     caption: The finished dessert up close
     session: Photo session 7 (November 2026)
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Plum with sake and shiso: The finished dessert: plum, almond praline and ice cream"
     caption: "The finished dessert: plum, almond praline and ice cream"
     session: Photo session 7 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 8
     alt: "Plum with Sake, Shiso, Almond and Cultured Cream: Straining the green sauce"
     caption: "Straining the green sauce"
     session: "Additional session"

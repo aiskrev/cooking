@@ -27,10 +27,12 @@ difficulty: Advanced
 cover: 02-gotovo-yastie.webp
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Chicken Kiev: Chicken Kiev with vegetable cylinders and green butter"
     caption: Chicken Kiev with vegetable cylinders and green butter
     session: Photo session 2 (May–June 2026)
   02-gotovo-yastie.webp:
+    order: 1
     alt: "Chicken Kiev: A cut chicken Kiev with green butter, mashed potatoes and green beans"
     caption: A cut chicken Kiev with green butter, mashed potatoes and green beans
 mise:

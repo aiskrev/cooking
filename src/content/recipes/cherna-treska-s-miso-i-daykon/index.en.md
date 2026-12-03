@@ -28,50 +28,62 @@ difficulty: Intermediate
 cover: 09-dopalnitelen-2.webp
 photos:
   01-cherna-stapka-1.webp:
+    order: 4
     alt: "Miso-glazed black cod: Mise en place: fish fillet, miso, daikon, yuzu and shiso"
     caption: "Mise en place: fish fillet, miso, daikon, yuzu and shiso"
     session: Photo session 3 (November 2026)
   02-cherna-stapka-2.webp:
+    order: 6
     alt: "Miso-glazed black cod: Miso, mirin and seasonings by the fish on the board"
     caption: Miso, mirin and seasonings by the fish on the board
     session: Photo session 3 (November 2026)
   03-cherna-stapka-3.webp:
+    order: 7
     alt: "Miso-glazed black cod: The chef slicing a fish fillet on the board"
     caption: The chef slicing a fish fillet on the board
     session: Photo session 3 (November 2026)
   04-cherna-stapka-4.webp:
+    order: 9
     alt: "Miso-glazed black cod: Brushing the fish with the miso marinade"
     caption: Brushing the fish with the miso marinade
     session: Photo session 3 (November 2026)
   05-cherna-stapka-5.webp:
+    order: 11
     alt: "Miso-glazed black cod: Daikon, dashi and seasonings in a copper pot"
     caption: Daikon, dashi and seasonings in a copper pot
     session: Photo session 3 (November 2026)
   06-cherna-stapka-6.webp:
+    order: 10
     alt: "Miso-glazed black cod: Caramelised fish with a miso glaze"
     caption: Caramelised fish with a miso glaze
     session: Photo session 3 (November 2026)
   07-cherna-stapka-7.webp:
+    order: 8
     alt: "Miso-glazed black cod: Pouring broth over the fish in a dark bowl"
     caption: Pouring broth over the fish in a dark bowl
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 2
     alt: "Miso-glazed black cod: Mise en place with miso, daikon and yuzu on a dark surface"
     caption: Mise en place with miso, daikon and yuzu on a dark surface
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 1
     alt: "Miso-glazed black cod: Caramelised black cod with daikon and yuzu"
     caption: Caramelised black cod with daikon and yuzu
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 3
     alt: "Miso-glazed black cod: Cod with yuzu and shiso"
     caption: Cod with yuzu and shiso
     session: Photo session 3 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 12
     alt: "Miso-glazed black cod: Cod with radish and daikon"
     caption: Cod with radish and daikon
     session: Photo session 3 (November 2026)
   12-dopalnitelen-5.webp:
+    order: 5
     alt: "Miso-glazed black cod: Mise en place on a dark board with miso and knives"
     caption: Mise en place on a dark board with miso and knives
     session: Photo session 3 (November 2026)

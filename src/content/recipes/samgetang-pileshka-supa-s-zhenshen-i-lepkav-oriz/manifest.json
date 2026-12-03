@@ -45,17 +45,6 @@
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     },
-    "05-samgetang-stapka-5.webp": {
-      "sourceName": "ChatGPT Image Dec 2, 2026, 12_03_01 PM-9.webp",
-      "sourceSha256": "e95ff6873e26aa5ad88f335a5e466ba0d8ccbcf8b0e78e9ffb4b3f331edccf61",
-      "sourceIdx": 16103,
-      "sourceBytes": 1628982,
-      "sourceSize": "1448x1086",
-      "role": "step",
-      "batch": 16,
-      "confidence": "HIGH",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
     "06-samgetang-stapka-6.webp": {
       "sourceName": "ChatGPT Image Dec 2, 2026, 12_02_58 PM-6.webp",
       "sourceSha256": "46a7ffa67aa9b1fd3679177d7e048f6f1c214b0dd5d044a533790fdf55c7f39a",
@@ -114,5 +103,13 @@
   },
   "generatedHash": "5370587f8e8edb5ed7e0a6f69b37bb2b5957a6006155f7d3aa3736cf91ed1f45",
   "excludedSources": [],
-  "importedAt": "2026-12-02T11:26:22.935Z"
+  "importedAt": "2026-12-02T11:26:22.935Z",
+  "removedDuplicates": [
+    {
+      "file": "05-samgetang-stapka-5.webp",
+      "sourceName": "ChatGPT Image Dec 2, 2026, 12_03_01 PM-9.webp",
+      "sourceSha256": "e95ff6873e26aa5ad88f335a5e466ba0d8ccbcf8b0e78e9ffb4b3f331edccf61",
+      "duplicateOf": "10-gotovo-yastie.webp"
+    }
+  ]
 }

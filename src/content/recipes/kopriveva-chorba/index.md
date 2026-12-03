@@ -26,6 +26,7 @@ difficulty: "лесна"
 cover: "01-gotovo-yastie.webp"
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Копривена чорба: Чорба от коприва с кисело мляко и билки"
     caption: "Чорба от коприва с кисело мляко и билки"
 mise:

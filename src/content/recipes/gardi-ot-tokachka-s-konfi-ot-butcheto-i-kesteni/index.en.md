@@ -26,45 +26,55 @@ cookTime: 180
 restTime: 720
 servings: 4
 difficulty: Advanced
-cover: 10-gotovo-yastie.webp
+cover: "09-dopalnitelen-1.webp"
 photos:
   01-gardi-stapka-1.webp:
+    order: 2
     alt: "Guinea fowl breast with leg confit: Mise en place: guinea fowl, savoy cabbage, pears, chestnuts, butter and stock"
     caption: "Mise en place: guinea fowl, savoy cabbage, pears, chestnuts, butter and stock"
     session: Photo session 4 (November 2026)
   02-gardi-stapka-2.webp:
+    order: 3
     alt: "Guinea fowl breast with leg confit: Jointed guinea fowl: breasts, legs and bones on the board"
     caption: "Jointed guinea fowl: breasts, legs and bones on the board"
     session: Photo session 4 (November 2026)
   03-gardi-stapka-3.webp:
+    order: 4
     alt: "Guinea fowl breast with leg confit: Seasoning the breasts and the legs that go into the confit"
     caption: Seasoning the breasts and the legs that go into the confit
     session: Photo session 4 (November 2026)
   04-gardi-stapka-5.webp:
+    order: 7
     alt: "Guinea fowl breast with leg confit: Dark roast-bone sauce in a copper pan"
     caption: Dark roast-bone sauce in a copper pan
     session: Photo session 4 (November 2026)
   05-gardi-stapka-6.webp:
+    order: 6
     alt: "Guinea fowl breast with leg confit: Chestnuts, savoy cabbage and pears in butter, prepared as garnish"
     caption: Chestnuts, savoy cabbage and pears in butter, prepared as garnish
     session: Photo session 4 (November 2026)
   06-gardi-stapka-7.webp:
+    order: 5
     alt: "Guinea fowl breast with leg confit: Guinea fowl breasts in a cast-iron pan with butter and thyme"
     caption: Guinea fowl breasts in a cast-iron pan with butter and thyme
     session: Photo session 4 (November 2026)
   07-gardi-stapka-8.webp:
+    order: 8
     alt: "Guinea fowl breast with leg confit: Basting the crisp skin with foaming butter"
     caption: Basting the crisp skin with foaming butter
     session: Photo session 4 (November 2026)
   08-gardi-stapka-9.webp:
+    order: 10
     alt: "Guinea fowl breast with leg confit: Plating the guinea fowl and garnishes on a dark plate"
     caption: Plating the guinea fowl and garnishes on a dark plate
     session: Photo session 4 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 1
     alt: "Guinea fowl breast with leg confit: Close-up of the breast, confit and chestnut purée"
     caption: Close-up of the breast, confit and chestnut purée
     session: Photo session 4 (November 2026)
   10-gotovo-yastie.webp:
+    order: 9
     alt: "Guinea fowl breast with leg confit: Sliced guinea fowl breast with jus, leg confit, pear, savoy cabbage and chestnut purée"
     caption: Sliced guinea fowl breast with jus, leg confit, pear, savoy cabbage and chestnut purée
     session: Photo session 4 (November 2026)

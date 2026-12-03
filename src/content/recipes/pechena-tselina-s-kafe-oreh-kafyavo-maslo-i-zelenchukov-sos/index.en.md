@@ -29,42 +29,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-pechena-stapka-1.webp:
+    order: 2
     alt: "Roasted Celeriac: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-pechena-stapka-2.webp:
+    order: 3
     alt: "Roasted Celeriac: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-pechena-stapka-3.webp:
+    order: 4
     alt: "Roasted Celeriac: Celeriac"
     caption: Celeriac
     session: Photo session 7 (November 2026)
   04-pechena-stapka-4.webp:
+    order: 7
     alt: "Roasted Celeriac: Purée"
     caption: Purée
     session: Photo session 7 (November 2026)
   05-pechena-stapka-5.webp:
+    order: 8
     alt: "Roasted Celeriac: Jus and coffee"
     caption: Jus and coffee
     session: Photo session 7 (November 2026)
   06-dopalnitelen-1.webp:
+    order: 9
     alt: "Roasted Celeriac: Basting with brown butter"
     caption: Basting with brown butter
     session: Photo session 7 (November 2026)
   07-dopalnitelen-2.webp:
+    order: 5
     alt: "Roasted Celeriac: The plated dish"
     caption: The plated dish
     session: Photo session 7 (November 2026)
   08-dopalnitelen-3.webp:
+    order: 6
     alt: "Roasted Celeriac: Celeriac with purée and walnuts"
     caption: Celeriac with purée and walnuts
     session: Photo session 7 (November 2026)
   09-dopalnitelen-4.webp:
+    order: 10
     alt: "Roasted Celeriac: The roasted steak up close"
     caption: The roasted steak up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Roasted Celeriac: The finished roasted celeriac with coffee and walnut"
     caption: The finished roasted celeriac with coffee and walnut
     session: Photo session 7 (November 2026)

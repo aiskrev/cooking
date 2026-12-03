@@ -31,42 +31,47 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-alabash-stapka-1.webp:
+    order: 2
     alt: "Kohlrabi with elderflower and buttermilk: The ingredients: kohlrabi, buttermilk, green apple, dill and elderflower"
     caption: "The ingredients: kohlrabi, buttermilk, green apple, dill and elderflower"
     session: Photo session 7 (November 2026)
   02-alabash-stapka-2.webp:
+    order: 3
     alt: "Kohlrabi with elderflower and buttermilk: Mise en place: sliced kohlrabi, dill, seeds and buttermilk"
     caption: "Mise en place: sliced kohlrabi, dill, seeds and buttermilk"
     session: Photo session 7 (November 2026)
   03-alabash-stapka-3.webp:
+    order: 4
     alt: "Kohlrabi with elderflower and buttermilk: Slicing the kohlrabi paper-thin"
     caption: Slicing the kohlrabi paper-thin
     session: Photo session 7 (November 2026)
   04-alabash-stapka-4.webp:
+    order: 7
     alt: "Kohlrabi with elderflower and buttermilk: The roasted kohlrabi with golden edges"
     caption: The roasted kohlrabi with golden edges
     session: Photo session 7 (November 2026)
   05-alabash-stapka-5.webp:
+    order: 5
     alt: "Kohlrabi with elderflower and buttermilk: Seasoned slices, apple, dill oil and seeds"
     caption: Seasoned slices, apple, dill oil and seeds
     session: Photo session 7 (November 2026)
   06-alabash-stapka-6.webp:
+    order: 6
     alt: "Kohlrabi with elderflower and buttermilk: Mixing the buttermilk and elderflower dressing"
     caption: Mixing the buttermilk and elderflower dressing
     session: Photo session 7 (November 2026)
-  07-alabash-stapka-7.webp:
-    alt: "Kohlrabi with elderflower and buttermilk: Finishing the plate with dill"
-    caption: Finishing the plate with dill
-    session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Kohlrabi with elderflower and buttermilk: Close-up: raw and roasted kohlrabi"
     caption: "Close-up: raw and roasted kohlrabi"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 9
     alt: "Kohlrabi with elderflower and buttermilk: The finished dish up close"
     caption: The finished dish up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Kohlrabi with elderflower and buttermilk: The finished dish: kohlrabi three ways with buttermilk and apple"
     caption: "The finished dish: kohlrabi three ways with buttermilk and apple"
     session: Photo session 7 (November 2026)
@@ -134,7 +139,7 @@ steps:
     photo: 06-alabash-stapka-6.webp
   - title: Serve
     text: Use roasted kohlrabi as the anchor, layering raw and seasoned slices around it. Add a controlled amount of buttermilk dressing and finish with apple, seeds and dill oil.
-    photo: 07-alabash-stapka-7.webp
+    photo: 10-gotovo-yastie.webp
 tips:
   - Elderflower should not turn the dish into perfume. A few millilitres are enough.
   - Slice the raw kohlrabi on a mandoline – the discs come out even and translucent.

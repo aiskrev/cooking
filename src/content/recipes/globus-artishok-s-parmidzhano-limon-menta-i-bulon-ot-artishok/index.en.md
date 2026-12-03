@@ -29,50 +29,62 @@ difficulty: Intermediate
 cover: 09-gotovo-yastie.webp
 photos:
   01-globus-stapka-1.webp:
+    order: 4
     alt: "Globe Artichoke: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-globus-stapka-2.webp:
+    order: 5
     alt: "Globe Artichoke: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-globus-stapka-3.webp:
+    order: 3
     alt: "Globe Artichoke: Artichoke"
     caption: Artichoke
     session: Photo session 7 (November 2026)
   04-globus-stapka-4.webp:
+    order: 10
     alt: "Globe Artichoke: Crisp leaf"
     caption: Crisp leaf
     session: Photo session 7 (November 2026)
   05-globus-stapka-5.webp:
+    order: 8
     alt: "Globe Artichoke: Brodo and Parmesan"
     caption: Brodo and Parmesan
     session: Photo session 7 (November 2026)
   06-dopalnitelen-1.webp:
+    order: 2
     alt: "Globe Artichoke: The trimmed hearts"
     caption: The trimmed hearts
     session: Photo session 7 (November 2026)
   07-dopalnitelen-2.webp:
+    order: 9
     alt: "Globe Artichoke: The braised heart"
     caption: The braised heart
     session: Photo session 7 (November 2026)
   08-dopalnitelen-3.webp:
+    order: 12
     alt: "Globe Artichoke: The artichoke in a bowl"
     caption: The artichoke in a bowl
     session: Photo session 7 (November 2026)
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Globe Artichoke: The finished dish: artichoke, crisp leaf and Parmesan"
     caption: "The finished dish: artichoke, crisp leaf and Parmesan"
     session: Photo session 7 (November 2026)
   10-dopalnitelen-4.webp:
+    order: 6
     alt: "Globe Artichoke with Parmigiano Reggiano, Lemon, Mint & Artichoke Brodo: Artichokes, lemon, parmesan and mint"
     caption: "Artichokes, lemon, parmesan and mint"
     session: "Additional session"
   11-dopalnitelen-5.webp:
+    order: 7
     alt: "Globe Artichoke with Parmigiano Reggiano, Lemon, Mint & Artichoke Brodo: Trimming the artichoke"
     caption: "Trimming the artichoke"
     session: "Additional session"
   12-dopalnitelen-6.webp:
+    order: 11
     alt: "Globe Artichoke with Parmigiano Reggiano, Lemon, Mint & Artichoke Brodo: The artichoke broth"
     caption: "The artichoke broth"
     session: "Additional session"

@@ -27,36 +27,46 @@ difficulty: "средна"
 cover: "10-gotovo-yastie.webp"
 photos:
   01-krem-stapka-1.webp:
+    order: 2
     alt: "Крем карамел: Продуктите: мляко, яйца, захар и ванилия"
     caption: "Продуктите: мляко, яйца, захар и ванилия"
   02-krem-stapka-2.webp:
+    order: 6
     alt: "Крем карамел: Карамелът в тигана"
     caption: "Карамелът в тигана"
   03-krem-stapka-3.webp:
+    order: 7
     alt: "Крем карамел: Карамелът в купичките"
     caption: "Карамелът в купичките"
   04-krem-stapka-4.webp:
+    order: 4
     alt: "Крем карамел: Разбиване на крема"
     caption: "Разбиване на крема"
   05-krem-stapka-5.webp:
+    order: 5
     alt: "Крем карамел: Купичките на водна баня"
     caption: "Купичките на водна баня"
   06-krem-stapka-6.webp:
+    order: 9
     alt: "Крем карамел: Обръщане на крем карамела"
     caption: "Обръщане на крем карамела"
   07-dopalnitelen-1.webp:
+    order: 3
     alt: "Крем карамел: Яйца, захар и ванилия"
     caption: "Яйца, захар и ванилия"
     session: "Допълнителна сесия"
   08-dopalnitelen-2.webp:
+    order: 8
     alt: "Крем карамел: Изпеченият крем"
     caption: "Изпеченият крем"
     session: "Допълнителна сесия"
   09-dopalnitelen-3.webp:
+    order: 10
     alt: "Крем карамел: Крем карамелът в чиния"
     caption: "Крем карамелът в чиния"
     session: "Допълнителна сесия"
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Крем карамел: Готовият крем карамел"
     caption: "Готовият крем карамел"
 mise:

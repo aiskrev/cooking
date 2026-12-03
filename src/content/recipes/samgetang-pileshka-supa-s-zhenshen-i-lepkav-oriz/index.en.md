@@ -28,42 +28,47 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-samgetang-stapka-1.webp:
+    order: 2
     alt: "Samgyetang – Chicken Soup: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-samgetang-stapka-2.webp:
+    order: 3
     alt: "Samgyetang – Chicken Soup: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-samgetang-stapka-3.webp:
+    order: 4
     alt: "Samgyetang – Chicken Soup: Stuff the chicken"
     caption: Stuff the chicken
     session: Photo session 8 (December 2026)
   04-samgetang-stapka-4.webp:
+    order: 5
     alt: "Samgyetang – Chicken Soup: Tie the legs"
     caption: Tie the legs
     session: Photo session 8 (December 2026)
-  05-samgetang-stapka-5.webp:
-    alt: "Samgyetang – Chicken Soup: Pour in the water"
-    caption: Pour in the water
-    session: Photo session 8 (December 2026)
   06-samgetang-stapka-6.webp:
+    order: 7
     alt: "Samgyetang – Chicken Soup: Simmer and skim"
     caption: Simmer and skim
     session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 6
     alt: "Samgyetang – Chicken Soup: The chicken in the earthenware pot"
     caption: The chicken in the earthenware pot
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 8
     alt: "Samgyetang – Chicken Soup: The rice inside the chicken up close"
     caption: The rice inside the chicken up close
     session: Photo session 8 (December 2026)
   09-dopalnitelen-3.webp:
+    order: 9
     alt: "Samgyetang – Chicken Soup: The soup with spring onion"
     caption: The soup with spring onion
     session: Photo session 8 (December 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Samgyetang – Chicken Soup: The finished samgyetang"
     caption: The finished samgyetang
     session: Photo session 8 (December 2026)
@@ -111,7 +116,7 @@ steps:
     photo: 04-samgetang-stapka-4.webp
   - title: Pour in the water
     text: Put the chicken in an earthenware pot with the ginseng, the remaining garlic and jujubes and pour in the water.
-    photo: 05-samgetang-stapka-5.webp
+    photo: 10-gotovo-yastie.webp
   - title: Simmer and skim
     text: Bring to the boil and cook gently for 60–70 minutes, skimming the foam. Season with salt and sprinkle with spring onion.
     photo: 06-samgetang-stapka-6.webp

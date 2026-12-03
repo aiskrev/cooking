@@ -26,30 +26,37 @@ difficulty: Intermediate
 cover: 07-gotovo-yastie.webp
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Katino meze: Photograph from the post (2)"
     caption: Photograph from the post (2)
     session: Photo session 7 (November 2026)
   02-dopalnitelen-2.webp:
+    order: 3
     alt: "Katino meze: Photograph from the post (3)"
     caption: Photograph from the post (3)
     session: Photo session 7 (November 2026)
   03-dopalnitelen-3.webp:
+    order: 4
     alt: "Katino meze: Photograph from the post (4)"
     caption: Photograph from the post (4)
     session: Photo session 7 (November 2026)
   04-dopalnitelen-4.webp:
+    order: 5
     alt: "Katino meze: Photograph from the post (5)"
     caption: Photograph from the post (5)
     session: Photo session 7 (November 2026)
   05-dopalnitelen-5.webp:
+    order: 6
     alt: "Katino meze: Photograph from the post (6)"
     caption: Photograph from the post (6)
     session: Photo session 7 (November 2026)
   06-dopalnitelen-6.webp:
+    order: 7
     alt: "Katino meze: Photograph from the post (7)"
     caption: Photograph from the post (7)
     session: Photo session 7 (November 2026)
   07-gotovo-yastie.webp:
+    order: 1
     alt: "Katino meze: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)

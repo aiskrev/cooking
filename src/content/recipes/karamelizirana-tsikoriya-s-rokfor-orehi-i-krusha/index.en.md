@@ -29,42 +29,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-karamelizirana-stapka-1.webp:
+    order: 2
     alt: "Caramelised endive with Roquefort: The ingredients: Belgian endive, Roquefort, walnuts and pear"
     caption: "The ingredients: Belgian endive, Roquefort, walnuts and pear"
     session: Photo session 7 (November 2026)
   02-karamelizirana-stapka-2.webp:
+    order: 3
     alt: "Caramelised endive with Roquefort: Mise en place: endive, Roquefort cream, pear, walnuts and stock"
     caption: "Mise en place: endive, Roquefort cream, pear, walnuts and stock"
     session: Photo session 7 (November 2026)
   03-karamelizirana-stapka-3.webp:
+    order: 4
     alt: "Caramelised endive with Roquefort: Halving the endive lengthwise"
     caption: Halving the endive lengthwise
     session: Photo session 7 (November 2026)
   04-karamelizirana-stapka-4.webp:
+    order: 5
     alt: "Caramelised endive with Roquefort: Caramelising the endive in butter"
     caption: Caramelising the endive in butter
     session: Photo session 7 (November 2026)
   05-karamelizirana-stapka-5.webp:
+    order: 6
     alt: "Caramelised endive with Roquefort: Roquefort cream, toasted walnuts and pear slices"
     caption: Roquefort cream, toasted walnuts and pear slices
     session: Photo session 7 (November 2026)
   06-karamelizirana-stapka-6.webp:
+    order: 7
     alt: "Caramelised endive with Roquefort: Reducing the endive jus"
     caption: Reducing the endive jus
     session: Photo session 7 (November 2026)
   07-karamelizirana-stapka-7.webp:
+    order: 9
     alt: "Caramelised endive with Roquefort: Spooning the jus over the endive"
     caption: Spooning the jus over the endive
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Caramelised endive with Roquefort: Close-up: the caramelised endive"
     caption: "Close-up: the caramelised endive"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Caramelised endive with Roquefort: The finished dish up close"
     caption: The finished dish up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Caramelised endive with Roquefort: The finished dish: caramelised endive with Roquefort cream, pear and walnuts"
     caption: "The finished dish: caramelised endive with Roquefort cream, pear and walnuts"
     session: Photo session 7 (November 2026)

@@ -31,42 +31,47 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-shokoladov-stapka-1.webp:
+    order: 2
     alt: "Chocolate cream with cherries: The ingredients: chocolate, cherries, hazelnuts, milk, eggs and vanilla"
     caption: "The ingredients: chocolate, cherries, hazelnuts, milk, eggs and vanilla"
     session: Photo session 6 (November 2026)
   02-shokoladov-stapka-2.webp:
+    order: 4
     alt: "Chocolate cream with cherries: Pouring the cream over the chocolate"
     caption: Pouring the cream over the chocolate
     session: Photo session 6 (November 2026)
   03-shokoladov-stapka-3.webp:
+    order: 5
     alt: "Chocolate cream with cherries: The cherry gel"
     caption: The cherry gel
     session: Photo session 6 (November 2026)
   04-shokoladov-stapka-4.webp:
+    order: 6
     alt: "Chocolate cream with cherries: The hazelnut crumble"
     caption: The hazelnut crumble
     session: Photo session 6 (November 2026)
   05-shokoladov-stapka-5.webp:
+    order: 7
     alt: "Chocolate cream with cherries: Chocolate lace on baking paper"
     caption: Chocolate lace on baking paper
     session: Photo session 6 (November 2026)
   06-shokoladov-stapka-6.webp:
+    order: 8
     alt: "Chocolate cream with cherries: The glazed chocolate cream on the plate"
     caption: The glazed chocolate cream on the plate
     session: Photo session 6 (November 2026)
-  07-shokoladov-stapka-7.webp:
-    alt: "Chocolate cream with cherries: Finishing with cherries and lace"
-    caption: Finishing with cherries and lace
-    session: Photo session 6 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 3
     alt: "Chocolate cream with cherries: Mise en place for the chocolate dessert"
     caption: Mise en place for the chocolate dessert
     session: Photo session 6 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 9
     alt: "Chocolate cream with cherries: Close-up of the dessert with its lace"
     caption: Close-up of the dessert with its lace
     session: Photo session 6 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Chocolate cream with cherries: The finished dessert: chocolate cream with cherries, crumble and lace"
     caption: "The finished dessert: chocolate cream with cherries, crumble and lace"
     session: Photo session 6 (November 2026)
@@ -195,7 +200,7 @@ steps:
     photo: 06-shokoladov-stapka-6.webp
   - title: Plate
     text: Whip the cream with the vanilla and icing sugar. Arrange the cherries and dots of gel around the cream, scatter with crumble, stand the lace upright and add a quenelle of vanilla cream.
-    photo: 07-shokoladov-stapka-7.webp
+    photo: 10-gotovo-yastie.webp
 tips:
   - The cream unmoulds most easily if frozen for 2 hours.
   - Without glucose the glaze is more matt but still usable.

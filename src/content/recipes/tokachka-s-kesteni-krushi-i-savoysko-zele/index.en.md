@@ -27,109 +27,135 @@ cookTime: 120
 restTime: 10
 servings: 4
 difficulty: Advanced
-cover: 19-gotovo-yastie.webp
+cover: "13-dopalnitelen-3.webp"
 photos:
   01-tokachka-stapka-1.webp:
+    order: 2
     alt: "Guinea fowl with chestnuts and pears: Mise en place: guinea fowl, savoy cabbage, chestnuts, pears, stock and butter"
     caption: "Mise en place: guinea fowl, savoy cabbage, chestnuts, pears, stock and butter"
     session: Photo session 4 (November 2026)
   02-tokachka-stapka-2.webp:
+    order: 5
     alt: "Guinea fowl with chestnuts and pears: Removing the breasts from the guinea fowl on the board"
     caption: Removing the breasts from the guinea fowl on the board
     session: Photo session 4 (November 2026)
   03-tokachka-stapka-3.webp:
+    order: 14
     alt: "Guinea fowl with chestnuts and pears: Jointed guinea fowl breasts and legs, laid out for cooking"
     caption: Jointed guinea fowl breasts and legs, laid out for cooking
     session: Photo session 4 (November 2026)
   04-tokachka-stapka-4.webp:
+    order: 18
     alt: "Guinea fowl with chestnuts and pears: Guinea fowl roast-bone sauce reducing in a copper pan"
     caption: Guinea fowl roast-bone sauce reducing in a copper pan
     session: Photo session 4 (November 2026)
   05-tokachka-stapka-5.webp:
+    order: 17
     alt: "Guinea fowl with chestnuts and pears: Chestnut purée, savoy cabbage and pears, prepared for the plate"
     caption: Chestnut purée, savoy cabbage and pears, prepared for the plate
     session: Photo session 4 (November 2026)
   06-tokachka-stapka-6.webp:
+    order: 13
     alt: "Guinea fowl with chestnuts and pears: The garnishes: savoy cabbage, pears, chestnut purée and a roasted leg"
     caption: "The garnishes: savoy cabbage, pears, chestnut purée and a roasted leg"
     session: Photo session 4 (November 2026)
   07-tokachka-stapka-7.webp:
+    order: 15
     alt: "Guinea fowl with chestnuts and pears: Guinea fowl breasts sprinkled with chestnut crumble before searing"
     caption: Guinea fowl breasts sprinkled with chestnut crumble before searing
     session: Photo session 4 (November 2026)
   08-tokachka-stapka-8.webp:
+    order: 12
     alt: "Guinea fowl with chestnuts and pears: Guinea fowl breasts basted with butter and thyme in the pan"
     caption: Guinea fowl breasts basted with butter and thyme in the pan
     session: Photo session 4 (November 2026)
   09-tokachka-stapka-9.webp:
+    order: 9
     alt: "Guinea fowl with chestnuts and pears: Whisking cold butter into the sauce in a copper pan"
     caption: Whisking cold butter into the sauce in a copper pan
     session: Photo session 4 (November 2026)
   10-tokachka-stapka-10.webp:
+    order: 24
     alt: "Guinea fowl with chestnuts and pears: Plating the guinea fowl with tweezers"
     caption: Plating the guinea fowl with tweezers
     session: Photo session 4 (November 2026)
   11-dopalnitelen-1.webp:
+    order: 3
     alt: "Guinea fowl with chestnuts and pears: Finished plate: guinea fowl with pears, chestnuts and savoy cabbage"
     caption: "Finished plate: guinea fowl with pears, chestnuts and savoy cabbage"
     session: Photo session 4 (November 2026)
   12-dopalnitelen-2.webp:
+    order: 11
     alt: "Guinea fowl with chestnuts and pears: Guinea fowl breast and leg on chestnut purée with sauce"
     caption: Guinea fowl breast and leg on chestnut purée with sauce
     session: Photo session 4 (November 2026)
   13-dopalnitelen-3.webp:
+    order: 1
     alt: "Guinea fowl with chestnuts and pears: Guinea fowl with chestnut purée – another angle of the finished plate"
     caption: Guinea fowl with chestnut purée – another angle of the finished plate
     session: Photo session 4 (November 2026)
   14-dopalnitelen-4.webp:
+    order: 4
     alt: "Guinea fowl with chestnuts and pears: Mise en place: breasts, legs, cabbage, pears and chestnuts"
     caption: "Mise en place: breasts, legs, cabbage, pears and chestnuts"
     session: Photo session 4 (November 2026)
   15-dopalnitelen-5.webp:
+    order: 6
     alt: "Guinea fowl with chestnuts and pears: Mise en place for the guinea fowl with pears, chestnuts and stock"
     caption: Mise en place for the guinea fowl with pears, chestnuts and stock
     session: Photo session 4 (November 2026)
   16-dopalnitelen-6.webp:
+    order: 16
     alt: "Guinea fowl with chestnuts and pears: The breasts in the pan with butter, garlic and thyme"
     caption: The breasts in the pan with butter, garlic and thyme
     session: Photo session 4 (November 2026)
   17-dopalnitelen-7.webp:
+    order: 25
     alt: "Guinea fowl with chestnuts and pears: Close-up of the crisp skin and pearly meat of the breast"
     caption: Close-up of the crisp skin and pearly meat of the breast
     session: Photo session 4 (November 2026)
   18-dopalnitelen-8.webp:
+    order: 26
     alt: "Guinea fowl with chestnuts and pears: Close-up of the guinea fowl with crumble, pear and sauce"
     caption: Close-up of the guinea fowl with crumble, pear and sauce
     session: Photo session 4 (November 2026)
   19-gotovo-yastie.webp:
+    order: 19
     alt: "Guinea fowl with chestnuts and pears: Guinea fowl breast with chestnut crumble, glazed leg, chestnut purée, pears and savoy cabbage"
     caption: Guinea fowl breast with chestnut crumble, glazed leg, chestnut purée, pears and savoy cabbage
     session: Photo session 4 (November 2026)
   20-dopalnitelen-9.webp:
+    order: 7
     alt: "Guinea fowl with chestnuts and pears: The ingredients: guinea fowl, chestnuts, pears, Savoy cabbage"
     caption: "The ingredients: guinea fowl, chestnuts, pears, Savoy cabbage"
     session: Photo session 5 (November 2026)
   21-dopalnitelen-10.webp:
+    order: 8
     alt: "Guinea fowl with chestnuts and pears: Mise en place: breasts and legs, cabbage, chestnuts and pears"
     caption: "Mise en place: breasts and legs, cabbage, chestnuts and pears"
     session: Photo session 5 (November 2026)
   22-dopalnitelen-11.webp:
+    order: 10
     alt: "Guinea fowl with chestnuts and pears: Trimming the guinea fowl breasts"
     caption: "Trimming the guinea fowl breasts"
     session: Photo session 5 (November 2026)
   23-dopalnitelen-12.webp:
+    order: 20
     alt: "Guinea fowl with chestnuts and pears: Searing and butter-basting the breasts"
     caption: "Searing and butter-basting the breasts"
     session: Photo session 5 (November 2026)
   24-dopalnitelen-13.webp:
+    order: 21
     alt: "Guinea fowl with chestnuts and pears: Chestnut purée, cabbage and crisp leg confit"
     caption: "Chestnut purée, cabbage and crisp leg confit"
     session: Photo session 5 (November 2026)
   25-dopalnitelen-14.webp:
+    order: 22
     alt: "Guinea fowl with chestnuts and pears: Straining the roast poultry jus"
     caption: "Straining the roast poultry jus"
     session: Photo session 5 (November 2026)
   26-dopalnitelen-15.webp:
+    order: 23
     alt: "Guinea fowl with chestnuts and pears: Close-up of the breast with crisp skin"
     caption: "Close-up of the breast with crisp skin"
     session: Photo session 5 (November 2026)

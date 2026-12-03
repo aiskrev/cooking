@@ -30,50 +30,62 @@ difficulty: Advanced
 cover: 07-kambala-stapka-7.webp
 photos:
   01-kambala-stapka-1.webp:
+    order: 3
     alt: "Turbot with saffron hollandaise: Mise en place: whole turbot, leek, potatoes, lemon, caviar and wine"
     caption: "Mise en place: whole turbot, leek, potatoes, lemon, caviar and wine"
     session: Photo session 3 (November 2026)
   02-kambala-stapka-2.webp:
+    order: 4
     alt: "Turbot with saffron hollandaise: The chef filleting the turbot on a marble counter"
     caption: The chef filleting the turbot on a marble counter
     session: Photo session 3 (November 2026)
   03-kambala-stapka-3.webp:
+    order: 7
     alt: "Turbot with saffron hollandaise: Seasoning a fillet with thinly sliced lemon and butter"
     caption: Seasoning a fillet with thinly sliced lemon and butter
     session: Photo session 3 (November 2026)
   04-kambala-stapka-4.webp:
+    order: 8
     alt: "Turbot with saffron hollandaise: Turbot basted with butter and thyme in a pan"
     caption: Turbot basted with butter and thyme in a pan
     session: Photo session 3 (November 2026)
   05-kambala-stapka-5.webp:
+    order: 10
     alt: "Turbot with saffron hollandaise: Roasted leek and potato with herb oil"
     caption: Roasted leek and potato with herb oil
     session: Photo session 3 (November 2026)
   06-kambala-stapka-6.webp:
+    order: 11
     alt: "Turbot with saffron hollandaise: Saffron hollandaise whisked in a copper pot"
     caption: Saffron hollandaise whisked in a copper pot
     session: Photo session 3 (November 2026)
   07-kambala-stapka-7.webp:
+    order: 1
     alt: "Turbot with saffron hollandaise: A plated dish with leek, potatoes and the mise en place"
     caption: A plated dish with leek, potatoes and the mise en place
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 2
     alt: "Turbot with saffron hollandaise: Mise en place with turbot, butter and caviar"
     caption: Mise en place with turbot, butter and caviar
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 5
     alt: "Turbot with saffron hollandaise: Preparing the fish and the herbs on the counter"
     caption: Preparing the fish and the herbs on the counter
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 6
     alt: "Turbot with saffron hollandaise: Turbot fillet with salt and lemon"
     caption: Turbot fillet with salt and lemon
     session: Photo session 3 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 9
     alt: "Turbot with saffron hollandaise: Turbot seared until golden in a pan"
     caption: Turbot seared until golden in a pan
     session: Photo session 3 (November 2026)
   12-dopalnitelen-5.webp:
+    order: 12
     alt: "Turbot with saffron hollandaise: The saffron sauce – another frame"
     caption: The saffron sauce – another frame
     session: Photo session 3 (November 2026)

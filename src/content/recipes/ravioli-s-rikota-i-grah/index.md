@@ -24,21 +24,27 @@ difficulty: "сложна"
 cover: "06-ravioli-stapka-6.webp"
 photos:
   01-ravioli-stapka-1.webp:
+    order: 2
     alt: "Равиоли с рикота и грах: Съставките за равиолите"
     caption: "Съставките за равиолите"
   02-ravioli-stapka-2.webp:
+    order: 3
     alt: "Равиоли с рикота и грах: Разточване на тестото за паста"
     caption: "Разточване на тестото за паста"
   03-ravioli-stapka-3.webp:
+    order: 4
     alt: "Равиоли с рикота и грах: Оформяне на равиолите"
     caption: "Оформяне на равиолите"
   04-ravioli-stapka-4.webp:
+    order: 5
     alt: "Равиоли с рикота и грах: Варене на равиолите"
     caption: "Варене на равиолите"
   05-ravioli-stapka-5.webp:
+    order: 6
     alt: "Равиоли с рикота и грах: Кафявото масло в тигана"
     caption: "Кафявото масло в тигана"
   06-ravioli-stapka-6.webp:
+    order: 1
     alt: "Равиоли с рикота и грах: Равиолите, сервирани с граха"
     caption: "Равиолите, сервирани с граха"
 mise:

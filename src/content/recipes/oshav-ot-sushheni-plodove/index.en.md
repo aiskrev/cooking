@@ -29,33 +29,42 @@ difficulty: Easy
 cover: 09-gotovo-yastie.webp
 photos:
   01-oshav-stapka-1.webp:
+    order: 2
     alt: "Oshav: The ingredients: dried apples, pears, prunes and apricots"
     caption: "The ingredients: dried apples, pears, prunes and apricots"
   02-oshav-stapka-2.webp:
+    order: 5
     alt: "Oshav: Rinsing the dried fruit"
     caption: Rinsing the dried fruit
   03-oshav-stapka-3.webp:
+    order: 6
     alt: "Oshav: Arranging the fruit"
     caption: Arranging the fruit
   04-oshav-stapka-4.webp:
+    order: 3
     alt: "Oshav: Pouring in the water"
     caption: Pouring in the water
   05-oshav-stapka-5.webp:
+    order: 7
     alt: "Oshav: The oshav in the pot"
     caption: The oshav in the pot
   06-dopalnitelen-1.webp:
+    order: 4
     alt: "Oshav: The steaming oshav"
     caption: The steaming oshav
     session: Additional session
   07-dopalnitelen-2.webp:
+    order: 8
     alt: "Oshav: The oshav in a bowl"
     caption: The oshav in a bowl
     session: Additional session
   08-dopalnitelen-3.webp:
+    order: 9
     alt: "Oshav: The fruit up close"
     caption: The fruit up close
     session: Additional session
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Oshav: The finished oshav"
     caption: The finished oshav
 mise:

@@ -27,42 +27,52 @@ difficulty: Intermediate
 cover: 09-gotovo-yastie.webp
 photos:
   01-teleshka-stapka-1.webp:
+    order: 4
     alt: "Braised Veal Cheek: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-teleshka-stapka-2.webp:
+    order: 2
     alt: "Braised Veal Cheek: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-teleshka-stapka-3.webp:
+    order: 3
     alt: "Braised Veal Cheek: Veal cheek"
     caption: Veal cheek
     session: Photo session 7 (November 2026)
   04-teleshka-stapka-5.webp:
+    order: 9
     alt: "Braised Veal Cheek: Jerusalem artichoke and jus"
     caption: Jerusalem artichoke and jus
     session: Photo session 7 (November 2026)
   05-teleshka-stapka-6.webp:
+    order: 10
     alt: "Braised Veal Cheek: Glaze and serve"
     caption: Glaze and serve
     session: Photo session 7 (November 2026)
   06-dopalnitelen-1.webp:
+    order: 6
     alt: "Braised Veal Cheek: Trimming the cheek"
     caption: Trimming the cheek
     session: Photo session 7 (November 2026)
   07-dopalnitelen-2.webp:
+    order: 7
     alt: "Braised Veal Cheek: The glazed cheek"
     caption: The glazed cheek
     session: Photo session 7 (November 2026)
   08-dopalnitelen-3.webp:
+    order: 8
     alt: "Braised Veal Cheek: The cheek with purée and hazelnut"
     caption: The cheek with purée and hazelnut
     session: Photo session 7 (November 2026)
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Braised Veal Cheek: The finished veal cheek with Jerusalem artichoke"
     caption: The finished veal cheek with Jerusalem artichoke
     session: Photo session 7 (November 2026)
   10-dopalnitelen-4.webp:
+    order: 5
     alt: "Braised Veal Cheek with Jerusalem Artichoke, Madeira & Hazelnut: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"

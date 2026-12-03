@@ -28,38 +28,47 @@ difficulty: Intermediate
 cover: 09-gotovo-yastie.webp
 photos:
   01-vagyu-stapka-1.webp:
+    order: 2
     alt: "Charcoal-Grilled Wagyu: The ingredients"
     caption: The ingredients
     session: Photo session 8 (December 2026)
   02-vagyu-stapka-2.webp:
+    order: 4
     alt: "Charcoal-Grilled Wagyu: Mise en place"
     caption: Mise en place
     session: Photo session 8 (December 2026)
   03-vagyu-stapka-3.webp:
+    order: 5
     alt: "Charcoal-Grilled Wagyu: Prepare the meat"
     caption: Prepare the meat
     session: Photo session 8 (December 2026)
   04-vagyu-stapka-4.webp:
+    order: 7
     alt: "Charcoal-Grilled Wagyu: Char the leeks"
     caption: Char the leeks
     session: Photo session 8 (December 2026)
   05-vagyu-stapka-5.webp:
+    order: 6
     alt: "Charcoal-Grilled Wagyu: Grill the wagyu"
     caption: Grill the wagyu
     session: Photo session 8 (December 2026)
   06-vagyu-stapka-6.webp:
+    order: 9
     alt: "Charcoal-Grilled Wagyu: Make the sauce and serve"
     caption: Make the sauce and serve
     session: Photo session 8 (December 2026)
   07-dopalnitelen-1.webp:
+    order: 3
     alt: "Charcoal-Grilled Wagyu: Wagyu, leeks, wasabi and butter"
     caption: Wagyu, leeks, wasabi and butter
     session: Photo session 8 (December 2026)
   08-dopalnitelen-2.webp:
+    order: 8
     alt: "Charcoal-Grilled Wagyu: The leeks over the embers"
     caption: The leeks over the embers
     session: Photo session 8 (December 2026)
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Charcoal-Grilled Wagyu: The grilled wagyu, cut into thick pieces"
     caption: The grilled wagyu, cut into thick pieces
     session: Photo session 8 (December 2026)

@@ -25,117 +25,148 @@ difficulty: Advanced
 cover: 15-gotovo-yastie.webp
 photos:
   01-agneshko-stapka-1.webp:
+    order: 3
     alt: "Roast lamb with drob sarma: The ingredients for the lamb with drob sarma"
     caption: The ingredients for the lamb with drob sarma
   02-agneshko-stapka-2.webp:
+    order: 6
     alt: "Roast lamb with drob sarma: Seasoning the leg of lamb"
     caption: Seasoning the leg of lamb
   03-agneshko-stapka-3.webp:
+    order: 15
     alt: "Roast lamb with drob sarma: Searing the leg"
     caption: Searing the leg
   04-agneshko-stapka-4.webp:
+    order: 16
     alt: "Roast lamb with drob sarma: The leg roasting in the masonry oven"
     caption: The leg roasting in the masonry oven
   05-agneshko-stapka-5.webp:
+    order: 17
     alt: "Roast lamb with drob sarma: The liver, the rice and the herbs"
     caption: The liver, the rice and the herbs
   06-agneshko-stapka-7.webp:
+    order: 18
     alt: "Roast lamb with drob sarma: Reducing the roasting juices into a sauce"
     caption: Reducing the roasting juices into a sauce
   07-agneshko-stapka-8.webp:
+    order: 7
     alt: "Roast lamb with drob sarma: Carving the lamb"
     caption: Carving the lamb
   08-agneshko-stapka-9.webp:
+    order: 24
     alt: "Roast lamb with drob sarma: The lamb with drob sarma, served on a plate"
     caption: The lamb with drob sarma, served on a plate
   09-dopalnitelen-1.webp:
+    order: 2
     alt: "Roast lamb with drob sarma: The ingredients (first series)"
     caption: The ingredients (first series)
     session: Photo session 1 (June 2026)
   10-dopalnitelen-2.webp:
+    order: 4
     alt: "Roast lamb with drob sarma: The marinated leg in the tin (first series)"
     caption: The marinated leg in the tin (first series)
     session: Photo session 1 (June 2026)
   11-dopalnitelen-3.webp:
+    order: 13
     alt: "Roast lamb with drob sarma: Roasting under foil (first series)"
     caption: Roasting under foil (first series)
     session: Photo session 1 (June 2026)
   12-dopalnitelen-4.webp:
+    order: 5
     alt: "Roast lamb with drob sarma: The liver-and-rice filling (first series)"
     caption: The liver-and-rice filling (first series)
     session: Photo session 1 (June 2026)
   13-dopalnitelen-5.webp:
+    order: 14
     alt: "Roast lamb with drob sarma: Pouring the topping over the drob sarma (first series)"
     caption: Pouring the topping over the drob sarma (first series)
     session: Photo session 1 (June 2026)
   14-dopalnitelen-6.webp:
+    order: 23
     alt: "Roast lamb with drob sarma: The lamb with drob sarma, served (first series)"
     caption: The lamb with drob sarma, served (first series)
     session: Photo session 1 (June 2026)
   15-gotovo-yastie.webp:
+    order: 1
     alt: "Roast lamb with drob sarma: The finished dish"
     caption: The finished dish
   16-dopalnitelen-7.webp:
+    order: 19
     alt: "Roast lamb with drob sarma: Roast lamb with side dishes on a festive table (second photo session)"
     caption: Roast lamb with side dishes on a festive table (second photo session)
     session: Photo session 2 (May–June 2026)
   17-dopalnitelen-8.webp:
+    order: 20
     alt: "Roast lamb with drob sarma: Baked drob sarma with topping, yogurt and salad (second photo session)"
     caption: Baked drob sarma with topping, yogurt and salad (second photo session)
     session: Photo session 2 (May–June 2026)
   18-dopalnitelen-9.webp:
+    order: 21
     alt: "Roast lamb with drob sarma: The lamb and the drob sarma on the table (second photo session)"
     caption: The lamb and the drob sarma on the table (second photo session)
     session: Photo session 2 (May–June 2026)
   19-dopalnitelen-10.webp:
+    order: 25
     alt: "Roast lamb with drob sarma: The roast lamb up close (second photo session)"
     caption: The roast lamb up close (second photo session)
     session: Photo session 2 (May–June 2026)
   20-dopalnitelen-11.webp:
+    order: 26
     alt: "Roast lamb with drob sarma: A festive table with lamb, drob sarma and salads (second photo session)"
     caption: A festive table with lamb, drob sarma and salads (second photo session)
     session: Photo session 2 (May–June 2026)
   21-dopalnitelen-12.webp:
+    order: 8
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): Offal, rice, spring onion and eggs for the filling"
     caption: "Offal, rice, spring onion and eggs for the filling"
     session: "Additional session"
   22-dopalnitelen-13.webp:
+    order: 9
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): Offal, rice, spring onion and eggs for the filling (2)"
     caption: "Offal, rice, spring onion and eggs for the filling (2)"
     session: "Additional session"
   23-dopalnitelen-14.webp:
+    order: 10
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): Rinsing and cutting the livers"
     caption: "Rinsing and cutting the livers"
     session: "Additional session"
   24-dopalnitelen-15.webp:
+    order: 22
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): Sautéing with the rice"
     caption: "Sautéing with the rice"
     session: "Additional session"
   25-dopalnitelen-16.webp:
+    order: 11
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): Spreading the filling in the dish"
     caption: "Spreading the filling in the dish"
     session: "Additional session"
   26-dopalnitelen-17.webp:
+    order: 12
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): The egg and yogurt topping"
     caption: "The egg and yogurt topping"
     session: "Additional session"
   27-dopalnitelen-18.webp:
+    order: 27
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): The golden bake from the oven"
     caption: "The golden bake from the oven"
     session: "Additional session"
   28-dopalnitelen-19.webp:
+    order: 28
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): The golden bake from the oven (2)"
     caption: "The golden bake from the oven (2)"
     session: "Additional session"
   29-dopalnitelen-20.webp:
+    order: 29
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): A portion with yogurt sauce"
     caption: "A portion with yogurt sauce"
     session: "Additional session"
   30-dopalnitelen-21.webp:
+    order: 30
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): A portion with yogurt sauce (2)"
     caption: "A portion with yogurt sauce (2)"
     session: "Additional session"
   31-dopalnitelen-22.webp:
+    order: 31
     alt: "Roast Lamb with Drob Sarma (Liver and Rice Bake): An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"

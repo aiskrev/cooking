@@ -25,21 +25,27 @@ difficulty: Intermediate
 cover: 06-pileshko-stapka-6.webp
 photos:
   01-pileshko-stapka-1.webp:
+    order: 2
     alt: "Chicken breast with mushroom sauce: The ingredients for the chicken"
     caption: The ingredients for the chicken
   02-pileshko-stapka-2.webp:
+    order: 3
     alt: "Chicken breast with mushroom sauce: Seasoning the chicken"
     caption: Seasoning the chicken
   03-pileshko-stapka-3.webp:
+    order: 4
     alt: "Chicken breast with mushroom sauce: Searing the skin"
     caption: Searing the skin
   04-pileshko-stapka-4.webp:
+    order: 6
     alt: "Chicken breast with mushroom sauce: The chicken in the oven"
     caption: The chicken in the oven
   05-pileshko-stapka-5.webp:
+    order: 5
     alt: "Chicken breast with mushroom sauce: The mushroom sauce with the cream"
     caption: The mushroom sauce with the cream
   06-pileshko-stapka-6.webp:
+    order: 1
     alt: "Chicken breast with mushroom sauce: The chicken, served"
     caption: The chicken, served
 mise:

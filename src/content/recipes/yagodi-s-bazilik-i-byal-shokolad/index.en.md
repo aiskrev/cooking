@@ -29,42 +29,52 @@ difficulty: Intermediate
 cover: 07-yagodi-stapka-7.webp
 photos:
   01-yagodi-stapka-1.webp:
+    order: 2
     alt: "Strawberries with basil and white chocolate: Mise en place: strawberries, white chocolate, basil and flowers"
     caption: "Mise en place: strawberries, white chocolate, basil and flowers"
     session: Photo session 3 (November 2026)
   02-yagodi-stapka-2.webp:
+    order: 3
     alt: "Strawberries with basil and white chocolate: Mise en place: sorbet, strawberries, cream and jelly"
     caption: "Mise en place: sorbet, strawberries, cream and jelly"
     session: Photo session 3 (November 2026)
   03-yagodi-stapka-3.webp:
+    order: 4
     alt: "Strawberries with basil and white chocolate: Sliced strawberries and jelly"
     caption: Sliced strawberries and jelly
     session: Photo session 3 (November 2026)
   04-yagodi-stapka-4.webp:
+    order: 5
     alt: "Strawberries with basil and white chocolate: Strawberry sorbet in a mould"
     caption: Strawberry sorbet in a mould
     session: Photo session 3 (November 2026)
   05-yagodi-stapka-5.webp:
+    order: 6
     alt: "Strawberries with basil and white chocolate: White chocolate cream in a copper pot"
     caption: White chocolate cream in a copper pot
     session: Photo session 3 (November 2026)
   06-yagodi-stapka-6.webp:
+    order: 7
     alt: "Strawberries with basil and white chocolate: Basil oil and flowers"
     caption: Basil oil and flowers
     session: Photo session 3 (November 2026)
   07-yagodi-stapka-7.webp:
+    order: 1
     alt: "Strawberries with basil and white chocolate: Plating the strawberry dessert with tweezers"
     caption: Plating the strawberry dessert with tweezers
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Strawberries with basil and white chocolate: Strawberries and jelly – close-up"
     caption: Strawberries and jelly – close-up
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 9
     alt: "Strawberries with basil and white chocolate: The finished strawberry dessert"
     caption: The finished strawberry dessert
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 10
     alt: "Strawberries with basil and white chocolate: Strawberries with sorbet and cream – close-up"
     caption: Strawberries with sorbet and cream – close-up
     session: Photo session 3 (November 2026)

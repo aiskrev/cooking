@@ -66,42 +66,29 @@
       "batch": 11,
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "07-dopalnitelen-6.webp": {
-      "sourceName": "Rustic Eggplant Feast Still Life-6.webp",
-      "sourceSha256": "d73f50275f40502f5e2e046dfd07a040804415246b932a11dfc9d4c972bb0ec2",
-      "sourceIdx": 16472,
-      "sourceBytes": 1818260,
-      "sourceSize": "1122x1402",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "08-dopalnitelen-7.webp": {
-      "sourceName": "Rustic Mediterranean Eggplant Feast-10.webp",
-      "sourceSha256": "9bc70d0c7a93aba0fe7fb2e5de4922c5361e522300d5be75349931a55c3144c7",
-      "sourceIdx": 16476,
-      "sourceBytes": 1879468,
-      "sourceSize": "1122x1402",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
-    },
-    "09-dopalnitelen-8.webp": {
-      "sourceName": "Roasted Eggplant Mise-en-Scène-12.webp",
-      "sourceSha256": "67e1cea951dc049777e12ef7670f007160e605b92a9e2f9be63c0472621f5fe9",
-      "sourceIdx": 16478,
-      "sourceBytes": 1985086,
-      "sourceSize": "1122x1402",
-      "role": "extra",
-      "batch": 15,
-      "confidence": "MEDIUM",
-      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "b73d826eb84b67d9512ab52fae9f7d47e2356927f4bc185416525af854f45466",
   "excludedSources": [],
-  "importedAt": "2026-12-02T05:37:54.390Z"
+  "importedAt": "2026-12-02T05:37:54.390Z",
+  "removedDuplicates": [
+    {
+      "file": "07-dopalnitelen-6.webp",
+      "sourceName": "Rustic Eggplant Feast Still Life-6.webp",
+      "sourceSha256": "d73f50275f40502f5e2e046dfd07a040804415246b932a11dfc9d4c972bb0ec2",
+      "duplicateOf": "03-dopalnitelen-3.webp"
+    },
+    {
+      "file": "08-dopalnitelen-7.webp",
+      "sourceName": "Rustic Mediterranean Eggplant Feast-10.webp",
+      "sourceSha256": "9bc70d0c7a93aba0fe7fb2e5de4922c5361e522300d5be75349931a55c3144c7",
+      "duplicateOf": "04-dopalnitelen-4.webp"
+    },
+    {
+      "file": "09-dopalnitelen-8.webp",
+      "sourceName": "Roasted Eggplant Mise-en-Scène-12.webp",
+      "sourceSha256": "67e1cea951dc049777e12ef7670f007160e605b92a9e2f9be63c0472621f5fe9",
+      "duplicateOf": "05-dopalnitelen-5.webp"
+    }
+  ]
 }

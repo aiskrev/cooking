@@ -30,42 +30,52 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-elensko-stapka-1.webp:
+    order: 2
     alt: "Venison with endive and cherries: The ingredients: venison loin, cherries, endive and cocoa nibs"
     caption: "The ingredients: venison loin, cherries, endive and cocoa nibs"
     session: Photo session 6 (November 2026)
   02-elensko-stapka-2.webp:
+    order: 3
     alt: "Venison with endive and cherries: The portions of venison loin"
     caption: The portions of venison loin
     session: Photo session 6 (November 2026)
   03-elensko-stapka-3.webp:
+    order: 4
     alt: "Venison with endive and cherries: Removing the silverskin"
     caption: Removing the silverskin
     session: Photo session 6 (November 2026)
   04-elensko-stapka-4.webp:
+    order: 5
     alt: "Venison with endive and cherries: Searing the loin"
     caption: Searing the loin
     session: Photo session 6 (November 2026)
   05-elensko-stapka-5.webp:
+    order: 8
     alt: "Venison with endive and cherries: Basting with foaming butter"
     caption: Basting with foaming butter
     session: Photo session 6 (November 2026)
   06-elensko-stapka-6.webp:
+    order: 6
     alt: "Venison with endive and cherries: Caramelising the endive"
     caption: Caramelising the endive
     session: Photo session 6 (November 2026)
   07-elensko-stapka-7.webp:
+    order: 7
     alt: "Venison with endive and cherries: The red wine sauce with cherries"
     caption: The red wine sauce with cherries
     session: Photo session 6 (November 2026)
   08-elensko-stapka-8.webp:
+    order: 10
     alt: "Venison with endive and cherries: Spooning over the sauce while plating"
     caption: Spooning over the sauce while plating
     session: Photo session 6 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 9
     alt: "Venison with endive and cherries: Venison loin with endive and cherry sauce"
     caption: Venison loin with endive and cherry sauce
     session: Photo session 6 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Venison with endive and cherries: The finished dish: pink venison loin with endive and cherries"
     caption: "The finished dish: pink venison loin with endive and cherries"
     session: Photo session 6 (November 2026)

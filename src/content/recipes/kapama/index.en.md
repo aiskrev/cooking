@@ -26,33 +26,43 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-kapama-stapka-1.webp:
+    order: 2
     alt: "Kapama: The ingredients for the kapama"
     caption: The ingredients for the kapama
   02-kapama-stapka-2.webp:
+    order: 3
     alt: "Kapama: Cutting the meats"
     caption: Cutting the meats
   03-kapama-stapka-3.webp:
+    order: 4
     alt: "Kapama: Cutting the sauerkraut"
     caption: Cutting the sauerkraut
   04-kapama-stapka-4.webp:
+    order: 6
     alt: "Kapama: The cabbage with paprika on the bottom of the guvech"
     caption: The cabbage with paprika on the bottom of the guvech
   05-kapama-stapka-5.webp:
+    order: 8
     alt: "Kapama: The meats arranged on the cabbage"
     caption: The meats arranged on the cabbage
   06-kapama-stapka-6.webp:
+    order: 7
     alt: "Kapama: Pouring in the red wine"
     caption: Pouring in the red wine
   07-kapama-stapka-7.webp:
+    order: 5
     alt: "Kapama: The guvech in the oven"
     caption: The guvech in the oven
   08-kapama-stapka-8.webp:
+    order: 10
     alt: "Kapama: Steam escaping when the lid is lifted"
     caption: Steam escaping when the lid is lifted
   09-kapama-stapka-9.webp:
+    order: 9
     alt: "Kapama: The kapama, served on a plate"
     caption: The kapama, served on a plate
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Kapama: The finished dish"
     caption: The finished dish
 mise:

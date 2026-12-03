@@ -32,72 +32,92 @@ difficulty: Easy
 cover: 10-gotovo-yastie.webp
 photos:
   01-pileshka-stapka-1.webp:
+    order: 2
     alt: "Chicken soup: The ingredients: chicken, onion, carrot, celery, vermicelli, yoghurt, egg and lemon"
     caption: "The ingredients: chicken, onion, carrot, celery, vermicelli, yoghurt, egg and lemon"
   02-pileshka-stapka-2.webp:
+    order: 3
     alt: "Chicken soup: Mise en place: chopped vegetables, vermicelli and the liaison ingredients"
     caption: "Mise en place: chopped vegetables, vermicelli and the liaison ingredients"
   03-pileshka-stapka-3.webp:
+    order: 10
     alt: "Chicken soup: Simmering the chicken and skimming the foam"
     caption: Simmering the chicken and skimming the foam
   04-pileshka-stapka-4.webp:
+    order: 11
     alt: "Chicken soup: The soup with the vegetables and vermicelli"
     caption: The soup with the vegetables and vermicelli
   05-pileshka-stapka-5.webp:
+    order: 12
     alt: "Chicken soup: Shredding the chicken"
     caption: Shredding the chicken
   06-pileshka-stapka-6.webp:
+    order: 6
     alt: "Chicken soup: Tempering the liaison with hot stock"
     caption: Tempering the liaison with hot stock
   07-pileshka-stapka-7.webp:
+    order: 7
     alt: "Chicken soup: The thickened soup – smooth and velvety"
     caption: The thickened soup – smooth and velvety
   08-pileshka-stapka-8.webp:
+    order: 8
     alt: "Chicken soup: Ladling the soup into a bowl"
     caption: Ladling the soup into a bowl
   09-pileshka-stapka-9.webp:
+    order: 9
     alt: "Chicken soup: Lemon and parsley to finish"
     caption: Lemon and parsley to finish
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Chicken soup: The finished chicken soup with liaison, lemon and parsley"
     caption: The finished chicken soup with liaison, lemon and parsley
   11-dopalnitelen-1.webp:
+    order: 4
     alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Chicken thighs and vegetables for the soup"
     caption: "Chicken thighs and vegetables for the soup"
     session: "Additional session"
   12-dopalnitelen-2.webp:
+    order: 5
     alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Chicken thighs and vegetables for the soup (2)"
     caption: "Chicken thighs and vegetables for the soup (2)"
     session: "Additional session"
   13-dopalnitelen-3.webp:
+    order: 13
     alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: The soup simmers in a clay pot"
     caption: "The soup simmers in a clay pot"
     session: "Additional session"
   14-dopalnitelen-4.webp:
+    order: 14
     alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: The chicken soup in the pot"
     caption: "The chicken soup in the pot"
     session: "Additional session"
   15-dopalnitelen-5.webp:
+    order: 15
     alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Shredding the cooked chicken"
     caption: "Shredding the cooked chicken"
     session: "Additional session"
   16-dopalnitelen-6.webp:
+    order: 16
     alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Making the egg and yogurt liaison"
     caption: "Making the egg and yogurt liaison"
     session: "Additional session"
   17-dopalnitelen-7.webp:
+    order: 20
     alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: The soup up close"
     caption: "The soup up close"
     session: "Additional session"
   18-dopalnitelen-8.webp:
+    order: 17
     alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Serving the soup with the liaison"
     caption: "Serving the soup with the liaison"
     session: "Additional session"
   19-dopalnitelen-9.webp:
+    order: 18
     alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: Serving the soup with the liaison (2)"
     caption: "Serving the soup with the liaison (2)"
     session: "Additional session"
   20-dopalnitelen-10.webp:
+    order: 19
     alt: "Bulgarian Chicken Soup with Egg-and-Yoghurt Liaison: A bowl of soup with lemon"
     caption: "A bowl of soup with lemon"
     session: "Additional session"

@@ -30,50 +30,62 @@ difficulty: Intermediate
 cover: 09-gotovo-yastie.webp
 photos:
   01-nasledstveni-stapka-1.webp:
+    order: 2
     alt: "Heirloom tomato with watermelon: The ingredients: heirloom tomatoes, watermelon, feta and olives"
     caption: "The ingredients: heirloom tomatoes, watermelon, feta and olives"
     session: Photo session 7 (November 2026)
   02-nasledstveni-stapka-2.webp:
+    order: 3
     alt: "Heirloom tomato with watermelon: Mise en place: watermelon, tomatoes, feta and olives"
     caption: "Mise en place: watermelon, tomatoes, feta and olives"
     session: Photo session 7 (November 2026)
   03-nasledstveni-stapka-3.webp:
+    order: 8
     alt: "Heirloom tomato with watermelon: The tomato water draining through muslin"
     caption: The tomato water draining through muslin
     session: Photo session 7 (November 2026)
   04-nasledstveni-stapka-4.webp:
+    order: 7
     alt: "Heirloom tomato with watermelon: Cutting the watermelon and tomatoes"
     caption: Cutting the watermelon and tomatoes
     session: Photo session 7 (November 2026)
   05-nasledstveni-stapka-5.webp:
+    order: 11
     alt: "Heirloom tomato with watermelon: Watermelon cubes and tomatoes"
     caption: Watermelon cubes and tomatoes
     session: Photo session 7 (November 2026)
   06-nasledstveni-stapka-6.webp:
+    order: 9
     alt: "Heirloom tomato with watermelon: Tomatoes and olives in a pan"
     caption: Tomatoes and olives in a pan
     session: Photo session 7 (November 2026)
   07-nasledstveni-stapka-7.webp:
+    order: 12
     alt: "Heirloom tomato with watermelon: The plated dish with tomato water"
     caption: The plated dish with tomato water
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 10
     alt: "Heirloom tomato with watermelon: The tomatoes and olives in the pan"
     caption: The tomatoes and olives in the pan
     session: Photo session 7 (November 2026)
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Heirloom tomato with watermelon: The finished dish: tomatoes, watermelon, feta and tomato water"
     caption: "The finished dish: tomatoes, watermelon, feta and tomato water"
     session: Photo session 7 (November 2026)
   10-dopalnitelen-2.webp:
+    order: 4
     alt: "Heirloom Tomato with Watermelon, Aged Feta, Black Olive and Tomato Water: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   11-dopalnitelen-3.webp:
+    order: 5
     alt: "Heirloom Tomato with Watermelon, Aged Feta, Black Olive and Tomato Water: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   12-dopalnitelen-4.webp:
+    order: 6
     alt: "Heirloom Tomato with Watermelon, Aged Feta, Black Olive and Tomato Water: Clarifying the tomato water"
     caption: "Clarifying the tomato water"
     session: "Additional session"

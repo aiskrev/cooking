@@ -28,50 +28,62 @@ difficulty: Intermediate
 cover: 08-kruscha-stapka-8.webp
 photos:
   01-kruscha-stapka-1.webp:
+    order: 2
     alt: "Saffron-poached pear: Mise en place: pears, saffron, vanilla, almonds and butter"
     caption: "Mise en place: pears, saffron, vanilla, almonds and butter"
     session: Photo session 3 (November 2026)
   02-kruscha-stapka-2.webp:
+    order: 3
     alt: "Saffron-poached pear: A pear and almonds beside vanilla and saffron"
     caption: A pear and almonds beside vanilla and saffron
     session: Photo session 3 (November 2026)
   03-kruscha-stapka-3.webp:
+    order: 5
     alt: "Saffron-poached pear: Golden syrup with saffron and a pear"
     caption: Golden syrup with saffron and a pear
     session: Photo session 3 (November 2026)
   04-kruscha-stapka-4.webp:
+    order: 7
     alt: "Saffron-poached pear: A pear poached in saffron syrup in a copper pot"
     caption: A pear poached in saffron syrup in a copper pot
     session: Photo session 3 (November 2026)
   05-kruscha-stapka-5.webp:
+    order: 6
     alt: "Saffron-poached pear: Glazing a pear with a spoon"
     caption: Glazing a pear with a spoon
     session: Photo session 3 (November 2026)
   06-kruscha-stapka-6.webp:
+    order: 11
     alt: "Saffron-poached pear: Vanilla cream whisked in a copper pot"
     caption: Vanilla cream whisked in a copper pot
     session: Photo session 3 (November 2026)
   07-kruscha-stapka-7.webp:
+    order: 9
     alt: "Saffron-poached pear: Almond praline poured onto a tray"
     caption: Almond praline poured onto a tray
     session: Photo session 3 (November 2026)
   08-kruscha-stapka-8.webp:
+    order: 1
     alt: "Saffron-poached pear: Plating the pear with vanilla cream"
     caption: Plating the pear with vanilla cream
     session: Photo session 3 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 8
     alt: "Saffron-poached pear: A pear in a copper pot – close-up"
     caption: A pear in a copper pot – close-up
     session: Photo session 3 (November 2026)
   10-dopalnitelen-2.webp:
+    order: 4
     alt: "Saffron-poached pear: Saffron, a pear and a bowl of syrup"
     caption: Saffron, a pear and a bowl of syrup
     session: Photo session 3 (November 2026)
   11-dopalnitelen-3.webp:
+    order: 10
     alt: "Saffron-poached pear: Caramel almond praline – close-up"
     caption: Caramel almond praline – close-up
     session: Photo session 3 (November 2026)
   12-dopalnitelen-4.webp:
+    order: 12
     alt: "Saffron-poached pear: A vanilla quenelle with a caramel tuile"
     caption: A vanilla quenelle with a caramel tuile
     session: Photo session 3 (November 2026)

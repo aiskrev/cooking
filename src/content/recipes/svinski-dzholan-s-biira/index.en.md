@@ -24,21 +24,27 @@ difficulty: Intermediate
 cover: 05-svinski-stapka-5.webp
 photos:
   01-svinski-stapka-1.webp:
+    order: 2
     alt: "Pork knuckle with beer: The ingredients for the pork knuckle"
     caption: The ingredients for the pork knuckle
   02-svinski-stapka-2.webp:
+    order: 3
     alt: "Pork knuckle with beer: Rubbing the knuckle with the spices"
     caption: Rubbing the knuckle with the spices
   03-svinski-stapka-3.webp:
+    order: 4
     alt: "Pork knuckle with beer: The vegetables in the clay pot"
     caption: The vegetables in the clay pot
   04-svinski-stapka-4.webp:
+    order: 5
     alt: "Pork knuckle with beer: Pouring in the beer"
     caption: Pouring in the beer
   05-svinski-stapka-5.webp:
+    order: 1
     alt: "Pork knuckle with beer: The roasted knuckle"
     caption: The roasted knuckle
   06-svinski-stapka-6.webp:
+    order: 6
     alt: "Pork knuckle with beer: The knuckle, served with mash and beer"
     caption: The knuckle, served with mash and beer
 mise:

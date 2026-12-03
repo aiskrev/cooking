@@ -28,54 +28,67 @@ difficulty: Intermediate
 cover: 13-gotovo-yastie.webp
 photos:
   01-byala-stapka-1.webp:
+    order: 4
     alt: "White asparagus with morels: Mise en place: white asparagus, morels, hazelnuts, butter, wine and tarragon"
     caption: "Mise en place: white asparagus, morels, hazelnuts, butter, wine and tarragon"
     session: Photo session 3 (November 2026)
   02-byala-stapka-2.webp:
+    order: 5
     alt: "White asparagus with morels: Peeling white asparagus with a peeler"
     caption: Peeling white asparagus with a peeler
     session: Photo session 3 (November 2026)
   03-byala-stapka-3.webp:
+    order: 6
     alt: "White asparagus with morels: Peeled asparagus, morels and tarragon on the board"
     caption: Peeled asparagus, morels and tarragon on the board
     session: Photo session 3 (November 2026)
   04-byala-stapka-4.webp:
+    order: 8
     alt: "White asparagus with morels: White asparagus cooked in butter and water"
     caption: White asparagus cooked in butter and water
     session: Photo session 3 (November 2026)
   05-byala-stapka-5.webp:
+    order: 11
     alt: "White asparagus with morels: Morels seared in butter with tarragon"
     caption: Morels seared in butter with tarragon
     session: Photo session 3 (November 2026)
   06-byala-stapka-6.webp:
+    order: 12
     alt: "White asparagus with morels: Creamy morel sauce, whisked"
     caption: Creamy morel sauce, whisked
     session: Photo session 3 (November 2026)
   07-byala-stapka-7.webp:
+    order: 9
     alt: "White asparagus with morels: White asparagus with butter and tarragon in a pan"
     caption: White asparagus with butter and tarragon in a pan
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 2
     alt: "White asparagus with morels: Mise en place with white asparagus, morels and wine"
     caption: Mise en place with white asparagus, morels and wine
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 7
     alt: "White asparagus with morels: Pouring wine over morels in a copper pot"
     caption: Pouring wine over morels in a copper pot
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 3
     alt: "White asparagus with morels: White asparagus, morels and hazelnuts on a dark counter"
     caption: White asparagus, morels and hazelnuts on a dark counter
     session: Photo session 3 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 10
     alt: "White asparagus with morels: Buttery morels with fresh herbs"
     caption: Buttery morels with fresh herbs
     session: Photo session 3 (November 2026)
   12-dopalnitelen-5.webp:
+    order: 13
     alt: "White asparagus with morels: Morels in a creamy sauce in a copper pot"
     caption: Morels in a creamy sauce in a copper pot
     session: Photo session 3 (November 2026)
   13-gotovo-yastie.webp:
+    order: 1
     alt: "White asparagus with morels: White asparagus with butter and morels"
     caption: White asparagus with butter and morels
     session: Photo session 3 (November 2026)

@@ -26,6 +26,7 @@ difficulty: Advanced
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Pavlova with berries: Pavlova with fruit, cream and passion fruit"
     caption: Pavlova with fruit, cream and passion fruit
 mise:

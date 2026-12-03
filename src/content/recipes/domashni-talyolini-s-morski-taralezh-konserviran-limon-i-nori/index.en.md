@@ -29,42 +29,52 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-domashni-stapka-1.webp:
+    order: 2
     alt: "Tagliolini with sea urchin: The ingredients: flour, eggs, sea urchin, nori and butter"
     caption: "The ingredients: flour, eggs, sea urchin, nori and butter"
     session: Photo session 7 (November 2026)
   02-domashni-stapka-2.webp:
+    order: 3
     alt: "Tagliolini with sea urchin: Mise en place: sea urchin, lemon, nori and butter"
     caption: "Mise en place: sea urchin, lemon, nori and butter"
     session: Photo session 7 (November 2026)
   03-domashni-stapka-3.webp:
+    order: 4
     alt: "Tagliolini with sea urchin: Rolling and cutting the tagliolini"
     caption: Rolling and cutting the tagliolini
     session: Photo session 7 (November 2026)
   04-domashni-stapka-4.webp:
+    order: 6
     alt: "Tagliolini with sea urchin: Cutting the preserved lemon"
     caption: Cutting the preserved lemon
     session: Photo session 7 (November 2026)
   05-domashni-stapka-5.webp:
+    order: 7
     alt: "Tagliolini with sea urchin: Mounting the reduction with cold butter"
     caption: Mounting the reduction with cold butter
     session: Photo session 7 (November 2026)
   06-domashni-stapka-6.webp:
+    order: 5
     alt: "Tagliolini with sea urchin: Tossing the pasta in the emulsion"
     caption: Tossing the pasta in the emulsion
     session: Photo session 7 (November 2026)
   07-domashni-stapka-7.webp:
+    order: 9
     alt: "Tagliolini with sea urchin: Placing the sea-urchin lobes on the pasta"
     caption: Placing the sea-urchin lobes on the pasta
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Tagliolini with sea urchin: Close-up: tagliolini in the sea-urchin emulsion"
     caption: "Close-up: tagliolini in the sea-urchin emulsion"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Tagliolini with sea urchin: The finished dish up close"
     caption: The finished dish up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Tagliolini with sea urchin: The finished dish: tagliolini with sea urchin, lemon and nori"
     caption: "The finished dish: tagliolini with sea urchin, lemon and nori"
     session: Photo session 7 (November 2026)

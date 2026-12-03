@@ -31,42 +31,52 @@ difficulty: Advanced
 cover: 09-dopalnitelen-1.webp
 photos:
   01-riba-stapka-1.webp:
+    order: 2
     alt: "John Dory with king crab: The ingredients: John Dory fillets, king crab and celery"
     caption: "The ingredients: John Dory fillets, king crab and celery"
     session: Photo session 6 (November 2026)
   02-riba-stapka-2.webp:
+    order: 3
     alt: "John Dory with king crab: Seasoning the fillets"
     caption: Seasoning the fillets
     session: Photo session 6 (November 2026)
   03-riba-stapka-3.webp:
+    order: 5
     alt: "John Dory with king crab: Whisking the orange shellfish sauce"
     caption: Whisking the orange shellfish sauce
     session: Photo session 6 (November 2026)
   04-riba-stapka-4.webp:
+    order: 8
     alt: "John Dory with king crab: The crab meat, celeriac purée and glazed celery sticks"
     caption: The crab meat, celeriac purée and glazed celery sticks
     session: Photo session 6 (November 2026)
   05-riba-stapka-5.webp:
+    order: 4
     alt: "John Dory with king crab: Drying the skin"
     caption: Drying the skin
     session: Photo session 6 (November 2026)
   06-riba-stapka-6.webp:
+    order: 7
     alt: "John Dory with king crab: Searing the fish skin side down"
     caption: Searing the fish skin side down
     session: Photo session 6 (November 2026)
   07-riba-stapka-7.webp:
+    order: 6
     alt: "John Dory with king crab: Close-up: crisp skin and moist flesh"
     caption: "Close-up: crisp skin and moist flesh"
     session: Photo session 6 (November 2026)
   08-riba-stapka-8.webp:
+    order: 9
     alt: "John Dory with king crab: Plating with tweezers"
     caption: Plating with tweezers
     session: Photo session 6 (November 2026)
   09-dopalnitelen-1.webp:
+    order: 1
     alt: "John Dory with king crab: The finished plate with fish, crab and sauce"
     caption: The finished plate with fish, crab and sauce
     session: Photo session 6 (November 2026)
   10-gotovo-yastie.webp:
+    order: 10
     alt: "John Dory with king crab: The finished dish: John Dory with crab, celery and shellfish sauce"
     caption: "The finished dish: John Dory with crab, celery and shellfish sauce"
     session: Photo session 6 (November 2026)

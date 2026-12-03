@@ -26,6 +26,7 @@ difficulty: Advanced
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Salmon Wellington: Sliced salmon Wellington with spinach, butter sauce and green beans"
     caption: Sliced salmon Wellington with spinach, butter sauce and green beans
 mise:

@@ -30,62 +30,77 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-dagova-stapka-1.webp:
+    order: 4
     alt: "Rainbow trout with sorrel: The ingredients: rainbow trout, sorrel, almonds, roe and potatoes"
     caption: "The ingredients: rainbow trout, sorrel, almonds, roe and potatoes"
     session: Photo session 7 (November 2026)
   02-dagova-stapka-2.webp:
+    order: 3
     alt: "Rainbow trout with sorrel: Mise en place: trout, almonds, roe and butter"
     caption: "Mise en place: trout, almonds, roe and butter"
     session: Photo session 7 (November 2026)
   03-dagova-stapka-3.webp:
+    order: 2
     alt: "Rainbow trout with sorrel: Filleting the trout"
     caption: Filleting the trout
     session: Photo session 7 (November 2026)
   04-dagova-stapka-4.webp:
+    order: 12
     alt: "Rainbow trout with sorrel: Potato purée and almonds"
     caption: Potato purée and almonds
     session: Photo session 7 (November 2026)
   05-dagova-stapka-5.webp:
+    order: 11
     alt: "Rainbow trout with sorrel: The trout searing skin-side down"
     caption: The trout searing skin-side down
     session: Photo session 7 (November 2026)
   06-dagova-stapka-6.webp:
+    order: 13
     alt: "Rainbow trout with sorrel: The sorrel sauce"
     caption: The sorrel sauce
     session: Photo session 7 (November 2026)
   07-dopalnitelen-1.webp:
+    order: 14
     alt: "Rainbow trout with sorrel: The fillets ready for cooking"
     caption: The fillets ready for cooking
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 10
     alt: "Rainbow trout with sorrel: Basting the trout with butter"
     caption: Basting the trout with butter
     session: Photo session 7 (November 2026)
   09-dopalnitelen-3.webp:
+    order: 15
     alt: "Rainbow trout with sorrel: The brown butter and sorrel"
     caption: The brown butter and sorrel
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Rainbow trout with sorrel: The finished dish: trout with almonds and brown butter"
     caption: "The finished dish: trout with almonds and brown butter"
     session: Photo session 7 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 5
     alt: "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-5.webp:
+    order: 9
     alt: "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe: Preparing the ingredients"
     caption: "Preparing the ingredients"
     session: "Additional session"
   13-dopalnitelen-6.webp:
+    order: 6
     alt: "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   14-dopalnitelen-7.webp:
+    order: 7
     alt: "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   15-dopalnitelen-8.webp:
+    order: 8
     alt: "Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"

@@ -28,10 +28,12 @@ difficulty: Intermediate
 cover: 02-gotovo-yastie.webp
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Lamb cutlets: Photograph from the post (2)"
     caption: Photograph from the post (2)
     session: Photo session 7 (November 2026)
   02-gotovo-yastie.webp:
+    order: 1
     alt: "Lamb cutlets: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)

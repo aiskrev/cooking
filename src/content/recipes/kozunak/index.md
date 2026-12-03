@@ -24,24 +24,31 @@ difficulty: "сложна"
 cover: "06-kozunak-stapka-6.webp"
 photos:
   01-kozunak-stapka-1.webp:
+    order: 2
     alt: "Козунак: Съставките за козунака"
     caption: "Съставките за козунака"
   02-kozunak-stapka-2.webp:
+    order: 3
     alt: "Козунак: Активираната мая"
     caption: "Активираната мая"
   03-kozunak-stapka-3.webp:
+    order: 4
     alt: "Козунак: Месене на тестото с жълтъците"
     caption: "Месене на тестото с жълтъците"
   04-kozunak-stapka-4.webp:
+    order: 5
     alt: "Козунак: Втасалото тесто"
     caption: "Втасалото тесто"
   05-kozunak-stapka-5.webp:
+    order: 6
     alt: "Козунак: Намазване на козунака"
     caption: "Намазване на козунака"
   06-kozunak-stapka-6.webp:
+    order: 1
     alt: "Козунак: Готовият козунак"
     caption: "Готовият козунак"
   07-dopalnitelen-1.webp:
+    order: 7
     alt: "Козунак: Разчупен плетен козунак (втора фотосесия)"
     caption: "Разчупен плетен козунак (втора фотосесия)"
     session: "Фотосесия 2 (май–юни 2026)"

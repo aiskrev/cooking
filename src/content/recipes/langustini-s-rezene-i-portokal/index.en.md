@@ -27,42 +27,52 @@ difficulty: Advanced
 cover: 09-dopalnitelen-2.webp
 photos:
   01-langustini-stapka-1.webp:
+    order: 2
     alt: "Langoustines with fennel and orange: Mise en place: langoustines, fennel, orange, shallot and cognac"
     caption: "Mise en place: langoustines, fennel, orange, shallot and cognac"
     session: Photo session 3 (November 2026)
   02-langustini-stapka-2.webp:
+    order: 3
     alt: "Langoustines with fennel and orange: Mise en place of peeled tails on trays and fennel"
     caption: Mise en place of peeled tails on trays and fennel
     session: Photo session 3 (November 2026)
   03-langustini-stapka-3.webp:
+    order: 4
     alt: "Langoustines with fennel and orange: Peeling the langoustines on the board"
     caption: Peeling the langoustines on the board
     session: Photo session 3 (November 2026)
   04-langustini-stapka-4.webp:
+    order: 5
     alt: "Langoustines with fennel and orange: Roasted shells and vegetables in a large tray"
     caption: Roasted shells and vegetables in a large tray
     session: Photo session 3 (November 2026)
   05-langustini-stapka-5.webp:
+    order: 6
     alt: "Langoustines with fennel and orange: Langoustines in a pan with fennel"
     caption: Langoustines in a pan with fennel
     session: Photo session 3 (November 2026)
   06-langustini-stapka-6.webp:
+    order: 7
     alt: "Langoustines with fennel and orange: Orange sauce in a copper pot"
     caption: Orange sauce in a copper pot
     session: Photo session 3 (November 2026)
   07-langustini-stapka-7.webp:
+    order: 9
     alt: "Langoustines with fennel and orange: Plating langoustines with tweezers and sauce"
     caption: Plating langoustines with tweezers and sauce
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Langoustines with fennel and orange: Close-up of a langoustine with a glaze"
     caption: Close-up of a langoustine with a glaze
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 1
     alt: "Langoustines with fennel and orange: A finished plate of langoustines"
     caption: A finished plate of langoustines
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 10
     alt: "Langoustines with fennel and orange: Close-up of a langoustine with orange and fennel"
     caption: Close-up of a langoustine with orange and fennel
     session: Photo session 3 (November 2026)

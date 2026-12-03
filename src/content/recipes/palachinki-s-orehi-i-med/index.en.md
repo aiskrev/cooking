@@ -26,6 +26,7 @@ difficulty: Easy
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Palachinki with walnuts and honey: Crêpes with walnuts, honey and a scoop of ice cream"
     caption: Crêpes with walnuts, honey and a scoop of ice cream
 mise:

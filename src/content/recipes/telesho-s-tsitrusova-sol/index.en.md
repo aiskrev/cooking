@@ -24,21 +24,27 @@ difficulty: Intermediate
 cover: 06-telesho-stapka-6.webp
 photos:
   01-telesho-stapka-1.webp:
+    order: 2
     alt: "Marbled beef: The ingredients for the marbled beef"
     caption: The ingredients for the marbled beef
   02-telesho-stapka-2.webp:
+    order: 3
     alt: "Marbled beef: Cutting the meat"
     caption: Cutting the meat
   03-telesho-stapka-3.webp:
+    order: 4
     alt: "Marbled beef: Searing in the pan"
     caption: Searing in the pan
   04-telesho-stapka-4.webp:
+    order: 5
     alt: "Marbled beef: The meat resting on the board"
     caption: The meat resting on the board
   05-telesho-stapka-5.webp:
+    order: 6
     alt: "Marbled beef: Sprinkling with the citrus salt"
     caption: Sprinkling with the citrus salt
   06-telesho-stapka-6.webp:
+    order: 1
     alt: "Marbled beef: The sliced beef on the plate"
     caption: The sliced beef on the plate
 mise:

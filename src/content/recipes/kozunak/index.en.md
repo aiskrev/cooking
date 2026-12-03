@@ -24,24 +24,31 @@ difficulty: Advanced
 cover: 06-kozunak-stapka-6.webp
 photos:
   01-kozunak-stapka-1.webp:
+    order: 2
     alt: "Kozunak: The ingredients for the kozunak"
     caption: The ingredients for the kozunak
   02-kozunak-stapka-2.webp:
+    order: 3
     alt: "Kozunak: The activated yeast"
     caption: The activated yeast
   03-kozunak-stapka-3.webp:
+    order: 4
     alt: "Kozunak: Kneading the dough with the yolks"
     caption: Kneading the dough with the yolks
   04-kozunak-stapka-4.webp:
+    order: 5
     alt: "Kozunak: The risen dough"
     caption: The risen dough
   05-kozunak-stapka-5.webp:
+    order: 6
     alt: "Kozunak: Glazing the kozunak"
     caption: Glazing the kozunak
   06-kozunak-stapka-6.webp:
+    order: 1
     alt: "Kozunak: The finished kozunak"
     caption: The finished kozunak
   07-dopalnitelen-1.webp:
+    order: 7
     alt: "Kozunak: A torn-open braided kozunak (second photo session)"
     caption: A torn-open braided kozunak (second photo session)
     session: Photo session 2 (May–June 2026)

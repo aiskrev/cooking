@@ -25,69 +25,85 @@ cookTime: 10
 restTime: 60
 servings: 4
 difficulty: Intermediate
-cover: 06-gotovo-yastie.webp
+cover: "04-morski-stapka-6.webp"
 photos:
   01-morski-stapka-1.webp:
+    order: 2
     alt: "Razor clams with lemon butter: Mise en place: razor clams, lemon, garlic, butter and seaweed"
     caption: "Mise en place: razor clams, lemon, garlic, butter and seaweed"
     session: Photo session 4 (November 2026)
   02-morski-stapka-3.webp:
+    order: 6
     alt: "Razor clams with lemon butter: Cleaning the razor clams"
     caption: Cleaning the razor clams
     session: Photo session 4 (November 2026)
   03-morski-stapka-5.webp:
+    order: 10
     alt: "Razor clams with lemon butter: Razor clams with seaweed, herbs and charred lemon"
     caption: Razor clams with seaweed, herbs and charred lemon
     session: Photo session 4 (November 2026)
   04-morski-stapka-6.webp:
+    order: 1
     alt: "Razor clams with lemon butter: Close-up of a razor clam with seaweed and butter"
     caption: Close-up of a razor clam with seaweed and butter
     session: Photo session 4 (November 2026)
   05-dopalnitelen-1.webp:
+    order: 3
     alt: "Razor clams with lemon butter: Razor clams with lemon and butter – mise en place"
     caption: Razor clams with lemon and butter – mise en place
     session: Photo session 4 (November 2026)
   06-gotovo-yastie.webp:
+    order: 7
     alt: "Razor clams with lemon butter: Razor clams in their shells with lemon butter, herbs and small flowers"
     caption: Razor clams in their shells with lemon butter, herbs and small flowers
     session: Photo session 4 (November 2026)
   07-dopalnitelen-2.webp:
+    order: 4
     alt: "Razor clams with lemon butter: The ingredients: razor clams, garlic, lemon, seaweed and butter"
     caption: "The ingredients: razor clams, garlic, lemon, seaweed and butter"
     session: Photo session 5 (November 2026)
   08-dopalnitelen-3.webp:
+    order: 5
     alt: "Razor clams with lemon butter: Mise en place: clams, emulsion, seaweed and seasonings"
     caption: "Mise en place: clams, emulsion, seaweed and seasonings"
     session: Photo session 5 (November 2026)
   09-dopalnitelen-4.webp:
+    order: 8
     alt: "Razor clams with lemon butter: Opening and cleaning the clams"
     caption: "Opening and cleaning the clams"
     session: Photo session 5 (November 2026)
   10-dopalnitelen-5.webp:
+    order: 11
     alt: "Razor clams with lemon butter: The clams in the pan with butter and garlic"
     caption: "The clams in the pan with butter and garlic"
     session: Photo session 5 (November 2026)
   11-dopalnitelen-6.webp:
+    order: 9
     alt: "Razor clams with lemon butter: Whisking the clam emulsion"
     caption: "Whisking the clam emulsion"
     session: Photo session 5 (November 2026)
   12-dopalnitelen-7.webp:
+    order: 12
     alt: "Razor clams with lemon butter: The base: emulsion, roasted garlic and seaweed"
     caption: "The base: emulsion, roasted garlic and seaweed"
     session: Photo session 5 (November 2026)
   13-dopalnitelen-8.webp:
+    order: 13
     alt: "Razor clams with lemon butter: Laying the clams on the emulsion"
     caption: "Laying the clams on the emulsion"
     session: Photo session 5 (November 2026)
   14-dopalnitelen-9.webp:
+    order: 14
     alt: "Razor clams with lemon butter: Finishing with lemon zest and herb oil"
     caption: "Finishing with lemon zest and herb oil"
     session: Photo session 5 (November 2026)
   15-dopalnitelen-10.webp:
+    order: 16
     alt: "Razor clams with lemon butter: The finished plate: razor clams with emulsion and seaweed"
     caption: "The finished plate: razor clams with emulsion and seaweed"
     session: Photo session 5 (November 2026)
   16-dopalnitelen-11.webp:
+    order: 15
     alt: "Razor clams with lemon butter: Close-up of the clams with emulsion and seaweed"
     caption: "Close-up of the clams with emulsion and seaweed"
     session: Photo session 5 (November 2026)

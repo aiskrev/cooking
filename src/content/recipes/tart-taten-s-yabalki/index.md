@@ -26,6 +26,7 @@ difficulty: "сложна"
 cover: "01-gotovo-yastie.webp"
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Тарт Татен с ябълки: Тарт Татен с ябълки, ванилов сладолед и карамел"
     caption: "Тарт Татен с ябълки, ванилов сладолед и карамел"
 mise:

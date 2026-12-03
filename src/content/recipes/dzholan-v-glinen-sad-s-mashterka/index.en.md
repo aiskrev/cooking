@@ -25,6 +25,7 @@ difficulty: Intermediate
 cover: 01-gotovo-yastie.webp
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Roast pork knuckle in a clay pot with thyme: A roast pork knuckle with a glossy dark golden crust in a deep clay pot, with a sprig of thyme and sauce around it"
     caption: The finished dish
     provenance: Снимка с непотвърден произход (интернет/Facebook), добавена по решение на собственика; не е генерирана с ИИ; авторът и правата не са потвърдени

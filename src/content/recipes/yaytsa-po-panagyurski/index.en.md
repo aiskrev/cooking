@@ -24,60 +24,77 @@ difficulty: Easy
 cover: 16-gotovo-yastie.webp
 photos:
   01-yaytsa-stapka-1.webp:
+    order: 3
     alt: "Panagyurishte-style eggs: The ingredients for the Panagyurishte-style eggs"
     caption: The ingredients for the Panagyurishte-style eggs
   02-yaytsa-stapka-2.webp:
+    order: 7
     alt: "Panagyurishte-style eggs: Whisking the yogurt with the garlic"
     caption: Whisking the yogurt with the garlic
   03-yaytsa-stapka-3.webp:
+    order: 15
     alt: "Panagyurishte-style eggs: The yogurt in the bowl"
     caption: The yogurt in the bowl
   04-yaytsa-stapka-4.webp:
+    order: 16
     alt: "Panagyurishte-style eggs: Breaking the eggs"
     caption: Breaking the eggs
   05-yaytsa-stapka-5.webp:
+    order: 9
     alt: "Panagyurishte-style eggs: The eggs in the simmering water"
     caption: The eggs in the simmering water
   06-yaytsa-stapka-6.webp:
+    order: 10
     alt: "Panagyurishte-style eggs: Lifting out the poached egg"
     caption: Lifting out the poached egg
   07-yaytsa-stapka-7.webp:
+    order: 11
     alt: "Panagyurishte-style eggs: The butter melting in the pan"
     caption: The butter melting in the pan
   08-yaytsa-stapka-8.webp:
+    order: 12
     alt: "Panagyurishte-style eggs: The butter with the paprika"
     caption: The butter with the paprika
   09-yaytsa-stapka-9.webp:
+    order: 13
     alt: "Panagyurishte-style eggs: Pouring the butter over the eggs"
     caption: Pouring the butter over the eggs
   10-dopalnitelen-1.webp:
+    order: 2
     alt: "Panagyurishte-style eggs: The ingredients (first series)"
     caption: The ingredients (first series)
     session: Photo session 1 (June 2026)
   11-dopalnitelen-2.webp:
+    order: 4
     alt: "Panagyurishte-style eggs: Whisking the yogurt (first series)"
     caption: Whisking the yogurt (first series)
     session: Photo session 1 (June 2026)
   12-dopalnitelen-3.webp:
+    order: 5
     alt: "Panagyurishte-style eggs: The poached eggs (first series)"
     caption: The poached eggs (first series)
     session: Photo session 1 (June 2026)
   13-dopalnitelen-4.webp:
+    order: 6
     alt: "Panagyurishte-style eggs: The butter with the paprika (first series)"
     caption: The butter with the paprika (first series)
     session: Photo session 1 (June 2026)
   14-dopalnitelen-5.webp:
+    order: 14
     alt: "Panagyurishte-style eggs: The eggs, served (first series)"
     caption: The eggs, served (first series)
     session: Photo session 1 (June 2026)
   15-dopalnitelen-6.webp:
+    order: 8
     alt: "Panagyurishte-style eggs: In a clay bowl (first series)"
     caption: In a clay bowl (first series)
     session: Photo session 1 (June 2026)
   16-gotovo-yastie.webp:
+    order: 1
     alt: "Panagyurishte-style eggs: The finished dish"
     caption: The finished dish
   17-dopalnitelen-7.webp:
+    order: 17
     alt: "Panagyurishte-style eggs: Panagyurishte-style eggs with cheese, red butter and flatbread (second photo session)"
     caption: Panagyurishte-style eggs with cheese, red butter and flatbread (second photo session)
     session: Photo session 2 (May–June 2026)

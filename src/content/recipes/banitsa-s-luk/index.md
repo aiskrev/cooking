@@ -24,21 +24,27 @@ difficulty: "средна"
 cover: "06-banitsa-stapka-6.webp"
 photos:
   01-banitsa-stapka-1.webp:
+    order: 2
     alt: "Баница с лук: Съставките за баницата с лук"
     caption: "Съставките за баницата с лук"
   02-banitsa-stapka-2.webp:
+    order: 4
     alt: "Баница с лук: Топките тесто, готови за разточване"
     caption: "Топките тесто, готови за разточване"
   03-banitsa-stapka-3.webp:
+    order: 5
     alt: "Баница с лук: Плънката от лук"
     caption: "Плънката от лук"
   04-banitsa-stapka-4.webp:
+    order: 3
     alt: "Баница с лук: Плънката върху кората"
     caption: "Плънката върху кората"
   05-banitsa-stapka-5.webp:
+    order: 6
     alt: "Баница с лук: Баницата в зиданата пещ"
     caption: "Баницата в зиданата пещ"
   06-banitsa-stapka-6.webp:
+    order: 1
     alt: "Баница с лук: Парче баница с лук"
     caption: "Парче баница с лук"
 mise:

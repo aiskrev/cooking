@@ -29,42 +29,52 @@ difficulty: Intermediate
 cover: 09-dopalnitelen-2.webp
 photos:
   01-domati-stapka-1.webp:
+    order: 2
     alt: "Tomatoes with strawberries and tomato water: Mise en place: tomatoes of different varieties, strawberries, basil and cheese"
     caption: "Mise en place: tomatoes of different varieties, strawberries, basil and cheese"
     session: Photo session 3 (November 2026)
   02-domati-stapka-2.webp:
+    order: 3
     alt: "Tomatoes with strawberries and tomato water: Mise en place with sliced tomatoes, small bowls and herbs"
     caption: Mise en place with sliced tomatoes, small bowls and herbs
     session: Photo session 3 (November 2026)
   03-domati-stapka-3.webp:
+    order: 4
     alt: "Tomatoes with strawberries and tomato water: Slicing tomatoes on the board"
     caption: Slicing tomatoes on the board
     session: Photo session 3 (November 2026)
   04-domati-stapka-4.webp:
+    order: 5
     alt: "Tomatoes with strawberries and tomato water: Draining the tomato water through muslin"
     caption: Draining the tomato water through muslin
     session: Photo session 3 (November 2026)
   05-domati-stapka-5.webp:
+    order: 6
     alt: "Tomatoes with strawberries and tomato water: Seasoned tomatoes and strawberries on the tray"
     caption: Seasoned tomatoes and strawberries on the tray
     session: Photo session 3 (November 2026)
   06-domati-stapka-6.webp:
+    order: 7
     alt: "Tomatoes with strawberries and tomato water: Shaping a quenelle of cheese with a spoon"
     caption: Shaping a quenelle of cheese with a spoon
     session: Photo session 3 (November 2026)
   07-domati-stapka-7.webp:
+    order: 9
     alt: "Tomatoes with strawberries and tomato water: Plating with tweezers and tomato water"
     caption: Plating with tweezers and tomato water
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Tomatoes with strawberries and tomato water: Close-up of tomato and strawberry with basil"
     caption: Close-up of tomato and strawberry with basil
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 1
     alt: "Tomatoes with strawberries and tomato water: A finished plate of tomatoes and cheese in the water"
     caption: A finished plate of tomatoes and cheese in the water
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 10
     alt: "Tomatoes with strawberries and tomato water: A tomato with a quenelle of cheese – close-up"
     caption: A tomato with a quenelle of cheese – close-up
     session: Photo session 3 (November 2026)

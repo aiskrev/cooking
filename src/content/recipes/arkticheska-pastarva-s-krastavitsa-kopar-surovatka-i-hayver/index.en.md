@@ -29,62 +29,77 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-arkticheska-stapka-1.webp:
+    order: 2
     alt: "Arctic char with cucumber: The ingredients: Arctic char, cucumber, dill, whey and roe"
     caption: "The ingredients: Arctic char, cucumber, dill, whey and roe"
     session: Photo session 7 (November 2026)
   02-arkticheska-stapka-2.webp:
+    order: 4
     alt: "Arctic char with cucumber: Mise en place: fillets, cucumber, roe and dill"
     caption: "Mise en place: fillets, cucumber, roe and dill"
     session: Photo session 7 (November 2026)
   03-arkticheska-stapka-3.webp:
+    order: 3
     alt: "Arctic char with cucumber: Portioning the fillets"
     caption: Portioning the fillets
     session: Photo session 7 (November 2026)
   04-arkticheska-stapka-4.webp:
+    order: 10
     alt: "Arctic char with cucumber: Cucumber ribbons and cylinders"
     caption: Cucumber ribbons and cylinders
     session: Photo session 7 (November 2026)
   05-arkticheska-stapka-5.webp:
+    order: 11
     alt: "Arctic char with cucumber: Emulsifying the whey with butter"
     caption: Emulsifying the whey with butter
     session: Photo session 7 (November 2026)
   06-arkticheska-stapka-6.webp:
+    order: 13
     alt: "Arctic char with cucumber: The fish cooking skin-side down and basted with butter"
     caption: The fish cooking skin-side down and basted with butter
     session: Photo session 7 (November 2026)
   07-arkticheska-stapka-7.webp:
+    order: 15
     alt: "Arctic char with cucumber: The plated dish"
     caption: The plated dish
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 9
     alt: "Arctic char with cucumber: Trimming the fillet"
     caption: Trimming the fillet
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 12
     alt: "Arctic char with cucumber: The char with cucumber and dill oil"
     caption: The char with cucumber and dill oil
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Arctic char with cucumber: The finished dish: Arctic char with cucumber and roe"
     caption: "The finished dish: Arctic char with cucumber and roe"
     session: Photo session 7 (November 2026)
   11-dopalnitelen-3.webp:
+    order: 5
     alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-4.webp:
+    order: 6
     alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   13-dopalnitelen-5.webp:
+    order: 7
     alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   14-dopalnitelen-6.webp:
+    order: 8
     alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"
   15-dopalnitelen-7.webp:
+    order: 14
     alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: Making the sauce"
     caption: "Making the sauce"
     session: "Additional session"

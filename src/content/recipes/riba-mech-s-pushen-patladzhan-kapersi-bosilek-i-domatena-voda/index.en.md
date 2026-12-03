@@ -30,50 +30,62 @@ difficulty: Intermediate
 cover: 09-gotovo-yastie.webp
 photos:
   01-riba-stapka-1.webp:
+    order: 2
     alt: "Grilled swordfish: The ingredients: swordfish, aubergine, tomatoes, capers and basil"
     caption: "The ingredients: swordfish, aubergine, tomatoes, capers and basil"
     session: Photo session 7 (November 2026)
   02-riba-stapka-2.webp:
+    order: 3
     alt: "Grilled swordfish: Mise en place: swordfish steaks, aubergine and lemon"
     caption: "Mise en place: swordfish steaks, aubergine and lemon"
     session: Photo session 7 (November 2026)
   03-riba-stapka-3.webp:
+    order: 7
     alt: "Grilled swordfish: Cutting the steaks"
     caption: Cutting the steaks
     session: Photo session 7 (November 2026)
   04-riba-stapka-4.webp:
+    order: 11
     alt: "Grilled swordfish: The tomato water draining through cloth"
     caption: The tomato water draining through cloth
     session: Photo session 7 (November 2026)
   05-riba-stapka-5.webp:
+    order: 10
     alt: "Grilled swordfish: Aubergine purée, capers and basil oil"
     caption: Aubergine purée, capers and basil oil
     session: Photo session 7 (November 2026)
   06-riba-stapka-6.webp:
+    order: 9
     alt: "Grilled swordfish: Swordfish on the grill"
     caption: Swordfish on the grill
     session: Photo session 7 (November 2026)
   07-dopalnitelen-1.webp:
+    order: 8
     alt: "Grilled swordfish: The grill crust on the fish"
     caption: The grill crust on the fish
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 12
     alt: "Grilled swordfish: The components before plating"
     caption: The components before plating
     session: Photo session 7 (November 2026)
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Grilled swordfish: The finished dish: swordfish on smoked aubergine with tomato water"
     caption: "The finished dish: swordfish on smoked aubergine with tomato water"
     session: Photo session 7 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 4
     alt: "Grilled Swordfish with Smoked Aubergine, Caper, Basil and Tomato Water: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   11-dopalnitelen-4.webp:
+    order: 5
     alt: "Grilled Swordfish with Smoked Aubergine, Caper, Basil and Tomato Water: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   12-dopalnitelen-5.webp:
+    order: 6
     alt: "Grilled Swordfish with Smoked Aubergine, Caper, Basil and Tomato Water: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"

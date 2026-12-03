@@ -29,42 +29,52 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-skampi-stapka-1.webp:
+    order: 2
     alt: "Scampi with spring pea: The ingredients: scampi, spring peas, lemon verbena and butter"
     caption: "The ingredients: scampi, spring peas, lemon verbena and butter"
     session: Photo session 7 (November 2026)
   02-skampi-stapka-2.webp:
+    order: 3
     alt: "Scampi with spring pea: The tails separated from the heads and shells"
     caption: The tails separated from the heads and shells
     session: Photo session 7 (November 2026)
   03-skampi-stapka-3.webp:
+    order: 4
     alt: "Scampi with spring pea: Cleaning the tails"
     caption: Cleaning the tails
     session: Photo session 7 (November 2026)
   04-skampi-stapka-4.webp:
+    order: 7
     alt: "Scampi with spring pea: Emulsifying the sauce with cold butter"
     caption: Emulsifying the sauce with cold butter
     session: Photo session 7 (November 2026)
   05-skampi-stapka-5.webp:
+    order: 6
     alt: "Scampi with spring pea: Pea purée and whole peas"
     caption: Pea purée and whole peas
     session: Photo session 7 (November 2026)
   06-skampi-stapka-6.webp:
+    order: 5
     alt: "Scampi with spring pea: The tails cooking briefly in butter"
     caption: The tails cooking briefly in butter
     session: Photo session 7 (November 2026)
   07-skampi-stapka-7.webp:
+    order: 9
     alt: "Scampi with spring pea: Placing the scampi on the pea purée"
     caption: Placing the scampi on the pea purée
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Scampi with spring pea: Close-up: the pearly scampi flesh"
     caption: "Close-up: the pearly scampi flesh"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Scampi with spring pea: The finished dish up close"
     caption: The finished dish up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Scampi with spring pea: The finished dish: scampi on pea purée with shellfish butter"
     caption: "The finished dish: scampi on pea purée with shellfish butter"
     session: Photo session 7 (November 2026)

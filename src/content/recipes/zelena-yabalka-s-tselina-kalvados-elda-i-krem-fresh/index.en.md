@@ -30,42 +30,47 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-zelena-stapka-1.webp:
+    order: 2
     alt: "Green apple with celery and Calvados: The ingredients: green apples, celery, Calvados, buckwheat and crème fraîche"
     caption: "The ingredients: green apples, celery, Calvados, buckwheat and crème fraîche"
     session: Photo session 7 (November 2026)
-  02-zelena-stapka-2.webp:
-    alt: "Green apple with celery and Calvados: Mise en place: apples, celery, buckwheat and butter"
-    caption: "Mise en place: apples, celery, buckwheat and butter"
-    session: Photo session 7 (November 2026)
   03-zelena-stapka-3.webp:
+    order: 3
     alt: "Green apple with celery and Calvados: Cutting the apple and celery"
     caption: Cutting the apple and celery
     session: Photo session 7 (November 2026)
   04-zelena-stapka-4.webp:
+    order: 4
     alt: "Green apple with celery and Calvados: Caramelising the apple in butter"
     caption: Caramelising the apple in butter
     session: Photo session 7 (November 2026)
   05-zelena-stapka-5.webp:
+    order: 5
     alt: "Green apple with celery and Calvados: Scraping the celery granita"
     caption: Scraping the celery granita
     session: Photo session 7 (November 2026)
   06-zelena-stapka-6.webp:
+    order: 6
     alt: "Green apple with celery and Calvados: Calvados caramel and a crisp buckwheat element"
     caption: Calvados caramel and a crisp buckwheat element
     session: Photo session 7 (November 2026)
   07-zelena-stapka-7.webp:
+    order: 8
     alt: "Green apple with celery and Calvados: Finishing the dessert with the crisp element"
     caption: Finishing the dessert with the crisp element
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 7
     alt: "Green apple with celery and Calvados: Close-up: roasted apple, granita and crème fraîche"
     caption: "Close-up: roasted apple, granita and crème fraîche"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 9
     alt: "Green apple with celery and Calvados: The finished dessert up close"
     caption: The finished dessert up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Green apple with celery and Calvados: The finished dessert: apple, celery granita, crème fraîche and buckwheat"
     caption: "The finished dessert: apple, celery granita, crème fraîche and buckwheat"
     session: Photo session 7 (November 2026)
@@ -117,7 +122,6 @@ steps:
     photo: 01-zelena-stapka-1.webp
   - title: Prepare the mise en place
     text: Wash the apples and celery and measure the sugar, butter and Calvados.
-    photo: 02-zelena-stapka-2.webp
   - title: Apple
     text: Cut part into clean discs and season with lemon.
     photo: 03-zelena-stapka-3.webp

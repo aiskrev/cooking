@@ -26,72 +26,92 @@ difficulty: Intermediate
 cover: 10-musaka-stapka-10.webp
 photos:
   01-musaka-stapka-1.webp:
+    order: 4
     alt: "Bulgarian moussaka: The ingredients for the moussaka"
     caption: The ingredients for the moussaka
   02-musaka-stapka-2.webp:
+    order: 5
     alt: "Bulgarian moussaka: Chopped potatoes, onion and carrot"
     caption: Chopped potatoes, onion and carrot
   03-musaka-stapka-3.webp:
+    order: 13
     alt: "Bulgarian moussaka: Frying the mince in the pan"
     caption: Frying the mince in the pan
   04-musaka-stapka-4.webp:
+    order: 14
     alt: "Bulgarian moussaka: The mince with the tomatoes and the spices"
     caption: The mince with the tomatoes and the spices
   05-musaka-stapka-5.webp:
+    order: 15
     alt: "Bulgarian moussaka: The potatoes and the mince layered in the tin"
     caption: The potatoes and the mince layered in the tin
   06-musaka-stapka-6.webp:
+    order: 6
     alt: "Bulgarian moussaka: Whisking the egg-and-yogurt topping"
     caption: Whisking the egg-and-yogurt topping
   07-musaka-stapka-7.webp:
+    order: 17
     alt: "Bulgarian moussaka: Pouring the topping over the moussaka"
     caption: Pouring the topping over the moussaka
   08-musaka-stapka-8.webp:
+    order: 16
     alt: "Bulgarian moussaka: The moussaka baking until golden"
     caption: The moussaka baking until golden
   09-musaka-stapka-9.webp:
+    order: 7
     alt: "Bulgarian moussaka: Cutting the baked moussaka"
     caption: Cutting the baked moussaka
   10-musaka-stapka-10.webp:
+    order: 1
     alt: "Bulgarian moussaka: A piece of moussaka with visible layers"
     caption: A piece of moussaka with visible layers
   11-dopalnitelen-1.webp:
+    order: 2
     alt: "Bulgarian moussaka: The ingredients for the moussaka (first series)"
     caption: The ingredients for the moussaka (first series)
     session: Photo session 1 (June 2026)
   12-dopalnitelen-2.webp:
+    order: 3
     alt: "Bulgarian moussaka: Chopped potatoes, onion and tomatoes (first series)"
     caption: Chopped potatoes, onion and tomatoes (first series)
     session: Photo session 1 (June 2026)
   13-dopalnitelen-3.webp:
+    order: 8
     alt: "Bulgarian moussaka: Frying the mince (first series)"
     caption: Frying the mince (first series)
     session: Photo session 1 (June 2026)
   14-dopalnitelen-4.webp:
+    order: 9
     alt: "Bulgarian moussaka: The potatoes in the tin before the topping (first series)"
     caption: The potatoes in the tin before the topping (first series)
     session: Photo session 1 (June 2026)
   15-dopalnitelen-5.webp:
+    order: 12
     alt: "Bulgarian moussaka: Pouring over the white topping (first series)"
     caption: Pouring over the white topping (first series)
     session: Photo session 1 (June 2026)
   16-dopalnitelen-6.webp:
+    order: 10
     alt: "Bulgarian moussaka: The moussaka baking in the oven (first series)"
     caption: The moussaka baking in the oven (first series)
     session: Photo session 1 (June 2026)
   17-dopalnitelen-7.webp:
+    order: 11
     alt: "Bulgarian moussaka: The baked moussaka (first series)"
     caption: The baked moussaka (first series)
     session: Photo session 1 (June 2026)
   18-dopalnitelen-8.webp:
+    order: 18
     alt: "Bulgarian moussaka: A piece of moussaka with a fried egg (first series)"
     caption: A piece of moussaka with a fried egg (first series)
     session: Photo session 1 (June 2026)
   19-dopalnitelen-9.webp:
+    order: 19
     alt: "Bulgarian moussaka: Moussaka served with yogurt (second photo session)"
     caption: Moussaka served with yogurt (second photo session)
     session: Photo session 2 (May–June 2026)
   20-dopalnitelen-10.webp:
+    order: 20
     alt: "Moussaka with yogurt on top: a portion with a baked crust on a blue-and-white plate"
     caption: A portion of moussaka with yogurt (a small photo of unconfirmed origin, not AI-generated)
     session: Additional photo (unconfirmed origin)

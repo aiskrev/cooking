@@ -30,42 +30,47 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-shopska-stapka-1.webp:
+    order: 2
     alt: "Shopska salad: The ingredients: tomatoes, cucumber, peppers, red onion and white cheese"
     caption: "The ingredients: tomatoes, cucumber, peppers, red onion and white cheese"
     session: Photo session 7 (November 2026)
   02-shopska-stapka-2.webp:
+    order: 3
     alt: "Shopska salad: Blanched and peeled tomatoes"
     caption: Blanched and peeled tomatoes
     session: Photo session 7 (November 2026)
   03-shopska-stapka-3.webp:
+    order: 4
     alt: "Shopska salad: Cutting the tomato, cucumber and onion"
     caption: Cutting the tomato, cucumber and onion
     session: Photo session 7 (November 2026)
   04-shopska-stapka-4.webp:
+    order: 5
     alt: "Shopska salad: Peeling the roasted red pepper"
     caption: Peeling the roasted red pepper
     session: Photo session 7 (November 2026)
   05-shopska-stapka-5.webp:
+    order: 6
     alt: "Shopska salad: White cheese cream and finely grated cheese"
     caption: White cheese cream and finely grated cheese
     session: Photo session 7 (November 2026)
   06-shopska-stapka-6.webp:
+    order: 7
     alt: "Shopska salad: Whisking the dressing with tomato juice"
     caption: Whisking the dressing with tomato juice
     session: Photo session 7 (November 2026)
   07-shopska-stapka-7.webp:
+    order: 9
     alt: "Shopska salad: Arranging the vegetables on the plate"
     caption: Arranging the vegetables on the plate
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Shopska salad: Close-up: tomato, roasted pepper and crumbled cheese"
     caption: "Close-up: tomato, roasted pepper and crumbled cheese"
     session: Photo session 7 (November 2026)
-  09-dopalnitelen-2.webp:
-    alt: "Shopska salad: Finishing the salad with parsley"
-    caption: Finishing the salad with parsley
-    session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Shopska salad: The finished Shopska salad with cheese cream"
     caption: The finished Shopska salad with cheese cream
     session: Photo session 7 (November 2026)

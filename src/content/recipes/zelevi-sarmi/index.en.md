@@ -24,24 +24,31 @@ difficulty: Advanced
 cover: 06-zelevi-stapka-6.webp
 photos:
   01-zelevi-stapka-1.webp:
+    order: 2
     alt: "Sauerkraut sarmi: The ingredients for the cabbage sarmi"
     caption: The ingredients for the cabbage sarmi
   02-zelevi-stapka-2.webp:
+    order: 3
     alt: "Sauerkraut sarmi: Preparing the filling"
     caption: Preparing the filling
   03-zelevi-stapka-3.webp:
+    order: 4
     alt: "Sauerkraut sarmi: Rolling a cabbage sarma"
     caption: Rolling a cabbage sarma
   04-zelevi-stapka-4.webp:
+    order: 6
     alt: "Sauerkraut sarmi: Pouring the liquid into the clay pot"
     caption: Pouring the liquid into the clay pot
   05-zelevi-stapka-5.webp:
+    order: 5
     alt: "Sauerkraut sarmi: Whisking the liaison"
     caption: Whisking the liaison
   06-zelevi-stapka-6.webp:
+    order: 1
     alt: "Sauerkraut sarmi: The finished cabbage sarmi with the liaison"
     caption: The finished cabbage sarmi with the liaison
   07-dopalnitelen-1.webp:
+    order: 7
     alt: "Sauerkraut sarmi: Cabbage sarmi with liaison and paprika (second photo session)"
     caption: Cabbage sarmi with liaison and paprika (second photo session)
     session: Photo session 2 (May–June 2026)

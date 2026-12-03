@@ -27,17 +27,15 @@ difficulty: "средна"
 cover: "02-gotovo-yastie.webp"
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Пилешко филе с гъбен сос и ориз: Кадър от публикацията (2)"
     caption: "Кадър от публикацията (2)"
     session: "Фотосесия 7 (ноември 2026)"
   02-gotovo-yastie.webp:
+    order: 1
     alt: "Пилешко филе с гъбен сос и ориз: Готовото ястие"
     caption: "Готовото ястие"
     session: "Фотосесия 7 (ноември 2026)"
-  03-dopalnitelen-2.webp:
-    alt: "Пилешко филе с гъбен сос и ориз: Готовото ястие в чиния"
-    caption: "Готовото ястие в чиния"
-    session: "Допълнителна сесия"
 mise: []
 ingredients:
   - items:

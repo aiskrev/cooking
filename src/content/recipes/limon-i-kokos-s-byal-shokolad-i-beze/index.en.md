@@ -29,42 +29,52 @@ difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
   01-limon-stapka-1.webp:
+    order: 2
     alt: "Lemon and coconut dessert: Mise en place: lemons, coconut, eggs and white chocolate"
     caption: "Mise en place: lemons, coconut, eggs and white chocolate"
     session: Photo session 3 (November 2026)
   02-limon-stapka-2.webp:
+    order: 3
     alt: "Lemon and coconut dessert: Mise en place for the dessert with lemons, coconut and meringue"
     caption: Mise en place for the dessert with lemons, coconut and meringue
     session: Photo session 3 (November 2026)
   03-limon-stapka-3.webp:
+    order: 5
     alt: "Lemon and coconut dessert: Whisking coconut cream with a whisk"
     caption: Whisking coconut cream with a whisk
     session: Photo session 3 (November 2026)
   04-limon-stapka-4.webp:
+    order: 6
     alt: "Lemon and coconut dessert: Shaping lemon sorbet with a spoon"
     caption: Shaping lemon sorbet with a spoon
     session: Photo session 3 (November 2026)
   05-limon-stapka-5.webp:
+    order: 7
     alt: "Lemon and coconut dessert: Lemon curd in a steel bowl with a whisk"
     caption: Lemon curd in a steel bowl with a whisk
     session: Photo session 3 (November 2026)
   06-limon-stapka-6.webp:
+    order: 8
     alt: "Lemon and coconut dessert: Meringue and lacy white chocolate on a tray"
     caption: Meringue and lacy white chocolate on a tray
     session: Photo session 3 (November 2026)
   07-limon-stapka-7.webp:
+    order: 10
     alt: "Lemon and coconut dessert: Plating the dessert with tweezers"
     caption: Plating the dessert with tweezers
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 9
     alt: "Lemon and coconut dessert: Lemon dessert with mint – close-up"
     caption: Lemon dessert with mint – close-up
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 4
     alt: "Lemon and coconut dessert: Lemon dessert – a new close-up framing"
     caption: Lemon dessert – a new close-up framing
     session: Photo session 3 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Lemon and coconut dessert: Lemon dessert with coconut cream and lacy chocolate"
     caption: Lemon dessert with coconut cream and lacy chocolate
     session: Photo session 3 (November 2026)

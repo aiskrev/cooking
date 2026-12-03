@@ -28,69 +28,85 @@ cookTime: 40
 restTime: 8
 servings: 4
 difficulty: Intermediate
-cover: 08-gotovo-yastie.webp
+cover: "16-dopalnitelen-15.webp"
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Duck breast with cherries: Duck with a berry sauce and hazelnuts"
     caption: Duck with a berry sauce and hazelnuts
     session: Photo session 6 (November 2026)
   02-dopalnitelen-2.webp:
+    order: 3
     alt: "Duck breast with cherries: Duck with cherries and roasted endive"
     caption: Duck with cherries and roasted endive
     session: Photo session 6 (November 2026)
   03-dopalnitelen-3.webp:
+    order: 5
     alt: "Duck breast with cherries: Duck with cherry sauce"
     caption: Duck with cherry sauce
     session: Photo session 6 (November 2026)
   04-dopalnitelen-4.webp:
+    order: 6
     alt: "Duck breast with cherries: Duck with a cherry reduction and crisps"
     caption: Duck with a cherry reduction and crisps
     session: Photo session 6 (November 2026)
   05-dopalnitelen-5.webp:
+    order: 7
     alt: "Duck breast with cherries: Duck with cherry sauce and endive"
     caption: Duck with cherry sauce and endive
     session: Photo session 6 (November 2026)
   06-dopalnitelen-6.webp:
+    order: 8
     alt: "Duck breast with cherries: Duck with cherries and roasted shallot"
     caption: Duck with cherries and roasted shallot
     session: Photo session 6 (November 2026)
   07-dopalnitelen-7.webp:
+    order: 9
     alt: "Duck breast with cherries: Duck with cherry jus and hazelnuts"
     caption: Duck with cherry jus and hazelnuts
     session: Photo session 6 (November 2026)
   08-gotovo-yastie.webp:
+    order: 4
     alt: "Duck breast with cherries: Duck breast with cherries and hazelnuts on celeriac purée"
     caption: Duck breast with cherries and hazelnuts on celeriac purée
     session: Photo session 6 (November 2026)
   09-dopalnitelen-8.webp:
+    order: 10
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   10-dopalnitelen-9.webp:
+    order: 11
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (2)"
     caption: "An additional frame from the preparation (2)"
     session: "Additional session"
   11-dopalnitelen-10.webp:
+    order: 12
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (3)"
     caption: "An additional frame from the preparation (3)"
     session: "Additional session"
   12-dopalnitelen-11.webp:
+    order: 13
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (4)"
     caption: "An additional frame from the preparation (4)"
     session: "Additional session"
   13-dopalnitelen-12.webp:
+    order: 14
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (5)"
     caption: "An additional frame from the preparation (5)"
     session: "Additional session"
   14-dopalnitelen-13.webp:
+    order: 15
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (6)"
     caption: "An additional frame from the preparation (6)"
     session: "Additional session"
   15-dopalnitelen-14.webp:
+    order: 16
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: An additional frame from the preparation (7)"
     caption: "An additional frame from the preparation (7)"
     session: "Additional session"
   16-dopalnitelen-15.webp:
+    order: 1
     alt: "Duck Breast with Cherries, Hazelnuts and Celeriac Purée: The finished dish on the plate"
     caption: "The finished dish on the plate"
     session: "Additional session"

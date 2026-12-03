@@ -26,14 +26,17 @@ difficulty: Intermediate
 cover: 03-gotovo-yastie.webp
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Banitsa with izvara: A cut izvara banitsa and a small bowl of izvara"
     caption: A cut izvara banitsa and a small bowl of izvara
     session: Photo session 2 (May–June 2026)
   02-dopalnitelen-2.webp:
+    order: 3
     alt: "Banitsa with izvara: Banitsa in a tin with a white filling"
     caption: Banitsa in a tin with a white filling
     session: Photo session 2 (May–June 2026)
   03-gotovo-yastie.webp:
+    order: 1
     alt: "Banitsa with izvara: A cut rolled banitsa with an izvara filling"
     caption: A cut rolled banitsa with an izvara filling
 mise:

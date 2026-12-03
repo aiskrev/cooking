@@ -26,14 +26,17 @@ difficulty: Intermediate
 cover: 03-gotovo-yastie.webp
 photos:
   01-dopalnitelen-1.webp:
+    order: 2
     alt: "Crispy pork belly: Photograph from the post (2)"
     caption: Photograph from the post (2)
     session: Photo session 7 (November 2026)
   02-dopalnitelen-2.webp:
+    order: 3
     alt: "Crispy pork belly: Photograph from the post (3)"
     caption: Photograph from the post (3)
     session: Photo session 7 (November 2026)
   03-gotovo-yastie.webp:
+    order: 1
     alt: "Crispy pork belly: The finished dish"
     caption: The finished dish
     session: Photo session 7 (November 2026)

@@ -29,66 +29,82 @@ difficulty: Intermediate
 cover: 09-gotovo-yastie.webp
 photos:
   01-pechen-stapka-1.webp:
+    order: 3
     alt: "Roasted Pineapple: The ingredients"
     caption: The ingredients
     session: Photo session 7 (November 2026)
   02-pechen-stapka-2.webp:
+    order: 4
     alt: "Roasted Pineapple: Mise en place"
     caption: Mise en place
     session: Photo session 7 (November 2026)
   03-pechen-stapka-3.webp:
+    order: 10
     alt: "Roasted Pineapple: Pineapple"
     caption: Pineapple
     session: Photo session 7 (November 2026)
   04-pechen-stapka-4.webp:
+    order: 11
     alt: "Roasted Pineapple: Granita"
     caption: Granita
     session: Photo session 7 (November 2026)
   05-pechen-stapka-5.webp:
+    order: 2
     alt: "Roasted Pineapple: Macadamia and tarragon"
     caption: Macadamia and tarragon
     session: Photo session 7 (November 2026)
   06-pechen-stapka-6.webp:
+    order: 16
     alt: "Roasted Pineapple: Serve"
     caption: Serve
     session: Photo session 7 (November 2026)
   07-dopalnitelen-1.webp:
+    order: 14
     alt: "Roasted Pineapple: Caramelising the pineapple"
     caption: Caramelising the pineapple
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 15
     alt: "Roasted Pineapple: Basting with caramel"
     caption: Basting with caramel
     session: Photo session 7 (November 2026)
   09-gotovo-yastie.webp:
+    order: 1
     alt: "Roasted Pineapple: The caramelised pineapple"
     caption: The caramelised pineapple
     session: Photo session 7 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 5
     alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   11-dopalnitelen-4.webp:
+    order: 6
     alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   12-dopalnitelen-5.webp:
+    order: 7
     alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"
   13-dopalnitelen-6.webp:
+    order: 8
     alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The ingredients laid out for cooking (4)"
     caption: "The ingredients laid out for cooking (4)"
     session: "Additional session"
   14-dopalnitelen-7.webp:
+    order: 9
     alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The ingredients laid out for cooking (5)"
     caption: "The ingredients laid out for cooking (5)"
     session: "Additional session"
   15-dopalnitelen-8.webp:
+    order: 12
     alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: Preparing the ingredients"
     caption: "Preparing the ingredients"
     session: "Additional session"
   16-dopalnitelen-9.webp:
+    order: 13
     alt: "Roasted Pineapple with Tarragon, Black Lime, Macadamia & Coconut Water: The granita in a metal tray"
     caption: "The granita in a metal tray"
     session: "Additional session"

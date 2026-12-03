@@ -29,50 +29,62 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-vishna-stapka-1.webp:
+    order: 3
     alt: "Sour cherry with poppy seed: The ingredients: sour cherries, sour cream, poppy seeds, rye bread and almonds"
     caption: "The ingredients: sour cherries, sour cream, poppy seeds, rye bread and almonds"
     session: Photo session 7 (November 2026)
   02-vishna-stapka-2.webp:
+    order: 4
     alt: "Sour cherry with poppy seed: Mise en place: cherries, poppy seeds, rye and cream"
     caption: "Mise en place: cherries, poppy seeds, rye and cream"
     session: Photo session 7 (November 2026)
   03-vishna-stapka-3.webp:
+    order: 9
     alt: "Sour cherry with poppy seed: Pitting the cherries"
     caption: Pitting the cherries
     session: Photo session 7 (November 2026)
   04-vishna-stapka-4.webp:
+    order: 2
     alt: "Sour cherry with poppy seed: Sour-cherry compote and gel"
     caption: Sour-cherry compote and gel
     session: Photo session 7 (November 2026)
   05-vishna-stapka-5.webp:
+    order: 12
     alt: "Sour cherry with poppy seed: Sour-cream mousse"
     caption: Sour-cream mousse
     session: Photo session 7 (November 2026)
   06-vishna-stapka-6.webp:
+    order: 10
     alt: "Sour cherry with poppy seed: Rye crumble and a poppy-seed crisp"
     caption: Rye crumble and a poppy-seed crisp
     session: Photo session 7 (November 2026)
   07-dopalnitelen-1.webp:
+    order: 5
     alt: "Sour cherry with poppy seed: Poppy seeds, almonds and rye"
     caption: Poppy seeds, almonds and rye
     session: Photo session 7 (November 2026)
   08-dopalnitelen-2.webp:
+    order: 11
     alt: "Sour cherry with poppy seed: The pitted cherries on a tray"
     caption: The pitted cherries on a tray
     session: Photo session 7 (November 2026)
   09-dopalnitelen-3.webp:
+    order: 6
     alt: "Sour cherry with poppy seed: The cherry compote"
     caption: The cherry compote
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Sour cherry with poppy seed: The finished dessert: sour cherries, sour-cream mousse and rye crumble"
     caption: "The finished dessert: sour cherries, sour-cream mousse and rye crumble"
     session: Photo session 7 (November 2026)
   11-dopalnitelen-4.webp:
+    order: 7
     alt: "Sour Cherry with Poppy Seed, Sour Cream, Dark Rye and Vanilla-Almond: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-5.webp:
+    order: 8
     alt: "Sour Cherry with Poppy Seed, Sour Cream, Dark Rye and Vanilla-Almond: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"

@@ -24,45 +24,55 @@ cookTime: 30
 restTime: 8
 servings: 4
 difficulty: Intermediate
-cover: 10-dopalnitelen-3.webp
+cover: "05-patitsa-stapka-5.webp"
 photos:
   01-patitsa-stapka-1.webp:
+    order: 3
     alt: "Duck breast with blood orange: Mise en place on a tray: duck, blood orange, endive and honey"
     caption: "Mise en place on a tray: duck, blood orange, endive and honey"
     session: Photo session 3 (November 2026)
   02-patitsa-stapka-2.webp:
+    order: 5
     alt: "Duck breast with blood orange: Scoring the skin of the duck into diamonds"
     caption: Scoring the skin of the duck into diamonds
     session: Photo session 3 (November 2026)
   03-patitsa-stapka-3.webp:
+    order: 2
     alt: "Duck breast with blood orange: Mise en place with duck breasts, endive, honey and oranges"
     caption: Mise en place with duck breasts, endive, honey and oranges
     session: Photo session 3 (November 2026)
   04-patitsa-stapka-4.webp:
+    order: 6
     alt: "Duck breast with blood orange: Duck basted with butter and thyme in a pan"
     caption: Duck basted with butter and thyme in a pan
     session: Photo session 3 (November 2026)
   05-patitsa-stapka-5.webp:
+    order: 1
     alt: "Duck breast with blood orange: Caramelised endive in a pan beside the finished duck"
     caption: Caramelised endive in a pan beside the finished duck
     session: Photo session 3 (November 2026)
   06-patitsa-stapka-6.webp:
+    order: 7
     alt: "Duck breast with blood orange: Glossy orange and honey sauce in a copper pot"
     caption: Glossy orange and honey sauce in a copper pot
     session: Photo session 3 (November 2026)
   07-patitsa-stapka-7.webp:
+    order: 9
     alt: "Duck breast with blood orange: Arranging the duck with tweezers and sauce"
     caption: Arranging the duck with tweezers and sauce
     session: Photo session 3 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 10
     alt: "Duck breast with blood orange: Sliced duck breast with blood orange – close-up"
     caption: Sliced duck breast with blood orange – close-up
     session: Photo session 3 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 8
     alt: "Duck breast with blood orange: Duck in a pan, basted with butter"
     caption: Duck in a pan, basted with butter
     session: Photo session 3 (November 2026)
   10-dopalnitelen-3.webp:
+    order: 4
     alt: "Duck breast with blood orange: Duck arranged with endive and orange"
     caption: Duck arranged with endive and orange
     session: Photo session 3 (November 2026)

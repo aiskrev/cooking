@@ -29,6 +29,7 @@ difficulty: "средна"
 cover: "01-gotovo-yastie.webp"
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Калмари на скара с лимонови картофи: Готовото ястие"
     caption: "Готовото ястие"
     session: "Фотосесия 7 (ноември 2026)"

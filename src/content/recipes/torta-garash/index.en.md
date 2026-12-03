@@ -25,61 +25,78 @@ difficulty: Advanced
 cover: 17-gotovo-yastie.webp
 photos:
   01-torta-stapka-1.webp:
+    order: 7
     alt: "Garash cake: The ingredients for the Garash cake"
     caption: The ingredients for the Garash cake
   02-torta-stapka-2.webp:
+    order: 8
     alt: "Garash cake: Grinding the walnuts"
     caption: Grinding the walnuts
   03-torta-stapka-3.webp:
+    order: 9
     alt: "Garash cake: Folding the walnuts into the meringue"
     caption: Folding the walnuts into the meringue
   04-torta-stapka-4.webp:
+    order: 10
     alt: "Garash cake: The walnut layers on the paper"
     caption: The walnut layers on the paper
   05-torta-stapka-5.webp:
+    order: 13
     alt: "Garash cake: The layers in the oven"
     caption: The layers in the oven
   06-torta-stapka-6.webp:
+    order: 14
     alt: "Garash cake: Stirring the chocolate cream in a copper pot"
     caption: Stirring the chocolate cream in a copper pot
   07-torta-stapka-7.webp:
+    order: 15
     alt: "Garash cake: Layering the sponges with the cream"
     caption: Layering the sponges with the cream
   08-torta-stapka-8.webp:
+    order: 16
     alt: "Garash cake: Pouring over the chocolate glaze"
     caption: Pouring over the chocolate glaze
   09-torta-stapka-9.webp:
+    order: 11
     alt: "Garash cake: Slicing the Garash cake"
     caption: Slicing the Garash cake
   10-dopalnitelen-1.webp:
+    order: 2
     alt: "Garash cake: The ingredients (first series)"
     caption: The ingredients (first series)
     session: Photo session 1 (June 2026)
   11-dopalnitelen-2.webp:
+    order: 3
     alt: "Garash cake: The meringue in a copper bowl (first series)"
     caption: The meringue in a copper bowl (first series)
     session: Photo session 1 (June 2026)
   12-dopalnitelen-3.webp:
+    order: 4
     alt: "Garash cake: The walnut layers (first series)"
     caption: The walnut layers (first series)
     session: Photo session 1 (June 2026)
   13-dopalnitelen-4.webp:
+    order: 5
     alt: "Garash cake: The chocolate cream (first series)"
     caption: The chocolate cream (first series)
     session: Photo session 1 (June 2026)
   14-dopalnitelen-5.webp:
+    order: 6
     alt: "Garash cake: Layering the sponges (first series)"
     caption: Layering the sponges (first series)
     session: Photo session 1 (June 2026)
   15-dopalnitelen-6.webp:
+    order: 12
     alt: "Garash cake: Pouring over the glaze (first series)"
     caption: Pouring over the glaze (first series)
     session: Photo session 1 (June 2026)
   16-dopalnitelen-7.webp:
+    order: 17
     alt: "Garash cake: A piece of Garash cake (first series)"
     caption: A piece of Garash cake (first series)
     session: Photo session 1 (June 2026)
   17-gotovo-yastie.webp:
+    order: 1
     alt: "Garash cake: The finished dish"
     caption: The finished dish
 mise:

@@ -24,21 +24,27 @@ difficulty: "средна"
 cover: "06-kartofeno-stapka-6.webp"
 photos:
   01-kartofeno-stapka-1.webp:
+    order: 2
     alt: "Картофено пюре по френски: Съставките за пюрето"
     caption: "Съставките за пюрето"
   02-kartofeno-stapka-2.webp:
+    order: 3
     alt: "Картофено пюре по френски: Варене на картофите"
     caption: "Варене на картофите"
   03-kartofeno-stapka-3.webp:
+    order: 4
     alt: "Картофено пюре по френски: Пасиране на картофите"
     caption: "Пасиране на картофите"
   04-kartofeno-stapka-4.webp:
+    order: 5
     alt: "Картофено пюре по френски: Вбиване на маслото"
     caption: "Вбиване на маслото"
   05-kartofeno-stapka-5.webp:
+    order: 6
     alt: "Картофено пюре по френски: Вливане на горещото мляко"
     caption: "Вливане на горещото мляко"
   06-kartofeno-stapka-6.webp:
+    order: 1
     alt: "Картофено пюре по френски: Сервираното пюре"
     caption: "Сервираното пюре"
 mise:

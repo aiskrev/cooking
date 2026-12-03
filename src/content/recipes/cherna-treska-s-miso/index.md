@@ -25,21 +25,27 @@ difficulty: "средна"
 cover: "06-cherna-stapka-6.webp"
 photos:
   01-cherna-stapka-1.webp:
+    order: 2
     alt: "Черна треска с мисо глазура: Съставките за треската с мисо"
     caption: "Съставките за треската с мисо"
   02-cherna-stapka-2.webp:
+    order: 3
     alt: "Черна треска с мисо глазура: Маринатата от мисо на котлона"
     caption: "Маринатата от мисо на котлона"
   03-cherna-stapka-3.webp:
+    order: 4
     alt: "Черна треска с мисо глазура: Мариноване на рибата"
     caption: "Мариноване на рибата"
   04-cherna-stapka-4.webp:
+    order: 5
     alt: "Черна треска с мисо глазура: Рибата под грила"
     caption: "Рибата под грила"
   05-cherna-stapka-5.webp:
+    order: 6
     alt: "Черна треска с мисо глазура: Подреждане на рибата"
     caption: "Подреждане на рибата"
   06-cherna-stapka-6.webp:
+    order: 1
     alt: "Черна треска с мисо глазура: Сервираната треска с мисо"
     caption: "Сервираната треска с мисо"
 mise:

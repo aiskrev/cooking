@@ -31,42 +31,52 @@ difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
   01-glazirana-stapka-1.webp:
+    order: 2
     alt: "Miso-glazed turnip: The ingredients: white turnips, Asian pear, miso, sesame and kombu"
     caption: "The ingredients: white turnips, Asian pear, miso, sesame and kombu"
     session: Photo session 7 (November 2026)
   02-glazirana-stapka-2.webp:
+    order: 3
     alt: "Miso-glazed turnip: Mise en place: turnips, pear, miso, sesame and kombu in water"
     caption: "Mise en place: turnips, pear, miso, sesame and kombu in water"
     session: Photo session 7 (November 2026)
   03-glazirana-stapka-3.webp:
+    order: 7
     alt: "Miso-glazed turnip: Straining the dashi"
     caption: Straining the dashi
     session: Photo session 7 (November 2026)
   04-glazirana-stapka-4.webp:
+    order: 4
     alt: "Miso-glazed turnip: Peeling and shaping the turnips"
     caption: Peeling and shaping the turnips
     session: Photo session 7 (November 2026)
   05-glazirana-stapka-5.webp:
+    order: 6
     alt: "Miso-glazed turnip: Glazing the turnips with miso in the pan"
     caption: Glazing the turnips with miso in the pan
     session: Photo session 7 (November 2026)
   06-glazirana-stapka-6.webp:
+    order: 5
     alt: "Miso-glazed turnip: Slicing the pear and toasting the sesame"
     caption: Slicing the pear and toasting the sesame
     session: Photo session 7 (November 2026)
   07-glazirana-stapka-7.webp:
+    order: 9
     alt: "Miso-glazed turnip: Pouring the clear dashi around the turnip"
     caption: Pouring the clear dashi around the turnip
     session: Photo session 7 (November 2026)
   08-dopalnitelen-1.webp:
+    order: 8
     alt: "Miso-glazed turnip: Close-up: the glossy miso glaze"
     caption: "Close-up: the glossy miso glaze"
     session: Photo session 7 (November 2026)
   09-dopalnitelen-2.webp:
+    order: 10
     alt: "Miso-glazed turnip: The finished dish up close"
     caption: The finished dish up close
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
+    order: 1
     alt: "Miso-glazed turnip: The finished dish: glazed turnip with pear, sesame and dashi"
     caption: "The finished dish: glazed turnip with pear, sesame and dashi"
     session: Photo session 7 (November 2026)

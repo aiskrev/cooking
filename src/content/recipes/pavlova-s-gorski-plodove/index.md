@@ -26,6 +26,7 @@ difficulty: "сложна"
 cover: "01-gotovo-yastie.webp"
 photos:
   01-gotovo-yastie.webp:
+    order: 1
     alt: "Павлова с горски плодове: Павлова с плодове, сметана и маракуя"
     caption: "Павлова с плодове, сметана и маракуя"
 mise:
