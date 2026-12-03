@@ -86,7 +86,7 @@ const WIDTHS = [320, 375, 430, 768, 1024, 1280, 1440];
   const last = page.locator('.journey-item a').last();
   await last.focus();
   expect(await last.evaluate((a) => document.activeElement === a), 'последният кадър от пътешествието получава фокус');
-  // Плъзгач с рецепти за фино ядене
+  // Плъзгач с рецепти от авторската кухня
   await page.locator('#h-fine').scrollIntoViewIfNeeded();
   const before = await page.evaluate(() => document.querySelector('[data-rail-track]').scrollLeft);
   await page.click('[data-rail-next]');

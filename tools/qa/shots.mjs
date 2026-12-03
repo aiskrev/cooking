@@ -223,7 +223,7 @@ for (const w of widths) {
   await page.fill('#f-q', 'патица');
   await page.waitForTimeout(400);
   const duck = await page.locator('[data-count]').textContent();
-  log(+fine < +all && +duck >= 1, `филтри: всички ${all} → фино ядене ${fine} → „патица“ ${duck}`);
+  log(+fine < +all && +duck >= 1, `филтри: всички ${all} → авторска кухня ${fine} → „патица“ ${duck}`);
   await page.screenshot({ path: `${OUT}/catalogue-filtered-1024.png` });
   log(errs.length === 0, `без грешки в конзолата при взаимодействие ${errs.join(' | ')}`);
   await ctx.close();

@@ -6,12 +6,12 @@ import { COLLECTIONS, STATUSES, PUBLICATIONS, listPhotoFiles } from '../lib/reci
 
 const L = {
   bg: {
-    lang: 'bg', min: 'мин', h: 'ч', dec: ',', bar: 'ПРЕГЛЕД', barText: 'Това не е публичната страница. Видът след публикуване може леко да се различава (без лайтбокс, режим „готвене“ и фото-история).', back: '← Обратно към редактора',
-    home: 'Начало', recipes: 'Рецепти', crumb: 'Път до страницата', draftNote: 'Рецептата е чернова и чака проверка.', prep: 'Подготовка', cook: 'Готвене', rest: 'Почивка', total: 'Общо', servings: 'Порции', difficulty: 'Трудност',
-    illustrative: 'Илюстративни снимки', illustrativeText: 'Снимките са илюстративни (например генерирани с изкуствен интелект) и не са от реално приготвяне.', ingredients: 'Съставки', method: 'Приготвяне',
-    why: 'Защо:', cue: 'Как разбираш, че е готово:', avoid: 'Избягвай:', chef: 'Техника и контрол', technique: 'Основна техника', temperature: 'Контрол на температурата', balance: 'Консистенция, текстура и баланс на вкуса',
-    advice: 'Съвети от шефа', tips: 'Съвети', mistakes: 'Чести грешки', substitutions: 'Заместители', serve: 'Поднасяне', plating: 'Поднасяне в чиния', serving: 'Сервиране', storage: 'Съхранение и претопляне', note: 'Бележка:',
-    allergens: 'Възможни алергени (редакционна индикация по съставките – не е проверена):', more: 'Още снимки', tags: 'Етикети', collections: COLLECTIONS, statuses: STATUSES,
+    lang: 'bg', min: 'мин', h: 'ч', dec: ',', bar: 'ПРЕГЛЕД', barText: 'Това не е публичната страница. Видът след публикуване може леко да се различава (без лайтбокс, режим „готвене“ и „Рецептата в кадри“).', back: '← Обратно към редактора',
+    home: 'Начало', recipes: 'Рецепти', crumb: 'Навигационна пътечка', draftNote: 'Рецептата е чернова и чака проверка.', prep: 'Подготовка', cook: 'Готвене', rest: 'Почивка', total: 'Общо', servings: 'Порции', difficulty: 'Трудност',
+    illustrative: 'Илюстративни снимки', illustrativeText: 'Снимките са илюстративни (например генерирани с изкуствен интелект) и не са от реално приготвяне.', ingredients: 'Продукти', method: 'Приготвяне',
+    why: 'Защо така:', cue: 'Кога е готово:', avoid: 'Внимавайте:', chef: 'Техниката накратко', technique: 'Основна техника', temperature: 'Температура и време', balance: 'Вкус, текстура и баланс',
+    advice: 'Съвети от шефа', tips: 'Съвети', mistakes: 'Чести грешки', substitutions: 'Заместители', serve: 'Поднасяне', plating: 'Подреждане в чинията', serving: 'С какво да поднесете', storage: 'Съхранение и затопляне', note: 'Бележка:',
+    allergens: 'Възможни алергени (ориентировъчно, по продуктите – не е проверено):', more: 'Още снимки', tags: 'Етикети', mise: 'Подготовка (мизанплас)', collections: COLLECTIONS, statuses: STATUSES,
   },
   en: {
     lang: 'en', min: 'min', h: 'h', dec: '.', bar: 'PREVIEW (ENGLISH)', barText: 'This is not the public page. The published page may differ slightly (no lightbox, cooking mode or photo story). A translation is published only when its status is “Published”.', back: '← Back to the translation editor',
@@ -19,7 +19,7 @@ const L = {
     illustrative: 'Illustrative photos', illustrativeText: 'The photos for this recipe are illustrative – generated with artificial intelligence. They show the idea of each step, but they are not photos of a dish that was actually cooked.', ingredients: 'Ingredients', method: 'Method',
     why: 'Why:', cue: 'How to tell it is ready:', avoid: 'Avoid:', chef: 'Technique and control', technique: 'Core technique', temperature: 'Temperature control', balance: 'Consistency, texture and balance of flavour',
     advice: 'Chef’s advice', tips: 'Tips', mistakes: 'Common mistakes', substitutions: 'Substitutions', serve: 'Serving', plating: 'Plating', serving: 'Serving suggestions', storage: 'Storage and reheating', note: 'Note:',
-    allergens: 'Possible allergens (an editorial indication based on the ingredients – not verified):', more: 'More photos', tags: 'Tags',
+    allergens: 'Possible allergens (an editorial indication based on the ingredients – not verified):', more: 'More photos', tags: 'Tags', mise: 'Mise en place',
     collections: { traditional: 'Traditional Bulgarian Cuisine', 'fine-dining': 'Contemporary Interpretations and Fine Dining' },
     statuses: { verified: 'Verified against a source', reconstruction: 'Chef’s reconstruction – awaiting verification', review: 'Awaiting editorial review', incomplete: 'Incomplete recipe' },
   },
@@ -85,7 +85,7 @@ export function renderPreview(ctx, { slug, data: d, body }, { lang = 'bg', publi
   </div>${cover ? `<figure class="hero-fig">${img(cover, 'hero-photo')}${d.illustrative ? `<p class="photo-note"><span class="badge">${T.illustrative}</span></p>` : ''}</figure>` : ''}</header>
   ${d.illustrative ? `<div class="notice illustrative" role="note"><strong>${T.illustrative}</strong><p>${esc(T.illustrativeText)}</p></div>` : ''}
   <div class="recipe-grid">
-    <section class="ingredients" aria-labelledby="h-s"><h2 id="h-s">${T.ingredients}</h2>${ing}${d.mise?.length ? `<div class="mise"><h3>Mise en place</h3><ul>${d.mise.map((m) => `<li>${esc(m)}</li>`).join('')}</ul></div>` : ''}</section>
+    <section class="ingredients" aria-labelledby="h-s"><h2 id="h-s">${T.ingredients}</h2>${ing}${d.mise?.length ? `<div class="mise"><h3>${T.mise}</h3><ul>${d.mise.map((m) => `<li>${esc(m)}</li>`).join('')}</ul></div>` : ''}</section>
     <section class="method" aria-labelledby="h-p"><h2 id="h-p">${T.method}</h2><ol class="steps">${steps}</ol></section>
   </div>
   ${chef.length ? `<section class="chef"><h2>${T.chef}</h2><div class="chef-grid">${chef.map(([h, t]) => `<div class="chef-card"><h3>${esc(h)}</h3><p>${esc(t)}</p></div>`).join('')}</div></section>` : ''}

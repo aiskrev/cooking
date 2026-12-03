@@ -107,7 +107,7 @@ ingredients:
         amount: 1
         unit: "с. л."
         scale: true
-      - name: "сметана 35%"
+      - name: "сметана 35 %"
         amount: 100
         unit: "мл"
         scale: true

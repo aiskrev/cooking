@@ -89,7 +89,7 @@ ingredients:
       - name: "тъмен шоколад"
         amount: 200
         unit: "г"
-        note: "70%"
+        note: "70 %"
         scale: true
       - name: "сметана за разбиване"
         amount: 300
