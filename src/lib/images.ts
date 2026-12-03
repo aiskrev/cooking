@@ -43,8 +43,9 @@ export async function schemaImages(photo: Photo, site: URL | undefined): Promise
 
 /** Оптимизирана снимка (JPEG) за стъпка в структурираните данни. */
 export async function stepImageUrl(photo: Photo, site: URL | undefined): Promise<string> {
-  const w = Math.min(1000, photo.image.width);
-  const img = await getImage({ src: photo.image, width: w, format: 'webp' });
+  // Ползва се вече сглобеният голям WebP на лайтбокса – без втори файл за всяка снимка на стъпка (пести място на сървъра).
+  const widths = fitWidths([800, 1120, 1600], photo.image.width);
+  const img = await getImage({ src: photo.image, widths, format: 'webp', width: widths[widths.length - 1] });
   return new URL(img.src, site).href;
 }
 
