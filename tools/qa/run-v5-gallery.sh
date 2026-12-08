@@ -33,9 +33,12 @@ for r in $(seq 1 "$RUNS"); do
   done
   docker run --rm --network "$NET" -v "$W/tools/qa:/qa/t" -v "$OW:/out" -e BASE=http://cms:3000 -e RUN="$r" \
     -e E2E_ADMIN_EMAIL -e E2E_ADMIN_PASSWORD -e OUT=/out "$QA" node /qa/t/e2e-v5-gallery.mjs || fail=1
+  # целостта след всички действия: Markdown, английската версия, регистърът на произхода и файловете съвпадат
+  if ! docker exec "$NET-cms" node scripts/validate-recipes.mjs /content >"$OUTD/validate-run$r.txt" 2>&1; then fail=1; echo "НЕУСПЕХ: проверката на рецептите"; fi
+  grep -v "Experimental\|trace-warn" "$OUTD/validate-run$r.txt" | tail -4 || true
   docker logs "$NET-cms" 2>&1 | grep -iE 'error|exception' | tail -10 || true
   rm -rf "$TMP" 2>/dev/null || true
 done
 mkdir -p "$ROOT/docs/admin/v5/evidence"
-cp "$OUTD"/*.png "$OUTD"/*.json "$ROOT/docs/admin/v5/evidence/" 2>/dev/null || true
+cp "$OUTD"/v5-run"$RUNS"-*.png "$OUTD"/*.json "$OUTD"/*.txt "$ROOT/docs/admin/v5/evidence/" 2>/dev/null || true   # снимки на екрана – само от последното повторение
 exit $fail
