@@ -26,7 +26,21 @@ const DRAFT_KEY = 'acs-draft:' + (P.slug || 'new');
 let draftTimer;
 const stashDraft = () => { try { localStorage.setItem(DRAFT_KEY, JSON.stringify({ at: Date.now(), base: S.mtime, d: S.d, body: S.body })); } catch { /* пълно хранилище – пропуска се */ } };
 const clearDraft = () => { clearTimeout(draftTimer); try { localStorage.removeItem(DRAFT_KEY); } catch { /* няма значение */ } };
-const markDirty = () => { S.dirty = true; clearTimeout(draftTimer); draftTimer = setTimeout(stashDraft, 1500); };
+// Автозапис на сървъра: работно копие на редактора (не променя рецептата, няма ревизия, не публикува). Веднъж на 20 секунди, само при промяна.
+let autoTimer, autoBusy = false;
+const autoState = document.body.appendChild(el('div', { class: 'muted small', 'aria-live': 'polite', style: 'position:fixed;right:1rem;bottom:.6rem;background:var(--card,#fff);padding:.2rem .6rem;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.2);z-index:5' }));
+autoState.hidden = true;
+const autoUrl = () => `/admin/api/recipes/${encodeURIComponent(S.slug)}/autosave`;
+async function autoSave() {
+  if (S.isNew || !S.dirty || autoBusy) return;
+  autoBusy = true;
+  try {
+    const r = await api(autoUrl(), { method: 'PUT', json: { data: S.d, body: S.body, baseMtime: S.mtime } });
+    autoState.textContent = 'Автозапис ' + new Date(r.at).toLocaleTimeString('bg-BG', { hour: '2-digit', minute: '2-digit' }) + ' (не е публикувано)'; autoState.hidden = false;
+  } catch { autoState.textContent = 'Автозаписът не успя – запишете ръчно (Ctrl+S).'; autoState.hidden = false; } finally { autoBusy = false; }
+}
+const clearAuto = () => { clearTimeout(autoTimer); autoState.hidden = true; if (!S.isNew) api(autoUrl(), { method: 'DELETE' }).catch(() => {}); };
+const markDirty = () => { S.dirty = true; clearTimeout(draftTimer); draftTimer = setTimeout(stashDraft, 1500); clearTimeout(autoTimer); autoTimer = setTimeout(autoSave, 20000); };
 try { // върнат чернови-запас (след потвърждение и презареждане)
   const pend = sessionStorage.getItem('acs-restore:' + DRAFT_KEY);
   if (pend) { sessionStorage.removeItem('acs-restore:' + DRAFT_KEY); const dr = JSON.parse(pend); S.d = dr.d; S.body = dr.body ?? ''; S.dirty = true; }
@@ -452,7 +466,7 @@ async function save({ quiet = false } = {}) {
       S.dirty = false; clearDraft(); toast('Чернова е създадена. Можете да качвате снимки.'); location.href = r.url + '#photos'; return true;
     }
     const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}`, { method: 'PUT', json: { data: S.d, body: S.body, expectedMtime: S.mtime } });
-    S.mtime = r.mtime; S.dirty = false; clearDraft(); S.blockers = r.publishBlockers; if (S.d.publication === 'published' || S.siteState === 'live') S.siteState = 'pending';
+    S.mtime = r.mtime; S.dirty = false; clearDraft(); clearAuto(); S.blockers = r.publishBlockers; if (S.d.publication === 'published' || S.siteState === 'live') S.siteState = 'pending';
     S.revisions = (await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/revisions`, { method: 'GET' })).revisions; sidePanel();
     if (!quiet) toast(r.warnings?.length ? 'Запазено. ' + r.warnings.map((w) => w.msg).join(' ') : 'Запазено.');
     return true;
@@ -510,7 +524,23 @@ if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoVi
 (async () => {
   let dr;
   try { dr = JSON.parse(localStorage.getItem(DRAFT_KEY) || 'null'); } catch { dr = null; }
-  if (!dr || dr.base !== S.mtime || JSON.stringify(dr.d) === JSON.stringify(S.d)) { if (dr && dr.base !== S.mtime) clearDraft(); return; }
+  if (!dr || dr.base !== S.mtime || JSON.stringify(dr.d) === JSON.stringify(S.d)) {
+    if (dr && dr.base !== S.mtime) clearDraft();
+    // няма локален запас – проверява се автозаписът от сървъра (напр. от друг браузър или след срив)
+    if (!S.isNew && !S.dirty) {
+      try {
+        const { autosave: a } = await api(autoUrl(), { method: 'GET' });
+        if (a && JSON.stringify(a.data) !== JSON.stringify(S.d)) {
+          const newer = a.baseMtime !== S.mtime ? ' ВНИМАНИЕ: рецептата е променена, откакто е правен автозаписът – проверете внимателно.' : '';
+          if (await confirmDialog('Има автозапис от ' + new Date(a.at).toLocaleString('bg-BG') + ', който не е записан в рецептата.' + newer + ' Да се върне ли?', { ok: 'Върни автозаписа' })) {
+            try { sessionStorage.setItem('acs-restore:' + DRAFT_KEY, JSON.stringify({ d: a.data, body: a.body })); } catch { return; }
+            location.reload();
+          } else api(autoUrl(), { method: 'DELETE' }).catch(() => {});
+        }
+      } catch { /* без автозапис */ }
+    }
+    return;
+  }
   if (await confirmDialog('Намерени са незаписани промени от ' + new Date(dr.at).toLocaleString('bg-BG') + '. Да се върнат ли?', { ok: 'Върни промените' })) {
     try { sessionStorage.setItem('acs-restore:' + DRAFT_KEY, JSON.stringify(dr)); } catch { return; }
     location.reload();

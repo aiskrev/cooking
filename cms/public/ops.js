@@ -124,3 +124,21 @@ if (form) {
     } catch (err) { toast(err.message, true); }
   });
 }
+
+// ---- Работен процес: насрочване и връщане за корекции ----
+document.addEventListener('submit', async (e) => {
+  const f = e.target.closest('[data-wf-schedule]');
+  if (!f) return;
+  e.preventDefault();
+  const at = new Date(f.querySelector('input').value).getTime();
+  if (!Number.isFinite(at)) { toast('Изберете дата и час.', true); return; }
+  try { await api(`/admin/api/workflow/${encodeURIComponent(f.dataset.wfSchedule)}/schedule`, { json: { at } }); toast('Насрочено.'); setTimeout(() => location.reload(), 500); } catch (err) { toast(err.message, true); }
+});
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-wf-changes]');
+  if (!b) return;
+  e.preventDefault();
+  const note = await promptDialog('Какво трябва да се поправи? (виждат го редакторите)', '', { ok: 'Върни за корекции' });
+  if (!note) return;
+  try { await api(`/admin/api/workflow/${encodeURIComponent(b.dataset.wfChanges)}/changes`, { json: { note } }); toast('Върната за корекции.'); setTimeout(() => location.reload(), 500); } catch (err) { toast(err.message, true); }
+});

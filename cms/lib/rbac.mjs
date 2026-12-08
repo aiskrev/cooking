@@ -85,6 +85,10 @@ export const ROUTES = [
   // внос и износ
   R('GET', /^\/admin\/api\/export(\/.*)?$/, 'recipes.read'),
   R('*', /^\/admin\/(api\/)?import(\/.*)?$/, 'recipes.write'),
+  // работен процес: изпращане за преглед – който пише; одобрение, насрочване и изпълнение на дължими – който публикува
+  R('GET', /^\/admin\/workflow$/, 'recipes.read'),
+  R('POST', /^\/admin\/api\/workflow\/[^/]+\/(request|withdraw)$/, 'recipes.write'),
+  R('POST', /^\/admin\/api\/workflow\/(run-due|[^/]+\/(approve|changes|schedule|unschedule))$/, 'recipes.publish'),
   // публикуване на сайта
   R('GET', /^\/admin\/publish$/, 'site.read'),
   R('GET', /^\/admin\/api\/publish\/status$/, 'site.read'),

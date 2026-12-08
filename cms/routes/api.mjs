@@ -14,6 +14,7 @@ import { forgetCategory } from '../lib/categories.mjs';
 import { photoModel, applyLayout, layoutFromRevision, layoutRevisions } from '../lib/photos.mjs';
 import { translationInfo, createSkeleton, saveTranslation, approveCurrent, setTranslationStatus, afterSourceSaved, saveTaxonomyTerm, readTranslation, taxonomy } from '../lib/translations.mjs';
 import { extractSource, extractEnglishPayload } from '../../scripts/lib/translation.mjs';
+import { clearWorkflow } from '../lib/workflow.mjs';
 
 export function registerApi(app, ctx) {
   const A = '/admin/api';
@@ -92,6 +93,7 @@ export function registerApi(app, ctx) {
     if (to === 'published' && v.publishBlockers.length) return err(c, 422, 'Рецептата още не е готова за публикуване.', { blockers: v.publishBlockers });
     writeRecipe(ctx, r.slug, d, r.body);
     recordRevision(ctx, r.slug, 'state', d, r.body, who(c).id);
+    clearWorkflow(ctx, r.slug); // публикуване/архив/връщане в чернова приключва етапите на процеса
     ctx.audit(who(c).email, 'recipe.state', r.slug, { to }, c.get('ip'));
     return c.json({ ok: true, publication: to, needsSitePublish: true });
   });
@@ -124,6 +126,8 @@ export function registerApi(app, ctx) {
     fs.mkdirSync(dest, { recursive: true });
     moveSync(path.join(ctx.config.contentDir, r.slug), path.join(dest, `${r.slug}-${Date.now()}`));
     ctx.db.run('DELETE FROM media_assets WHERE recipe_slug = ?', r.slug);
+    clearWorkflow(ctx, r.slug);
+    ctx.db.run('DELETE FROM recipe_autosaves WHERE slug = ?', r.slug);
     ctx.audit(who(c).email, 'recipe.delete', r.slug, null, c.get('ip'));
     return c.json({ ok: true });
   });

@@ -7,6 +7,7 @@ import { purgeExpired } from './lib/auth.mjs';
 import { purgeMembers } from './lib/members.mjs';
 import { mailEnabled } from './lib/mailer.mjs';
 import { registerExistingReleases } from './lib/publish.mjs';
+import { runDue } from './lib/workflow.mjs';
 import { createApp } from './app.mjs';
 
 const ctx = createContext();
@@ -14,6 +15,10 @@ registerExistingReleases(ctx);
 const purge = () => { purgeExpired(ctx); purgeMembers(ctx); };
 purge();
 setInterval(purge, 10 * 60e3).unref();
+// насрочени публикувания: проверка всяка минута (рецептата става „публикувана“; сайтът се сглобява отделно)
+const due = () => { try { const r = runDue(ctx); if (r.published.length || r.returned.length) console.log(`[cms] насрочени: публикувани ${r.published.join(', ') || '—'}; върнати за преглед ${r.returned.map((x) => x.slug).join(', ') || '—'}`); } catch (e) { console.error('[cms] грешка при насрочените публикувания:', e.message); } };
+due();
+setInterval(due, 60e3).unref();
 console.log(`[cms] база: ${ctx.paths.db}; приложени миграции: ${ctx.applied.join(', ') || 'няма нови'}; писма: ${ctx.config.mail.transport}${mailEnabled(ctx) ? '' : ' (изключени – регистрацията не е налична)'}`);
 
 const app = createApp(ctx);

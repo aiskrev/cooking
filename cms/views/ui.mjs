@@ -11,6 +11,7 @@ const NAV = [
   ['/admin/cuisines', 'Кухни', 'cuisines', 'taxonomy.read'],
   ['/admin/comments', 'Коментари', 'comments', 'community.moderate'],
   ['/admin/ratings', 'Оценки', 'ratings', 'community.moderate'],
+  ['/admin/workflow', 'Работен процес', 'workflow', 'recipes.read'],
   ['/admin/publish', 'Публикуване', 'publish', 'site.read'],
   ['/admin/translations', 'Преводи', 'translations', 'recipes.read'],
   ['/admin/reports', 'Справки', 'reports', 'recipes.read'],
