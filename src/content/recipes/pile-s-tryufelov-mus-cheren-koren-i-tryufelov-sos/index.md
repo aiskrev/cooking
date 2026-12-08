@@ -138,7 +138,7 @@ ingredients:
       - name: "белтък"
         amount: 1
         scale: true
-      - name: "сметана (35%), студена"
+      - name: "сметана (35 %), студена"
         amount: 100
         unit: "мл"
         scale: true

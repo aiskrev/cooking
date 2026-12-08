@@ -179,7 +179,7 @@ ingredients:
         amount: 400
         unit: "мл"
         scale: true
-      - name: "сметана 35%"
+      - name: "сметана 35 %"
         amount: 100
         unit: "мл"
         scale: true

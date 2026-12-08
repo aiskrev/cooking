@@ -7,7 +7,7 @@ import { sha256 } from './crypto.mjs';
 import { assignmentsOf } from './cuisine-store.mjs';
 
 export const SLUG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
-export const COLLECTIONS = { traditional: 'Традиционна кухня', 'fine-dining': 'Съвременна кухня и фино ядене' };
+export const COLLECTIONS = { traditional: 'Традиционна кухня', 'fine-dining': 'Съвременна авторска кухня' };
 export const DIFFICULTIES = ['лесна', 'средна', 'сложна'];
 export const STATUSES = { verified: 'Проверена', reconstruction: 'Реконструкция', review: 'За преглед', incomplete: 'Непълна' };
 export const PUBLICATIONS = { draft: 'Чернова', published: 'Публикувана', archived: 'Архив' };
@@ -176,8 +176,8 @@ export function validate(ctx, slug, d, { checkTitleAgainstOthers = true } = {}) 
     }
   });
   if (d.cover && !files.includes(d.cover)) E('cover', 'Заглавната снимка не съществува.');
-  if ((d.carousel ?? []).length > 10) E('carousel', 'Фото-историята е до 10 кадъра.');
-  for (const f of d.carousel ?? []) if (!files.includes(f)) E('carousel', `Фото-история: липсва „${f}“.`);
+  if ((d.carousel ?? []).length > 10) E('carousel', '„Рецептата в кадри“ е до 10 кадъра.');
+  for (const f of d.carousel ?? []) if (!files.includes(f)) E('carousel', `„Рецептата в кадри“: липсва „${f}“.`);
   for (const f of files) {
     const m = d.photos[f];
     if (!m || m.alt.length < 5) E('photos', `Снимка „${f}“: описанието (alt) е задължително, поне 5 знака.`);
