@@ -53,8 +53,8 @@ export const confirmDialog = (message, { ok = 'Да', danger = false } = {}) => 
 }).then((v) => !!v);
 
 /** Диалог с въвеждане на текст; връща низ или null. */
-export const promptDialog = (message, value = '', { ok = 'Запази', label = '' } = {}) => dialog((d, done) => {
-  const input = el('input', { type: 'text', id: 'pd-in', value });
+export const promptDialog = (message, value = '', { ok = 'Запази', label = '', type = 'text' } = {}) => dialog((d, done) => {
+  const input = el('input', { type, id: 'pd-in', value, autocomplete: 'off' });
   const form = el('form', { onsubmit: (e) => { e.preventDefault(); done(input.value.trim()); } },
     el('p', {}, message), el('div', { class: 'field' }, el('label', { for: 'pd-in' }, label || 'Стойност'), input),
     el('div', { class: 'btn-row' }, el('button', { class: 'btn', type: 'submit' }, ok), el('button', { class: 'btn ghost', type: 'button', onclick: () => done(null) }, 'Отказ')));

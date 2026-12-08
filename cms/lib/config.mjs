@@ -17,6 +17,13 @@ export const config = {
   allowedOrigins: (env.CMS_ALLOWED_ORIGINS || '').split(',').map((s) => s.trim()).filter(Boolean),
   turnstileSecret: env.TURNSTILE_SECRET || '',
   turnstileSiteKey: env.TURNSTILE_SITE_KEY || '',
+  // Cloudflare Access пред /admin (виж docs/admin/02-TARGET-ARCHITECTURE.md): без двете стойности проверката е изключена
+  cfAccess: {
+    teamDomain: env.CF_ACCESS_TEAM_DOMAIN || '',
+    aud: env.CF_ACCESS_AUD || '',
+    bindEmail: env.CF_ACCESS_BIND_EMAIL !== '0', // имейлът от Cloudflare трябва да съвпада с имейла на администратора
+  },
+  requireMfa: env.CMS_REQUIRE_MFA === '1', // администратор без втори фактор може да ползва само „Настройки“, докато го включи
   session: { idleMs: 2 * 3600e3, absoluteMs: 12 * 3600e3 },
   login: { maxFailures: 5, windowMs: 15 * 60e3, baseLockMs: 15 * 60e3, maxLockMs: 3600e3 },
   upload: {

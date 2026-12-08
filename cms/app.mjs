@@ -6,12 +6,15 @@ import { serveStatic } from '@hono/node-server/serve-static';
 import { clientIp, originOk, securityHeaders, readSessionToken, UNSAFE } from './lib/http.mjs';
 import { getSession, csrfOk } from './lib/auth.mjs';
 import { requestLocale, translateBody } from './lib/i18n.mjs';
+import { cfAccessSettings, verifyCfJwt } from './lib/cfaccess.mjs';
+import { requiredPermission, permissionsOf } from './lib/rbac.mjs';
 import { registerAuthRoutes } from './routes/auth.mjs';
 import { registerPages } from './routes/pages.mjs';
 import { registerApi } from './routes/api.mjs';
 import { registerPublic } from './routes/public.mjs';
 import { registerAccount } from './routes/account.mjs';
 import { registerModeration } from './routes/mod.mjs';
+import { registerAccess } from './routes/access.mjs';
 
 export function createApp(ctx) {
   const app = new Hono();
@@ -47,8 +50,16 @@ export function createApp(ctx) {
 
   // ---- Защита на /admin/** (освен вход) ----
   const OPEN = new Set(['/admin/login', '/admin/login/mfa', '/admin/logout']); // сами проверяват сесията и CSRF
+  const cf = cfAccessSettings(ctx.config);
+  // Страници, достъпни и преди смяна на началната парола / включване на втори фактор
+  const SELF_ONLY = /^\/admin\/(settings$|api\/(password|mfa\/(setup|enable|disable)|sessions(\/.*)?)$)/;
   app.use('/admin/*', async (c, next) => {
     const p = c.req.path;
+    if (cf && !p.startsWith('/admin/assets/')) {
+      const r = await verifyCfJwt(c.req.header('cf-access-jwt-assertion'), cf, { fetchKeys: ctx.cfFetchKeys });
+      if (!r.ok) { ctx.audit('system', 'access.denied', p.slice(0, 120), { reason: r.reason }, clientIp(c)); return c.text('Достъпът е отказан.', 403); }
+      c.set('cfEmail', r.email);
+    }
     if (p.startsWith('/admin/assets/') || OPEN.has(p)) return next();
     const isApi = p.startsWith('/admin/api/');
     const session = getSession(ctx, readSessionToken(c));
@@ -61,15 +72,28 @@ export function createApp(ctx) {
       if (!token && (c.req.header('content-type') || '').startsWith('application/x-www-form-urlencoded')) token = (await c.req.parseBody())._csrf;
       if (!csrfOk(session, token)) return deny(403, 'Невалиден или липсващ CSRF токен. Презаредете страницата.');
     }
+    if (cf && ctx.config.cfAccess.bindEmail && (!c.get('cfEmail') || c.get('cfEmail') !== session.email)) return deny(403, 'Идентичността от Cloudflare Access не съвпада с акаунта.');
+    const user = { id: session.user_id, email: session.email, display_name: session.display_name, totp_enabled: session.totp_enabled, role: session.role, status: session.status, can_publish: session.can_publish, must_change_password: session.must_change_password };
     c.set('session', session);
-    c.set('user', { id: session.user_id, email: session.email, display_name: session.display_name, totp_enabled: session.totp_enabled });
+    c.set('user', user);
     c.set('ip', clientIp(c));
+    if (!SELF_ONLY.test(p) && (user.must_change_password || (ctx.config.requireMfa && !user.totp_enabled))) {
+      const why = user.must_change_password ? 'Първо сменете началната си парола (Настройки).' : 'Необходимо е да включите двустепенна защита (Настройки).';
+      return isApi ? c.json({ error: why }, 403) : c.redirect('/admin/settings');
+    }
+    // Право за маршрута; път без запис в таблицата е отказан по подразбиране
+    const need = requiredPermission(c.req.method === 'HEAD' ? 'GET' : c.req.method, p);
+    if (need === undefined || (need && !permissionsOf(user).has(need))) {
+      ctx.audit(user.email, 'authz.denied', `${c.req.method} ${p}`.slice(0, 160), { need: need ?? 'no-rule', role: user.role }, clientIp(c));
+      return deny(403, 'Нямате право за това действие.');
+    }
     return next();
   });
 
   registerAuthRoutes(app, ctx);
   registerPages(app, ctx);
   registerApi(app, ctx);
+  registerAccess(app, ctx);
   registerPublic(app, ctx);
   registerAccount(app, ctx);
   registerModeration(app, ctx);

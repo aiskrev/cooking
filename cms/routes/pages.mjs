@@ -11,6 +11,7 @@ import { currentRelease, siteState, listReleases, lastJobs, runningJob, currentR
 import { readTranslation, translationState, TRANSLATION_STATUS_LABELS } from '../lib/translations.mjs';
 import sharp from 'sharp';
 import { thumbnail, quotaUsed, mediaFor } from '../lib/media.mjs';
+import { permissionsOf, ROLES } from '../lib/rbac.mjs';
 import { commentCounts, listAdminComments, ratingOverview, ratingsFor, STATUS_BG } from '../lib/community.mjs';
 
 const SITE_STATE = {
@@ -18,7 +19,7 @@ const SITE_STATE = {
 };
 
 export function registerPages(app, ctx) {
-  const render = (c, o) => c.html(layout({ user: c.get('user'), csrf: c.get('session').csrf_token, badges: badges(), ...o }));
+  const render = (c, o) => c.html(layout({ user: c.get('user'), csrf: c.get('session').csrf_token, badges: badges(), perms: permissionsOf(c.get('user')), ...o }));
   const badges = () => ({ comments: commentCounts(ctx).pending || 0 });
 
   function recipeRows() {
@@ -41,6 +42,12 @@ export function registerPages(app, ctx) {
 
   // ---------- Табло ----------
   app.get('/admin', (c) => {
+    // Роли без достъп до рецептите (модератор) виждат само това, което им е позволено – без заглавия на чернови
+    if (!permissionsOf(c.get('user')).has('recipes.read')) {
+      const n = commentCounts(ctx).pending || 0;
+      return render(c, { title: 'Табло', active: 'dashboard', scripts: ['/admin/assets/admin.js'], body: `<div class="page-head"><h1>Табло</h1></div>
+<section class="card"><h2>Вашата роля</h2><p>Ролята ви е „${esc(ROLES[c.get('user').role] ?? c.get('user').role)}“. Достъпни са само разделите в менюто.</p>${permissionsOf(c.get('user')).has('community.moderate') ? `<p>Коментари за одобрение: <strong>${n}</strong> · <a href="/admin/comments">Към коментарите →</a></p>` : ''}</section>` });
+    }
     const rows = recipeRows();
     const counts = commentCounts(ctx);
     const rating = ratingOverview(ctx);
@@ -330,7 +337,7 @@ ${changed.length ? `${notice('warn', `<strong>${plural(changed.length, 'реце
     const backups = fs.existsSync(ctx.paths.backups) ? fs.readdirSync(ctx.paths.backups).filter((f) => f.endsWith('.sqlite')).sort().reverse().slice(0, 8) : [];
     const audit = ctx.db.all('SELECT * FROM audit_events ORDER BY id DESC LIMIT 25');
     const dbSize = fs.existsSync(ctx.paths.db) ? fs.statSync(ctx.paths.db).size : 0;
-    const body = `<div class="page-head"><h1>Настройки</h1></div>
+    let body = `<div class="page-head"><h1>Настройки</h1></div>
 <section class="card"><h2>Профил</h2><dl class="kv"><dt>Имейл</dt><dd>${esc(u.email)}</dd><dt>Име</dt><dd>${esc(u.display_name)}</dd><dt>Последен вход</dt><dd>${fmtDate(u.last_login_at)}</dd></dl></section>
 <section class="card"><h2>Смяна на парола</h2>
 <form data-json-form action="/admin/api/password" data-success="Паролата е сменена. Другите сесии са прекратени." style="max-width:420px">
@@ -351,6 +358,15 @@ ${backups.length ? `<ul>${backups.map((b) => `<li><code>${esc(b)}</code></li>`).
 <dt>Проверка срещу ботове (Turnstile)</dt><dd>${ctx.config.turnstileSecret ? 'включена' : 'изключена (локално)'}</dd><dt>Бисквитки „Secure“</dt><dd>${esc(ctx.config.cookieSecure)}</dd>
 <dt>База данни</dt><dd>${Math.round(dbSize / 1024)} KB · миграции: ${ctx.db.all('SELECT name FROM schema_migrations ORDER BY version').map((m) => esc(m.name)).join(', ')}</dd><dt>Node.js</dt><dd>${esc(process.version)}</dd></dl></section>
 <section class="card"><h2>Журнал на действията</h2>${table(['Кога', 'Кой', 'Действие', 'Обект'], audit.map((a) => [fmtDate(a.at), esc(a.actor), esc(a.action), esc(a.target ?? '')]), 'Още няма записи.')}</section>`;
+    // Раздели, които изискват право: резервно копие и журнал (иначе се махат от страницата)
+    const perms = permissionsOf(c.get('user'));
+    const strip = (title) => (b) => b.replace(new RegExp('<section class="card"[^>]*><h2[^>]*>' + title + '[\s\S]*?</section>'), '');
+    let out = body;
+    if (!perms.has('backup.create')) out = strip('Резервно копие на базата')(out);
+    if (!perms.has('audit.read')) out = strip('Журнал на действията')(out);
+    out += `<section class="card" id="sessions"><h2>Активни сесии</h2><p class="muted small">Сесиите на този акаунт. Можете да прекратите всяка, която не разпознавате.</p><div data-sessions><div class="empty">Зареждане…</div></div>
+<p><button type="button" class="btn secondary small" data-sessions-others>Прекрати всички други сесии</button></p></section>`;
+    body = out;
     return render(c, { title: 'Настройки', active: 'settings', body, scripts: ['/admin/assets/admin.js', '/admin/assets/settings.js'] });
   });
 }

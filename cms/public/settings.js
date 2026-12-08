@@ -30,3 +30,21 @@ start?.addEventListener('click', async () => {
     code.focus();
   } catch (err) { toast(err.message, true); }
 });
+
+// ---- Активни сесии ----
+const box = document.querySelector('[data-sessions]');
+if (box) {
+  const when = (t) => new Date(t).toLocaleString('bg-BG');
+  const load = async () => {
+    try {
+      const { sessions } = await api('/admin/api/sessions', { method: 'GET' });
+      box.replaceChildren(el('ul', {}, sessions.map((s) => el('li', {},
+        `${s.current ? 'Тази сесия · ' : ''}начало ${when(s.created_at)} · последна активност ${when(s.last_seen_at)} · ${(s.ua || 'неизвестен браузър').slice(0, 60)} `,
+        s.current ? null : el('button', { type: 'button', class: 'btn small ghost', onclick: async () => { try { await api('/admin/api/sessions/revoke', { json: { handle: s.handle } }); toast('Сесията е прекратена.'); load(); } catch (e) { toast(e.message, true); } } }, 'Прекрати')))));
+    } catch (e) { box.textContent = e.message; }
+  };
+  load();
+  document.querySelector('[data-sessions-others]')?.addEventListener('click', async () => {
+    try { const r = await api('/admin/api/sessions/revoke-others', { json: {} }); toast(`Прекратени сесии: ${r.revoked}.`); load(); } catch (e) { toast(e.message, true); }
+  });
+}

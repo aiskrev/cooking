@@ -59,10 +59,21 @@ export function migrate(db, dir = path.join(here, '..', 'migrations')) {
     const version = parseInt(f, 10);
     if (done.has(version)) continue;
     const sql = fs.readFileSync(path.join(dir, f), 'utf8');
-    db.tx(() => {
+    const run = () => db.tx(() => {
       db.exec(sql);
+      // миграциите, които пресъздават таблица, не бива да оставят счупени връзки между таблиците
+      if (noFk) {
+        const bad = db.all('PRAGMA foreign_key_check');
+        if (bad.length) throw new Error(`Миграция ${f}: нарушени външни ключове (${bad.length}).`);
+      }
       db.run('INSERT INTO schema_migrations (version, name, applied_at) VALUES (?, ?, ?)', version, f, Date.now());
     });
+    // „-- migrate:no-foreign-keys“: PRAGMA foreign_keys не се сменя вътре в транзакция, затова се изключва около нея
+    const noFk = /^--\s*migrate:no-foreign-keys/m.test(sql.slice(0, 200));
+    if (noFk) {
+      db.exec('PRAGMA foreign_keys = OFF');
+      try { run(); } finally { db.exec('PRAGMA foreign_keys = ON'); }
+    } else run();
     applied.push(f);
   }
   return applied;
