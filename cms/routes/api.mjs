@@ -14,6 +14,7 @@ import { forgetCategory } from '../lib/categories.mjs';
 import { photoModel, applyLayout, layoutFromRevision, layoutRevisions } from '../lib/photos.mjs';
 import { translationInfo, createSkeleton, saveTranslation, approveCurrent, setTranslationStatus, afterSourceSaved, saveTaxonomyTerm, readTranslation, taxonomy } from '../lib/translations.mjs';
 import { extractSource, extractEnglishPayload } from '../../scripts/lib/translation.mjs';
+import { clearWorkflow } from '../lib/workflow.mjs';
 
 export function registerApi(app, ctx) {
   const A = '/admin/api';
@@ -92,6 +93,7 @@ export function registerApi(app, ctx) {
     if (to === 'published' && v.publishBlockers.length) return err(c, 422, 'Рецептата още не е готова за публикуване.', { blockers: v.publishBlockers });
     writeRecipe(ctx, r.slug, d, r.body);
     recordRevision(ctx, r.slug, 'state', d, r.body, who(c).id);
+    clearWorkflow(ctx, r.slug); // публикуване/архив/връщане в чернова приключва етапите на процеса
     ctx.audit(who(c).email, 'recipe.state', r.slug, { to }, c.get('ip'));
     return c.json({ ok: true, publication: to, needsSitePublish: true });
   });
@@ -124,6 +126,8 @@ export function registerApi(app, ctx) {
     fs.mkdirSync(dest, { recursive: true });
     moveSync(path.join(ctx.config.contentDir, r.slug), path.join(dest, `${r.slug}-${Date.now()}`));
     ctx.db.run('DELETE FROM media_assets WHERE recipe_slug = ?', r.slug);
+    clearWorkflow(ctx, r.slug);
+    ctx.db.run('DELETE FROM recipe_autosaves WHERE slug = ?', r.slug);
     ctx.audit(who(c).email, 'recipe.delete', r.slug, null, c.get('ip'));
     return c.json({ ok: true });
   });
@@ -213,6 +217,7 @@ export function registerApi(app, ctx) {
     for (const f of now) if (!data.photos?.[f]) (data.photos ??= {})[f] = { alt: `Снимка за „${data.title}“ ${PLACEHOLDER_ALT}` };
     for (const f of missing) delete data.photos[f];
     if (data.cover && !now.has(data.cover)) delete data.cover;
+    for (const k of ['hero', 'social']) if (data[k] && !now.has(data[k])) delete data[k];
     data.steps = (data.steps ?? []).map((s) => (s.photo && !now.has(s.photo) ? { ...s, photo: undefined } : s));
     data.carousel = (data.carousel ?? []).filter((f) => now.has(f));
     data.publication = r.data.publication ?? data.publication ?? 'published';
@@ -327,6 +332,8 @@ export function registerApi(app, ctx) {
     const d = normalize({
       ...r.data, publication: r.data.publication,
       cover: r.data.cover === file ? '' : r.data.cover,
+      hero: r.data.hero === file ? '' : r.data.hero,
+      social: r.data.social === file ? '' : r.data.social,
       carousel: (r.data.carousel ?? []).filter((f) => f !== file),
       steps: (r.data.steps ?? []).map((s) => (s.photo === file ? { ...s, photo: '' } : s)),
       photos: Object.fromEntries(Object.entries(r.data.photos ?? {}).filter(([f]) => f !== file)),

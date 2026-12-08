@@ -11,12 +11,14 @@ export const BG_FILE = 'index.md';
 export const SLUG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 
 export const KEY_ORDER = ['title', 'description', 'intro', 'context', 'date', 'updated', 'status', 'review', 'illustrative', 'featured', 'publication',
-  'collection', 'category', 'method', 'cuisine', 'tags', 'prepTime', 'cookTime', 'restTime', 'servings', 'difficulty', 'cover', 'carousel',
+  'collection', 'category', 'method', 'cuisine', 'tags', 'prepTime', 'cookTime', 'restTime', 'servings', 'difficulty', 'cover', 'hero', 'social', 'carousel',
   'photos', 'mise', 'technique', 'temperature', 'balance', 'ingredients', 'steps', 'tips', 'mistakes', 'substitutions', 'plating', 'serving',
   'storage', 'allergens', 'translation'];
 
 // Полета, които са общи за двата езика и трябва да са еднакви (проверява се автоматично)
 export const SHARED_FIELDS = ['date', 'status', 'review', 'illustrative', 'featured', 'collection', 'prepTime', 'cookTime', 'restTime', 'servings', 'cover', 'carousel'];
+// Незадължителни роли на снимки (независим Hero и социална снимка): общи за двата езика, но извън хеша, докато не са зададени
+export const IMAGE_ROLE_FIELDS = ['hero', 'social'];
 // Незадължителни текстови полета – ако ги има в оригинала, трябва да ги има и в превода
 const OPT_TEXT = ['intro', 'context', 'technique', 'temperature', 'balance', 'plating', 'serving', 'storage'];
 const LIST_TEXT = ['mise', 'tips', 'mistakes', 'substitutions'];
@@ -101,6 +103,7 @@ export function extractSource(bg, { keepAlt = false } = {}) {
 function structureOf(bg) {
   return {
     shared: Object.fromEntries(SHARED_FIELDS.map((k) => [k, bg[k] ?? null])),
+    ...(IMAGE_ROLE_FIELDS.some((k) => bg[k]) ? { imageRoles: Object.fromEntries(IMAGE_ROLE_FIELDS.map((k) => [k, bg[k] ?? null])) } : {}),
     taxonomy: { category: bg.category, method: bg.method ?? [], cuisine: bg.cuisine ?? null, tags: bg.tags ?? [], difficulty: bg.difficulty ?? null, allergens: bg.allergens ?? [] },
     ingredients: (bg.ingredients ?? []).map((g) => g.items.map((it) => (typeof it === 'string' ? null : [it.amount ?? null, it.unit ?? null, it.scale ?? null]))),
     steps: (bg.steps ?? []).map((s) => [s.time ?? null, s.photo ?? null]),
@@ -152,6 +155,7 @@ export function buildEnglish(bg, payload, tax, { status = 'draft', reviewed = fa
   if (bg.difficulty) en.difficulty = term('difficulty', bg.difficulty);
   if (bg.cover) en.cover = bg.cover;
   if (bg.carousel) en.carousel = [...bg.carousel];
+  for (const k of IMAGE_ROLE_FIELDS) if (bg[k]) en[k] = bg[k];
 
   const sessions = payload.sessions ?? {};
   en.photos = {};
@@ -241,7 +245,7 @@ export function checkPair(item, tax, { photoFiles = null } = {}) {
   if (!bg) { E('липсва index.md'); return { errors, warnings }; }
   if (!en) { E('липсва index.en.md'); return { errors, warnings }; }
 
-  for (const k of SHARED_FIELDS) if (!eq(bg[k], en[k])) E(`общо поле „${k}“ се различава (bg=${JSON.stringify(bg[k])}, en=${JSON.stringify(en[k])})`);
+  for (const k of [...SHARED_FIELDS, ...IMAGE_ROLE_FIELDS]) if (!eq(bg[k], en[k])) E(`общо поле „${k}“ се различава (bg=${JSON.stringify(bg[k])}, en=${JSON.stringify(en[k])})`);
   if (en.publication !== undefined) W('index.en.md не трябва да има „publication“ – публикуването е по оригинала');
 
   const mapped = (group, v) => (v === undefined || v === null ? v : tax[group]?.[v]);
@@ -321,7 +325,7 @@ export function checkPair(item, tax, { photoFiles = null } = {}) {
     if ((b.provenance ?? null) !== (e.provenance ?? null)) E(`photos.${f}: произходът (provenance) се различава – не се превежда`);
   }
   if (photoFiles) {
-    for (const f of [...(en.cover ? [en.cover] : []), ...(en.carousel ?? []), ...es.flatMap((s) => (s.photo ? [s.photo] : []))]) if (!photoFiles.includes(f)) E(`липсваща снимка: ${f}`);
+    for (const f of [...(en.cover ? [en.cover] : []), ...IMAGE_ROLE_FIELDS.flatMap((k) => (en[k] ? [en[k]] : [])), ...(en.carousel ?? []), ...es.flatMap((s) => (s.photo ? [s.photo] : []))]) if (!photoFiles.includes(f)) E(`липсваща снимка: ${f}`);
   }
 
   // метаданни на превода
@@ -366,7 +370,7 @@ export function buildSkeleton(bg, tax, { bgBody = '', translator = '' } = {}) {
  */
 export function syncFromSource(bg, en, tax) {
   const next = structuredClone(en);
-  for (const k of SHARED_FIELDS) { if (bg[k] === undefined) delete next[k]; else next[k] = structuredClone(bg[k]); }
+  for (const k of [...SHARED_FIELDS, ...IMAGE_ROLE_FIELDS]) { if (bg[k] === undefined) delete next[k]; else next[k] = structuredClone(bg[k]); }
   if (bg.updated) next.updated = bg.updated; else delete next.updated;
   if (bg.category && tax.category?.[bg.category]) next.category = tax.category[bg.category];
   if (bg.cuisine && tax.cuisine?.[bg.cuisine]) next.cuisine = tax.cuisine[bg.cuisine]; else if (!bg.cuisine) delete next.cuisine;

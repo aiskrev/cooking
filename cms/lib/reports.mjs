@@ -168,6 +168,10 @@ export function healthWarnings(ctx, all = loadAll(ctx)) {
   const bk = listBackups(ctx).filter((b) => b.kind !== 'recovery');
   if (!bk.length) w.push({ level: 'bad', msg: 'Все още няма резервно копие.', href: '/admin/backups' });
   else if (Date.now() - bk[0].at > 7 * 86400000) w.push({ level: 'warn', msg: `Последното резервно копие е отпреди над 7 дни (${new Date(bk[0].at).toISOString().slice(0, 10)}).`, href: '/admin/backups' });
+  const wf = Object.fromEntries(ctx.db.all('SELECT stage, COUNT(*) AS n FROM recipe_workflow GROUP BY stage').map((x) => [x.stage, x.n]));
+  if (wf.pending_review) w.push({ level: 'warn', msg: `${wf.pending_review} рецепти чакат преглед.`, href: '/admin/workflow?state=pending_review' });
+  const overdue = ctx.db.get("SELECT COUNT(*) AS n FROM recipe_workflow WHERE stage = 'scheduled' AND scheduled_at < ?", Date.now() - 5 * 60e3)?.n ?? 0;
+  if (overdue) w.push({ level: 'bad', msg: `${overdue} насрочени публикувания не са изпълнени навреме.`, href: '/admin/workflow?state=scheduled' });
   const j = lastJobs(ctx, 1)[0];
   if (j && j.status === 'failed') w.push({ level: 'bad', msg: 'Последното публикуване на сайта е неуспешно.', href: '/admin/publish' });
   return w;

@@ -6,7 +6,7 @@ import { layout, badge, notice, table } from '../views/ui.mjs';
 import { permissionsOf } from '../lib/rbac.mjs';
 import { listCuisines, createCuisine, updateCuisine, setCuisineStatus, mergeCuisine, deleteCuisine, impact, recipeCuisines, setRecipeCuisines } from '../lib/cuisines.mjs';
 import { readRecipe, SLUG_RE } from '../lib/recipes.mjs';
-import { createCategory, deleteCategory } from '../lib/categories.mjs';
+import { createCategory, deleteCategory, setCategoryMeta } from '../lib/categories.mjs';
 
 export function registerCuisines(app, ctx) {
   const A = '/admin/api';
@@ -50,6 +50,12 @@ export function registerCuisines(app, ctx) {
     const r = createCategory(ctx, await json(c));
     if (r.ok) ctx.audit(who(c).email, 'category.create', null, null, c.get('ip'));
     return out(c, r, 201);
+  });
+  app.put(`${A}/categories/meta`, small, async (c) => {
+    const b = (await json(c)) ?? {};
+    const r = setCategoryMeta(ctx, String(b.name ?? ''), b);
+    if (r.ok) ctx.audit(who(c).email, 'category.meta', String(b.name), JSON.stringify(r.meta), c.get('ip'));
+    return out(c, r);
   });
   app.delete(`${A}/categories/:name`, async (c) => {
     const r = deleteCategory(ctx, decodeURIComponent(c.req.param('name')));

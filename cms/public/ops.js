@@ -25,6 +25,26 @@ document.querySelector('[data-dup-scan]')?.addEventListener('click', async (e) =
   } catch (err) { toast(err.message, true); btn.disabled = false; }
 });
 
+// ---- Категории: ред, родител, корица, архив ----
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-cat-save]');
+  if (!b) return;
+  const tr = b.closest('tr');
+  b.disabled = true;
+  try {
+    await api('/admin/api/categories/meta', { method: 'PUT', json: { name: b.dataset.catSave, order: tr.querySelector('[data-cat-order]').value, parent: tr.querySelector('[data-cat-parent]').value, cover: tr.querySelector('[data-cat-cover]').value.trim(), archived: tr.querySelector('[data-cat-archived]').checked } });
+    toast('Запазено.'); setTimeout(() => location.reload(), 500);
+  } catch (err) { toast(err.message, true); b.disabled = false; }
+});
+
+// ---- Настройки на сайта ----
+document.querySelector('[data-site-settings]')?.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const f = e.currentTarget, btn = f.querySelector('[type=submit]'); btn.disabled = true;
+  try { const r = await api('/admin/api/site-settings', { method: 'PUT', json: Object.fromEntries(new FormData(f)) }); toast(r.changed.length ? 'Запазено. Ще се види след публикуване.' : 'Няма промени.'); }
+  catch (err) { toast(err.message, true); } finally { btn.disabled = false; }
+});
+
 // ---- Резервни копия ----
 document.querySelector('[data-backup-form]')?.addEventListener('submit', async (e) => {
   e.preventDefault();
@@ -52,6 +72,28 @@ document.addEventListener('click', async (e) => {
     catch (err) { toast(err.message, true); }
   }
 });
+
+// ---- ZIP внос ----
+const zform = document.querySelector('[data-zip-form]');
+if (zform) {
+  const zout = document.querySelector('[data-zip-result]'), zcommit = zform.querySelector('[data-mode=commit]'), zfile = zform.querySelector('#zipf');
+  zfile.addEventListener('change', () => { zcommit.disabled = true; });
+  zform.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const dry = e.submitter?.dataset.mode !== 'commit';
+    if (!zfile.files[0]) { toast('Изберете ZIP файл.', true); return; }
+    if (!dry && !(await confirmDialog('Да се създадат ли чернови със снимките им?', { ok: 'Внеси' }))) return;
+    const fd = new FormData(); fd.append('file', zfile.files[0]); fd.append('dryRun', dry ? '1' : '0');
+    e.submitter.disabled = true;
+    try {
+      const r = await api('/admin/api/import/zip', { form: fd });
+      const L = { create: 'Ще бъде създадена', exists: 'Вече съществува – пропуска се', error: 'Грешка' };
+      zout.innerHTML = '<table><thead><tr><th>Рецепта</th><th>Адрес</th><th>Снимки</th><th>Резултат</th><th>Бележки</th></tr></thead><tbody>' + r.plan.map((p) => '<tr><td>' + esc(p.title || p.key) + '</td><td><code>' + esc(p.slug) + '</code></td><td>' + (r.created?.includes(p.slug) ? p.uploaded + ' от ' + p.photos : p.photos) + '</td><td>' + esc(L[p.status]) + (r.created?.includes(p.slug) ? ' ✔ записана' : '') + '</td><td>' + esc([...p.errors, ...p.warnings, ...(p.failed || []).map((f) => f.name + ': ' + f.error)].join('; ')) + '</td></tr>').join('') + '</tbody></table>';
+      const n = r.plan.filter((p) => p.status === 'create').length;
+      if (dry) { zcommit.disabled = n === 0; toast(n ? 'Сух преглед: ' + n + ' за създаване.' : 'Няма нищо за създаване.', !n); } else { toast('Създадени чернови: ' + r.created.length + '.'); zcommit.disabled = true; }
+    } catch (err) { toast(err.message, true); } finally { e.submitter.disabled = dry ? false : true; }
+  });
+}
 
 // ---- Внос ----
 const form = document.querySelector('[data-import-form]');
@@ -82,3 +124,21 @@ if (form) {
     } catch (err) { toast(err.message, true); }
   });
 }
+
+// ---- Работен процес: насрочване и връщане за корекции ----
+document.addEventListener('submit', async (e) => {
+  const f = e.target.closest('[data-wf-schedule]');
+  if (!f) return;
+  e.preventDefault();
+  const at = new Date(f.querySelector('input').value).getTime();
+  if (!Number.isFinite(at)) { toast('Изберете дата и час.', true); return; }
+  try { await api(`/admin/api/workflow/${encodeURIComponent(f.dataset.wfSchedule)}/schedule`, { json: { at } }); toast('Насрочено.'); setTimeout(() => location.reload(), 500); } catch (err) { toast(err.message, true); }
+});
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-wf-changes]');
+  if (!b) return;
+  e.preventDefault();
+  const note = await promptDialog('Какво трябва да се поправи? (виждат го редакторите)', '', { ok: 'Върни за корекции' });
+  if (!note) return;
+  try { await api(`/admin/api/workflow/${encodeURIComponent(b.dataset.wfChanges)}/changes`, { json: { note } }); toast('Върната за корекции.'); setTimeout(() => location.reload(), 500); } catch (err) { toast(err.message, true); }
+});

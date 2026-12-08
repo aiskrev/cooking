@@ -53,6 +53,8 @@ for (const slug of slugs) {
   const meta = d.photos ?? {};
   const refs = new Set();
   if (d.cover) refs.add(d.cover);
+  if (d.hero) refs.add(d.hero);
+  if (d.social) refs.add(d.social);
   (d.carousel ?? []).forEach((f) => refs.add(f));
   const usedInSteps = [];
   (d.steps ?? []).forEach((s, i) => {

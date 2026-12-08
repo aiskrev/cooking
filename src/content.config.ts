@@ -70,6 +70,8 @@ const recipeFields = z.object({
     servings: z.number().int().positive(),
     difficulty: z.enum(['лесна', 'средна', 'сложна']).optional(),
     cover: z.string().optional(),
+    hero: z.string().optional(), // по избор: снимка за героя на страницата (по подразбиране – заглавната)
+    social: z.string().optional(), // по избор: снимка за социални мрежи/Open Graph (по подразбиране – заглавната)
     carousel: z.array(z.string()).optional(), // имена на файлове за фото-историята (до 10)
     photos: z.record(z.string(), photoMeta).default({}),
     mise: z.array(z.string()).default([]), // mise en place

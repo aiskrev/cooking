@@ -13,6 +13,7 @@ import sharp from 'sharp';
 import { thumbnail, quotaUsed, mediaFor } from '../lib/media.mjs';
 import { permissionsOf, ROLES } from '../lib/rbac.mjs';
 import { healthWarnings } from '../lib/reports.mjs';
+import { categoryList } from '../lib/categories.mjs';
 import { commentCounts, listAdminComments, ratingOverview, ratingsFor, STATUS_BG } from '../lib/community.mjs';
 
 const SITE_STATE = {
@@ -253,6 +254,18 @@ ${langTabs(slug, 'en')}
   });
 
   // ---------- Категории ----------
+  const categoryBlock = (canWrite) => {
+    const list = categoryList(ctx);
+    const names = list.map((x) => x.name);
+    return `<section class="card"><h2>Категории (вид ястие)</h2><p class="muted small">Редът се прилага в списъка на категориите на публичния сайт след следващо публикуване (категории без ред – по азбучен ред след подредените). Родител, корица и архив са данни на администрацията; публичният сайт ги не показва като йерархия. Архивира се само категория без рецепти.</p>${table(['Име', 'Рецепти', 'Ред', 'Родител', 'Корица (рецепта/файл)', 'Архив', '~Действия'], list.map((x) => [
+      esc(x.name) + (x.archived ? ' ' + badge('Архив') : ''), x.count,
+      canWrite ? `<input type="number" min="0" max="9999" style="width:5rem" value="${x.order ?? ''}" data-cat-order aria-label="Ред на ${esc(x.name)}">` : (x.order ?? '—'),
+      canWrite ? `<select data-cat-parent aria-label="Родител на ${esc(x.name)}"><option value="">—</option>${names.filter((n) => n !== x.name).map((n) => `<option${x.parent === n ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select>` : esc(x.parent ?? '—'),
+      canWrite ? `<input type="text" style="width:14rem" value="${esc(x.cover ?? '')}" data-cat-cover placeholder="slug/файл.webp" aria-label="Корица на ${esc(x.name)}">` : esc(x.cover ?? '—'),
+      canWrite ? `<input type="checkbox" data-cat-archived${x.archived ? ' checked' : ''} aria-label="Архив ${esc(x.name)}">` : (x.archived ? 'да' : 'не'),
+      canWrite ? `<div class="btn-row"><button type="button" class="btn small" data-cat-save="${esc(x.name)}">Запази</button><button type="button" class="btn small ghost" data-rename="category" data-from="${esc(x.name)}">Преименувай / обедини</button></div>` : '',
+    ]), 'Няма категории.')}</section>`;
+  };
   app.get('/admin/categories', (c) => {
     const v = vocabulary(ctx);
     const block = (kind, title, list) => `<section class="card"><h2>${title}</h2>${table(['Име', 'Рецепти', '~Действия'], list.map((x) => [
@@ -260,7 +273,7 @@ ${langTabs(slug, 'en')}
     ]), 'Няма записи.')}</section>`;
     const body = `<div class="page-head"><h1>Категории и етикети</h1></div>
 ${notice('', 'Преименуването се прилага във всички рецепти. Ако новото име вече съществува, двете се обединяват. Промяната се вижда на сайта след публикуване.')}
-${block('category', 'Категории (вид ястие)', v.categories)}
+${categoryBlock(permissionsOf(c.get('user')).has('taxonomy.write'))}
 ${permissionsOf(c.get('user')).has('taxonomy.write') ? `<section class="card"><h2>Нова категория</h2><form data-json-form action="/admin/api/categories" data-success="Категорията е добавена." data-reload style="max-width:460px"><div class="field"><label for="nc-bg">Име на български</label><input id="nc-bg" name="bg" required maxlength="60"></div><div class="field"><label for="nc-en">Name in English</label><input id="nc-en" name="en" required maxlength="60"></div><button class="btn" type="submit">Добави категорията</button></form><p class="muted small">Публичната страница на категория се появява, когато към нея има публикувани рецепти. Празна категория може да се изтрива; с рецепти – само чрез сливане.</p></section>` : ''}${block('method', 'Начини на готвене', v.methods)}${block('tag', 'Етикети', v.tags)}`;
     return render(c, { title: 'Категории', active: 'categories', body, scripts: ['/admin/assets/admin.js'] });
   });

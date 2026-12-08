@@ -6,6 +6,7 @@ import path from 'node:path';
 import readline from 'node:readline';
 import { createContext } from './lib/ctx.mjs';
 import { createOwner, hashPassword, validatePassword } from './lib/auth.mjs';
+import { runDue } from './lib/workflow.mjs';
 import { startBuild, registerExistingReleases, runningJob, currentReleaseId } from './lib/publish.mjs';
 
 const [, , cmd, ...rest] = process.argv;
@@ -148,6 +149,11 @@ try {
       });
       ctx.audit('system', 'user.role', String(u.id), { from: u.role, to: role, via: 'cli' });
       out(`Ролята е „${role}“. Потребителят трябва да влезе отново.`);
+      break;
+    }
+    case 'run-scheduled': {
+      const r = runDue(ctx);
+      out(`Публикувани: ${r.published.join(', ') || 'няма'}; върнати за преглед: ${r.returned.map((x) => x.slug + ' (' + x.why + ')').join('; ') || 'няма'}.`);
       break;
     }
     case 'status': {
