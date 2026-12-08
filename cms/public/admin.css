@@ -292,3 +292,18 @@ dialog.picker { width: min(94vw, 720px); }
 .tcard img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: var(--surface-2); border-radius: 8px; }
 .tcard .tsel { position: absolute; top: .9rem; left: .9rem; background: var(--surface); border-radius: 6px; padding: 2px; line-height: 0; }
 .tcard .tchk { width: 24px; height: 24px; accent-color: var(--accent); }
+/* ---- v5: групирано меню и бързо търсене (Ctrl+K) ---- */
+.nav-groups { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.nav-h { display: block; padding: 0 .75rem .15rem; font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.side-search { width: 100%; justify-content: space-between; margin: .25rem 0 .75rem; display: flex; align-items: center; }
+.side-search kbd, .cmdk kbd { font: 600 .72rem var(--font); border: 1px solid var(--line); border-radius: 4px; padding: 0 .3rem; color: var(--muted); }
+dialog.cmdk { width: min(640px, 94vw); padding: 0; border-radius: 14px; }
+.cmdk input { width: 100%; border: 0; border-bottom: 1px solid var(--line); padding: 1rem 1.1rem; font-size: 1.05rem; border-radius: 14px 14px 0 0; }
+.cmdk input:focus { outline: none; box-shadow: inset 0 -2px 0 var(--accent); }
+.cmdk ul { list-style: none; margin: 0; padding: .35rem; max-height: 60vh; overflow: auto; }
+.cmdk li a { display: grid; grid-template-columns: 56px 1fr; gap: .7rem; align-items: center; padding: .45rem .6rem; border-radius: 8px; color: inherit; text-decoration: none; }
+.cmdk li a[aria-selected='true'], .cmdk li a:hover { background: var(--surface-2); }
+.cmdk li img, .cmdk .cmdk-ico { width: 56px; height: 42px; object-fit: cover; border-radius: 6px; background: var(--surface-2); display: grid; place-items: center; }
+.cmdk .cmdk-sec { padding: .5rem .6rem .2rem; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.cmdk .cmdk-foot { padding: .5rem 1rem; border-top: 1px solid var(--line); font-size: .8rem; color: var(--muted); }
+@media (max-width: 900px) { .nav-groups { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); } }

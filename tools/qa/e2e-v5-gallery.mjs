@@ -276,6 +276,20 @@ try {
   await shot(m.page, '08-mobile');
   await m.ctx.close();
 
+  // ---------- 14б. Групирано меню и бързо търсене Ctrl+K ----------
+  {
+    expect((await page.locator('.side .nav-h').count()) >= 4, `менюто е на групи (${await page.locator('.side .nav-h').allInnerTexts()})`);
+    await page.keyboard.press('Control+k');
+    const pal = page.locator('dialog.cmdk[open]');
+    expect(await pal.isVisible().catch(() => false), 'Ctrl+K отваря бързото търсене');
+    await pal.locator('input').fill('Втора');
+    await page.waitForFunction(() => document.querySelector('.cmdk a[aria-selected="true"]')?.textContent.includes('Втора'), null, { timeout: 4000 }).catch(() => {});
+    await shot(page, '11-cmdk');
+    await page.keyboard.press('Enter');
+    await page.waitForURL(/test-vtora-retsepta\/edit/, { timeout: 6000 }).catch(() => {});
+    expect(/test-vtora-retsepta\/edit/.test(page.url()), 'Enter отваря намерената рецепта');
+  }
+
   // ---------- 15. Без вход / наблюдател ----------
   const anon = await newPage(browser);
   const st = await anon.page.evaluate(async (u) => (await fetch(u + `/admin/api/recipes/${'test-priemen-test'}/photos/trash`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{"files":["kadar-01.jpg"]}' })).status, BASE).catch(() => 0);
