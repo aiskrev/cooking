@@ -1,0 +1,148 @@
+{
+  "slug": "galub-s-grah-i-lukcheta-po-frenski",
+  "photos": {
+    "01-galub-stapka-1.webp": {
+      "sourceName": "Overhead Pigeon Roast Mise en Place-1.webp",
+      "sourceSha256": "68d6c9076e6f02b67881c9676b07d198def0f60e680a7d35904b8378b5cc3040",
+      "sourceIdx": 22101,
+      "sourceBytes": 1817028,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-galub-stapka-2.webp": {
+      "sourceName": "Rustic Game Bird Ingredient Still Life-2.webp",
+      "sourceSha256": "af5d9c718ac1afa0cad78f91a274964e94107be1bcc9169f7ff45399d22af2cc",
+      "sourceIdx": 22102,
+      "sourceBytes": 1735144,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-galub-stapka-3.webp": {
+      "sourceName": "Roast Pigeon Mise en Place-3.webp",
+      "sourceSha256": "9acef87ccfdc1111d61b060bac98a863d0e3f06e92cb0e46c12027c8b9ef4955",
+      "sourceIdx": 22103,
+      "sourceBytes": 1814636,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-galub-stapka-4.webp": {
+      "sourceName": "Professional Pigeon Butchery Mise en Place-8.webp",
+      "sourceSha256": "919a3b4646ddfeb0576b45d184a96be5090229195759dfa4a06c6d615f67d804",
+      "sourceIdx": 22106,
+      "sourceBytes": 1754794,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-galub-stapka-5.webp": {
+      "sourceName": "Professional Pigeon Butchery Mise en Place-11.webp",
+      "sourceSha256": "a4621bcf595690cf5d96bfeb768956c5ba905712cb94d2baaab5b6b74131be75",
+      "sourceIdx": 22108,
+      "sourceBytes": 1695642,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-galub-stapka-6.webp": {
+      "sourceName": "Glossy Brown Jus Reduction with Thyme and Butter-18.webp",
+      "sourceSha256": "151b7d447f4dc2f84a722ac4b0241d2f3433f5955387294bca1df767e1aaef13",
+      "sourceIdx": 22111,
+      "sourceBytes": 1628802,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Professional Pigeon Butchery Mise-en-Place-5.webp",
+      "sourceSha256": "c22f0ace72ad826e8edd19dab81610686eacd24450cd445fedfc7a521d71a001",
+      "sourceIdx": 22104,
+      "sourceBytes": 1753910,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Roast Pigeon Mise en Place-6.webp",
+      "sourceSha256": "cf63a924754222110a984edfb0e0865166830faffc34e3679bfd5af7e5a1c734",
+      "sourceIdx": 22105,
+      "sourceBytes": 1950388,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Professional Game Bird Mise en Place-10.webp",
+      "sourceSha256": "83f23a4437df31af4ef1059219af6da3b2af460691536257d7ad8e9ca7cc854c",
+      "sourceIdx": 22107,
+      "sourceBytes": 1692980,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-4.webp": {
+      "sourceName": "Golden Roasted Quail with Thyme and Garlic-14.webp",
+      "sourceSha256": "9288f6954e6093e9af8e41a75886b57b5808ddb2d912578217e143ed51895f84",
+      "sourceIdx": 22109,
+      "sourceBytes": 1677720,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-5.webp": {
+      "sourceName": "Buttery Peas and Glazed Pearl Onions-16.webp",
+      "sourceSha256": "acd64033ed7e83a495472d1e37334c646b8d79a7440b8393bd64d13ff4aa6e2b",
+      "sourceIdx": 22110,
+      "sourceBytes": 1621238,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-6.webp": {
+      "sourceName": "Ladling Glossy Thyme Jus in a Professional Kitchen-19.webp",
+      "sourceSha256": "295f77393d6d0801d8d6d5c5a2661caf23bfbb33cf81c4f2e94c8aa202bc0b84",
+      "sourceIdx": 22112,
+      "sourceBytes": 1591470,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-7.webp": {
+      "sourceName": "Gourmet Roast Pigeon with Peas and Jus-12.webp",
+      "sourceSha256": "e33aceb243e3df5b3f05856e1e84e0d86d950d4187338464f6d51f6063f3162e",
+      "sourceIdx": 22113,
+      "sourceBytes": 1458834,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-gotovo-yastie.webp": {
+      "sourceName": "Gourmet Roast Pigeon with Peas and Jus-15.webp",
+      "sourceSha256": "639cd44538eb7eab7d11e9e31b6687e0954262381468ada6b3bfe93574519cf7",
+      "sourceIdx": 22114,
+      "sourceBytes": 1512730,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "48226223c453097ded882ea02313e17ea0d93ef86c9e0c194407215b35d9bb2e",
+  "excludedSources": [],
+  "importedAt": "2026-12-08T04:36:10.262Z"
+}

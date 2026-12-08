@@ -1,0 +1,148 @@
+{
+  "slug": "teleshko-blanket-s-gabi-i-luk",
+  "photos": {
+    "01-teleshko-stapka-1.webp": {
+      "sourceName": "Blanquette de Veau Mise en Place-1.webp",
+      "sourceSha256": "9c17bb8e4b3432f508258c2a7678f2c31720c24c8c7f2c9a27158f9b87964e7f",
+      "sourceIdx": 20201,
+      "sourceBytes": 1801962,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-teleshko-stapka-2.webp": {
+      "sourceName": "French Stew Ingredients on Marble Prep Table-2.webp",
+      "sourceSha256": "aa80ecb2aea21ee2fbdd533263f6edfa80173da18efc4e023ffbc58e7d26147d",
+      "sourceIdx": 20202,
+      "sourceBytes": 1807538,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-teleshko-stapka-3.webp": {
+      "sourceName": "Rustic Stew Mise en Place-4.webp",
+      "sourceSha256": "49b453d596992b550cc7d02f60d03dcf08c7cdef3ee8e4438cec9c5400cff5f1",
+      "sourceIdx": 20203,
+      "sourceBytes": 1653516,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-teleshko-stapka-4.webp": {
+      "sourceName": "Copper Pot Veal Stock Mise en Place-8.webp",
+      "sourceSha256": "8b6aa0b472289b1c9dade583a813bfc51675f09bf59bbbbe98a026e62e730760",
+      "sourceIdx": 20206,
+      "sourceBytes": 1803734,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-teleshko-stapka-5.webp": {
+      "sourceName": "Copper Pot Roast with Vegetables-10.webp",
+      "sourceSha256": "29a9f9200605b8de0d6160c7ed0c40498aa5a3766544d903d16b1afd91b0880c",
+      "sourceIdx": 20208,
+      "sourceBytes": 1740758,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-teleshko-stapka-6.webp": {
+      "sourceName": "Velvety Cream Sauce in Copper Pan-13.webp",
+      "sourceSha256": "e7ec1878484b4f846a314e3e4c894b67644640ccd21e7f0af3cf2293b781abb5",
+      "sourceIdx": 20211,
+      "sourceBytes": 1321878,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Blanquette de Veau Mise en Place-5.webp",
+      "sourceSha256": "6d7e41f932b4640953e3264ddee2affae3c079b12a62486309f01756597b50dd",
+      "sourceIdx": 20204,
+      "sourceBytes": 1823054,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Simmering Meat in Stainless Steel Pot-7.webp",
+      "sourceSha256": "57fb0ccd4a98e6c0592f1ed4d515e3bd239da3bbdf10a78678c5e80503e3f1f6",
+      "sourceIdx": 20205,
+      "sourceBytes": 1580610,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Golden Poached Roast with Aromatics-9.webp",
+      "sourceSha256": "5ca84cd5c9181d9e02a04b7e438c3dd1b60dfc792cc92aae1cbf4d1b201be525",
+      "sourceIdx": 20207,
+      "sourceBytes": 1752976,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-4.webp": {
+      "sourceName": "Butter-Sautéed Mushrooms and Pearl Onions-11.webp",
+      "sourceSha256": "139adbe8e0476fc3c29fb2628f53519f6a72898946379f770f9aa2bd25b7ca97",
+      "sourceIdx": 20209,
+      "sourceBytes": 1606024,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-5.webp": {
+      "sourceName": "Golden Sautéed Mushrooms and Onions-12.webp",
+      "sourceSha256": "03fa9f10b634bc81865a3ab0b4570a5d37140e6f87865372d370b52784d103f3",
+      "sourceIdx": 20210,
+      "sourceBytes": 1654980,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-6.webp": {
+      "sourceName": "Velvety Veal in Cream Sauce-14.webp",
+      "sourceSha256": "9ac1b1bca000fa010537ab7fe118bc61d229950d3f375e38f0164237f1ea3c31",
+      "sourceIdx": 20212,
+      "sourceBytes": 1599566,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-7.webp": {
+      "sourceName": "Creamy Veal Blanquette with Lemon Zest-6.webp",
+      "sourceSha256": "a4c7da129aaa6560582c2ba9a81a952cd13238272e82f0dd40714b1a5e9e1088",
+      "sourceIdx": 20213,
+      "sourceBytes": 1535200,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-gotovo-yastie.webp": {
+      "sourceName": "Elegant Veal Blanquette with Garden Vegetables-3.webp",
+      "sourceSha256": "3b7e51e73ec669ac0087c0b051f18c3c1866cc597ed6287057659c25e9b23e08",
+      "sourceIdx": 20214,
+      "sourceBytes": 1533062,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "9e984f0d261f3898e515ceb02abeb8f5048e56c51d392800adf6358ace66481a",
+  "excludedSources": [],
+  "importedAt": "2026-12-08T04:35:32.842Z"
+}

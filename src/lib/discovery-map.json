@@ -28,12 +28,52 @@
       "midi-sen-zhak-s-karfiol-i-magdanozeno-olio",
       "lavrak-s-midi-i-rezene",
       "barbunya-s-buyabes-sos-ruy-i-hrupkavi-kartofi",
-      "tart-taten-s-yabalki"
+      "tart-taten-s-yabalki",
+      "govezhdo-burginyon",
+      "petel-vav-vino-kok-o-ven",
+      "teleshko-blanket-s-gabi-i-luk",
+      "sol-menyer-s-limonovo-maslo",
+      "buyabes-s-ruy-i-krutoni",
+      "omar-termidor",
+      "midi-sen-zhak-s-praz-i-shampansko-sos",
+      "kenel-ot-riba-sas-sos-nantyua",
+      "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+      "agneshki-kar-s-persie-i-dzhonska-gorchitsa",
+      "konfi-ot-patitsa-s-leshta",
+      "kasule",
+      "pot-o-fo",
+      "stek-o-poavr",
+      "pile-sas-smrachkuli-i-vinen-sos",
+      "galub-s-grah-i-lukcheta-po-frenski",
+      "zayek-s-gorchitsa-i-estragon",
+      "teleshki-zhlezi-s-luk-shalot",
+      "frenska-luchena-supa",
+      "sufle-sas-sirene",
+      "guzher-sirenesti-kuhnichki",
+      "ratatuy",
+      "artishotsi-a-la-barigul",
+      "praz-s-vinegret-i-leshnitsi",
+      "pari-brest",
+      "krem-bryule",
+      "sufle-s-portokal-i-likyor"
     ],
     "italian": [
       "ravioli-s-omar-i-sos-bisk",
       "ravioli-s-rikota-i-grah",
-      "domashni-talyolini-s-morski-taralezh-konserviran-limon-i-nori"
+      "domashni-talyolini-s-morski-taralezh-konserviran-limon-i-nori",
+      "rizoto-po-milanski-sas-shafran-i-parmezan",
+      "ossobuko-po-milanski-s-gremolata",
+      "vitelo-tonato-studeno-teleshko-s-tunetsov-sos",
+      "talyolini-s-maslo-parmezan-i-byal-tryufel",
+      "anyoloti-del-plin-sas-sos-ot-pecheno-meso",
+      "rizoto-s-barolo",
+      "tortelini-v-bulyon",
+      "zelena-lazanya-po-bolonski",
+      "talyatele-s-ragu-po-bolonski",
+      "kacho-e-pepe",
+      "karbonara",
+      "spageti-amatrichana",
+      "saltimboka-po-rimski"
     ],
     "british": [
       "beef-wellington",
@@ -45,6 +85,62 @@
       "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
       "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
       "mango-s-lepkav-oriz-i-kokosov-krem"
+    ],
+    "chinese": [
+      "char-siu-glazirana-svinska-pleshka",
+      "paren-lavrak-s-dzhindzhifil-i-zelen-luk",
+      "lakirana-patitsa-sas-slivi",
+      "mapo-tofu",
+      "syaolunbao-parni-knedli-sas-supa"
+    ],
+    "vietnamese": [
+      "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+      "ka-ko-to-karamelizirana-riba-v-glinen-sad",
+      "fo-bo-vietnamska-govezhda-supa"
+    ],
+    "indonesian": [
+      "govezhdo-rendang"
+    ],
+    "singaporean": [
+      "hainansko-pile-s-oriz"
+    ],
+    "indian": [
+      "rasmalay",
+      "kashmirski-rogan-dzhosh"
+    ],
+    "asian": [
+      "unagi-glazirana-zmiorka-na-zhar-s-oriz-i-umeboshi",
+      "unadzhu-zmiorka-kabayaki-varhu-oriz",
+      "cherna-treska-s-miso",
+      "cherna-treska-s-miso-i-daykon",
+      "cherna-treska-v-miso-s-daykon-i-dashi",
+      "soba-s-patitsa-i-prepechen-praz",
+      "chavanmushi-s-krab-shiytake-i-ginko",
+      "vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo",
+      "wagyu-a5-s-tryufel",
+      "wagyu-stek-s-yuzu-i-morska-sol",
+      "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+      "koreyski-galbi-na-skara-s-krusha",
+      "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+      "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz",
+      "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+      "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+      "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+      "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+      "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+      "mango-s-lepkav-oriz-i-kokosov-krem",
+      "char-siu-glazirana-svinska-pleshka",
+      "paren-lavrak-s-dzhindzhifil-i-zelen-luk",
+      "lakirana-patitsa-sas-slivi",
+      "mapo-tofu",
+      "syaolunbao-parni-knedli-sas-supa",
+      "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+      "ka-ko-to-karamelizirana-riba-v-glinen-sad",
+      "fo-bo-vietnamska-govezhda-supa",
+      "govezhdo-rendang",
+      "hainansko-pile-s-oriz",
+      "rasmalay",
+      "kashmirski-rogan-dzhosh"
     ]
   },
   "pinned": {

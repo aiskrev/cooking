@@ -1,0 +1,148 @@
+{
+  "slug": "midi-sen-zhak-s-praz-i-shampansko-sos",
+  "photos": {
+    "01-midi-stapka-1.webp": {
+      "sourceName": "Scallop Mise en Place with Champagne-1.webp",
+      "sourceSha256": "516a19706a6fde3fccf4c9c62091c127ca55783f27b528e75dd191dcb7fabe55",
+      "sourceIdx": 20601,
+      "sourceBytes": 1624990,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-midi-stapka-2.webp": {
+      "sourceName": "Scallop Mise en Place with Champagne-2.webp",
+      "sourceSha256": "1c5f88a40a0ebaa8e7aac151dc22b4489910132426c9d687496974130dfa3d71",
+      "sourceIdx": 20602,
+      "sourceBytes": 1562794,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-midi-stapka-3.webp": {
+      "sourceName": "Scallop Mise en Place with Champagne-4.webp",
+      "sourceSha256": "b29f7d694da4500eb5749f751ed3178a53681b419588a2d825fb3a7e2c4534ee",
+      "sourceIdx": 20603,
+      "sourceBytes": 1774224,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-midi-stapka-4.webp": {
+      "sourceName": "Seasoning Fresh Scallops for Cooking-8.webp",
+      "sourceSha256": "8397eb50dac179f3d3ff6626f53b6fcffd207cccf76939dfb2a1b18687e96ccc",
+      "sourceIdx": 20606,
+      "sourceBytes": 1553176,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-midi-stapka-5.webp": {
+      "sourceName": "Golden Seared Scallops in Butter-10.webp",
+      "sourceSha256": "9ca5683ae1acc38860caf8ced7debff87c6ed7e9b2eb4816e6be3776bda90a0a",
+      "sourceIdx": 20608,
+      "sourceBytes": 1937366,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-midi-stapka-6.webp": {
+      "sourceName": "Whisking Silky Champagne Cream Sauce-15.webp",
+      "sourceSha256": "7f581bd8ec7704197a5b07b059be63b5d77cc8916ee5ee37266cabed0cb95e1f",
+      "sourceIdx": 20611,
+      "sourceBytes": 1643042,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Scallop Mise en Place with Champagne-5.webp",
+      "sourceSha256": "e5243ba42993874eadbbc01b04ae2f722ae13954dafb6040cebfe06c6df48cba",
+      "sourceIdx": 20604,
+      "sourceBytes": 1620300,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Salted Scallops with Gourmet Mise en Place-7.webp",
+      "sourceSha256": "36d2195ab29e2d4d5fcf4c8e8f1c8ee7751f5f79ce4de768ad249ec48fb4cc27",
+      "sourceIdx": 20605,
+      "sourceBytes": 1673212,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Buttery Sautéed Leeks in Stainless Steel Pan-13.webp",
+      "sourceSha256": "dd69ca22f151334e5f96bfc17de093aa75e5b165819b4687d56e5b7a88d3c226",
+      "sourceIdx": 20607,
+      "sourceBytes": 1488922,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-4.webp": {
+      "sourceName": "Golden Seared Scallops in Butter-11.webp",
+      "sourceSha256": "322e210a9d8f067fb01b65b4f06ec0d5aba72d3cdaaadca44df223ed33133e4e",
+      "sourceIdx": 20609,
+      "sourceBytes": 1816552,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-5.webp": {
+      "sourceName": "Copper Pan Beurre Blanc Mise en Place-14.webp",
+      "sourceSha256": "7f51879b4fb60c8f8d1da776e2cfe7987154a07b3dbf9aebbce313ded74f5c76",
+      "sourceIdx": 20610,
+      "sourceBytes": 1507510,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-6.webp": {
+      "sourceName": "Seared Scallops with Champagne Beurre Blanc-3.webp",
+      "sourceSha256": "bb1fa9a130e0627db3179b8a75a34a3075f447ff37931bb9ca982f6dcea64819",
+      "sourceIdx": 20612,
+      "sourceBytes": 1505600,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-7.webp": {
+      "sourceName": "Seared Scallops with Creamy Leeks-6.webp",
+      "sourceSha256": "b069c6671643e112f093c7dd00847abbcac67611c11c6d6fc14c47e01ee39e65",
+      "sourceIdx": 20613,
+      "sourceBytes": 1582444,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-gotovo-yastie.webp": {
+      "sourceName": "Gourmet Seared Scallops with Leeks-9.webp",
+      "sourceSha256": "7abf056724d1cdd3cf0b12e405d569bb1b6613350af3b5898978e47773c9ce6f",
+      "sourceIdx": 20614,
+      "sourceBytes": 1530158,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "ea0176f1002ed0078eccaf52abd1367efc082985cb0ad28405c3d494299540cb",
+  "excludedSources": [],
+  "importedAt": "2026-12-08T04:35:45.723Z"
+}
