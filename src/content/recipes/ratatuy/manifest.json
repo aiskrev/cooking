@@ -1,0 +1,108 @@
+{
+  "slug": "ratatuy",
+  "photos": {
+    "01-ratatuy-stapka-1.webp": {
+      "sourceName": "Fresh Ratatouille Ingredients on Marble-1.webp",
+      "sourceSha256": "a845a685ae1f6bfc8d83aa3f3b7110bc659eee30df625ecaa162c52e6a68441a",
+      "sourceIdx": 22701,
+      "sourceBytes": 1932006,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-ratatuy-stapka-2.webp": {
+      "sourceName": "Rustic Provençal Ratatouille Feast-2.webp",
+      "sourceSha256": "580fc0277ac40eb55bc6bad4b90d06a17a274c9f7a771a7fb9e09a67243caa28",
+      "sourceIdx": 22702,
+      "sourceBytes": 2179540,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-ratatuy-stapka-3.webp": {
+      "sourceName": "Ratatouille Provençale Mise en Place-3.webp",
+      "sourceSha256": "93a99918825da87a4c750fc7b6c571a20922dfae1c1d197da901d328bfc65d19",
+      "sourceIdx": 22703,
+      "sourceBytes": 1899194,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-ratatuy-stapka-4.webp": {
+      "sourceName": "Ratatouille Provençal Mise en Place-4.webp",
+      "sourceSha256": "55b63cb3b93856a9d86e7a726ab01e28f3660a86feaabe2b1127cc5fd055865f",
+      "sourceIdx": 22704,
+      "sourceBytes": 2054054,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-ratatuy-stapka-5.webp": {
+      "sourceName": "Ratatouille Mise en Place with Aubergine-6.webp",
+      "sourceSha256": "a6a966d7b864312a104c8cd60920304ce8a84b0cf4144ccb1bf0bd67f6551b54",
+      "sourceIdx": 22706,
+      "sourceBytes": 1958992,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-ratatuy-stapka-6.webp": {
+      "sourceName": "Ratatouille Provençal Mise en Place-7.webp",
+      "sourceSha256": "b952d3d713cf54a8afe4a534d60019f0fbc41c322723d51cdd70583eca0fdf0f",
+      "sourceIdx": 22707,
+      "sourceBytes": 1940992,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Provençal Ratatouille Prep-5.webp",
+      "sourceSha256": "1ee2e55bf41e49eafbb44724b10d30c3ab921988c4e0937ff14eba847b4bbc98",
+      "sourceIdx": 22705,
+      "sourceBytes": 1604540,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Provençal Ratatouille Mise en Place-8.webp",
+      "sourceSha256": "e672183e3886488e170741625da937b0f765a3fe4be2bd6c0cf6b1fa56d9aacb",
+      "sourceIdx": 22708,
+      "sourceBytes": 1934560,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Rustic Ratatouille Base in Enamel Pan-9.webp",
+      "sourceSha256": "10dada6b2d068f739bf75d0cc17e7d45fa27ab47674c0b8aab3af67989244cd3",
+      "sourceIdx": 22709,
+      "sourceBytes": 1946870,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Gourmet Provençal Ratatouille Mound-10.webp",
+      "sourceSha256": "e88cb647d79ac8c0593fd419bb839b614406a131946265bff8c021dc2063e3d8",
+      "sourceIdx": 22710,
+      "sourceBytes": 1760340,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "d41a445c67fdea8033498dd08b898458eceab126e35016bc4e45e1b4b4e31fab",
+  "excludedSources": [],
+  "importedAt": "2026-12-08T04:36:26.121Z"
+}

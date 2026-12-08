@@ -1,0 +1,148 @@
+{
+  "slug": "sol-menyer-s-limonovo-maslo",
+  "photos": {
+    "01-sol-stapka-1.webp": {
+      "sourceName": "Classic Flatfish Ingredients on Marble-2.webp",
+      "sourceSha256": "a53d470f3352e2b0c4700329f37cff25ebd386c503b2a2c95e106cb165e1c62d",
+      "sourceIdx": 20301,
+      "sourceBytes": 1846222,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-sol-stapka-2.webp": {
+      "sourceName": "Dover Sole Meunière Ingredients on Marble-3.webp",
+      "sourceSha256": "44858a7e9ee266948360edb9f2ff2bd56f47e1345f0df9819213e8ab615537aa",
+      "sourceIdx": 20302,
+      "sourceBytes": 1850208,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-sol-stapka-3.webp": {
+      "sourceName": "Flatfish Cooking Mise en Place-4.webp",
+      "sourceSha256": "98ffe34316619a895b25bca8bada5de36169d66675ae941ceaa9f0022a5ff5c4",
+      "sourceIdx": 20303,
+      "sourceBytes": 1946200,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-sol-stapka-4.webp": {
+      "sourceName": "Flour-Dusted Flatfish Preparation-9.webp",
+      "sourceSha256": "e3f5c159001da2a0fdd38d47030e5d2cb83154b14b7c07e1abcd3c223cc90644",
+      "sourceIdx": 20306,
+      "sourceBytes": 1873802,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-sol-stapka-5.webp": {
+      "sourceName": "Golden Butter-Seared Sole in Skillet-12.webp",
+      "sourceSha256": "29db4d1554ddcbb0ee8e09780f067710ae351d12239d3f5cbf4ec01ba0e091a0",
+      "sourceIdx": 20308,
+      "sourceBytes": 2140162,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-sol-stapka-6.webp": {
+      "sourceName": "Lemon Herb Brown Butter Sizzle-17.webp",
+      "sourceSha256": "e18f271d6c89a43b2e39753f496f2ddbaeb75cae614d4a0f71893ba0bd726d89",
+      "sourceIdx": 20311,
+      "sourceBytes": 1914704,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Professional Flatfish Filleting Prep-6.webp",
+      "sourceSha256": "456b121f2f94a272e372b6a56ed2892f33d1ebae819cb277310393ad9a36ac77",
+      "sourceIdx": 20304,
+      "sourceBytes": 1683418,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Classic Sole Filleting Ingredients-7.webp",
+      "sourceSha256": "39337977ce6fc57bf4b3e21bb594803c1af046e3449f495771f4f706301e4c58",
+      "sourceIdx": 20305,
+      "sourceBytes": 1965446,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Golden Butter-Seared Fish in Skillet-11.webp",
+      "sourceSha256": "c60ee9c994a3a51445aa3ab5801ffd05124ca17b39d4501ec482f7da49a5a929",
+      "sourceIdx": 20307,
+      "sourceBytes": 2079922,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-4.webp": {
+      "sourceName": "Butter-Basted Crispy Pan-Fried Sole-14.webp",
+      "sourceSha256": "a49918c8189753ecd698f244a6ea29934decace3f10c17afb48906ded0019422",
+      "sourceIdx": 20309,
+      "sourceBytes": 1853516,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-5.webp": {
+      "sourceName": "Golden Butter-Basted Whole Fish-15.webp",
+      "sourceSha256": "aed3c5902afbf4653ab52dd1f24eefdd025ea9074b4b9d5b819d331ad6cc1ed5",
+      "sourceIdx": 20310,
+      "sourceBytes": 2056810,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-6.webp": {
+      "sourceName": "Sole Meunière with Brown Butter-18.webp",
+      "sourceSha256": "5e87736ccf704f424d544192ba60535479992785380ee3edf2a845e0f91072d4",
+      "sourceIdx": 20312,
+      "sourceBytes": 1962208,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-7.webp": {
+      "sourceName": "Sole Meunière with Lemon Butter-19.webp",
+      "sourceSha256": "cda87009e6cd64b12596d5029f266c6315ecaa0c694bccf00c45db39c3a88077",
+      "sourceIdx": 20313,
+      "sourceBytes": 1813670,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-gotovo-yastie.webp": {
+      "sourceName": "Golden Sole Meunière with Lemon Butter-1.webp",
+      "sourceSha256": "341351c916ffecd3ad7d8d45648cb575c7b02300efb66cadc0b987b9b1428aa6",
+      "sourceIdx": 20314,
+      "sourceBytes": 1971168,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "26046590171a94ce9e842f9bebcd441a8f8c06b9b1faf7664a78be9f924551f2",
+  "excludedSources": [],
+  "importedAt": "2026-12-08T04:35:36.782Z"
+}

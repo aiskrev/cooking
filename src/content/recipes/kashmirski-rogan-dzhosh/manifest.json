@@ -1,0 +1,148 @@
+{
+  "slug": "kashmirski-rogan-dzhosh",
+  "photos": {
+    "01-kashmirski-stapka-1.webp": {
+      "sourceName": "Kashmiri Rogan Josh Ingredients Still Life-1.webp",
+      "sourceSha256": "36250aec50938ea057cb73153e36ff8da7f1dc8a5170bc08d7c8fe4f3530dfa3",
+      "sourceIdx": 25001,
+      "sourceBytes": 1880318,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kashmirski-stapka-2.webp": {
+      "sourceName": "Rustic Kashmiri Rogan Josh Ingredients-2.webp",
+      "sourceSha256": "ea3257754644d770d60acb7afb1a0140372659f1565b7945297e4285d52488b6",
+      "sourceIdx": 25002,
+      "sourceBytes": 1952210,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kashmirski-stapka-3.webp": {
+      "sourceName": "Kashmiri Curry Ingredients Still Life-3.webp",
+      "sourceSha256": "829235e135855f51ee0b0844ea1224c25b7016b1b2edddf13b8ab0be00ec508b",
+      "sourceIdx": 25003,
+      "sourceBytes": 2033848,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kashmirski-stapka-4.webp": {
+      "sourceName": "Kashmiri Rogan Josh Mise en Place-8.webp",
+      "sourceSha256": "2b7588ab3adba1d40015d15b7886d7f49e1b3baeb683243f5e89eabb2998997b",
+      "sourceIdx": 25006,
+      "sourceBytes": 1824052,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kashmirski-stapka-5.webp": {
+      "sourceName": "Sizzling Lamb in a Hammered Copper Kadai-12.webp",
+      "sourceSha256": "dba094e5583640625169f75a003d3a913e1a60df79133277aabc8e04fda97479",
+      "sourceIdx": 25008,
+      "sourceBytes": 2018460,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kashmirski-stapka-6.webp": {
+      "sourceName": "Creamy Yogurt Lamb Spice Pot-17.webp",
+      "sourceSha256": "ee61df1f02ee1e12365bc9d33ca2bd8b3770bbb976271f936f9efd96bdade739",
+      "sourceIdx": 25011,
+      "sourceBytes": 1912532,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "Kashmiri Rogan Josh_ From Pot to Plate-5.webp",
+      "sourceSha256": "36f58c180a43588481d2d6b1b2039a8034733d40b7f7d086066f7fa90fbd5fd9",
+      "sourceIdx": 25004,
+      "sourceBytes": 2079554,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "Kashmiri Rogan Josh Mise en Place-7.webp",
+      "sourceSha256": "db8f74f63365bc8cd1f72b2b7d213daef95ce193ee477a94bdcf46f57792360f",
+      "sourceIdx": 25005,
+      "sourceBytes": 2146724,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "Sizzling Spices in Golden Ghee-10.webp",
+      "sourceSha256": "f6b71b17ac63bb4f078f9ac0e67127c475dd30af65b30628298065750fe5188e",
+      "sourceIdx": 25007,
+      "sourceBytes": 2137918,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-4.webp": {
+      "sourceName": "Sizzling Spiced Lamb in Copper Kadhai-14.webp",
+      "sourceSha256": "03f030d174862bd89edd9571215df19b60187331d58b81eb2b47e28988c713da",
+      "sourceIdx": 25009,
+      "sourceBytes": 2199970,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-5.webp": {
+      "sourceName": "Yogurt-Swirled Spiced Lamb Pot-15.webp",
+      "sourceSha256": "2028e840a2d53b636055141ab8b12bc10922e74fe2ffde4b7681cf3032d10dec",
+      "sourceIdx": 25010,
+      "sourceBytes": 1821632,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-6.webp": {
+      "sourceName": "Steaming Lamb Curry in a Copper Kadhai-18.webp",
+      "sourceSha256": "ba9d79a1a3573a1dc56f3fe38427a93d7e6b3ea563000f4af191fa78ac3b9988",
+      "sourceIdx": 25012,
+      "sourceBytes": 1885582,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-7.webp": {
+      "sourceName": "Sizzling Kashmiri Rogan Josh-19.webp",
+      "sourceSha256": "cebfabba168643a59fd9a2d9627d5a23a0562e5eff782bf14d8eb4329b027d10",
+      "sourceIdx": 25013,
+      "sourceBytes": 2030232,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-gotovo-yastie.webp": {
+      "sourceName": "Kashmiri Rogan Josh Curry Close-Up-20.webp",
+      "sourceSha256": "68386d161ad7b325cbc96ace2b12a7da235b1067c8e6ca8f7e5e626f53d09ec1",
+      "sourceIdx": 25014,
+      "sourceBytes": 1960310,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "ae1c367ecee21eec26611cf6c6d3ce1542714d050a19cf0fd0a16365fdf3f5cf",
+  "excludedSources": [],
+  "importedAt": "2026-12-08T04:37:09.139Z"
+}
