@@ -88,7 +88,7 @@ export const ROUTES = [
   // работен процес: изпращане за преглед – който пише; одобрение, насрочване и изпълнение на дължими – който публикува
   R('GET', /^\/admin\/workflow$/, 'recipes.read'),
   R('POST', /^\/admin\/api\/workflow\/[^/]+\/(request|withdraw)$/, 'recipes.write'),
-  R('POST', /^\/admin\/api\/workflow\/(run-due|[^/]+\/(approve|changes|schedule|unschedule))$/, 'recipes.publish'),
+  R('POST', /^\/admin\/api\/workflow\/(run-due|[^/]+\/[^/]+)$/, 'recipes.publish'),
   // публикуване на сайта
   R('GET', /^\/admin\/publish$/, 'site.read'),
   R('GET', /^\/admin\/api\/publish\/status$/, 'site.read'),
