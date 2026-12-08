@@ -1,0 +1,55 @@
+{
+ "summary": {
+  "dist": ".buildout/out28",
+  "watermarkVersion": "wm-v1",
+  "imagesInDist": 1320,
+  "withWatermark": 1320,
+  "references": 4862,
+  "bySurface": {
+   "json": {
+    "refs": 24,
+    "ok": 24
+   },
+   "picture-source": {
+    "refs": 1264,
+    "ok": 1264
+   },
+   "img": {
+    "refs": 596,
+    "ok": 596
+   },
+   "srcset": {
+    "refs": 1242,
+    "ok": 1242
+   },
+   "og:image": {
+    "refs": 26,
+    "ok": 26
+   },
+   "twitter:image": {
+    "refs": 26,
+    "ok": 26
+   },
+   "json-ld": {
+    "refs": 24,
+    "ok": 24
+   },
+   "other": {
+    "refs": 408,
+    "ok": 408
+   },
+   "search-thumb": {
+    "refs": 24,
+    "ok": 24
+   },
+   "lightbox": {
+    "refs": 1228,
+    "ok": 1228
+   }
+  },
+  "orphans": 0,
+  "errors": 0
+ },
+ "errors": [],
+ "notes": []
+}
