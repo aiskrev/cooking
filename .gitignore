@@ -20,3 +20,9 @@ src/assets/site/
 # Данни на администрацията и временни файлове (никога в Git)
 data/
 .cache/
+
+# защита на снимките: локални сглобявания и резултати от проби
+node_modules
+.buildout/
+.wm-manifest/
+reports/image-protection/_smoke/

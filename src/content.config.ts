@@ -11,6 +11,20 @@ const photoMeta = z.object({
   order: z.number().int().optional(),
   // произход на снимката (напр. „собствена снимка“, „генерирана с изкуствен интелект“)
   provenance: z.string().optional(),
+  // настройка на видимия знак (watermark) само за тази снимка; без нея – глобалните настройки „Защита на медията“
+  wm: z
+    .object({
+      position: z.enum(['NW', 'N', 'NE', 'W', 'C', 'E', 'SW', 'S', 'SE']),
+      scale: z.number().min(0.5).max(2),
+      opacity: z.number().min(0.05).max(0.6),
+      secondary: z.boolean(),
+      mode: z.enum(['auto', 'light', 'dark']),
+      dx: z.number().min(-30).max(30),
+      dy: z.number().min(-30).max(30),
+    })
+    .partial()
+    .strict()
+    .optional(),
 });
 
 // Съставка: просто текстов ред или структуриран запис (нужен за преоразмеряване на порциите)

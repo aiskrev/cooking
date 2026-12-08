@@ -68,6 +68,8 @@ export interface Photo {
   lqip: string; // миниатюра като data: URI (цветен заместител до зареждане)
   alt: string;
   caption?: string;
+  /** настройка на знака за тази снимка (позиция, мащаб, прозрачност…) – от българския оригинал, общо за двата езика */
+  wm?: Record<string, unknown>;
 }
 
 const lqipCache = new Map<string, string>();
@@ -110,6 +112,7 @@ export async function getPhotos(recipe: Recipe): Promise<Map<string, Photo>> {
       lqip: await makeLqip(k),
       alt: meta?.alt ?? t(recipe.locale, 'photo.alt', { title: recipe.data.title, n }),
       caption: meta?.caption,
+      wm: recipe.bg.photos[file]?.wm as Record<string, unknown> | undefined,
     });
   }
   // Проверка: всяка снимка, посочена в рецептата, трябва да съществува.

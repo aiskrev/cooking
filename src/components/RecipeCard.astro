@@ -30,7 +30,7 @@ const attrs = filterable
 <article class="card" {...attrs}>
   {cover && (
     <a class="card-media" href={url} tabindex="-1" aria-hidden="true">
-      <Photo photo={cover} locale={locale} sizes="(min-width: 960px) 360px, (min-width: 600px) 45vw, 100vw" widths={[480, 800]} eager={eager} class="card-photo" />
+      <Photo role="card" photo={cover} locale={locale} sizes="(min-width: 960px) 360px, (min-width: 600px) 45vw, 100vw" widths={[480, 800]} eager={eager} class="card-photo" />
     </a>
   )}
   <div class="card-body">

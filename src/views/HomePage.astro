@@ -67,7 +67,7 @@ const words = text.name.split(' ');
       {heroPhoto && heroRecipe && (
         <a class="hero-media" href={href(locale, 'recipes', heroRecipe.id)}>
           <span class="hero-frame">
-            <Photo photo={heroPhoto} locale={locale} eager sizes="(min-width: 1280px) 560px, (min-width: 900px) 42vw, calc(100vw - 32px)" widths={[480, 800, 1120]} />
+            <Photo role="hero" photo={heroPhoto} locale={locale} eager sizes="(min-width: 1280px) 560px, (min-width: 900px) 42vw, calc(100vw - 32px)" widths={[480, 800, 1120]} />
             <span class="hero-caption">{heroRecipe.data.title}<small>{t(locale, 'home.heroNote')}</small></span>
           </span>
         </a>
@@ -136,7 +136,7 @@ const words = text.name.split(' ');
               <li class="journey-item">
                 {/* Името на връзката е „Стъпка N: заглавие“ (скрит текст); видимият номер и заглавие са същото съдържание, затова са скрити за екранните четци */}
                 <a href={`${href(locale, 'recipes', journeyRecipe.id)}#stapka-${j.n}`}>
-                  <Photo photo={{ ...j.photo, alt: '' }} locale={locale} sizes="(min-width: 1024px) 304px, 58vw" widths={[480, 800]} />
+                  <Photo role="card" photo={{ ...j.photo, alt: '' }} locale={locale} sizes="(min-width: 1024px) 304px, 58vw" widths={[480, 800]} />
                   <span class="sr-only">{t(locale, 'home.stepAria', { n: j.n, title: j.step })}</span>
                   <span class="journey-cap" aria-hidden="true"><span class="journey-no">{String(j.n).padStart(2, '0')}</span><span class="journey-step">{j.step}</span></span>
                 </a>

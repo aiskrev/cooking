@@ -19,7 +19,7 @@ const { locale, items, title } = Astro.props;
     {items.map(({ photo, lite }, i) => (
       <li class="story-slide">
         <figure>
-          <Photo locale={locale} photo={photo} zoom lite={lite} label={t(locale, 'photo.zoomLabel', { n: i + 1, text: photo.caption ?? photo.alt })} sizes="(min-width: 960px) 300px, 70vw" widths={[480, 800]} class="story-photo" />
+          <Photo role="gallery" locale={locale} photo={photo} zoom lite={lite} label={t(locale, 'photo.zoomLabel', { n: i + 1, text: photo.caption ?? photo.alt })} sizes="(min-width: 960px) 300px, 70vw" widths={[480, 800]} class="story-photo" />
           <figcaption><span class="story-no">{i + 1}</span> {photo.caption}</figcaption>
         </figure>
       </li>

@@ -12,7 +12,7 @@ const { locale, href, title, count, text, photo, size = 'md', eager = false, siz
 <a class={`dcard dcard-${size}${photo ? '' : ' dcard-nophoto'}`} href={href}>
   <span class="dcard-media">
     {photo
-      ? <Photo photo={{ ...photo, alt: '' }} locale={locale} sizes={sizes} widths={widths} eager={eager} />
+      ? <Photo role="card" photo={{ ...photo, alt: '' }} locale={locale} sizes={sizes} widths={widths} eager={eager} />
       : <span class="dcard-fallback" aria-hidden="true">{[...title][0]}</span>}
   </span>
   <span class="dcard-body">
