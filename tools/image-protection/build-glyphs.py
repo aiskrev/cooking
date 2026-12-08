@@ -26,7 +26,7 @@ latin, cyr = fonts
 upm = latin['head'].unitsPerEm
 assert cyr['head'].unitsPerEm == upm
 
-chars = [chr(c) for c in range(0x21, 0x7F)] + [chr(c) for c in range(0x0410, 0x0450)] + ['©', '№', '–', '—', '«', '»', '„', '“']
+chars = [chr(c) for c in range(0x21, 0x7F)] + [chr(c) for c in range(0x0410, 0x0450)] + ['©', '№', '–', '—', '«', '»', '„', '“', '”', '’', '‘', '·', '×', '…']
 out = {}
 def glyph(font, ch):
     cmap = font.getBestCmap()
