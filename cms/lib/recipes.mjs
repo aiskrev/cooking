@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
 import { sha256 } from './crypto.mjs';
+import { assignmentsOf } from './cuisine-store.mjs';
 
 export const SLUG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 export const COLLECTIONS = { traditional: 'Традиционна кухня', 'fine-dining': 'Съвременна кухня и фино ядене' };
@@ -58,6 +59,8 @@ export function contentHash(ctx, slug) {
   const enFile = path.join(dirOf(ctx, slug), 'index.en.md');
   if (fs.existsSync(enFile)) parts.push('EN:' + fs.readFileSync(enFile, 'utf8').replace(/\r\n/g, '\n'));
   for (const f of listPhotoFiles(ctx, slug)) parts.push(f + ':' + fs.statSync(path.join(photoDir(ctx, slug), f)).size);
+  const cu = assignmentsOf(ctx, slug); // кухните са част от рецептата: промяната им също „чака публикуване“
+  if (cu.length) parts.push('CU:' + [...cu].sort().join(','));
   return sha256(parts.join('\n')).slice(0, 20);
 }
 

@@ -7,6 +7,8 @@ import { getRecipes, getCoverPhoto, getCategories, getTags, type Recipe, type Ph
 import { href, t, termLabel, localeInfo, type Locale, type UiKey } from '../i18n';
 import { slugify } from './text';
 import map from './discovery-map.json';
+import fs from 'node:fs';
+import path from 'node:path';
 
 export type FacetKey = 'dish' | 'cuisine' | 'ingredient' | 'style' | 'technique' | 'diet' | 'season' | 'occasion' | 'difficulty' | 'time';
 export const FACET_ORDER: FacetKey[] = ['dish', 'cuisine', 'ingredient', 'style', 'technique', 'diet', 'season', 'occasion', 'difficulty', 'time'];
@@ -31,11 +33,23 @@ const DISH: Rule[] = [
   { id: 'breakfast', label: L('disc.dish.breakfast'), test: (r) => hasTag(r, 'закуска') },
 ];
 
-const cuisineIds = (map.cuisines ?? {}) as Record<string, string[]>;
+// Регистър на кухните от администрацията (src/content/recipes/_cuisines.json). Ако съществува, той е ЕДИНСТВЕНИЯТ източник на принадлежност към
+// кухня (засява се от discovery-map.json, така че нищо не се променя при първото включване); иначе се ползва само discovery-map.json.
+interface RegCuisine { id: string; bg: string; en: string; status: string; visible: boolean; order: number }
+const registry: { cuisines: RegCuisine[]; assignments: Record<string, string[]> } | null = (() => {
+  try { return JSON.parse(fs.readFileSync(path.join(process.cwd(), 'src/content/recipes/_cuisines.json'), 'utf8')); } catch { return null; }
+})();
+const shownCuisine = (id: string) => { const c = registry?.cuisines.find((x) => x.id === id); return !registry || (!!c && c.status === 'active' && c.visible); };
+const cuisineIds: Record<string, string[]> = registry
+  ? Object.entries(registry.assignments).reduce<Record<string, string[]>>((acc, [slug, ids]) => { for (const id of ids) if (shownCuisine(id)) (acc[id] ??= []).push(slug); return acc; }, {})
+  : ((map.cuisines ?? {}) as Record<string, string[]>);
+const BUILTIN_CUISINES = ['bulgarian', 'japanese', 'korean', 'french', 'italian', 'british', 'thai', 'chinese', 'vietnamese', 'indonesian', 'indian', 'singaporean', 'asian'];
 const CUISINE: Rule[] = [
   { id: 'bulgarian', label: L('disc.cui.bulgarian'), test: (r) => r.cuisine === 'Българска' },
   ...(['japanese', 'korean', 'french', 'italian', 'british', 'thai', 'chinese', 'vietnamese', 'indonesian', 'indian', 'singaporean', 'asian'] as const).map((id): Rule => ({ id, label: L(`disc.cui.${id}` as UiKey), test: () => false })),
-];
+  // кухни, добавени от администрацията (без превод в речника на интерфейса): имената са от регистъра
+  ...(registry?.cuisines ?? []).filter((c) => !BUILTIN_CUISINES.includes(c.id) && shownCuisine(c.id)).sort((a, b) => a.order - b.order).map((c): Rule => ({ id: c.id, label: (l) => (l === 'en' ? c.en : c.bg), test: () => false })),
+].filter((r) => shownCuisine(r.id));
 // кухнята извън българската се проверява по идентификатора на рецептата (виж recipeFacets)
 
 const INGREDIENT: Array<{ id: string; tags: string[]; title: RegExp }> = [
@@ -91,7 +105,7 @@ const GROUPS: Record<Exclude<FacetKey, never>, Rule[]> = {
 export function recipeFacets(r: Recipe): Record<FacetKey, string[]> {
   const out = {} as Record<FacetKey, string[]>;
   for (const k of FACET_ORDER) out[k] = GROUPS[k].filter((g) => g.test(r.bg, g.id)).map((g) => g.id);
-  for (const [id, ids] of Object.entries(cuisineIds)) if (ids.includes(r.id)) out.cuisine.push(id);
+  for (const [id, ids] of Object.entries(cuisineIds)) if (ids.includes(r.id) && !out.cuisine.includes(id)) out.cuisine.push(id);
   return out;
 }
 

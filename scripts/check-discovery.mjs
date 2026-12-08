@@ -76,6 +76,15 @@ ok(JSON.stringify(idsByLocale.bg) === JSON.stringify(idsByLocale.en), 'иден�
 
 // ръчно съпоставените кухни трябва да сочат към реални рецепти (иначе съпоставянето е остаряло)
 const map = JSON.parse(fs.readFileSync(path.join(repo, 'src/lib/discovery-map.json'), 'utf8'));
+const regFile = path.join(repo, 'src/content/recipes/_cuisines.json');
+if (fs.existsSync(regFile)) {
+  const reg = JSON.parse(fs.readFileSync(regFile, 'utf8'));
+  const ids = new Set(reg.cuisines.map((c) => c.id));
+  for (const [slug, list] of Object.entries(reg.assignments ?? {})) {
+    ok(fs.existsSync(path.join(repo, 'src/content/recipes', slug, 'index.md')), `регистър на кухните: няма рецепта „${slug}“`);
+    for (const id of list) ok(ids.has(id), `регистър на кухните: „${slug}“ сочи към непозната кухня „${id}“`);
+  }
+}
 for (const [c, list] of Object.entries(map.cuisines)) for (const id of list) ok(fs.existsSync(path.join(repo, 'src/content/recipes', id, 'index.md')), `съпоставяне на кухня „${c}“: няма рецепта „${id}“`);
 
 // достъпност на разметката: без вложени интерактивни елементи в картите

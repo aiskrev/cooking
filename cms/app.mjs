@@ -15,6 +15,7 @@ import { registerPublic } from './routes/public.mjs';
 import { registerAccount } from './routes/account.mjs';
 import { registerModeration } from './routes/mod.mjs';
 import { registerAccess } from './routes/access.mjs';
+import { registerCuisines } from './routes/cuisines.mjs';
 
 export function createApp(ctx) {
   const app = new Hono();
@@ -94,6 +95,7 @@ export function createApp(ctx) {
   registerPages(app, ctx);
   registerApi(app, ctx);
   registerAccess(app, ctx);
+  registerCuisines(app, ctx);
   registerPublic(app, ctx);
   registerAccount(app, ctx);
   registerModeration(app, ctx);
