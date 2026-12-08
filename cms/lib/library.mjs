@@ -49,10 +49,19 @@ export function listTrash(ctx) {
   for (const slug of fs.readdirSync(ctx.paths.trash)) {
     const dir = path.join(ctx.paths.trash, slug);
     if (!SLUG_RE.test(slug) || !fs.statSync(dir).isDirectory()) continue;
+    const recipe = readRecipe(ctx, slug);
     for (const name of fs.readdirSync(dir)) {
       const m = TRASH_RE.exec(name); if (!m) continue;
       const st = fs.statSync(path.join(dir, name));
-      out.push({ slug, name, file: m[2], at: Number(m[1]), bytes: st.size, recipeExists: !!readRecipe(ctx, slug) });
+      if (!st.isFile()) continue;
+      // бележката от изтриването (v5): описание, място, роли, стъпки, кой е изтрил; при стари записи липсва
+      const note = readTrashNote(ctx, slug, name);
+      const roles = Array.isArray(note?.roles) ? note.roles : Object.keys(note?.roles ?? {}).filter((k) => note.roles[k]);
+      out.push({
+        slug, name, file: m[2], at: Number(m[1]), bytes: st.size, recipeExists: !!recipe, title: recipe?.data?.title ?? '',
+        alt: note?.bg?.alt && !String(note.bg.alt).includes(PLACEHOLDER_ALT) ? String(note.bg.alt) : '', position: note?.bg?.order ?? null,
+        roles, steps: Array.isArray(note?.steps) ? note.steps.map((i) => Number(i) + 1).filter((n) => n > 0) : [], by: note?.by ?? null, hasNote: !!note,
+      });
     }
   }
   return out.sort((a, b) => b.at - a.at);

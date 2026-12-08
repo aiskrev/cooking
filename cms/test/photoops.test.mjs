@@ -186,6 +186,17 @@ test('кошче: групово връщане; права – наблюдат
   assert.deepEqual(await order('iztochnik'), s);
 });
 
+test('кошче: групово връщане в обратен ред на избора – всяка снимка пак е на старото си място', async () => {
+  const s = await order('iztochnik');
+  assert.ok(s.length >= 4);
+  const t = await b.req('POST', '/admin/api/recipes/iztochnik/photos/trash', { files: [s[1], s[3]] });
+  assert.equal(t.status, 200);
+  const items = t.data.trashed.map((x) => ({ slug: 'iztochnik', name: x.name })).reverse(); // по-късното място е първо
+  const r = await b.req('POST', '/admin/api/media/trash/restore-bulk', { items });
+  assert.equal(r.data.restored, 2);
+  assert.deepEqual(await order('iztochnik'), s);
+});
+
 test('избор на рецепта: търсене по българско и английско заглавие, без текущата', async () => {
   const bg = (await b.raw('GET', '/admin/api/media/recipes?q=' + encodeURIComponent('цел за'))).data.items;
   assert.deepEqual(bg.map((i) => i.slug), ['tsel']);

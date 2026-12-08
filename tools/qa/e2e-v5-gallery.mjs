@@ -227,6 +227,33 @@ try {
   expect(JSON.stringify(await serverOrder(page)) === JSON.stringify(await domOrder(page)), 'конфликт: след сливане сървърът и екранът съвпадат');
   await p2.close();
 
+  // ---------- 13б. Кошче: информация, търсене, групово връщане на старите места ----------
+  {
+    await openEditor(page);
+    const before = await serverOrder(page);
+    await card(page, 2).locator('.vsel').check();
+    await card(page, 5).locator('.vsel').check();
+    await page.locator('.gal-selbar button', { hasText: 'Изтрий избраните' }).click();
+    await page.locator('dialog[open] button', { hasText: 'Изтрий 2 снимки' }).click();
+    await page.waitForFunction((n) => document.querySelectorAll('.vgal .vcard').length === n - 2, before.length, { timeout: 5000 }).catch(() => {});
+    await page.goto(BASE + '/admin/media/trash', { waitUntil: 'load' });
+    const tcards = page.locator('#trash-grid .tcard');
+    expect((await tcards.count()) >= 2, `кошчето показва изтритите снимки (${await tcards.count()})`);
+    const first = await tcards.first().innerText();
+    expect(/Тестова рецепта за приемен тест/.test(first) && /Тестов кадър номер/.test(first) && /от Тестов собственик/.test(first) && /беше № \d+/.test(first), 'картата в кошчето показва рецепта, описание, кой е изтрил и старото място');
+    expect(await tcards.first().locator('img').evaluate((i) => i.complete && i.naturalWidth > 0), 'кошчето показва миниатюра');
+    await page.locator('#trash-q').fill('несъществуващо');
+    expect((await page.locator('#trash-grid .tcard:not([hidden])').count()) === 0, 'търсенето в кошчето филтрира');
+    await page.locator('#trash-q').fill('приемен');
+    const mine = page.locator('#trash-grid .tcard:not([hidden])');
+    const nMine = await mine.count();
+    for (let k = 0; k < Math.min(nMine, 2); k++) await mine.nth(k).locator('.tchk').check();
+    await shot(page, '10-trash');
+    await page.locator('#trash-restore').click();
+    await page.waitForLoadState('load'); await page.waitForTimeout(1500);
+    expect(JSON.stringify(await serverOrder(page)) === JSON.stringify(before), '„Върни избраните“ слага снимките на старите им места');
+  }
+
   // ---------- 14. Мобилен изглед: влачене с пръст от дръжката ----------
   const m = await newPage(browser, { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 });
   await login(m.page);

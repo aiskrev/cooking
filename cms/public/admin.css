@@ -283,3 +283,12 @@ dialog.picker { width: min(94vw, 720px); }
   .gal-selbar { top: 0; border-radius: 0; margin-inline: -.5rem; }
 }
 @media (prefers-reduced-motion: reduce) { .vcard, .vw-stage img { transition: none; } }
+/* ---- v5: кошче за снимки ---- */
+.trash-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.trash-bar input[type=search] { flex: 1 1 16rem; min-width: 0; }
+.tgrid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 12px; }
+.tcard { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: .4rem; padding: .5rem; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.tcard.sel { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.tcard img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: var(--surface-2); border-radius: 8px; }
+.tcard .tsel { position: absolute; top: .9rem; left: .9rem; background: var(--surface); border-radius: 6px; padding: 2px; line-height: 0; }
+.tcard .tchk { width: 24px; height: 24px; accent-color: var(--accent); }
