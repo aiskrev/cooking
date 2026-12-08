@@ -10,6 +10,7 @@ import { startBuild, activateRelease, runningJob, readLogTail } from '../lib/pub
 import { moderate, adminReply, blockActorOf, unblockActor, dismissReports, setRatingStatus } from '../lib/community.mjs';
 import { startTotpSetup, enableTotp, disableTotp, changePassword, verifyPassword, destroyOtherSessions, checkSecondFactor } from '../lib/auth.mjs';
 import { slugify, moveSync } from '../lib/util.mjs';
+import { photoModel, applyLayout, layoutFromRevision, layoutRevisions } from '../lib/photos.mjs';
 import { translationInfo, createSkeleton, saveTranslation, approveCurrent, setTranslationStatus, afterSourceSaved, saveTaxonomyTerm, readTranslation, taxonomy } from '../lib/translations.mjs';
 import { extractSource, extractEnglishPayload } from '../../scripts/lib/translation.mjs';
 
@@ -253,6 +254,30 @@ export function registerApi(app, ctx) {
     }
     const fresh = readRecipe(ctx, r.slug);
     return c.json({ results, data: fresh.data, files: listPhotoFiles(ctx, r.slug), mtime: fresh.mtime });
+  });
+
+  // ---- Подредба на снимките (стабилни имена, ред в photos.<файл>.order, оптимистична конкурентност) ----
+  app.get(`${A}/recipes/:slug/photos`, async (c) => {
+    const [r, e] = loadOr404(c); if (e) return e;
+    return c.json({ ...(await photoModel(ctx, r.slug, r)), revisions: layoutRevisions(ctx, r.slug) });
+  });
+  app.put(`${A}/recipes/:slug/photos/layout`, bodyLimit({ maxSize: 64 * 1024 }), async (c) => {
+    const bz = busy(c); if (bz) return bz;
+    const [r, e] = loadOr404(c); if (e) return e;
+    const input = await json(c); if (!input) return err(c, 400, 'Липсват данни.');
+    const out = applyLayout(ctx, r.slug, { order: input.order, cover: input.cover, expectedMtime: input.expectedMtime }, who(c).id);
+    if (!out.ok) return err(c, out.status, out.error, { conflict: out.conflict, mtime: out.mtime, current: out.current, errors: out.errors });
+    ctx.audit(who(c).email, 'media.reorder', r.slug, { n: out.order.length, cover: out.cover }, c.get('ip'));
+    return c.json(out);
+  });
+  app.post(`${A}/recipes/:slug/photos/layout/restore`, async (c) => {
+    const bz = busy(c); if (bz) return bz;
+    const [r, e] = loadOr404(c); if (e) return e;
+    const input = await json(c);
+    const out = layoutFromRevision(ctx, r.slug, Number(input?.rev), { expectedMtime: input?.expectedMtime }, who(c).id);
+    if (!out.ok) return err(c, out.status, out.error, { conflict: out.conflict, mtime: out.mtime });
+    ctx.audit(who(c).email, 'media.reorder_restore', r.slug, { rev: out.restoredFrom }, c.get('ip'));
+    return c.json(out);
   });
 
   app.post(`${A}/recipes/:slug/media/:file/crop`, async (c) => {
