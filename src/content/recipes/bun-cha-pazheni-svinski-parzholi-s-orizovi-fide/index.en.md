@@ -140,7 +140,7 @@ tips:
   - Serve the sauce cold or slightly cool – warm, it loses its freshness.
 allergens: []
 translation:
-  status: needs-review
+  status: published
   sourceHash: ff087cbea0c1da10
   reviewed: false
   translator: AI-assisted translation

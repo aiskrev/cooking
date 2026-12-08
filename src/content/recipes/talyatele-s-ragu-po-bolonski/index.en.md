@@ -145,7 +145,7 @@ allergens:
   - Celery
   - Sulphites (wine)
 translation:
-  status: needs-review
+  status: published
   sourceHash: 043237f2a49593af
   reviewed: false
   translator: AI-assisted translation

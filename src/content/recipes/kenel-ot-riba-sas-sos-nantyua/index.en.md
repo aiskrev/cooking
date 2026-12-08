@@ -140,7 +140,7 @@ allergens:
   - Milk and dairy
   - Fish
 translation:
-  status: needs-review
+  status: published
   sourceHash: 3988cf94688ee932
   reviewed: false
   translator: AI-assisted translation

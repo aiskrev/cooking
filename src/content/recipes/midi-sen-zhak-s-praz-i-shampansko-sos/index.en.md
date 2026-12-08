@@ -157,7 +157,7 @@ allergens:
   - Crustaceans
   - Molluscs
 translation:
-  status: needs-review
+  status: published
   sourceHash: 15ce3a538777a1b1
   reviewed: false
   translator: AI-assisted translation

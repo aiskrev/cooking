@@ -139,7 +139,7 @@ allergens:
   - Sulphites (wine)
   - Soy
 translation:
-  status: needs-review
+  status: published
   sourceHash: 3b3b81709ef534d1
   reviewed: false
   translator: AI-assisted translation

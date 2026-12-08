@@ -137,7 +137,7 @@ tips:
   - Cook the vegetables separately – each keeps its shape and flavour.
 allergens: []
 translation:
-  status: needs-review
+  status: published
   sourceHash: a08ed328abd52eee
   reviewed: false
   translator: AI-assisted translation

@@ -155,7 +155,7 @@ tips:
 allergens:
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: 5354399517a5d134
   reviewed: false
   translator: AI-assisted translation

@@ -134,7 +134,7 @@ allergens:
   - Mustard
   - Sulphites (wine)
 translation:
-  status: needs-review
+  status: published
   sourceHash: 8acb34bd5eb39d3c
   reviewed: false
   translator: AI-assisted translation

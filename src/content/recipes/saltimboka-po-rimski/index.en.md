@@ -130,7 +130,7 @@ allergens:
   - Milk and dairy
   - Sulphites (wine)
 translation:
-  status: needs-review
+  status: published
   sourceHash: d45a151c5fe74cb6
   reviewed: false
   translator: AI-assisted translation

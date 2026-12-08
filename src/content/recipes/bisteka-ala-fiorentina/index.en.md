@@ -115,7 +115,7 @@ tips:
   - Season mainly after grilling – that keeps the crust and the juices stay in the meat.
 allergens: []
 translation:
-  status: needs-review
+  status: published
   sourceHash: f6035a4f035977e7
   reviewed: false
   translator: AI-assisted translation

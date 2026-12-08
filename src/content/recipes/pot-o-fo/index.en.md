@@ -140,7 +140,7 @@ allergens:
   - Celery
   - Mustard
 translation:
-  status: needs-review
+  status: published
   sourceHash: 3fc54331efd5b301
   reviewed: false
   translator: AI-assisted translation
