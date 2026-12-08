@@ -65,6 +65,28 @@ document.addEventListener('click', async (e) => {
   }
 });
 
+// ---- ZIP внос ----
+const zform = document.querySelector('[data-zip-form]');
+if (zform) {
+  const zout = document.querySelector('[data-zip-result]'), zcommit = zform.querySelector('[data-mode=commit]'), zfile = zform.querySelector('#zipf');
+  zfile.addEventListener('change', () => { zcommit.disabled = true; });
+  zform.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const dry = e.submitter?.dataset.mode !== 'commit';
+    if (!zfile.files[0]) { toast('Изберете ZIP файл.', true); return; }
+    if (!dry && !(await confirmDialog('Да се създадат ли чернови със снимките им?', { ok: 'Внеси' }))) return;
+    const fd = new FormData(); fd.append('file', zfile.files[0]); fd.append('dryRun', dry ? '1' : '0');
+    e.submitter.disabled = true;
+    try {
+      const r = await api('/admin/api/import/zip', { form: fd });
+      const L = { create: 'Ще бъде създадена', exists: 'Вече съществува – пропуска се', error: 'Грешка' };
+      zout.innerHTML = '<table><thead><tr><th>Рецепта</th><th>Адрес</th><th>Снимки</th><th>Резултат</th><th>Бележки</th></tr></thead><tbody>' + r.plan.map((p) => '<tr><td>' + esc(p.title || p.key) + '</td><td><code>' + esc(p.slug) + '</code></td><td>' + (r.created?.includes(p.slug) ? p.uploaded + ' от ' + p.photos : p.photos) + '</td><td>' + esc(L[p.status]) + (r.created?.includes(p.slug) ? ' ✔ записана' : '') + '</td><td>' + esc([...p.errors, ...p.warnings, ...(p.failed || []).map((f) => f.name + ': ' + f.error)].join('; ')) + '</td></tr>').join('') + '</tbody></table>';
+      const n = r.plan.filter((p) => p.status === 'create').length;
+      if (dry) { zcommit.disabled = n === 0; toast(n ? 'Сух преглед: ' + n + ' за създаване.' : 'Няма нищо за създаване.', !n); } else { toast('Създадени чернови: ' + r.created.length + '.'); zcommit.disabled = true; }
+    } catch (err) { toast(err.message, true); } finally { e.submitter.disabled = dry ? false : true; }
+  });
+}
+
 // ---- Внос ----
 const form = document.querySelector('[data-import-form]');
 if (form) {

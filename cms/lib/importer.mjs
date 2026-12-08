@@ -108,3 +108,57 @@ export function commitImport(ctx, items, { userId, actor, ip }) {
   }
   return { plan, created };
 }
+
+// ---------- ZIP пакет с рецепти и снимки ----------
+import { processUpload } from './media.mjs';
+import { checkImage } from './zipimport.mjs';
+import { PLACEHOLDER_ALT } from './recipes.mjs';
+
+const groupItem = (g) => (g.recipe ? { slug: g.recipe.slug || g.key, data: g.recipe.data, body: g.recipe.body } : { slug: g.key, data: {}, body: '' });
+
+/** Сух преглед на ZIP: рецептите се проверяват както при другите формати; снимките – за сигнатура и размер. Нищо не се записва. */
+export async function planZip(ctx, groups) {
+  const plan = planImport(ctx, groups.map(groupItem));
+  const U = ctx.config.upload;
+  for (const p of plan) {
+    const g = groups[p.index];
+    p.key = g.key; p.photos = g.images.length;
+    if (g.error) { p.status = 'error'; p.errors.unshift(g.error); continue; }
+    if (p.status !== 'create') continue;
+    if (g.images.length > U.maxPhotosPerRecipe) { p.status = 'error'; p.errors.push(`Повече от ${U.maxPhotosPerRecipe} снимки.`); continue; }
+    for (const im of g.images) {
+      let why;
+      try { const buf = im.entry.read(); why = buf.length > U.maxFileBytes ? 'над допустимия размер' : await checkImage(buf, U.maxPixels); } catch (e) { why = String(e.message).slice(0, 80); }
+      if (why) { p.status = 'error'; p.errors.push(`Снимка „${im.name}“: ${why}.`); }
+    }
+  }
+  return plan;
+}
+
+export async function commitZip(ctx, groups, { userId, actor, ip }) {
+  const plan = await planZip(ctx, groups);
+  const created = [];
+  for (const p of plan) {
+    if (p.status !== 'create') continue;
+    const g = groups[p.index], item = groupItem(g);
+    let d = toDraft(item);
+    writeRecipe(ctx, p.slug, d, String(item.body ?? ''));
+    p.failed = []; const photos = {}; const byName = new Map(); let order = 0;
+    for (const im of g.images) {
+      const res = await processUpload(ctx, { slug: p.slug, name: im.name, buffer: im.entry.read(), userId, allowDuplicate: true });
+      if (!res.ok) { p.failed.push({ name: im.name, error: res.error }); continue; }
+      photos[res.file] = { alt: `Снимка за „${d.title}“ ${PLACEHOLDER_ALT}`, order: ++order };
+      byName.set(im.name, res.file);
+    }
+    if (order) {
+      const cover = (g.recipe?.cover && byName.get(g.recipe.cover)) || [...byName.values()][0];
+      d = normalize({ ...d, photos, cover }, d);
+      writeRecipe(ctx, p.slug, d, String(item.body ?? ''));
+    }
+    p.uploaded = order;
+    recordRevision(ctx, p.slug, 'import', d, String(item.body ?? ''), userId);
+    ctx.audit(actor, 'recipe.import', p.slug, JSON.stringify({ zip: true, photos: order }), ip);
+    created.push(p.slug);
+  }
+  return { plan, created };
+}

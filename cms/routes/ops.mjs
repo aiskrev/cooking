@@ -8,7 +8,8 @@ import { permissionsOf } from '../lib/rbac.mjs';
 import { commentCounts } from '../lib/community.mjs';
 import { reports, seoAudit, scanHashes, duplicateGroups, acknowledgeDuplicate, unacknowledgeDuplicate } from '../lib/reports.mjs';
 import { createBackup, verifyBackup, restoreContent, listBackups, BACKUP_NAME_RE } from '../lib/backup.mjs';
-import { parseItems, planImport, commitImport, CSV_TEMPLATE } from '../lib/importer.mjs';
+import { parseItems, planImport, commitImport, planZip, commitZip, CSV_TEMPLATE } from '../lib/importer.mjs';
+import { readZip, groupEntries, ZipError } from '../lib/zipimport.mjs';
 import { readRecipe, slugs, SLUG_RE } from '../lib/recipes.mjs';
 import { runningJob } from '../lib/publish.mjs';
 import { loadAll } from '../lib/reports.mjs';
@@ -153,7 +154,7 @@ ${perms.has('backup.restore') ? `<section class="card"><h2>Възстановя�
   app.get('/admin/import', (c) => {
     const body = `<div class="page-head"><h1>Внос и износ</h1></div>
 <section class="card"><h2>Внос на рецепти</h2>
-${notice('', 'Внесените рецепти <strong>винаги са чернови</strong> – нищо не се публикува автоматично, а рецепти със същия адрес <strong>не се презаписват</strong>. Първо се прави сух преглед, после – запис. <strong>Снимки не се внасят</strong> (качват се след това от галерията); ZIP пакети с рецепти и снимки още не се поддържат.')}
+${notice('', 'Внесените рецепти <strong>винаги са чернови</strong> – нищо не се публикува автоматично, а рецепти със същия адрес <strong>не се презаписват</strong>. Първо се прави сух преглед, после – запис. <strong>Снимки не се внасят</strong> (качват се след това от галерията); ZIP пакети със снимки – в отделния раздел по-долу.')}
 <form data-import-form>
   <div class="field"><label for="fmt">Формат</label><select id="fmt" name="format"><option value="json">JSON</option><option value="csv">CSV</option><option value="md">Markdown (frontmatter)</option></select></div>
   <div class="field"><label for="file">Файл</label><input id="file" type="file" accept=".json,.csv,.md,.txt,text/*,application/json"></div>
@@ -161,6 +162,10 @@ ${notice('', 'Внесените рецепти <strong>винаги са чер
   <div class="btn-row"><button class="btn secondary" type="submit" data-mode="dry">Сух преглед</button><button class="btn" type="submit" data-mode="commit" disabled>Внеси като чернови</button></div>
 </form><div data-import-result aria-live="polite"></div>
 <p><a href="${A}/import/template.csv" download>Свали шаблон (CSV)</a></p></section>
+<section class="card"><h2>ZIP пакет с рецепти и снимки</h2>
+<p class="muted">Структура: за всяка рецепта папка <code>&lt;адрес&gt;/</code> с <code>recipe.json</code> (<code>{"data":{…},"body":"…","order":["02.jpg","01.jpg"],"cover":"01.jpg"}</code>) или <code>index.md</code>, и снимки в <code>photos/</code> (или направо в папката). Без <code>order</code> снимките се подреждат по име на файла – редът се коригира визуално след внос. Папка само със снимки <strong>не</strong> създава рецепта (не се измислят данни за ястието). Допустими: JPEG, PNG, WebP, AVIF; до 25 MB на снимка, до 150 MB архив.</p>
+<form data-zip-form><div class="field"><label for="zipf">ZIP файл</label><input id="zipf" type="file" accept=".zip,application/zip"></div>
+<div class="btn-row"><button class="btn secondary" type="submit" data-mode="dry">Сух преглед</button><button class="btn" type="submit" data-mode="commit" disabled>Внеси като чернови</button></div></form><div data-zip-result aria-live="polite"></div></section>
 <section class="card"><h2>Износ</h2><p>Свалете всички рецепти (само български текст и метаданни, без снимките) като един JSON файл – подходящ за внос обратно или за преглед.</p>
 <p><a class="btn secondary" href="${A}/export/recipes.json" download>Свали всички рецепти (JSON)</a></p>
 <p class="muted small">Отделна рецепта: <code>${A}/recipes/&lt;адрес&gt;/export</code>.За пълно копие със снимки – <a href="/admin/backups">Резервни копия</a>.</p></section>`;
@@ -185,6 +190,21 @@ ${notice('', 'Внесените рецепти <strong>винаги са чер
     let items; try { items = parseItems(b.format, b.text); } catch (e) { return err(c, 422, String(e.message)); }
     if (b.dryRun !== false) return c.json({ dryRun: true, plan: planImport(ctx, items) });
     const r = commitImport(ctx, items, { userId: who(c).id, actor: who(c).email, ip: c.get('ip') });
+    return c.json({ dryRun: false, plan: r.plan, created: r.created }, 201);
+  });
+
+  app.post(`${A}/import/zip`, bodyLimit({ maxSize: ctx.config.upload.maxBatchBytes + 1024 * 1024, onError: (c) => err(c, 413, 'Архивът е твърде голям.') }), async (c) => {
+    if (!permissionsOf(who(c)).has('media.write')) return err(c, 403, 'Нямате право да качвате снимки.');
+    if (runningJob(ctx)) return err(c, 409, 'Тече публикуване на сайта – изчакайте го да приключи.');
+    const form = await c.req.parseBody();
+    const f = form.file;
+    if (!f || typeof f !== 'object' || !('arrayBuffer' in f)) return err(c, 400, 'Изберете ZIP файл.');
+    let groups;
+    try { groups = groupEntries(readZip(Buffer.from(await f.arrayBuffer()), { maxEntryBytes: ctx.config.upload.maxFileBytes })); } catch (e) { if (e instanceof ZipError) return err(c, 422, e.message); throw e; }
+    if (!groups.length) return err(c, 422, 'В архива няма рецепти или снимки.');
+    if (groups.length > 100) return err(c, 422, 'Най-много 100 рецепти в един архив.');
+    if (form.dryRun !== '0') return c.json({ dryRun: true, plan: await planZip(ctx, groups) });
+    const r = await commitZip(ctx, groups, { userId: who(c).id, actor: who(c).email, ip: c.get('ip') });
     return c.json({ dryRun: false, plan: r.plan, created: r.created }, 201);
   });
 
