@@ -13,6 +13,7 @@ import { readZip, groupEntries, ZipError } from '../lib/zipimport.mjs';
 import { readRecipe, slugs, SLUG_RE } from '../lib/recipes.mjs';
 import { runningJob } from '../lib/publish.mjs';
 import { loadAll } from '../lib/reports.mjs';
+import { FIELDS, flatten, saveSettings } from '../lib/sitesettings.mjs';
 import { TRANSLATION_STATUS_LABELS } from '../lib/translations.mjs';
 import { libraryItems, filterLibrary, listTrash, restoreTrashed, purgeTrashed, PER_PAGE } from '../lib/library.mjs';
 
@@ -206,6 +207,26 @@ ${notice('', 'Внесените рецепти <strong>винаги са чер
     if (form.dryRun !== '0') return c.json({ dryRun: true, plan: await planZip(ctx, groups) });
     const r = await commitZip(ctx, groups, { userId: who(c).id, actor: who(c).email, ip: c.get('ip') });
     return c.json({ dryRun: false, plan: r.plan, created: r.created }, 201);
+  });
+
+  // ---------- Настройки на сайта ----------
+  app.get('/admin/site-settings', (c) => {
+    const v = flatten(ctx), can = permissionsOf(c.get('user')).has('settings.write');
+    const body = `<div class="page-head"><h1>Настройки на сайта</h1></div>
+${notice('', 'Само обикновен текст. Празно поле = стойността по подразбиране от кода. Промените се виждат на публичния сайт <strong>след следващото публикуване</strong> (не се броят в „чакащи промени“). Тайни, HTML и код не се приемат тук.')}
+<section class="card"><form data-site-settings style="max-width:720px">${FIELDS.map((f, i) => `<div class="field"><label for="ss${i}">${esc(f.label)} <span class="muted small">(до ${f.max} знака)</span></label>${f.long ? `<textarea id="ss${i}" name="${f.key}" maxlength="${f.max}" rows="3"${can ? '' : ' disabled'}>${esc(v[f.key])}</textarea>` : `<input id="ss${i}" name="${f.key}" maxlength="${f.max}" value="${esc(v[f.key])}"${can ? '' : ' disabled'}>`}</div>`).join('')}
+${can ? '<button class="btn" type="submit">Запази</button>' : '<p class="muted">Нямате право да променяте настройките.</p>'}</form></section>
+<section class="card"><h2>Какво не е тук</h2><p class="muted">Лого и фавикон, навигация, социални връзки, контактни данни, начална страница и стойности по подразбиране за страниците не се редактират от интерфейса – в сайта те не са поставени на едно място и промяната им би изисквала промяна на шаблоните. Индексирането (<code>INDEXABLE</code>), ключове и пароли са настройки на сървъра и не се виждат тук.</p></section>`;
+    return render(c, { title: 'Настройки на сайта', active: 'site-settings', body });
+  });
+  app.put(`${A}/site-settings`, async (c) => {
+    const b = await json(c); if (!b || typeof b !== 'object') return err(c, 400, 'Невалидна заявка.');
+    const before = flatten(ctx);
+    const r = saveSettings(ctx, b);
+    if (r.error) return err(c, r.status, r.error);
+    const after = flatten(ctx);
+    ctx.audit(who(c).email, 'site.settings', null, JSON.stringify(Object.fromEntries(r.changed.map((k) => [k, { from: before[k].slice(0, 60), to: after[k].slice(0, 60) }]))), c.get('ip'));
+    return c.json({ ok: true, changed: r.changed });
   });
 
   // ---------- Медийна библиотека ----------

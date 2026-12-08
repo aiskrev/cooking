@@ -18,6 +18,7 @@
 //   backup.restore    възстановяване на рецептите от копие (с потвърждение; базата – само чрез командния ред)
 //   users.manage      потребители и роли на администрацията, прекратяване на чужди сесии
 //   settings.read     системни настройки (без тайни)
+//   settings.write    настройки на сайта (име, описание, автор)
 export const ROLES = {
   owner: 'Собственик',
   admin: 'Администратор',
@@ -30,7 +31,7 @@ export const ROLES = {
 const ALL = [
   'recipes.read', 'recipes.write', 'recipes.publish', 'recipes.delete', 'media.read', 'media.write', 'translations.write',
   'taxonomy.read', 'taxonomy.write', 'site.read', 'site.publish', 'community.moderate', 'audit.read', 'backup.create',
-  'backup.restore', 'users.manage', 'settings.read',
+  'backup.restore', 'users.manage', 'settings.read', 'settings.write',
 ];
 
 export const ROLE_PERMISSIONS = {
@@ -61,6 +62,8 @@ export const ROUTES = [
   R('*', /^\/admin\/api\/(password|mfa\/(setup|enable|disable)|sessions(\/.*)?)$/, null),
   R('GET', /^\/admin\/?$/, null),
   R('GET', /^\/admin\/settings$/, null),
+  R('GET', /^\/admin\/site-settings$/, 'settings.read'),
+  R('*', /^\/admin\/api\/site-settings$/, 'settings.write'),
   R('GET', /^\/admin\/assets\/.*$/, null),
   // потребители
   R('*', /^\/admin\/users(\/.*)?$/, 'users.manage'),

@@ -37,6 +37,14 @@ document.addEventListener('click', async (e) => {
   } catch (err) { toast(err.message, true); b.disabled = false; }
 });
 
+// ---- Настройки на сайта ----
+document.querySelector('[data-site-settings]')?.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const f = e.currentTarget, btn = f.querySelector('[type=submit]'); btn.disabled = true;
+  try { const r = await api('/admin/api/site-settings', { method: 'PUT', json: Object.fromEntries(new FormData(f)) }); toast(r.changed.length ? 'Запазено. Ще се види след публикуване.' : 'Няма промени.'); }
+  catch (err) { toast(err.message, true); } finally { btn.disabled = false; }
+});
+
 // ---- Резервни копия ----
 document.querySelector('[data-backup-form]')?.addEventListener('submit', async (e) => {
   e.preventDefault();
