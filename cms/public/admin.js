@@ -24,8 +24,22 @@ let toastTimer;
 export function toast(msg, bad = false) {
   let t = document.querySelector('.toast');
   if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.setAttribute('aria-live', 'polite'); document.body.append(t); }
-  t.textContent = msg; t.classList.toggle('bad', bad); t.hidden = false;
+  t.replaceChildren(document.createTextNode(msg)); t.classList.toggle('bad', bad); t.hidden = false;
   clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, bad ? 8000 : 3500);
+}
+
+/** Известие с действие (напр. „Отмени“). Остава по-дълго; действието се извиква веднъж. */
+export function toastAction(msg, { label = 'Отмени', onAction, bad = false, ms = 10000 } = {}) {
+  let t = document.querySelector('.toast');
+  if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.setAttribute('aria-live', 'polite'); document.body.append(t); }
+  t.replaceChildren(document.createTextNode(msg + ' '));
+  if (onAction) {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'toast-act'; b.textContent = label;
+    b.addEventListener('click', () => { t.hidden = true; onAction(); }, { once: true });
+    t.append(b);
+  }
+  t.classList.toggle('bad', bad); t.hidden = false;
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, ms);
 }
 
 function dialog(build) {

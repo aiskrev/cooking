@@ -306,9 +306,7 @@ function photos() {
       grid.append(el('li', { class: 'pcard', 'data-file': f },
         el('img', { src: thumbUrl(f), alt: m.alt || '', loading: 'lazy' }),
         el('div', { class: 'pbody' },
-          el('div', { class: 'pbtns' }, el('span', { class: 'handle', 'aria-hidden': 'true', title: 'Влачете за подреждане' }, '⋮⋮'), el('span', { class: 'muted small' }, `№ ${String(i + 1).padStart(2, '0')}`), badge,
-            iconBtn('Премести назад', '◀', () => { const l = sortedFiles(); move(l, i, i - 1); renumber(l); markDirty(); draw(); }),
-            iconBtn('Премести напред', '▶', () => { const l = sortedFiles(); move(l, i, i + 1); renumber(l); markDirty(); draw(); })),
+          el('div', { class: 'pbtns' }, el('span', { class: 'muted small' }, `№ ${String(i + 1).padStart(2, '0')}`), badge),
           alt, cap, prov,
           el('label', { class: 'check' }, cover, 'Заглавна снимка'), heroBox, socialBox, stepSel,
           el('div', { class: 'pbtns' }, el('button', { type: 'button', class: 'btn small ghost', onclick: () => cropDialog(f) }, S.crops[f] ? 'Изрязване ✓' : 'Изрежи'),
@@ -316,7 +314,6 @@ function photos() {
             el('button', { type: 'button', class: 'btn small danger', onclick: () => removePhoto(f) }, 'Изтрий')))));
     });
     if (!list.length) grid.append(el('li', { class: 'empty' }, S.isNew ? 'Първо запазете рецептата като чернова – после можете да качвате снимки.' : 'Още няма снимки. Плъзнете файлове тук или ги изберете.'));
-    sortable(grid, 'photos', list, () => { renumber(list); draw(); });
     S.gallery?.draw();
   };
   S.redrawPhotos = draw;
@@ -373,16 +370,8 @@ function photos() {
     } catch (err) { toast(err.message, true); }
   }
 
-  async function removePhoto(f) {
-    if (!(await confirmDialog('Да се изтрие ли снимката от рецептата? Публикуваният файл отива в кошче, а оригиналът се пази.', { ok: 'Изтрий', danger: true }))) return;
-    try {
-      const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/media/${encodeURIComponent(f)}`, { method: 'DELETE', json: {} });
-      S.files = r.files; S.mtime = r.mtime; delete S.d.photos[f]; delete S.crops[f];
-      if (S.d.cover === f) S.d.cover = ''; if (S.d.hero === f) delete S.d.hero; if (S.d.social === f) delete S.d.social; if (S.d.carousel) S.d.carousel = S.d.carousel.filter((x) => x !== f);
-      S.d.steps.forEach((s) => { if (s.photo === f) s.photo = ''; });
-      draw(); S.redrawSteps?.(); S.gallery?.sync(); toast('Снимката е изтрита.');
-    } catch (err) { toast(err.message, true); }
-  }
+  // изтриването минава през галерията: кошче, ясно потвърждение за заглавна/стъпка и „Отмени“
+  const removePhoto = (f) => S.gallery?.trash([f]);
 
   async function cropDialog(f) {
     const d = document.createElement('dialog'); d.setAttribute('aria-label', 'Изрязване на снимка');
@@ -420,9 +409,17 @@ function photos() {
   }
 
   draw();
-  S.gallery = S.isNew ? null : mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumber, markDirty, redrawCards: () => draw(), thumbUrl });
+  S.gallery = S.isNew ? null : mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumber, redrawCards: () => draw(), thumbUrl, onCrop: (f) => cropDialog(f), onRotate: (f) => rotatePhoto(f) });
   if (S.gallery) draw();
-  wrap.append(dz, upl, ...(S.gallery ? [el('h3', {}, 'Подредба'), S.gallery.root] : []), el('h3', {}, 'Описания, роли и стъпки'), grid);
+  const details = el('details', { class: 'photo-details', id: 'photo-details', open: !S.gallery }, el('summary', {}, 'Описания, подписи, произход и стъпки на всяка снимка'),
+    el('p', { class: 'muted small' }, 'Тези полета се записват с бутона „Запази“ на рецептата. Подредбата, заглавната и изтриването се записват веднага от галерията по-горе.'), grid);
+  // от значката „Без описание“ в галерията: отваря полетата и поставя курсора в описанието на тази снимка
+  S.editPhotoMeta = (f) => {
+    details.open = true;
+    const inp = grid.querySelector(`.pcard[data-file="${CSS.escape(f)}"] [aria-label="Описание на снимката (alt)"]`);
+    inp?.scrollIntoView({ block: 'center' }); inp?.focus();
+  };
+  wrap.append(dz, upl, ...(S.gallery ? [S.gallery.root] : []), details);
   return section('photos', 'Снимки', el('p', { class: 'muted small' }, 'Редът на снимките определя фото-историята на страницата на рецептата. Заглавната снимка се показва като главна и е първа в историята. Описанието (alt) е задължително и се чете от екранни четци.'), wrap);
 }
 

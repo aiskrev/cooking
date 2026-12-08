@@ -223,6 +223,7 @@ ${langTabs(slug, 'en')}
     return c.body(buf, 200, { 'Content-Type': 'image/webp', 'Cache-Control': 'private, no-store' });
   });
   app.get('/admin/media/thumb/:slug/:file', (c) => sendImg(c, 360));
+  app.get('/admin/media/card/:slug/:file', (c) => sendImg(c, 640));
   app.get('/admin/media/photo/:slug/:file', (c) => sendImg(c, 1200));
 
   // ---------- Медия ----------
