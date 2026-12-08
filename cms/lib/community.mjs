@@ -178,6 +178,7 @@ export function moderate(ctx, { id, action, adminId = null, moderatorUserId = nu
 }
 
 export function dismissReports(ctx, id, adminId, { moderatorUserId = null, note = null } = {}) {
+  if (!ctx.db.get('SELECT id FROM comments WHERE id = ?', id)) return { status: 404, error: 'Коментарът не е намерен.' };
   const t = Date.now();
   ctx.db.tx(() => {
     ctx.db.run('UPDATE comment_reports SET resolved_at = ? WHERE comment_id = ? AND resolved_at IS NULL', t, id);

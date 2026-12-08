@@ -76,15 +76,22 @@ try {
       break;
     }
     case 'backup': {
-      const dir = path.join(ctx.paths.backups, new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14));
-      fs.mkdirSync(dir, { recursive: true });
-      ctx.db.snapshot(path.join(dir, 'cms.sqlite'));
-      fs.copyFileSync(ctx.paths.secret, path.join(dir, 'secret.key'));
-      fs.chmodSync(path.join(dir, 'secret.key'), 0o600);
-      if (opts['with-originals'] && fs.existsSync(ctx.paths.originals)) fs.cpSync(ctx.paths.originals, path.join(dir, 'originals'), { recursive: true });
+      const { createBackup, verifyBackup } = await import('./lib/backup.mjs');
+      const { dir, manifest } = createBackup(ctx, { withOriginals: !!opts['with-originals'], withContent: !!opts['with-content'] });
+      const chk = verifyBackup(dir);
+      if (!chk.ok) throw new Error('Копието не мина проверката: ' + chk.problems.join('; '));
+      out(opts['with-content'] ? `Съдържание: ${manifest.recipes} рецепти, ${Object.keys(manifest.files).length} файла (SHA-256 в manifest.json).` : 'Забележка: без --with-content копието НЕ съдържа рецептите, превода и таксономията.');
       ctx.audit('system', 'backup.cli', dir);
       out(`Резервно копие: ${dir}${opts['with-originals'] ? ' (с оригиналите на снимките)' : ''}. Съдържа тайния ключ – пазете го като парола.`);
       break;
+    }
+    case 'verify-backup': {
+      const { verifyBackup } = await import('./lib/backup.mjs');
+      const r = verifyBackup(pos[0] ?? '');
+      out(r.ok ? 'Копието е цяло (манифест, SHA-256, integrity_check, foreign_key_check).' : 'ПРОБЛЕМИ:
+- ' + r.problems.join('
+- '));
+      process.exit(r.ok ? 0 : 1);
     }
     case 'restore': {
       const dir = pos[0];
@@ -95,6 +102,7 @@ try {
       fs.copyFileSync(path.join(dir, 'cms.sqlite'), ctx.paths.db);
       if (fs.existsSync(path.join(dir, 'secret.key'))) { fs.copyFileSync(path.join(dir, 'secret.key'), ctx.paths.secret); fs.chmodSync(ctx.paths.secret, 0o600); }
       if (fs.existsSync(path.join(dir, 'originals'))) fs.cpSync(path.join(dir, 'originals'), ctx.paths.originals, { recursive: true });
+      if (opts['with-content']) { const { restoreContent } = await import('./lib/backup.mjs'); const rr = restoreContent(ctx, dir); out('Рецептите са върнати; предишното им състояние е в ' + rr.recovery); }
       out('Възстановено. Стартирайте услугата: docker compose start cms');
       process.exit(0);
     }

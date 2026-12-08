@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 const [rawf, outDir, prefix = 'INITIAL'] = process.argv.slice(2);
 const rows = JSON.parse(fs.readFileSync(rawf, 'utf8'));
+const init = process.env.FINAL ? Object.fromEntries(JSON.parse(fs.readFileSync(path.join(outDir, 'INITIAL-REQUIREMENTS-MATRIX.json'), 'utf8')).rows.map((r) => [r.id, r.initialStatus])) : {};
 rows.push({ id: 'S49-001', section: '49', sectionTitle: 'EXECUTION INSTRUCTION', group: '', line: 2014, text: 'Раздел 49 – инструкция за изпълнение (без самостоятелни функционални изисквания)' });
 const FIXED = (process.env.FIXED || '').split(',').filter(Boolean); // идентификатори на изисквания, поправени и повторно проверени
 const P0 = new Set(['06', '07', '08', '12', '13', '14', '15', '16', '17', '18', '19', '28', '35', '36', '41']);
@@ -51,21 +52,23 @@ const K = [
   ['10', /Dashboard|Recipes|Categories|Cuisines|Media|Community|Users|Audit|Publish|Release/i, 'PARTIAL', 'Страницата съществува и се зарежда; пълна функционалност не е проверена', 'браузър: навигация'],
   ['15', /parent|child|cover|icon|display order|archive/i, 'NOT IMPLEMENTED', 'Не е реализирано за категории', ''],
   ['16', /create|edit|rename|archive|merge|assign|bulgarian|english|slug|identifier/i, 'PASS', 'Тествано автоматично (cuisines.test.mjs) и през HTTP', 'cms/test/cuisines.test.mjs'],
-  ['18', /drag|mouse/i, 'FAIL', 'D-003: влачене от снимката не работи с мишка; работи от дръжката', 'qa-output (браузър)'],
+  ['18', /drag|mouse/i, process.env.FINAL ? 'PASS' : 'FAIL', process.env.FINAL ? 'D-003 поправен: влачене от снимката и от дръжката; повторно проверено в браузър' : 'D-003: влачене от снимката не работи с мишка; работи от дръжката', 'qa-output (браузър); cms/public/gallery.js'],
   ['18', /undo|redo|keyboard|reset|save|restore|persist|reload|restart/i, 'PASS', 'Реализирано и тествано (тест + браузър)', 'photos.test.mjs; браузър'],
   ['20', /rotate|zoom|focal|aspect|compar/i, 'NOT IMPLEMENTED', 'Не е реализирано', ''],
   ['24', /./, 'NOT IMPLEMENTED', 'Няма масов внос', ''],
   ['26', /autosave|autosaves/i, 'NOT IMPLEMENTED', 'Няма автоматичен запис', ''],
-  ['35', /restore|history|integrity|download|retention|size|date/i, 'NOT IMPLEMENTED', 'Няма интерфейс за резервни копия; CLI няма история/проверка на цялост', 'cms/cli.mjs'],
+  ['35', /integrity|restore/i, process.env.FINAL ? 'PARTIAL' : 'NOT IMPLEMENTED', process.env.FINAL ? 'CLI: backup --with-content, verify-backup, restore --with-content (cms/lib/backup.mjs, тестове); няма интерфейс, няма тест на възстановяване в чиста среда' : 'Няма проверка/възстановяване на цялост', 'cms/test/backup.test.mjs'],
+  ['35', /history|download|retention|size|date/i, 'NOT IMPLEMENTED', 'Няма интерфейс за резервни копия; CLI няма история/проверка на цялост', 'cms/cli.mjs'],
 ];
 const out = rows.map((r) => {
+  if (process.env.FINAL) { /* финалното състояние се смята със същите правила + поправките */ }
   let [status, basis, ev] = D[r.section] || ['NOT VERIFIED', '', ''];
   for (const [s, re, st, b, e] of K) if (s === r.section && re.test(r.text)) { status = st; basis = b; ev = e; break; }
   const fixed = FIXED.includes(r.id);
-  return { id: r.id, section: r.section, sectionTitle: r.sectionTitle, group: r.group, specLine: r.line, requirement: r.text, priority: P0.has(r.section) ? 'P0' : P1.has(r.section) ? 'P1' : 'P2', initialStatus: status, basis, evidence: ev, environment: 'QA (Docker, изолирана)', defect: '', finalStatus: fixed ? 'PASS' : status };
+  return { id: r.id, section: r.section, sectionTitle: r.sectionTitle, group: r.group, specLine: r.line, requirement: r.text, priority: P0.has(r.section) ? 'P0' : P1.has(r.section) ? 'P1' : 'P2', initialStatus: process.env.FINAL ? (init[r.id] ?? status) : status, basis, evidence: ev, environment: 'QA (Docker, изолирана)', defect: '', finalStatus: fixed ? 'PASS' : status };
 });
 const defects = { 'S18': 'D-003', 'S35': 'D-004', 'S31': 'D-001' };
-out.forEach((o) => { if (o.initialStatus === 'FAIL' || (defects[`S${o.section}`] && ['FAIL', 'NOT IMPLEMENTED'].includes(o.initialStatus) && o.section !== '10')) o.defect = defects[`S${o.section}`] || ''; });
+out.forEach((o) => { if (o.initialStatus === 'FAIL' || o.initialStatus === 'NOT IMPLEMENTED' && false || (defects[`S${o.section}`] && ['FAIL', 'NOT IMPLEMENTED'].includes(o.initialStatus) && o.section !== '10')) o.defect = defects[`S${o.section}`] || ''; });
 const st = ['PASS', 'FAIL', 'PARTIAL', 'NOT IMPLEMENTED', 'NOT VERIFIED', 'BLOCKED', 'NOT APPLICABLE', 'FLAKY'];
 const count = (arr, key) => Object.fromEntries(st.map((s) => [s, arr.filter((x) => x[key] === s).length]));
 const sum = (arr, key) => { const c = count(arr, key); const app = arr.length - c['NOT APPLICABLE']; return { total: arr.length, applicable: app, ...c, completion_pct: +(100 * c.PASS / app).toFixed(1), decision_coverage_pct: +(100 * (c.PASS + c.FAIL + c.PARTIAL + c['NOT IMPLEMENTED'] + c.FLAKY) / app).toFixed(1) }; };
