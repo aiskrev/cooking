@@ -164,6 +164,7 @@ ${pages > 1 ? `<nav class="pager" aria-label="Страници">${page > 1 ? `<a
       enums: { collections: COLLECTIONS, difficulties: DIFFICULTIES, statuses: STATUSES, publications: PUBLICATIONS, placeholder: PLACEHOLDER_ALT },
       limits: { maxFileMB: Math.round(ctx.config.upload.maxFileBytes / 1048576), maxFiles: ctx.config.upload.maxFiles },
       siteState: state, building: !!runningJob(ctx),
+      rot: r ? Object.fromEntries(ctx.db.all('SELECT file, rotation FROM media_assets WHERE recipe_slug = ? AND rotation != 0', slug).map((x) => [x.file, x.rotation])) : {},
       crops: r ? Object.fromEntries(ctx.db.all('SELECT file, crop FROM media_assets WHERE recipe_slug = ? AND crop IS NOT NULL', slug).map((x) => [x.file, JSON.parse(x.crop)])) : {},
     };
     const title = isNew ? 'Нова рецепта' : `Редакция: ${r.data.title ?? slug}`;

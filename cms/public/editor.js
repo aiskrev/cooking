@@ -6,7 +6,7 @@ const P = JSON.parse(document.getElementById('page-data').textContent);
 const root = document.getElementById('editor-root');
 const S = {
   slug: P.slug, isNew: P.isNew, d: structuredClone(P.model.data), body: P.model.body || '', files: [...P.files], mtime: P.model.mtime || 0,
-  crops: P.crops || {}, revisions: P.revisions || [], siteState: P.siteState, dirty: false, v: Date.now(),
+  crops: P.crops || {}, rot: P.rot || {}, revisions: P.revisions || [], siteState: P.siteState, dirty: false, v: Date.now(),
 };
 const ENUM = P.enums;
 
@@ -282,6 +282,7 @@ function photos() {
           alt, cap, prov,
           el('label', { class: 'check' }, cover, 'Заглавна снимка (герой)'), stepSel,
           el('div', { class: 'pbtns' }, el('button', { type: 'button', class: 'btn small ghost', onclick: () => cropDialog(f) }, S.crops[f] ? 'Изрязване ✓' : 'Изрежи'),
+            el('button', { type: 'button', class: 'btn small ghost', title: 'Завърти на 90° по часовниковата стрелка (изрязването се нулира)', 'aria-label': 'Завърти на 90 градуса', onclick: () => rotatePhoto(f) }, '⟳ 90°'),
             el('button', { type: 'button', class: 'btn small danger', onclick: () => removePhoto(f) }, 'Изтрий')))));
     });
     if (!list.length) grid.append(el('li', { class: 'empty' }, S.isNew ? 'Първо запазете рецептата като чернова – после можете да качвате снимки.' : 'Още няма снимки. Плъзнете файлове тук или ги изберете.'));
@@ -332,6 +333,14 @@ function photos() {
       toast(ok ? `Качени снимки: ${ok}.` : 'Нито една снимка не е приета.', !ok);
     };
     xhr.send(fd);
+  }
+
+  async function rotatePhoto(f) {
+    const next = (((S.rot?.[f] ?? 0) + 90) % 360);
+    try {
+      await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/media/${encodeURIComponent(f)}/rotate`, { json: { rotation: next } });
+      (S.rot ||= {})[f] = next; delete S.crops[f]; S.v = Date.now(); draw(); toast('Снимката е завъртяна.');
+    } catch (err) { toast(err.message, true); }
   }
 
   async function removePhoto(f) {

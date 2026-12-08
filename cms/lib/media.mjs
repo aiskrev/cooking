@@ -44,13 +44,14 @@ export function quotaUsed(ctx) {
 
 const safeSlug = (s) => /^[a-z0-9]+(-[a-z0-9]+)*$/.test(s);
 
-async function writeDerivative(ctx, slug, file, original, crop) {
+async function writeDerivative(ctx, slug, file, original, crop, rotation = 0) {
   const U = ctx.config.upload;
   const opts = { limitInputPixels: U.maxPixels, failOn: 'error' };
   let pipe = sharp(original, opts).rotate();
+  if (rotation) pipe = pipe.rotate(rotation); // след автоматичната ориентация по EXIF; областта за изрязване е спрямо завъртяната снимка
   if (crop) {
     const m = await sharp(original, opts).metadata();
-    const swap = (m.orientation ?? 1) >= 5;
+    const swap = ((m.orientation ?? 1) >= 5) !== (rotation === 90 || rotation === 270);
     const W = swap ? m.height : m.width, H = swap ? m.width : m.height;
     const left = Math.max(0, Math.min(W - 1, Math.round(crop.x * W)));
     const top = Math.max(0, Math.min(H - 1, Math.round(crop.y * H)));
@@ -122,7 +123,7 @@ export async function processUpload(ctx, { slug, name, buffer, userId, allowDupl
   const origPath = path.join(origDir, `${sha}.${EXT[kind]}`);
   if (!fs.existsSync(origPath)) fs.writeFileSync(origPath, buffer, { mode: 0o600 });
   if (replace && ctx.db.get('SELECT id FROM media_assets WHERE recipe_slug = ? AND file = ?', slug, replace)) {
-    ctx.db.run('UPDATE media_assets SET original_sha256 = ?, original_name = ?, original_path = ?, original_bytes = ?, width = ?, height = ?, dhash = ?, crop = NULL, created_at = ? WHERE recipe_slug = ? AND file = ?',
+    ctx.db.run('UPDATE media_assets SET original_sha256 = ?, original_name = ?, original_path = ?, original_bytes = ?, width = ?, height = ?, dhash = ?, crop = NULL, rotation = 0, created_at = ? WHERE recipe_slug = ? AND file = ?',
       sha, String(name).replace(/[ -]/g, '').replace(/[\/]+/g, '_').slice(0, 200), origPath, buffer.length, out.width, out.height, hash, Date.now(), slug, replace);
     return { ok: true, file, width: out.width, height: out.height, warnings, name, replaced: true, materialChange };
   }
@@ -142,9 +143,19 @@ export async function applyCrop(ctx, slug, file, crop) {
     const ok = ['x', 'y', 'w', 'h'].every((k) => typeof crop[k] === 'number' && crop[k] >= 0 && crop[k] <= 1) && crop.w > 0.02 && crop.h > 0.02 && crop.x + crop.w <= 1.001 && crop.y + crop.h <= 1.001;
     if (!ok) return { error: 'Невалидна област за изрязване.' };
   }
-  const out = await writeDerivative(ctx, slug, file, fs.readFileSync(m.original_path), crop);
+  const out = await writeDerivative(ctx, slug, file, fs.readFileSync(m.original_path), crop, m.rotation ?? 0);
   ctx.db.run('UPDATE media_assets SET crop = ?, width = ?, height = ? WHERE id = ?', crop ? JSON.stringify(crop) : null, out.width, out.height, m.id);
   return { ok: true, width: out.width, height: out.height };
+}
+
+/** Завъртане (0/90/180/270° по часовниковата стрелка, абсолютно спрямо оригинала). Публикуваният вариант се прави наново; изрязването се нулира. Оригиналът не се променя. */
+export async function applyRotation(ctx, slug, file, rotation) {
+  if (![0, 90, 180, 270].includes(rotation)) return { error: 'Допустими завъртания: 0, 90, 180 или 270 градуса.' };
+  const m = mediaFor(ctx, slug, file);
+  if (!m || !fs.existsSync(m.original_path)) return { error: 'Оригиналът не е наличен.' };
+  const out = await writeDerivative(ctx, slug, file, fs.readFileSync(m.original_path), null, rotation);
+  ctx.db.run('UPDATE media_assets SET rotation = ?, crop = NULL, width = ?, height = ? WHERE id = ?', rotation, out.width, out.height, m.id);
+  return { ok: true, rotation, width: out.width, height: out.height };
 }
 
 /** Изтриване от рецептата: публикуваният файл отива в кошче (може да се върне); оригиналът се пази. */
