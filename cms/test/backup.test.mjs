@@ -47,3 +47,19 @@ test('копие без съдържание не може да върне ре�
   const { dir } = B.createBackup(ctx, { stamp: 'T3' });
   assert.throws(() => B.restoreContent(ctx, dir), /не съдържа рецептите/);
 });
+
+test('всички .mjs файлове в cms/ се разбират от Node (напр. cli.mjs)', async () => {
+  const { execFileSync } = await import('node:child_process');
+  const fs = await import('node:fs');
+  const path = await import('node:path');
+  const root = path.resolve(import.meta.dirname, '..');
+  const files = [];
+  const walk = (d) => { for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+    if (e.name === 'node_modules' || e.name === 'test') continue;
+    const p = path.join(d, e.name);
+    if (e.isDirectory()) walk(p); else if (e.name.endsWith('.mjs')) files.push(p);
+  } };
+  walk(root);
+  assert.ok(files.length > 10);
+  for (const f of files) execFileSync(process.execPath, ['--check', f], { stdio: 'pipe' });
+});
