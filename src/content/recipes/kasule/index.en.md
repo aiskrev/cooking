@@ -139,7 +139,7 @@ tips:
 allergens:
   - Gluten
 translation:
-  status: needs-review
+  status: published
   sourceHash: 22c85a03c3baa298
   reviewed: false
   translator: AI-assisted translation

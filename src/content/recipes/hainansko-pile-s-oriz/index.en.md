@@ -135,7 +135,7 @@ tips:
 allergens:
   - Soy
 translation:
-  status: needs-review
+  status: published
   sourceHash: 672c3a9de3ddca9d
   reviewed: false
   translator: AI-assisted translation

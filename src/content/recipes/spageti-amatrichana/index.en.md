@@ -131,7 +131,7 @@ allergens:
   - Gluten
   - Sulphites (wine)
 translation:
-  status: needs-review
+  status: published
   sourceHash: 41b68b3a11ae0d69
   reviewed: false
   translator: AI-assisted translation

@@ -141,7 +141,7 @@ tips:
   - The thinly sliced raw meat is cooked by the hot broth in the bowl.
 allergens: []
 translation:
-  status: needs-review
+  status: published
   sourceHash: f581a4160c81d94d
   reviewed: false
   translator: AI-assisted translation

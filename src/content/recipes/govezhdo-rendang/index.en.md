@@ -139,7 +139,7 @@ allergens:
   - Gluten
   - Milk and dairy
 translation:
-  status: needs-review
+  status: published
   sourceHash: 0b3e11c69f0be0b9
   reviewed: false
   translator: AI-assisted translation

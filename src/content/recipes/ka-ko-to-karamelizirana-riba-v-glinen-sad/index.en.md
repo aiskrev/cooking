@@ -137,7 +137,7 @@ tips:
 allergens:
   - Fish
 translation:
-  status: needs-review
+  status: published
   sourceHash: 08a201d0f0ca2e42
   reviewed: false
   translator: AI-assisted translation
