@@ -62,3 +62,22 @@ export function restoreContent(ctx, dir, { recoveryStamp = 'recovery-' + Date.no
   fs.cpSync(path.join(dir, 'content'), ctx.config.contentDir, { recursive: true });
   return { recovery: rec };
 }
+
+export const BACKUP_NAME_RE = /^(\d{14}|recovery-\d+)$/;
+const sizeOf = (d) => { let n = 0; for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); n += e.isDirectory() ? sizeOf(p) : fs.statSync(p).size; } return n; };
+
+/** Копията в папката за копия: пълни (папка с манифест), възстановителни и по-стари файлове .sqlite. Най-новите първи. */
+export function listBackups(ctx) {
+  if (!fs.existsSync(ctx.paths.backups)) return [];
+  const out = [];
+  for (const e of fs.readdirSync(ctx.paths.backups, { withFileTypes: true })) {
+    const p = path.join(ctx.paths.backups, e.name);
+    const st = fs.statSync(p);
+    if (e.isDirectory() && BACKUP_NAME_RE.test(e.name)) {
+      let m = null;
+      try { m = JSON.parse(fs.readFileSync(path.join(p, 'manifest.json'), 'utf8')); } catch { /* по-старо копие без манифест */ }
+      out.push({ name: e.name, kind: e.name.startsWith('recovery-') ? 'recovery' : 'full', at: m?.createdAt ? Date.parse(m.createdAt) : st.mtimeMs, bytes: sizeOf(p), withContent: !!m?.withContent, withOriginals: !!m?.withOriginals, recipes: m?.recipes ?? null, manifest: !!m });
+    } else if (e.isFile() && e.name.endsWith('.sqlite')) out.push({ name: e.name, kind: 'db-only', at: st.mtimeMs, bytes: st.size, withContent: false, withOriginals: false, recipes: null, manifest: false });
+  }
+  return out.sort((a, b) => b.at - a.at);
+}
