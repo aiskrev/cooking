@@ -19,6 +19,7 @@ services:
       SITE_URL: https://recipes.ai-commercestudio.com
       INDEXABLE: ""                 # сайтът остава неиндексируем (noindex), докато собственикът не реши друго
       CMS_COOKIE_SECURE: auto
+      CMS_REQUIRE_MFA: "1"        # /admin е достъпен през интернет: без включена двустепенна защита администраторът вижда само „Настройки“
       RELEASES_KEPT: "2"            # пазят се последните 2 версии (по-малко място; връщане назад към предишната)
       TURNSTILE_SECRET: ${TURNSTILE_SECRET:-}
       TURNSTILE_SITE_KEY: ${TURNSTILE_SITE_KEY:-}

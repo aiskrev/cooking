@@ -7,8 +7,12 @@ start?.addEventListener('click', async () => {
     const r = await api('/admin/api/mfa/setup', { json: {} });
     const box = document.getElementById('mfa-box');
     const code = el('input', { type: 'text', id: 'mfa-code', inputmode: 'numeric', autocomplete: 'one-time-code', required: true, maxlength: '7' });
+    const qrBox = el('div', { class: 'qr', style: 'background:#fff;display:inline-block;padding:4px;border:1px solid #ccc;border-radius:6px;max-width:260px' });
+    qrBox.innerHTML = r.qr; // SVG от сървъра (генериран локално, без външни услуги)
     box.replaceChildren(
-      el('p', {}, 'В приложение за удостоверяване (напр. Aegis, 2FAS, Google Authenticator) добавете акаунт ръчно с този ключ:'),
+      el('p', {}, 'В приложение за удостоверяване (напр. Aegis, 2FAS, Google Authenticator, Microsoft Authenticator) сканирайте QR кода:'),
+      qrBox,
+      el('p', {}, 'Ако не можете да сканирате, добавете акаунта ръчно с този ключ:'),
       el('p', {}, el('code', { class: 'nowrap' }, r.secret)),
       el('p', { class: 'muted small' }, 'Тип: по време (TOTP), 6 цифри, 30 секунди, SHA-1. Адрес за приложения, които го поддържат: ', el('code', {}, r.uri)),
       el('form', { id: 'mfa-form', style: 'max-width:320px' },

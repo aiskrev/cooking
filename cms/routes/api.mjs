@@ -15,6 +15,7 @@ import { photoModel, applyLayout, layoutFromRevision, layoutRevisions } from '..
 import { translationInfo, createSkeleton, saveTranslation, approveCurrent, setTranslationStatus, afterSourceSaved, saveTaxonomyTerm, readTranslation, taxonomy } from '../lib/translations.mjs';
 import { extractSource, extractEnglishPayload } from '../../scripts/lib/translation.mjs';
 import { clearWorkflow } from '../lib/workflow.mjs';
+import { qrSvg } from '../lib/qr.mjs';
 
 export function registerApi(app, ctx) {
   const A = '/admin/api';
@@ -424,7 +425,7 @@ export function registerApi(app, ctx) {
   });
 
   // ---- Настройки: двустепенна защита, парола, резервно копие ----
-  app.post(`${A}/mfa/setup`, (c) => c.json(startTotpSetup(ctx, ctx.db.get('SELECT * FROM admin_users WHERE id = ?', who(c).id))));
+  app.post(`${A}/mfa/setup`, (c) => { const r = startTotpSetup(ctx, ctx.db.get('SELECT * FROM admin_users WHERE id = ?', who(c).id)); return c.json({ ...r, qr: qrSvg(r.uri) }); });
   app.post(`${A}/mfa/enable`, async (c) => {
     const input = await json(c);
     const r = enableTotp(ctx, who(c).id, input?.code);
