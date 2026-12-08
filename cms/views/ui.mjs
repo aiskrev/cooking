@@ -20,6 +20,7 @@ const NAV = [
   ['/admin/import', 'Внос и износ', 'import', 'recipes.write'],
   ['/admin/backups', 'Резервни копия', 'backups', 'backup.create'],
   ['/admin/site-settings', 'Настройки на сайта', 'site-settings', 'settings.read'],
+  ['/admin/media-protection', 'Защита на медията', 'media-protection', 'settings.read'],
   ['/admin/users', 'Потребители', 'users', 'users.manage'],
   ['/admin/audit', 'Журнал', 'audit', 'audit.read'],
   ['/admin/settings', 'Настройки и сигурност', 'settings', null],

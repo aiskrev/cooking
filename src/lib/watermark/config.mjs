@@ -83,7 +83,7 @@ export function normalizeSettings(input = {}) {
   pick('copyrightYearMode', (v) => YEAR_MODES.includes(v), `copyrightYearMode: един от ${YEAR_MODES.join(', ')}`);
   pick('copyrightYearStart', (v) => v === null || (Number.isInteger(v) && v >= 1990 && v <= 2100), 'copyrightYearStart: година 1990–2100');
   for (const [k, max] of [['brandText', 60], ['monogramText', 3], ['domainLabel', 60], ['copyrightHolder', 80]]) {
-    if (k in (input ?? {})) { const v = clean(s[k], max); if (typeof s[k] === 'string' && (v || k === 'copyrightHolder')) out[k] = v; else errors.push(`${k}: непразен текст до ${max} знака`); }
+    if (k in (input ?? {})) { const v = clean(s[k], max + 1000); if (typeof s[k] === 'string' && v.length <= max && (v || k === 'copyrightHolder')) out[k] = v; else errors.push(`${k}: непразен текст до ${max} знака`); }
   }
   if (input?.roleMax && typeof input.roleMax === 'object') {
     out.roleMax = { ...DEFAULT_SETTINGS.roleMax };

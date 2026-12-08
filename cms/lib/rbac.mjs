@@ -63,6 +63,9 @@ export const ROUTES = [
   R('GET', /^\/admin\/?$/, null),
   R('GET', /^\/admin\/settings$/, null),
   R('GET', /^\/admin\/site-settings$/, 'settings.read'),
+  // защита на медията: настройките – само с право за настройки; преглед на публичния вариант – като медията
+  R('GET', /^\/admin\/media-protection$/, 'settings.read'),
+  R('*', /^\/admin\/api\/media-protection$/, 'settings.write'),
   R('*', /^\/admin\/api\/site-settings$/, 'settings.write'),
   R('GET', /^\/admin\/assets\/.*$/, null),
   // потребители
