@@ -265,6 +265,13 @@ function photos() {
       const cap = el('input', { type: 'text', 'aria-label': 'Подпис на снимката', placeholder: 'Подпис (по желание)', value: m.caption || '' }); cap.addEventListener('input', () => { m.caption = cap.value; markDirty(); });
       const prov = el('input', { type: 'text', 'aria-label': 'Произход на снимката', placeholder: 'Произход (напр. собствена снимка)', value: m.provenance || '' }); prov.addEventListener('input', () => { m.provenance = prov.value; markDirty(); });
       const cover = el('input', { type: 'radio', name: 'cover', checked: S.d.cover === f }); cover.addEventListener('change', () => { S.d.cover = f; markDirty(); });
+      const role = (key, label, hint) => {
+        const cb = el('input', { type: 'checkbox', checked: S.d[key] === f });
+        cb.addEventListener('change', () => { if (cb.checked) S.d[key] = f; else delete S.d[key]; markDirty(); draw(); });
+        return el('label', { class: 'check small', title: hint }, cb, label);
+      };
+      const heroBox = role('hero', 'Отделен герой', 'По подразбиране героят е заглавната снимка. Отметнете, за да покажете друга снимка в горната част на страницата.');
+      const socialBox = role('social', 'Социална снимка', 'Снимката за споделяне във Facebook, Viber и др. По подразбиране е заглавната.');
       const inCar = (S.d.carousel || []).includes(f);
       const car = el('input', { type: 'checkbox', checked: inCar });
       car.addEventListener('change', () => {
@@ -289,7 +296,7 @@ function photos() {
             iconBtn('Премести назад', '◀', () => { const l = sortedFiles(); move(l, i, i - 1); renumber(l); markDirty(); draw(); }),
             iconBtn('Премести напред', '▶', () => { const l = sortedFiles(); move(l, i, i + 1); renumber(l); markDirty(); draw(); })),
           alt, cap, prov,
-          el('label', { class: 'check' }, cover, 'Заглавна снимка (герой)'), stepSel,
+          el('label', { class: 'check' }, cover, 'Заглавна снимка'), heroBox, socialBox, stepSel,
           el('div', { class: 'pbtns' }, el('button', { type: 'button', class: 'btn small ghost', onclick: () => cropDialog(f) }, S.crops[f] ? 'Изрязване ✓' : 'Изрежи'),
             el('button', { type: 'button', class: 'btn small ghost', title: 'Завърти на 90° по часовниковата стрелка (изрязването се нулира)', 'aria-label': 'Завърти на 90 градуса', onclick: () => rotatePhoto(f) }, '⟳ 90°'),
             el('button', { type: 'button', class: 'btn small danger', onclick: () => removePhoto(f) }, 'Изтрий')))));
@@ -357,7 +364,7 @@ function photos() {
     try {
       const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/media/${encodeURIComponent(f)}`, { method: 'DELETE', json: {} });
       S.files = r.files; S.mtime = r.mtime; delete S.d.photos[f]; delete S.crops[f];
-      if (S.d.cover === f) S.d.cover = ''; if (S.d.carousel) S.d.carousel = S.d.carousel.filter((x) => x !== f);
+      if (S.d.cover === f) S.d.cover = ''; if (S.d.hero === f) delete S.d.hero; if (S.d.social === f) delete S.d.social; if (S.d.carousel) S.d.carousel = S.d.carousel.filter((x) => x !== f);
       S.d.steps.forEach((s) => { if (s.photo === f) s.photo = ''; });
       draw(); S.redrawSteps?.(); S.gallery?.sync(); toast('Снимката е изтрита.');
     } catch (err) { toast(err.message, true); }

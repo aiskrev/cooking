@@ -115,6 +115,8 @@ export async function getPhotos(recipe: Recipe): Promise<Map<string, Photo>> {
   // Проверка: всяка снимка, посочена в рецептата, трябва да съществува.
   const referenced = [
     ...(recipe.data.cover ? [recipe.data.cover] : []),
+    ...(recipe.data.hero ? [recipe.data.hero] : []),
+    ...(recipe.data.social ? [recipe.data.social] : []),
     ...recipe.data.steps.flatMap((s) => (s.photo ? [s.photo] : [])),
     ...Object.keys(recipe.data.photos),
   ];

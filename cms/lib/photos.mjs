@@ -31,10 +31,10 @@ export async function photoModel(ctx, slug, r) {
       originalName: m?.original_name ?? null, uploadedAt: m?.created_at ?? null, hasOriginal: !!(m && fs.existsSync(m.original_path)),
       alt: meta.alt ?? '', caption: meta.caption ?? '', session: meta.session ?? '', provenance: meta.provenance ?? '',
       altOk: (meta.alt ?? '').length >= 5 && !(meta.alt ?? '').includes('(добавете описание)'), captionOk: !!meta.caption,
-      cover: f === cover, steps: stepsOf(f), crop: m?.crop ? JSON.parse(m.crop) : null,
+      cover: f === cover, hero: f === (d.hero && files.includes(d.hero) ? d.hero : cover), social: f === (d.social && files.includes(d.social) ? d.social : cover), steps: stepsOf(f), crop: m?.crop ? JSON.parse(m.crop) : null,
     });
   }
-  return { slug, mtime: r.mtime, cover, items };
+  return { slug, mtime: r.mtime, cover, hero: d.hero && files.includes(d.hero) ? d.hero : null, social: d.social && files.includes(d.social) ? d.social : null, items };
 }
 
 const fail = (status, error, extra = {}) => ({ ok: false, status, error, ...extra });

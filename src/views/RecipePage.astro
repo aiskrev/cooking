@@ -22,6 +22,9 @@ const { Content } = await render(recipe.entry);
 const photos = await getPhotos(recipe);
 const allPhotos = [...photos.values()];
 const cover: PhotoT | undefined = d.cover ? photos.get(d.cover) : allPhotos[0];
+// По избор: отделен герой и отделена социална снимка; без тях и двете следват заглавната (обратно съвместимо)
+const heroPhoto: PhotoT | undefined = (d.hero && photos.get(d.hero)) || cover;
+const socialPhoto: PhotoT | undefined = (d.social && photos.get(d.social)) || cover;
 const total = d.prepTime + d.cookTime + d.restTime;
 const url = new URL(Astro.url.pathname, Astro.site).href;
 const statusKey = recipe.bg.status;
@@ -37,7 +40,7 @@ const showStory = storyPhotos.length >= 2;
 // Данни за лайтбокса се изписват само при първото появяване на снимка в страницата
 const rendered = new Set<string>();
 const first = (p: PhotoT) => { const lite = rendered.has(p.key); rendered.add(p.key); return { photo: p, lite }; };
-const heroItem = cover ? first(cover) : undefined;
+const heroItem = heroPhoto ? first(heroPhoto) : undefined;
 const storyItems = showStory ? storyPhotos.map(first) : [];
 
 // ---- Съставки ----
@@ -56,9 +59,9 @@ const ingData = {
 };
 
 // ---- Структурирани данни (само реални стойности) ----
-const og = cover ? await ogImage(cover, Astro.site) : undefined;
+const og = socialPhoto ? await ogImage(socialPhoto, Astro.site) : undefined;
 const thumb = cover ? await thumbUrl(cover) : undefined;
-const ldImages = cover ? await schemaImages(cover, Astro.site) : [];
+const ldImages = socialPhoto ? await schemaImages(socialPhoto, Astro.site) : [];
 const ldSteps = await Promise.all(
   d.steps.map(async (s, i) => {
     const p = s.photo ? photos.get(s.photo) : undefined;
@@ -118,7 +121,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
   title={d.title}
   description={d.description}
   type="article"
-  image={og && cover ? { ...og, alt: cover.alt } : undefined}
+  image={og && socialPhoto ? { ...og, alt: socialPhoto.alt } : undefined}
   jsonLd={[jsonLd, crumbs]}
   published={d.date}
   modified={d.updated}

@@ -14,7 +14,7 @@ export const PUBLICATIONS = { draft: 'Чернова', published: 'Публик�
 export const PLACEHOLDER_ALT = '(добавете описание)';
 
 const KEY_ORDER = ['title', 'description', 'intro', 'context', 'date', 'updated', 'status', 'review', 'illustrative', 'featured', 'publication',
-  'collection', 'category', 'method', 'cuisine', 'tags', 'prepTime', 'cookTime', 'restTime', 'servings', 'difficulty', 'cover', 'carousel',
+  'collection', 'category', 'method', 'cuisine', 'tags', 'prepTime', 'cookTime', 'restTime', 'servings', 'difficulty', 'cover', 'hero', 'social', 'carousel',
   'photos', 'mise', 'technique', 'temperature', 'balance', 'ingredients', 'steps', 'tips', 'mistakes', 'substitutions', 'plating', 'serving',
   'storage', 'allergens'];
 
@@ -109,6 +109,8 @@ export function normalize(input, existing = {}) {
   d.servings = intOr(input.servings, 4);
   if (DIFFICULTIES.includes(input.difficulty)) d.difficulty = input.difficulty;
   optStr(d, 'cover', input.cover);
+  optStr(d, 'hero', input.hero);
+  optStr(d, 'social', input.social);
   const car = list(input.carousel); if (car.length) d.carousel = car;
   d.photos = {};
   for (const [file, m] of Object.entries(input.photos ?? {})) {
@@ -176,6 +178,8 @@ export function validate(ctx, slug, d, { checkTitleAgainstOthers = true } = {}) 
     }
   });
   if (d.cover && !files.includes(d.cover)) E('cover', 'Заглавната снимка не съществува.');
+  if (d.hero && !files.includes(d.hero)) E('hero', 'Снимката за героя не съществува.');
+  if (d.social && !files.includes(d.social)) E('social', 'Социалната снимка не съществува.');
   if ((d.carousel ?? []).length > 10) E('carousel', '„Рецептата в кадри“ е до 10 кадъра.');
   for (const f of d.carousel ?? []) if (!files.includes(f)) E('carousel', `„Рецептата в кадри“: липсва „${f}“.`);
   for (const f of files) {
