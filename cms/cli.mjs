@@ -88,9 +88,7 @@ try {
     case 'verify-backup': {
       const { verifyBackup } = await import('./lib/backup.mjs');
       const r = verifyBackup(pos[0] ?? '');
-      out(r.ok ? 'Копието е цяло (манифест, SHA-256, integrity_check, foreign_key_check).' : 'ПРОБЛЕМИ:
-- ' + r.problems.join('
-- '));
+      out(r.ok ? 'Копието е цяло (манифест, SHA-256, integrity_check, foreign_key_check).' : 'ПРОБЛЕМИ:\n- ' + r.problems.join('\n- '));
       process.exit(r.ok ? 0 : 1);
     }
     case 'restore': {
