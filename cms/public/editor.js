@@ -1,5 +1,6 @@
 // Редактор на рецепти: основни данни, съставки и стъпки с подреждане, снимки (качване, подреждане, изрязване), публикуване, ревизии.
 import { api, ApiError, toast, confirmDialog, promptDialog, el } from '/admin/assets/admin.js';
+import { mountGallery } from '/admin/assets/gallery.js';
 
 const P = JSON.parse(document.getElementById('page-data').textContent);
 const root = document.getElementById('editor-root');
@@ -254,16 +255,17 @@ function photos() {
       grid.append(el('li', { class: 'pcard', 'data-file': f },
         el('img', { src: thumbUrl(f), alt: m.alt || '', loading: 'lazy' }),
         el('div', { class: 'pbody' },
-          el('div', { class: 'pbtns' }, el('span', { class: 'handle', 'aria-hidden': 'true', title: 'Влачете за подреждане' }, '⋮⋮'), el('span', { class: 'muted small' }, `№ ${i + 1}`), badge,
+          el('div', { class: 'pbtns' }, el('span', { class: 'handle', 'aria-hidden': 'true', title: 'Влачете за подреждане' }, '⋮⋮'), el('span', { class: 'muted small' }, `№ ${String(i + 1).padStart(2, '0')}`), badge,
             iconBtn('Премести назад', '◀', () => { const l = sortedFiles(); move(l, i, i - 1); renumber(l); markDirty(); draw(); }),
             iconBtn('Премести напред', '▶', () => { const l = sortedFiles(); move(l, i, i + 1); renumber(l); markDirty(); draw(); })),
           alt, cap, prov,
-          el('label', { class: 'check' }, cover, 'Заглавна снимка'), el('label', { class: 'check' }, car, 'Във фото-историята'), stepSel,
+          el('label', { class: 'check' }, cover, 'Заглавна снимка (герой)'), stepSel,
           el('div', { class: 'pbtns' }, el('button', { type: 'button', class: 'btn small ghost', onclick: () => cropDialog(f) }, S.crops[f] ? 'Изрязване ✓' : 'Изрежи'),
             el('button', { type: 'button', class: 'btn small danger', onclick: () => removePhoto(f) }, 'Изтрий')))));
     });
     if (!list.length) grid.append(el('li', { class: 'empty' }, S.isNew ? 'Първо запазете рецептата като чернова – после можете да качвате снимки.' : 'Още няма снимки. Плъзнете файлове тук или ги изберете.'));
     sortable(grid, 'photos', list, () => { renumber(list); draw(); });
+    S.gallery?.draw();
   };
   S.redrawPhotos = draw;
 
@@ -305,7 +307,7 @@ function photos() {
       for (const res of r.results) if (res.ok && r.data.photos[res.file]) S.d.photos[res.file] = r.data.photos[res.file];
       if (!S.d.cover && r.data.cover) S.d.cover = r.data.cover;
       S.files = r.files; S.mtime = r.mtime; S.v = Date.now();
-      draw(); S.redrawSteps?.();
+      draw(); S.redrawSteps?.(); S.gallery?.sync();
       toast(ok ? `Качени снимки: ${ok}.` : 'Нито една снимка не е приета.', !ok);
     };
     xhr.send(fd);
@@ -318,7 +320,7 @@ function photos() {
       S.files = r.files; S.mtime = r.mtime; delete S.d.photos[f]; delete S.crops[f];
       if (S.d.cover === f) S.d.cover = ''; if (S.d.carousel) S.d.carousel = S.d.carousel.filter((x) => x !== f);
       S.d.steps.forEach((s) => { if (s.photo === f) s.photo = ''; });
-      draw(); S.redrawSteps?.(); toast('Снимката е изтрита.');
+      draw(); S.redrawSteps?.(); S.gallery?.sync(); toast('Снимката е изтрита.');
     } catch (err) { toast(err.message, true); }
   }
 
@@ -358,8 +360,10 @@ function photos() {
   }
 
   draw();
-  wrap.append(dz, upl, grid);
-  return section('photos', 'Снимки', el('p', { class: 'muted small' }, 'Подредбата тук определя реда в „Още снимки“. Описанието (alt) е задължително и се чете от екранни четци. Снимките със снимка към стъпка се показват при самата стъпка.'), wrap);
+  S.gallery = S.isNew ? null : mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumber, markDirty, redrawCards: () => draw(), thumbUrl });
+  if (S.gallery) draw();
+  wrap.append(dz, upl, ...(S.gallery ? [el('h3', {}, 'Подредба'), S.gallery.root] : []), el('h3', {}, 'Описания, роли и стъпки'), grid);
+  return section('photos', 'Снимки', el('p', { class: 'muted small' }, 'Редът на снимките определя фото-историята на страницата на рецептата. Заглавната снимка се показва като главна и е първа в историята. Описанието (alt) е задължително и се чете от екранни четци.'), wrap);
 }
 
 // ---------- Публикуване, ревизии, проверка ----------
