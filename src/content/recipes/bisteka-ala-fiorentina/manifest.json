@@ -1,0 +1,108 @@
+{
+  "slug": "bisteka-ala-fiorentina",
+  "photos": {
+    "01-bisteka-stapka-1.webp": {
+      "sourceName": "fbnew-01.jpg",
+      "sourceSha256": "0bf7ba0c5926c08ab774a10fdf89c8f5e655ad78151ed84b74257d2eb95122bf",
+      "sourceIdx": 26001,
+      "sourceBytes": 320446,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-bisteka-stapka-2.webp": {
+      "sourceName": "fbnew-02.jpg",
+      "sourceSha256": "b51f58debd311674cdbdf2af5407da36f3a37a647cf566be4a65fe06f656e3e1",
+      "sourceIdx": 26002,
+      "sourceBytes": 271196,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-bisteka-stapka-3.webp": {
+      "sourceName": "fbnew-07.jpg",
+      "sourceSha256": "ca40c9c8c6b85a62974e86143e8fbd79eae973f8ceb6d042ac60285151e5c136",
+      "sourceIdx": 26003,
+      "sourceBytes": 296372,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-bisteka-stapka-4.webp": {
+      "sourceName": "fbnew-09.jpg",
+      "sourceSha256": "49f7c774f7bda769103903deaf10ae56683094b0313e0b3d60c64bdfb0b1e6ee",
+      "sourceIdx": 26004,
+      "sourceBytes": 333013,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-bisteka-stapka-5.webp": {
+      "sourceName": "fbnew-03.jpg",
+      "sourceSha256": "cf71c3f0e6a55dff17cfbb27f118ab2e5532996d715b2838d1cd655c8eb2af2b",
+      "sourceIdx": 26006,
+      "sourceBytes": 307889,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-bisteka-stapka-6.webp": {
+      "sourceName": "fbnew-10.jpg",
+      "sourceSha256": "efb92f3f8fc2bd6c98504ce381b5931dbd8a98519fe9f1c999b5933d298f5422",
+      "sourceIdx": 26007,
+      "sourceBytes": 353252,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-1.webp": {
+      "sourceName": "fbnew-04.jpg",
+      "sourceSha256": "3a33194be4bbe99bd460749af179c31d20831817dc8c7dc52073d443606a997e",
+      "sourceIdx": 26005,
+      "sourceBytes": 319605,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-2.webp": {
+      "sourceName": "fbnew-05.jpg",
+      "sourceSha256": "2767a7548d55f7ddf06bde36fc1bd28e24df430eab62c387edc527e46fb6b49d",
+      "sourceIdx": 26008,
+      "sourceBytes": 315030,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-3.webp": {
+      "sourceName": "fbnew-08.jpg",
+      "sourceSha256": "a0d1045a7a63f48778d81045f039e532d37e55a453704f5abba932533c529197",
+      "sourceIdx": 26009,
+      "sourceBytes": 339705,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "fbnew-06.jpg",
+      "sourceSha256": "8c8d57733d2248a0748a1dbfec14d721b02ed83d7ced531523b16dd7aa83b429",
+      "sourceIdx": 26010,
+      "sourceBytes": 326836,
+      "sourceSize": "1122x1402",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "9da807be2874bdb00dbb0f70e9859e79c3b4e0f4d50b7f471a095962cd389e73",
+  "excludedSources": [],
+  "importedAt": "2026-12-08T06:13:39.518Z"
+}
