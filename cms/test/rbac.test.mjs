@@ -289,3 +289,12 @@ test('CMS_REQUIRE_MFA: администратор без втори фактор
     assert.equal((await e.raw('GET', '/admin/api/recipes/testova-supa')).status, 403);
   } finally { ctx.config.requireMfa = false; }
 });
+
+// Регресия D-001: действие върху несъществуващ коментар е 404, не 500.
+test('D-001: „отхвърляне на сигнали“ за несъществуващ коментар → 404 с разбираемо съобщение', async () => {
+  const owner = adminClient(app, { ip: '203.0.113.201' });
+  assert.equal((await owner.login('owner@example.invalid', PW)).status, 302);
+  const r = await owner.req('POST', '/admin/api/comments/987654/dismiss', {});
+  assert.equal(r.status, 404);
+  assert.match(r.data.error, /не е намерен/);
+});

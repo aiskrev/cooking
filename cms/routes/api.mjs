@@ -396,7 +396,7 @@ export function registerApi(app, ctx) {
     ctx.audit(who(c).email, 'actor.block', String(cid(c)), null, c.get('ip'));
     return c.json(r);
   });
-  app.post(`${A}/comments/:id/dismiss`, (c) => c.json(dismissReports(ctx, cid(c), who(c).id)));
+  app.post(`${A}/comments/:id/dismiss`, (c) => { const r = dismissReports(ctx, cid(c), who(c).id); return r.error ? c.json({ error: r.error }, r.status) : c.json(r); });
   app.post(`${A}/actors/:id/unblock`, (c) => { unblockActor(ctx, c.req.param('id')); ctx.audit(who(c).email, 'actor.unblock', null, null, c.get('ip')); return c.json({ ok: true }); });
   app.post(`${A}/ratings/:id/status`, async (c) => {
     const input = await json(c);

@@ -219,7 +219,10 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
   const marker = el('li', { class: 'gmarker', 'aria-hidden': 'true' });
   list.addEventListener('pointerdown', (e) => {
     const handle = e.target.closest('.ghandle'); const li = e.target.closest('.gcard');
-    if (!li || (!handle && e.pointerType === 'mouse' && !e.target.closest('img'))) return;
+    // с мишка се влачи и от самата снимка; img има pointer-events:none, затова се проверява позицията на показалеца, не e.target
+    const im = li?.querySelector('img'); const ir = im?.getBoundingClientRect();
+    const onPicture = !!ir && e.clientX >= ir.left && e.clientX <= ir.right && e.clientY >= ir.top && e.clientY <= ir.bottom;
+    if (!li || (!handle && e.pointerType === 'mouse' && !onPicture)) return;
     if (e.pointerType === 'mouse' && e.button !== 0) return;
     const f = li.dataset.file;
     const start = { x: e.clientX, y: e.clientY };
