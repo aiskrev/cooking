@@ -65,7 +65,7 @@ for (const p of imgFiles) {
 // 3) всички препратки към снимки
 const TEXT = /\.(html|xml|json|js|mjs|css|txt|webmanifest|svg)$/i;
 const refs = []; // { page, url, surface }
-const URL_RE = /(?:https?:\/\/[^\s"'<>()\\,]+)?\/[A-Za-z0-9_\-./%@]+\.(?:webp|avif|jpe?g|png|gif)/gi;
+const URL_RE = /(?<![A-Za-z0-9_.%@-])(?:https?:\/\/[^\s"'<>()\\,]+)?\/[A-Za-z0-9_\-./%@]+\.(?:webp|avif|jpe?g|png|gif)/gi;
 const surfaceOf = (ctx, file) => {
   if (/og:image/.test(ctx)) return 'og:image';
   if (/twitter:image/.test(ctx)) return 'twitter:image';
