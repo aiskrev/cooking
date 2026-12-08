@@ -67,9 +67,9 @@ function locate(ctx, slug, name) {
 /**
  * Връща снимка от кошчето в рецептата. Ако има бележка от изтриването – със старите описания (BG/EN), мястото в историята,
  * записа в регистъра на произхода и връзката с оригинала; иначе с временно описание (чака собствено описание преди публикуване).
- * Ролите (заглавна, стъпка) не се връщат автоматично, ако междувременно са заети от друга снимка.
+ * Ролите (заглавна, стъпка) не се връщат автоматично, ако междувременно са заети от друга снимка – освен при отмяна (reclaimRoles).
  */
-export function restoreTrashed(ctx, slug, name, userId) {
+export function restoreTrashed(ctx, slug, name, userId, { reclaimRoles = false } = {}) {
   const src = locate(ctx, slug, name); if (!src) return { status: 404, error: 'Файлът не е намерен в кошчето.' };
   const r = readRecipe(ctx, slug); if (!r || r.error) return { status: 409, error: 'Рецептата вече не съществува – снимката не може да се върне.' };
   const file = TRASH_RE.exec(name)[2];
@@ -86,7 +86,7 @@ export function restoreTrashed(ctx, slug, name, userId) {
   photos[file] = meta;
   ordered.forEach((f, i) => { photos[f] = { ...(photos[f] ?? { alt: PLACEHOLDER_ALT }), order: i + 1 }; });
   const next = { ...r.data, photos };
-  for (const role of note?.roles ?? []) if (!r.data[role] || !listPhotoFiles(ctx, slug).includes(r.data[role])) next[role] = file;
+  for (const role of note?.roles ?? []) if (reclaimRoles || !r.data[role] || !listPhotoFiles(ctx, slug).includes(r.data[role])) next[role] = file;
   if (note?.steps?.length) next.steps = (r.data.steps ?? []).map((s, i) => (note.steps.includes(i) && !s.photo ? { ...s, photo: file } : s));
   if (note?.carousel && !(r.data.carousel ?? []).includes(file) && (r.data.carousel ?? []).length < 10) next.carousel = [...(r.data.carousel ?? []), file];
   const d = normalize(next, r.data);
