@@ -74,7 +74,7 @@ export const ROUTES = [
   R('POST', /^\/admin\/api\/backups\/[^/]+\/restore-content$/, 'backup.restore'),
   R('*', /^\/admin\/api\/backups(\/.*)?$/, 'backup.create'),
   // справки и SEO проверка (само четене)
-  R('GET', /^\/admin\/(reports|seo)$/, 'recipes.read'),
+  R('GET', /^\/admin\/(reports|seo|translations)$/, 'recipes.read'),
   // дубликати на снимки
   R('GET', /^\/admin\/duplicates$/, 'media.read'),
   R('GET', /^\/admin\/api\/duplicates$/, 'media.read'),
@@ -94,6 +94,9 @@ export const ROUTES = [
   R('GET', /^\/admin\/api\/(taxonomy|cuisines|categories)(\/.*)?$/, 'taxonomy.read'),
   R('POST', /^\/admin\/api\/taxonomy\/translate$/, 'translations.write'),
   R('*', /^\/admin\/api\/(taxonomy|cuisines|categories)(\/.*)?$/, 'taxonomy.write'),
+  // кошче за снимки
+  R('POST', /^\/admin\/api\/media\/trash\/restore$/, 'media.write'),
+  R('DELETE', /^\/admin\/api\/media\/trash$/, 'recipes.delete'),
   // медия
   R('GET', /^\/admin\/media(\/.*)?$/, 'media.read'),
   R('GET', /^\/admin\/api\/media(\/.*)?$/, 'media.read'),

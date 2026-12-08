@@ -12,6 +12,7 @@ import { readTranslation, translationState, TRANSLATION_STATUS_LABELS } from '..
 import sharp from 'sharp';
 import { thumbnail, quotaUsed, mediaFor } from '../lib/media.mjs';
 import { permissionsOf, ROLES } from '../lib/rbac.mjs';
+import { healthWarnings } from '../lib/reports.mjs';
 import { commentCounts, listAdminComments, ratingOverview, ratingsFor, STATUS_BG } from '../lib/community.mjs';
 
 const SITE_STATE = {
@@ -58,13 +59,14 @@ export function registerPages(app, ctx) {
     const review = rows.filter((r) => r.review || r.status === 'review' || r.status === 'incomplete').length;
     const stat = (n, l) => `<div class="stat"><div class="n">${n}</div><div class="l">${esc(l)}</div></div>`;
     const body = `
-<div class="page-head"><h1>Табло</h1><div class="btn-row"><a class="btn" href="/admin/recipes/new">Нова рецепта</a><a class="btn secondary" href="/admin/publish">Публикуване</a></div></div>
+<div class="page-head"><h1>Табло</h1><div class="btn-row"><a class="btn" href="/admin/recipes/new">Нова рецепта</a><a class="btn secondary" href="/admin/publish">Публикуване</a><a class="btn secondary" href="/admin/media/library">Качи снимки</a><a class="btn secondary" href="/admin/cuisines">Кухни</a><a class="btn secondary" href="/admin/backups">Резервно копие</a></div></div>
 <section class="stats" aria-label="Обобщение">
   ${stat(rows.length, 'Рецепти общо')}${stat(rows.filter((r) => r.publication === 'published').length, 'Публикувани')}
   ${stat(rows.filter((r) => r.publication === 'draft').length, 'Чернови')}${stat(review, 'За редакторски преглед')}
   ${stat(rows.filter((r) => { const t = readTranslation(ctx, r.slug); return t && !t.error && t.data.translation?.status === 'published'; }).length, 'Публикувани преводи (EN)')}${stat(rows.reduce((n, r) => n + r.photos, 0), 'Качени снимки')}${stat(counts.pending, 'Коментари за одобрение')}
   ${stat(rating.total.count ? `${String(rating.total.average).replace('.', ',')} ★ <span class="small muted">(${rating.total.count})</span>` : '—', rating.total.count ? 'Средна оценка от посетители' : 'Още няма оценки')}
 </section>
+${(() => { const w = healthWarnings(ctx); return w.length ? `<section class="card" aria-labelledby="h-warn"><h2 id="h-warn">Какво изисква внимание</h2><ul>${w.map((x) => `<li>${badge(x.level === 'bad' ? 'Важно' : 'Внимание', x.level)} <a href="${esc(x.href)}">${esc(x.msg)}</a></li>`).join('')}</ul></section>` : '<section class="card"><h2>Какво изисква внимание</h2><p class="muted">Няма открити проблеми.</p></section>'; })()}
 <section class="card" aria-labelledby="h-site"><h2 id="h-site">Сайт</h2>
   <p>Текуща публикувана версия: <strong>${rel ? esc(rel.id) : 'няма'}</strong>${rel?.created_at ? ` · ${fmtDate(rel.created_at)}` : ''}.</p>
   ${pending.length ? notice('warn', `<strong>${plural(pending.length, 'рецепта чака', 'рецепти чакат')} публикуване на сайта:</strong> ${pending.slice(0, 6).map((r) => `<a href="/admin/recipes/${esc(r.slug)}/edit">${esc(r.title)}</a>`).join(', ')}${pending.length > 6 ? ' …' : ''}`) : '<p class="muted">Няма непубликувани промени.</p>'}
@@ -235,7 +237,7 @@ ${langTabs(slug, 'en')}
     const used = quotaUsed(ctx), quota = ctx.config.upload.quotaBytes;
     const fmtMB = (b) => (b / 1048576 >= 1024 ? (b / 1073741824).toFixed(2) + ' GB' : Math.round(b / 1048576) + ' MB');
     const body = `
-<div class="page-head"><h1>Медия</h1></div>
+<div class="page-head"><h1>Медия</h1><div class="btn-row"><a class="btn secondary" href="/admin/media/library">Библиотека (всички снимки)</a><a class="btn secondary" href="/admin/media/trash">Кошче</a></div></div>
 <section class="stats"><div class="stat"><div class="n">${total}</div><div class="l">Снимки в рецептите</div></div>
 <div class="stat"><div class="n">${rows.reduce((n, r) => n + r.placeholder, 0)}</div><div class="l">Чакат собствено описание (alt)</div></div>
 <div class="stat"><div class="n">${rows.reduce((n, r) => n + r.noAlt, 0)}</div><div class="l">Без описание</div></div>

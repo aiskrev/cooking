@@ -12,6 +12,7 @@ const NAV = [
   ['/admin/comments', 'Коментари', 'comments', 'community.moderate'],
   ['/admin/ratings', 'Оценки', 'ratings', 'community.moderate'],
   ['/admin/publish', 'Публикуване', 'publish', 'site.read'],
+  ['/admin/translations', 'Преводи', 'translations', 'recipes.read'],
   ['/admin/reports', 'Справки', 'reports', 'recipes.read'],
   ['/admin/seo', 'SEO проверка', 'seo', 'recipes.read'],
   ['/admin/duplicates', 'Дубликати на снимки', 'duplicates', 'media.read'],

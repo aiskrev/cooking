@@ -170,3 +170,48 @@ test('внос на CSV (шаблонът) и Markdown; износ и повто
   assert.equal(all.count, all.recipes.length); assert.ok(all.count >= 5);
   assert.equal((await owner.raw('GET', '/admin/api/import/template.csv', { json: false })).status, 200);
 });
+
+test('медийна библиотека: филтри и страници; кошче: връщане с временно описание, окончателно изтриване само с право', async () => {
+  const dir = (s) => path.join(ctx.config.contentDir, s, 'photos');
+  const d = rec.readRecipe(ctx, 'supa-dve').data;
+  rec.writeRecipe(ctx, 'supa-dve', { ...d, cover: 'b.jpg', photos: { 'b.jpg': { alt: 'Супа в купа на маса' }, 'c.jpg': { alt: 'х' } } }, '');
+  const html = await (await page(owner, '/admin/media/library')).res.text();
+  assert.ok(html.includes('b.jpg') && html.includes('Медийна библиотека'));
+  const L = await import('../lib/library.mjs');
+  const all = L.libraryItems(ctx);
+  assert.ok(L.filterLibrary(all, { flag: 'cover' }).every((i) => i.isCover));
+  assert.ok(L.filterLibrary(all, { flag: 'noalt' }).some((i) => i.file === 'c.jpg'));
+  assert.equal(L.filterLibrary(all, { q: 'supa-dve', ext: 'jpg' }).length >= 2, true);
+  assert.equal((await page(owner, '/admin/media/library?flag=noalt&page=99')).status, 200);
+  // изтриване в кошче чрез съществуващия API, после връщане
+  assert.equal((await owner.req('DELETE', '/admin/api/recipes/supa-dve/media/c.jpg')).status, 200);
+  assert.ok(!fs.existsSync(path.join(dir('supa-dve'), 'c.jpg')));
+  const trash = L.listTrash(ctx).find((t) => t.slug === 'supa-dve' && t.file === 'c.jpg');
+  assert.ok(trash);
+  assert.ok((await (await page(owner, '/admin/media/trash')).res.text()).includes('c.jpg'));
+  const editor = await mk('editor');
+  assert.equal((await editor.req('DELETE', '/admin/api/media/trash', { slug: 'supa-dve', name: trash.name })).status, 403);
+  assert.equal((await owner.req('POST', '/admin/api/media/trash/restore', { slug: 'supa-dve', name: '../../x' })).status, 404);
+  const back = await owner.req('POST', '/admin/api/media/trash/restore', { slug: 'supa-dve', name: trash.name });
+  assert.equal(back.status, 200);
+  assert.ok(fs.existsSync(path.join(dir('supa-dve'), 'c.jpg')));
+  assert.match(rec.readRecipe(ctx, 'supa-dve').data.photos['c.jpg'].alt, /добавете/);
+  assert.equal((await owner.req('POST', '/admin/api/media/trash/restore', { slug: 'supa-dve', name: trash.name })).status, 404);
+  // окончателно изтриване
+  assert.equal((await owner.req('DELETE', '/admin/api/recipes/supa-dve/media/c.jpg')).status, 200);
+  const t2 = L.listTrash(ctx).find((t) => t.slug === 'supa-dve' && t.file === 'c.jpg');
+  assert.equal((await owner.req('DELETE', '/admin/api/media/trash', { slug: 'supa-dve', name: t2.name })).status, 200);
+  assert.ok(!L.listTrash(ctx).some((t) => t.name === t2.name));
+  assert.equal((await owner.req('DELETE', '/admin/api/media/trash', { slug: 'supa-dve', name: t2.name })).status, 404);
+});
+
+test('таблото показва реални предупреждения; опашката с преводи се филтрира', async () => {
+  const html = await (await page(owner, '/admin')).res.text();
+  assert.match(html, /Какво изисква внимание/);
+  assert.match(html, /няма резервно копие|резервно копие/i);
+  const tr = await page(owner, '/admin/translations?state=missing');
+  assert.equal(tr.status, 200);
+  assert.ok((await tr.res.text()).includes('Към превода'));
+  const w = REP.healthWarnings(ctx);
+  assert.ok(Array.isArray(w) && w.every((x) => x.msg && x.href));
+});

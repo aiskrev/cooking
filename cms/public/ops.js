@@ -8,7 +8,7 @@ document.addEventListener('click', async (e) => {
   const b = e.target.closest('[data-api][data-method="DELETE"]');
   if (!b) return;
   e.preventDefault(); e.stopImmediatePropagation();
-  try { await api(b.dataset.api, { method: 'DELETE' }); location.reload(); } catch (err) { toast(err.message, true); }
+  try { await api(b.dataset.api, { method: 'DELETE', json: b.dataset.body ? JSON.parse(b.dataset.body) : undefined }); location.reload(); } catch (err) { toast(err.message, true); }
 }, true);
 
 // ---- Дубликати: сканиране на порции ----

@@ -11,6 +11,9 @@ import { createBackup, verifyBackup, restoreContent, listBackups, BACKUP_NAME_RE
 import { parseItems, planImport, commitImport, CSV_TEMPLATE } from '../lib/importer.mjs';
 import { readRecipe, slugs, SLUG_RE } from '../lib/recipes.mjs';
 import { runningJob } from '../lib/publish.mjs';
+import { loadAll } from '../lib/reports.mjs';
+import { TRANSLATION_STATUS_LABELS } from '../lib/translations.mjs';
+import { libraryItems, filterLibrary, listTrash, restoreTrashed, purgeTrashed, PER_PAGE } from '../lib/library.mjs';
 
 const mb = (n) => (n >= 1024 ** 3 ? (n / 1024 ** 3).toFixed(2) + ' GB' : (n / 1024 ** 2).toFixed(1) + ' MB');
 const sha8 = (s) => s.slice(0, 12);
@@ -46,6 +49,19 @@ ${barTable('Снимки на рецепта (разпределение)', R.im
 <section class="card"><h2>Заето място</h2><dl class="kv"><dt>Оригинали (по базата)</dt><dd>${mb(s.originalsBytesDb)}${s.quotaBytes ? ` от ${mb(s.quotaBytes)} (${Math.round(100 * s.originalsBytesDb / s.quotaBytes)} %)` : ''}</dd><dt>Папка с оригинали</dt><dd>${mb(s.originalsDirBytes)}</dd><dt>Съдържание (рецепти и снимки)</dt><dd>${mb(s.contentBytes)}</dd><dt>База данни</dt><dd>${mb(s.dbBytes)}</dd></dl></section>
 <section class="card"><h2>Анализ на трафика</h2><p>${badge('Не е настроен')} Посещения, източници и популярност <strong>не се събират</strong> – няма вграден анализ и не е включена външна услуга. Числа за посещаемост не се показват, докато собственикът не одобри конкретна, съобразена с поверителността услуга.</p></section>`;
     return render(c, { title: 'Справки', active: 'reports', body });
+  });
+
+  // ---------- Преводи: опашка ----------
+  app.get('/admin/translations', (c) => {
+    const state = c.req.query('state') ?? '';
+    const all = loadAll(ctx).filter((r) => !r.broken);
+    const counts = Object.fromEntries(Object.keys(TRANSLATION_STATUS_LABELS).map((k) => [k, all.filter((r) => r.trState === k).length]));
+    const rows = all.filter((r) => (state ? r.trState === state : r.trState !== 'published')).sort((a, b) => a.s.title.localeCompare(b.s.title, 'bg'));
+    const tab = (k, l, n) => `<a class="btn small ${state === k ? '' : 'ghost'}" href="/admin/translations${k ? '?state=' + k : ''}">${esc(l)}${n != null ? ` (${n})` : ''}</a>`;
+    const body = `<div class="page-head"><h1>Преводи (английски)</h1></div>
+<nav class="btn-row" aria-label="Състояние на превода" style="flex-wrap:wrap">${tab('', 'Всички за работа', all.length - counts.published)}${Object.entries(TRANSLATION_STATUS_LABELS).map(([k, l]) => tab(k, l, counts[k])).join('')}</nav>
+<section class="card">${table(['Рецепта', 'Състояние', '~Действия'], rows.slice(0, 300).map((r) => [esc(r.s.title), badge(TRANSLATION_STATUS_LABELS[r.trState], r.trState === 'published' ? 'ok' : r.trState === 'missing' ? '' : 'warn'), `<a class="btn small" href="/admin/recipes/${esc(r.slug)}/translation">Към превода</a>`]), 'Няма рецепти в това състояние.')}${rows.length > 300 ? `<p class="muted small">Показани са първите 300 от ${rows.length}.</p>` : ''}</section>`;
+    return render(c, { title: 'Преводи', active: 'translations', body });
   });
 
   // ---------- SEO ----------
@@ -170,5 +186,56 @@ ${notice('', 'Внесените рецепти <strong>винаги са чер
     if (b.dryRun !== false) return c.json({ dryRun: true, plan: planImport(ctx, items) });
     const r = commitImport(ctx, items, { userId: who(c).id, actor: who(c).email, ip: c.get('ip') });
     return c.json({ dryRun: false, plan: r.plan, created: r.created }, 201);
+  });
+
+  // ---------- Медийна библиотека ----------
+  app.get('/admin/media/library', (c) => {
+    const q = c.req.query();
+    const all = libraryItems(ctx);
+    const items = filterLibrary(all, { q: q.q ?? '', category: q.category ?? '', ext: q.ext ?? '', flag: q.flag ?? '' });
+    const pages = Math.max(1, Math.ceil(items.length / PER_PAGE));
+    const page = Math.min(pages, Math.max(1, parseInt(q.page, 10) || 1));
+    const slice = items.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+    const cats = [...new Set(all.map((i) => i.category).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'bg'));
+    const exts = [...new Set(all.map((i) => i.ext))].sort();
+    const sel = (name, val, opts) => `<select name="${name}" aria-label="${name}"><option value="">${opts[0]}</option>${opts.slice(1).map((o) => { const [v, l] = Array.isArray(o) ? o : [o, o]; return `<option value="${esc(v)}"${val === v ? ' selected' : ''}>${esc(l)}</option>`; }).join('')}</select>`;
+    const flags = [['noalt', 'Без описание (alt)'], ['placeholder', 'Чакат описание'], ['cover', 'Заглавни'], ['step', 'Към стъпка'], ['plain', 'Само в галерията']];
+    const href = (p) => `/admin/media/library?${new URLSearchParams({ ...(q.q ? { q: q.q } : {}), ...(q.category ? { category: q.category } : {}), ...(q.ext ? { ext: q.ext } : {}), ...(q.flag ? { flag: q.flag } : {}), page: String(p) })}`;
+    const body = `<div class="page-head"><h1>Медийна библиотека</h1><div class="btn-row"><a class="btn secondary" href="/admin/media">По рецепти</a><a class="btn secondary" href="/admin/media/trash">Кошче</a><a class="btn secondary" href="/admin/duplicates">Дубликати</a></div></div>
+<form method="get" class="btn-row" role="search" style="flex-wrap:wrap;align-items:center"><input type="search" name="q" value="${esc(q.q ?? '')}" placeholder="Рецепта или файл" aria-label="Търсене">
+${sel('category', q.category ?? '', ['Всички категории', ...cats])}${sel('ext', q.ext ?? '', ['Всички формати', ...exts])}${sel('flag', q.flag ?? '', ['Всички', ...flags])}<button class="btn" type="submit">Филтрирай</button></form>
+<p class="muted" role="status">${plural(items.length, 'снимка', 'снимки')} от общо ${all.length}. Страница ${page} от ${pages}.</p>
+<div class="photo-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:.75rem">${slice.map((i) => `<figure class="card" style="margin:0;padding:.5rem">
+<a href="/admin/recipes/${esc(i.slug)}/edit#photos"><img loading="lazy" src="/admin/media/thumb/${esc(i.slug)}/${esc(i.file)}" alt="${esc(i.alt && !i.placeholder ? i.alt : i.file)}" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px"></a>
+<figcaption class="small"><strong>${esc(i.title)}</strong><br><code>${esc(i.file)}</code><br>${i.isCover ? badge('Заглавна', 'ok') : ''}${i.step ? badge('Стъпка ' + i.step, 'info') : ''}${i.noAlt ? badge('Без alt', 'bad') : i.placeholder ? badge('Чака alt', 'warn') : ''}${i.publication !== 'published' ? badge(i.publication === 'draft' ? 'Чернова' : 'Архив') : ''}</figcaption></figure>`).join('')}</div>
+${items.length ? '' : '<div class="empty">Няма снимки по тези филтри.</div>'}
+${pages > 1 ? `<nav class="pager" aria-label="Страници">${page > 1 ? `<a class="btn small ghost" href="${href(page - 1)}">← Назад</a>` : ''}<span class="muted">Страница ${page} от ${pages}</span>${page < pages ? `<a class="btn small ghost" href="${href(page + 1)}">Напред →</a>` : ''}</nav>` : ''}`;
+    return render(c, { title: 'Медийна библиотека', active: 'media', body });
+  });
+
+  // ---------- Кошче за снимки ----------
+  app.get('/admin/media/trash', (c) => {
+    const items = listTrash(ctx);
+    const perms = permissionsOf(c.get('user'));
+    const body = `<div class="page-head"><h1>Кошче за снимки</h1><a class="btn secondary" href="/admin/media/library">← Библиотека</a></div>
+${notice('', 'Изтритите от галерията снимки се пазят тук. „Върни“ ги слага обратно в рецептата с временно описание (трябва да се попълни преди публикуване). Окончателното изтриване е необратимо и е позволено само на роли с право за изтриване.')}
+<section class="card">${table(['Рецепта', 'Файл', 'Изтрита', 'Размер', '~Действия'], items.map((i) => [
+      i.recipeExists ? `<a href="/admin/recipes/${esc(i.slug)}/edit">${esc(i.slug)}</a>` : `${esc(i.slug)} ${badge('няма рецепта', 'bad')}`, `<code>${esc(i.file)}</code>`, fmtDate(i.at), mb(i.bytes),
+      `<div class="btn-row">${perms.has('media.write') && i.recipeExists ? `<button class="btn small" data-api="${A}/media/trash/restore" data-body='${esc(JSON.stringify({ slug: i.slug, name: i.name }))}'>Върни</button>` : ''}${perms.has('recipes.delete') ? `<button class="btn small danger" data-api="${A}/media/trash" data-method="DELETE" data-body='${esc(JSON.stringify({ slug: i.slug, name: i.name }))}' data-confirm="Да се изтрие ли окончателно „${esc(i.file)}“? Това не може да се върне.">Изтрий окончателно</button>` : ''}</div>`,
+    ]), 'Кошчето е празно.')}</section>`;
+    return render(c, { title: 'Кошче', active: 'media', body });
+  });
+  app.post(`${A}/media/trash/restore`, async (c) => {
+    const b = await json(c); if (!b) return err(c, 400, 'Невалидна заявка.');
+    if (runningJob(ctx)) return err(c, 409, 'Тече публикуване на сайта – изчакайте го да приключи.');
+    const r = restoreTrashed(ctx, String(b.slug ?? ''), String(b.name ?? ''), who(c).id);
+    if (r.error) return err(c, r.status, r.error);
+    ctx.audit(who(c).email, 'media.restore', `${r.slug}/${r.file}`, null, c.get('ip')); return c.json(r);
+  });
+  app.delete(`${A}/media/trash`, async (c) => {
+    const b = await json(c); if (!b) return err(c, 400, 'Невалидна заявка.');
+    const r = purgeTrashed(ctx, String(b.slug ?? ''), String(b.name ?? ''));
+    if (r.error) return err(c, r.status, r.error);
+    ctx.audit(who(c).email, 'media.purge', `${b.slug}/${b.name}`, null, c.get('ip')); return c.json(r);
   });
 }

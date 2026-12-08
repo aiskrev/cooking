@@ -149,3 +149,26 @@ export function acknowledgeDuplicate(ctx, sha256, note, actor) {
   return { ok: true };
 }
 export const unacknowledgeDuplicate = (ctx, sha256) => { ctx.db.run('DELETE FROM media_dupe_ack WHERE sha256 = ?', sha256); return { ok: true }; };
+
+// ---------------- Предупреждения за таблото (само реални проблеми) ----------------
+import { listBackups } from './backup.mjs';
+import { lastJobs } from './publish.mjs';
+
+export function healthWarnings(ctx, all = loadAll(ctx)) {
+  const w = [];
+  const rows = all.filter((r) => !r.broken);
+  const broken = all.filter((r) => r.broken);
+  if (broken.length) w.push({ level: 'bad', msg: `${broken.length} рецепти не могат да се прочетат (повреден файл).`, href: '/admin/recipes' });
+  const noAlt = rows.reduce((n, r) => n + r.files.filter((f) => (r.data.photos?.[f]?.alt ?? '').length < 5 || (r.data.photos[f].alt).includes(PLACEHOLDER_ALT)).length, 0);
+  if (noAlt) w.push({ level: 'warn', msg: `${noAlt} снимки още нямат собствено описание (alt).`, href: '/admin/media/library?flag=placeholder' });
+  const outdated = rows.filter((r) => r.trState === 'outdated').length;
+  if (outdated) w.push({ level: 'warn', msg: `${outdated} английски превода са остарели спрямо българския текст.`, href: '/admin/translations?state=outdated' });
+  const noCover = rows.filter((r) => r.files.length && (!r.data.cover || !r.files.includes(r.data.cover))).length;
+  if (noCover) w.push({ level: 'warn', msg: `${noCover} рецепти със снимки нямат избрана заглавна снимка.`, href: '/admin/seo' });
+  const bk = listBackups(ctx).filter((b) => b.kind !== 'recovery');
+  if (!bk.length) w.push({ level: 'bad', msg: 'Все още няма резервно копие.', href: '/admin/backups' });
+  else if (Date.now() - bk[0].at > 7 * 86400000) w.push({ level: 'warn', msg: `Последното резервно копие е отпреди над 7 дни (${new Date(bk[0].at).toISOString().slice(0, 10)}).`, href: '/admin/backups' });
+  const j = lastJobs(ctx, 1)[0];
+  if (j && j.status === 'failed') w.push({ level: 'bad', msg: 'Последното публикуване на сайта е неуспешно.', href: '/admin/publish' });
+  return w;
+}
