@@ -6,6 +6,7 @@ import sharp from 'sharp';
 import { sha256 } from './crypto.mjs';
 import { moveSync } from './util.mjs';
 import { photoDir, listPhotoFiles } from './recipes.mjs';
+import { takeManifestEntries, putManifestEntries, writeTrashNote, readTrashNote, removeTrashNote, restoreMediaRow } from './photostore.mjs';
 
 sharp.cache(false);
 sharp.concurrency(2);
@@ -158,18 +159,29 @@ export async function applyRotation(ctx, slug, file, rotation) {
   return { ok: true, rotation, width: out.width, height: out.height };
 }
 
-/** Изтриване от рецептата: публикуваният файл отива в кошче (може да се върне); оригиналът се пази. */
-export function trashPhoto(ctx, slug, file) {
+/**
+ * Изтриване от рецептата: публикуваният файл отива в кошче (може да се върне); оригиналът се пази.
+ * Записът от регистъра на произхода (manifest.json) и връзката с оригинала отиват в бележка до файла в кошчето,
+ * за да не остане регистърът да сочи липсващ файл и за да е пълно връщането. `extra` (описания, роли…) се пази в същата бележка.
+ * moveToTrash връща името на файла в кошчето (или false); trashPhoto – true/false.
+ */
+export const trashPhoto = (ctx, slug, file, extra = {}) => !!moveToTrash(ctx, slug, file, extra);
+export function moveToTrash(ctx, slug, file, extra = {}) {
   const src = path.join(photoDir(ctx, slug), file);
   if (!/^[A-Za-z0-9._-]+$/.test(file) || !fs.existsSync(src)) return false;
   const dir = path.join(ctx.paths.trash, slug);
   fs.mkdirSync(dir, { recursive: true });
-  moveSync(src, path.join(dir, `${Date.now()}-${file}`));
+  let name = `${Date.now()}-${file}`;
+  while (fs.existsSync(path.join(dir, name))) name = `${Number(name.split('-')[0]) + 1}-${file}`;
+  const media = mediaFor(ctx, slug, file) ?? null;
+  moveSync(src, path.join(dir, name));
+  const manifest = takeManifestEntries(ctx, slug, [file])[file] ?? null;
+  writeTrashNote(ctx, slug, name, { v: 1, slug, file, at: Number(name.split('-')[0]), manifest, media, ...extra });
   ctx.db.run('DELETE FROM media_assets WHERE recipe_slug = ? AND file = ?', slug, file);
-  return true;
+  return name;
 }
 
-/** Връща файл от кошчето (при възстановяване на ревизия). */
+/** Връща файл от кошчето (при възстановяване на ревизия) заедно със записа му в регистъра на произхода и връзката с оригинала. */
 export function restoreFromTrash(ctx, slug, file) {
   const dir = path.join(ctx.paths.trash, slug);
   if (!fs.existsSync(dir)) return false;
@@ -177,6 +189,10 @@ export function restoreFromTrash(ctx, slug, file) {
   if (!hit) return false;
   fs.mkdirSync(photoDir(ctx, slug), { recursive: true });
   moveSync(path.join(dir, hit), path.join(photoDir(ctx, slug), file));
+  const note = readTrashNote(ctx, slug, hit);
+  if (note?.manifest) putManifestEntries(ctx, slug, { [file]: note.manifest });
+  if (note?.media) restoreMediaRow(ctx, slug, file, note.media);
+  removeTrashNote(ctx, slug, hit);
   return true;
 }
 
