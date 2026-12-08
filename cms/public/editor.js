@@ -21,7 +21,16 @@ S.d.ingredients = (S.d.ingredients?.length ? S.d.ingredients : [{ title: '', ite
 S.d.steps = (S.d.steps?.length ? S.d.steps : [{ title: '', text: '' }]).map((s) => ({ title: s.title || '', text: s.text || '', why: s.why || '', cue: s.cue || '', avoid: s.avoid || '', time: s.time || '', photo: s.photo || '' }));
 S.d.date = String(S.d.date || '').slice(0, 10);
 
-const markDirty = () => { S.dirty = true; };
+// Локален чернови-запас: при срив на браузъра или случайно затваряне незаписаните промени могат да се върнат (само в този браузър; не се изпраща никъде).
+const DRAFT_KEY = 'acs-draft:' + (P.slug || 'new');
+let draftTimer;
+const stashDraft = () => { try { localStorage.setItem(DRAFT_KEY, JSON.stringify({ at: Date.now(), base: S.mtime, d: S.d, body: S.body })); } catch { /* пълно хранилище – пропуска се */ } };
+const clearDraft = () => { clearTimeout(draftTimer); try { localStorage.removeItem(DRAFT_KEY); } catch { /* няма значение */ } };
+const markDirty = () => { S.dirty = true; clearTimeout(draftTimer); draftTimer = setTimeout(stashDraft, 1500); };
+try { // върнат чернови-запас (след потвърждение и презареждане)
+  const pend = sessionStorage.getItem('acs-restore:' + DRAFT_KEY);
+  if (pend) { sessionStorage.removeItem('acs-restore:' + DRAFT_KEY); const dr = JSON.parse(pend); S.d = dr.d; S.body = dr.body ?? ''; S.dirty = true; }
+} catch { /* няма достъп до хранилището */ }
 window.addEventListener('beforeunload', (e) => { if (S.dirty) { e.preventDefault(); e.returnValue = ''; } });
 const move = (a, from, to) => { if (to < 0 || to >= a.length || from === to) return; a.splice(to, 0, a.splice(from, 1)[0]); };
 
@@ -433,10 +442,10 @@ async function save({ quiet = false } = {}) {
   try {
     if (S.isNew) {
       const r = await api('/admin/api/recipes', { json: { data: S.d, body: S.body, slug: S.slugInput } });
-      S.dirty = false; toast('Чернова е създадена. Можете да качвате снимки.'); location.href = r.url + '#photos'; return true;
+      S.dirty = false; clearDraft(); toast('Чернова е създадена. Можете да качвате снимки.'); location.href = r.url + '#photos'; return true;
     }
     const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}`, { method: 'PUT', json: { data: S.d, body: S.body, expectedMtime: S.mtime } });
-    S.mtime = r.mtime; S.dirty = false; S.blockers = r.publishBlockers; if (S.d.publication === 'published' || S.siteState === 'live') S.siteState = 'pending';
+    S.mtime = r.mtime; S.dirty = false; clearDraft(); S.blockers = r.publishBlockers; if (S.d.publication === 'published' || S.siteState === 'live') S.siteState = 'pending';
     S.revisions = (await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/revisions`, { method: 'GET' })).revisions; sidePanel();
     if (!quiet) toast(r.warnings?.length ? 'Запазено. ' + r.warnings.map((w) => w.msg).join(' ') : 'Запазено.');
     return true;
@@ -489,3 +498,14 @@ root.replaceChildren(el('div', { class: 'editor-grid' }, el('div', {}, main, bar
 sidePanel();
 document.addEventListener('keydown', (e) => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') { e.preventDefault(); save(); } });
 if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+
+// Предложение за връщане на незаписани промени от предишна сесия (само ако са върху същата запазена версия)
+(async () => {
+  let dr;
+  try { dr = JSON.parse(localStorage.getItem(DRAFT_KEY) || 'null'); } catch { dr = null; }
+  if (!dr || dr.base !== S.mtime || JSON.stringify(dr.d) === JSON.stringify(S.d)) { if (dr && dr.base !== S.mtime) clearDraft(); return; }
+  if (await confirmDialog('Намерени са незаписани промени от ' + new Date(dr.at).toLocaleString('bg-BG') + '. Да се върнат ли?', { ok: 'Върни промените' })) {
+    try { sessionStorage.setItem('acs-restore:' + DRAFT_KEY, JSON.stringify(dr)); } catch { return; }
+    location.reload();
+  } else clearDraft();
+})();
