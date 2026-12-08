@@ -41,7 +41,7 @@ export const DEFAULT_SETTINGS = Object.freeze({
   variant: 'dual',
   position: 'SE',
   insetPct: 4, // отстъп от ръба, % от по-късата страна
-  primaryOpacity: 0.2,
+  primaryOpacity: 0.28, // одобрено от собственика: вариант C, 0.28
   secondaryEnabled: true,
   secondaryOpacity: 0.08,
   scale: 1,
