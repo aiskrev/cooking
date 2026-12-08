@@ -257,7 +257,8 @@ ${langTabs(slug, 'en')}
     ]), 'Няма записи.')}</section>`;
     const body = `<div class="page-head"><h1>Категории и етикети</h1></div>
 ${notice('', 'Преименуването се прилага във всички рецепти. Ако новото име вече съществува, двете се обединяват. Промяната се вижда на сайта след публикуване.')}
-${block('category', 'Категории (вид ястие)', v.categories)}${block('method', 'Начини на готвене', v.methods)}${block('tag', 'Етикети', v.tags)}`;
+${block('category', 'Категории (вид ястие)', v.categories)}
+${permissionsOf(c.get('user')).has('taxonomy.write') ? `<section class="card"><h2>Нова категория</h2><form data-json-form action="/admin/api/categories" data-success="Категорията е добавена." data-reload style="max-width:460px"><div class="field"><label for="nc-bg">Име на български</label><input id="nc-bg" name="bg" required maxlength="60"></div><div class="field"><label for="nc-en">Name in English</label><input id="nc-en" name="en" required maxlength="60"></div><button class="btn" type="submit">Добави категорията</button></form><p class="muted small">Публичната страница на категория се появява, когато към нея има публикувани рецепти. Празна категория може да се изтрива; с рецепти – само чрез сливане.</p></section>` : ''}${block('method', 'Начини на готвене', v.methods)}${block('tag', 'Етикети', v.tags)}`;
     return render(c, { title: 'Категории', active: 'categories', body, scripts: ['/admin/assets/admin.js'] });
   });
 

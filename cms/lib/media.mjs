@@ -72,7 +72,7 @@ async function writeDerivative(ctx, slug, file, original, crop) {
  * Обработва един качен файл. Връща { ok, file, width, height, warnings } или { ok:false, code, error }.
  * Файлът не се публикува (не се записва в photos/), докато проверката и обработката не успеят.
  */
-export async function processUpload(ctx, { slug, name, buffer, userId, allowDuplicate = false }) {
+export async function processUpload(ctx, { slug, name, buffer, userId, allowDuplicate = false, replace = null }) {
   const U = ctx.config.upload;
   const fail = (code, error) => ({ ok: false, code, error, name });
   if (!safeSlug(slug)) return fail('slug', 'Невалиден адрес на рецептата.');
@@ -86,12 +86,13 @@ export async function processUpload(ctx, { slug, name, buffer, userId, allowDupl
   try { meta = await sharp(buffer, opts).metadata(); } catch (e) { return fail('corrupt', 'Файлът е повреден или е с недопустимо голям размер.'); }
   if (meta.format !== SHARP_FORMAT[kind] || !meta.width || !meta.height) return fail('type', 'Съдържанието на файла не съответства на типа му.');
   if (meta.width * meta.height > U.maxPixels) return fail('pixels', 'Снимката е с твърде висока резолюция.');
-  if (listPhotoFiles(ctx, slug).length >= U.maxPhotosPerRecipe) return fail('quota', `Достигнат е максимумът от ${U.maxPhotosPerRecipe} снимки за рецепта.`);
+  if (replace && (!/^[A-Za-z0-9._-]+$/.test(replace) || !listPhotoFiles(ctx, slug).includes(replace))) return fail('missing', 'Снимката за замяна не е намерена.');
+  if (!replace && listPhotoFiles(ctx, slug).length >= U.maxPhotosPerRecipe) return fail('quota', `Достигнат е максимумът от ${U.maxPhotosPerRecipe} снимки за рецепта.`);
   if (quotaUsed(ctx) + buffer.length > U.quotaBytes) return fail('quota', 'Достигнат е общият лимит за място на оригиналите.');
 
   const sha = sha256(buffer);
   const warnings = [];
-  const same = ctx.db.get('SELECT file FROM media_assets WHERE recipe_slug = ? AND original_sha256 = ?', slug, sha);
+  const same = replace ? null : ctx.db.get('SELECT file FROM media_assets WHERE recipe_slug = ? AND original_sha256 = ?', slug, sha);
   if (same && !allowDuplicate) return { ok: false, code: 'duplicate', error: `Тази снимка вече е качена (${same.file}).`, name, duplicateOf: same.file };
   const elsewhere = ctx.db.get('SELECT recipe_slug FROM media_assets WHERE recipe_slug != ? AND original_sha256 = ? LIMIT 1', slug, sha);
   if (elsewhere) warnings.push(`Същата снимка е използвана и в рецептата „${elsewhere.recipe_slug}“.`);
@@ -99,11 +100,20 @@ export async function processUpload(ctx, { slug, name, buffer, userId, allowDupl
   let hash;
   try { hash = await dhash(buffer, opts); } catch { return fail('corrupt', 'Файлът не може да се обработи.'); }
   for (const r of ctx.db.all('SELECT file, dhash FROM media_assets WHERE recipe_slug = ?', slug)) {
+    if (r.file === replace) continue;
     if (hamming(hash, r.dhash) <= 4) { warnings.push(`Прилича на вече качената „${r.file}“.`); break; }
   }
+  let materialChange = false;
+  if (replace) { // замяна: старата версия се пази в кошчето; ако кадърът е съществено различен, описанието трябва да се провери
+    const prev = ctx.db.get('SELECT dhash FROM media_assets WHERE recipe_slug = ? AND file = ?', slug, replace);
+    if (prev && hamming(hash, prev.dhash) > 12) { materialChange = true; warnings.push('Новата снимка се различава съществено от старата – проверете описанието (alt) и подписа.'); }
+    const old = path.join(photoDir(ctx, slug), replace);
+    const tdir = path.join(ctx.paths.trash, slug); fs.mkdirSync(tdir, { recursive: true });
+    fs.copyFileSync(old, path.join(tdir, `${Date.now()}-replaced-${replace}`));
+  }
 
-  let file = `u${Date.now().toString(36)}-${sha.slice(0, 8)}.webp`;
-  if (fs.existsSync(path.join(photoDir(ctx, slug), file))) file = `u${Date.now().toString(36)}-${sha.slice(8, 16)}.webp`;
+  let file = replace ?? `u${Date.now().toString(36)}-${sha.slice(0, 8)}.webp`;
+  if (!replace && fs.existsSync(path.join(photoDir(ctx, slug), file))) file = `u${Date.now().toString(36)}-${sha.slice(8, 16)}.webp`;
   let out;
   try { out = await writeDerivative(ctx, slug, file, buffer, null); } catch (e) { return fail('corrupt', 'Снимката не може да се обработи.'); }
 
@@ -111,6 +121,11 @@ export async function processUpload(ctx, { slug, name, buffer, userId, allowDupl
   fs.mkdirSync(origDir, { recursive: true, mode: 0o700 });
   const origPath = path.join(origDir, `${sha}.${EXT[kind]}`);
   if (!fs.existsSync(origPath)) fs.writeFileSync(origPath, buffer, { mode: 0o600 });
+  if (replace && ctx.db.get('SELECT id FROM media_assets WHERE recipe_slug = ? AND file = ?', slug, replace)) {
+    ctx.db.run('UPDATE media_assets SET original_sha256 = ?, original_name = ?, original_path = ?, original_bytes = ?, width = ?, height = ?, dhash = ?, crop = NULL, created_at = ? WHERE recipe_slug = ? AND file = ?',
+      sha, String(name).replace(/[ -]/g, '').replace(/[\/]+/g, '_').slice(0, 200), origPath, buffer.length, out.width, out.height, hash, Date.now(), slug, replace);
+    return { ok: true, file, width: out.width, height: out.height, warnings, name, replaced: true, materialChange };
+  }
   ctx.db.run(
     'INSERT INTO media_assets (recipe_slug, file, original_sha256, original_name, original_path, original_bytes, width, height, dhash, uploaded_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
     slug, file, sha, String(name).replace(/[\u0000-\u001f]/g, '').replace(/[\\/]+/g, '_').slice(0, 200), origPath, buffer.length, out.width, out.height, hash, userId ?? null, Date.now());

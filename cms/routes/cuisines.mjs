@@ -6,6 +6,7 @@ import { layout, badge, notice, table } from '../views/ui.mjs';
 import { permissionsOf } from '../lib/rbac.mjs';
 import { listCuisines, createCuisine, updateCuisine, setCuisineStatus, mergeCuisine, deleteCuisine, impact, recipeCuisines, setRecipeCuisines } from '../lib/cuisines.mjs';
 import { readRecipe, SLUG_RE } from '../lib/recipes.mjs';
+import { createCategory, deleteCategory } from '../lib/categories.mjs';
 
 export function registerCuisines(app, ctx) {
   const A = '/admin/api';
@@ -41,6 +42,18 @@ export function registerCuisines(app, ctx) {
   app.delete(`${A}/cuisines/:id`, async (c) => {
     const r = deleteCuisine(ctx, c.req.param('id'));
     if (r.ok) ctx.audit(who(c).email, 'cuisine.delete', c.req.param('id'), null, c.get('ip'));
+    return out(c, r);
+  });
+
+  // Категории (вид ястие): нова категория с BG/EN имена; празна категория се изтрива
+  app.post(`${A}/categories`, small, async (c) => {
+    const r = createCategory(ctx, await json(c));
+    if (r.ok) ctx.audit(who(c).email, 'category.create', null, null, c.get('ip'));
+    return out(c, r, 201);
+  });
+  app.delete(`${A}/categories/:name`, async (c) => {
+    const r = deleteCategory(ctx, decodeURIComponent(c.req.param('name')));
+    if (r.ok) ctx.audit(who(c).email, 'category.delete', c.req.param('name'), null, c.get('ip'));
     return out(c, r);
   });
 

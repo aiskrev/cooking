@@ -90,3 +90,18 @@ test('API и права: собственикът управлява; редак
   assert.equal((await tr.req('PUT', '/admin/api/recipes/testova-supa/cuisines', { cuisines: [] })).status, 403);
   assert.ok(ctx.db.get("SELECT COUNT(*) n FROM audit_events WHERE action LIKE 'cuisine.%' OR action = 'recipe.cuisines'").n >= 3);
 });
+
+test('категории: нова категория с BG/EN имена се появява в речника; дубликат се отхвърля; празна се изтрива, с рецепти – не', async () => {
+  const Cat = await import('../lib/categories.mjs');
+  assert.equal((await owner.req('POST', '/admin/api/categories', { bg: 'Тестови тестени', en: 'Test pasta' })).status, 201);
+  assert.ok(rec.vocabulary(ctx).categories.some((c) => c.name === 'Тестови тестени' && c.count === 0));
+  assert.equal((await owner.req('POST', '/admin/api/categories', { bg: 'тестови тестени', en: 'X' })).status, 409);
+  assert.equal((await owner.req('POST', '/admin/api/categories', { bg: 'Без английско', en: '' })).status, 422);
+  const T = await import('../lib/translations.mjs');
+  assert.equal(T.taxonomy(ctx).category['Тестови тестени'], 'Test pasta', 'английското име е в речника на превода');
+  const d = rec.readRecipe(ctx, 'testova-supa').data; d.category = 'Тестови тестени'; rec.writeRecipe(ctx, 'testova-supa', d, '');
+  assert.equal(Cat.deleteCategory(ctx, 'Тестови тестени').status, 409, 'с рецепти не се изтрива');
+  d.category = 'Основни ястия'; rec.writeRecipe(ctx, 'testova-supa', d, '');
+  assert.equal((await owner.req('DELETE', `/admin/api/categories/${encodeURIComponent('Тестови тестени')}`, {})).status, 200);
+  assert.ok(!rec.vocabulary(ctx).categories.some((c) => c.name === 'Тестови тестени'));
+});

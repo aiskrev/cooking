@@ -244,6 +244,10 @@ export function vocabulary(ctx) {
     for (const t of r.data.tags ?? []) tags.set(t, (tags.get(t) ?? 0) + 1);
     for (const t of r.data.method ?? []) methods.set(t, (methods.get(t) ?? 0) + 1);
   }
+  try { // категории, създадени от администрацията преди да има рецепти към тях (_categories.json)
+    const made = JSON.parse(fs.readFileSync(path.join(ctx.config.contentDir, '_categories.json'), 'utf8')).created ?? [];
+    for (const c of made) if (c?.bg && !cats.has(c.bg)) cats.set(c.bg, 0);
+  } catch { /* няма създадени */ }
   const sort = (m) => [...m.entries()].sort((a, b) => a[0].localeCompare(b[0], 'bg')).map(([name, count]) => ({ name, count }));
   return { categories: sort(cats), tags: sort(tags), methods: sort(methods) };
 }
