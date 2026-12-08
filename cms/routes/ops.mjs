@@ -1,0 +1,241 @@
+// Операции и справки: справки (§33), SEO проверка (§32), дубликати на снимки (§22), резервни копия (§35), внос/износ (§24).
+import fs from 'node:fs';
+import path from 'node:path';
+import { bodyLimit } from 'hono/body-limit';
+import { esc, fmtDate, plural } from '../lib/util.mjs';
+import { layout, badge, notice, table } from '../views/ui.mjs';
+import { permissionsOf } from '../lib/rbac.mjs';
+import { commentCounts } from '../lib/community.mjs';
+import { reports, seoAudit, scanHashes, duplicateGroups, acknowledgeDuplicate, unacknowledgeDuplicate } from '../lib/reports.mjs';
+import { createBackup, verifyBackup, restoreContent, listBackups, BACKUP_NAME_RE } from '../lib/backup.mjs';
+import { parseItems, planImport, commitImport, CSV_TEMPLATE } from '../lib/importer.mjs';
+import { readRecipe, slugs, SLUG_RE } from '../lib/recipes.mjs';
+import { runningJob } from '../lib/publish.mjs';
+import { loadAll } from '../lib/reports.mjs';
+import { TRANSLATION_STATUS_LABELS } from '../lib/translations.mjs';
+import { libraryItems, filterLibrary, listTrash, restoreTrashed, purgeTrashed, PER_PAGE } from '../lib/library.mjs';
+
+const mb = (n) => (n >= 1024 ** 3 ? (n / 1024 ** 3).toFixed(2) + ' GB' : (n / 1024 ** 2).toFixed(1) + ' MB');
+const sha8 = (s) => s.slice(0, 12);
+
+export function registerOps(app, ctx) {
+  const A = '/admin/api';
+  const render = (c, o) => c.html(layout({ user: c.get('user'), csrf: c.get('session').csrf_token, badges: { comments: commentCounts(ctx).pending || 0 }, perms: permissionsOf(c.get('user')), scripts: ['/admin/assets/admin.js', '/admin/assets/ops.js'], ...o }));
+  const err = (c, status, error, extra = {}) => c.json({ error, ...extra }, status);
+  const who = (c) => c.get('user');
+  const json = async (c) => { try { return await c.req.json(); } catch { return null; } };
+  const bar = (n, max) => `<span class="bar" style="display:inline-block;height:.6rem;width:${max ? Math.max(2, Math.round(160 * n / max)) : 0}px;background:var(--gold,#b8913f);border-radius:3px" aria-hidden="true"></span>`;
+  const barTable = (title, rows, label = 'Рецепти') => { const max = Math.max(1, ...rows.map((r) => r.count)); return `<section class="card"><h2>${esc(title)}</h2>${table([title.split(' ').pop(), label, '~Диаграма'], rows.map((r) => [esc(r.name), r.count, bar(r.count, max)]), 'Няма данни.')}</section>`; };
+  const list = (rows, empty) => (rows.length ? `<ul>${rows.slice(0, 40).map((r) => `<li><a href="/admin/recipes/${esc(r.slug)}/edit">${esc(r.title)}</a></li>`).join('')}</ul>${rows.length > 40 ? `<p class="muted small">… и още ${rows.length - 40}</p>` : ''}` : `<p class="muted">${esc(empty)}</p>`);
+
+  // ---------- Справки ----------
+  app.get('/admin/reports', (c) => {
+    const R = reports(ctx);
+    const t = R.totals, s = R.storage;
+    const stat = (n, l) => `<div class="stat"><div class="n">${n}</div><div class="l">${esc(l)}</div></div>`;
+    const body = `<div class="page-head"><h1>Справки</h1></div>
+${notice('', '<strong>Какво е това:</strong> оперативни числа, изчислени от рецептите и базата в момента на отварянето. Това <strong>не са данни за посещаемост</strong> – такива не се събират и не се показват (виж „Анализ на трафика“ по-долу).')}
+<section class="stats" aria-label="Обобщение">${stat(t.recipes, 'Рецепти')}${stat(t.published, 'Публикувани')}${stat(t.drafts, 'Чернови')}${stat(t.archived, 'В архив')}${stat(t.photos, 'Снимки')}${stat(R.completeness.average + ' %', 'Средна пълнота')}</section>
+<div class="grid2">${barTable('Рецепти по категория', R.byCategory)}${barTable('Рецепти по кухня', R.byCuisine)}</div>
+${barTable('Снимки на рецепта (разпределение)', R.imageBuckets)}
+<section class="card"><h2>Най-много снимки</h2>${table(['Рецепта', 'Снимки'], R.topImages.map((r) => [`<a href="/admin/recipes/${esc(r.slug)}/edit">${esc(r.title)}</a>`, r.count]))}</section>
+<section class="card"><h2>Рецепти без снимки (${R.noPhotos.length})</h2>${list(R.noPhotos, 'Всички рецепти имат снимки.')}</section>
+<section class="card"><h2>Липсващ английски превод (${R.missingTranslations.length})</h2>${list(R.missingTranslations, 'Няма липсващи преводи.')}</section>
+<section class="card"><h2>Остарял английски превод (${R.outdatedTranslations.length})</h2>${list(R.outdatedTranslations, 'Няма остарели преводи.')}</section>
+<section class="card"><h2>Пълнота на съдържанието</h2><p class="muted small">Дял от 8 проверими условия (описание, снимки, заглавна снимка, alt, ≥3 стъпки, категория, време, публикуван превод). Най-непълни:</p>${table(['Рецепта', 'Пълнота', 'Липсва'], R.completeness.lowest.map((r) => [`<a href="/admin/recipes/${esc(r.slug)}/edit">${esc(r.title)}</a>`, r.score + ' %', esc(r.missing.join('; '))]))}</section>
+<section class="card"><h2>Последно обновени</h2>${table(['Рецепта', 'Кога'], R.recent.map((r) => [`<a href="/admin/recipes/${esc(r.slug)}/edit">${esc(r.title)}</a>`, fmtDate(r.at)]))}</section>
+<section class="card"><h2>Публикувания по месеци</h2>${table(['Месец', 'Версии'], R.publicationsByMonth.map((r) => [esc(r.name), r.count]), 'Още няма версии.')}</section>
+<section class="card"><h2>Общност</h2><dl class="kv"><dt>Коментари общо</dt><dd>${R.community.comments}</dd><dt>Чакащи одобрение</dt><dd>${R.community.pending}</dd><dt>Приети оценки</dt><dd>${R.community.ratings}</dd></dl></section>
+<section class="card"><h2>Заето място</h2><dl class="kv"><dt>Оригинали (по базата)</dt><dd>${mb(s.originalsBytesDb)}${s.quotaBytes ? ` от ${mb(s.quotaBytes)} (${Math.round(100 * s.originalsBytesDb / s.quotaBytes)} %)` : ''}</dd><dt>Папка с оригинали</dt><dd>${mb(s.originalsDirBytes)}</dd><dt>Съдържание (рецепти и снимки)</dt><dd>${mb(s.contentBytes)}</dd><dt>База данни</dt><dd>${mb(s.dbBytes)}</dd></dl></section>
+<section class="card"><h2>Анализ на трафика</h2><p>${badge('Не е настроен')} Посещения, източници и популярност <strong>не се събират</strong> – няма вграден анализ и не е включена външна услуга. Числа за посещаемост не се показват, докато собственикът не одобри конкретна, съобразена с поверителността услуга.</p></section>`;
+    return render(c, { title: 'Справки', active: 'reports', body });
+  });
+
+  // ---------- Преводи: опашка ----------
+  app.get('/admin/translations', (c) => {
+    const state = c.req.query('state') ?? '';
+    const all = loadAll(ctx).filter((r) => !r.broken);
+    const counts = Object.fromEntries(Object.keys(TRANSLATION_STATUS_LABELS).map((k) => [k, all.filter((r) => r.trState === k).length]));
+    const rows = all.filter((r) => (state ? r.trState === state : r.trState !== 'published')).sort((a, b) => a.s.title.localeCompare(b.s.title, 'bg'));
+    const tab = (k, l, n) => `<a class="btn small ${state === k ? '' : 'ghost'}" href="/admin/translations${k ? '?state=' + k : ''}">${esc(l)}${n != null ? ` (${n})` : ''}</a>`;
+    const body = `<div class="page-head"><h1>Преводи (английски)</h1></div>
+<nav class="btn-row" aria-label="Състояние на превода" style="flex-wrap:wrap">${tab('', 'Всички за работа', all.length - counts.published)}${Object.entries(TRANSLATION_STATUS_LABELS).map(([k, l]) => tab(k, l, counts[k])).join('')}</nav>
+<section class="card">${table(['Рецепта', 'Състояние', '~Действия'], rows.slice(0, 300).map((r) => [esc(r.s.title), badge(TRANSLATION_STATUS_LABELS[r.trState], r.trState === 'published' ? 'ok' : r.trState === 'missing' ? '' : 'warn'), `<a class="btn small" href="/admin/recipes/${esc(r.slug)}/translation">Към превода</a>`]), 'Няма рецепти в това състояние.')}${rows.length > 300 ? `<p class="muted small">Показани са първите 300 от ${rows.length}.</p>` : ''}</section>`;
+    return render(c, { title: 'Преводи', active: 'translations', body });
+  });
+
+  // ---------- SEO ----------
+  app.get('/admin/seo', (c) => {
+    const S = seoAudit(ctx);
+    const lvl = { error: badge('Грешка', 'bad'), warn: badge('Предупреждение', 'warn'), info: badge('Информация') };
+    const bad = S.rows.filter((r) => r.issues.some((i) => i.level !== 'info'));
+    const body = `<div class="page-head"><h1>SEO проверка</h1></div>
+${S.indexable ? notice('warn', 'Индексирането от търсачки е <strong>разрешено</strong> (INDEXABLE).') : notice('', 'Индексирането от търсачки е <strong>забранено</strong> (noindex). Тази страница само проверява; не променя политиката – това е решение на собственика.')}
+<section class="stats"><div class="stat"><div class="n">${S.rows.length}</div><div class="l">Рецепти</div></div><div class="stat"><div class="n">${S.errors}</div><div class="l">Грешки</div></div><div class="stat"><div class="n">${S.warnings}</div><div class="l">Предупреждения</div></div><div class="stat"><div class="n">${S.clean}</div><div class="l">Без забележки</div></div></section>
+<section class="card"><h2>Рецепти със забележки (${bad.length})</h2><p class="muted small">Проверяват се: повтарящи се заглавия, дължина на заглавие и описание, снимки и alt, наличие на английски превод (hreflang). Адресът на сайта: <code>${esc(S.siteUrl)}</code>. Рецептурните структурирани данни се проверяват при сглобяване (<code>scripts/check-schema.mjs</code>).</p>
+${table(['Рецепта', 'Състояние', 'Забележки'], bad.slice(0, 200).map((r) => [`<a href="/admin/recipes/${esc(r.slug)}/edit">${esc(r.title || r.slug)}</a>`, esc(r.publication), `<ul class="plain">${r.issues.map((i) => `<li>${lvl[i.level]} ${esc(i.msg)}</li>`).join('')}</ul>`]), 'Няма забележки.')}
+${bad.length > 200 ? `<p class="muted small">Показани са първите 200 от ${bad.length}.</p>` : ''}</section>`;
+    return render(c, { title: 'SEO проверка', active: 'seo', body });
+  });
+
+  // ---------- Дубликати на снимки ----------
+  app.get('/admin/duplicates', (c) => {
+    const groups = duplicateGroups(ctx);
+    const total = ctx.db.get('SELECT COUNT(*) n FROM media_hashes').n;
+    const can = permissionsOf(c.get('user')).has('media.write');
+    const open = groups.filter((g) => !g.acknowledged);
+    const body = `<div class="page-head"><h1>Дубликати на снимки</h1>${can ? '<button type="button" class="btn" data-dup-scan>Сканирай снимките</button>' : ''}</div>
+${notice('', 'Това е <strong>само справка</strong> (сух преглед). Нищо не се изтрива автоматично. Точните дубликати се намират по SHA-256 на файла; визуално сходни снимки (перцептивен хеш) не се търсят.')}
+<p data-dup-progress class="muted" role="status">Хеширани снимки: <strong>${total}</strong>. ${total ? '' : 'Натиснете „Сканирай снимките“ – първото сканиране може да отнеме няколко минути.'}</p>
+<section class="card"><h2>Точни дубликати (${open.length} групи за преглед, ${groups.length - open.length} потвърдени като умишлени)</h2>
+${groups.length ? groups.map((g) => `<article class="card inner"><div class="meta"><code>${sha8(g.sha256)}…</code> · ${mb(g.size)} · ${g.files.length} копия ${g.sameRecipe ? badge('в една рецепта') : badge('в различни рецепти', 'warn')} ${g.acknowledged ? badge('Умишлен дубликат', 'ok') : ''}</div>
+<div class="btn-row" style="flex-wrap:wrap">${g.files.map((f) => { const [s, ...rest] = f.split('/'); return `<a href="/admin/recipes/${esc(s)}/edit"><img class="thumb" loading="lazy" src="/admin/media/thumb/${esc(s)}/${esc(rest.join('/'))}" alt="${esc(f)}"></a>`; }).join('')}</div>
+<ul>${g.files.map((f) => `<li><code>${esc(f)}</code></li>`).join('')}</ul>
+${can ? (g.acknowledged ? `<button class="btn small ghost" data-api="${A}/duplicates/${g.sha256}/ack" data-method="DELETE">Върни за преглед</button>` : `<button class="btn small secondary" data-api="${A}/duplicates/${g.sha256}/ack" data-body='{"note":"умишлен дубликат"}'>Запази и двете (умишлен дубликат)</button>`) : ''}</article>`).join('') : '<div class="empty">Няма намерени точни дубликати (или още не е сканирано).</div>'}</section>`;
+    return render(c, { title: 'Дубликати', active: 'duplicates', body });
+  });
+  app.post(`${A}/duplicates/scan`, (c) => c.json(scanHashes(ctx, { limit: 300 })));
+  app.get(`${A}/duplicates`, (c) => c.json({ groups: duplicateGroups(ctx) }));
+  app.post(`${A}/duplicates/:sha/ack`, async (c) => {
+    const b = await json(c); const r = acknowledgeDuplicate(ctx, c.req.param('sha'), b?.note, who(c).email);
+    if (r.error) return err(c, 404, r.error);
+    ctx.audit(who(c).email, 'media.duplicate.ack', c.req.param('sha').slice(0, 12), null, c.get('ip')); return c.json(r);
+  });
+  app.delete(`${A}/duplicates/:sha/ack`, (c) => { unacknowledgeDuplicate(ctx, c.req.param('sha')); ctx.audit(who(c).email, 'media.duplicate.unack', c.req.param('sha').slice(0, 12), null, c.get('ip')); return c.json({ ok: true }); });
+
+  // ---------- Резервни копия ----------
+  app.get('/admin/backups', (c) => {
+    const bk = listBackups(ctx);
+    const perms = permissionsOf(c.get('user'));
+    const kind = { full: 'Пълно', recovery: 'Възстановително', 'db-only': 'Само база' };
+    const body = `<div class="page-head"><h1>Резервни копия</h1></div>
+<section class="card"><h2>Ново копие</h2>
+<form data-backup-form class="btn-row" style="align-items:center;flex-wrap:wrap">
+  <label><input type="checkbox" name="withContent" checked> Рецепти, превод, таксономия и снимки на сайта</label>
+  <label><input type="checkbox" name="withOriginals"> Оригинални снимки (по-голямо)</label>
+  <button class="btn" type="submit">Направи копие</button></form>
+<p class="muted small">Винаги се включват базата (оценки, коментари, потребители, ревизии) и ключът. Всеки файл се записва със SHA-256 в манифест; копието се проверява веднага след създаването. Копията са в частна папка на сървъра – не се достъпват по публичен адрес. <strong>За защита от загуба на сървъра копията трябва да се пазят и на друго място</strong> – това е действие на собственика (виж docs/admin/10).</p></section>
+<section class="card"><h2>История</h2>${table(['Копие', 'Вид', 'Кога', 'Размер', 'Съдържа', '~Действия'], bk.map((b) => [
+      `<code>${esc(b.name)}</code>`, esc(kind[b.kind]), fmtDate(b.at), mb(b.bytes),
+      `${b.withContent ? 'рецепти' + (b.recipes != null ? ` (${b.recipes})` : '') : ''}${b.withContent && b.withOriginals ? ', ' : ''}${b.withOriginals ? 'оригинали' : ''}${!b.withContent && !b.withOriginals ? 'само база' : ''}`,
+      `<div class="btn-row">${b.kind === 'db-only' ? '' : `<button class="btn small ghost" data-backup-verify="${esc(b.name)}">Провери цялостта</button>`}${perms.has('backup.restore') && b.withContent ? `<button class="btn small danger" data-backup-restore="${esc(b.name)}">Върни рецептите…</button>` : ''}</div>`,
+    ]), 'Още няма копия.')}</section>
+${perms.has('backup.restore') ? `<section class="card"><h2>Възстановяване</h2><p>„Върни рецептите“ заменя <strong>рецептите, превода, таксономията и снимките на сайта</strong> с тези от копието. Преди това автоматично се прави възстановително копие на сегашното състояние (виж реда „Възстановително“). Базата (потребители, оценки, коментари) <strong>не се възстановява от тук</strong> – това става от командния ред при спрян сървър: <code>cms:cli restore &lt;папка&gt;</code>. Препоръчително е възстановяването да се изпробва първо в тестова среда.</p></section>` : ''}`;
+    return render(c, { title: 'Резервни копия', active: 'backups', body });
+  });
+  app.post(`${A}/backups`, async (c) => {
+    const b = (await json(c)) ?? {};
+    const r = createBackup(ctx, { withContent: !!b.withContent, withOriginals: !!b.withOriginals });
+    const v = verifyBackup(r.dir);
+    ctx.audit(who(c).email, 'backup.create', path.basename(r.dir), JSON.stringify({ content: !!b.withContent, originals: !!b.withOriginals, ok: v.ok }), c.get('ip'));
+    return c.json({ ok: v.ok, name: path.basename(r.dir), problems: v.problems }, v.ok ? 201 : 500);
+  });
+  app.post(`${A}/backups/:name/verify`, (c) => {
+    const n = c.req.param('name'); if (!BACKUP_NAME_RE.test(n)) return err(c, 404, 'Копието не е намерено.');
+    const dir = path.join(ctx.paths.backups, n); if (!fs.existsSync(dir)) return err(c, 404, 'Копието не е намерено.');
+    const v = verifyBackup(dir);
+    ctx.audit(who(c).email, 'backup.verify', n, String(v.ok), c.get('ip'));
+    return c.json({ ok: v.ok, problems: v.problems });
+  });
+  app.post(`${A}/backups/:name/restore-content`, async (c) => {
+    const n = c.req.param('name'); const b = (await json(c)) ?? {};
+    if (!BACKUP_NAME_RE.test(n) || !fs.existsSync(path.join(ctx.paths.backups, n))) return err(c, 404, 'Копието не е намерено.');
+    if (b.confirm !== n) return err(c, 400, 'Потвърждението не съвпада с името на копието.');
+    if (runningJob(ctx)) return err(c, 409, 'Тече публикуване на сайта – изчакайте го да приключи.');
+    try {
+      const r = restoreContent(ctx, path.join(ctx.paths.backups, n));
+      ctx.audit(who(c).email, 'backup.restore.content', n, path.basename(r.recovery), c.get('ip'));
+      return c.json({ ok: true, recovery: path.basename(r.recovery) });
+    } catch (e) { return err(c, 422, String(e.message)); }
+  });
+
+  // ---------- Внос / износ ----------
+  app.get('/admin/import', (c) => {
+    const body = `<div class="page-head"><h1>Внос и износ</h1></div>
+<section class="card"><h2>Внос на рецепти</h2>
+${notice('', 'Внесените рецепти <strong>винаги са чернови</strong> – нищо не се публикува автоматично, а рецепти със същия адрес <strong>не се презаписват</strong>. Първо се прави сух преглед, после – запис. <strong>Снимки не се внасят</strong> (качват се след това от галерията); ZIP пакети с рецепти и снимки още не се поддържат.')}
+<form data-import-form>
+  <div class="field"><label for="fmt">Формат</label><select id="fmt" name="format"><option value="json">JSON</option><option value="csv">CSV</option><option value="md">Markdown (frontmatter)</option></select></div>
+  <div class="field"><label for="file">Файл</label><input id="file" type="file" accept=".json,.csv,.md,.txt,text/*,application/json"></div>
+  <div class="field"><label for="txt">…или поставете текста</label><textarea id="txt" name="text" rows="8" spellcheck="false"></textarea></div>
+  <div class="btn-row"><button class="btn secondary" type="submit" data-mode="dry">Сух преглед</button><button class="btn" type="submit" data-mode="commit" disabled>Внеси като чернови</button></div>
+</form><div data-import-result aria-live="polite"></div>
+<p><a href="${A}/import/template.csv" download>Свали шаблон (CSV)</a></p></section>
+<section class="card"><h2>Износ</h2><p>Свалете всички рецепти (само български текст и метаданни, без снимките) като един JSON файл – подходящ за внос обратно или за преглед.</p>
+<p><a class="btn secondary" href="${A}/export/recipes.json" download>Свали всички рецепти (JSON)</a></p>
+<p class="muted small">Отделна рецепта: <code>${A}/recipes/&lt;адрес&gt;/export</code>.За пълно копие със снимки – <a href="/admin/backups">Резервни копия</a>.</p></section>`;
+    return render(c, { title: 'Внос и износ', active: 'import', body });
+  });
+  app.get(`${A}/import/template.csv`, (c) => c.body('﻿' + CSV_TEMPLATE, 200, { 'content-type': 'text/csv; charset=utf-8', 'content-disposition': 'attachment; filename="recipes-template.csv"', 'cache-control': 'no-store' }));
+  const exportOne = (slug) => { const r = readRecipe(ctx, slug); return r && !r.error ? { slug, data: r.data, body: r.body } : null; };
+  app.get(`${A}/recipes/:slug/export`, (c) => {
+    const slug = c.req.param('slug'); const e = SLUG_RE.test(slug) ? exportOne(slug) : null;
+    if (!e) return err(c, 404, 'Рецептата не е намерена.');
+    return c.body(JSON.stringify(e, null, 1), 200, { 'content-type': 'application/json; charset=utf-8', 'content-disposition': `attachment; filename="${slug}.json"`, 'cache-control': 'no-store' });
+  });
+  app.get(`${A}/export/recipes.json`, (c) => {
+    const all = slugs(ctx).map(exportOne).filter(Boolean);
+    ctx.audit(who(c).email, 'recipes.export', null, String(all.length), c.get('ip'));
+    return c.body(JSON.stringify({ exportedAt: new Date().toISOString(), count: all.length, recipes: all }), 200, { 'content-type': 'application/json; charset=utf-8', 'content-disposition': 'attachment; filename="recipes.json"', 'cache-control': 'no-store' });
+  });
+  app.post(`${A}/import`, bodyLimit({ maxSize: 5 * 1024 * 1024, onError: (c) => err(c, 413, 'Файлът е твърде голям (до 4 MB).') }), async (c) => {
+    const b = await json(c);
+    if (!b) return err(c, 400, 'Невалидна заявка.');
+    if (runningJob(ctx)) return err(c, 409, 'Тече публикуване на сайта – изчакайте го да приключи.');
+    let items; try { items = parseItems(b.format, b.text); } catch (e) { return err(c, 422, String(e.message)); }
+    if (b.dryRun !== false) return c.json({ dryRun: true, plan: planImport(ctx, items) });
+    const r = commitImport(ctx, items, { userId: who(c).id, actor: who(c).email, ip: c.get('ip') });
+    return c.json({ dryRun: false, plan: r.plan, created: r.created }, 201);
+  });
+
+  // ---------- Медийна библиотека ----------
+  app.get('/admin/media/library', (c) => {
+    const q = c.req.query();
+    const all = libraryItems(ctx);
+    const items = filterLibrary(all, { q: q.q ?? '', category: q.category ?? '', ext: q.ext ?? '', flag: q.flag ?? '' });
+    const pages = Math.max(1, Math.ceil(items.length / PER_PAGE));
+    const page = Math.min(pages, Math.max(1, parseInt(q.page, 10) || 1));
+    const slice = items.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+    const cats = [...new Set(all.map((i) => i.category).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'bg'));
+    const exts = [...new Set(all.map((i) => i.ext))].sort();
+    const sel = (name, val, opts) => `<select name="${name}" aria-label="${name}"><option value="">${opts[0]}</option>${opts.slice(1).map((o) => { const [v, l] = Array.isArray(o) ? o : [o, o]; return `<option value="${esc(v)}"${val === v ? ' selected' : ''}>${esc(l)}</option>`; }).join('')}</select>`;
+    const flags = [['noalt', 'Без описание (alt)'], ['placeholder', 'Чакат описание'], ['cover', 'Заглавни'], ['step', 'Към стъпка'], ['plain', 'Само в галерията']];
+    const href = (p) => `/admin/media/library?${new URLSearchParams({ ...(q.q ? { q: q.q } : {}), ...(q.category ? { category: q.category } : {}), ...(q.ext ? { ext: q.ext } : {}), ...(q.flag ? { flag: q.flag } : {}), page: String(p) })}`;
+    const body = `<div class="page-head"><h1>Медийна библиотека</h1><div class="btn-row"><a class="btn secondary" href="/admin/media">По рецепти</a><a class="btn secondary" href="/admin/media/trash">Кошче</a><a class="btn secondary" href="/admin/duplicates">Дубликати</a></div></div>
+<form method="get" class="btn-row" role="search" style="flex-wrap:wrap;align-items:center"><input type="search" name="q" value="${esc(q.q ?? '')}" placeholder="Рецепта или файл" aria-label="Търсене">
+${sel('category', q.category ?? '', ['Всички категории', ...cats])}${sel('ext', q.ext ?? '', ['Всички формати', ...exts])}${sel('flag', q.flag ?? '', ['Всички', ...flags])}<button class="btn" type="submit">Филтрирай</button></form>
+<p class="muted" role="status">${plural(items.length, 'снимка', 'снимки')} от общо ${all.length}. Страница ${page} от ${pages}.</p>
+<div class="photo-grid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:.75rem">${slice.map((i) => `<figure class="card" style="margin:0;padding:.5rem">
+<a href="/admin/recipes/${esc(i.slug)}/edit#photos"><img loading="lazy" src="/admin/media/thumb/${esc(i.slug)}/${esc(i.file)}" alt="${esc(i.alt && !i.placeholder ? i.alt : i.file)}" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px"></a>
+<figcaption class="small"><strong>${esc(i.title)}</strong><br><code>${esc(i.file)}</code><br>${i.isCover ? badge('Заглавна', 'ok') : ''}${i.step ? badge('Стъпка ' + i.step, 'info') : ''}${i.noAlt ? badge('Без alt', 'bad') : i.placeholder ? badge('Чака alt', 'warn') : ''}${i.publication !== 'published' ? badge(i.publication === 'draft' ? 'Чернова' : 'Архив') : ''}</figcaption></figure>`).join('')}</div>
+${items.length ? '' : '<div class="empty">Няма снимки по тези филтри.</div>'}
+${pages > 1 ? `<nav class="pager" aria-label="Страници">${page > 1 ? `<a class="btn small ghost" href="${href(page - 1)}">← Назад</a>` : ''}<span class="muted">Страница ${page} от ${pages}</span>${page < pages ? `<a class="btn small ghost" href="${href(page + 1)}">Напред →</a>` : ''}</nav>` : ''}`;
+    return render(c, { title: 'Медийна библиотека', active: 'media', body });
+  });
+
+  // ---------- Кошче за снимки ----------
+  app.get('/admin/media/trash', (c) => {
+    const items = listTrash(ctx);
+    const perms = permissionsOf(c.get('user'));
+    const body = `<div class="page-head"><h1>Кошче за снимки</h1><a class="btn secondary" href="/admin/media/library">← Библиотека</a></div>
+${notice('', 'Изтритите от галерията снимки се пазят тук. „Върни“ ги слага обратно в рецептата с временно описание (трябва да се попълни преди публикуване). Окончателното изтриване е необратимо и е позволено само на роли с право за изтриване.')}
+<section class="card">${table(['Рецепта', 'Файл', 'Изтрита', 'Размер', '~Действия'], items.map((i) => [
+      i.recipeExists ? `<a href="/admin/recipes/${esc(i.slug)}/edit">${esc(i.slug)}</a>` : `${esc(i.slug)} ${badge('няма рецепта', 'bad')}`, `<code>${esc(i.file)}</code>`, fmtDate(i.at), mb(i.bytes),
+      `<div class="btn-row">${perms.has('media.write') && i.recipeExists ? `<button class="btn small" data-api="${A}/media/trash/restore" data-body='${esc(JSON.stringify({ slug: i.slug, name: i.name }))}'>Върни</button>` : ''}${perms.has('recipes.delete') ? `<button class="btn small danger" data-api="${A}/media/trash" data-method="DELETE" data-body='${esc(JSON.stringify({ slug: i.slug, name: i.name }))}' data-confirm="Да се изтрие ли окончателно „${esc(i.file)}“? Това не може да се върне.">Изтрий окончателно</button>` : ''}</div>`,
+    ]), 'Кошчето е празно.')}</section>`;
+    return render(c, { title: 'Кошче', active: 'media', body });
+  });
+  app.post(`${A}/media/trash/restore`, async (c) => {
+    const b = await json(c); if (!b) return err(c, 400, 'Невалидна заявка.');
+    if (runningJob(ctx)) return err(c, 409, 'Тече публикуване на сайта – изчакайте го да приключи.');
+    const r = restoreTrashed(ctx, String(b.slug ?? ''), String(b.name ?? ''), who(c).id);
+    if (r.error) return err(c, r.status, r.error);
+    ctx.audit(who(c).email, 'media.restore', `${r.slug}/${r.file}`, null, c.get('ip')); return c.json(r);
+  });
+  app.delete(`${A}/media/trash`, async (c) => {
+    const b = await json(c); if (!b) return err(c, 400, 'Невалидна заявка.');
+    const r = purgeTrashed(ctx, String(b.slug ?? ''), String(b.name ?? ''));
+    if (r.error) return err(c, r.status, r.error);
+    ctx.audit(who(c).email, 'media.purge', `${b.slug}/${b.name}`, null, c.get('ip')); return c.json(r);
+  });
+}

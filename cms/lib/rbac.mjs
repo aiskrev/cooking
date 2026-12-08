@@ -15,7 +15,7 @@
 //   community.moderate  коментари и оценки
 //   audit.read        журнал на действията
 //   backup.create     резервно копие на базата
-//   backup.restore    (само чрез командния ред; в уеб интерфейса няма възстановяване)
+//   backup.restore    възстановяване на рецептите от копие (с потвърждение; базата – само чрез командния ред)
 //   users.manage      потребители и роли на администрацията, прекратяване на чужди сесии
 //   settings.read     системни настройки (без тайни)
 export const ROLES = {
@@ -70,6 +70,18 @@ export const ROUTES = [
   R('GET', /^\/admin\/api\/audit$/, 'audit.read'),
   // резервно копие
   R('POST', /^\/admin\/api\/backup$/, 'backup.create'),
+  R('GET', /^\/admin\/backups$/, 'backup.create'),
+  R('POST', /^\/admin\/api\/backups\/[^/]+\/restore-content$/, 'backup.restore'),
+  R('*', /^\/admin\/api\/backups(\/.*)?$/, 'backup.create'),
+  // справки и SEO проверка (само четене)
+  R('GET', /^\/admin\/(reports|seo|translations)$/, 'recipes.read'),
+  // дубликати на снимки
+  R('GET', /^\/admin\/duplicates$/, 'media.read'),
+  R('GET', /^\/admin\/api\/duplicates$/, 'media.read'),
+  R('*', /^\/admin\/api\/duplicates(\/.*)?$/, 'media.write'),
+  // внос и износ
+  R('GET', /^\/admin\/api\/export(\/.*)?$/, 'recipes.read'),
+  R('*', /^\/admin\/(api\/)?import(\/.*)?$/, 'recipes.write'),
   // публикуване на сайта
   R('GET', /^\/admin\/publish$/, 'site.read'),
   R('GET', /^\/admin\/api\/publish\/status$/, 'site.read'),
@@ -82,6 +94,9 @@ export const ROUTES = [
   R('GET', /^\/admin\/api\/(taxonomy|cuisines|categories)(\/.*)?$/, 'taxonomy.read'),
   R('POST', /^\/admin\/api\/taxonomy\/translate$/, 'translations.write'),
   R('*', /^\/admin\/api\/(taxonomy|cuisines|categories)(\/.*)?$/, 'taxonomy.write'),
+  // кошче за снимки
+  R('POST', /^\/admin\/api\/media\/trash\/restore$/, 'media.write'),
+  R('DELETE', /^\/admin\/api\/media\/trash$/, 'recipes.delete'),
   // медия
   R('GET', /^\/admin\/media(\/.*)?$/, 'media.read'),
   R('GET', /^\/admin\/api\/media(\/.*)?$/, 'media.read'),

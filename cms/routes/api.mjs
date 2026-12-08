@@ -5,7 +5,7 @@ import { bodyLimit } from 'hono/body-limit';
 import {
   slugs, readRecipe, normalize, validate, writeRecipe, recordRevision, listRevisions, getRevision, listPhotoFiles, photoDir, contentHash, vocabulary, PUBLICATIONS, PLACEHOLDER_ALT, SLUG_RE,
 } from '../lib/recipes.mjs';
-import { processUpload, trashPhoto, restoreFromTrash, applyCrop } from '../lib/media.mjs';
+import { processUpload, trashPhoto, restoreFromTrash, applyCrop, applyRotation } from '../lib/media.mjs';
 import { startBuild, activateRelease, runningJob, readLogTail } from '../lib/publish.mjs';
 import { moderate, adminReply, blockActorOf, unblockActor, dismissReports, setRatingStatus } from '../lib/community.mjs';
 import { startTotpSetup, enableTotp, disableTotp, changePassword, verifyPassword, destroyOtherSessions, checkSecondFactor } from '../lib/auth.mjs';
@@ -305,6 +305,18 @@ export function registerApi(app, ctx) {
     if (out.error) return err(c, 422, out.error);
     ctx.audit(who(c).email, 'media.crop', `${r.slug}/${file}`, null, c.get('ip'));
     return c.json({ ok: true, width: out.width, height: out.height, v: Date.now() });
+  });
+
+  app.post(`${A}/recipes/:slug/media/:file/rotate`, async (c) => {
+    const bz = busy(c); if (bz) return bz;
+    const [r, e] = loadOr404(c); if (e) return e;
+    const file = c.req.param('file');
+    if (!listPhotoFiles(ctx, r.slug).includes(file)) return err(c, 404, 'Снимката не е намерена.');
+    const input = await json(c);
+    const out = await applyRotation(ctx, r.slug, file, Number(input?.rotation));
+    if (out.error) return err(c, 422, out.error);
+    ctx.audit(who(c).email, 'media.rotate', `${r.slug}/${file}`, String(out.rotation), c.get('ip'));
+    return c.json({ ok: true, rotation: out.rotation, width: out.width, height: out.height, v: Date.now() });
   });
 
   app.delete(`${A}/recipes/:slug/media/:file`, async (c) => {
