@@ -1,20 +1,24 @@
 // Общо оформление на страниците на администрацията (сървърно изобразяване, без вграден JavaScript – CSP позволява само 'self').
 import { esc, jsonForHtml } from '../lib/util.mjs';
 
+// [адрес, текст, ключ, необходимо право (null = за всички)]
 const NAV = [
-  ['/admin', 'Табло', 'dashboard'],
-  ['/admin/recipes', 'Рецепти', 'recipes'],
-  ['/admin/recipes/new', 'Нова рецепта', 'new'],
-  ['/admin/media', 'Медия', 'media'],
-  ['/admin/categories', 'Категории', 'categories'],
-  ['/admin/comments', 'Коментари', 'comments'],
-  ['/admin/ratings', 'Оценки', 'ratings'],
-  ['/admin/publish', 'Публикуване', 'publish'],
-  ['/admin/settings', 'Настройки', 'settings'],
+  ['/admin', 'Табло', 'dashboard', null],
+  ['/admin/recipes', 'Рецепти', 'recipes', 'recipes.read'],
+  ['/admin/recipes/new', 'Нова рецепта', 'new', 'recipes.write'],
+  ['/admin/media', 'Медия', 'media', 'media.read'],
+  ['/admin/categories', 'Категории', 'categories', 'taxonomy.read'],
+  ['/admin/cuisines', 'Кухни', 'cuisines', 'taxonomy.read'],
+  ['/admin/comments', 'Коментари', 'comments', 'community.moderate'],
+  ['/admin/ratings', 'Оценки', 'ratings', 'community.moderate'],
+  ['/admin/publish', 'Публикуване', 'publish', 'site.read'],
+  ['/admin/users', 'Потребители', 'users', 'users.manage'],
+  ['/admin/audit', 'Журнал', 'audit', 'audit.read'],
+  ['/admin/settings', 'Настройки и сигурност', 'settings', null],
 ];
 
-export function layout({ title, body, user, csrf, active, scripts = [], badges = {}, data = null, wide = false }) {
-  const nav = NAV.map(([href, label, key]) => {
+export function layout({ title, body, user, csrf, active, scripts = [], badges = {}, data = null, wide = false, perms = null }) {
+  const nav = NAV.filter(([, , , need]) => !need || !perms || perms.has(need)).map(([href, label, key]) => {
     const n = badges[key];
     return `<li><a href="${href}"${active === key ? ' aria-current="page"' : ''}><span>${esc(label)}</span>${n ? `<span class="count" aria-label="${n} чакащи">${n}</span>` : ''}</a></li>`;
   }).join('');

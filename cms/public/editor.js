@@ -1,5 +1,6 @@
 // Редактор на рецепти: основни данни, съставки и стъпки с подреждане, снимки (качване, подреждане, изрязване), публикуване, ревизии.
 import { api, ApiError, toast, confirmDialog, promptDialog, el } from '/admin/assets/admin.js';
+import { mountGallery } from '/admin/assets/gallery.js';
 
 const P = JSON.parse(document.getElementById('page-data').textContent);
 const root = document.getElementById('editor-root');
@@ -70,6 +71,26 @@ function chips(label, key, vocabList, hint) {
   box.append(el('label', { for: input.id }, label), input, dl, list, hint ? el('div', { class: 'hint' }, hint) : null);
   draw(); return box;
 }
+/** Световни кухни на рецептата (отделен модул от категориите). Записва се веднага и чака публикуване на сайта като всяка промяна. */
+function cuisinePicker() {
+  const box = el('fieldset', { class: 'field cuisines-pick' }, el('legend', {}, 'Световни кухни (произход на ястието)'));
+  if (S.isNew) { box.append(el('div', { class: 'hint' }, 'Запазете рецептата, за да ѝ зададете кухня.')); return box; }
+  const list = el('div', { class: 'chips', role: 'group', 'aria-label': 'Кухни' });
+  box.append(list, el('div', { class: 'hint' }, 'Нови кухни се добавят от раздел „Кухни“. Промяната се записва веднага; на сайта се вижда след публикуване.'));
+  api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/cuisines`, { method: 'GET' }).then((r) => {
+    let cur = new Set(r.assigned);
+    list.replaceChildren(...r.available.map((c) => {
+      const cb = el('input', { type: 'checkbox', checked: cur.has(c.id), 'data-cuisine': c.id });
+      cb.addEventListener('change', async () => {
+        const next = new Set(cur); cb.checked ? next.add(c.id) : next.delete(c.id);
+        try { await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/cuisines`, { method: 'PUT', json: { cuisines: [...next] } }); cur = next; toast('Кухните са записани.'); }
+        catch (e) { cb.checked = !cb.checked; toast(e.message, true); }
+      });
+      return el('label', { class: 'check' }, cb, c.bg);
+    }));
+  }).catch((e) => list.append(el('span', { class: 'muted small' }, e.message)));
+  return box;
+}
 function section(sid, title, ...kids) { return el('section', { class: 'card', id: sid, 'aria-labelledby': sid + '-h' }, el('h2', { id: sid + '-h' }, title), ...kids); }
 const iconBtn = (label, symbol, fn, extra = {}) => el('button', { type: 'button', class: 'icon-btn', 'aria-label': label, title: label, onclick: fn, ...extra }, symbol);
 
@@ -110,8 +131,9 @@ function basics() {
       field('Раздел', select('collection', ENUM.collections)),
       field('Категория (вид ястие)', Object.assign(text('category', { list: catDl }), {}), null),
       field('Трудност', select('difficulty', Object.fromEntries(ENUM.difficulties.map((x) => [x, x])), { empty: '— не е посочена —' })),
-      field('Кухня', text('cuisine'))),
+      field('Вид кухня (свободен текст)', text('cuisine'))),
     el('datalist', { id: catDl }, (P.vocab.categories || []).map((v) => el('option', { value: v.name }))),
+    cuisinePicker(),
     chips('Начин на готвене (техника)', 'method', P.vocab.methods, 'Например: Печене, Задушаване. Натиснете Enter за добавяне.'),
     chips('Етикети', 'tags', P.vocab.tags),
     el('div', { class: 'row' }, field('Подготовка (мин)', text('prepTime', { type: 'number' })), field('Готвене (мин)', text('cookTime', { type: 'number' })), field('Почивка (мин)', text('restTime', { type: 'number' })), field('Порции', text('servings', { type: 'number' }))),
@@ -254,16 +276,17 @@ function photos() {
       grid.append(el('li', { class: 'pcard', 'data-file': f },
         el('img', { src: thumbUrl(f), alt: m.alt || '', loading: 'lazy' }),
         el('div', { class: 'pbody' },
-          el('div', { class: 'pbtns' }, el('span', { class: 'handle', 'aria-hidden': 'true', title: 'Влачете за подреждане' }, '⋮⋮'), el('span', { class: 'muted small' }, `№ ${i + 1}`), badge,
+          el('div', { class: 'pbtns' }, el('span', { class: 'handle', 'aria-hidden': 'true', title: 'Влачете за подреждане' }, '⋮⋮'), el('span', { class: 'muted small' }, `№ ${String(i + 1).padStart(2, '0')}`), badge,
             iconBtn('Премести назад', '◀', () => { const l = sortedFiles(); move(l, i, i - 1); renumber(l); markDirty(); draw(); }),
             iconBtn('Премести напред', '▶', () => { const l = sortedFiles(); move(l, i, i + 1); renumber(l); markDirty(); draw(); })),
           alt, cap, prov,
-          el('label', { class: 'check' }, cover, 'Заглавна снимка'), el('label', { class: 'check' }, car, 'Във фото-историята'), stepSel,
+          el('label', { class: 'check' }, cover, 'Заглавна снимка (герой)'), stepSel,
           el('div', { class: 'pbtns' }, el('button', { type: 'button', class: 'btn small ghost', onclick: () => cropDialog(f) }, S.crops[f] ? 'Изрязване ✓' : 'Изрежи'),
             el('button', { type: 'button', class: 'btn small danger', onclick: () => removePhoto(f) }, 'Изтрий')))));
     });
     if (!list.length) grid.append(el('li', { class: 'empty' }, S.isNew ? 'Първо запазете рецептата като чернова – после можете да качвате снимки.' : 'Още няма снимки. Плъзнете файлове тук или ги изберете.'));
     sortable(grid, 'photos', list, () => { renumber(list); draw(); });
+    S.gallery?.draw();
   };
   S.redrawPhotos = draw;
 
@@ -305,7 +328,7 @@ function photos() {
       for (const res of r.results) if (res.ok && r.data.photos[res.file]) S.d.photos[res.file] = r.data.photos[res.file];
       if (!S.d.cover && r.data.cover) S.d.cover = r.data.cover;
       S.files = r.files; S.mtime = r.mtime; S.v = Date.now();
-      draw(); S.redrawSteps?.();
+      draw(); S.redrawSteps?.(); S.gallery?.sync();
       toast(ok ? `Качени снимки: ${ok}.` : 'Нито една снимка не е приета.', !ok);
     };
     xhr.send(fd);
@@ -318,7 +341,7 @@ function photos() {
       S.files = r.files; S.mtime = r.mtime; delete S.d.photos[f]; delete S.crops[f];
       if (S.d.cover === f) S.d.cover = ''; if (S.d.carousel) S.d.carousel = S.d.carousel.filter((x) => x !== f);
       S.d.steps.forEach((s) => { if (s.photo === f) s.photo = ''; });
-      draw(); S.redrawSteps?.(); toast('Снимката е изтрита.');
+      draw(); S.redrawSteps?.(); S.gallery?.sync(); toast('Снимката е изтрита.');
     } catch (err) { toast(err.message, true); }
   }
 
@@ -358,8 +381,10 @@ function photos() {
   }
 
   draw();
-  wrap.append(dz, upl, grid);
-  return section('photos', 'Снимки', el('p', { class: 'muted small' }, 'Подредбата тук определя реда в „Още снимки“. Описанието (alt) е задължително и се чете от екранни четци. Снимките със снимка към стъпка се показват при самата стъпка.'), wrap);
+  S.gallery = S.isNew ? null : mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumber, markDirty, redrawCards: () => draw(), thumbUrl });
+  if (S.gallery) draw();
+  wrap.append(dz, upl, ...(S.gallery ? [el('h3', {}, 'Подредба'), S.gallery.root] : []), el('h3', {}, 'Описания, роли и стъпки'), grid);
+  return section('photos', 'Снимки', el('p', { class: 'muted small' }, 'Редът на снимките определя фото-историята на страницата на рецептата. Заглавната снимка се показва като главна и е първа в историята. Описанието (alt) е задължително и се чете от екранни четци.'), wrap);
 }
 
 // ---------- Публикуване, ревизии, проверка ----------

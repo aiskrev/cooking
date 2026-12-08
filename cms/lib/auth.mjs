@@ -61,7 +61,8 @@ export async function attemptLogin(ctx, { email, password, ip }) {
   const lock = lockedUntil(ctx, [ipKey, emailKey]);
   if (lock) return { ok: false, locked: true, until: lock };
   const user = emailNorm ? ctx.db.get('SELECT * FROM admin_users WHERE email = ?', emailNorm) : null;
-  const valid = user ? await verifyPassword(user.password_hash, String(password || '')) : (await dummyVerify(String(password || '')), false);
+  let valid = user ? await verifyPassword(user.password_hash, String(password || '')) : (await dummyVerify(String(password || '')), false);
+  if (valid && user.status !== 'active') valid = false; // изключен акаунт: същият отговор като при грешна парола
   if (!valid) {
     recordFailure(ctx, ipKey); recordFailure(ctx, emailKey);
     ctx.audit(emailNorm || 'неизвестен', 'login.failed', null, null, ip);
@@ -78,7 +79,7 @@ export async function createOwner(ctx, { email, name, password }) {
   const bad = validatePassword(password, e);
   if (bad) throw new Error(bad);
   if (ctx.db.get('SELECT id FROM admin_users LIMIT 1')) throw new Error('Вече има администратор. Нов се създава само с командата reset-owner.');
-  const id = ctx.db.run('INSERT INTO admin_users (email, display_name, password_hash, created_at) VALUES (?, ?, ?, ?)',
+  const id = ctx.db.run("INSERT INTO admin_users (email, display_name, password_hash, role, status, can_publish, created_at) VALUES (?, ?, ?, 'owner', 'active', 1, ?)",
     e, (name || e.split('@')[0]).slice(0, 60), await hashPassword(password), Date.now()).id;
   ctx.audit('system', 'owner.created', e);
   return id;
@@ -100,8 +101,9 @@ export function getSession(ctx, token) {
   if (!token || typeof token !== 'string' || token.length > 200) return null;
   const id = sha256(token);
   const s = ctx.db.get(
-    `SELECT s.*, u.email, u.display_name, u.totp_enabled, u.role FROM admin_sessions s JOIN admin_users u ON u.id = s.user_id WHERE s.id = ?`, id);
+    `SELECT s.*, u.email, u.display_name, u.totp_enabled, u.role, u.status, u.can_publish, u.must_change_password FROM admin_sessions s JOIN admin_users u ON u.id = s.user_id WHERE s.id = ?`, id);
   if (!s) return null;
+  if (s.status !== 'active') { ctx.db.run('DELETE FROM admin_sessions WHERE id = ?', id); return null; }
   const t = Date.now();
   const idle = s.mfa_verified ? ctx.config.session.idleMs : 10 * 60e3; // на междинна стъпка (MFA) – 10 минути
   if (t > s.expires_at || t - s.last_seen_at > idle) { ctx.db.run('DELETE FROM admin_sessions WHERE id = ?', id); return null; }
@@ -179,6 +181,6 @@ export async function changePassword(ctx, userId, current, next) {
   if (!u || !(await verifyPassword(u.password_hash, String(current || '')))) return { ok: false, error: 'Текущата парола не е вярна.' };
   const bad = validatePassword(next, u.email);
   if (bad) return { ok: false, error: bad };
-  ctx.db.run('UPDATE admin_users SET password_hash = ? WHERE id = ?', await hashPassword(next), userId);
+  ctx.db.run('UPDATE admin_users SET password_hash = ?, must_change_password = 0 WHERE id = ?', await hashPassword(next), userId);
   return { ok: true };
 }

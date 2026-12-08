@@ -103,7 +103,8 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
   const logPath = path.join(ctx.paths.logs, `build-${id}.log`);
   const jobId = ctx.db.run('INSERT INTO build_jobs (status, stage, started_at, release_id, log_path, triggered_by) VALUES (?, ?, ?, ?, ?, ?)', 'running', 'старт', Date.now(), id, logPath, userId ?? null).id;
   const manifest = currentManifest(ctx); // снимка на съдържанието в момента на стартиране
-  ctx.audit('admin', 'publish.start', id, { jobId });
+  const actor = userId ? (ctx.db.get('SELECT email FROM admin_users WHERE id = ?', userId)?.email ?? 'admin') : 'system';
+  ctx.audit(actor, 'publish.start', id, { jobId });
   (async () => {
     fs.mkdirSync(ctx.config.releasesDir, { recursive: true });
     const logFd = fs.openSync(logPath, 'a');
@@ -135,7 +136,7 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
           id, Date.now(), userId ?? null, 'build', Object.keys(manifest).length, JSON.stringify(manifest), note || null);
         pruneReleases(ctx);
         ctx.db.run("UPDATE build_jobs SET status = 'succeeded', stage = 'готово', finished_at = ? WHERE id = ?", Date.now(), jobId);
-        ctx.audit('admin', 'publish.ok', id, { recipes: Object.keys(manifest).length });
+        ctx.audit(actor, 'publish.ok', id, { recipes: Object.keys(manifest).length });
       }
     } catch (e) {
       error = 'Неочаквана грешка: ' + e.message;
@@ -146,7 +147,7 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
     if (error) {
       fs.rmSync(stage, { recursive: true, force: true });
       ctx.db.run("UPDATE build_jobs SET status = 'failed', finished_at = ?, error = ? WHERE id = ?", Date.now(), error, jobId);
-      ctx.audit('admin', 'publish.failed', id, { error });
+      ctx.audit(actor, 'publish.failed', id, { error });
     }
   })();
   return { jobId, releaseId: id };
@@ -166,12 +167,12 @@ function pointCurrent(ctx, id) {
   fs.renameSync(tmpLink, path.join(root, CURRENT));
 }
 
-export function activateRelease(ctx, id) {
+export function activateRelease(ctx, id, actor = 'admin') {
   const r = ctx.db.get('SELECT * FROM site_releases WHERE id = ? AND removed_at IS NULL', id);
   if (!r || !fs.existsSync(path.join(ctx.config.releasesDir, id, 'index.html'))) return { error: 'Тази версия не е налична на диска.' };
   if (runningJob(ctx)) return { error: 'Тече сглобяване. Изчакайте го да приключи.' };
   pointCurrent(ctx, id);
-  ctx.audit('admin', 'publish.rollback', id);
+  ctx.audit(actor, 'publish.rollback', id);
   return { ok: true };
 }
 

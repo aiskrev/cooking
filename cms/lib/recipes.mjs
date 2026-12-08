@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
 import { sha256 } from './crypto.mjs';
+import { assignmentsOf } from './cuisine-store.mjs';
 
 export const SLUG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 export const COLLECTIONS = { traditional: 'Традиционна кухня', 'fine-dining': 'Съвременна авторска кухня' };
@@ -58,6 +59,8 @@ export function contentHash(ctx, slug) {
   const enFile = path.join(dirOf(ctx, slug), 'index.en.md');
   if (fs.existsSync(enFile)) parts.push('EN:' + fs.readFileSync(enFile, 'utf8').replace(/\r\n/g, '\n'));
   for (const f of listPhotoFiles(ctx, slug)) parts.push(f + ':' + fs.statSync(path.join(photoDir(ctx, slug), f)).size);
+  const cu = assignmentsOf(ctx, slug); // кухните са част от рецептата: промяната им също „чака публикуване“
+  if (cu.length) parts.push('CU:' + [...cu].sort().join(','));
   return sha256(parts.join('\n')).slice(0, 20);
 }
 
@@ -241,6 +244,10 @@ export function vocabulary(ctx) {
     for (const t of r.data.tags ?? []) tags.set(t, (tags.get(t) ?? 0) + 1);
     for (const t of r.data.method ?? []) methods.set(t, (methods.get(t) ?? 0) + 1);
   }
+  try { // категории, създадени от администрацията преди да има рецепти към тях (_categories.json)
+    const made = JSON.parse(fs.readFileSync(path.join(ctx.config.contentDir, '_categories.json'), 'utf8')).created ?? [];
+    for (const c of made) if (c?.bg && !cats.has(c.bg)) cats.set(c.bg, 0);
+  } catch { /* няма създадени */ }
   const sort = (m) => [...m.entries()].sort((a, b) => a[0].localeCompare(b[0], 'bg')).map(([name, count]) => ({ name, count }));
   return { categories: sort(cats), tags: sort(tags), methods: sort(methods) };
 }

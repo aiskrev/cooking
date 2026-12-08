@@ -3,6 +3,7 @@ import { esc } from '../lib/util.mjs';
 import { loginLayout } from '../views/ui.mjs';
 import { clientIp, originOk, readSessionToken, setSessionCookie, clearSessionCookie, getCookie, setCookie, isHttps, safeEq } from '../lib/http.mjs';
 import { randomToken } from '../lib/crypto.mjs';
+import { cfAccessSettings } from '../lib/cfaccess.mjs';
 import { attemptLogin, createSession, getSession, destroySession, csrfOk, checkSecondFactor, lockedUntil, recordFailure, clearFailures } from '../lib/auth.mjs';
 
 const safeNext = (n) => (typeof n === 'string' && n.startsWith('/admin') && !n.startsWith('//') && !/[\r\n\\]/.test(n) ? n : '/admin');
@@ -49,6 +50,11 @@ export function registerAuthRoutes(app, ctx) {
       return again(429, `Твърде много неуспешни опити. Опитайте отново след ${min} мин.`);
     }
     if (!r.ok) return again(401, 'Грешен имейл или парола.', String(form.email || ''));
+    // с Cloudflare Access: акаунтът трябва да е този, чиято идентичност е удостоверена от политиката за достъп
+    if (cfAccessSettings(ctx.config) && ctx.config.cfAccess.bindEmail && c.get('cfEmail') !== r.user.email) {
+      ctx.audit(r.user.email, 'login.identity_mismatch', null, null, ip);
+      return again(401, 'Грешен имейл или парола.', String(form.email || ''));
+    }
     // нова сесия след вход (ротация); старата, ако има, се унищожава
     destroySession(ctx, readSessionToken(c));
     const user = r.user;

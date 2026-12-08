@@ -10,6 +10,8 @@ import { startBuild, activateRelease, runningJob, readLogTail } from '../lib/pub
 import { moderate, adminReply, blockActorOf, unblockActor, dismissReports, setRatingStatus } from '../lib/community.mjs';
 import { startTotpSetup, enableTotp, disableTotp, changePassword, verifyPassword, destroyOtherSessions, checkSecondFactor } from '../lib/auth.mjs';
 import { slugify, moveSync } from '../lib/util.mjs';
+import { forgetCategory } from '../lib/categories.mjs';
+import { photoModel, applyLayout, layoutFromRevision, layoutRevisions } from '../lib/photos.mjs';
 import { translationInfo, createSkeleton, saveTranslation, approveCurrent, setTranslationStatus, afterSourceSaved, saveTaxonomyTerm, readTranslation, taxonomy } from '../lib/translations.mjs';
 import { extractSource, extractEnglishPayload } from '../../scripts/lib/translation.mjs';
 
@@ -255,6 +257,44 @@ export function registerApi(app, ctx) {
     return c.json({ results, data: fresh.data, files: listPhotoFiles(ctx, r.slug), mtime: fresh.mtime });
   });
 
+  // ---- Подредба на снимките (стабилни имена, ред в photos.<файл>.order, оптимистична конкурентност) ----
+  app.get(`${A}/recipes/:slug/photos`, async (c) => {
+    const [r, e] = loadOr404(c); if (e) return e;
+    return c.json({ ...(await photoModel(ctx, r.slug, r)), revisions: layoutRevisions(ctx, r.slug) });
+  });
+  app.put(`${A}/recipes/:slug/photos/layout`, bodyLimit({ maxSize: 64 * 1024 }), async (c) => {
+    const bz = busy(c); if (bz) return bz;
+    const [r, e] = loadOr404(c); if (e) return e;
+    const input = await json(c); if (!input) return err(c, 400, 'Липсват данни.');
+    const out = applyLayout(ctx, r.slug, { order: input.order, cover: input.cover, expectedMtime: input.expectedMtime }, who(c).id);
+    if (!out.ok) return err(c, out.status, out.error, { conflict: out.conflict, mtime: out.mtime, current: out.current, errors: out.errors });
+    ctx.audit(who(c).email, 'media.reorder', r.slug, { n: out.order.length, cover: out.cover }, c.get('ip'));
+    return c.json(out);
+  });
+  app.post(`${A}/recipes/:slug/photos/layout/restore`, async (c) => {
+    const bz = busy(c); if (bz) return bz;
+    const [r, e] = loadOr404(c); if (e) return e;
+    const input = await json(c);
+    const out = layoutFromRevision(ctx, r.slug, Number(input?.rev), { expectedMtime: input?.expectedMtime }, who(c).id);
+    if (!out.ok) return err(c, out.status, out.error, { conflict: out.conflict, mtime: out.mtime });
+    ctx.audit(who(c).email, 'media.reorder_restore', r.slug, { rev: out.restoredFrom }, c.get('ip'));
+    return c.json(out);
+  });
+
+  // Замяна на снимка: същото име на файла (стабилна идентичност) – редът, заглавната, стъпките, описанията и подписите остават; старата версия отива в кошчето
+  app.post(`${A}/recipes/:slug/media/:file/replace`, bodyLimit({ maxSize: ctx.config.upload.maxFileBytes + 1024 * 1024, onError: (c) => err(c, 413, 'Файлът е твърде голям.') }), async (c) => {
+    const bz = busy(c); if (bz) return bz;
+    const [r, e] = loadOr404(c); if (e) return e;
+    const form = await c.req.parseBody();
+    const f = form.file;
+    if (!f || typeof f !== 'object' || !('arrayBuffer' in f)) return err(c, 400, 'Не е избран файл.');
+    const res = await processUpload(ctx, { slug: r.slug, name: f.name || 'снимка', buffer: Buffer.from(await f.arrayBuffer()), userId: who(c).id, replace: c.req.param('file') });
+    if (!res.ok) return err(c, res.code === 'missing' ? 404 : 422, res.error);
+    ctx.audit(who(c).email, 'media.replace', `${r.slug}/${res.file}`, { materialChange: res.materialChange }, c.get('ip'));
+    const fresh = readRecipe(ctx, r.slug);
+    return c.json({ ok: true, file: res.file, warnings: res.warnings, needsAltReview: res.materialChange, mtime: fresh.mtime, v: Date.now() });
+  });
+
   app.post(`${A}/recipes/:slug/media/:file/crop`, async (c) => {
     const bz = busy(c); if (bz) return bz;
     const [r, e] = loadOr404(c); if (e) return e;
@@ -311,6 +351,7 @@ export function registerApi(app, ctx) {
       afterSourceSaved(ctx, s, d, r.body, who(c).id);
       changed++;
     }
+    if (kind === 'category') forgetCategory(ctx, from); // слятата празна категория не се връща като „нова“
     ctx.audit(who(c).email, 'taxonomy.rename', kind, { from, to: t, changed }, c.get('ip'));
     return c.json({ ok: true, changed, vocabulary: vocabulary(ctx) });
   });
@@ -328,7 +369,7 @@ export function registerApi(app, ctx) {
   });
   app.post(`${A}/publish/rollback`, async (c) => {
     const input = await json(c);
-    const r = activateRelease(ctx, String(input?.id ?? ''));
+    const r = activateRelease(ctx, String(input?.id ?? ''), who(c).email);
     return r.error ? err(c, 409, r.error) : c.json({ ok: true });
   });
 
