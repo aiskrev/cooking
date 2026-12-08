@@ -25,6 +25,18 @@ document.querySelector('[data-dup-scan]')?.addEventListener('click', async (e) =
   } catch (err) { toast(err.message, true); btn.disabled = false; }
 });
 
+// ---- Категории: ред, родител, корица, архив ----
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-cat-save]');
+  if (!b) return;
+  const tr = b.closest('tr');
+  b.disabled = true;
+  try {
+    await api('/admin/api/categories/meta', { method: 'PUT', json: { name: b.dataset.catSave, order: tr.querySelector('[data-cat-order]').value, parent: tr.querySelector('[data-cat-parent]').value, cover: tr.querySelector('[data-cat-cover]').value.trim(), archived: tr.querySelector('[data-cat-archived]').checked } });
+    toast('Запазено.'); setTimeout(() => location.reload(), 500);
+  } catch (err) { toast(err.message, true); b.disabled = false; }
+});
+
 // ---- Резервни копия ----
 document.querySelector('[data-backup-form]')?.addEventListener('submit', async (e) => {
   e.preventDefault();

@@ -2,6 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import type { ImageMetadata } from 'astro';
 import sharp from 'sharp';
 import path from 'node:path';
+import fs from 'node:fs';
 import { slugify } from './text';
 import { t, localeInfo, termLabel, type Locale } from '../i18n';
 
@@ -145,7 +146,16 @@ function collect(recipes: Recipe[], locale: Locale, group: 'category' | 'tag', p
       map.set(key, term);
     }
   }
-  return [...map.values()].sort((a, b) => a.name.localeCompare(b.name, localeInfo[locale].intl));
+  const order = group === 'category' ? categoryOrder() : {};
+  return [...map.values()].sort((a, b) => (order[a.key] ?? 1e9) - (order[b.key] ?? 1e9) || a.name.localeCompare(b.name, localeInfo[locale].intl));
+}
+
+// Ред на категориите, зададен в администрацията (src/content/recipes/_categories.json → meta.<име>.order). Без файла или без ред – азбучен ред, както досега.
+function categoryOrder(): Record<string, number> {
+  try {
+    const meta = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'src/content/recipes/_categories.json'), 'utf8')).meta ?? {};
+    return Object.fromEntries(Object.entries(meta).filter(([, v]: [string, any]) => Number.isInteger(v?.order)).map(([k, v]: [string, any]) => [k, v.order]));
+  } catch { return {}; }
 }
 
 export const getCategories = (recipes: Recipe[], locale: Locale) => collect(recipes, locale, 'category', (r) => [r.bg.category]);

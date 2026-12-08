@@ -210,7 +210,7 @@ test('миграция 003: данните, сесиите и кодовете �
   db.run("INSERT INTO admin_sessions (id, user_id, csrf_token, created_at, last_seen_at, expires_at) VALUES ('s1', 7, 'c', 1, 1, 9999999999999)");
   db.run("INSERT INTO recovery_codes (user_id, code_hash) VALUES (7, 'x')");
   db.run("INSERT INTO recipe_revisions (slug, rev, action, snapshot, author_id, created_at) VALUES ('a', 1, 'save', '{}', 7, 1)");
-  assert.deepEqual(migrate(db, mdir), ['003_rbac.sql', '004_ops.sql', '005_rotation.sql']);
+  assert.deepEqual(migrate(db, mdir), ["003_rbac.sql", "004_ops.sql", "005_rotation.sql"]);
   const u = db.get('SELECT * FROM admin_users WHERE id = 7');
   assert.deepEqual([u.role, u.status, u.can_publish, u.email], ['owner', 'active', 1, 'old@example.invalid'], 'съществуващият администратор остава собственик');
   assert.equal(db.get('SELECT COUNT(*) n FROM admin_sessions').n, 1);
