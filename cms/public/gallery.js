@@ -17,6 +17,22 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
   const live = el('div', { class: 'sr-only', 'aria-live': 'polite', role: 'status' });
   const status = el('span', { class: 'badge', hidden: true }, 'Непазена подредба');
   const list = el('ol', { class: 'gal', role: 'listbox', 'aria-multiselectable': 'true', 'aria-label': 'Подредба на снимките. Alt и стрелка премества избраната снимка; Home и End отиват в началото и в края.' });
+  // Замяна на снимка: същото име → редът, заглавната, стъпките, описанието и подписът остават; старата версия отива в кошчето
+  function replacePhoto(file) {
+    const inp = el('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp,image/avif', hidden: true });
+    inp.onchange = async () => {
+      const fl = inp.files?.[0]; if (!fl) return;
+      const fd = new FormData(); fd.append('file', fl);
+      try {
+        const res = await fetch(`/admin/api/recipes/${encodeURIComponent(S.slug)}/media/${encodeURIComponent(file)}/replace`, { method: 'POST', headers: { 'x-csrf-token': document.querySelector('meta[name="csrf-token"]').content }, body: fd, credentials: 'same-origin' });
+        const j = await res.json().catch(() => ({}));
+        if (!res.ok) { toast(j.error || 'Снимката не можа да се замени.', true); return; }
+        toast(j.needsAltReview ? 'Снимката е заменена. Кадърът е съществено различен – проверете описанието (alt).' : 'Снимката е заменена. Мястото, стъпките и описанието са запазени.');
+        if (!dirty()) setTimeout(() => location.reload(), 900); else toast('Презаредете страницата след като запазите подредбата, за да видите новия кадър.');
+      } catch { toast('Връзката със сървъра не успя.', true); }
+    };
+    document.body.append(inp); inp.click(); setTimeout(() => inp.remove(), 60000);
+  }
   const posInput = el('input', { type: 'number', min: '1', value: '1', 'aria-label': 'Позиция', class: 'gal-pos' });
   const revSel = el('select', { 'aria-label': 'Предишна подредба от историята' });
 
@@ -167,6 +183,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
             m.caption ? el('span', { class: 'badge' }, 'подпис ✓') : el('span', { class: 'badge' }, 'без подпис'))),
         el('div', { class: 'gbtns' },
           el('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Премести назад', title: 'Назад', onclick: (e) => { e.stopPropagation(); moveGroup([f], i - 1); focusFile = f; setTimeout(() => list.querySelector(`[data-file="${CSS.escape(f)}"]`)?.focus(), 0); } }, '◀'),
+          el('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Замени снимката със запазено място, стъпки и описание', title: 'Замени', onclick: (e) => { e.stopPropagation(); replacePhoto(f); } }, '⟳'),
           el('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Премести напред', title: 'Напред', onclick: (e) => { e.stopPropagation(); moveGroup([f], i + 1); focusFile = f; setTimeout(() => list.querySelector(`[data-file="${CSS.escape(f)}"]`)?.focus(), 0); } }, '▶')));
       list.append(li);
     });
