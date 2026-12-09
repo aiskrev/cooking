@@ -1,3 +1,8 @@
 *.sh text eol=lf
 *.mjs text eol=lf
 Dockerfile text eol=lf
+
+# Скриптовете за сървъра се изпълняват в Linux: винаги LF
+infra/deploy/recipes-deploy text eol=lf
+infra/deploy/recipes-deploy-gate text eol=lf
+.github/workflows/*.yml text eol=lf

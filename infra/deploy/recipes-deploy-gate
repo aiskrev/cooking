@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Принудителна команда за SSH ключа на `recipesdeploy`; инсталира се като /usr/local/sbin/recipes-deploy-gate.
+# authorized_keys: restrict,command="/usr/local/sbin/recipes-deploy-gate" ssh-ed25519 ...
+# Ключът може само това, което е изброено тук: без обвивка, без пренасочване, без root, без достъп до Docker.
+# sudoers позволява на recipesdeploy точно: /usr/local/sbin/recipes-deploy.
+set -euo pipefail
+
+command=${SSH_ORIGINAL_COMMAND:-}
+if [[ $command =~ ^deploy\ sha-[0-9a-f]{40}$ ]] || [[ $command =~ ^(rollback|status|build-site)$ ]]; then
+  # shellcheck disable=SC2086 # шаблонът по-горе оставя само безопасни думи, разделени с интервал
+  exec sudo -n /usr/local/sbin/recipes-deploy $command
+fi
+echo "командата не е разрешена" >&2
+exit 126

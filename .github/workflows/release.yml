@@ -1,0 +1,169 @@
+# Release на сайта с рецепти: проверки -> непроменяем образ в GHCR -> (по избор, с одобрение) внедряване.
+# Стартира се САМО на ръка (Actions -> Release -> Run workflow) от клона main; push не пуска нищо.
+# Образът е ghcr.io/aiskrev/recipes-cms:sha-<комит> и никога не се презаписва; сървърът го тегли, не сглобява нищо.
+#
+# Среда `production` (задължителен рецензент = собственикът, само клон main):
+#   променливи  DEPLOY_SSH_HOST (напр. deploy-ssh.ai-commercestudio.com), DEPLOY_KNOWN_HOSTS
+#   тайни       DEPLOY_SSH_KEY, CF_ACCESS_CLIENT_ID, CF_ACCESS_CLIENT_SECRET
+# Бегачът стига до сървъра през Cloudflare Tunnel (service token), не се отваря входящ порт.
+# На сървъра ключът може да изпълнява само recipes-deploy-gate (infra/deploy/README.md).
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: Какво да стане след като образът е готов
+        type: choice
+        default: build-only
+        options:
+          - build-only
+          - deploy
+          - deploy-and-rebuild-site
+      note:
+        description: Бележка за журнала (по избор)
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  checks:
+    name: Проверки (тестове на администрацията + валидиране на рецептите)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: docker/setup-buildx-action@v3
+      - name: Сглоби образа за проверки
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          target: cms
+          load: true
+          tags: recipes-cms:ci
+          cache-from: type=gha,scope=cms
+          cache-to: type=gha,mode=max,scope=cms
+      - name: Тестове на администрацията
+        env:
+          CMS_TEST_IMAGE: recipes-cms:ci
+        run: bash tools/run-cms-tests.sh
+      - name: Валидиране на рецептите
+        run: |
+          docker run --rm \
+            -v "$PWD/src/content/recipes:/app/src/content/recipes:ro" \
+            -v "$PWD/src/assets/site:/app/src/assets/site:ro" \
+            -w /app recipes-cms:ci node scripts/validate-recipes.mjs
+
+  image:
+    name: Образ в GHCR
+    needs: checks
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          target: cms
+          platforms: linux/amd64
+          push: true
+          tags: ghcr.io/aiskrev/recipes-cms:sha-${{ github.sha }}
+          cache-from: type=gha,scope=cms
+          cache-to: type=gha,mode=max,scope=cms
+
+  deploy:
+    name: Внедряване на production
+    needs: image
+    if: github.ref == 'refs/heads/main' && inputs.action != 'build-only'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    # Кратък токен само за четене на пакета и на кода; важи само докато върви тази задача и не се пази на сървъра.
+    permissions:
+      contents: read
+      packages: read
+    environment:
+      name: production
+      url: https://recipes.ai-commercestudio.com
+    env:
+      RELEASE: sha-${{ github.sha }}
+      TUNNEL_SERVICE_TOKEN_ID: ${{ secrets.CF_ACCESS_CLIENT_ID }}
+      TUNNEL_SERVICE_TOKEN_SECRET: ${{ secrets.CF_ACCESS_CLIENT_SECRET }}
+    steps:
+      - name: Инсталирай cloudflared от подписаното хранилище на Cloudflare
+        run: |
+          curl -fsSL https://pkg.cloudflare.com/cloudflare-public-v2.gpg | sudo tee /usr/share/keyrings/cloudflare-public-v2.gpg > /dev/null
+          echo 'deb [signed-by=/usr/share/keyrings/cloudflare-public-v2.gpg] https://pkg.cloudflare.com/cloudflared any main' | sudo tee /etc/apt/sources.list.d/cloudflared.list > /dev/null
+          sudo apt-get update -qq
+          sudo apt-get install -y -q cloudflared
+
+      - name: Настрой SSH през тунела
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ vars.DEPLOY_KNOWN_HOSTS }}
+          DEPLOY_SSH_HOST: ${{ vars.DEPLOY_SSH_HOST }}
+        run: |
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          {
+            echo "Host deploy"
+            echo "  HostName $DEPLOY_SSH_HOST"
+            echo "  User recipesdeploy"
+            echo "  IdentityFile ~/.ssh/deploy_key"
+            echo "  IdentitiesOnly yes"
+            echo "  StrictHostKeyChecking yes"
+            echo "  BatchMode yes"
+            echo "  ServerAliveInterval 30"
+            echo "  ServerAliveCountMax 20"
+            echo "  ProxyCommand cloudflared access ssh --hostname %h"
+          } > ~/.ssh/config
+
+      - name: Провери връзката
+        run: ssh deploy status
+
+      # Токенът минава през стандартния вход, не през аргументи, за да не се вижда в списъка на процесите.
+      - name: Внедри образа (резервно копие, теглене, рестарт, проверка)
+        env:
+          GH_JOB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: printf '%s\n' "$GH_JOB_TOKEN" | ssh deploy "deploy $RELEASE"
+
+      - name: Сглоби сайта наново
+        if: inputs.action == 'deploy-and-rebuild-site'
+        run: ssh deploy build-site
+
+      - name: Провери отвън
+        id: verify
+        run: |
+          for _ in 1 2 3 4 5 6; do
+            curl -fsS --max-time 10 -o /dev/null https://recipes.ai-commercestudio.com/ && \
+            curl -fsS --max-time 10 -o /dev/null https://recipes.ai-commercestudio.com/admin/login && exit 0
+            sleep 10
+          done
+          echo "::error::сайтът или /admin/login не отговарят"
+          exit 1
+
+      # Само тук: при неуспех сървърът сам се връща, ако собствената му проверка е паднала.
+      - name: Върни предишния образ
+        if: failure() && steps.verify.outcome == 'failure'
+        run: ssh deploy rollback || echo "::warning::връщането не се изпълни; проверете сървъра"
+
+      - name: Премахни ключа
+        if: always()
+        run: rm -f ~/.ssh/deploy_key
