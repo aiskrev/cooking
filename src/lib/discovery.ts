@@ -3,6 +3,7 @@
 // прегледаното съпоставяне в src/lib/discovery-map.json. Нищо в рецептите не се променя. Идентификаторите на фасетите са
 // стабилни и общи за двата езика; етикетите идват от речниците. Една и съща рецепта се брои веднъж във всеки брой.
 import { getImage } from 'astro:assets';
+import { wmProps } from './images';
 import { getRecipes, getCoverPhoto, getCategories, getTags, type Recipe, type Photo } from './recipes';
 import { href, t, termLabel, localeInfo, type Locale, type UiKey } from '../i18n';
 import { slugify } from './text';
@@ -181,7 +182,7 @@ async function build(locale: Locale): Promise<Discovery> {
     const ph = photos.get(r.id);
     let im: RecordIndex['im'];
     if (ph) {
-      const img = await getImage({ src: ph.image, width: 480, format: 'webp' });
+      const img = await getImage({ src: ph.image, width: 480, format: 'webp', ...wmProps(ph, 'thumb') });
       im = [img.src, Number(img.attributes.width), Number(img.attributes.height)];
     }
     const f = facetsOf.get(r.id)!;

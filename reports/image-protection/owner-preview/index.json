@@ -1,0 +1,285 @@
+{
+ "picks": [
+  {
+   "id": "01",
+   "file": "06-govezhdo-stapka-6.webp",
+   "w": 1938,
+   "h": 416,
+   "slug": "govezhdo-rendang",
+   "why": "тъмно ястие/тъмен фон",
+   "mean": 0.17,
+   "shape": "landscape",
+   "sha256": "ae25e6b9cf31c34f9c532d79e8dd48e60e74a8d622795c675a9bdc9f79f2fa05"
+  },
+  {
+   "id": "02",
+   "file": "06-gulub-stapka-6.webp",
+   "w": 1938,
+   "h": 376,
+   "slug": "gulub-s-tsvekle-kapini-i-chervenovinen-sos",
+   "why": "тъмно ястие/тъмен фон",
+   "mean": 0.19,
+   "shape": "landscape",
+   "sha256": "192b56ea8dafd0783c1081c733bbb362f0ac3cb1b3220b5bfad55a8f57a1ddc5"
+  },
+  {
+   "id": "03",
+   "file": "05-pecheno-stapka-5.webp",
+   "w": 1938,
+   "h": 416,
+   "slug": "pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme",
+   "why": "тъмно ястие/тъмен фон",
+   "mean": 0.2,
+   "shape": "landscape",
+   "sha256": "7de9bcd947ec3e1369c474346a89520cda294105813060e0d7afea8c3423fcbc"
+  },
+  {
+   "id": "04",
+   "file": "07-govezhdi-stapka-9.webp",
+   "w": 1938,
+   "h": 376,
+   "slug": "govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak",
+   "why": "тъмно ястие/тъмен фон",
+   "mean": 0.2,
+   "shape": "landscape",
+   "sha256": "6e698252e1517c5b5dcb6c828c40adeecfea0efb176de5fd7d548196ea8a9d20"
+  },
+  {
+   "id": "05",
+   "file": "02-salata-stapka-2.webp",
+   "w": 1938,
+   "h": 416,
+   "slug": "salata-snezhanka-s-orehi-kopar-i-chesan",
+   "why": "светла чиния/светъл фон",
+   "mean": 0.75,
+   "shape": "landscape",
+   "sha256": "77cb2385561cae132689e5f01a1451e57c9e15da85171ab047c037b310258fc4"
+  },
+  {
+   "id": "06",
+   "file": "09-dopalnitelen-2.webp",
+   "w": 1938,
+   "h": 416,
+   "slug": "salata-snezhanka-s-orehi-kopar-i-chesan",
+   "why": "светла чиния/светъл фон",
+   "mean": 0.72,
+   "shape": "landscape",
+   "sha256": "813a797b0c19054f90380ff5a08d1b7428b5271aa6c264e05222538cbf615402"
+  },
+  {
+   "id": "07",
+   "file": "14-gotovo-yastie.webp",
+   "w": 1938,
+   "h": 376,
+   "slug": "teleshko-blanket-s-gabi-i-luk",
+   "why": "светла чиния/светъл фон",
+   "mean": 0.69,
+   "shape": "landscape",
+   "sha256": "78efbce4d4a46f72e248db229efa673982ae0e0e2ff5477f9093fb221b648ca6"
+  },
+  {
+   "id": "08",
+   "file": "03-limon-stapka-3.webp",
+   "w": 1938,
+   "h": 416,
+   "slug": "limon-i-kokos-s-byal-shokolad-i-beze",
+   "why": "светла чиния/светъл фон",
+   "mean": 0.68,
+   "shape": "landscape",
+   "sha256": "efbf8012be815c3c23c0297650af227f6a2e5600a7292a114f8dd2c5673f0aa7"
+  },
+  {
+   "id": "09",
+   "file": "20-dopalnitelen-10.webp",
+   "w": 1938,
+   "h": 376,
+   "slug": "banitsa-sas-sirene",
+   "why": "много текстура/детайл",
+   "mean": 0.45,
+   "shape": "landscape",
+   "sha256": "c10339f655196edfd6b07c42f93a8721f56e0ca4cdf9fd8db8b349b8db85689b"
+  },
+  {
+   "id": "10",
+   "file": "09-dopalnitelen-3.webp",
+   "w": 1938,
+   "h": 416,
+   "slug": "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+   "why": "много текстура/детайл",
+   "mean": 0.6,
+   "shape": "landscape",
+   "sha256": "8764905abfadac3bfbfa05884393bab79ec2cdcba96c03bcac5d1652aef54e04"
+  },
+  {
+   "id": "11",
+   "file": "02-prazenik-stapka-2.webp",
+   "w": 1938,
+   "h": 376,
+   "slug": "prazenik-banitsa-s-praz-i-sirene",
+   "why": "много текстура/детайл",
+   "mean": 0.46,
+   "shape": "landscape",
+   "sha256": "4e761862ccce35fdcadfcfd1e3a494c070285794c73022f14ba5bb0326df2d03"
+  },
+  {
+   "id": "12",
+   "file": "05-cherna-stapka-5.webp",
+   "w": 1938,
+   "h": 656,
+   "slug": "cherna-treska-s-miso",
+   "why": "портрет, тъмно",
+   "mean": 0.1,
+   "shape": "portrait",
+   "sha256": "1efb69fca82e132458539fa8cc7ebc4dcced8b8ead5a7b25bd2a17c1c2ed06d4"
+  },
+  {
+   "id": "13",
+   "file": "05-oktopod-stapka-5.webp",
+   "w": 1938,
+   "h": 656,
+   "slug": "oktopod-na-grill",
+   "why": "портрет, тъмно",
+   "mean": 0.14,
+   "shape": "portrait",
+   "sha256": "b85bd8fa5fbd63fcbead5d7edb44b925ac5d12503cb65c93af3f61b54532f388"
+  },
+  {
+   "id": "14",
+   "file": "07-dopalnitelen-1.webp",
+   "w": 1938,
+   "h": 656,
+   "slug": "sufle-s-portokal-i-likyor",
+   "why": "портрет, светло",
+   "mean": 0.68,
+   "shape": "portrait",
+   "sha256": "2546e1ffa0f67ba6b52936a7bc89e15598a3ffd94e0cbd4d9c43354d5768d6a1"
+  },
+  {
+   "id": "15",
+   "file": "08-dopalnitelen-1.webp",
+   "w": 1938,
+   "h": 656,
+   "slug": "bergamot-s-arl-grey-surov-med-kiselo-mlyako-i-badem",
+   "why": "портрет, светло",
+   "mean": 0.63,
+   "shape": "portrait",
+   "sha256": "2e467173ffe646ab6d98fec3e153a356f3ef2fd446c561cefcd804aba388b37f"
+  },
+  {
+   "id": "16",
+   "file": "12-dopalnitelen-11.webp",
+   "w": 1938,
+   "h": 656,
+   "slug": "pateshki-gardi-s-chereshi-i-tsveklo",
+   "why": "портрет, много детайл",
+   "mean": 0.55,
+   "shape": "portrait",
+   "sha256": "206b2c008de4a5ee0deb0f2b1f8bc136aba45c1d110641fcccd3c271515eb0ad"
+  },
+  {
+   "id": "17",
+   "file": "09-dopalnitelen-3.webp",
+   "w": 1938,
+   "h": 656,
+   "slug": "pile-ala-kachatora",
+   "why": "портрет, много детайл",
+   "mean": 0.45,
+   "shape": "portrait",
+   "sha256": "ae6ee6ba7aa899b63aed2f0cc97c2563d121ee3af8956496846bf5cf55dcf83d"
+  },
+  {
+   "id": "18",
+   "file": "13-dopalnitelen-3.webp",
+   "w": 1938,
+   "h": 536,
+   "slug": "bob-chorba",
+   "why": "квадрат",
+   "mean": 0.24,
+   "shape": "square",
+   "sha256": "aeb3b8e87b247fa67a66c11189e63420d5f93b7d3f0912c06716852b3657672f"
+  },
+  {
+   "id": "19",
+   "file": "03-bob-stapka-3.webp",
+   "w": 1938,
+   "h": 536,
+   "slug": "bob-s-nadenitsa",
+   "why": "квадрат",
+   "mean": 0.19,
+   "shape": "square",
+   "sha256": "ab77055d244ca5c359fafca2199d7e8eadd28ae40a42e9719f767aaaea1d55f6"
+  },
+  {
+   "id": "20",
+   "file": "16-dopalnitelen-7.webp",
+   "w": 1938,
+   "h": 416,
+   "slug": "agneshko-s-drob-sarma",
+   "why": "средна яркост",
+   "mean": 0.37,
+   "shape": "landscape",
+   "sha256": "5c448793be77416bbe97197766aa75820906edd5593a2e6859de612c2afd4e53"
+  },
+  {
+   "id": "21",
+   "file": "05-alabash-stapka-5.webp",
+   "w": 1938,
+   "h": 416,
+   "slug": "alabash-s-baz-kopar-matenitsa-i-zelena-yabalka",
+   "why": "средна яркост",
+   "mean": 0.48,
+   "shape": "landscape",
+   "sha256": "a1cd2e5c1282ef1a74a48e2dae65100e81d138d737f20894d07e5b4ca3ef5cd7"
+  },
+  {
+   "id": "22",
+   "file": "03-amalfiyski-stapka-3.webp",
+   "w": 1938,
+   "h": 417,
+   "slug": "amalfiyski-limon-s-ovcha-rikota-mereng-i-kedrovi-yadki",
+   "why": "средна яркост",
+   "mean": 0.55,
+   "shape": "landscape",
+   "sha256": "6b40ebb23db272d70f43c28e131b0c8aad00cd304c6ae91d4d7d373e68efe38d"
+  }
+ ],
+ "roleSheets": [
+  {
+   "file": "роли-govezhdo-rendang-06-govezhdo-stapka-6.jpg",
+   "w": 2430,
+   "h": 356
+  },
+  {
+   "file": "роли-gulub-s-tsvekle-kapini-i-chervenovinen-sos-06-gulub-stapka-6.jpg",
+   "w": 2430,
+   "h": 323
+  },
+  {
+   "file": "роли-pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme-05-pecheno-stapka-5.jpg",
+   "w": 2430,
+   "h": 356
+  },
+  {
+   "file": "роли-govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak-07-govezhdi-stapka-9.jpg",
+   "w": 2430,
+   "h": 323
+  }
+ ],
+ "tune": [
+  {
+   "file": "контраст-прозрачност-govezhdo-rendang-06-govezhdo-stapka-6.jpg",
+   "w": 2430,
+   "h": 356
+  },
+  {
+   "file": "контраст-прозрачност-salata-snezhanka-s-orehi-kopar-i-chesan-02-salata-stapka-2.jpg",
+   "w": 2430,
+   "h": 356
+  }
+ ],
+ "zoom": {
+  "file": "детайл-100-процента.jpg",
+  "w": 1452,
+  "h": 256
+ }
+}

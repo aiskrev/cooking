@@ -19,7 +19,7 @@ const tiles = await Promise.all(
   {tiles.map((c) => (
     <li class={`cat-tile${c.photo ? '' : ' no-photo'}`}>
       <a href={href(locale, 'categories', c.slug)}>
-        {c.photo && <Photo photo={{ ...c.photo, alt: '' }} locale={locale} sizes="(min-width: 900px) 220px, 45vw" widths={[480]} />}
+        {c.photo && <Photo role="card" photo={{ ...c.photo, alt: '' }} locale={locale} sizes="(min-width: 900px) 220px, 45vw" widths={[480]} />}
         <span class="cat-name">{c.name}<span class="cat-count">{tn(locale, 'category.count', c.recipes.length)}</span></span>
       </a>
     </li>

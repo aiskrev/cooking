@@ -15,7 +15,7 @@ const url = href(locale, 'recipes', recipe.id);
 <article class={`feature${reverse ? ' reverse' : ''}`} data-reveal data-slug={recipe.id}>
   {cover && (
     <a class="feature-media" href={url} tabindex="-1" aria-hidden="true">
-      <Photo photo={cover} locale={locale} sizes="(min-width: 900px) 640px, calc(100vw - 32px)" widths={[480, 800, 1120]} />
+      <Photo role="card" photo={cover} locale={locale} sizes="(min-width: 900px) 640px, calc(100vw - 32px)" widths={[480, 800, 1120]} />
     </a>
   )}
   <div class="feature-body">

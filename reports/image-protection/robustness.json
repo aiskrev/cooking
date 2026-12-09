@@ -1,0 +1,1583 @@
+{
+ "threshold": 0.35,
+ "note": "Мярка за наличие на знак в пикселите, не доказателство за невъзможност на премахване.",
+ "summary": {
+  "crop5": {
+   "label": "изрязване 5 % от всеки ръб",
+   "images": 12,
+   "primaryKeptPct": 0,
+   "secondaryKeptPct": 100,
+   "eitherKeptPct": 100
+  },
+  "crop10": {
+   "label": "изрязване 10 % от всеки ръб",
+   "images": 12,
+   "primaryKeptPct": 0,
+   "secondaryKeptPct": 100,
+   "eitherKeptPct": 100
+  },
+  "crop20": {
+   "label": "изрязване 20 % от всеки ръб",
+   "images": 12,
+   "primaryKeptPct": 0,
+   "secondaryKeptPct": 0,
+   "eitherKeptPct": 0
+  },
+  "cropSE10": {
+   "label": "изрязване 10 % отдясно и отдолу (насочено срещу основния знак)",
+   "images": 12,
+   "primaryKeptPct": 0,
+   "secondaryKeptPct": 100,
+   "eitherKeptPct": 100
+  },
+  "cropSE20": {
+   "label": "изрязване 20 % отдясно и отдолу",
+   "images": 12,
+   "primaryKeptPct": 0,
+   "secondaryKeptPct": 100,
+   "eitherKeptPct": 100
+  },
+  "jpeg60": {
+   "label": "JPEG q60",
+   "images": 12,
+   "primaryKeptPct": 100,
+   "secondaryKeptPct": 100,
+   "eitherKeptPct": 100
+  },
+  "webp50": {
+   "label": "WebP q50",
+   "images": 12,
+   "primaryKeptPct": 100,
+   "secondaryKeptPct": 100,
+   "eitherKeptPct": 100
+  },
+  "down50": {
+   "label": "умаляване до 50 %",
+   "images": 12,
+   "primaryKeptPct": 100,
+   "secondaryKeptPct": 100,
+   "eitherKeptPct": 100
+  },
+  "screenshot": {
+   "label": "екранна снимка: умаляване 75 % + JPEG q85 (имитация)",
+   "images": 12,
+   "primaryKeptPct": 100,
+   "secondaryKeptPct": 100,
+   "eitherKeptPct": 100
+  }
+ },
+ "results": [
+  {
+   "image": "govezhdo-rendang/06-govezhdo-stapka-6.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.59,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-rendang/06-govezhdo-stapka-6.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.59,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-rendang/06-govezhdo-stapka-6.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "govezhdo-rendang/06-govezhdo-stapka-6.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.59,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-rendang/06-govezhdo-stapka-6.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.59,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-rendang/06-govezhdo-stapka-6.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 9.1,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.48,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-rendang/06-govezhdo-stapka-6.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 10.15,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 5.37,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-rendang/06-govezhdo-stapka-6.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 7.04,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.65,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-rendang/06-govezhdo-stapka-6.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 8.41,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.91,
+    "kept": true
+   }
+  },
+  {
+   "image": "gulub-s-tsvekle-kapini-i-chervenovinen-sos/06-gulub-stapka-6.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.05,
+    "kept": true
+   }
+  },
+  {
+   "image": "gulub-s-tsvekle-kapini-i-chervenovinen-sos/06-gulub-stapka-6.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.05,
+    "kept": true
+   }
+  },
+  {
+   "image": "gulub-s-tsvekle-kapini-i-chervenovinen-sos/06-gulub-stapka-6.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "gulub-s-tsvekle-kapini-i-chervenovinen-sos/06-gulub-stapka-6.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.05,
+    "kept": true
+   }
+  },
+  {
+   "image": "gulub-s-tsvekle-kapini-i-chervenovinen-sos/06-gulub-stapka-6.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.05,
+    "kept": true
+   }
+  },
+  {
+   "image": "gulub-s-tsvekle-kapini-i-chervenovinen-sos/06-gulub-stapka-6.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 9,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.54,
+    "kept": true
+   }
+  },
+  {
+   "image": "gulub-s-tsvekle-kapini-i-chervenovinen-sos/06-gulub-stapka-6.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 8.7,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 4.37,
+    "kept": true
+   }
+  },
+  {
+   "image": "gulub-s-tsvekle-kapini-i-chervenovinen-sos/06-gulub-stapka-6.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 6.84,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.22,
+    "kept": true
+   }
+  },
+  {
+   "image": "gulub-s-tsvekle-kapini-i-chervenovinen-sos/06-gulub-stapka-6.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 8.38,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.6,
+    "kept": true
+   }
+  },
+  {
+   "image": "pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme/05-pecheno-stapka-5.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.13,
+    "kept": true
+   }
+  },
+  {
+   "image": "pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme/05-pecheno-stapka-5.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.13,
+    "kept": true
+   }
+  },
+  {
+   "image": "pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme/05-pecheno-stapka-5.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme/05-pecheno-stapka-5.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.13,
+    "kept": true
+   }
+  },
+  {
+   "image": "pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme/05-pecheno-stapka-5.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.13,
+    "kept": true
+   }
+  },
+  {
+   "image": "pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme/05-pecheno-stapka-5.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 8.95,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.05,
+    "kept": true
+   }
+  },
+  {
+   "image": "pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme/05-pecheno-stapka-5.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 8.7,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 4.02,
+    "kept": true
+   }
+  },
+  {
+   "image": "pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme/05-pecheno-stapka-5.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 7.92,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.15,
+    "kept": true
+   }
+  },
+  {
+   "image": "pecheno-cherveno-zele-s-kasis-raz-i-sinapeno-seme/05-pecheno-stapka-5.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 8.33,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.02,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak/07-govezhdi-stapka-9.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.06,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak/07-govezhdi-stapka-9.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.06,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak/07-govezhdi-stapka-9.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak/07-govezhdi-stapka-9.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.06,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak/07-govezhdi-stapka-9.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.06,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak/07-govezhdi-stapka-9.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 8.04,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.46,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak/07-govezhdi-stapka-9.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 7.11,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.71,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak/07-govezhdi-stapka-9.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 6.4,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.25,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak/07-govezhdi-stapka-9.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 7.45,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.56,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/02-salata-stapka-2.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.95,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/02-salata-stapka-2.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.95,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/02-salata-stapka-2.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/02-salata-stapka-2.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.95,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/02-salata-stapka-2.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.95,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/02-salata-stapka-2.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 8.75,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.71,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/02-salata-stapka-2.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 9.3,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 5.44,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/02-salata-stapka-2.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 7.08,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.05,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/02-salata-stapka-2.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 7.98,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.94,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/09-dopalnitelen-2.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.16,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/09-dopalnitelen-2.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.16,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/09-dopalnitelen-2.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/09-dopalnitelen-2.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.16,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/09-dopalnitelen-2.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.16,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/09-dopalnitelen-2.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 8.12,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.6,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/09-dopalnitelen-2.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 8.25,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 4.39,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/09-dopalnitelen-2.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 6.93,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.28,
+    "kept": true
+   }
+  },
+  {
+   "image": "salata-snezhanka-s-orehi-kopar-i-chesan/09-dopalnitelen-2.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 7.45,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.76,
+    "kept": true
+   }
+  },
+  {
+   "image": "teleshko-blanket-s-gabi-i-luk/14-gotovo-yastie.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.99,
+    "kept": true
+   }
+  },
+  {
+   "image": "teleshko-blanket-s-gabi-i-luk/14-gotovo-yastie.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.99,
+    "kept": true
+   }
+  },
+  {
+   "image": "teleshko-blanket-s-gabi-i-luk/14-gotovo-yastie.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "teleshko-blanket-s-gabi-i-luk/14-gotovo-yastie.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.99,
+    "kept": true
+   }
+  },
+  {
+   "image": "teleshko-blanket-s-gabi-i-luk/14-gotovo-yastie.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.99,
+    "kept": true
+   }
+  },
+  {
+   "image": "teleshko-blanket-s-gabi-i-luk/14-gotovo-yastie.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 6.77,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.58,
+    "kept": true
+   }
+  },
+  {
+   "image": "teleshko-blanket-s-gabi-i-luk/14-gotovo-yastie.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 6.25,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.72,
+    "kept": true
+   }
+  },
+  {
+   "image": "teleshko-blanket-s-gabi-i-luk/14-gotovo-yastie.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 4.81,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.17,
+    "kept": true
+   }
+  },
+  {
+   "image": "teleshko-blanket-s-gabi-i-luk/14-gotovo-yastie.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 5.98,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.53,
+    "kept": true
+   }
+  },
+  {
+   "image": "limon-i-kokos-s-byal-shokolad-i-beze/03-limon-stapka-3.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 1.99,
+    "kept": true
+   }
+  },
+  {
+   "image": "limon-i-kokos-s-byal-shokolad-i-beze/03-limon-stapka-3.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 1.99,
+    "kept": true
+   }
+  },
+  {
+   "image": "limon-i-kokos-s-byal-shokolad-i-beze/03-limon-stapka-3.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "limon-i-kokos-s-byal-shokolad-i-beze/03-limon-stapka-3.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 1.99,
+    "kept": true
+   }
+  },
+  {
+   "image": "limon-i-kokos-s-byal-shokolad-i-beze/03-limon-stapka-3.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 1.99,
+    "kept": true
+   }
+  },
+  {
+   "image": "limon-i-kokos-s-byal-shokolad-i-beze/03-limon-stapka-3.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 7.61,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.34,
+    "kept": true
+   }
+  },
+  {
+   "image": "limon-i-kokos-s-byal-shokolad-i-beze/03-limon-stapka-3.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 7.17,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.41,
+    "kept": true
+   }
+  },
+  {
+   "image": "limon-i-kokos-s-byal-shokolad-i-beze/03-limon-stapka-3.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 6.47,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 1.99,
+    "kept": true
+   }
+  },
+  {
+   "image": "limon-i-kokos-s-byal-shokolad-i-beze/03-limon-stapka-3.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 7.01,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.36,
+    "kept": true
+   }
+  },
+  {
+   "image": "banitsa-sas-sirene/20-dopalnitelen-10.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.52,
+    "kept": true
+   }
+  },
+  {
+   "image": "banitsa-sas-sirene/20-dopalnitelen-10.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.52,
+    "kept": true
+   }
+  },
+  {
+   "image": "banitsa-sas-sirene/20-dopalnitelen-10.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "banitsa-sas-sirene/20-dopalnitelen-10.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.52,
+    "kept": true
+   }
+  },
+  {
+   "image": "banitsa-sas-sirene/20-dopalnitelen-10.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.52,
+    "kept": true
+   }
+  },
+  {
+   "image": "banitsa-sas-sirene/20-dopalnitelen-10.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 7.59,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.08,
+    "kept": true
+   }
+  },
+  {
+   "image": "banitsa-sas-sirene/20-dopalnitelen-10.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 8.01,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.38,
+    "kept": true
+   }
+  },
+  {
+   "image": "banitsa-sas-sirene/20-dopalnitelen-10.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 5.29,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.67,
+    "kept": true
+   }
+  },
+  {
+   "image": "banitsa-sas-sirene/20-dopalnitelen-10.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 7.16,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.11,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-file-s-tryufel-i-pyure-ot-tselina/09-dopalnitelen-3.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.62,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-file-s-tryufel-i-pyure-ot-tselina/09-dopalnitelen-3.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.62,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-file-s-tryufel-i-pyure-ot-tselina/09-dopalnitelen-3.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "govezhdo-file-s-tryufel-i-pyure-ot-tselina/09-dopalnitelen-3.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.62,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-file-s-tryufel-i-pyure-ot-tselina/09-dopalnitelen-3.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.62,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-file-s-tryufel-i-pyure-ot-tselina/09-dopalnitelen-3.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 6.96,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.95,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-file-s-tryufel-i-pyure-ot-tselina/09-dopalnitelen-3.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 6.84,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.03,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-file-s-tryufel-i-pyure-ot-tselina/09-dopalnitelen-3.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 5.64,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.68,
+    "kept": true
+   }
+  },
+  {
+   "image": "govezhdo-file-s-tryufel-i-pyure-ot-tselina/09-dopalnitelen-3.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 6.28,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.1,
+    "kept": true
+   }
+  },
+  {
+   "image": "prazenik-banitsa-s-praz-i-sirene/02-prazenik-stapka-2.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 1.64,
+    "kept": true
+   }
+  },
+  {
+   "image": "prazenik-banitsa-s-praz-i-sirene/02-prazenik-stapka-2.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 1.64,
+    "kept": true
+   }
+  },
+  {
+   "image": "prazenik-banitsa-s-praz-i-sirene/02-prazenik-stapka-2.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "prazenik-banitsa-s-praz-i-sirene/02-prazenik-stapka-2.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 1.64,
+    "kept": true
+   }
+  },
+  {
+   "image": "prazenik-banitsa-s-praz-i-sirene/02-prazenik-stapka-2.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 1.64,
+    "kept": true
+   }
+  },
+  {
+   "image": "prazenik-banitsa-s-praz-i-sirene/02-prazenik-stapka-2.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 7.87,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.62,
+    "kept": true
+   }
+  },
+  {
+   "image": "prazenik-banitsa-s-praz-i-sirene/02-prazenik-stapka-2.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 8.01,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 4.01,
+    "kept": true
+   }
+  },
+  {
+   "image": "prazenik-banitsa-s-praz-i-sirene/02-prazenik-stapka-2.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 5.15,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 1.69,
+    "kept": true
+   }
+  },
+  {
+   "image": "prazenik-banitsa-s-praz-i-sirene/02-prazenik-stapka-2.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 7.19,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 2.58,
+    "kept": true
+   }
+  },
+  {
+   "image": "cherna-treska-s-miso/05-cherna-stapka-5.webp",
+   "test": "crop5",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.43,
+    "kept": true
+   }
+  },
+  {
+   "image": "cherna-treska-s-miso/05-cherna-stapka-5.webp",
+   "test": "crop10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.43,
+    "kept": true
+   }
+  },
+  {
+   "image": "cherna-treska-s-miso/05-cherna-stapka-5.webp",
+   "test": "crop20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   }
+  },
+  {
+   "image": "cherna-treska-s-miso/05-cherna-stapka-5.webp",
+   "test": "cropSE10",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.43,
+    "kept": true
+   }
+  },
+  {
+   "image": "cherna-treska-s-miso/05-cherna-stapka-5.webp",
+   "test": "cropSE20",
+   "primary": {
+    "inside": false,
+    "diff": 0,
+    "kept": false
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.43,
+    "kept": true
+   }
+  },
+  {
+   "image": "cherna-treska-s-miso/05-cherna-stapka-5.webp",
+   "test": "jpeg60",
+   "primary": {
+    "inside": true,
+    "diff": 9.13,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.87,
+    "kept": true
+   }
+  },
+  {
+   "image": "cherna-treska-s-miso/05-cherna-stapka-5.webp",
+   "test": "webp50",
+   "primary": {
+    "inside": true,
+    "diff": 8.84,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.81,
+    "kept": true
+   }
+  },
+  {
+   "image": "cherna-treska-s-miso/05-cherna-stapka-5.webp",
+   "test": "down50",
+   "primary": {
+    "inside": true,
+    "diff": 8.4,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.61,
+    "kept": true
+   }
+  },
+  {
+   "image": "cherna-treska-s-miso/05-cherna-stapka-5.webp",
+   "test": "screenshot",
+   "primary": {
+    "inside": true,
+    "diff": 8.87,
+    "kept": true
+   },
+   "secondary": {
+    "inside": true,
+    "diff": 3.97,
+    "kept": true
+   }
+  }
+ ]
+}

@@ -189,7 +189,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
       </div>
       {heroItem && (
         <figure class="hero-fig">
-          <Photo photo={heroItem.photo} locale={locale} lite={heroItem.lite} zoom eager class="hero-photo" sizes="(min-width: 1280px) 560px, (min-width: 900px) 44vw, calc(100vw - 32px)" widths={[480, 800, 1120]} />
+          <Photo role="hero" photo={heroItem.photo} locale={locale} lite={heroItem.lite} zoom eager class="hero-photo" sizes="(min-width: 1280px) 560px, (min-width: 900px) 44vw, calc(100vw - 32px)" widths={[480, 800, 1120]} />
           {d.illustrative && <p class="photo-note"><span class="badge">{t(locale, 'recipe.illustrative')}</span></p>}
         </figure>
       )}

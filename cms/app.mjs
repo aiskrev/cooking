@@ -17,6 +17,7 @@ import { registerModeration } from './routes/mod.mjs';
 import { registerAccess } from './routes/access.mjs';
 import { registerCuisines } from './routes/cuisines.mjs';
 import { registerOps } from './routes/ops.mjs';
+import { registerProtection } from './routes/protection.mjs';
 import { registerWorkflow } from './routes/workflow.mjs';
 import { registerPhotoOps } from './routes/photos.mjs';
 
@@ -101,6 +102,7 @@ export function createApp(ctx) {
   registerAccess(app, ctx);
   registerCuisines(app, ctx);
   registerOps(app, ctx);
+  registerProtection(app, ctx);
   registerWorkflow(app, ctx);
   registerPublic(app, ctx);
   registerAccount(app, ctx);

@@ -9,7 +9,7 @@ const { locale, photo, recipeTitle, recipeHref, total } = Astro.props;
 ---
 <section class="dhero" aria-labelledby="dh-title">
   <div class="dhero-media" aria-hidden={photo ? undefined : 'true'}>
-    {photo && <Photo photo={{ ...photo, alt: '' }} locale={locale} eager sizes="100vw" widths={[800, 1120, 1600]} />}
+    {photo && <Photo role="hero" photo={{ ...photo, alt: '' }} locale={locale} eager sizes="100vw" widths={[800, 1120, 1600]} />}
   </div>
   <div class="dhero-shade" aria-hidden="true"></div>
   <div class="wrap dhero-inner">

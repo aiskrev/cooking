@@ -5,6 +5,7 @@ import path from 'node:path';
 import YAML from 'yaml';
 import { sha256 } from './crypto.mjs';
 import { assignmentsOf } from './cuisine-store.mjs';
+import { normalizeOverride } from '../../src/lib/watermark/config.mjs';
 
 export const SLUG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 export const COLLECTIONS = { traditional: 'Традиционна кухня', 'fine-dining': 'Съвременна авторска кухня' };
@@ -117,6 +118,7 @@ export function normalize(input, existing = {}) {
     const o = { alt: str(m?.alt) };
     optStr(o, 'caption', m?.caption); optStr(o, 'session', m?.session); optStr(o, 'provenance', m?.provenance);
     if (Number.isInteger(m?.order)) o.order = m.order;
+    { const { override } = normalizeOverride(m?.wm); if (override) o.wm = override; } // настройка на знака за снимката (Защита на медията) – не се губи при запис
     d.photos[file] = o;
   }
   d.mise = list(input.mise);
