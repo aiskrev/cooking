@@ -111,6 +111,7 @@ export const ROUTES = [
   R('GET', /^\/admin\/media(\/.*)?$/, 'media.read'),
   R('GET', /^\/admin\/api\/media(\/.*)?$/, 'media.read'),
   R('GET', /^\/admin\/api\/recipes\/[^/]+\/photos$/, 'media.read'),
+  R('GET', /^\/admin\/api\/recipes\/[^/]+\/photos\/story$/, 'media.read'),
   R('*', /^\/admin\/api\/recipes\/[^/]+\/(media|photos)(\/.*)?$/, 'media.write'),
   // превод
   R('GET', /^\/admin\/recipes\/[^/]+\/translation$/, 'recipes.read'),

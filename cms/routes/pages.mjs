@@ -177,6 +177,17 @@ ${isNew ? '' : langTabs(slug, 'bg')}
     return render(c, { title, active: isNew ? 'new' : 'recipes', body, data, scripts: ['/admin/assets/admin.js', '/admin/assets/editor.js'] });
   }
   app.get('/admin/recipes/new', (c) => editorPage(c, null, null));
+  // §23 режим „разказ“ – снимките като поредица с етапи, подписи и връзка със стъпките
+  app.get('/admin/recipes/:slug/story', (c) => {
+    const slug = c.req.param('slug');
+    const r = SLUG_RE.test(slug) ? readRecipe(ctx, slug) : null;
+    if (!r || r.error) return c.text('Рецептата не е намерена.', 404);
+    const canEdit = permissionsOf(c.get('user')).has('media.write');
+    const body = `<div class="page-head"><h1>Разказ в снимки: ${esc(r.data.title ?? slug)}</h1><div class="btn-row"><a class="btn secondary" href="/admin/recipes/${esc(slug)}/edit#photos">← Към рецептата</a></div></div>
+${notice('', 'Снимките са подредени като поредица – в реда на галерията. За всяка може да зададете заглавие на етапа (напр. „Продукти“, „Поднасяне“), подпис на български и английски, стъпка от приготвянето и описание (alt). Всичко е по желание; текстът на стъпките не се променя и не е нужно да има точно десет снимки. Редът се сменя от галерията.')}
+<div id="story" data-slug="${esc(slug)}" data-edit="${canEdit ? '1' : '0'}"><p class="muted">Зарежда се…</p></div>`;
+    return render(c, { title: 'Разказ в снимки', active: 'recipes', body, scripts: ['/admin/assets/admin.js', '/admin/assets/story.js'] });
+  });
   app.get('/admin/recipes/:slug/edit', (c) => {
     const slug = c.req.param('slug');
     const r = SLUG_RE.test(slug) ? readRecipe(ctx, slug) : null;

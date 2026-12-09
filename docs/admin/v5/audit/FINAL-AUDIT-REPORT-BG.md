@@ -1,6 +1,10 @@
 # Окончателен доклад от одита на ADMIN CMS v5
 
-**Състояние: IMPLEMENTED AND VERIFIED LOCALLY — NOT DEPLOYED**
+**Състояние (обновено 09.12.2026):**
+* **v5 (PR #69, main 45c4328): DEPLOYED – PRODUCTION VERIFICATION INCOMPLETE.** Внедрено на сървъра (образ `recipes-cms:prod`, контейнерът е здрав; публичният сайт е непроменен – версия r-20261208132946). Проверено на живо е само без вход: `/admin/login` 200, версия, здраве. Екраните след вход на живо НЕ са проверени.
+* **Довършване (§19, §23, §26, §29 – клон `audit/admin-cms-v5-completion`): IMPLEMENTED AND VERIFIED LOCALLY — NOT DEPLOYED.** Браузърен тест 38/38 ×3, CMS 245/245, галерия v5 ×3 (виж `COMPLETION-REPORT-BG.md`).
+
+_По-долу е докладът към 09.12.2026 преди довършването; таблицата в раздел G е обновена._
 
 | | |
 |---|---|
@@ -215,12 +219,12 @@ node tools/qa/audit-matrix.mjs …; node tools/qa/audit-reports.mjs … # мат
 | STAGING ACCEPTANCE | **PASS** | Сценарий 42/42, публикуване, BG/EN страници, резервно копие 5/5 |
 | SECURITY ACCEPTANCE | **PASS** | 0 отворени критични и високи. RBAC, CSRF, пътища и XSS ×3 |
 | DATA INTEGRITY ACCEPTANCE | **PASS** | 0 загубени рецепти и снимки, 0 променени оригинали, 0 счупени препратки |
-| UI/UX ACCEPTANCE | **CONDITIONAL** | Измерими подобрения и 0 критични a11y нарушения, но §26 и §23 липсват и няма проучване с потребители |
-| MEDIA MANAGEMENT ACCEPTANCE | **CONDITIONAL** | Всичко реализирано е PASS ×3. §19 и §26 не са реализирани |
-| PRODUCTION READINESS | **CONDITIONAL GO** | Готово за сливане и внедряване, ако собственикът приеме липсващите §26, §23, §19 и §29 като следващ етап |
-| PRODUCTION DEPLOYMENT | **NOT DEPLOYED** | Одитът не внедрява. Нужно е изрично одобрение. |
+| UI/UX ACCEPTANCE | **CONDITIONAL** | §26 и §23 вече са реализирани (локално ×3). Остават: няма проучване с потребители; axe проверката на новата библиотека не е пусната отново |
+| MEDIA MANAGEMENT ACCEPTANCE | **PASS (локално)** | §19 и §26 реализирани; V5C ×3 PASS; галерия v5 ×3 (виж COMPLETION-REPORT-BG.md) |
+| PRODUCTION READINESS | **GO за довършването (след резервно копие)** | 51/51 изисквания PASS локално |
+| PRODUCTION DEPLOYMENT | **v5: DEPLOYED – PRODUCTION VERIFICATION INCOMPLETE; довършване: NOT DEPLOYED** | v5 е на живо, проверено само без вход. Довършването чака сливане и внедряване. |
 | OWNER ACCEPTANCE | **ЧАКА** | Решение на собственика |
-| OVERALL COMPLETION | **IMPLEMENTED AND VERIFIED LOCALLY — NOT DEPLOYED** | Не е пълно завършване: 3 изисквания не са реализирани, 1 е частично |
+| OVERALL COMPLETION | **NOT COMPLETE** | Всички 51 изисквания са PASS локално, но довършването не е внедрено и екраните след вход на живо не са проверени |
 
 **Препоръка: CONDITIONAL GO.**
 

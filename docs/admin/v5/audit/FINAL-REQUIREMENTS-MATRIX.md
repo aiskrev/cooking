@@ -2,7 +2,7 @@
 
 Източник: `qa-output/admin-v5-audit/final` · 2026-12-09T04:59:39.530Z
 
-Обобщение: PASS 47 · NOT IMPLEMENTED 3 · PARTIAL 1
+Обобщение: PASS 51 (обновено 2026-12-09: четирите незавършени изисквания са довършени в audit/admin-cms-v5-completion – локално, не е внедрено)
 
 | ID | Раздел | Изискване | Проверки | Състояние | Бележка |
 |---|---|---|---|---|---|
@@ -28,22 +28,22 @@
 | REQ-19-01 | §19 | Кошче: миниатюра, рецепта, дата, кой, предишно място и роли | DEL-003 (PASS/PASS/PASS), TRASH-PAGE (PASS/PASS/PASS) | **PASS** |  |
 | REQ-19-02 | §19 | Кошче: оригинално име, възстановимост, оставащ срок | TRASH-PAGE (PASS/PASS/PASS) | **PASS** |  |
 | REQ-19-03 | §19 | Групово връщане; окончателно изтриване с права, потвърждение, журнал | BULK-001 (PASS/PASS/PASS), TRASH-001 (PASS/PASS/PASS), RBAC-editor (PASS/PASS/PASS), AUDIT-001 (PASS/PASS/PASS) | **PASS** |  |
-| REQ-19-04 | §19 | „Възстанови в друга рецепта“ |  | **NOT IMPLEMENTED** | Заобиколно: „Върни“ и после „Премести в друга рецепта“. |
+| REQ-19-04 | §19 | „Възстанови в друга рецепта“ | V5C-19 (PASS/PASS/PASS) | **PASS** | „Върни в друга рецепта“ (единично и групово) от кошчето: снимката отива последна, с описанието; роли и стъпки не се пренасят; при същото име – ново име, без презаписване. Реализирано в audit/admin-cms-v5-completion; браузърен тест ×3 и CMS тестове – PASS локално в изолиран Docker; НЕ Е ВНЕДРЕНО. |
 | REQ-20-01 | §20 | Отмяна/връщане (Ctrl+Z / Ctrl+Shift+Z) със сървъра | UNDO-001 (PASS/PASS/PASS), SEL-006 (PASS/PASS/PASS), ROLE-002 (PASS/PASS/PASS) | **PASS** |  |
 | REQ-21-01 | §21 | Преглед на цял екран: позиция, стрелки, Esc, фокус, увеличение, действия | VIEW-001 (PASS/PASS/PASS), VIEW-002 (PASS/PASS/PASS) | **PASS** |  |
 | REQ-22-01 | §22 | Местене между рецепти (позиция, роли, BG/EN, конфликт на имена, грешки) | XMOVE-001 (PASS/PASS/PASS), XMOVE-002 (PASS/PASS/PASS), XMOVE-003 (PASS/PASS/PASS), XMOVE-004 (PASS/PASS/PASS), XMOVE-005 (PASS/PASS/PASS), XMOVE-006 (PASS/PASS/PASS) | **PASS** |  |
 | REQ-22-02 | §22 | Копиране между рецепти – независими копия | XCOPY-001 (PASS/PASS/PASS), XCOPY-002 (PASS/PASS/PASS) | **PASS** |  |
-| REQ-23-01 | §23 | Режим „разказ“ (етапи с заглавия) |  | **NOT IMPLEMENTED** | Не е реализиран в v5; предложен за следващ етап. |
+| REQ-23-01 | §23 | Режим „разказ“ (етапи с заглавия) | V5C-23 (PASS/PASS/PASS) | **PASS** | Страница „Разказ в снимки“ (/admin/recipes/<адрес>/story): 01, 02 … с етап, подпис BG/EN, стъпка и alt; текстът на стъпките не се пипа; без изискване за 10 снимки. Реализирано в audit/admin-cms-v5-completion; браузърен тест ×3 и CMS тестове – PASS локално в изолиран Docker; НЕ Е ВНЕДРЕНО. |
 | REQ-24-01 | §24 | Състояния на записа и повторен опит (бавно, 500, без връзка, бързи промени) | AUTO-001 (PASS/PASS/PASS), AUTO-002 (PASS/PASS/PASS), AUTO-003 (PASS/PASS/PASS), AUTO-004 (PASS/PASS/PASS) | **PASS** |  |
 | REQ-24-02 | §24 §42 | Изтекла сесия без тиха загуба на промени | AUTO-007 (PASS/PASS/PASS) | **PASS** |  |
 | REQ-24-03 | §24 | Трайност: навигация, изход/вход, нов контекст, рестарт на сървъра | AUTO-005 (PASS/PASS/PASS), AUTO-006 (PASS/PASS/PASS), PERSIST-RESTART-audit-a (PASS/PASS/PASS), PERSIST-RESTART-ROLES (PASS/PASS/PASS) | **PASS** |  |
 | REQ-25-01 | §25 | Конкурентна редакция: конфликт с избор, без загуба/дубликат | CONC-001 (PASS/PASS/PASS), CONC-002 (PASS/PASS/PASS), BULK-004 (PASS/PASS/PASS) | **PASS** |  |
 | REQ-26-01 | §26 | Качване на много файлове, естествен ред, невалидни/празни, имена на кирилица, пускане | UPL-001 (PASS/PASS/PASS), UPL-002 (PASS/PASS/PASS), UPL-003 (PASS/PASS/PASS) | **PASS** |  |
-| REQ-26-02 | §26 | Визуализации и подреждане преди окончателното добавяне | UPL-004 (NOT IMPLEMENTED/NOT IMPLEMENTED/NOT IMPLEMENTED) | **NOT IMPLEMENTED** |  |
+| REQ-26-02 | §26 | Визуализации и подреждане преди окончателното добавяне | V5C-26 (PASS/PASS/PASS) | **PASS** | Проверката UPL-004 от одитния сбор не е пусната отново (заменена от V5C-26). Преглед преди качване: миниатюри, естествен ред по подразбиране, „по име“, „ред на избиране“, „ръчно“ (↑/↓), махане на файл, „Откажи“, „Спри качването“, „Опитай отново неуспешните“. ZIP се внася от „Внос и износ“. Реализирано в audit/admin-cms-v5-completion; браузърен тест ×3 и CMS тестове – PASS локално в изолиран Docker; НЕ Е ВНЕДРЕНО. |
 | REQ-27-01 | §27 | Замяна: позиция и роли се пазят, старата версия в кошчето | REPL-001 (PASS/PASS/PASS) | **PASS** |  |
 | REQ-28-01 | §28 | Завъртане в двете посоки; изрязване с предварителни съотношения | EDIT-001 (PASS/PASS/PASS), EDIT-002 (PASS/PASS/PASS), EDIT-003 (PASS/PASS/PASS) | **PASS** |  |
 | REQ-28-02 | §28 | Оригиналите остават непроменени | INTEGRITY-ORIGINALS (PASS/PASS/PASS) | **PASS** |  |
-| REQ-29-01 | §29 | Библиотека с медия – преработка | A11Y-library (PASS/PASS/PASS) | **PARTIAL** | Библиотеката работи, но не е преработена в стила на v5. |
+| REQ-29-01 | §29 | Библиотека с медия – преработка | V5C-29 (PASS/PASS/PASS) | **PASS** | A11Y-library (axe) не е пусната отново след преработката – да се провери. Мрежа/списък, големи миниатюри, филтри (рецепта/търсене, кухня, категория, дата, формат, роля, несвързани, дубликати, архив, чернови), подредба, страници, групов избор, преместване/копиране между рецепти, „Също в“, технически данни в разгъваем панел, връзка към кошчето. Реализирано в audit/admin-cms-v5-completion; браузърен тест ×3 и CMS тестове – PASS локално в изолиран Docker; НЕ Е ВНЕДРЕНО. |
 | REQ-30-01 | §30 | Бързо търсене (Ctrl+K) по рецепти и страници; без неразрешена информация | NAV-001 (PASS/PASS/PASS), RBAC-palette (PASS/PASS/PASS) | **PASS** |  |
 | REQ-33-01 | §33 | Отзивчивост 360–2560 px без хоризонтално превъртане, цели ≥ 24 px | RESP-360 (PASS/PASS/PASS), RESP-390 (PASS/PASS/PASS), RESP-768 (PASS/PASS/PASS), RESP-1024 (PASS/PASS/PASS), RESP-1280 (PASS/PASS/PASS), RESP-1440 (PASS/PASS/PASS), RESP-1920 (PASS/PASS/PASS), RESP-2560 (PASS/PASS/PASS) | **PASS** |  |
 | REQ-34-01 | §34 | Достъпност (axe-core, WCAG 2.2 AA – без критични/сериозни) | A11Y-editor (PASS/PASS/PASS), A11Y-trash (PASS/PASS/PASS), A11Y-recipes (PASS/PASS/PASS), A11Y-dashboard (PASS/PASS/PASS), A11Y-library (PASS/PASS/PASS) | **PASS** |  |

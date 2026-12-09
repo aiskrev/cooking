@@ -9,6 +9,7 @@ import { trashPhotos, untrashPhotos, setRoles, transferPhotos, recipeChoices, im
 import { restoreTrashed, listTrash } from '../lib/library.mjs';
 import { readTrashNote } from '../lib/photostore.mjs';
 import { SLUG_RE } from '../lib/recipes.mjs';
+import { storyModel, saveStory } from '../lib/story.mjs';
 
 export function registerPhotoOps(app, ctx) {
   const A = '/admin/api';
@@ -85,17 +86,30 @@ export function registerPhotoOps(app, ctx) {
   });
 
   // кошче: групово връщане (всяка снимка – в своята рецепта)
+  // §23 режим „разказ“
+  app.get(`${A}/recipes/:slug/photos/story`, (c) => {
+    const slug = slugOf(c); if (!slug) return err(c, 400, 'Невалиден адрес.');
+    try { return c.json(storyModel(ctx, slug)); } catch { return err(c, 404, 'Рецептата не е намерена.'); }
+  });
+  app.put(`${A}/recipes/:slug/photos/story`, bodyLimit({ maxSize: 256 * 1024, onError: (c) => err(c, 413, 'Заявката е твърде голяма.') }), async (c) => {
+    const bz = busy(c); if (bz) return bz;
+    const slug = slugOf(c); if (!slug) return err(c, 400, 'Невалиден адрес.');
+    const b = await json(c); if (!b) return err(c, 400, 'Невалидна заявка.');
+    const out = saveStory(ctx, slug, { items: b.items, expectedMtime: b.expectedMtime }, who(c).id);
+    return reply(c, out, { action: 'media.story', target: slug, detail: { n: Array.isArray(b.items) ? b.items.length : 0, en: out.enSaved ?? 0 } });
+  });
   app.post(`${A}/media/trash/restore-bulk`, small, async (c) => {
     const bz = busy(c); if (bz) return bz;
     const b = await json(c);
     const items = (Array.isArray(b?.items) ? b.items.slice(0, 200) : []).map((i) => ({ slug: String(i?.slug ?? ''), name: String(i?.name ?? '') }));
+    const target = typeof b?.target === 'string' ? b.target.trim() : '';
     if (!items.length) return err(c, 400, 'Не са избрани снимки.');
     // в рамките на една рецепта – по старото място, отпред назад: иначе по-късна позиция би се вмъкнала преди да е върната по-ранната
     const pos = (i) => (SLUG_RE.test(i.slug) ? Number(readTrashNote(ctx, i.slug, i.name)?.bg?.order) || 1e9 : 1e9);
     items.sort((a, z) => a.slug.localeCompare(z.slug) || pos(a) - pos(z));
-    const results = items.map((i) => { const r = restoreTrashed(ctx, String(i.slug ?? ''), String(i.name ?? ''), who(c).id); return { slug: i.slug, name: i.name, ok: !!r.ok, error: r.error ?? null, file: r.file ?? null }; });
+    const results = items.map((i) => { const r = restoreTrashed(ctx, String(i.slug ?? ''), String(i.name ?? ''), who(c).id, { target }); return { slug: i.slug, name: i.name, ok: !!r.ok, error: r.error ?? null, file: r.file ?? null }; });
     const ok = results.filter((r) => r.ok);
-    if (ok.length) ctx.audit(who(c).email, 'media.restore', null, { files: ok.map((r) => `${r.slug}/${r.file}`) }, c.get('ip'));
+    if (ok.length) ctx.audit(who(c).email, 'media.restore', null, { files: ok.map((r) => `${r.slug}/${r.file}`), ...(target ? { into: target } : {}) }, c.get('ip'));
     return c.json({ ok: true, restored: ok.length, results, left: listTrash(ctx).length });
   });
 }

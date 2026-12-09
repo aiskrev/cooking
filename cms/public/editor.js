@@ -326,30 +326,87 @@ function photos() {
   if (S.isNew) input.disabled = true;
   ['dragenter', 'dragover'].forEach((ev) => dz.addEventListener(ev, (e) => { if ([...e.dataTransfer.types].includes('Files')) { e.preventDefault(); dz.classList.add('over'); } }));
   ['dragleave', 'drop'].forEach((ev) => dz.addEventListener(ev, () => dz.classList.remove('over')));
-  dz.addEventListener('drop', (e) => { if (e.dataTransfer.files.length && !S.isNew) { e.preventDefault(); upload([...e.dataTransfer.files]); } });
-  input.addEventListener('change', () => { upload([...input.files]); input.value = ''; });
+  dz.addEventListener('drop', (e) => { if (e.dataTransfer.files.length && !S.isNew) { e.preventDefault(); stage([...e.dataTransfer.files]); } });
+  input.addEventListener('change', () => { stage([...input.files]); input.value = ''; });
 
   // естествен ред по име: 1, 2, …, 10 (не 1, 10, 2); снимките се добавят в галерията в този ред
   const natural = new Intl.Collator('bg', { numeric: true, sensitivity: 'base' });
-  function upload(files) {
+  // §26: преглед и подреждане ПРЕДИ качване. Файловете идват в реда на избиране; по подразбиране – естествен ред по име.
+  // Собственикът може да смени реда (по име, естествен, ред на избиране, ръчно), да махне файл и чак после да качи.
+  const SORTS = { natural: 'Естествен ред (1, 2, … 10)', name: 'По име (азбучно)', picked: 'Ред на избиране', manual: 'Ръчно' };
+  const plain = new Intl.Collator('bg', { sensitivity: 'base' });
+  let pending = null;
+  function stage(files) {
+    files = [...files].filter((f) => f && f.size >= 0);
     if (!files.length) return;
-    files = [...files].sort((a, b) => natural.compare(a.name, b.name));
+    const items = (pending?.items ?? []).concat(files.map((f, i) => ({ f, picked: (pending?.items.length ?? 0) + i, url: URL.createObjectURL(f) })));
+    pending = { items, sort: pending?.sort ?? 'natural' };
+    paintStage();
+  }
+  function applySort() {
+    const it = pending.items;
+    if (pending.sort === 'natural') it.sort((a, b) => natural.compare(a.f.name, b.f.name) || a.picked - b.picked);
+    else if (pending.sort === 'name') it.sort((a, b) => plain.compare(a.f.name, b.f.name) || a.picked - b.picked);
+    else if (pending.sort === 'picked') it.sort((a, b) => a.picked - b.picked);
+  }
+  function closeStage() { pending?.items.forEach((x) => URL.revokeObjectURL(x.url)); pending = null; upl.replaceChildren(); }
+  function paintStage(focusIdx = -1) {
+    if (!pending) return;
+    applySort();
+    const it = pending.items;
+    const sortSel = el('select', { id: 'upl-sort', 'aria-label': 'Подредба на новите снимки' }, Object.entries(SORTS).map(([v, l]) => el('option', { value: v, ...(pending.sort === v ? { selected: true } : {}) }, l)));
+    sortSel.addEventListener('change', () => { pending.sort = sortSel.value; paintStage(); });
+    const taken = new Set(S.files ?? []);
+    const start = (S.files?.length ?? 0);
+    const move = (i, j) => { if (j < 0 || j >= it.length) return; const [x] = it.splice(i, 1); it.splice(j, 0, x); pending.sort = 'manual'; paintStage(j); };
+    const list = el('ol', { class: 'upl-stage', id: 'upl-stage', 'aria-label': 'Нови снимки – ред преди качване' }, it.map((x, i) => {
+      const up = el('button', { type: 'button', class: 'btn small ghost', 'aria-label': `Нагоре: ${x.f.name}`, disabled: i === 0, onclick: () => move(i, i - 1) }, '↑');
+      const down = el('button', { type: 'button', class: 'btn small ghost', 'aria-label': `Надолу: ${x.f.name}`, disabled: i === it.length - 1, onclick: () => move(i, i + 1) }, '↓');
+      const rm = el('button', { type: 'button', class: 'btn small ghost', 'aria-label': `Махни от качването: ${x.f.name}`, onclick: () => { URL.revokeObjectURL(x.url); it.splice(i, 1); if (!it.length) closeStage(); else paintStage(Math.min(i, it.length - 1)); } }, '✕');
+      const big = x.f.size > P.limits.maxFileMB * 1048576;
+      return el('li', { class: 'upl-item', 'data-name': x.f.name }, el('img', { src: x.url, alt: '' }),
+        el('div', {}, el('strong', {}, `${String(start + i + 1).padStart(2, '0')} · ${x.f.name}`), ' ',
+          el('span', { class: 'muted small' }, `${(x.f.size / 1048576).toFixed(1)} MB`),
+          taken.has(x.f.name) ? el('span', { class: 'badge info', title: 'Съществуващата снимка няма да бъде презаписана' }, 'има снимка с това име – новата ще получи друго име') : null,
+          big ? el('span', { class: 'badge bad' }, `над ${P.limits.maxFileMB} MB – ще бъде отхвърлена`) : null),
+        el('div', { class: 'btn-row' }, up, down, rm));
+    }));
+    const tooMany = it.length > P.limits.maxFiles;
+    const go = el('button', { type: 'button', class: 'btn', id: 'upl-go', disabled: tooMany, onclick: () => { const files = it.map((x) => x.f); pending = null; send(files); } }, `Качи ${it.length === 1 ? 'снимката' : it.length + ' снимки'}`);
+    const cancel = el('button', { type: 'button', class: 'btn ghost', id: 'upl-cancel', onclick: () => { closeStage(); toast('Качването е отказано – нищо не е качено.'); } }, 'Откажи');
+    upl.replaceChildren(el('div', { class: 'upl-head', role: 'group', 'aria-label': 'Преглед преди качване' },
+      el('strong', { role: 'status' }, `Нови снимки: ${it.length}. Проверете реда – те ще бъдат добавени в галерията точно така.`),
+      el('label', { class: 'small' }, 'Подредба: ', sortSel), go, cancel,
+      tooMany ? el('span', { class: 'badge bad' }, `Най-много ${P.limits.maxFiles} файла наведнъж – махнете някои.`) : null), list);
+    if (focusIdx >= 0) list.children[focusIdx]?.querySelector('button:not([disabled])')?.focus();
+  }
+
+  let current = null;
+  function send(files) {
+    if (!files.length) return;
     upl.replaceChildren();
     const rows = files.map((f) => {
       const status = el('span', {}, 'чака…');
       const row = el('div', { class: 'upl-item' }, el('img', { src: URL.createObjectURL(f), alt: '' }), el('div', {}, el('strong', {}, f.name), ' ', status));
       upl.append(row); return { f, status, row };
     });
-    const bar = el('div', { class: 'progress' }, el('i')); upl.prepend(bar);
+    const bar = el('div', { class: 'progress' }, el('i'));
+    const stop = el('button', { type: 'button', class: 'btn small ghost', id: 'upl-stop', onclick: () => { xhr.abort(); } }, 'Спри качването');
+    const batch = el('p', { class: 'small', role: 'status', id: 'upl-batch' }, `Качват се ${files.length} файла…`);
+    upl.prepend(bar, el('div', { class: 'btn-row' }, batch, stop));
+    const retry = (failed) => { if (failed.length) upl.append(el('button', { type: 'button', class: 'btn small', id: 'upl-retry', onclick: () => stage(failed) }, `Опитай отново неуспешните (${failed.length})`)); };
     const fd = new FormData(); files.forEach((f) => fd.append('files', f)); fd.append('allowDuplicate', dup.checked ? '1' : '0');
     const xhr = new XMLHttpRequest();
     xhr.open('POST', `/admin/api/recipes/${encodeURIComponent(S.slug)}/media`);
     xhr.setRequestHeader('x-csrf-token', document.querySelector('meta[name="csrf-token"]').content);
     xhr.upload.onprogress = (e) => { if (e.lengthComputable) { const p = Math.round((e.loaded / e.total) * 100); bar.firstChild.style.width = p + '%'; rows.forEach((r) => (r.status.textContent = `качва се… ${p}%`)); } };
-    xhr.onerror = () => toast('Качването не успя – няма връзка.', true);
+    current = xhr;
+    xhr.onabort = () => { current = null; stop.remove(); batch.textContent = 'Качването е спряно – нищо не е записано.'; rows.forEach((x) => (x.status.textContent = 'спряно')); retry(files); };
+    xhr.onerror = () => { current = null; stop.remove(); batch.textContent = 'Качването не успя.'; toast('Качването не успя – няма връзка.', true); rows.forEach((x) => (x.status.textContent = 'неуспешно')); retry(files); };
     xhr.onload = () => {
       let r = null; try { r = JSON.parse(xhr.responseText); } catch { /* не е JSON */ }
-      if (xhr.status !== 200 || !r) { toast(r?.error || `Качването не успя (${xhr.status}).`, true); rows.forEach((x) => (x.status.textContent = 'неуспешно')); return; }
+      current = null; stop.remove();
+      if (xhr.status !== 200 || !r) { batch.textContent = 'Качването не успя.'; toast(r?.error || `Качването не успя (${xhr.status}).`, true); rows.forEach((x) => (x.status.textContent = 'неуспешно')); retry(files); return; }
       let ok = 0;
       r.results.forEach((res, i) => {
         const row = rows[i]; if (!row) return;
@@ -360,6 +417,9 @@ function photos() {
       if (!S.d.cover && r.data.cover) S.d.cover = r.data.cover;
       S.files = r.files; S.mtime = r.mtime; S.v = Date.now();
       draw(); S.redrawSteps?.(); S.gallery?.sync();
+      const failed = r.results.map((res, i) => (res.ok ? null : files[i])).filter(Boolean);
+      batch.textContent = `Готово: ${ok} от ${files.length}${failed.length ? ` · отхвърлени: ${failed.length}` : ''}.`;
+      retry(failed);
       toast(ok ? `Качени снимки: ${ok}.` : 'Нито една снимка не е приета.', !ok);
     };
     xhr.send(fd);
@@ -423,7 +483,7 @@ function photos() {
     inp?.scrollIntoView({ block: 'center' }); inp?.focus();
   };
   wrap.append(dz, upl, ...(S.gallery ? [S.gallery.root] : []), details);
-  return section('photos', 'Снимки', el('p', { class: 'muted small' }, 'Редът на снимките определя фото-историята на страницата на рецептата. Заглавната снимка се показва като главна и е първа в историята. Описанието (alt) е задължително и се чете от екранни четци.'), wrap);
+  return section('photos', 'Снимки', el('p', { class: 'muted small' }, 'Редът на снимките определя фото-историята на страницата на рецептата. Заглавната снимка се показва като главна и е първа в историята. Описанието (alt) е задължително и се чете от екранни четци.'), S.isNew ? null : el('p', {}, el('a', { class: 'btn small secondary', id: 'story-link', href: `/admin/recipes/${encodeURIComponent(S.slug)}/story` }, 'Разказ в снимки (етапи, подписи, стъпки)')), wrap);
 }
 
 // ---------- Публикуване, ревизии, проверка ----------

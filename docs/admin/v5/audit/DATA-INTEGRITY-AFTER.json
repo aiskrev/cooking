@@ -1,0 +1,52 @@
+{
+ "generatedAt": "2026-12-09T10:25:29.388Z",
+ "source": "/prod",
+ "recipes": 314,
+ "published": 312,
+ "draft": 2,
+ "archived": 0,
+ "otherPublication": 0,
+ "bgVersions": 314,
+ "enVersions": 314,
+ "categories": 6,
+ "cuisines": 2,
+ "photoFiles": 3382,
+ "duplicateContentGroups": 0,
+ "duplicateFiles": 0,
+ "issueCounts": {
+  "brokenCover": 0,
+  "brokenHero": 0,
+  "brokenSocial": 0,
+  "brokenStep": 0,
+  "brokenCarousel": 0,
+  "metaWithoutFile": 0,
+  "fileWithoutMeta": 0,
+  "enKeyMismatch": 1,
+  "enOrderMismatch": 0,
+  "staleManifest": 0,
+  "orderGaps": 3,
+  "parseErrors": 0
+ },
+ "issues": {
+  "brokenCover": [],
+  "brokenHero": [],
+  "brokenSocial": [],
+  "brokenStep": [],
+  "brokenCarousel": [],
+  "metaWithoutFile": [],
+  "fileWithoutMeta": [],
+  "enKeyMismatch": [
+   "banitsa-sas-sirene"
+  ],
+  "enOrderMismatch": [],
+  "staleManifest": [],
+  "orderGaps": [
+   "banitsa-sas-sirene",
+   "pateshki-gardi-s-chereshi-leshnitsi-i-pyure-ot-tselina",
+   "pecheni-morkovi-s-oblepiha-kiselo-mlyako-i-shamfastak"
+  ],
+  "parseErrors": []
+ },
+ "duplicates": [],
+ "note": "Media trash entries, revisions and originals live in the CMS data volume (production server) and are not part of this repository snapshot."
+}
