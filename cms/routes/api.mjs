@@ -12,7 +12,7 @@ import { startTotpSetup, enableTotp, disableTotp, changePassword, verifyPassword
 import { slugify, moveSync } from '../lib/util.mjs';
 import { forgetCategory } from '../lib/categories.mjs';
 import { photoModel, applyLayout, layoutFromRevision, layoutRevisions } from '../lib/photos.mjs';
-import { translationInfo, createSkeleton, saveTranslation, approveCurrent, setTranslationStatus, afterSourceSaved, saveTaxonomyTerm, readTranslation, taxonomy } from '../lib/translations.mjs';
+import { translationInfo, createSkeleton, saveTranslation, approveCurrent, setTranslationStatus, afterSourceSaved, saveTaxonomyTerm, readTranslation, writeTranslation, taxonomy } from '../lib/translations.mjs';
 import { extractSource, extractEnglishPayload } from '../../scripts/lib/translation.mjs';
 import { clearWorkflow } from '../lib/workflow.mjs';
 import { qrSvg } from '../lib/qr.mjs';
@@ -329,7 +329,12 @@ export function registerApi(app, ctx) {
     const bz = busy(c); if (bz) return bz;
     const [r, e] = loadOr404(c); if (e) return e;
     const file = c.req.param('file');
-    if (!trashPhoto(ctx, r.slug, file)) return err(c, 404, 'Снимката не е намерена.');
+    // описанията (BG/EN), ролите и мястото се пазят в бележката в кошчето – за пълно връщане
+    const en = readTranslation(ctx, r.slug);
+    const enMeta = en && !en.error ? en.data.photos?.[file] ?? null : null;
+    const roles = ['cover', 'hero', 'social'].filter((k) => r.data[k] === file);
+    const steps = (r.data.steps ?? []).flatMap((s, i) => (s.photo === file ? [i] : []));
+    if (!trashPhoto(ctx, r.slug, file, { bg: r.data.photos?.[file] ?? null, en: enMeta, roles, steps, carousel: (r.data.carousel ?? []).includes(file), by: who(c).id })) return err(c, 404, 'Снимката не е намерена.');
     const d = normalize({
       ...r.data, publication: r.data.publication,
       cover: r.data.cover === file ? '' : r.data.cover,
@@ -342,6 +347,9 @@ export function registerApi(app, ctx) {
     d.date = String(r.data.date).slice(0, 10);
     writeRecipe(ctx, r.slug, d, r.body);
     recordRevision(ctx, r.slug, 'save', d, r.body, who(c).id);
+    // английската версия: записът за изтритата снимка се маха (иначе остава „висящ“), после се синхронизира с оригинала
+    if (enMeta) { const p = { ...en.data.photos }; delete p[file]; writeTranslation(ctx, r.slug, { ...en.data, photos: p }, en.body); }
+    afterSourceSaved(ctx, r.slug, d, r.body, who(c).id);
     ctx.audit(who(c).email, 'media.delete', `${r.slug}/${file}`, null, c.get('ip'));
     const fresh = readRecipe(ctx, r.slug);
     return c.json({ ok: true, data: fresh.data, files: listPhotoFiles(ctx, r.slug), mtime: fresh.mtime });

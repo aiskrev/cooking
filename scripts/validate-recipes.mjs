@@ -77,7 +77,9 @@ for (const slug of slugs) {
   if (fs.existsSync(manPath)) {
     const man = JSON.parse(fs.readFileSync(manPath, 'utf8'));
     for (const [f, info] of Object.entries(man.photos ?? {})) {
-      if (!files.includes(f)) err(slug, `манифестът сочи липсващ файл ${f}`);
+      // остарял запис (снимката е изтрита през администрацията преди поправката): регистърът на произхода не се ползва от сайта,
+      // затова е предупреждение, а не грешка, която спира публикуването; записът не участва в проверката за повторения
+      if (!files.includes(f)) { warn(slug, `регистърът на произхода (manifest.json) има запис за липсващ файл ${f} – снимката е изтрита; записът може да се махне`); continue; }
       if (!info.sourceSha256 || !info.sourceName) err(slug, `липсва произход за ${f}`);
       const list = globalSources.get(info.sourceSha256) ?? [];
       list.push(`${slug}/${f}`); globalSources.set(info.sourceSha256, list);

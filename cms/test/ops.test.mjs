@@ -195,8 +195,15 @@ test('медийна библиотека: филтри и страници; к�
   const back = await owner.req('POST', '/admin/api/media/trash/restore', { slug: 'supa-dve', name: trash.name });
   assert.equal(back.status, 200);
   assert.ok(fs.existsSync(path.join(dir('supa-dve'), 'c.jpg')));
-  assert.match(rec.readRecipe(ctx, 'supa-dve').data.photos['c.jpg'].alt, /добавете/);
+  // връщането е пълно: старото описание идва от бележката в кошчето (публикуването пак ще изиска описание ≥ 5 знака)
+  assert.equal(rec.readRecipe(ctx, 'supa-dve').data.photos['c.jpg'].alt, 'х');
   assert.equal((await owner.req('POST', '/admin/api/media/trash/restore', { slug: 'supa-dve', name: trash.name })).status, 404);
+  // снимка в кошчето без бележка (изтрита преди тази версия) – връща се с временно описание, както досега
+  assert.equal((await owner.req('DELETE', '/admin/api/recipes/supa-dve/media/c.jpg')).status, 200);
+  const legacy = L.listTrash(ctx).find((t) => t.slug === 'supa-dve' && t.file === 'c.jpg');
+  fs.rmSync(path.join(ctx.paths.trash, 'supa-dve', '.meta', legacy.name + '.json'));
+  assert.equal((await owner.req('POST', '/admin/api/media/trash/restore', { slug: 'supa-dve', name: legacy.name })).status, 200);
+  assert.match(rec.readRecipe(ctx, 'supa-dve').data.photos['c.jpg'].alt, /добавете/);
   // окончателно изтриване
   assert.equal((await owner.req('DELETE', '/admin/api/recipes/supa-dve/media/c.jpg')).status, 200);
   const t2 = L.listTrash(ctx).find((t) => t.slug === 'supa-dve' && t.file === 'c.jpg');
