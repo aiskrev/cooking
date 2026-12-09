@@ -120,9 +120,9 @@ mise:
   - Heat the oven to 190 °C and grease a tin of about 30 cm.
   - Melt the butter.
   - Take the filo out of the refrigerator 15 minutes ahead and cover it with a cloth.
-technique: Slowly softening the leeks until sweet; a filling of cheese, eggs and yoghurt; buttered filo rolled up and arranged in a spiral.
+technique: Slowly softening the leeks until sweet; a filling of cheese, eggs and yogurt; buttered filo rolled up and arranged in a spiral.
 temperature: The leeks cook over a medium heat for 10–12 minutes. The banitsa bakes at 190 °C for 40–45 minutes until deep golden.
-balance: The sweetness of the leeks balances the saltiness of the cheese, while yoghurt keeps the filling moist.
+balance: The sweetness of the leeks balances the saltiness of the cheese, while yogurt keeps the filling moist.
 ingredients:
   - items:
       - name: filo pastry sheets
@@ -141,7 +141,7 @@ ingredients:
       - name: eggs
         amount: 4
         scale: true
-      - name: yoghurt
+      - name: yogurt
         amount: 200
         unit: g
         scale: true
@@ -159,7 +159,7 @@ ingredients:
         scale: true
 steps:
   - title: Lay out the ingredients
-    text: Lay out the filo, leeks, cheese, eggs, yoghurt, butter and oil.
+    text: Lay out the filo, leeks, cheese, eggs, yogurt, butter and oil.
     photo: 01-prazenik-stapka-1.webp
   - title: Slice the leeks
     text: Clean the leeks and slice them into thin rings. Crumble the cheese.
@@ -170,7 +170,7 @@ steps:
     time: 12
     photo: 03-prazenik-stapka-3.webp
   - title: Mix the filling
-    text: Whisk the eggs with the yoghurt and pepper. Add the leeks and cheese and stir.
+    text: Whisk the eggs with the yogurt and pepper. Add the leeks and cheese and stir.
     photo: 04-prazenik-stapka-4.webp
   - title: Fill the filo
     text: Brush each sheet with butter, spread with filling, roll up and arrange the rolls in the tin in a spiral.
@@ -184,7 +184,7 @@ tips:
   - Let the leeks cool before mixing them with the eggs – otherwise the filling splits.
 mistakes:
   - Under-cooked leeks release water and the banitsa stays raw underneath.
-serving: Warm or cold, with yoghurt or ayran.
+serving: Warm or cold, with yogurt or ayran.
 storage: Keeps covered in the refrigerator for up to 2 days; reheat in the oven at 160 °C.
 allergens:
   - Gluten

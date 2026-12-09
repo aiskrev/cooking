@@ -1,7 +1,7 @@
 ---
-title: Bulgarian Buhti with Yoghurt and Cheese
-description: Soft yeast doughnuts made with yoghurt and filled with crumbled white cheese, fried until golden. These savoury buhti are a favourite breakfast with ayran or tea, eaten while still warm.
-intro: Soft yeast doughnuts made with yoghurt and filled with crumbled white cheese, fried until golden. These savoury buhti are a favourite breakfast with ayran or tea, eaten while still warm.
+title: Bulgarian Buhti with Yogurt and Cheese
+description: Soft yeast doughnuts made with yogurt and filled with crumbled white cheese, fried until golden. These savoury buhti are a favourite breakfast with ayran or tea, eaten while still warm.
+intro: Soft yeast doughnuts made with yogurt and filled with crumbled white cheese, fried until golden. These savoury buhti are a favourite breakfast with ayran or tea, eaten while still warm.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).
 date: 2026-12-02
 status: reconstruction
@@ -57,72 +57,72 @@ photos:
     session: Photo session 7 (November 2026)
   07-dopalnitelen-6.webp:
     order: 2
-    alt: "Bulgarian buhti with yoghurt and cheese: Flour, yogurt, honey and cheese for the buhti"
+    alt: "Bulgarian buhti with yogurt and cheese: Flour, yogurt, honey and cheese for the buhti"
     caption: "Flour, yogurt, honey and cheese for the buhti"
     session: "Additional session"
   08-dopalnitelen-7.webp:
     order: 3
-    alt: "Bulgarian buhti with yoghurt and cheese: Flour, yogurt, honey and cheese for the buhti (2)"
+    alt: "Bulgarian buhti with yogurt and cheese: Flour, yogurt, honey and cheese for the buhti (2)"
     caption: "Flour, yogurt, honey and cheese for the buhti (2)"
     session: "Additional session"
   09-dopalnitelen-8.webp:
     order: 8
-    alt: "Bulgarian buhti with yoghurt and cheese: Kneading the dough"
+    alt: "Bulgarian buhti with yogurt and cheese: Kneading the dough"
     caption: "Kneading the dough"
     session: "Additional session"
   10-dopalnitelen-9.webp:
     order: 9
-    alt: "Bulgarian buhti with yoghurt and cheese: Kneading the dough (2)"
+    alt: "Bulgarian buhti with yogurt and cheese: Kneading the dough (2)"
     caption: "Kneading the dough (2)"
     session: "Additional session"
   11-dopalnitelen-10.webp:
     order: 10
-    alt: "Bulgarian buhti with yoghurt and cheese: The risen dough"
+    alt: "Bulgarian buhti with yogurt and cheese: The risen dough"
     caption: "The risen dough"
     session: "Additional session"
   12-dopalnitelen-11.webp:
     order: 11
-    alt: "Bulgarian buhti with yoghurt and cheese: Shaping the flatbreads"
+    alt: "Bulgarian buhti with yogurt and cheese: Shaping the flatbreads"
     caption: "Shaping the flatbreads"
     session: "Additional session"
   13-dopalnitelen-12.webp:
     order: 12
-    alt: "Bulgarian buhti with yoghurt and cheese: Frying in hot oil"
+    alt: "Bulgarian buhti with yogurt and cheese: Frying in hot oil"
     caption: "Frying in hot oil"
     session: "Additional session"
   14-dopalnitelen-13.webp:
     order: 13
-    alt: "Bulgarian buhti with yoghurt and cheese: The torn crumb inside"
+    alt: "Bulgarian buhti with yogurt and cheese: The torn crumb inside"
     caption: "The torn crumb inside"
     session: "Additional session"
   15-dopalnitelen-14.webp:
     order: 14
-    alt: "Bulgarian buhti with yoghurt and cheese: Buhti with cheese and honey"
+    alt: "Bulgarian buhti with yogurt and cheese: Buhti with cheese and honey"
     caption: "Buhti with cheese and honey"
     session: "Additional session"
   16-dopalnitelen-15.webp:
     order: 15
-    alt: "Bulgarian buhti with yoghurt and cheese: Buhti with cheese and honey (2)"
+    alt: "Bulgarian buhti with yogurt and cheese: Buhti with cheese and honey (2)"
     caption: "Buhti with cheese and honey (2)"
     session: "Additional session"
   17-dopalnitelen-16.webp:
     order: 4
-    alt: "Bulgarian buhti with yoghurt and cheese: The ingredients for the buhti"
+    alt: "Bulgarian buhti with yogurt and cheese: The ingredients for the buhti"
     caption: "The ingredients for the buhti"
     session: "Additional session"
   18-dopalnitelen-17.webp:
     order: 5
-    alt: "Bulgarian buhti with yoghurt and cheese: The ingredients for the buhti (2)"
+    alt: "Bulgarian buhti with yogurt and cheese: The ingredients for the buhti (2)"
     caption: "The ingredients for the buhti (2)"
     session: "Additional session"
   19-dopalnitelen-18.webp:
     order: 6
-    alt: "Bulgarian buhti with yoghurt and cheese: The ingredients for the buhti (3)"
+    alt: "Bulgarian buhti with yogurt and cheese: The ingredients for the buhti (3)"
     caption: "The ingredients for the buhti (3)"
     session: "Additional session"
   20-dopalnitelen-19.webp:
     order: 7
-    alt: "Bulgarian buhti with yoghurt and cheese: The ingredients for the buhti (4)"
+    alt: "Bulgarian buhti with yogurt and cheese: The ingredients for the buhti (4)"
     caption: "The ingredients for the buhti (4)"
     session: "Additional session"
 ingredients:
@@ -131,7 +131,7 @@ ingredients:
         amount: 500
         unit: g
         scale: true
-      - name: yoghurt
+      - name: yogurt
         amount: 250
         unit: g
         scale: true

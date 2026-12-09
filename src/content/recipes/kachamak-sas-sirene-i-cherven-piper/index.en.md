@@ -131,7 +131,7 @@ tips:
   - Always stir in the same direction – it keeps the kachamak smooth.
 mistakes:
   - Adding the cornmeal all at once – it forms lumps.
-serving: Hot, with cold yoghurt.
+serving: Hot, with cold yogurt.
 storage: Best straight away; leftovers can be sliced and pan-fried the next day.
 allergens:
   - Gluten

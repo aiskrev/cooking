@@ -68,7 +68,7 @@ ingredients:
         amount: 300
         unit: ml
         scale: true
-      - name: yoghurt
+      - name: yogurt
         amount: 100
         unit: g
         scale: true
@@ -103,7 +103,7 @@ ingredients:
         scale: false
 steps:
   - title: Make the dough
-    text: Dissolve the yeast and sugar in the warm milk. Add the yoghurt.
+    text: Dissolve the yeast and sugar in the warm milk. Add the yogurt.
   - title: Roll out
     text: Divide the dough into 3 and roll each into a long strip 12 cm wide.
   - title: Fill and roll

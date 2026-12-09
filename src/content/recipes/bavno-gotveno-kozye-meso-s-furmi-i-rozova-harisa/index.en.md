@@ -33,7 +33,7 @@ mise:
   - Toast the cumin and coriander in a dry pan.
 technique: Searing, slow braising in the oven, reducing the jus to a glaze and glazing carrots.
 temperature: The meat is braised covered at 150 °C for 3½–4 hours, until it comes away from the bone (about 90 °C at the core). The jus is reduced over high heat.
-balance: Dates and honey balance the heat of the harissa, and the yoghurt softens it.
+balance: Dates and honey balance the heat of the harissa, and the yogurt softens it.
 ingredients:
   - title: For the meat
     items:
@@ -101,7 +101,7 @@ ingredients:
         amount: 2
         unit: tbsp
         scale: true
-      - name: yoghurt
+      - name: yogurt
         amount: 1
         unit: tbsp
         scale: true
@@ -120,7 +120,7 @@ steps:
     text: Cook the carrots in the butter and honey with a little water until tender and glossy. Add the dates for the last minute.
     time: 12
   - title: Plate
-    text: Pull the meat into large pieces, coat with the glaze and set beside the carrots and dates. Add dots of harissa mixed with the yoghurt.
+    text: Pull the meat into large pieces, coat with the glaze and set beside the carrots and dates. Add dots of harissa mixed with the yogurt.
 tips:
   - The meat tastes even better made a day ahead and reheated in the jus.
 mistakes:

@@ -199,7 +199,7 @@ mistakes:
   - Unripe peaches – they will not caramelise and taste sour.
 substitutions:
   - Instead of peaches – nectarines or apricots.
-  - Instead of mascarpone – strained yoghurt with honey.
+  - Instead of mascarpone – strained yogurt with honey.
 plating: "A wide pale plate: wedges of caramelised peach, quenelles of cream, granita on top and upright almond tuiles."
 serving: "At once – the granita melts quickly. Suitable non-alcoholic pairings: cold verbena tea or peach nectar with sparkling water."
 storage: The granita keeps in the freezer for up to 1 week, the cream in the refrigerator for up to 2 days. Caramelise the peaches just before serving.
