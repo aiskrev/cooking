@@ -23,6 +23,7 @@ exec 9>"$ROOT/.deploy.lock"
 flock -n 9 || { echo "друго внедряване върви в момента" >&2; exit 75; }
 
 log() { printf '%s %s\n' "$(date -u +%FT%TZ)" "$*"; }
+git() { command git -c "safe.directory=$ROOT" "$@"; }   # /opt/recipes принадлежи на друг потребител; root го приема само за този път
 compose() { docker compose -f "$COMPOSE_FILE" "$@"; }
 cli() { compose exec -T cms node --disable-warning=ExperimentalWarning cms/cli.mjs "$@"; }
 
