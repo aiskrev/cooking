@@ -109,7 +109,7 @@ steps:
   - title: Assemble
     text: Roll out the pastry
   - title: Bake
-    text: Bake at 180°C for 25–28 minutes until golden. Brush with a little reduced syrup for shine.
+    text: Bake at 180 °C for 25–28 minutes until golden. Brush with a little reduced syrup for shine.
 tips:
   - Saffron releases its colour slowly – steep it in the warm syrup for 10 minutes before adding the pears.
 allergens:
@@ -119,7 +119,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 553f683bd195e684
+  sourceHash: bc06c272a5ab4a18
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

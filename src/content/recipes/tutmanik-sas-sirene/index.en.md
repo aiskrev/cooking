@@ -105,7 +105,7 @@ steps:
   - title: Shape
     text: Place the dough in a buttered round tin
   - title: Bake
-    text: Brush with the second beaten egg and bake at 180°C for 35–40 minutes until golden. Brush with the butter straight from the oven.
+    text: Brush with the second beaten egg and bake at 180 °C for 35–40 minutes until golden. Brush with the butter straight from the oven.
 tips:
   - Tutmanik is torn, not sliced – that keeps its airy crumb.
 allergens:
@@ -114,7 +114,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 7d139e38d46de290
+  sourceHash: 0abac06471a129df
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

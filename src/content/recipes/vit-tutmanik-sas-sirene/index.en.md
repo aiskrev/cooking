@@ -111,7 +111,7 @@ steps:
   - title: Prove
     text: Leave covered for 30 minutes and brush with the beaten yolk.
   - title: Bake
-    text: Bake at 180°C for 40–45 minutes until deep golden. Brush with the remaining butter straight from the oven.
+    text: Bake at 180 °C for 40–45 minutes until deep golden. Brush with the remaining butter straight from the oven.
 tips:
   - Wrap the hot tutmanik in a cloth for 10 minutes – the crust softens nicely.
 allergens:
@@ -120,7 +120,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: b042f1b96622de90
+  sourceHash: 9c72a56f204f6bfe
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

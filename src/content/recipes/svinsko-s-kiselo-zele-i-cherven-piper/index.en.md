@@ -123,14 +123,14 @@ steps:
     text: Layer pork and cabbage and add cabbage brine and water.
     photo: 05-svinsko-stapka-5.webp
   - title: Bake
-    text: Bake covered for about 2 hours at 170°C, then uncover to caramelise. Whole pork cuts require at least 63°C followed by a 3-minute rest; this long-braised dish will naturally finish beyond that endpoint.
+    text: Bake covered for about 2 hours at 170 °C, then uncover to caramelise. Whole pork cuts require at least 63 °C followed by a 3-minute rest; this long-braised dish will naturally finish beyond that endpoint.
     photo: 06-svinsko-stapka-6.webp
 tips:
   - Taste the cabbage and brine before adding salt. Oversalting is the easiest mistake with this dish.
 allergens: []
 translation:
   status: published
-  sourceHash: 1695779491b35539
+  sourceHash: 9a20677691f0eb22
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

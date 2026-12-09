@@ -115,7 +115,7 @@ ingredients:
         scale: false
 steps:
   - title: Roast the beetroot
-    text: Wrap the beetroot in foil and roast at 200°C for 50–60 minutes. Peel
+    text: Wrap the beetroot in foil and roast at 200 °C for 50–60 minutes. Peel
   - title: Render the skin
     text: Score the duck skin
   - title: Make the sauce
@@ -129,7 +129,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: d8a05281ac4e394a
+  sourceHash: 9bef514da46112a9
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -128,7 +128,7 @@ steps:
     text: Halve lengthwise and caramelise in 10 g butter. Add a small amount of stock, cover and cook gently until tender.
     photo: 03-shtrausovo-stapka-3.webp
   - title: Cook the ostrich
-    text: Pat completely dry, season and sear quickly in a very hot pan. Add butter and thyme and finish carefully using a thermometer. Ostrich is exceptionally lean and dries quickly; one professional source specifies a 70°C core temperature for medium.
+    text: Pat completely dry, season and sear quickly in a very hot pan. Add butter and thyme and finish carefully using a thermometer. Ostrich is exceptionally lean and dries quickly; one professional source specifies a 70 °C core temperature for medium.
     photo: 04-shtrausovo-stapka-4.webp
   - title: Make the Port jus
     text: Sweat the shallot, add Port and reduce substantially. Add stock and reduce until glossy. Finish with cold butter.
@@ -143,7 +143,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: ed24638c0f7af819
+  sourceHash: 9614c2fd61dae794
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

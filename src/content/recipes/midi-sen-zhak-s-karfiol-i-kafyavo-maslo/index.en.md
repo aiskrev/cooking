@@ -79,7 +79,7 @@ steps:
   - title: Make the purée
     text: Set aside 150 g small florets. Simmer the rest of the cauliflower in the milk for 12–15 minutes and blend with 20 g butter until smooth.
   - title: Roast the florets
-    text: Toss the reserved florets with 1 tbsp olive oil and salt and roast at 220°C for 15–18 minutes until golden.
+    text: Toss the reserved florets with 1 tbsp olive oil and salt and roast at 220 °C for 15–18 minutes until golden.
   - title: Make the brown butter
     text: Melt 50 g butter and cook over medium heat for 3–4 minutes until nut-brown. Add the capers and a few drops of lemon.
   - title: Sear the scallops
@@ -93,7 +93,7 @@ allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: 4af31db04f83a436
+  sourceHash: 35c266834cef9aec
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

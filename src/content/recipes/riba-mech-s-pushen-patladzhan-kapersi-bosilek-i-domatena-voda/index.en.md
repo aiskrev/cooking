@@ -148,7 +148,7 @@ steps:
     time: 40
     photo: 05-riba-stapka-5.webp
   - title: Swordfish
-    text: Cook on a very hot grill or pan. For a conservative safety endpoint, finfish is cooked to 63°C or until opaque and separating easily.
+    text: Cook on a very hot grill or pan. For a conservative safety endpoint, finfish is cooked to 63 °C or until opaque and separating easily.
     time: 6
     photo: 06-riba-stapka-6.webp
   - title: Serve
@@ -166,7 +166,7 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: "c4489790435bc110"
+  sourceHash: "712e00cb821e64fb"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

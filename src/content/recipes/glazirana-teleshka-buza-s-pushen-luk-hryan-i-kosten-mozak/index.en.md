@@ -143,7 +143,7 @@ steps:
     text: Trim heavy membrane from the cheeks and season.
     photo: 03-glazirana-stapka-3.webp
   - title: Sear and braise
-    text: Brown deeply on every surface. Add shallot and garlic, deglaze with 250 ml wine, then add stock and thyme. Cover and braise at 150°C for roughly 3 hours until very tender.
+    text: Brown deeply on every surface. Add shallot and garlic, deglaze with 250 ml wine, then add stock and thyme. Cover and braise at 150 °C for roughly 3 hours until very tender.
     cue: A knife enters with almost no resistance and the meat holds its shape.
     time: 195
     photo: 04-glazirana-stapka-4.webp
@@ -173,7 +173,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "142681d4e8a3150b"
+  sourceHash: "1d34e9100521a00d"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

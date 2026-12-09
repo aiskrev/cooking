@@ -153,7 +153,7 @@ steps:
     time: 70
     photo: 04-dyulya-stapka-4.webp
   - title: Roasted quince
-    text: Remove half the segments and briefly roast at 200°C to caramelise the edges.
+    text: Remove half the segments and briefly roast at 200 °C to caramelise the edges.
     time: 10
     photo: 05-dyulya-stapka-5.webp
   - title: Yogurt and hazelnut
@@ -180,7 +180,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "5749fd47e6bb57f9"
+  sourceHash: "a7276f027e7f95f2"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

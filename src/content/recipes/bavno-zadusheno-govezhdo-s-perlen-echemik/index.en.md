@@ -91,7 +91,7 @@ steps:
   - title: Deglaze
     text: Pour in the wine
   - title: Braise
-    text: Cover and simmer gently for 2 hours or braise in the oven at 160°C for the same time.
+    text: Cover and simmer gently for 2 hours or braise in the oven at 160 °C for the same time.
   - title: Add the barley
     text: Rinse the barley and stir it in. Cook uncovered for 40–45 minutes more until the grains are tender and the sauce has thickened.
   - title: Serve
@@ -104,7 +104,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: c64c029c1b4c8300
+  sourceHash: e1434226d9d7eed6
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

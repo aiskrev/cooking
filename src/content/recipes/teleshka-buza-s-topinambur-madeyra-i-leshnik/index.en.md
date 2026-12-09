@@ -122,7 +122,7 @@ steps:
     text: Measure the ingredients and prepare the equipment.
     photo: 02-teleshka-stapka-2.webp
   - title: Veal cheek
-    text: Trim, season and sear deeply. Add shallot, garlic, 80 ml Madeira and stock. Cover and braise at 150°C for about 3 hours until tender.
+    text: Trim, season and sear deeply. Add shallot, garlic, 80 ml Madeira and stock. Cover and braise at 150 °C for about 3 hours until tender.
     photo: 03-teleshka-stapka-3.webp
   - title: Press
     text: While warm, shape the cheek between parchment into a compact rectangular block. Chill under gentle pressure, then cut into two clean portions.
@@ -138,7 +138,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: a6803c7741c6e13d
+  sourceHash: 10a3726d65e1a1f3
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

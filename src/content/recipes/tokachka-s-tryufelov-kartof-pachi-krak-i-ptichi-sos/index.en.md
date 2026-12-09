@@ -134,7 +134,7 @@ steps:
     time: 40
     photo: 04-tokachka-stapka-4.webp
   - title: Guinea fowl
-    text: Begin skin-side down and cook until crisp. Add butter, thyme and garlic and finish to 74°C in the thickest part.
+    text: Begin skin-side down and cook until crisp. Add butter, thyme and garlic and finish to 74 °C in the thickest part.
     cue: The skin is golden and crisp and the juices run clear.
     time: 15
     photo: 05-tokachka-stapka-5.webp
@@ -158,7 +158,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "2f3a3e0831a4c077"
+  sourceHash: "4a3e4fbb80b54f6a"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

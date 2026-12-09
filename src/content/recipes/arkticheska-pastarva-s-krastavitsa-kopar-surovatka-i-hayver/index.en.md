@@ -158,7 +158,7 @@ steps:
     time: 8
     photo: 05-arkticheska-stapka-5.webp
   - title: Fish
-    text: Start skin-side down and cook carefully. For a conservative home-safe version, finish to 63°C.
+    text: Start skin-side down and cook carefully. For a conservative home-safe version, finish to 63 °C.
     cue: The skin is crisp and the flesh separates into juicy flakes.
     time: 8
     photo: 06-arkticheska-stapka-6.webp
@@ -179,7 +179,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "d18c9e087d1e75df"
+  sourceHash: "3a175ed53545f887"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

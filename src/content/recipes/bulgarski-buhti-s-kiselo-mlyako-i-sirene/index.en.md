@@ -162,22 +162,22 @@ ingredients:
         scale: false
 steps:
   - title: Activate the yeast
-    text: Dissolve the yeast and sugar in the milk warmed to about 37°C and leave for 10 minutes until foamy.
+    text: Dissolve the yeast and sugar in the milk warmed to about 37 °C and leave for 10 minutes until foamy.
   - title: Make the dough
     text: Combine the flour
   - title: Shape
     text: Divide the dough into 18 balls
   - title: Fry
-    text: Heat the oil to 170°C and fry the buhti for 2 minutes per side until golden. Drain on paper.
+    text: Heat the oil to 170 °C and fry the buhti for 2 minutes per side until golden. Drain on paper.
 tips:
-  - Keep the oil at exactly 170°C – cooler makes the buhti greasy, hotter leaves them raw inside.
+  - Keep the oil at exactly 170 °C – cooler makes the buhti greasy, hotter leaves them raw inside.
 allergens:
   - Gluten
   - Eggs
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 88fd57fd167df287
+  sourceHash: 15136cac96b59d14
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

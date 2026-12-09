@@ -144,7 +144,7 @@ steps:
     text: Salt the duck legs and refrigerate for 6–8 hours. Wipe away excess salt.
     photo: 03-konfi-stapka-3.webp
   - title: Confit
-    text: Cover with duck fat and cook for roughly 2½–3 hours at 130–140°C until extremely tender.
+    text: Cover with duck fat and cook for roughly 2½–3 hours at 130–140 °C until extremely tender.
     cue: The meat comes away from the bone under light pressure.
     time: 165
     photo: 04-konfi-stapka-4.webp
@@ -173,7 +173,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "74dc67ee449ce24f"
+  sourceHash: "2b2167ff1a23a1d8"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

@@ -129,14 +129,14 @@ steps:
   - title: Fill the pot
     text: Transfer to a clay pot
   - title: Bake
-    text: Cover and bake at 180°C for 45–50 minutes until the rice is tender. Uncover for the last 10 minutes.
+    text: Cover and bake at 180 °C for 45–50 minutes until the rice is tender. Uncover for the last 10 minutes.
 tips:
   - The water for the rice must be hot – cold water stops the simmer and the rice stays hard.
 allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 8d20e3206ec60af0
+  sourceHash: a4ccad8c1eed167e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

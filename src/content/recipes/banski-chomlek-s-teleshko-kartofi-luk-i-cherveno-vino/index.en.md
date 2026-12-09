@@ -149,7 +149,7 @@ steps:
     text: Arrange in a clay vessel with whole potatoes, onions, carrot and garlic cloves. Add tomatoes, wine, stock, bay and pepper.
     photo: 04-banski-stapka-4.webp
   - title: Cook slowly
-    text: Seal tightly and cook for 3–4 hours at around 150°C.
+    text: Seal tightly and cook for 3–4 hours at around 150 °C.
     why: Slow cooking in a sealed pot breaks down the connective tissue of the shank without drying the meat.
     cue: The meat falls into fibres when pressed with a fork.
     time: 210
@@ -176,7 +176,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 0a7620e0eb9e1fbd
+  sourceHash: 1700521f0eeddd5f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01
