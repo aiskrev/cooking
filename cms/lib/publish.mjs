@@ -121,7 +121,7 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
       ['проверка на превода BG/EN', 'node', ['scripts/translations.mjs', 'check', '--content', ctx.config.contentDir]],
       ['сглобяване на сайта', bin('astro'), ['build']],
       // Astro оставя в dist оригиналите на снимки без нито една трансформация (чернови) – махат се преди проверките (V6-D-10)
-      ['махане на копията на оригиналите', 'node', ['scripts/prune-raw-originals.mjs', tmp, '--content', ctx.config.contentDir]],
+      ['махане на копията на оригиналите', 'node', ['scripts/prune-raw-originals.mjs', tmp, '--content', ctx.config.contentDir, '--assets', path.join(ctx.config.appDir, 'src/assets')]],
       ['индекс за търсене', bin('pagefind'), ['--site', tmp, '--output-subdir', 'pagefind']],
       ['проверка на връзките', 'node', ['scripts/check-links.mjs', tmp]],
       ['проверка на структурираните данни', 'node', ['scripts/check-schema.mjs', tmp]],
