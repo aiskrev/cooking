@@ -257,6 +257,8 @@ export function registerApi(app, ctx) {
       d.date = String(r.data.date).slice(0, 10);
       writeRecipe(ctx, r.slug, d, r.body);
       recordRevision(ctx, r.slug, 'save', d, r.body, who(c).id);
+      // английската версия: редът на общите снимки се обновява, а публикуван превод с нови (непреведени) снимки става „за преглед“
+      afterSourceSaved(ctx, r.slug, d, r.body, who(c).id);
       ctx.audit(who(c).email, 'media.upload', r.slug, { files: results.filter((x) => x.ok).length }, c.get('ip'));
     }
     const fresh = readRecipe(ctx, r.slug);

@@ -1,0 +1,1 @@
+{"ok":true,"originals":{"checked":69,"same":69,"changed":0,"missing":0},"problems":[],"warnings":["audit-a: 10 нови снимки чакат превод (EN статус: draft)"],"audit":{"media.copy":1,"media.move":1,"media.reorder":3,"media.replace":1,"media.restore":1,"media.roles":1,"media.trash":2,"media.untrash":1,"media.upload":1}}

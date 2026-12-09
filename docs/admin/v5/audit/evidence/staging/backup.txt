@@ -1,0 +1,4 @@
+копие: /data/backups/20261209045843
+Копието е цяло (манифест, SHA-256, integrity_check, foreign_key_check).
+Рецептите са върнати; предишното им състояние е в /data/backups/recovery-1796792338690
+Възстановено. Стартирайте услугата: docker compose start cms

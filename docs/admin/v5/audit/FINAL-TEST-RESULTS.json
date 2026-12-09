@@ -1,0 +1,152 @@
+{
+ "generatedAt": "2026-12-09T04:59:40.115Z",
+ "audit": {
+  "runs": 3,
+  "perRun": [
+   {
+    "PASS": 106,
+    "NOT IMPLEMENTED": 1
+   },
+   {
+    "PASS": 106,
+    "NOT IMPLEMENTED": 1
+   },
+   {
+    "PASS": 106,
+    "NOT IMPLEMENTED": 1
+   }
+  ],
+  "post": [
+   {
+    "PASS": 7
+   },
+   {
+    "PASS": 7
+   },
+   {
+    "PASS": 7
+   }
+  ],
+  "executed": 342,
+  "totals": {
+   "PASS": 339,
+   "NOT IMPLEMENTED": 3
+  },
+  "flaky": [],
+  "failing": []
+ },
+ "integrity": [
+  {
+   "ok": true,
+   "originals": {
+    "checked": 69,
+    "same": 69,
+    "changed": [],
+    "missing": []
+   },
+   "problems": [],
+   "warnings": [
+    "audit-a: 12 нови снимки чакат превод (EN статус: draft)"
+   ]
+  },
+  {
+   "ok": true,
+   "originals": {
+    "checked": 69,
+    "same": 69,
+    "changed": [],
+    "missing": []
+   },
+   "problems": [],
+   "warnings": [
+    "audit-a: 12 нови снимки чакат превод (EN статус: draft)"
+   ]
+  },
+  {
+   "ok": true,
+   "originals": {
+    "checked": 69,
+    "same": 69,
+    "changed": [],
+    "missing": []
+   },
+   "problems": [],
+   "warnings": [
+    "audit-a: 12 нови снимки чакат превод (EN статус: draft)"
+   ]
+  }
+ ],
+ "owner": {
+  "owner1": {
+   "PASS": 33
+  },
+  "owner2": {
+   "PASS": 9
+  },
+  "failed": []
+ },
+ "backup": [
+  {
+   "id": "BACKUP-MUTATE",
+   "status": "PASS",
+   "detail": "изтрити след копието: 2"
+  },
+  {
+   "id": "BACKUP-LOGIN",
+   "status": "PASS",
+   "detail": "вход след възстановяването"
+  },
+  {
+   "id": "BACKUP-ORDER",
+   "status": "PASS",
+   "detail": "19 снимки, ред като преди изтриването: true"
+  },
+  {
+   "id": "BACKUP-ROLES",
+   "status": "PASS",
+   "detail": "заглавна/герой/социална"
+  },
+  {
+   "id": "BACKUP-IMAGES",
+   "status": "PASS",
+   "detail": "миниатюри HTTP: 200"
+  }
+ ],
+ "stagingIntegrity": {
+  "ok": true,
+  "originals": {
+   "checked": 69,
+   "same": 69,
+   "changed": [],
+   "missing": []
+  },
+  "problems": []
+ },
+ "areaReports": {
+  "DRAG-AND-DROP-TEST-REPORT.md": {
+   "PASS": 90
+  },
+  "DELETION-AND-RESTORATION-TEST-REPORT.md": {
+   "PASS": 45
+  },
+  "CROSS-RECIPE-MOVEMENT-TEST-REPORT.md": {
+   "PASS": 24
+  },
+  "AUTOSAVE-AND-CONCURRENCY-REPORT.md": {
+   "PASS": 48
+  },
+  "MEDIA-MANAGEMENT-TEST-REPORT.md": {
+   "PASS": 57,
+   "NOT IMPLEMENTED": 3
+  },
+  "RESPONSIVE-TEST-REPORT.md": {
+   "PASS": 30
+  },
+  "ACCESSIBILITY-AUDIT.md": {
+   "PASS": 15
+  },
+  "PERFORMANCE-AUDIT.md": {
+   "PASS": 9
+  }
+ }
+}

@@ -1,0 +1,65 @@
+[
+ {
+  "step": 34,
+  "what": "рестарт на изолирания CMS (изпълнен от скрипта преди тази фаза)",
+  "status": "PASS",
+  "detail": "docker restart",
+  "ms": 0
+ },
+ {
+  "step": 35,
+  "what": "след рестарта: ред, заглавна и Б са същите",
+  "status": "PASS",
+  "detail": "",
+  "ms": 254
+ },
+ {
+  "step": 36,
+  "what": "публикуване в стейджинг („Публикуване“ → „Публикувай сайта“)",
+  "status": "PASS",
+  "detail": "succeeded",
+  "ms": 35102
+ },
+ {
+  "step": 37,
+  "what": "публичната страница BG се отваря",
+  "status": "PASS",
+  "detail": "/bg/recepti/audit-a/ – Одит рецепта А",
+  "ms": 548
+ },
+ {
+  "step": 38,
+  "what": "публичната страница EN се отваря",
+  "status": "PASS",
+  "detail": "В (EN): /en/recipes/audit-c/ – „EN audit text c.title“, 5 кадъра в реда на галерията: true; А (EN): не е публикувана, статус „draft“ (чака преглед след качването – по замисъл)",
+  "ms": 1126
+ },
+ {
+  "step": 39,
+  "what": "редът на снимките в карусела е като в галерията (заглавната първа)",
+  "status": "PASS",
+  "detail": "19 от 19 кадъра в очаквания ред: true; първи: Одит Одит рецепта А: кадър IMG04",
+  "ms": 0
+ },
+ {
+  "step": 40,
+  "what": "заглавна и „Герой“ на публичната страница",
+  "status": "PASS",
+  "detail": "герой: Одит Одит рецепта А: кадър IMG09; първи в карусела (заглавната): Одит Одит рецепта А: кадър IMG04",
+  "ms": 0
+ },
+ {
+  "step": 41,
+  "what": "несвързаните рецепти не са променени",
+  "status": "PASS",
+  "detail": "audit-c, audit-fifty без промяна",
+  "ms": 300
+ },
+ {
+  "step": 42,
+  "what": "журналът съдържа действията от сценария",
+  "status": "PASS",
+  "detail": "media.reorder, media.trash, media.untrash, media.roles, media.move, media.copy, media.upload, media.replace, media.restore",
+  "ms": 9
+ }
+]

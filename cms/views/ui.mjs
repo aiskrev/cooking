@@ -1,34 +1,54 @@
 // Общо оформление на страниците на администрацията (сървърно изобразяване, без вграден JavaScript – CSP позволява само 'self').
 import { esc, jsonForHtml } from '../lib/util.mjs';
 
-// [адрес, текст, ключ, необходимо право (null = за всички)]
-const NAV = [
-  ['/admin', 'Табло', 'dashboard', null],
-  ['/admin/recipes', 'Рецепти', 'recipes', 'recipes.read'],
-  ['/admin/recipes/new', 'Нова рецепта', 'new', 'recipes.write'],
-  ['/admin/media', 'Медия', 'media', 'media.read'],
-  ['/admin/categories', 'Категории', 'categories', 'taxonomy.read'],
-  ['/admin/cuisines', 'Кухни', 'cuisines', 'taxonomy.read'],
-  ['/admin/comments', 'Коментари', 'comments', 'community.moderate'],
-  ['/admin/ratings', 'Оценки', 'ratings', 'community.moderate'],
-  ['/admin/workflow', 'Работен процес', 'workflow', 'recipes.read'],
-  ['/admin/publish', 'Публикуване', 'publish', 'site.read'],
-  ['/admin/translations', 'Преводи', 'translations', 'recipes.read'],
-  ['/admin/reports', 'Справки', 'reports', 'recipes.read'],
-  ['/admin/seo', 'SEO проверка', 'seo', 'recipes.read'],
-  ['/admin/duplicates', 'Дубликати на снимки', 'duplicates', 'media.read'],
-  ['/admin/import', 'Внос и износ', 'import', 'recipes.write'],
-  ['/admin/backups', 'Резервни копия', 'backups', 'backup.create'],
-  ['/admin/site-settings', 'Настройки на сайта', 'site-settings', 'settings.read'],
-  ['/admin/users', 'Потребители', 'users', 'users.manage'],
-  ['/admin/audit', 'Журнал', 'audit', 'audit.read'],
-  ['/admin/settings', 'Настройки и сигурност', 'settings', null],
+// [адрес, текст, ключ, необходимо право (null = за всички)] – по групи (v5: по-кратко и по-лесно за намиране меню)
+const NAV_GROUPS = [
+  ['Съдържание', [
+    ['/admin', 'Табло', 'dashboard', null],
+    ['/admin/recipes', 'Рецепти', 'recipes', 'recipes.read'],
+    ['/admin/recipes/new', 'Нова рецепта', 'new', 'recipes.write'],
+    ['/admin/media', 'Медия', 'media', 'media.read'],
+    ['/admin/media/trash', 'Кошче за снимки', 'trash', 'media.read'],
+    ['/admin/translations', 'Преводи', 'translations', 'recipes.read'],
+  ]],
+  ['Подредба', [
+    ['/admin/categories', 'Категории', 'categories', 'taxonomy.read'],
+    ['/admin/cuisines', 'Кухни', 'cuisines', 'taxonomy.read'],
+  ]],
+  ['Публикуване', [
+    ['/admin/workflow', 'Работен процес', 'workflow', 'recipes.read'],
+    ['/admin/publish', 'Публикуване', 'publish', 'site.read'],
+  ]],
+  ['Общност', [
+    ['/admin/comments', 'Коментари', 'comments', 'community.moderate'],
+    ['/admin/ratings', 'Оценки', 'ratings', 'community.moderate'],
+  ]],
+  ['Проверки', [
+    ['/admin/reports', 'Справки', 'reports', 'recipes.read'],
+    ['/admin/seo', 'SEO проверка', 'seo', 'recipes.read'],
+    ['/admin/duplicates', 'Дубликати на снимки', 'duplicates', 'media.read'],
+  ]],
+  ['Система', [
+    ['/admin/import', 'Внос и износ', 'import', 'recipes.write'],
+    ['/admin/backups', 'Резервни копия', 'backups', 'backup.create'],
+    ['/admin/site-settings', 'Настройки на сайта', 'site-settings', 'settings.read'],
+    ['/admin/users', 'Потребители', 'users', 'users.manage'],
+    ['/admin/audit', 'Журнал', 'audit', 'audit.read'],
+    ['/admin/settings', 'Настройки и сигурност', 'settings', null],
+  ]],
 ];
+const NAV = NAV_GROUPS.flatMap(([, items]) => items);
+export { NAV };
 
 export function layout({ title, body, user, csrf, active, scripts = [], badges = {}, data = null, wide = false, perms = null }) {
-  const nav = NAV.filter(([, , , need]) => !need || !perms || perms.has(need)).map(([href, label, key]) => {
+  const item = ([href, label, key]) => {
     const n = badges[key];
     return `<li><a href="${href}"${active === key ? ' aria-current="page"' : ''}><span>${esc(label)}</span>${n ? `<span class="count" aria-label="${n} чакащи">${n}</span>` : ''}</a></li>`;
+  };
+  const allowed = ([, , , need]) => !need || !perms || perms.has(need);
+  const nav = NAV_GROUPS.map(([group, items]) => {
+    const vis = items.filter(allowed);
+    return vis.length ? `<li class="nav-group"><span class="nav-h">${esc(group)}</span><ul class="nav">${vis.map(item).join('')}</ul></li>` : '';
   }).join('');
   return `<!doctype html>
 <html lang="bg">
@@ -46,7 +66,8 @@ export function layout({ title, body, user, csrf, active, scripts = [], badges =
 <div class="shell">
   <aside class="side">
     <a class="brand" href="/admin">Модерна кухня с Мишлен щрих<small>Администрация</small></a>
-    <nav aria-label="Администрация"><ul class="nav">${nav}</ul></nav>
+    <button type="button" class="btn ghost small side-search" id="cmdk-open" aria-keyshortcuts="Control+K">Търсене… <kbd>Ctrl K</kbd></button>
+    <nav aria-label="Администрация"><ul class="nav-groups">${nav}</ul></nav>
     <div class="side-foot">
       <a class="btn ghost small" href="/" target="_blank" rel="noopener">Към сайта ↗</a>
       <p class="muted small" style="margin:0">${esc(user.display_name)}<br>${esc(user.email)}</p>

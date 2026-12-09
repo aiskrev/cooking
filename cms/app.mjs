@@ -18,6 +18,7 @@ import { registerAccess } from './routes/access.mjs';
 import { registerCuisines } from './routes/cuisines.mjs';
 import { registerOps } from './routes/ops.mjs';
 import { registerWorkflow } from './routes/workflow.mjs';
+import { registerPhotoOps } from './routes/photos.mjs';
 
 export function createApp(ctx) {
   const app = new Hono();
@@ -95,6 +96,7 @@ export function createApp(ctx) {
 
   registerAuthRoutes(app, ctx);
   registerPages(app, ctx);
+  registerPhotoOps(app, ctx);
   registerApi(app, ctx);
   registerAccess(app, ctx);
   registerCuisines(app, ctx);

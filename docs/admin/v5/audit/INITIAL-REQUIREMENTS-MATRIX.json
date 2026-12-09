@@ -1,0 +1,1002 @@
+{
+ "generatedAt": "2026-12-08T15:45:43.461Z",
+ "source": "qa-output/admin-v5-audit/initial-full",
+ "tally": {
+  "PARTIAL": 16,
+  "FAIL": 5,
+  "PASS": 20,
+  "NOT VERIFIED": 3,
+  "NOT IMPLEMENTED": 3
+ },
+ "rows": [
+  {
+   "id": "REQ-12-01",
+   "section": "§12",
+   "requirement": "Снимките са видими като галерия от миниатюри, без технически форми",
+   "tests": [
+    "GAL-001",
+    "GAL-002"
+   ],
+   "results": {
+    "GAL-001": [
+     "PASS"
+    ],
+    "GAL-002": [
+     "FAIL"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-13-01",
+   "section": "§13",
+   "requirement": "Карта: номер, отметка, дръжка, роли, видими действия",
+   "tests": [
+    "GAL-002"
+   ],
+   "results": {
+    "GAL-002": [
+     "FAIL"
+    ]
+   },
+   "status": "FAIL",
+   "note": ""
+  },
+  {
+   "id": "REQ-14-01",
+   "section": "§14.1",
+   "requirement": "Снимка 10 → позиция 1 чрез влачене на самата снимка",
+   "tests": [
+    "MOVE-001"
+   ],
+   "results": {
+    "MOVE-001": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-14-02",
+   "section": "§14.2",
+   "requirement": "Снимка 1 → последна позиция",
+   "tests": [
+    "MOVE-002"
+   ],
+   "results": {
+    "MOVE-002": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-14-03",
+   "section": "§14.3-5",
+   "requirement": "Местене между редове и колони, на всяка позиция",
+   "tests": [
+    "MOVE-003",
+    "MOVE-004",
+    "MOVE-005"
+   ],
+   "results": {
+    "MOVE-003": [
+     "PASS"
+    ],
+    "MOVE-004": [
+     "FAIL"
+    ],
+    "MOVE-005": [
+     "PASS"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-14-04",
+   "section": "§14 от картата",
+   "requirement": "Влачене от самата снимка, от картата и от дръжката",
+   "tests": [
+    "MOVE-001",
+    "MOVE-008",
+    "MOVE-007"
+   ],
+   "results": {
+    "MOVE-001": [
+     "PASS"
+    ],
+    "MOVE-008": [
+     "FAIL"
+    ],
+    "MOVE-007": [
+     "PASS"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-14-05",
+   "section": "§14.6-7",
+   "requirement": "Групово местене, запазен относителен ред",
+   "tests": [
+    "SEL-002",
+    "SEL-003",
+    "SEL-004",
+    "SEL-005"
+   ],
+   "results": {
+    "SEL-002": [
+     "PASS"
+    ],
+    "SEL-003": [
+     "PASS"
+    ],
+    "SEL-004": [
+     "PASS"
+    ],
+    "SEL-005": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-14-06",
+   "section": "§14.8",
+   "requirement": "Автоматично превъртане при дълго влачене",
+   "tests": [
+    "MOVE-013"
+   ],
+   "results": {
+    "MOVE-013": []
+   },
+   "status": "NOT VERIFIED",
+   "note": ""
+  },
+  {
+   "id": "REQ-14-07",
+   "section": "§14.11-12",
+   "requirement": "Без случайно отваряне на прегледа / влачене от „Изтрий“",
+   "tests": [
+    "MOVE-015",
+    "MOVE-016"
+   ],
+   "results": {
+    "MOVE-015": [
+     "PASS"
+    ],
+    "MOVE-016": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-14-08",
+   "section": "§14.13",
+   "requirement": "Отказ с Escape; пускане извън галерията не мести",
+   "tests": [
+    "MOVE-011",
+    "MOVE-012"
+   ],
+   "results": {
+    "MOVE-011": [
+     "PASS"
+    ],
+    "MOVE-012": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-14-09",
+   "section": "§14.16 §24",
+   "requirement": "Автоматично преномериране и запис без презареждане",
+   "tests": [
+    "MOVE-001",
+    "AUTO-001",
+    "AUTO-005"
+   ],
+   "results": {
+    "MOVE-001": [
+     "PASS"
+    ],
+    "AUTO-001": [
+     "PASS"
+    ],
+    "AUTO-005": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-14-10",
+   "section": "§14 докосване",
+   "requirement": "Влачене и избор с докосване (телефон)",
+   "tests": [
+    "TOUCH-001",
+    "TOUCH-002"
+   ],
+   "results": {
+    "TOUCH-001": [
+     "FAIL"
+    ],
+    "TOUCH-002": [
+     "PASS"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-15-01",
+   "section": "§15",
+   "requirement": "Меню: началото, края, позиция, наляво/надясно/нагоре/надолу",
+   "tests": [
+    "MOVE-006",
+    "MOVE-010",
+    "MENU-001"
+   ],
+   "results": {
+    "MOVE-006": [
+     "PASS"
+    ],
+    "MOVE-010": [
+     "PASS"
+    ],
+    "MENU-001": []
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-15-02",
+   "section": "§15 клавиатура",
+   "requirement": "Местене с клавиатура (Alt+стрелки, Home/End)",
+   "tests": [
+    "MOVE-009"
+   ],
+   "results": {
+    "MOVE-009": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-16-01",
+   "section": "§16",
+   "requirement": "Изтриване на отделна снимка: без модален прозорец, известие „Отмени“, кошче",
+   "tests": [
+    "DEL-001",
+    "DEL-002",
+    "DEL-003"
+   ],
+   "results": {
+    "DEL-001": [
+     "PASS"
+    ],
+    "DEL-002": [
+     "NOT VERIFIED"
+    ],
+    "DEL-003": [
+     "PASS"
+    ]
+   },
+   "status": "NOT VERIFIED",
+   "note": ""
+  },
+  {
+   "id": "REQ-17-01",
+   "section": "§17",
+   "requirement": "Избор: отделен, Shift поредица, Ctrl/Cmd, всички, премахване, брояч",
+   "tests": [
+    "SEL-001",
+    "SEL-007",
+    "SEL-008",
+    "SEL-009",
+    "SEL-010"
+   ],
+   "results": {
+    "SEL-001": [
+     "PASS"
+    ],
+    "SEL-007": [
+     "PASS"
+    ],
+    "SEL-008": [
+     "PASS"
+    ],
+    "SEL-009": [
+     "FAIL"
+    ],
+    "SEL-010": [
+     "PASS"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-17-02",
+   "section": "§17 групово изтриване",
+   "requirement": "Групово изтриване с ясен брой, роли и възстановимост",
+   "tests": [
+    "BULK-001",
+    "BULK-002",
+    "BULK-003",
+    "BULK-004"
+   ],
+   "results": {
+    "BULK-001": [
+     "FAIL"
+    ],
+    "BULK-002": [
+     "FAIL"
+    ],
+    "BULK-003": [
+     "PASS"
+    ],
+    "BULK-004": [
+     "PASS"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-18-01",
+   "section": "§18",
+   "requirement": "Зависимости: заглавна, герой, социална, стъпка – ясни последствия и без невалидни препратки",
+   "tests": [
+    "DEP-001",
+    "DEP-002",
+    "DEP-003",
+    "DEP-004",
+    "DEP-005"
+   ],
+   "results": {
+    "DEP-001": [
+     "PASS"
+    ],
+    "DEP-002": [
+     "FAIL"
+    ],
+    "DEP-003": [
+     "FAIL"
+    ],
+    "DEP-004": [
+     "PASS"
+    ],
+    "DEP-005": [
+     "PASS"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-18-02",
+   "section": "§18 BG/EN",
+   "requirement": "BG и EN версиите следват снимките и реда",
+   "tests": [
+    "ROLE-005",
+    "INTEGRITY-EN"
+   ],
+   "results": {
+    "ROLE-005": [
+     "PASS"
+    ],
+    "INTEGRITY-EN": [
+     "FAIL"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-19-01",
+   "section": "§19",
+   "requirement": "Кошче: миниатюра, рецепта, дата, кой, предишно място и роли",
+   "tests": [
+    "DEL-003",
+    "TRASH-PAGE"
+   ],
+   "results": {
+    "DEL-003": [
+     "PASS"
+    ],
+    "TRASH-PAGE": []
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-19-02",
+   "section": "§19",
+   "requirement": "Кошче: оригинално име, възстановимост, оставащ срок",
+   "tests": [
+    "TRASH-PAGE"
+   ],
+   "results": {
+    "TRASH-PAGE": []
+   },
+   "status": "NOT VERIFIED",
+   "note": ""
+  },
+  {
+   "id": "REQ-19-03",
+   "section": "§19",
+   "requirement": "Групово връщане; окончателно изтриване с права, потвърждение, журнал",
+   "tests": [
+    "BULK-001",
+    "TRASH-001",
+    "RBAC-editor",
+    "AUDIT-001"
+   ],
+   "results": {
+    "BULK-001": [
+     "FAIL"
+    ],
+    "TRASH-001": [
+     "FAIL"
+    ],
+    "RBAC-editor": [
+     "PASS"
+    ],
+    "AUDIT-001": [
+     "FAIL"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-19-04",
+   "section": "§19",
+   "requirement": "„Възстанови в друга рецепта“",
+   "tests": [],
+   "results": {},
+   "status": "NOT IMPLEMENTED",
+   "note": "Заобиколно: „Върни“ и после „Премести в друга рецепта“."
+  },
+  {
+   "id": "REQ-20-01",
+   "section": "§20",
+   "requirement": "Отмяна/връщане (Ctrl+Z / Ctrl+Shift+Z) със сървъра",
+   "tests": [
+    "UNDO-001",
+    "SEL-006",
+    "ROLE-002"
+   ],
+   "results": {
+    "UNDO-001": [
+     "PASS"
+    ],
+    "SEL-006": [
+     "PASS"
+    ],
+    "ROLE-002": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-21-01",
+   "section": "§21",
+   "requirement": "Преглед на цял екран: позиция, стрелки, Esc, фокус, увеличение, действия",
+   "tests": [
+    "VIEW-001",
+    "VIEW-002"
+   ],
+   "results": {
+    "VIEW-001": [
+     "PASS"
+    ],
+    "VIEW-002": [
+     "FAIL"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-22-01",
+   "section": "§22",
+   "requirement": "Местене между рецепти (позиция, роли, BG/EN, конфликт на имена, грешки)",
+   "tests": [
+    "XMOVE-001",
+    "XMOVE-002",
+    "XMOVE-003",
+    "XMOVE-004",
+    "XMOVE-005",
+    "XMOVE-006"
+   ],
+   "results": {
+    "XMOVE-001": [
+     "PASS"
+    ],
+    "XMOVE-002": [
+     "PASS"
+    ],
+    "XMOVE-003": [
+     "PASS"
+    ],
+    "XMOVE-004": [
+     "PASS"
+    ],
+    "XMOVE-005": [
+     "PASS"
+    ],
+    "XMOVE-006": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-22-02",
+   "section": "§22",
+   "requirement": "Копиране между рецепти – независими копия",
+   "tests": [
+    "XCOPY-001",
+    "XCOPY-002"
+   ],
+   "results": {
+    "XCOPY-001": [
+     "PASS"
+    ],
+    "XCOPY-002": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-23-01",
+   "section": "§23",
+   "requirement": "Режим „разказ“ (етапи с заглавия)",
+   "tests": [],
+   "results": {},
+   "status": "NOT IMPLEMENTED",
+   "note": "Не е реализиран в v5; предложен за следващ етап."
+  },
+  {
+   "id": "REQ-24-01",
+   "section": "§24",
+   "requirement": "Състояния на записа и повторен опит (бавно, 500, без връзка, бързи промени)",
+   "tests": [
+    "AUTO-001",
+    "AUTO-002",
+    "AUTO-003",
+    "AUTO-004"
+   ],
+   "results": {
+    "AUTO-001": [
+     "PASS"
+    ],
+    "AUTO-002": [
+     "PASS"
+    ],
+    "AUTO-003": [
+     "PASS"
+    ],
+    "AUTO-004": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-24-02",
+   "section": "§24 §42",
+   "requirement": "Изтекла сесия без тиха загуба на промени",
+   "tests": [
+    "AUTO-007"
+   ],
+   "results": {
+    "AUTO-007": [
+     "FAIL"
+    ]
+   },
+   "status": "FAIL",
+   "note": ""
+  },
+  {
+   "id": "REQ-24-03",
+   "section": "§24",
+   "requirement": "Трайност: навигация, изход/вход, нов контекст, рестарт на сървъра",
+   "tests": [
+    "AUTO-005",
+    "AUTO-006",
+    "PERSIST-RESTART-audit-a",
+    "PERSIST-RESTART-ROLES"
+   ],
+   "results": {
+    "AUTO-005": [
+     "PASS"
+    ],
+    "AUTO-006": [
+     "PASS"
+    ],
+    "PERSIST-RESTART-audit-a": [
+     "PASS"
+    ],
+    "PERSIST-RESTART-ROLES": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-25-01",
+   "section": "§25",
+   "requirement": "Конкурентна редакция: конфликт с избор, без загуба/дубликат",
+   "tests": [
+    "CONC-001",
+    "CONC-002",
+    "BULK-004"
+   ],
+   "results": {
+    "CONC-001": [
+     "PASS"
+    ],
+    "CONC-002": [
+     "FAIL"
+    ],
+    "BULK-004": [
+     "PASS"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-26-01",
+   "section": "§26",
+   "requirement": "Качване на много файлове, естествен ред, невалидни/празни, имена на кирилица, пускане",
+   "tests": [
+    "UPL-001",
+    "UPL-002",
+    "UPL-003"
+   ],
+   "results": {
+    "UPL-001": [
+     "PARTIAL"
+    ],
+    "UPL-002": [
+     "PASS"
+    ],
+    "UPL-003": [
+     "PASS"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-26-02",
+   "section": "§26",
+   "requirement": "Визуализации и подреждане преди окончателното добавяне",
+   "tests": [
+    "UPL-004"
+   ],
+   "results": {
+    "UPL-004": [
+     "NOT IMPLEMENTED"
+    ]
+   },
+   "status": "NOT IMPLEMENTED",
+   "note": ""
+  },
+  {
+   "id": "REQ-27-01",
+   "section": "§27",
+   "requirement": "Замяна: позиция и роли се пазят, старата версия в кошчето",
+   "tests": [
+    "REPL-001"
+   ],
+   "results": {
+    "REPL-001": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-28-01",
+   "section": "§28",
+   "requirement": "Завъртане в двете посоки; изрязване с предварителни съотношения",
+   "tests": [
+    "EDIT-001",
+    "EDIT-002",
+    "EDIT-003"
+   ],
+   "results": {
+    "EDIT-001": [
+     "PASS"
+    ],
+    "EDIT-002": [
+     "FAIL"
+    ],
+    "EDIT-003": [
+     "PASS"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-28-02",
+   "section": "§28",
+   "requirement": "Оригиналите остават непроменени",
+   "tests": [
+    "INTEGRITY-ORIGINALS"
+   ],
+   "results": {
+    "INTEGRITY-ORIGINALS": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-29-01",
+   "section": "§29",
+   "requirement": "Библиотека с медия – преработка",
+   "tests": [
+    "A11Y-library"
+   ],
+   "results": {
+    "A11Y-library": [
+     "FAIL"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": "Библиотеката работи, но не е преработена в стила на v5."
+  },
+  {
+   "id": "REQ-30-01",
+   "section": "§30",
+   "requirement": "Бързо търсене (Ctrl+K) по рецепти и страници; без неразрешена информация",
+   "tests": [
+    "NAV-001",
+    "RBAC-palette"
+   ],
+   "results": {
+    "NAV-001": [
+     "PASS"
+    ],
+    "RBAC-palette": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-33-01",
+   "section": "§33",
+   "requirement": "Отзивчивост 360–2560 px без хоризонтално превъртане, цели ≥ 24 px",
+   "tests": [
+    "RESP-360",
+    "RESP-390",
+    "RESP-768",
+    "RESP-1024",
+    "RESP-1280",
+    "RESP-1440",
+    "RESP-1920",
+    "RESP-2560"
+   ],
+   "results": {
+    "RESP-360": [
+     "PASS"
+    ],
+    "RESP-390": [
+     "PASS"
+    ],
+    "RESP-768": [
+     "PASS"
+    ],
+    "RESP-1024": [
+     "PASS"
+    ],
+    "RESP-1280": [
+     "PASS"
+    ],
+    "RESP-1440": [
+     "PASS"
+    ],
+    "RESP-1920": [
+     "PASS"
+    ],
+    "RESP-2560": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-34-01",
+   "section": "§34",
+   "requirement": "Достъпност (axe-core, WCAG 2.2 AA – без критични/сериозни)",
+   "tests": [
+    "A11Y-editor",
+    "A11Y-trash",
+    "A11Y-recipes",
+    "A11Y-dashboard",
+    "A11Y-library"
+   ],
+   "results": {
+    "A11Y-editor": [
+     "FAIL"
+    ],
+    "A11Y-trash": [
+     "FAIL"
+    ],
+    "A11Y-recipes": [
+     "FAIL"
+    ],
+    "A11Y-dashboard": [
+     "FAIL"
+    ],
+    "A11Y-library": [
+     "FAIL"
+    ]
+   },
+   "status": "FAIL",
+   "note": ""
+  },
+  {
+   "id": "REQ-36-01",
+   "section": "§36",
+   "requirement": "Права по роли (собственик, админ, редактор, преводач, модератор, наблюдател, без вход)",
+   "tests": [
+    "RBAC-admin",
+    "RBAC-editor",
+    "RBAC-translator",
+    "RBAC-moderator",
+    "RBAC-viewer",
+    "RBAC-anon"
+   ],
+   "results": {
+    "RBAC-admin": [
+     "PASS"
+    ],
+    "RBAC-editor": [
+     "PASS"
+    ],
+    "RBAC-translator": [
+     "PASS"
+    ],
+    "RBAC-moderator": [
+     "PASS"
+    ],
+    "RBAC-viewer": [
+     "PASS"
+    ],
+    "RBAC-anon": [
+     "FAIL"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  },
+  {
+   "id": "REQ-37-01",
+   "section": "§37",
+   "requirement": "Сигурност: CSRF, обход на пътя, XSS",
+   "tests": [
+    "SEC-001",
+    "SEC-002",
+    "SEC-003"
+   ],
+   "results": {
+    "SEC-001": [
+     "PASS"
+    ],
+    "SEC-002": [
+     "PASS"
+    ],
+    "SEC-003": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-38-01",
+   "section": "§38",
+   "requirement": "Журнал на действията със снимки",
+   "tests": [
+    "AUDIT-001"
+   ],
+   "results": {
+    "AUDIT-001": [
+     "FAIL"
+    ]
+   },
+   "status": "FAIL",
+   "note": ""
+  },
+  {
+   "id": "REQ-39-01",
+   "section": "§39",
+   "requirement": "Производителност (50 снимки, автоматичен запис, търсене)",
+   "tests": [
+    "PERF-001",
+    "PERF-002",
+    "PERF-003"
+   ],
+   "results": {
+    "PERF-001": [
+     "PASS"
+    ],
+    "PERF-002": [
+     "PASS"
+    ],
+    "PERF-003": [
+     "PASS"
+    ]
+   },
+   "status": "PASS",
+   "note": ""
+  },
+  {
+   "id": "REQ-40-01",
+   "section": "§40",
+   "requirement": "Предварителен преглед BG/EN в реда на галерията",
+   "tests": [
+    "PREV-001"
+   ],
+   "results": {
+    "PREV-001": [
+     "FAIL"
+    ]
+   },
+   "status": "FAIL",
+   "note": ""
+  },
+  {
+   "id": "REQ-41-01",
+   "section": "§41",
+   "requirement": "Целостта на данните след всички действия (валидатор, препратки, номера)",
+   "tests": [
+    "INTEGRITY-RECIPES",
+    "VALIDATE"
+   ],
+   "results": {
+    "INTEGRITY-RECIPES": [
+     "FAIL"
+    ],
+    "VALIDATE": [
+     "PASS"
+    ]
+   },
+   "status": "PARTIAL",
+   "note": ""
+  }
+ ]
+}

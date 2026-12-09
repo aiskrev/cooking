@@ -126,6 +126,8 @@ expect(files.every((f) => /^u[a-z0-9]+-[0-9a-f]{8}\.webp$/.test(f)), 'C8 име�
 
 // описания, заглавна снимка, привързване към стъпка
 const card = (i) => admin.locator('.pcard[data-file]').nth(i);
+// v5: полетата на всяка снимка са в сгъваемия раздел под галерията
+if (!(await admin.locator('#photo-details').evaluate((d) => d.open))) await admin.locator('#photo-details > summary').click();
 for (let i = 0; i < 3; i++) await card(i).getByLabel('Описание на снимката (alt)').fill(`Тестова снимка номер ${i + 1} от автоматичната проверка`);
 await card(0).getByLabel('Подпис на снимката').fill('Подпис на първата снимка');
 await card(1).getByRole('radio').check();
@@ -133,12 +135,20 @@ await card(0).getByLabel('Към стъпка').selectOption('0');
 await card(2).getByLabel('Във фото-историята').check();
 expect((await step(0).locator('select').inputValue()) === files[0], 'C9 снимката е привързана към стъпка 1 (виждат се в двата панела)');
 
-// подреждане на снимките: бутон ▶ и влачене
-await card(0).getByRole('button', { name: 'Премести напред' }).click();
+// подреждане на снимките във визуалната галерия (v5): клавиатура (Alt+→) и влачене на самата снимка
+const vcard = (i) => admin.locator('.vgal .vcard').nth(i);
+await vcard(0).focus();
+await admin.keyboard.press('Alt+ArrowRight');
 let order = await admin.locator('.pcard[data-file]').evaluateAll((n) => n.map((x) => x.dataset.file));
-expect(order[1] === files[0] && order[0] === files[1], 'C10 подреждане на снимки с бутон');
-await admin.locator('.pcard[data-file]').nth(2).locator('.handle').dragTo(admin.locator('.pcard[data-file]').nth(0));
-await settle(admin, 300);
+expect(order[1] === files[0] && order[0] === files[1], 'C10 подреждане на снимки от клавиатурата (Alt+→)');
+{
+  await vcard(0).scrollIntoViewIfNeeded();
+  const a = await vcard(2).locator('.vimg').boundingBox(), b = await vcard(0).locator('.vimg').boundingBox();
+  await admin.mouse.move(a.x + a.width / 2, a.y + a.height / 2); await admin.mouse.down();
+  for (let k = 1; k <= 10; k++) await admin.mouse.move(a.x + a.width / 2 + ((b.x + 10 - a.x - a.width / 2) * k) / 10, a.y + a.height / 2 + ((b.y + b.height / 2 - a.y - a.height / 2) * k) / 10);
+  await admin.mouse.up();
+}
+await settle(admin, 900);
 order = await admin.locator('.pcard[data-file]').evaluateAll((n) => n.map((x) => x.dataset.file));
 expect(order[0] === files[2], `C11 подреждане на снимки с влачене (${order.map((f) => files.indexOf(f)).join(',')})`);
 
