@@ -128,10 +128,10 @@ steps:
   - title: Fry the bacon
     text: Fry the bacon, carrot and garlic and add the wine and stock.
     photo: 04-govezhdo-stapka-4.webp
-  - title: Return the meat and
+  - title: Return the meat
     text: Return the meat and cook covered for 3 hours at 150 °C.
     photo: 05-govezhdo-stapka-5.webp
-  - title: Fry the onions and
+  - title: Fry the onions
     text: Fry the onions and mushrooms separately, add them to the sauce and serve.
     photo: 06-govezhdo-stapka-6.webp
 tips:
@@ -142,7 +142,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 7a30f7062f56e25b
+  sourceHash: 4697809eaa136c6f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -99,11 +99,11 @@ ingredients:
         scale: false
 steps:
   - title: Make the dough
-    text: Dissolve the yeast and sugar in the warm milk. Add the yoghurt
+    text: Dissolve the yeast and sugar in the warm milk. Add the yoghurt.
   - title: Add the cheese
-    text: Flatten the dough
+    text: Flatten the dough.
   - title: Shape
-    text: Place the dough in a buttered round tin
+    text: Place the dough in a buttered round tin.
   - title: Bake
     text: Brush with the second beaten egg and bake at 180 °C for 35–40 minutes until golden. Brush with the butter straight from the oven.
 tips:
@@ -114,7 +114,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 0abac06471a129df
+  sourceHash: 3d8188bfe628db8f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

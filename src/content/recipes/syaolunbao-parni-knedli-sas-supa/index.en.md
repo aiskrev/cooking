@@ -120,10 +120,10 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-syaolunbao-stapka-2.webp
-  - title: Knead the flour with
+  - title: Knead the flour
     text: Knead the flour with hot water and rest the dough.
     photo: 03-syaolunbao-stapka-3.webp
-  - title: Mix the mince with
+  - title: Mix the mince
     text: Mix the mince with cubes of jellied broth and the seasonings.
     photo: 04-syaolunbao-stapka-4.webp
   - title: Roll out circles
@@ -140,7 +140,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 0997a856da749e94
+  sourceHash: fb8af6260ea091f6
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

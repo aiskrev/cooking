@@ -124,10 +124,10 @@ steps:
   - title: Dice the vegetables
     text: Dice the vegetables.
     photo: 03-ratatuy-stapka-3.webp
-  - title: Fry them separately in
+  - title: Fry them separately
     text: Fry them separately in olive oil until golden.
     photo: 04-ratatuy-stapka-4.webp
-  - title: Sweat the onion and
+  - title: Sweat the onion
     text: Sweat the onion and garlic and add the tomatoes.
     photo: 05-ratatuy-stapka-5.webp
   - title: Combine everything
@@ -138,7 +138,7 @@ tips:
 allergens: []
 translation:
   status: published
-  sourceHash: fadd586783b3ffd2
+  sourceHash: 14acf8ea97ac9e05
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -115,16 +115,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-praz-stapka-2.webp
-  - title: Boil the leeks for
+  - title: Boil the leeks for 12 minutes
     text: Boil the leeks for 12 minutes until tender and chill them.
     photo: 03-praz-stapka-3.webp
   - title: Boil the eggs
     text: Boil the eggs, peel and chop them finely.
     photo: 04-praz-stapka-4.webp
-  - title: Whisk the vinaigrette of
+  - title: Whisk the vinaigrette
     text: Whisk the vinaigrette of mustard, vinegar and oil.
     photo: 05-praz-stapka-5.webp
-  - title: Arrange the leeks and
+  - title: Arrange the leeks
     text: Arrange the leeks and cover with the vinaigrette, eggs and hazelnuts.
     photo: 06-praz-stapka-6.webp
 tips:
@@ -135,7 +135,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 089d32014d6c2d5c
+  sourceHash: b2093a85d106abb9
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

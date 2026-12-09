@@ -123,16 +123,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-omar-stapka-2.webp
-  - title: Boil the lobsters for
+  - title: Boil the lobsters for 8 minutes
     text: Boil the lobsters for 8 minutes, halve them and remove the meat.
     photo: 03-omar-stapka-3.webp
   - title: Fry the shallot
     text: Fry the shallot, add the cognac and wine and thicken with the cream and mustard.
     photo: 04-omar-stapka-4.webp
-  - title: Mix the meat with
+  - title: Mix the meat
     text: Mix the meat with the sauce and fill the shells.
     photo: 05-omar-stapka-5.webp
-  - title: Sprinkle with cheese and
+  - title: Sprinkle with cheese
     text: Sprinkle with cheese and bake until golden.
     photo: 06-omar-stapka-6.webp
 tips:
@@ -144,7 +144,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: a9a87f5368f39ee8
+  sourceHash: 399e01aeaa7c652a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

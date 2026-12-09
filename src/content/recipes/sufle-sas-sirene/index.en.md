@@ -114,10 +114,10 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-sufle-stapka-2.webp
-  - title: Make a béchamel from
+  - title: Make a béchamel
     text: Make a béchamel from butter, flour and milk and add the cheese and yolks.
     photo: 03-sufle-stapka-3.webp
-  - title: Whisk the whites to
+  - title: Whisk the whites
     text: Whisk the whites to stiff peaks.
     photo: 04-sufle-stapka-4.webp
   - title: Fold the two mixtures
@@ -135,7 +135,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 2bd5b7500590a36d
+  sourceHash: 2c399786309e4ce5
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

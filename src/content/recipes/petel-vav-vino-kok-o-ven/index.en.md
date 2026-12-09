@@ -121,13 +121,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-petel-stapka-2.webp
-  - title: Brown the legs in
+  - title: Brown the legs
     text: Brown the legs in butter until golden and remove them.
     photo: 03-petel-stapka-3.webp
   - title: Fry the bacon
     text: Fry the bacon, onions and mushrooms and add the wine.
     photo: 04-petel-stapka-4.webp
-  - title: Return the legs and
+  - title: Return the legs
     text: Return the legs and cook covered for 45 minutes.
     photo: 05-petel-stapka-5.webp
   - title: Strain the sauce

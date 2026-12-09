@@ -138,7 +138,7 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-kashmirski-stapka-2.webp
-  - title: Marinate the lamb in
+  - title: Marinate the lamb
     text: Marinate the lamb in the yoghurt and chilli.
     photo: 03-kashmirski-stapka-3.webp
   - title: Fry the whole spices
@@ -156,7 +156,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 5cda6496cbd7d4df
+  sourceHash: be199f5b83f54b91
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

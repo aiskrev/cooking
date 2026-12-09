@@ -74,11 +74,11 @@ ingredients:
         scale: false
 steps:
   - title: Cut the vegetables
-    text: Dice the tomatoes and cucumber
+    text: Dice the tomatoes and cucumber.
   - title: Dress
-    text: Combine the vegetables in a bowl
+    text: Combine the vegetables in a bowl.
   - title: Serve
-    text: Grate the cheese generously on top
+    text: Grate the cheese generously on top.
 tips:
   - Salt lightly – the cheese on top brings plenty of salt.
 allergens:
@@ -86,7 +86,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 2ac180b6955a8641
+  sourceHash: fca47ef06967ed1b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

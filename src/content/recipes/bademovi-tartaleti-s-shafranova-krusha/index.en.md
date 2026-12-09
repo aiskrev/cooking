@@ -101,13 +101,13 @@ ingredients:
         scale: true
 steps:
   - title: Poach the pears
-    text: Bring the water
+    text: Boil the water with the sugar and saffron. Peel the pears.
   - title: Make the pastry
-    text: Rub the flour
+    text: Rub the flour.
   - title: Make the cream
-    text: Beat the butter with the sugar
+    text: Beat the butter with the sugar.
   - title: Assemble
-    text: Roll out the pastry
+    text: Roll out the pastry.
   - title: Bake
     text: Bake at 180 °C for 25–28 minutes until golden. Brush with a little reduced syrup for shine.
 tips:
@@ -119,7 +119,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 4c44f20ccc8059de
+  sourceHash: 10af9941a74f980f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

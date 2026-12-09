@@ -126,7 +126,7 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-ossobuko-stapka-2.webp
-  - title: Dredge the pieces in
+  - title: Dredge the pieces
     text: Dredge the pieces in flour and sear them on both sides in butter.
     photo: 03-ossobuko-stapka-3.webp
   - title: Add the chopped vegetables
@@ -147,7 +147,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 38c25c5aa8161328
+  sourceHash: 32b2da0c01e028df
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

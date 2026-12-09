@@ -119,13 +119,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-teleshki-stapka-2.webp
-  - title: Soak the sweetbreads in
+  - title: Soak the sweetbreads
     text: Soak the sweetbreads in cold water and blanch for 5 minutes.
     photo: 03-teleshki-stapka-3.webp
-  - title: Press them under a
+  - title: Press them under a weight
     text: Press them under a weight for 2 hours and peel off the membranes.
     photo: 04-teleshki-stapka-4.webp
-  - title: Dredge in flour and
+  - title: Dredge in flour
     text: Dredge in flour and sear in butter until golden.
     photo: 05-teleshki-stapka-5.webp
   - title: Braise the shallots
@@ -138,7 +138,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: a22b15b15ff7f81c
+  sourceHash: 547ee2ee4d64f435
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -122,16 +122,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-pile-stapka-2.webp
-  - title: Sear the legs in
+  - title: Sear the legs
     text: Sear the legs in olive oil until golden and remove them.
     photo: 03-pile-stapka-3.webp
-  - title: Fry the onion and
+  - title: Fry the onion
     text: Fry the onion and garlic, add the wine and let it reduce by half.
     photo: 04-pile-stapka-4.webp
   - title: Return the meat
     text: Return the meat, add the tomatoes, olives and rosemary and cook covered for 40 minutes.
     photo: 05-pile-stapka-5.webp
-  - title: Reduce the sauce to
+  - title: Reduce the sauce
     text: Reduce the sauce to a thick consistency and spoon over the dish.
     photo: 06-pile-stapka-6.webp
 tips:

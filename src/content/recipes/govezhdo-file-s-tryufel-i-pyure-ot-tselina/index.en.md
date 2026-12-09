@@ -119,13 +119,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-govezhdo-stapka-2.webp
-  - title: Cook the celeriac in
+  - title: Cook the celeriac
     text: Cook the celeriac in milk and purée it with butter.
     photo: 03-govezhdo-stapka-3.webp
-  - title: Sear the fillets for
+  - title: Sear the fillets for 3 minutes
     text: Sear the fillets for 3 minutes on each side and rest them.
     photo: 04-govezhdo-stapka-4.webp
-  - title: Reduce the stock with
+  - title: Reduce the stock
     text: Reduce the stock with Madeira and shallot to a glossy sauce.
     photo: 05-govezhdo-stapka-5.webp
   - title: Arrange the purée

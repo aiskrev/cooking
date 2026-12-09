@@ -71,17 +71,17 @@ ingredients:
         scale: false
 steps:
   - title: Prepare the breasts
-    text: Score the skin in a crosshatch
+    text: Score the skin in a crosshatch.
   - title: Render the skin
-    text: Cook skin-side down in a cold pan over low to medium heat for 12–14 minutes
+    text: Cook skin-side down in a cold pan over low to medium heat for 12–14 minutes.
   - title: Caramelise the peaches
-    text: Cut the peaches into eighths
+    text: Cut the peaches into eighths.
   - title: Make the sauce
-    text: Soften the finely chopped shallot for 2 minutes
+    text: Soften the finely chopped shallot for 2 minutes.
   - title: Finish the sauce
     text: Strain and whisk in the cold butter off the heat.
   - title: Serve
-    text: Slice the breasts
+    text: Slice the breasts.
 tips:
   - Use ripe but firm peaches – they hold their shape in the hot pan.
 allergens:
@@ -89,7 +89,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: c4311a75e406c269
+  sourceHash: 5d17396a9c251dff
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

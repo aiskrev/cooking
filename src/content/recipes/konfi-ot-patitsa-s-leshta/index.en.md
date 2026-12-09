@@ -116,16 +116,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-konfi-stapka-2.webp
-  - title: Salt the legs and
+  - title: Salt the legs
     text: Salt the legs and leave them overnight with thyme.
     photo: 03-konfi-stapka-3.webp
-  - title: Cook them slowly in
+  - title: Cook them slowly
     text: Cook them slowly in their own fat for 3 hours at 130 °C.
     photo: 04-konfi-stapka-4.webp
-  - title: Cook the lentils with
+  - title: Cook the lentils
     text: Cook the lentils with vegetables and a bay leaf.
     photo: 05-konfi-stapka-5.webp
-  - title: Crisp the skin and
+  - title: Crisp the skin
     text: Crisp the skin and serve on the lentils with the sauce.
     photo: 06-konfi-stapka-6.webp
 tips:
@@ -134,7 +134,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 766509f985032930
+  sourceHash: b3cf4ec333f5970b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

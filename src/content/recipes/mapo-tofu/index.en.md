@@ -121,16 +121,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-mapo-stapka-2.webp
-  - title: Dice the tofu and
+  - title: Dice the tofu
     text: Dice the tofu and blanch it in salted water.
     photo: 03-mapo-stapka-3.webp
-  - title: Fry the mince with
+  - title: Fry the mince
     text: Fry the mince with the paste, garlic and ginger.
     photo: 04-mapo-stapka-4.webp
-  - title: Add the stock and
+  - title: Add the stock
     text: Add the stock and the tofu.
     photo: 05-mapo-stapka-5.webp
-  - title: Thicken with starch and
+  - title: Thicken with starch
     text: Thicken with starch and sprinkle with spring onion and pepper.
     photo: 06-mapo-stapka-6.webp
 tips:
@@ -139,7 +139,7 @@ allergens:
   - Gluten
 translation:
   status: published
-  sourceHash: 4b8b2993b187afbd
+  sourceHash: 31762cb0e1cf9f1b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

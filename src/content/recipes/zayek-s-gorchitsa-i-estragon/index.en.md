@@ -120,16 +120,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-zayek-stapka-2.webp
-  - title: Coat the rabbit with
+  - title: Coat the rabbit
     text: Coat the rabbit with mustard and sear it in butter.
     photo: 03-zayek-stapka-3.webp
-  - title: Add the shallot and
+  - title: Add the shallot
     text: Add the shallot and wine and reduce by half.
     photo: 04-zayek-stapka-4.webp
   - title: Pour in the stock
     text: Pour in the stock and cook covered for 40 minutes.
     photo: 05-zayek-stapka-5.webp
-  - title: Add the cream and
+  - title: Add the cream
     text: Add the cream and tarragon and thicken the sauce.
     photo: 06-zayek-stapka-6.webp
 tips:

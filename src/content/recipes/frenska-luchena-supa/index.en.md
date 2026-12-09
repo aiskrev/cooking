@@ -120,16 +120,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-frenska-stapka-2.webp
-  - title: Slice the onions and
+  - title: Slice the onions
     text: Slice the onions and cook them slowly in butter for 40 minutes to a dark caramel.
     photo: 03-frenska-stapka-3.webp
   - title: Add the wine
     text: Add the wine, stock and herbs and simmer for 20 minutes.
     photo: 04-frenska-stapka-4.webp
-  - title: Ladle the soup into
+  - title: Ladle the soup
     text: Ladle the soup into clay bowls and top with toasted bread.
     photo: 05-frenska-stapka-5.webp
-  - title: Cover with cheese and
+  - title: Cover with cheese
     text: Cover with cheese and bake to a golden crust.
     photo: 06-frenska-stapka-6.webp
 tips:
@@ -140,7 +140,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 3d234d04564a1010
+  sourceHash: af75d89a4f97172b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

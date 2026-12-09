@@ -117,22 +117,22 @@ ingredients:
         scale: false
 steps:
   - title: Season the meat
-    text: Make deep cuts in the leg and push in the garlic cloves. Rub the meat with the oil
+    text: Make deep cuts in the leg and push in the garlic cloves. Rub the meat with the oil.
   - title: Set up the tin
-    text: Put the roughly chopped onions in the roasting tin
+    text: Put the roughly chopped onions in the roasting tin.
   - title: Roast covered
-    text: Cover with foil and roast at 160 °C for 3 hours
+    text: Cover with foil and roast at 160 °C for 3 hours.
   - title: Brown
-    text: Remove the foil
+    text: Remove the foil.
   - title: Serve
-    text: Rest the meat for 15 minutes
+    text: Rest the meat for 15 minutes.
 tips:
   - The leg is done when the meat pulls apart with a fork – about 90 °C inside for a slow roast.
 allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 6743c06b1687f4eb
+  sourceHash: 443e0f515228f8da
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

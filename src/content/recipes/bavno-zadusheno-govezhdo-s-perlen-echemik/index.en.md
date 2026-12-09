@@ -85,17 +85,17 @@ ingredients:
         scale: false
 steps:
   - title: Brown the meat
-    text: Cut the beef into 4 cm cubes
+    text: Cut the beef into 4 cm cubes.
   - title: Soften the vegetables
-    text: In the same pot cook the chopped onions
+    text: In the same pot cook the chopped onions.
   - title: Deglaze
-    text: Pour in the wine
+    text: Pour in the wine.
   - title: Braise
     text: Cover and simmer gently for 2 hours or braise in the oven at 160 °C for the same time.
   - title: Add the barley
     text: Rinse the barley and stir it in. Cook uncovered for 40–45 minutes more until the grains are tender and the sauce has thickened.
   - title: Serve
-    text: Remove the bay leaves and thyme stalks
+    text: Remove the bay leaves and thyme stalks.
 tips:
   - It is even better the next day; add a little stock when reheating, as the barley keeps absorbing liquid.
 allergens:
@@ -104,7 +104,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: e1434226d9d7eed6
+  sourceHash: a35ee6f9d806b0a0
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

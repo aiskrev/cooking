@@ -141,16 +141,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-teleshko-stapka-2.webp
-  - title: Simmer the meat for
+  - title: Simmer the meat for 70 minutes
     text: Simmer the meat for 70 minutes in a vegetable stock.
     photo: 03-teleshko-stapka-3.webp
-  - title: Fry the mushrooms and
+  - title: Fry the mushrooms
     text: Fry the mushrooms and pearl onions lightly in butter.
     photo: 04-teleshko-stapka-4.webp
-  - title: Make a sauce from
+  - title: Make a sauce
     text: Make a sauce from butter, flour and strained stock.
     photo: 05-teleshko-stapka-5.webp
-  - title: Thicken with yolks and
+  - title: Thicken with yolks
     text: Thicken with yolks and lemon juice and add the meat and garnish.
     photo: 06-teleshko-stapka-6.webp
 tips:
@@ -161,7 +161,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 3d71b4e8ab7d9825
+  sourceHash: ffdacf67cd7135dd
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

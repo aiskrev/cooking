@@ -133,7 +133,7 @@ steps:
   - title: Knead
     text: Knead, roll and cut the egg dough into tagliatelle.
     photo: 05-talyatele-stapka-5.webp
-  - title: Cook the pasta for
+  - title: Cook the pasta for 3 minutes
     text: Cook the pasta for 3 minutes and toss it in the ragù with Parmesan.
     photo: 06-talyatele-stapka-6.webp
 tips:

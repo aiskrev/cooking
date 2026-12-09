@@ -95,15 +95,15 @@ steps:
   - title: Cook the vegetables
     text: Peel the parsnips and potato and cut into pieces. Simmer in salted water for 18–20 minutes until completely tender.
   - title: Make the purée
-    text: Drain and blend with the warm milk
+    text: Drain and blend with the warm milk.
   - title: Prepare the cutlets
     text: Take the meat out of the fridge 30 minutes ahead. Pat dry and season with salt and black pepper.
   - title: Sear
-    text: Heat the olive oil in a heavy pan over high heat. Sear the cutlets for 2–3 minutes per side
+    text: Heat the olive oil in a heavy pan over high heat. Sear the cutlets for 2–3 minutes per side.
   - title: Make the sauce
-    text: Pour off excess fat
+    text: Pour off excess fat.
   - title: Serve
-    text: Spoon the purée onto warm plates
+    text: Spoon the purée onto warm plates.
 tips:
   - The cutlets are pink at a core temperature of 57–58 °C; for more done meat aim for 63 °C.
 allergens:
@@ -111,7 +111,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 27e67557069818e3
+  sourceHash: 5a67a74c17b73e32
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

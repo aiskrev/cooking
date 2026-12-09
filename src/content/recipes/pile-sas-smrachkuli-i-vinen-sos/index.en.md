@@ -118,16 +118,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-pile-stapka-2.webp
-  - title: Soak the morels and
+  - title: Soak the morels
     text: Soak the morels and squeeze them out.
     photo: 03-pile-stapka-3.webp
-  - title: Sear the breasts in
+  - title: Sear the breasts
     text: Sear the breasts in butter until golden and remove them.
     photo: 04-pile-stapka-4.webp
-  - title: Sweat the morels with
+  - title: Sweat the morels
     text: Sweat the morels with the shallot and add the wine, stock and cream.
     photo: 05-pile-stapka-5.webp
-  - title: Return the chicken to
+  - title: Return the chicken
     text: Return the chicken to the sauce and cook for 10 minutes.
     photo: 06-pile-stapka-6.webp
 tips:
@@ -137,7 +137,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 6a0e4ab41af0a8f2
+  sourceHash: ac932d88327fac7b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

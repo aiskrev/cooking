@@ -120,7 +120,7 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-anyoloti-stapka-2.webp
-  - title: Knead the flour with
+  - title: Knead the flour
     text: Knead the flour with the eggs and rest the dough.
     photo: 03-anyoloti-stapka-3.webp
   - title: Mix the meat

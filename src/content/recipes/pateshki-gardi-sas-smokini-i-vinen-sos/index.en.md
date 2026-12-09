@@ -66,13 +66,13 @@ ingredients:
         scale: false
 steps:
   - title: Render the skin
-    text: Score the skin
+    text: Score the skin.
   - title: Caramelise the figs
     text: Halve the figs and sear cut-side down in 1 tbsp duck fat with the honey for 2 minutes.
   - title: Make the sauce
-    text: Add the wine and thyme and reduce by half. Add the stock
+    text: Add the wine and thyme and reduce by half. Add the stock.
   - title: Serve
-    text: Slice the breasts
+    text: Slice the breasts.
 tips:
   - Figs caramelise in minutes – lift them as soon as the cut side turns deep golden.
 allergens:
@@ -80,7 +80,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 7ef925c281ddac7c
+  sourceHash: 0583515a5922f40d
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

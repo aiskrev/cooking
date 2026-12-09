@@ -103,11 +103,11 @@ ingredients:
         scale: false
 steps:
   - title: Make the dough
-    text: Dissolve the yeast and sugar in the warm milk. Add the yoghurt
+    text: Dissolve the yeast and sugar in the warm milk. Add the yoghurt.
   - title: Roll out
     text: Divide the dough into 3 and roll each into a long strip 12 cm wide.
   - title: Fill and roll
-    text: Brush the strips with the butter
+    text: Brush the strips with the butter.
   - title: Prove
     text: Leave covered for 30 minutes and brush with the beaten yolk.
   - title: Bake
@@ -120,7 +120,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 171f667d6b99129a
+  sourceHash: c15766661a8558ec
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -122,7 +122,7 @@ steps:
   - title: Steam over boiling water
     text: Steam over boiling water for 10–12 minutes.
     photo: 04-paren-stapka-4.webp
-  - title: Arrange the ginger and
+  - title: Arrange the ginger
     text: Arrange the ginger and spring onion on top.
     photo: 05-paren-stapka-5.webp
   - title: Pour over hot oil
@@ -136,7 +136,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: e98160b52133923d
+  sourceHash: b860088b59d69001
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

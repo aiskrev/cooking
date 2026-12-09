@@ -94,13 +94,13 @@ steps:
   - title: Sear the meat
     text: Salt the racks and sear in 1 tbsp olive oil in a hot pan for 2 minutes on all sides. Let cool slightly.
   - title: Make the crust
-    text: Mix the breadcrumbs with the parsley
+    text: Mix the breadcrumbs with the parsley.
   - title: Coat and roast
-    text: Brush the meat with the mustard
+    text: Brush the meat with the mustard.
   - title: Glaze the carrots
-    text: Boil the carrots for 5 minutes in salted water
+    text: Boil the carrots for 5 minutes in salted water.
   - title: Serve
-    text: Carve between the bones
+    text: Carve between the bones.
 tips:
   - Lamb is pink at 57 °C in the thickest part – check with a thermometer before taking it out.
 allergens:
@@ -109,7 +109,7 @@ allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: 8822cb609a6d7d96
+  sourceHash: 5df2b3ff8334bb42
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

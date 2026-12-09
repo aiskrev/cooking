@@ -115,13 +115,13 @@ ingredients:
         scale: false
 steps:
   - title: Roast the beetroot
-    text: Wrap the beetroot in foil and roast at 200 °C for 50–60 minutes. Peel
+    text: Wrap the beetroot in foil and roast at 200 °C for 50–60 minutes. Peel, cut into wedges and dress with olive oil and vinegar.
   - title: Render the skin
-    text: Score the duck skin
+    text: Score the skin of the breasts in a crosshatch.
   - title: Make the sauce
-    text: Pour the wine into the pan and reduce by half. Add the stock
+    text: Pour the wine into the pan and reduce by half. Add the stock.
   - title: Serve
-    text: Slice the breasts
+    text: Slice the breasts.
 tips:
   - Out of cherry season, frozen cherries work just as well for the sauce.
 allergens:
@@ -129,7 +129,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 9bef514da46112a9
+  sourceHash: 8259c9085d76a061
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

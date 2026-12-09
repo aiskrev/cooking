@@ -120,11 +120,11 @@ steps:
   - title: Braise the fennel
     text: Cut the fennel into thin wedges and cook in 2 tbsp olive oil for 10 minutes until soft and lightly browned. Add the halved artichokes and warm through for 3 minutes.
   - title: Cook the sea bass
-    text: Pat the fillets dry
+    text: Pat the fillets dry.
   - title: Sear the prawns
-    text: In another pan heat the remaining oil and the butter
+    text: In another pan heat the remaining oil and the butter.
   - title: Serve
-    text: Arrange the fennel and artichokes
+    text: Arrange the fennel and artichokes.
 tips:
   - Prawns are done when they curl into a "C" – an "O" means they are overcooked.
 allergens:
@@ -134,7 +134,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: cc630650b23df9e4
+  sourceHash: 0b34dcd67a3a7b0a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

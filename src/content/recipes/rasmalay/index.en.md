@@ -117,16 +117,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-rasmalay-stapka-2.webp
-  - title: Curdle the milk with
+  - title: Curdle the milk
     text: Curdle the milk with lemon juice to make fresh cheese and drain it.
     photo: 03-rasmalay-stapka-3.webp
-  - title: Knead the cheese and
+  - title: Knead the cheese
     text: Knead the cheese and shape it into balls.
     photo: 04-rasmalay-stapka-4.webp
-  - title: Poach the balls in
+  - title: Poach the balls
     text: Poach the balls in a light syrup.
     photo: 05-rasmalay-stapka-5.webp
-  - title: Soak them in the
+  - title: Soak them
     text: Soak them in the milk with saffron and cardamom and sprinkle with pistachios.
     photo: 06-rasmalay-stapka-6.webp
 tips:
@@ -137,7 +137,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 7751eec7b8cf318c
+  sourceHash: a62a32f90bf58f3e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

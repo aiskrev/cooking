@@ -123,13 +123,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-pari-stapka-2.webp
-  - title: Boil the water with
+  - title: Boil the water
     text: Boil the water with the butter and flour and beat in the eggs.
     photo: 03-pari-stapka-3.webp
   - title: Pipe a ring onto
     text: Pipe a ring onto paper, sprinkle with almonds and bake at 190 °C for 40 minutes.
     photo: 04-pari-stapka-4.webp
-  - title: Make a custard from
+  - title: Make a custard
     text: Make a custard from yolks, milk and sugar and mix it with the hazelnut paste.
     photo: 05-pari-stapka-5.webp
   - title: Cut the ring

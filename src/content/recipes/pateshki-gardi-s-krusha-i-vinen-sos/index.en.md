@@ -63,15 +63,15 @@ ingredients:
         scale: false
 steps:
   - title: Poach the pears
-    text: Peel
+    text: Peel the pears.
   - title: Prepare the breasts
-    text: Score the skin in a crosshatch
+    text: Score the skin in a crosshatch.
   - title: Render the skin
-    text: Cook skin-side down in a cold pan over low to medium heat for 12–14 minutes
+    text: Cook skin-side down in a cold pan over low to medium heat for 12–14 minutes.
   - title: Make the sauce
-    text: Lift out the pears. Strain 200 ml of the wine
+    text: Lift out the pears. Strain 200 ml of the wine.
   - title: Serve
-    text: Slice the breasts and fan the pears
+    text: Slice the breasts and the pears into a fan and spoon over the sauce.
 tips:
   - Let the pears cool in the wine – they take on more colour.
 allergens:
@@ -79,7 +79,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 712a1072d34b89a5
+  sourceHash: 8dca841c95b21da9
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

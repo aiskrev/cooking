@@ -143,10 +143,10 @@ steps:
   - title: Finish in the oven
     text: Finish in the oven for 8 minutes and rest.
     photo: 04-galub-stapka-4.webp
-  - title: Braise the peas and
+  - title: Braise the peas
     text: Braise the peas and onions with butter and a little stock.
     photo: 05-galub-stapka-5.webp
-  - title: Make a sauce from
+  - title: Make a sauce
     text: Make a sauce from the bones, garlic, thyme and stock and serve.
     photo: 06-galub-stapka-6.webp
 tips:

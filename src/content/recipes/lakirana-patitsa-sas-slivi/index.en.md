@@ -115,16 +115,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-lakirana-stapka-2.webp
-  - title: Scald the duck with
+  - title: Scald the duck
     text: Scald the duck with boiling water and brush with honey and soy sauce.
     photo: 03-lakirana-stapka-3.webp
-  - title: Dry it in a
+  - title: Dry it in a draught
     text: Dry it in a draught for 12 hours.
     photo: 04-lakirana-stapka-4.webp
   - title: Roast at 190 °C
     text: Roast at 190 °C for 2 hours to a dark crust.
     photo: 05-lakirana-stapka-5.webp
-  - title: Cook the plum and
+  - title: Cook the plum and ginger sauce
     text: Cook the plum and ginger sauce and serve with the sliced duck.
     photo: 06-lakirana-stapka-6.webp
 tips:
@@ -135,7 +135,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: bce08902bce16b4b
+  sourceHash: c1848fb3323426e6
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

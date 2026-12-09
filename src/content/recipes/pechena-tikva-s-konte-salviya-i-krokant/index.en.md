@@ -84,13 +84,13 @@ ingredients:
         scale: false
 steps:
   - title: Roast the squash
-    text: Cut the squash into 2 cm thick slices
+    text: Cut the squash into 2 cm thick slices.
   - title: Make the brittle
-    text: Toast the seeds in a dry pan for 3 minutes
+    text: Toast the seeds in a dry pan for 3 minutes.
   - title: Fry the sage
     text: Heat the butter until nut-brown and fry the sage leaves for 30 seconds until crisp.
   - title: Serve
-    text: Arrange the squash
+    text: Arrange the squash.
 tips:
   - Comté aged 18 months or more has a nutty flavour that sits beautifully next to sweet squash.
 allergens:
@@ -98,7 +98,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: bd3f028175b40b66
+  sourceHash: a431007277733a3b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

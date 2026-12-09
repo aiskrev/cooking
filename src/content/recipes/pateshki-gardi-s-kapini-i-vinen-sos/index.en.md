@@ -75,13 +75,13 @@ ingredients:
         scale: false
 steps:
   - title: Prepare the breasts
-    text: Score the skin in a crosshatch
+    text: Score the skin in a crosshatch.
   - title: Render the skin
-    text: Cook skin-side down in a cold pan over low to medium heat for 12–14 minutes
+    text: Cook skin-side down in a cold pan over low to medium heat for 12–14 minutes.
   - title: Make the sauce
-    text: Soften the finely chopped shallot in 1 tbsp duck fat for 2 minutes. Add the wine
+    text: Soften the finely chopped shallot in 1 tbsp duck fat for 2 minutes. Add the wine.
   - title: Serve
-    text: Slice the breasts
+    text: Slice the breasts.
 tips:
   - Keep the rendered duck fat – it makes the crispest roast potatoes.
 allergens:
@@ -89,7 +89,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: c0bc0394b4ed8d7e
+  sourceHash: 33931501f7efaf5c
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

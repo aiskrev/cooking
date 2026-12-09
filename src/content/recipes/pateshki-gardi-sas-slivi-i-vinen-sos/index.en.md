@@ -73,13 +73,13 @@ ingredients:
         scale: false
 steps:
   - title: Roast the plums
-    text: Halve and stone the plums
+    text: Halve and stone the plums.
   - title: Render the skin
-    text: Score the duck skin
+    text: Score the skin of the breasts in a crosshatch.
   - title: Make the sauce
     text: Pour the wine into the pan and reduce by half. Add the stock and the juices from the roasted plums and simmer for 5 minutes. Whisk in the cold butter.
   - title: Serve
-    text: Slice the breasts
+    text: Slice the breasts.
 tips:
   - Tarter dark plums balance the fat better than very sweet ones.
 allergens:
@@ -87,7 +87,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 47365a0f4e6a9318
+  sourceHash: 6f263df329e9e6fc
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

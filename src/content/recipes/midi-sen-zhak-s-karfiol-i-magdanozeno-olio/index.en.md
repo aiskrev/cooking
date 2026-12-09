@@ -72,15 +72,15 @@ ingredients:
         scale: false
 steps:
   - title: Make the parsley oil
-    text: Blanch the parsley for 15 seconds
+    text: Blanch the parsley for 15 seconds.
   - title: Cook the cauliflower
     text: Cut the cauliflower into small florets and simmer in the milk with a pinch of salt for 12–15 minutes until completely soft.
   - title: Blend the purée
-    text: Blend the cauliflower with 20 g butter and as much of the milk as needed for a smooth
+    text: Blend the cauliflower with 20 g butter and as much of the milk as needed for a smooth purée.
   - title: Sear the scallops
-    text: Dry the scallops thoroughly and salt them. Sear in a very hot pan with the oil for 90 seconds on one side
+    text: Dry the scallops thoroughly and salt them. Sear in a very hot pan with the oil for 90 seconds on one side.
   - title: Serve
-    text: Spoon purée onto each plate
+    text: Spoon purée onto each plate.
 tips:
   - The scallops must be completely dry before they hit the pan – otherwise they steam and never take a crust.
 allergens:
@@ -88,7 +88,7 @@ allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: ad9e292e97dfc049
+  sourceHash: 1a64fe8d0b45e345
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

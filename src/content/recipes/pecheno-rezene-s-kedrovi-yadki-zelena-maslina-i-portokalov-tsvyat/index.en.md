@@ -132,7 +132,7 @@ steps:
     text: Measure the stock and olive oil and prepare the olives.
     photo: 02-pecheno-stapka-2.webp
   - title: Cut the fennel
-    text: Cut into thick wedges.
+    text: Cut the fennel into thick wedges.
     photo: 03-pecheno-stapka-3.webp
   - title: Roast
     text: Brush with olive oil and roast until deeply caramelised and tender.

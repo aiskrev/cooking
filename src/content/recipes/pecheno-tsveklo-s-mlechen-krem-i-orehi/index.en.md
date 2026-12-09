@@ -73,15 +73,15 @@ ingredients:
         scale: false
 steps:
   - title: Roast the beetroot
-    text: Wash the beetroot
+    text: Wash the beetroot.
   - title: Peel and dress
-    text: Cool slightly
+    text: Cool slightly.
   - title: Make the cream
-    text: Whisk the yoghurt with the cheese
+    text: Whisk the yoghurt with the cheese.
   - title: Toast the walnuts
     text: Toast the walnuts in a dry pan for 3–4 minutes and chop roughly.
   - title: Serve
-    text: Spread the cream on a plate
+    text: Spread the cream on a plate.
 tips:
   - Roasted beetroot is sweeter and more intense than boiled – no water to wash out the flavour.
 allergens:
@@ -89,7 +89,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 7c1e4c2e8f14be66
+  sourceHash: 1e04f893fecd9e08
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02
