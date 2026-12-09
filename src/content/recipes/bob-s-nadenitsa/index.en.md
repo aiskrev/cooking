@@ -1,5 +1,5 @@
 ---
-title: Bob Yahniya with Nadenitsa — Bulgarian Bean Stew with Sausage
+title: Bob Yahniya with Nadenitsa – Bulgarian Bean Stew with Sausage
 description: A thick stew of dried beans with homemade nadenitsa sausage, onion, carrot and a paprika-in-oil finish (zaprazhka).
 intro: Yahniya is the thicker, more serious relative of bean soup. The beans are boiled separately until fully tender, then simmer in a sauce of onion, tomatoes and paprika, and the nadenitsa gives up its fat and smoky flavour to them.
 date: 2026-11-18

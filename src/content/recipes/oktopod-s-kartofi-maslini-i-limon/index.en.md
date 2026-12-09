@@ -1,5 +1,5 @@
 ---
-title: Octopus with potatoes, olives and lemon
+title: Octopus with Potatoes, Olives and Lemon
 description: Octopus simmered slowly until tender, then charred on the grill for crisp edges. Warm potatoes, olives and a lemon and olive oil dressing make the dish Mediterranean and balanced.
 intro: Octopus simmered slowly until tender, then charred on the grill for crisp edges. Warm potatoes, olives and a lemon and olive oil dressing make the dish Mediterranean and balanced.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

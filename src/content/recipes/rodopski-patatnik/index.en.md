@@ -1,5 +1,5 @@
 ---
-title: Rhodope Patatnik — Traditional Bulgarian Potato Pie
+title: Rhodope Patatnik – Traditional Bulgarian Potato Pie
 description: Grated potatoes with onion, sirene cheese, eggs and spearmint, cooked slowly in a heavy frying pan to a crisp crust on both sides.
 intro: Patatnik is the Rhodope proof that potatoes, onion and spearmint can make a festive dish. The potatoes are squeezed dry so that they fry instead of boil, and are then left over low heat long enough to form a thick golden crust.
 context: The dish was identified as Rhodope patatnik from the ingredients in the photographs (potatoes, onion, cheese, eggs, spearmint), not from a file name – it awaits editorial verification.

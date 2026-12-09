@@ -1,5 +1,5 @@
 ---
-title: Luchnik — Bulgarian Onion Banitsa
+title: Luchnik – Bulgarian Onion Banitsa
 description: A homemade banitsa of hand-rolled sheets with a filling of slowly sweated onion, paprika and eggs.
 intro: "Luchnik is the banitsa of thrifty, clever cooking: flour, onion, oil – and nothing more is needed. The secret is in the onion. It is sweated slowly until sweet and golden, and only then seasoned."
 date: 2026-11-18

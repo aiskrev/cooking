@@ -1,5 +1,5 @@
 ---
-title: Duck breast with pear and red wine sauce
+title: Duck Breast with Pear and Red Wine Sauce
 description: Crisp-skinned duck breast served with pears poached in red wine with cloves. The same wine is reduced into a dark, glossy sauce that ties fruit and meat together.
 intro: Crisp-skinned duck breast served with pears poached in red wine with cloves. The same wine is reduced into a dark, glossy sauce that ties fruit and meat together.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

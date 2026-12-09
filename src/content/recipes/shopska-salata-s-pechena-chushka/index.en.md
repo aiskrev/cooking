@@ -1,5 +1,5 @@
 ---
-title: Shopska salad with roasted pepper and white cheese
+title: Shopska Salad with Roasted Pepper and White Cheese
 description: Classic shopska salad of ripe tomatoes, cucumber and onion, enriched with roasted red pepper. Grated sheep's cheese covers it like snow, while oil and vinegar keep it fresh.
 intro: Classic shopska salad of ripe tomatoes, cucumber and onion, enriched with roasted red pepper. Grated sheep's cheese covers it like snow, while oil and vinegar keep it fresh.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

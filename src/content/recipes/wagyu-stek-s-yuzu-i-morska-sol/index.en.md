@@ -1,5 +1,5 @@
 ---
-title: Japanese wagyu steak with yuzu and sea salt
+title: Japanese Wagyu Steak with Yuzu and Sea Salt
 description: Japanese wagyu seared for seconds in a hot pan until the marbled fat begins to melt. Flakes of sea salt and a little yuzu ponzu underline the meat without overpowering it.
 intro: Japanese wagyu seared for seconds in a hot pan until the marbled fat begins to melt. Flakes of sea salt and a little yuzu ponzu underline the meat without overpowering it.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

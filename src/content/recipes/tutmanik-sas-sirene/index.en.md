@@ -1,5 +1,5 @@
 ---
-title: Tutmanik with cheese
+title: Tutmanik with Cheese
 description: A classic tin-baked tutmanik with pieces of white cheese folded into soft dough. It bakes golden and is torn into pieces while still warm, with ayran or yoghurt.
 intro: A classic tin-baked tutmanik with pieces of white cheese folded into soft dough. It bakes golden and is torn into pieces while still warm, with ayran or yoghurt.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

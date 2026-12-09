@@ -1,5 +1,5 @@
 ---
-title: Crispy pork belly with pineapple
+title: Crispy Pork Belly with Pineapple
 description: Pork belly roasted slowly until meltingly tender, then blasted at high heat for crackling skin. Caramelised pineapple with ginger and soy adds a sweet and sour contrast.
 intro: Pork belly roasted slowly until meltingly tender, then blasted at high heat for crackling skin. Caramelised pineapple with ginger and soy adds a sweet and sour contrast.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

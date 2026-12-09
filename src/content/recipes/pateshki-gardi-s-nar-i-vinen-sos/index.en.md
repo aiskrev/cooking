@@ -1,5 +1,5 @@
 ---
-title: Duck breast with pomegranate and red wine sauce
+title: Duck Breast with Pomegranate and Red Wine Sauce
 description: Duck breast with slowly rendered, crisp skin and pink meat. A red wine and pomegranate molasses sauce is sweet and sharp, while fresh pomegranate seeds add juicy, cool bursts.
 intro: Duck breast with slowly rendered, crisp skin and pink meat. A red wine and pomegranate molasses sauce is sweet and sharp, while fresh pomegranate seeds add juicy, cool bursts.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

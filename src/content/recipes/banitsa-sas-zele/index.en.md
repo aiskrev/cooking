@@ -1,5 +1,5 @@
 ---
-title: Banitsa with Cabbage — Bulgarian Savoury Pastry
+title: Banitsa with Cabbage – Bulgarian Savoury Pastry
 description: A rolled banitsa of thin filo sheets with a filling of braised fresh cabbage and onion, seasoned with black pepper and served with yogurt.
 intro: "Banitsa with cabbage is the meat-free relief of the Bulgarian table: the cabbage is braised with the onion until tender and sweet, and seasoned only with black pepper. The glossy golden crust comes from generous brushing with fat between the sheets."
 context: The filling was identified as cabbage from the fibrous structure of the cut and from the spices, not from a file name – it needs editorial verification. The photographs in this recipe show only the finished dish – the steps have no photographs.

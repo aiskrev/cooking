@@ -1,5 +1,5 @@
 ---
-title: Pepper and Tomato Yahniya — Bulgarian Braised Peppers
+title: Pepper and Tomato Yahniya – Bulgarian Braised Peppers
 description: Braised long green and red peppers with onion and tomatoes in a thick sauce, served with cheese, bread and a cold tomato salad.
 intro: Pepper yahniya is a late-summer dish, when the garden gives the most peppers and tomatoes. The peppers become tender in their own juice and in the tomatoes, and the cheese and the bread are the essential frame.
 context: The photographs in this recipe show only the finished dish – the steps have no photographs.

@@ -1,5 +1,5 @@
 ---
-title: Bulgarian buhti with yoghurt and cheese
+title: Bulgarian Buhti with Yoghurt and Cheese
 description: Soft yeast doughnuts made with yoghurt and filled with crumbled white cheese, fried until golden. These savoury buhti are a favourite breakfast with ayran or tea, eaten while still warm.
 intro: Soft yeast doughnuts made with yoghurt and filled with crumbled white cheese, fried until golden. These savoury buhti are a favourite breakfast with ayran or tea, eaten while still warm.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

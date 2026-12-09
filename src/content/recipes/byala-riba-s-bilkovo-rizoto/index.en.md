@@ -1,5 +1,5 @@
 ---
-title: White fish with herb risotto
+title: White Fish with Herb Risotto
 description: White fish fillet seared skin-side down until crisp, set on a creamy risotto. Parsley, dill and basil stirred in at the end turn the rice fresh green and give it a light, grassy aroma.
 intro: White fish fillet seared skin-side down until crisp, set on a creamy risotto. Parsley, dill and basil stirred in at the end turn the rice fresh green and give it a light, grassy aroma.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

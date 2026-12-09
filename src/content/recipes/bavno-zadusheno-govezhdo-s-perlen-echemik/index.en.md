@@ -1,5 +1,5 @@
 ---
-title: Slow-braised beef with pearl barley
+title: Slow-Braised Beef with Pearl Barley
 description: Beef chuck braised slowly with red wine, root vegetables and thyme until it falls into strands. Pearl barley soaks up the sauce while keeping a gentle chew – a filling, warming dish for cold days.
 intro: Beef chuck braised slowly with red wine, root vegetables and thyme until it falls into strands. Pearl barley soaks up the sauce while keeping a gentle chew – a filling, warming dish for cold days.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

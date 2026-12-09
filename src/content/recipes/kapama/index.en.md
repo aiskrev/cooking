@@ -1,5 +1,5 @@
 ---
-title: Kapama — Slow-Baked Sauerkraut and Meats in a Clay Pot
+title: Kapama – Slow-Baked Sauerkraut and Meats in a Clay Pot
 description: Sauerkraut, pork, chicken and nadenitsa sausage, layered with rice and red wine and baked slowly under a lid in a clay guvech.
 intro: "Kapama is a winter dish for a big table and for people who are in no hurry. The sauerkraut, several kinds of meat and the rice are layered and left to do their work: the fat from the meats runs down and seasons the cabbage, and the cabbage gives back acidity and juiciness."
 date: 2026-11-18

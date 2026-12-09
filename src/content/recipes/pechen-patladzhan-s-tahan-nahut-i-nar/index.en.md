@@ -1,5 +1,5 @@
 ---
-title: Roasted aubergine with tahini, chickpeas and pomegranate
+title: Roasted Aubergine with Tahini, Chickpeas and Pomegranate
 description: Aubergine roasted until creamy with lightly charred edges, drizzled with lemony tahini. Crisp roasted chickpeas, pomegranate and mint turn it into a complete plant-based dish.
 intro: Aubergine roasted until creamy with lightly charred edges, drizzled with lemony tahini. Crisp roasted chickpeas, pomegranate and mint turn it into a complete plant-based dish.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

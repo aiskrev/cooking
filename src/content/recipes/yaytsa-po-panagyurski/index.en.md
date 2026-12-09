@@ -1,5 +1,5 @@
 ---
-title: Eggs Panagyurishte-Style — Poached Eggs on Garlic Yogurt
+title: Eggs Panagyurishte-Style – Poached Eggs on Garlic Yogurt
 description: Poached eggs on garlic yogurt with cheese, drizzled with hot paprika butter.
 intro: "Four ingredients and ten minutes – and yet the dish looks as if it were ordered in a restaurant. The whole effect is in the contrast: a warm egg with a runny yolk, cool yogurt with garlic and sizzling red butter on top."
 date: 2026-11-18

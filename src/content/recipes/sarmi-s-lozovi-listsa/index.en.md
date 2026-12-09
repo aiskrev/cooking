@@ -1,5 +1,5 @@
 ---
-title: Sarmi in Vine Leaves — Stuffed Vine Leaves with Yogurt and Dill Sauce
+title: Sarmi in Vine Leaves – Stuffed Vine Leaves with Yogurt and Dill Sauce
 description: Small sarmi with minced meat, rice and fresh herbs, wrapped in vine leaves and served with a cold sauce of yogurt and dill.
 intro: "Sarmi ask for patience, but not for any special skill: after the fifth one your hands find the rhythm on their own. Two things matter – the rolls must not be wrapped too tightly, because the rice swells, and the heat must be so low that the pot barely trembles."
 date: 2026-11-18

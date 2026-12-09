@@ -1,5 +1,5 @@
 ---
-title: Coiled tutmanik with cheese, butter and a golden crust
+title: Coiled Tutmanik with Cheese, Butter and a Golden Crust
 description: Tutmanik made from soft yeast dough rolled into a spiral around a filling of cheese and butter. It bakes to a glossy golden crust while staying fibrous and moist inside.
 intro: Tutmanik made from soft yeast dough rolled into a spiral around a filling of cheese and butter. It bakes to a glossy golden crust while staying fibrous and moist inside.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

@@ -1,5 +1,5 @@
 ---
-title: Mekitsi — Bulgarian Fried Dough Puffs
+title: Mekitsi – Bulgarian Fried Dough Puffs
 description: Fluffy fried mekitsi from a yogurt-and-yeast dough, served with sirene cheese, jam, honey or icing sugar.
 intro: "Mekitsa is a Sunday breakfast: the dough is very soft, almost sticky, and that is exactly why it puffs up in the hot oil. It is stretched with oiled fingers, thin in the middle and thicker around the edge."
 date: 2026-11-18

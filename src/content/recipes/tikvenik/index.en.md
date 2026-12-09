@@ -1,5 +1,5 @@
 ---
-title: Tikvenik — Bulgarian Pumpkin Pastry with Walnuts
+title: Tikvenik – Bulgarian Pumpkin Pastry with Walnuts
 description: A rolled tikvenik of ready-made filo sheets with grated pumpkin, walnuts and cinnamon, baked until crisp and dusted with icing sugar.
 intro: Tikvenik is the sweet sister of banitsa and smells of autumn. The pumpkin is first sweated so that it gives up its water in the pan rather than in the filo – that is the difference between a crisp tikvenik and a soggy one.
 date: 2026-11-18

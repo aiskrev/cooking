@@ -1,5 +1,5 @@
 ---
-title: Almond tartlets with saffron pear
+title: Almond Tartlets with Saffron Pear
 description: Crumbly butter pastry with almond cream, baked golden, topped with pears poached in saffron syrup. The saffron turns the fruit amber and gives it a warm, faintly floral aroma.
 intro: Crumbly butter pastry with almond cream, baked golden, topped with pears poached in saffron syrup. The saffron turns the fruit amber and gives it a warm, faintly floral aroma.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

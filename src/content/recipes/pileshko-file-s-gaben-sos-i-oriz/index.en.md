@@ -1,5 +1,5 @@
 ---
-title: Chicken fillet with mushroom sauce and rice
+title: Chicken Fillet with Mushroom Sauce and Rice
 description: Juicy chicken fillet seared golden and finished in a creamy sauce of button mushrooms and garlic. Fluffy white rice soaks up the sauce – a quick, homely weeknight dinner.
 intro: Juicy chicken fillet seared golden and finished in a creamy sauce of button mushrooms and garlic. Fluffy white rice soaks up the sauce – a quick, homely weeknight dinner.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

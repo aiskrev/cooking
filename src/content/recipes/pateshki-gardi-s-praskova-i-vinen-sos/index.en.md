@@ -1,5 +1,5 @@
 ---
-title: Duck breast with peach and white wine sauce
+title: Duck Breast with Peach and White Wine Sauce
 description: Pink duck breast with crisp skin and peaches caramelised in the duck fat. A white wine sauce with a pinch of cinnamon brings out the summer fruit and balances the rich meat.
 intro: Pink duck breast with crisp skin and peaches caramelised in the duck fat. A white wine sauce with a pinch of cinnamon brings out the summer fruit and balances the rich meat.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

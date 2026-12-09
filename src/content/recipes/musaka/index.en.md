@@ -1,5 +1,5 @@
 ---
-title: Moussaka with Potatoes and Minced Meat — Bulgarian Moussaka
+title: Moussaka with Potatoes and Minced Meat – Bulgarian Moussaka
 description: A layered Bulgarian moussaka – potatoes, spiced minced meat and an egg-and-yogurt topping, baked until golden.
 intro: "Unlike the Greek one, Bulgarian moussaka is made with potatoes and an egg-and-yogurt topping. It is baked in two stages: first the potatoes soften in the sauce of the minced meat, then the topping sets on top like a delicate custard with a golden crust."
 date: 2026-11-18

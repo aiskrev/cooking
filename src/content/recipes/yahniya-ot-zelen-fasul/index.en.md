@@ -1,5 +1,5 @@
 ---
-title: Green Bean Yahniya — Lenten Bulgarian Green Bean Stew
+title: Green Bean Yahniya – Lenten Bulgarian Green Bean Stew
 description: A lenten stew of green beans with onion, carrot, tomatoes and dill.
 intro: "Green bean yahniya is the most summery pot dish: it cooks in under an hour, is not heavy and is equally good warm or cool. The beans must be young, without strings, and cooked until completely tender."
 date: 2026-11-18

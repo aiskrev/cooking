@@ -1,5 +1,5 @@
 ---
-title: Rack of lamb with herb crust, carrots and pomegranate
+title: Rack of Lamb with Herb Crust, Carrots and Pomegranate
 description: Rack of lamb under a crust of breadcrumbs, parsley, thyme and mustard, roasted until pink. Honey-glazed carrots and pomegranate seeds add sweetness and a fresh tang.
 intro: Rack of lamb under a crust of breadcrumbs, parsley, thyme and mustard, roasted until pink. Honey-glazed carrots and pomegranate seeds add sweetness and a fresh tang.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

@@ -1,5 +1,5 @@
 ---
-title: Scallops with cauliflower and brown butter
+title: Scallops with Cauliflower and Brown Butter
 description: Scallops with a golden crust on cauliflower purée, finished with nutty brown butter. Crisp roasted cauliflower florets and a squeeze of lemon complete the plate.
 intro: Scallops with a golden crust on cauliflower purée, finished with nutty brown butter. Crisp roasted cauliflower florets and a squeeze of lemon complete the plate.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

@@ -1,5 +1,5 @@
 ---
-title: Beef medallions with mushrooms and thyme
+title: Beef Medallions with Mushrooms and Thyme
 description: Thick beef fillet medallions seared in butter with garlic and thyme. Browned chestnut mushrooms and a short wine pan sauce bring a deep, woodland flavour without masking the meat.
 intro: Thick beef fillet medallions seared in butter with garlic and thyme. Browned chestnut mushrooms and a short wine pan sauce bring a deep, woodland flavour without masking the meat.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

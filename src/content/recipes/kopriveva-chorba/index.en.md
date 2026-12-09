@@ -1,5 +1,5 @@
 ---
-title: Nettle Chorba — Spring Nettle Soup
+title: Nettle Chorba – Spring Nettle Soup
 description: A spring soup of young nettle, potatoes, carrot and beef, seasoned with dill and parsley and served with yogurt.
 intro: Nettle is the first green food of spring. Once blanched, its stinging power disappears and what remains is an earthy, lightly sweet flavour that is much like spinach but more intense. The soup is light, with a little meat and potatoes.
 context: The photographs in this recipe show only the finished dish – the steps have no photographs.

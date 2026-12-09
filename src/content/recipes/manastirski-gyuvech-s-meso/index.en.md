@@ -1,5 +1,5 @@
 ---
-title: Monastery guvech with meat
+title: Monastery Guvech with Meat
 description: Pork and beef braised slowly in a clay guvech with mushrooms, onion, olives and rice. The dish bakes under a lid until the rice absorbs the juices and goes straight to the table.
 intro: Pork and beef braised slowly in a clay guvech with mushrooms, onion, olives and rice. The dish bakes under a lid until the rice absorbs the juices and goes straight to the table.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

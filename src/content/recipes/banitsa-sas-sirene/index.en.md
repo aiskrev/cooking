@@ -1,5 +1,5 @@
 ---
-title: Banitsa with Sirene — Bulgarian Cheese Pastry
+title: Banitsa with Sirene – Bulgarian Cheese Pastry
 description: A rolled banitsa of ready-made filo sheets with white brined cheese, eggs and yogurt – with a crisp crust and a juicy, lightly salty filling.
 intro: "A good banitsa is recognised by its sound: the crust crackles under the knife, while inside the layers stay soft and moist. This comes down to two simple things – the sheets are brushed with butter one by one, and the filling is thin enough to soak them without drowning them."
 date: 2026-11-18

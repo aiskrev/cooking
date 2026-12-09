@@ -1,5 +1,5 @@
 ---
-title: Katino meze with pork, mushrooms and wine sauce
+title: Katino Meze with Pork, Mushrooms and Wine Sauce
 description: A quick meze of thin pork strips fried with onion, button mushrooms and pickled gherkins. White wine and a touch of mustard keep the sauce light and aromatic – made for a cold glass of rakia.
 intro: A quick meze of thin pork strips fried with onion, button mushrooms and pickled gherkins. White wine and a touch of mustard keep the sauce light and aromatic – made for a cold glass of rakia.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

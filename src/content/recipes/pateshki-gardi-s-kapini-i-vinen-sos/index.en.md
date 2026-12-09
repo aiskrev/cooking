@@ -1,5 +1,5 @@
 ---
-title: Duck breast with blackberries and red wine sauce
+title: Duck Breast with Blackberries and Red Wine Sauce
 description: Duck breast with crisp skin and a pink centre, served with a red wine and blackberry sauce. The fruit's acidity cuts through the rich duck fat and makes each bite feel lighter.
 intro: Duck breast with crisp skin and a pink centre, served with a red wine and blackberry sauce. The fruit's acidity cuts through the rich duck fat and makes each bite feel lighter.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

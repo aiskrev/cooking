@@ -1,5 +1,5 @@
 ---
-title: Venison loin with celeriac and blackberry sauce
+title: Venison Loin with Celeriac and Blackberry Sauce
 description: Venison loin seared to pink and rested so it stays juicy. A velvety celeriac purée and a dark blackberry and red wine sauce underline the gamey flavour with woodland sweetness.
 intro: Venison loin seared to pink and rested so it stays juicy. A velvety celeriac purée and a dark blackberry and red wine sauce underline the gamey flavour with woodland sweetness.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

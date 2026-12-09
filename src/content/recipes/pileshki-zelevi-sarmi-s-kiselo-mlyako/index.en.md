@@ -1,5 +1,5 @@
 ---
-title: Sarmi — Sauerkraut Rolls with Chicken Mince and Yogurt
+title: Sarmi – Sauerkraut Rolls with Chicken Mince and Yogurt
 description: Sauerkraut leaves stuffed with chicken mince and rice, braised slowly in a clay pot and served with cold yogurt and dill.
 intro: "A lighter version of the classic: chicken mince makes the filling tender, and the sauerkraut gives it its characteristic freshness. The cold yogurt with dill on top is what distinguishes the dish."
 date: 2026-11-19

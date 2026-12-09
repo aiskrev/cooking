@@ -1,5 +1,5 @@
 ---
-title: Garash Cake — Bulgarian Chocolate and Walnut Torte
+title: Garash Cake – Bulgarian Chocolate and Walnut Torte
 description: Thin flourless walnut layers, sandwiched with chocolate cream and covered with a glossy chocolate glaze.
 intro: "Garash is the cake from the window of every Bulgarian pastry shop: low, dark and very chocolatey. The layers contain no fat and almost no flour – only egg whites, sugar and walnuts – so they are dry and crisp and absorb the chocolate cream."
 date: 2026-11-18

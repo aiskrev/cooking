@@ -1,5 +1,5 @@
 ---
-title: Potato Yahniya — Bulgarian Potato Stew
+title: Potato Yahniya – Bulgarian Potato Stew
 description: Potatoes in large dice cooked in a red sauce of onion, tomato and paprika, with garlic and fresh parsley.
 intro: Potato yahniya is a dish made out of nothing that is eaten to the last spoonful. The onion is sweated, the paprika goes in at the end, and the potatoes become tender in a short sauce – one that bread is meant to be dipped in.
 context: The photographs in this recipe show only the finished dish – the steps have no photographs.

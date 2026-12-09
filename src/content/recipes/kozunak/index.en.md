@@ -1,5 +1,5 @@
 ---
-title: Kozunak — Bulgarian Easter Sweet Braided Bread
+title: Kozunak – Bulgarian Easter Sweet Braided Bread
 description: A braided Easter kozunak with egg yolks, butter, raisins and lemon zest – soft, with a stringy, pull-apart crumb.
 intro: Kozunak is the dough by which patience is measured. The butter is added little by little, the kneading is long, and the proving happens twice, in a warm place. The reward is a crumb that tears into long silky threads.
 date: 2026-11-18

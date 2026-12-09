@@ -1,5 +1,5 @@
 ---
-title: Roasted beetroot with yoghurt cream and walnuts
+title: Roasted Beetroot with Yoghurt Cream and Walnuts
 description: Beetroot roasted in foil to a sweet, dense tenderness, set on a cool cream of strained yoghurt and white cheese. Toasted walnuts and a drizzle of honey add crunch and a soft contrast to the earthy flavour.
 intro: Beetroot roasted in foil to a sweet, dense tenderness, set on a cool cream of strained yoghurt and white cheese. Toasted walnuts and a drizzle of honey add crunch and a soft contrast to the earthy flavour.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

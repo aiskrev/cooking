@@ -1,5 +1,5 @@
 ---
-title: Zelnik with Spinach and Leek — Bulgarian Hand-Stretched Pastry
+title: Zelnik with Spinach and Leek – Bulgarian Hand-Stretched Pastry
 description: A rolled zelnik of hand-stretched dough with a filling of spinach, leek, sirene cheese and eggs.
 intro: Zelnik is a banitsa for people who like to work with dough. The sheets are stretched by hand until the tablecloth begins to show through them, and the spinach and leek filling must be well squeezed out so that it does not soak them.
 date: 2026-11-18

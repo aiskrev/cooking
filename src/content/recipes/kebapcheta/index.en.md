@@ -1,5 +1,5 @@
 ---
-title: Kebapcheta on the Grill — Bulgarian Minced-Meat Sausages
+title: Kebapcheta on the Grill – Bulgarian Minced-Meat Sausages
 description: Juicy kebapcheta of pork and beef with cumin and black pepper, grilled over embers and served with lyutenitsa, roasted peppers and onion.
 intro: "The kebapche is the simplest thing on the grill, and that is exactly why it has nowhere to hide. It contains only meat, salt, black pepper and cumin – onion belongs in the kyufte. The rest is handwork: the mince is kneaded for a long time, rests in the cold and is cooked over strong, even embers."
 date: 2026-11-18
