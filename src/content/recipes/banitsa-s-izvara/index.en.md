@@ -1,5 +1,5 @@
 ---
-title: Banitsa with Izvara — Bulgarian Fresh Curd Cheese Pastry
+title: Banitsa with Izvara – Bulgarian Fresh Curd Cheese Pastry
 description: A rolled banitsa of thin filo sheets filled with izvara, white brined cheese and eggs, coiled into a spiral and baked until golden.
 intro: "Banitsa with izvara is more delicate than the one with cheese: izvara is soft and slightly sweet, so the salt comes from a little brined cheese. The spiral is made of filo sheets rolled loosely around the filling – when you cut it, you can see the layers alternating."
 context: The photographs in this recipe show only the finished dish – the steps have no photographs. The third photograph (in a tin) shows a banitsa shaped differently, with a white filling – it looks like an izvara one, but with lower certainty.

@@ -1,5 +1,5 @@
 ---
-title: Bob Chorba — Bulgarian Bean Soup
+title: Bob Chorba – Bulgarian Bean Soup
 description: A thick soup of dried beans with vegetables, spearmint and a paprika-in-oil finish (zaprazhka).
 intro: Bean chorba is the lenten dish that nobody thinks of as lenten. The beans are soaked overnight, the first water is thrown away, and after that it is all a matter of quiet simmering. The spearmint and the red zaprazhka go in at the end and make the soup what it is.
 date: 2026-11-18

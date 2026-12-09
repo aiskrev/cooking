@@ -1,5 +1,5 @@
 ---
-title: Tarator — Chilled Yogurt and Cucumber Soup
+title: Tarator – Chilled Yogurt and Cucumber Soup
 description: A chilled summer soup of yogurt, cucumbers, walnuts and dill, seasoned with garlic and oil.
 intro: Tarator is Bulgarian summer in a bowl, and it is ready in ten minutes. Everything in it is raw, so the quality of the yogurt and the freshness of the cucumbers show immediately. Serve it ice-cold.
 date: 2026-11-18

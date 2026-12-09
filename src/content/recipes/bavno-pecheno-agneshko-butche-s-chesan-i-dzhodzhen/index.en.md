@@ -1,5 +1,5 @@
 ---
-title: Slow-roasted leg of lamb with garlic and mint
+title: Slow-Roasted Leg of Lamb with Garlic and Mint
 description: A leg of lamb studded with garlic and roasted slowly until the meat comes away from the bone. Dried mint and savory give it a distinctly Bulgarian aroma, and the roasting juices make an easy sauce.
 intro: A leg of lamb studded with garlic and roasted slowly until the meat comes away from the bone. Dried mint and savory give it a distinctly Bulgarian aroma, and the roasting juices make an easy sauce.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

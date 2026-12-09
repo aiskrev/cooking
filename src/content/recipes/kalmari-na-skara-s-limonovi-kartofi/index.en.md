@@ -1,5 +1,5 @@
 ---
-title: Grilled squid with lemon potatoes
+title: Grilled Squid with Lemon Potatoes
 description: Squid cooked for minutes on a fierce grill, with a light smokiness and tender bite. Roast potatoes with lemon zest, oregano and olive oil are crisp outside and soft within.
 intro: Squid cooked for minutes on a fierce grill, with a light smokiness and tender bite. Roast potatoes with lemon zest, oregano and olive oil are crisp outside and soft within.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

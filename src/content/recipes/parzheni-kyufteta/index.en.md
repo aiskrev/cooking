@@ -1,5 +1,5 @@
 ---
-title: Fried Kyufteta — Bulgarian Pan-Fried Meatballs
+title: Fried Kyufteta – Bulgarian Pan-Fried Meatballs
 description: Juicy kyufteta of minced meat with onion, garlic and spearmint, rolled in flour and fried to a dark crust – best with fried potatoes and shopska salad.
 intro: "The classic of every tavern and every home kitchen: a kyufte with a crisp dark crust and a juicy middle. The secret is in finely grated onion, in the soaked bread and in not kneading the mince for too long."
 date: 2026-11-19

@@ -1,5 +1,5 @@
 ---
-title: Mish-Mash — Bulgarian Peppers, Tomatoes and Eggs with Cheese
+title: Mish-Mash – Bulgarian Peppers, Tomatoes and Eggs with Cheese
 description: Roasted red peppers, tomatoes and onion, thickened in the pan and bound at the end with sirene cheese and eggs.
 intro: "Mish-mash is a summer supper in twenty minutes if the peppers are already roasted. All the finesse is at the end: the eggs go in over low heat and are barely stirred, so that they stay soft and in large curds."
 date: 2026-11-18

@@ -1,5 +1,5 @@
 ---
-title: Duck breast with figs and wine sauce
+title: Duck Breast with Figs and Wine Sauce
 description: Pink duck breast with figs caramelised in the pan to a honeyed sweetness. A port or red wine sauce with thyme is deep and brings out the ripe fruit.
 intro: Pink duck breast with figs caramelised in the pan to a honeyed sweetness. A port or red wine sauce with thyme is deep and brings out the ripe fruit.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

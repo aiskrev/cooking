@@ -175,7 +175,7 @@ mistakes:
   - Cold stock – the rice cooks unevenly.
   - Chicken submerged in stock – the skin stays soft instead of crisp.
 plating: Serve one or two thighs on a portion of rice, sprinkled with fresh parsley.
-serving: Warm, with yoghurt or a green salad.
+serving: Warm, with yogurt or a green salad.
 storage: Keeps in the refrigerator for up to 2 days; reheat covered with foil in the oven at 180 °C with 2–3 tbsp of stock.
 allergens: []
 translation:

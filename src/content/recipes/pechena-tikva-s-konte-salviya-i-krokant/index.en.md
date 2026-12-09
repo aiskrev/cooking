@@ -1,5 +1,5 @@
 ---
-title: Roasted squash with Comté, sage and pumpkin seed brittle
+title: Roasted Squash with Comté, Sage and Pumpkin Seed Brittle
 description: Wedges of squash roasted to caramelised edges with shavings of aged Comté. Crisp sage in brown butter and a pumpkin seed brittle add aroma and texture.
 intro: Wedges of squash roasted to caramelised edges with shavings of aged Comté. Crisp sage in brown butter and a pumpkin seed brittle add aroma and texture.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

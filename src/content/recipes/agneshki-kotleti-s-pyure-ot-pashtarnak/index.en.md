@@ -1,5 +1,5 @@
 ---
-title: Lamb cutlets with parsnip purée
+title: Lamb Cutlets with Parsnip Purée
 description: Lamb cutlets seared hard in a hot pan for a golden crust and a pink centre. A sweet, buttery parsnip purée softens the richness of the meat, and a thyme pan sauce ties the plate together.
 intro: Lamb cutlets seared hard in a hot pan for a golden crust and a pink centre. A sweet, buttery parsnip purée softens the richness of the meat, and a thyme pan sauce ties the plate together.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

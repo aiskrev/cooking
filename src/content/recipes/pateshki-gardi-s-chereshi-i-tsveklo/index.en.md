@@ -1,5 +1,5 @@
 ---
-title: Duck breast with cherries and beetroot
+title: Duck Breast with Cherries and Beetroot
 description: Crisp-skinned duck breast with roasted beetroot, served with a cherry and red wine sauce. The earthiness of beetroot and the juicy acidity of cherries balance the rich meat.
 intro: Crisp-skinned duck breast with roasted beetroot, served with a cherry and red wine sauce. The earthiness of beetroot and the juicy acidity of cherries balance the rich meat.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

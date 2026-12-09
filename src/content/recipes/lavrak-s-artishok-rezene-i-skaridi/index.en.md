@@ -1,5 +1,5 @@
 ---
-title: Sea bass with artichoke, fennel and prawns
+title: Sea Bass with Artichoke, Fennel and Prawns
 description: Crisp-skinned sea bass fillets on braised fennel and artichoke hearts. Prawns seared with garlic and white wine add sweetness and round out the plate with flavours of the sea.
 intro: Crisp-skinned sea bass fillets on braised fennel and artichoke hearts. Prawns seared with garlic and white wine add sweetness and round out the plate with flavours of the sea.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

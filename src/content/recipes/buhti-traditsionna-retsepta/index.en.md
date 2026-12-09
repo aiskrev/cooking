@@ -1,5 +1,5 @@
 ---
-title: Buhti – a traditional Bulgarian recipe
+title: Buhti – A Traditional Bulgarian Recipe
 description: Classic sweet buhti made from soft yeast dough, fried until golden and dusted with icing sugar. They are served warm with honey, fruit preserve or jam for a Sunday breakfast.
 intro: Classic sweet buhti made from soft yeast dough, fried until golden and dusted with icing sugar. They are served warm with honey, fruit preserve or jam for a Sunday breakfast.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

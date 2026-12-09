@@ -1,7 +1,7 @@
 ---
-title: Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil
-description: Young carrots roasted until smoky-sweet, on strained yoghurt, with sea buckthorn, toasted pistachios, dill and a green herb oil.
-intro: The carrots are roasted whole at a high temperature until their tips darken and the flavour concentrates. The strained yoghurt is cool and tangy, sea buckthorn adds a sharp citrus acidity, and the pistachios crunch. The dish is vegetarian.
+title: Roasted Carrots with Sea Buckthorn, Strained Yogurt, Pistachios and Herb Oil
+description: Young carrots roasted until smoky-sweet, on strained yogurt, with sea buckthorn, toasted pistachios, dill and a green herb oil.
+intro: The carrots are roasted whole at a high temperature until their tips darken and the flavour concentrates. The strained yogurt is cool and tangy, sea buckthorn adds a sharp citrus acidity, and the pistachios crunch. The dish is vegetarian.
 context: The recipe was developed editorially from several illustrative photographs of the finished dish, with no photographs of the process. Quantities, temperatures and timings are approximate and await testing in a kitchen.
 date: 2026-11-25
 status: reconstruction
@@ -40,18 +40,18 @@ photos:
     session: Photo session 6 (November 2026)
   03-dopalnitelen-3.webp:
     order: 4
-    alt: "Roasted carrots with sea buckthorn: Carrots with yoghurt and sea buckthorn"
-    caption: Carrots with yoghurt and sea buckthorn
+    alt: "Roasted carrots with sea buckthorn: Carrots with yogurt and sea buckthorn"
+    caption: Carrots with yogurt and sea buckthorn
     session: Photo session 6 (November 2026)
   04-dopalnitelen-4.webp:
     order: 5
-    alt: "Roasted carrots with sea buckthorn: Carrots with pistachios on yoghurt"
-    caption: Carrots with pistachios on yoghurt
+    alt: "Roasted carrots with sea buckthorn: Carrots with pistachios on yogurt"
+    caption: Carrots with pistachios on yogurt
     session: Photo session 6 (November 2026)
   05-dopalnitelen-5.webp:
     order: 6
-    alt: "Roasted carrots with sea buckthorn: Carrots with citrus and yoghurt"
-    caption: Carrots with citrus and yoghurt
+    alt: "Roasted carrots with sea buckthorn: Carrots with citrus and yogurt"
+    caption: Carrots with citrus and yogurt
     session: Photo session 6 (November 2026)
   06-dopalnitelen-6.webp:
     order: 7
@@ -60,21 +60,21 @@ photos:
     session: Photo session 6 (November 2026)
   07-gotovo-yastie.webp:
     order: 1
-    alt: "Roasted carrots with sea buckthorn: Roasted carrots with sea buckthorn and pistachios on yoghurt"
-    caption: Roasted carrots with sea buckthorn and pistachios on yoghurt
+    alt: "Roasted carrots with sea buckthorn: Roasted carrots with sea buckthorn and pistachios on yogurt"
+    caption: Roasted carrots with sea buckthorn and pistachios on yogurt
     session: Photo session 6 (November 2026)
   12-dopalnitelen-11.webp:
     order: 9
-    alt: "Roasted Carrots with Sea Buckthorn, Strained Yoghurt, Pistachios and Herb Oil: An additional frame from the preparation (4)"
+    alt: "Roasted Carrots with Sea Buckthorn, Strained Yogurt, Pistachios and Herb Oil: An additional frame from the preparation (4)"
     caption: "An additional frame from the preparation (4)"
     session: "Additional session"
 mise:
   - Scrub the carrots with a brush without peeling them; leave 2 cm of the stems.
   - Toast the pistachios in a dry pan and chop them roughly.
   - If the sea buckthorn is frozen, thaw it in the refrigerator.
-technique: Whole carrots roasted at a high temperature; a blanched and blended herb oil; seasoned strained yoghurt.
+technique: Whole carrots roasted at a high temperature; a blanched and blended herb oil; seasoned strained yogurt.
 temperature: The carrots roast at 220 °C for 25–30 minutes, turned once. The herbs are blanched for 10 seconds and the oil is blended warm (up to 60 °C) so it stays green.
-balance: The sweetness of roast carrots and honey is balanced by the yoghurt and the very sour sea buckthorn; pistachios and cumin add depth.
+balance: The sweetness of roast carrots and honey is balanced by the yogurt and the very sour sea buckthorn; pistachios and cumin add depth.
 ingredients:
   - title: For the carrots
     items:
@@ -99,7 +99,7 @@ ingredients:
         scale: true
   - title: For the base
     items:
-      - name: strained yoghurt
+      - name: strained yogurt
         amount: 400
         unit: g
         scale: true
@@ -150,10 +150,10 @@ steps:
     time: 30
   - title: Make the herb oil
     text: Blanch the parsley and dill for 10 seconds, cool them in iced water, squeeze dry and blend with the warm oil for 2 minutes. Strain through muslin.
-  - title: Season the yoghurt
-    text: Stir the strained yoghurt with the grated garlic, lemon juice and salt.
+  - title: Season the yogurt
+    text: Stir the strained yogurt with the grated garlic, lemon juice and salt.
   - title: Plate
-    text: Spread the yoghurt with the back of a spoon. Arrange the carrots on top, scatter the sea buckthorn and pistachios, add drops of herb oil and finish with dill and the carrot tops.
+    text: Spread the yogurt with the back of a spoon. Arrange the carrots on top, scatter the sea buckthorn and pistachios, add drops of herb oil and finish with dill and the carrot tops.
 tips:
   - Sea buckthorn is very sour – start with a little and add to taste.
   - Carrots of different colours look even better.
@@ -161,13 +161,13 @@ tips:
 mistakes:
   - Carrots crowded in the tray – they steam instead of roasting.
   - Herbs blanched too long – the oil turns brownish.
-  - Hot carrots served late on cold yoghurt – the yoghurt thins out.
+  - Hot carrots served late on cold yogurt – the yogurt thins out.
 substitutions:
   - Instead of sea buckthorn – pomegranate seeds or sour cherries.
-  - Instead of strained yoghurt – labneh, or curd cheese whipped with cream.
-plating: "A wide pale plate: yoghurt as the base, the carrots piled up, sea buckthorn and pistachios, green drops of oil and dill."
+  - Instead of strained yogurt – labneh, or curd cheese whipped with cream.
+plating: "A wide pale plate: yogurt as the base, the carrots piled up, sea buckthorn and pistachios, green drops of oil and dill."
 serving: "Warm or at room temperature, as a starter or a side for lamb. Suitable non-alcoholic pairing: carrot and orange juice with ginger."
-storage: The carrots keep in the refrigerator for up to 2 days; keep the yoghurt and oil separately.
+storage: The carrots keep in the refrigerator for up to 2 days; keep the yogurt and oil separately.
 allergens:
   - Milk and dairy
   - Tree nuts

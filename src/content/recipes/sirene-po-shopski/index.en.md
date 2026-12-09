@@ -1,5 +1,5 @@
 ---
-title: Sirene po Shopski — Baked White Cheese in a Clay Pot
+title: Sirene po Shopski – Baked White Cheese in a Clay Pot
 description: White brined cheese baked in a clay pot with tomatoes, roasted pepper, butter with paprika and an egg on top.
 intro: "A classic of the Bulgarian tavern (mehana) that takes half an hour: the cheese softens over the tomatoes and the peppers, the butter with paprika colours it, and the egg is broken in at the end so that the yolk stays runny."
 date: 2026-11-18

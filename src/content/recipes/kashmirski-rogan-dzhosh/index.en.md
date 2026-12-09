@@ -1,7 +1,7 @@
 ---
 title: Kashmiri Rogan Josh
-description: The lamb is braised in a rich red sauce of Kashmiri chillies, yoghurt, ginger and whole spices. Cinnamon, cardamom and clove give a warm aroma, and the oil separates on the surface like a ruby veil.
-intro: The lamb is braised in a rich red sauce of Kashmiri chillies, yoghurt, ginger and whole spices. Cinnamon, cardamom and clove give a warm aroma, and the oil separates on the surface like a ruby veil. A dish from Kashmir, served with rice or bread.
+description: The lamb is braised in a rich red sauce of Kashmiri chillies, yogurt, ginger and whole spices. Cinnamon, cardamom and clove give a warm aroma, and the oil separates on the surface like a ruby veil.
+intro: The lamb is braised in a rich red sauce of Kashmiri chillies, yogurt, ginger and whole spices. Cinnamon, cardamom and clove give a warm aroma, and the oil separates on the surface like a ruby veil. A dish from Kashmir, served with rice or bread.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
 status: reconstruction
@@ -103,7 +103,7 @@ ingredients:
         amount: 800
         unit: g
         scale: true
-      - name: 200 g yoghurt
+      - name: 200 g yogurt
         amount: 200
         unit: g
         scale: true
@@ -139,7 +139,7 @@ steps:
     text: Measure the ingredients and prepare the equipment.
     photo: 02-kashmirski-stapka-2.webp
   - title: Marinate the lamb
-    text: Marinate the lamb in the yoghurt and chilli.
+    text: Marinate the lamb in the yogurt and chilli.
     photo: 03-kashmirski-stapka-3.webp
   - title: Fry the whole spices
     text: Fry the whole spices in oil and add the meat.

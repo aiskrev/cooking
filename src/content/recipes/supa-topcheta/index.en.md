@@ -1,5 +1,5 @@
 ---
-title: Supa Topcheta — Bulgarian Meatball Soup
+title: Supa Topcheta – Bulgarian Meatball Soup
 description: A homemade soup with meatballs of minced meat and rice, carrot and celery, thickened with egg, yogurt and lemon.
 intro: Meatball soup is the first thing that many people learn to cook, and the last thing they tire of. The meatballs must be soft, the broth clear and the liaison smooth. Only the third needs a little attention.
 date: 2026-11-18

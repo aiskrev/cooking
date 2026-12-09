@@ -1,5 +1,5 @@
 ---
-title: Scallops with cauliflower and parsley oil
+title: Scallops with Cauliflower and Parsley Oil
 description: Scallops seared to a caramelised crust on a velvety cauliflower purée. Bright green parsley oil adds freshness and colour to the sweetness of the scallops.
 intro: Scallops seared to a caramelised crust on a velvety cauliflower purée. Bright green parsley oil adds freshness and colour to the sweetness of the scallops.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

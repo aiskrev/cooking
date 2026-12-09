@@ -219,7 +219,7 @@ mistakes:
 substitutions:
   - Instead of salmon – trout, prepared the same way.
   - Instead of sorrel – young spinach with a drop of lemon juice.
-  - Instead of crème fraîche – thick strained yoghurt.
+  - Instead of crème fraîche – thick strained yogurt.
 plating: "A white matt plate: a swipe of beetroot purée, two beetroot wedges, the salmon in the centre, roe and dots of cream on top, sorrel leaves for height."
 serving: "Cold, as a starter. Good non-alcoholic pairings: chilled elderflower tea with lemon, or sparkling water with cucumber."
 storage: The cured salmon keeps in the refrigerator for up to 2 days, tightly wrapped. The assembled dish does not keep.

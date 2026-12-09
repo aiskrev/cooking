@@ -1,5 +1,5 @@
 ---
-title: Duck breast with plums and red wine sauce
+title: Duck Breast with Plums and Red Wine Sauce
 description: Crisp duck breast with plums roasted with cinnamon and star anise. The red wine and plum juice sauce is deep and gently spiced – an autumn dish built on a classic pairing.
 intro: Crisp duck breast with plums roasted with cinnamon and star anise. The red wine and plum juice sauce is deep and gently spiced – an autumn dish built on a classic pairing.
 context: This recipe was written editorially from the title and photographs of the post on the “Bulgarian Taste and a Michelin Touch” Facebook page. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs come from the post and are illustrative (generated).

@@ -1,5 +1,5 @@
 ---
-title: Vinen Kebap — Pork Braised in Red Wine over Buttered Rice
+title: Vinen Kebap – Pork Braised in Red Wine over Buttered Rice
 description: Pork braised in red wine with onion and carrot to a thick, glossy sauce, served over buttered rice.
 intro: Vinen kebap (wine kebap) is a patient dish. The meat is seared, the wine is reduced, and then everything simmers quietly until the sauce darkens and begins to gleam. The rice underneath is there so that not a drop of it is left on the plate.
 date: 2026-11-18
