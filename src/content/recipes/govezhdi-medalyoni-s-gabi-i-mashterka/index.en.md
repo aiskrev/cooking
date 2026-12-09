@@ -84,13 +84,13 @@ steps:
   - title: Serve
     text: Set the medallions on the mushrooms
 tips:
-  - For medium rare take the meat off at 52°C – it climbs to about 55°C while resting.
+  - For medium rare take the meat off at 52 °C – it climbs to about 55 °C while resting.
 allergens:
   - Milk and dairy
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: ae21e5e1c892998b
+  sourceHash: 1cda1237ab93d008
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

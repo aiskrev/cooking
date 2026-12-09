@@ -128,7 +128,7 @@ storage: Keeps in the refrigerator for up to 4 days.
 allergens: []
 translation:
   status: published
-  sourceHash: ffe6cc9f9a12cde1
+  sourceHash: 5c4d2492173081fd
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

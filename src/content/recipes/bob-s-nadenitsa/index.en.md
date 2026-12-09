@@ -127,7 +127,7 @@ storage: Up to 3 days in the refrigerator. When reheated, add a spoonful or two 
 allergens: []
 translation:
   status: published
-  sourceHash: 07447035c025db58
+  sourceHash: c1c45b686eaf17fc
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

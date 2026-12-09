@@ -1,6 +1,6 @@
 ---
 title: Sole Meunière with Lemon Butter
-description: Whole flatfish are dredged in flour and fried in butter until evenly golden. In the same pan a sauce of brown butter, lemon juice and parsley is made and spooned over the fish. A simple French classic in which everything depends on the fr
+description: Whole flatfish are dredged in flour and fried in butter until evenly golden. In the same pan a sauce of brown butter, lemon juice and parsley is made and spooned over the fish.
 intro: Whole flatfish are dredged in flour and fried in butter until evenly golden. In the same pan a sauce of brown butter, lemon juice and parsley is made and spooned over the fish. A simple French classic in which everything depends on the freshness of the fish.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -151,7 +151,7 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: cb7f6f6b7f7e245a
+  sourceHash: c57b4df78d6f019b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -128,7 +128,7 @@ allergens:
   - Celery
 translation:
   status: published
-  sourceHash: d445e20a7f1eb83d
+  sourceHash: a93522613008ef17
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

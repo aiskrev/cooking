@@ -1,6 +1,6 @@
 ---
 title: Pot-au-Feu
-description: "The French boiled beef with bones and vegetables is very simple: the meat cooks for hours over low heat and the vegetables are added at the end. The broth is drunk as a soup, and the meat and marrow are served separately with coarse salt"
+description: "The French boiled beef with bones and vegetables is very simple: the meat cooks for hours over low heat and the vegetables are added at the end."
 intro: "The French boiled beef with bones and vegetables is very simple: the meat cooks for hours over low heat and the vegetables are added at the end. The broth is drunk as a soup, and the meat and marrow are served separately with coarse salt and mustard. A dish for the whole family."
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -141,7 +141,7 @@ allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: 3fc54331efd5b301
+  sourceHash: 8b98aa91f51a96e2
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

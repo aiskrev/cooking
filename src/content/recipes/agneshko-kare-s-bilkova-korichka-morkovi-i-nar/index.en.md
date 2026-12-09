@@ -102,14 +102,14 @@ steps:
   - title: Serve
     text: Carve between the bones
 tips:
-  - Lamb is pink at 57°C in the thickest part – check with a thermometer before taking it out.
+  - Lamb is pink at 57 °C in the thickest part – check with a thermometer before taking it out.
 allergens:
   - Gluten
   - Milk and dairy
   - Mustard
 translation:
   status: published
-  sourceHash: 7c9efe2cb40fc915
+  sourceHash: 8822cb609a6d7d96
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

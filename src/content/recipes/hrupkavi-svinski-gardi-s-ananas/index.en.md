@@ -82,7 +82,7 @@ steps:
   - title: Slow roast
     text: Wipe off the salt
   - title: Crisp the skin
-    text: Raise the oven to 230°C and roast for 25–30 minutes more until the skin puffs and crackles.
+    text: Raise the oven to 230 °C and roast for 25–30 minutes more until the skin puffs and crackles.
   - title: Caramelise the pineapple
     text: Dice the pineapple and cook in a pan with the sugar for 5 minutes. Add the grated ginger
   - title: Serve
@@ -93,7 +93,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 820a62dfcb479a46
+  sourceHash: 4571c0258f59c776
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

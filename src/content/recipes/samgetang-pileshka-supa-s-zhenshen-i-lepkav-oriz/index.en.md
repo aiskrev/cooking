@@ -1,6 +1,6 @@
 ---
 title: Samgyetang – Chicken Soup with Ginseng and Glutinous Rice
-description: A whole young chicken is stuffed with glutinous rice, garlic and jujube and simmered in an earthenware pot with a ginseng root. The broth turns clear, rich and lightly sweet, while the rice inside the bird softens and absorbs all of its f
+description: A whole young chicken is stuffed with glutinous rice, garlic and jujube and simmered in an earthenware pot with a ginseng root.
 intro: A whole young chicken is stuffed with glutinous rice, garlic and jujube and simmered in an earthenware pot with a ginseng root. The broth turns clear, rich and lightly sweet, while the rice inside the bird softens and absorbs all of its flavours. It is a warming, restorative soup that Koreans eat even on the hottest days.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
@@ -125,7 +125,7 @@ tips:
 allergens: []
 translation:
   status: published
-  sourceHash: a2a708020b236e76
+  sourceHash: 6763a4397dd5ab57
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

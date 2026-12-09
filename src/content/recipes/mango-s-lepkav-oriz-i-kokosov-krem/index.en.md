@@ -1,6 +1,6 @@
 ---
 title: Mango Sticky Rice with Coconut Cream
-description: Glutinous rice is steamed and soaked in sweetened coconut milk until tender and glossy. Slices of ripe mango sit beside it, topped with coconut cream and crisp yellow beans. This simple dessert lives on the contrast between warm rice and
+description: Glutinous rice is steamed and soaked in sweetened coconut milk until tender and glossy. Slices of ripe mango sit beside it, topped with coconut cream and crisp yellow beans.
 intro: Glutinous rice is steamed and soaked in sweetened coconut milk until tender and glossy. Slices of ripe mango sit beside it, topped with coconut cream and crisp yellow beans. This simple dessert lives on the contrast between warm rice and cold sweet mango.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
@@ -125,7 +125,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 8e10cf61ce186fa6
+  sourceHash: 38d91d13c5404023
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -1,6 +1,6 @@
 ---
 title: Beef Bourguignon
-description: "The best-known braise of Burgundy: beef seared to a dark crust and cooked long in red wine with vegetables. Pearl onions, mushrooms and smoked bacon are fried separately and added at the end to keep their shape. The sauce is reduced to a"
+description: "The best-known braise of Burgundy: beef seared to a dark crust and cooked long in red wine with vegetables. Pearl onions, mushrooms and smoked bacon are fried separately and added at the end to keep their shape."
 intro: "The best-known braise of Burgundy: beef seared to a dark crust and cooked long in red wine with vegetables. Pearl onions, mushrooms and smoked bacon are fried separately and added at the end to keep their shape. The sauce is reduced to a glossy glaze."
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -142,7 +142,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 1d1fb91f95864d0c
+  sourceHash: 7a30f7062f56e25b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

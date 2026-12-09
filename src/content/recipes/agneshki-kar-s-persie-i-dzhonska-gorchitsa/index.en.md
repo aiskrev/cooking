@@ -1,6 +1,6 @@
 ---
 title: Rack of Lamb Persillé with Dijon Mustard
-description: The rack is seared and brushed with mustard, then covered with a crust of breadcrumbs, parsley and garlic. Seared in a pan and roasted in the oven, the lamb stays pink and juicy while the crust is crisp. The sauce is made from the meat ju
+description: The rack is seared and brushed with mustard, then covered with a crust of breadcrumbs, parsley and garlic. Seared in a pan and roasted in the oven, the lamb stays pink and juicy while the crust is crisp.
 intro: The rack is seared and brushed with mustard, then covered with a crust of breadcrumbs, parsley and garlic. Seared in a pan and roasted in the oven, the lamb stays pink and juicy while the crust is crisp. The sauce is made from the meat juices and a little stock.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -139,7 +139,7 @@ allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: ed052ad05cf4da5d
+  sourceHash: 9204f3f613280076
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

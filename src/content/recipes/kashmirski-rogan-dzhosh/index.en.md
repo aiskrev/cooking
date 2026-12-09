@@ -1,6 +1,6 @@
 ---
 title: Kashmiri Rogan Josh
-description: The lamb is braised in a rich red sauce of Kashmiri chillies, yoghurt, ginger and whole spices. Cinnamon, cardamom and clove give a warm aroma, and the oil separates on the surface like a ruby veil. A dish from Kashmir, served with rice o
+description: The lamb is braised in a rich red sauce of Kashmiri chillies, yoghurt, ginger and whole spices. Cinnamon, cardamom and clove give a warm aroma, and the oil separates on the surface like a ruby veil.
 intro: The lamb is braised in a rich red sauce of Kashmiri chillies, yoghurt, ginger and whole spices. Cinnamon, cardamom and clove give a warm aroma, and the oil separates on the surface like a ruby veil. A dish from Kashmir, served with rice or bread.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -156,7 +156,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 5354399517a5d134
+  sourceHash: 5cda6496cbd7d4df
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

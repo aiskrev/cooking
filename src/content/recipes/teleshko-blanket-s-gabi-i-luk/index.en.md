@@ -1,6 +1,6 @@
 ---
 title: Veal Blanquette with Mushrooms and Pearl Onions
-description: A blanquette is a white stew with no browning. The veal is simmered slowly in stock with vegetables and then covered with a delicate sauce of the same stock, butter, flour and egg yolk. Mushrooms and pearl onions are fried lightly and add
+description: A blanquette is a white stew with no browning. The veal is simmered slowly in stock with vegetables and then covered with a delicate sauce of the same stock, butter, flour and egg yolk.
 intro: A blanquette is a white stew with no browning. The veal is simmered slowly in stock with vegetables and then covered with a delicate sauce of the same stock, butter, flour and egg yolk. Mushrooms and pearl onions are fried lightly and added at the end.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -161,7 +161,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: b571ac953d68f3ee
+  sourceHash: 3d71b4e8ab7d9825
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

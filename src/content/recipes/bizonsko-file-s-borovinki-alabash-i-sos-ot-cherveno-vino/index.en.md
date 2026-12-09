@@ -120,7 +120,7 @@ steps:
     text: Peel and dice the rutabaga. Cook until completely tender, drain and blend with the cream and 15 g butter until exceptionally smooth.
     photo: 03-bizonsko-stapka-3.webp
   - title: Sear the bison
-    text: Pat the meat completely dry and season immediately before cooking. Sear in a very hot heavy pan until deeply browned. Add 15 g butter and thyme and baste with the foaming butter. Cook to at least 63°C internally and rest for at least 3 minutes.
+    text: Pat the meat completely dry and season immediately before cooking. Sear in a very hot heavy pan until deeply browned. Add 15 g butter and thyme and baste with the foaming butter. Cook to at least 63 °C internally and rest for at least 3 minutes.
   - title: Make the jus
     text: Sweat the shallot in the same pan. Deglaze with red wine and add lightly crushed juniper and a very small amount of spruce. Reduce, add beef stock and continue reducing until glossy. Strain and finish with cold butter.
     photo: 04-bizonsko-stapka-5.webp
@@ -134,7 +134,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 039e109d939b30a0
+  sourceHash: b57bc9b55d344c9a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

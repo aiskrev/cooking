@@ -137,7 +137,7 @@ steps:
     time: 25
     photo: 04-treska-stapka-4.webp
   - title: Cod
-    text: Lightly colour the cod and finish to 63°C.
+    text: Lightly colour the cod and finish to 63 °C.
     cue: The flakes are pearly and just separate.
     time: 12
     photo: 05-treska-stapka-5.webp
@@ -164,7 +164,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "0a8710a1b81342f2"
+  sourceHash: "211b2406c5c67b3a"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

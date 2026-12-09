@@ -124,7 +124,7 @@ allergens:
   - Gluten
 translation:
   status: published
-  sourceHash: 47f1ec78d2dbc86b
+  sourceHash: 013c87532a3ec8ab
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

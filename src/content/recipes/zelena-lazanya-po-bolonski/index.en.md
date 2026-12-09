@@ -1,6 +1,6 @@
 ---
 title: Lasagne Verdi alla Bolognese
-description: Green spinach pasta sheets alternate with ragù and béchamel and are covered with Parmesan. The top layers bake to a golden crisp crust while the inside stays tender. It is the lasagne of Emilia-Romagna, far lighter than its better-known v
+description: Green spinach pasta sheets alternate with ragù and béchamel and are covered with Parmesan. The top layers bake to a golden crisp crust while the inside stays tender.
 intro: Green spinach pasta sheets alternate with ragù and béchamel and are covered with Parmesan. The top layers bake to a golden crisp crust while the inside stays tender. It is the lasagne of Emilia-Romagna, far lighter than its better-known version.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -136,7 +136,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 759d3a9c78481843
+  sourceHash: 0f0eae767a236d04
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

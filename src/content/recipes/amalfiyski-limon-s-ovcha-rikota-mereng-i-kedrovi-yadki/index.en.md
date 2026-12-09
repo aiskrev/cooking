@@ -143,7 +143,7 @@ steps:
     time: 90
     photo: 06-amalfiyski-stapka-6.webp
   - title: Serve
-    text: Combine lemon crémeux, ricotta mousse, crisp meringue and pine-nut praline. Finish with only a tiny pinch of fennel pollen.
+    text: Arrange the lemon crémeux, ricotta mousse, crisp meringue and pine-nut praline. Finish with only a tiny pinch of fennel pollen.
     photo: 07-amalfiyski-stapka-7.webp
 tips:
   - Fennel pollen is aromatic punctuation, not the main word in the sentence.
@@ -159,7 +159,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "26cb9dca6fb9640f"
+  sourceHash: "358b8d8aba037fb4"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

@@ -1,6 +1,6 @@
 ---
 title: Miso-Marinated Black Cod with Daikon and Dashi
-description: Black cod is marinated in white miso with sake and mirin until the flesh turns silky, then roasted to a dark, lacquered crust. Daikon simmered in clear kombu and bonito dashi adds a clean, gentle sweetness. Yuzu and spring onion lift the
+description: Black cod is marinated in white miso with sake and mirin until the flesh turns silky, then roasted to a dark, lacquered crust. Daikon simmered in clear kombu and bonito dashi adds a clean, gentle sweetness.
 intro: Black cod is marinated in white miso with sake and mirin until the flesh turns silky, then roasted to a dark, lacquered crust. Daikon simmered in clear kombu and bonito dashi adds a clean, gentle sweetness. Yuzu and spring onion lift the rich fat of the fish.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
@@ -176,7 +176,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 37feb8b7e453c70d
+  sourceHash: 05052e5bb8b61ee9
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

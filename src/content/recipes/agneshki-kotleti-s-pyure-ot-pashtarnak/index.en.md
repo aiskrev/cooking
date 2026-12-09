@@ -105,13 +105,13 @@ steps:
   - title: Serve
     text: Spoon the purée onto warm plates
 tips:
-  - The cutlets are pink at a core temperature of 57–58°C; for more done meat aim for 63°C.
+  - The cutlets are pink at a core temperature of 57–58 °C; for more done meat aim for 63 °C.
 allergens:
   - Milk and dairy
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 11ca6c4e48ab0097
+  sourceHash: 27e67557069818e3
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

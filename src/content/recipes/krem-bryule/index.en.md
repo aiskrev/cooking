@@ -1,6 +1,6 @@
 ---
 title: Crème Brûlée
-description: A vanilla custard of yolks, cream and sugar is baked in a water bath until set and chilled. Just before serving the surface is sprinkled with sugar and caramelised with a torch to a crisp glassy crust. The contrast between the crust and t
+description: A vanilla custard of yolks, cream and sugar is baked in a water bath until set and chilled. Just before serving the surface is sprinkled with sugar and caramelised with a torch to a crisp glassy crust.
 intro: A vanilla custard of yolks, cream and sugar is baked in a water bath until set and chilled. Just before serving the surface is sprinkled with sugar and caramelised with a torch to a crisp glassy crust. The contrast between the crust and the custard is the whole idea.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -123,7 +123,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 0d2069e638521e05
+  sourceHash: 027dc7cad12558d3
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

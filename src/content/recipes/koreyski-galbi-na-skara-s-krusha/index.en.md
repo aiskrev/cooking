@@ -1,6 +1,6 @@
 ---
 title: Korean Galbi on the Grill with Pear
-description: Beef short ribs are marinated in grated Asian pear, soy sauce, garlic and ginger, which tenderise the meat and give it sweetness. On the grill the marinade caramelises into a dark glossy crust. Perilla leaves and spring onion lift the ric
+description: Beef short ribs are marinated in grated Asian pear, soy sauce, garlic and ginger, which tenderise the meat and give it sweetness. On the grill the marinade caramelises into a dark glossy crust.
 intro: Beef short ribs are marinated in grated Asian pear, soy sauce, garlic and ginger, which tenderise the meat and give it sweetness. On the grill the marinade caramelises into a dark glossy crust. Perilla leaves and spring onion lift the rich flavour.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
@@ -132,7 +132,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: e1edb3735843d26e
+  sourceHash: 118a7130e0b0945e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

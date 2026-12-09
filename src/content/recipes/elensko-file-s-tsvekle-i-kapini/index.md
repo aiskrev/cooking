@@ -116,7 +116,7 @@ ingredients:
         scale: true
   - title: "За цвеклото и къпините"
     items:
-      - name: "малки цвеклa"
+      - name: "малки цвекла"
         amount: 4
         scale: true
       - name: "къпини"

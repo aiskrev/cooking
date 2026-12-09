@@ -148,7 +148,7 @@ steps:
   - title: Mustard and pear
     text: Cook the mustard seeds for 10 minutes, drain and pickle in cider vinegar. Gently poach thin pear slices in a little cider.
   - title: Pork
-    text: Trim and sear the tenderloin whole. Add butter and sage and finish to at least 63°C, followed by a 3-minute rest.
+    text: Trim and sear the tenderloin whole. Add butter and sage and finish to at least 63 °C, followed by a 3-minute rest.
     photo: 04-svinsko-stapka-5.webp
   - title: Jus and service
     text: Sweat the shallot, add cider and reduce. Add stock and reduce again. Slice the pork into thick medallions and arrange with celeriac, pear, mustard seeds and jus.
@@ -160,7 +160,7 @@ allergens:
   - Celery
 translation:
   status: published
-  sourceHash: a8ac30cd45196f71
+  sourceHash: 754b2d764cf47243
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

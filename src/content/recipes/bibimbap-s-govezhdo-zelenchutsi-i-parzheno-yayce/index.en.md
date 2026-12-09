@@ -1,6 +1,6 @@
 ---
 title: Bibimbap with Beef, Vegetables and a Fried Egg
-description: Warm rice is topped with separately sautéed vegetables, marinated beef and a fried egg with a golden yolk. Everything is mixed in the bowl with spicy gochujang sauce. Each vegetable keeps its own flavour and colour, and together they make
+description: Warm rice is topped with separately sautéed vegetables, marinated beef and a fried egg with a golden yolk. Everything is mixed in the bowl with spicy gochujang sauce.
 intro: Warm rice is topped with separately sautéed vegetables, marinated beef and a fried egg with a golden yolk. Everything is mixed in the bowl with spicy gochujang sauce. Each vegetable keeps its own flavour and colour, and together they make a balanced, filling dish.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
@@ -153,7 +153,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: cf3788e9e8f4c1b9
+  sourceHash: cc9fa17d9123d665
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

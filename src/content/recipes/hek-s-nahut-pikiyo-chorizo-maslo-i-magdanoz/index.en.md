@@ -141,7 +141,7 @@ steps:
     text: Pat the hake dry.
     photo: 05-hek-stapka-5.webp
   - title: Cook the hake
-    text: Cook carefully in a pan and/or oven to a safe 63°C without drying the flesh.
+    text: Cook carefully in a pan and/or oven to a safe 63 °C without drying the flesh.
     cue: The flesh is white and separates into pearly flakes under light pressure.
     time: 10
     photo: 06-hek-stapka-6.webp
@@ -161,7 +161,7 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: "623d88e00ccc3e35"
+  sourceHash: "ed7f52bb43f712b2"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

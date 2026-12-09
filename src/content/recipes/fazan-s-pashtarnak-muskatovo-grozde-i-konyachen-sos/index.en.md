@@ -126,7 +126,7 @@ steps:
   - title: Parsnip
     text: Cook the parsnips until tender and blend with 25 g butter until silky. Reserve a small amount in dice and caramelise separately.
   - title: Breast and jus
-    text: Brown the pheasant breasts and finish to a safe fully cooked poultry/game-bird endpoint of 74°C. Sweat the shallot in the same pan, remove from open flame, add Cognac, then stock and reduce.
+    text: Brown the pheasant breasts and finish to a safe fully cooked poultry/game-bird endpoint of 74 °C. Sweat the shallot in the same pan, remove from open flame, add Cognac, then stock and reduce.
     photo: 04-fazan-stapka-5.webp
   - title: Serve
     text: Spoon parsnip purée onto the plate and add sliced breast and one crisp leg croquette. Add peeled Muscat grapes and finish with Cognac jus.
@@ -137,7 +137,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 1022e32cb65e83dd
+  sourceHash: 87674da90997a651
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

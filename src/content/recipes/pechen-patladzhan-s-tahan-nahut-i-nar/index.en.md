@@ -112,7 +112,7 @@ allergens:
   - Sesame
 translation:
   status: published
-  sourceHash: c09c734154564e12
+  sourceHash: e37bb1bdd3ff25df
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

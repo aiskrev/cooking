@@ -117,7 +117,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 8cd15f33d58882bd
+  sourceHash: 8330bf2f6b96258a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

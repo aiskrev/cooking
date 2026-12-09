@@ -95,12 +95,12 @@ steps:
   - title: Serve
     text: Plate the rice and chicken
 tips:
-  - Chicken is done at 74°C in the thickest part – juicy and safe.
+  - Chicken is done at 74 °C in the thickest part – juicy and safe.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: b122a3973cd0dad6
+  sourceHash: 5ee6d895769fd6a3
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

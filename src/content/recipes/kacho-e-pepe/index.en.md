@@ -1,6 +1,6 @@
 ---
 title: Cacio e Pepe
-description: "A Roman classic of just three ingredients: pasta, pecorino and black pepper. The pepper is toasted in a dry pan and the pasta is tossed with a little of its starchy water and the cheese until it forms a smooth creamy sauce. A mistake in t"
+description: "A Roman classic of just three ingredients: pasta, pecorino and black pepper. The pepper is toasted in a dry pan and the pasta is tossed with a little of its starchy water and the cheese until it forms a smooth creamy sauce."
 intro: "A Roman classic of just three ingredients: pasta, pecorino and black pepper. The pepper is toasted in a dry pan and the pasta is tossed with a little of its starchy water and the cheese until it forms a smooth creamy sauce. A mistake in timing or temperature ruins it, so serve it immediately."
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -119,7 +119,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 9143a5cf3e0824cd
+  sourceHash: 156fc252298fc6ba
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

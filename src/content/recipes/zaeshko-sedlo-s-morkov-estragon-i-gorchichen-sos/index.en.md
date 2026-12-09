@@ -136,7 +136,7 @@ steps:
     text: Trim the saddle, roll evenly and tie.
     photo: 03-zaeshko-stapka-3.webp
   - title: Rabbit
-    text: Sear on all sides, add butter and finish in the oven to 71°C.
+    text: Sear on all sides, add butter and finish in the oven to 71 °C.
     cue: The juices run clear and a thermometer at the centre reads 71 °C.
     time: 25
     photo: 04-zaeshko-stapka-4.webp
@@ -165,7 +165,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "8b3d223e0b7a7b33"
+  sourceHash: "d903ec36586fa606"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

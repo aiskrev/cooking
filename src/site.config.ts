@@ -36,6 +36,12 @@ export const site = {
   noindex: process.env.INDEXABLE !== '1' && process.env.INDEXABLE !== 'true',
 };
 
+// Автор в структурираните данни (schema.org) на езика на страницата. Ако в администрацията е зададено лично име, то е еднакво за всички езици.
+export const authorName: Record<Locale, string> = {
+  bg: ov(override.author, 'Модерна кухня с Мишлен щрих'),
+  en: ov(override.author, 'Modern Cuisine with a Michelin Touch'),
+};
+
 export const copyrightHolder: Record<Locale, string> = {
   bg: ov(override.copyrightHolder?.bg, 'Модерна кухня с Мишлен щрих'),
   en: ov(override.copyrightHolder?.en, 'Modern Cuisine with a Michelin Touch'),

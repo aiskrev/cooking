@@ -202,7 +202,7 @@ allergens:
   - Eggs
 translation:
   status: published
-  sourceHash: "a4b3f34297a1683c"
+  sourceHash: "bc7c1a6a943f72ed"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-24

@@ -1,6 +1,6 @@
 ---
 title: Vitello Tonnato – Cold Veal with Tuna Sauce
-description: A veal round is simmered gently in a vegetable broth until tender and cooled in the same liquid. The thin slices are covered with a creamy sauce of tuna, anchovy, egg yolks and olive oil and garnished with capers. It is served cold and is
+description: A veal round is simmered gently in a vegetable broth until tender and cooled in the same liquid. The thin slices are covered with a creamy sauce of tuna, anchovy, egg yolks and olive oil and garnished with capers.
 intro: A veal round is simmered gently in a vegetable broth until tender and cooled in the same liquid. The thin slices are covered with a creamy sauce of tuna, anchovy, egg yolks and olive oil and garnished with capers. It is served cold and is a summer classic of the Italian table.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -141,7 +141,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 75217954b794bdbb
+  sourceHash: d50b941aab8e4e82
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

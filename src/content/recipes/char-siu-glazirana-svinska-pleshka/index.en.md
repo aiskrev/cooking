@@ -1,6 +1,6 @@
 ---
 title: Char Siu – Glazed Pork Shoulder
-description: The Cantonese roast pork shoulder is marinated overnight in soy sauce, hoisin, honey and spices, then roasted at high heat while being brushed constantly with the marinade. The result is a red, glossy glaze and tender meat. It is sliced t
+description: The Cantonese roast pork shoulder is marinated overnight in soy sauce, hoisin, honey and spices, then roasted at high heat while being brushed constantly with the marinade. The result is a red, glossy glaze and tender meat.
 intro: The Cantonese roast pork shoulder is marinated overnight in soy sauce, hoisin, honey and spices, then roasted at high heat while being brushed constantly with the marinade. The result is a red, glossy glaze and tender meat. It is sliced thinly and served on a plate with its sauce.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -137,7 +137,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: ec9bf2d10cbda334
+  sourceHash: 75b41ef3acb60237
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

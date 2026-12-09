@@ -1,6 +1,6 @@
 ---
 title: Tagliolini with Butter, Parmesan and White Truffle
-description: Thin egg tagliolini are made from flour and plenty of yolks, giving a golden dough that is rolled out and cut into fine ribbons. Boiled for just a minute, the pasta is tossed in butter, Parmesan and a little pasta water. A shower of thin
+description: Thin egg tagliolini are made from flour and plenty of yolks, giving a golden dough that is rolled out and cut into fine ribbons. Boiled for just a minute, the pasta is tossed in butter, Parmesan and a little pasta water.
 intro: Thin egg tagliolini are made from flour and plenty of yolks, giving a golden dough that is rolled out and cut into fine ribbons. Boiled for just a minute, the pasta is tossed in butter, Parmesan and a little pasta water. A shower of thin truffle shavings finishes it – the aroma is the whole point of the dish.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -131,7 +131,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 59e1d7d84725787b
+  sourceHash: 5be009a58b6536b5
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

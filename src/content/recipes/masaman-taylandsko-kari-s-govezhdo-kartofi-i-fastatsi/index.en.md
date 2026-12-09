@@ -1,6 +1,6 @@
 ---
 title: Massaman – Thai Beef Curry with Potatoes and Peanuts
-description: Beef is braised slowly in coconut milk with massaman paste, cinnamon and cardamom until it is so tender that it falls into fibres. Potatoes and shallots soak up the sauce, while roasted peanuts add crunch. Tamarind and palm sugar balance
+description: Beef is braised slowly in coconut milk with massaman paste, cinnamon and cardamom until it is so tender that it falls into fibres. Potatoes and shallots soak up the sauce, while roasted peanuts add crunch.
 intro: Beef is braised slowly in coconut milk with massaman paste, cinnamon and cardamom until it is so tender that it falls into fibres. Potatoes and shallots soak up the sauce, while roasted peanuts add crunch. Tamarind and palm sugar balance sweet, sour and salty.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
@@ -147,7 +147,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 8e01d861463c10d0
+  sourceHash: 66b74a95725d3fbf
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

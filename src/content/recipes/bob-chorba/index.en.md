@@ -205,7 +205,7 @@ storage: Up to 3 days in the refrigerator. When reheated the soup thickens – t
 allergens: []
 translation:
   status: published
-  sourceHash: 995f209596f7a7a3
+  sourceHash: 417d60896f88c380
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

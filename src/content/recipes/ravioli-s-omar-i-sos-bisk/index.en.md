@@ -1,7 +1,7 @@
 ---
 title: Lobster Ravioli with Saffron Bisque Sauce
 description: Homemade pasta filled with lobster meat, cooked al dente and served with a bisque of shells and tarragon.
-intro: "Lobster ravioli is a masterclass: thin pasta, a delicate filling and a bisque from the shells. Everything is made by hand, but the result is elegant."
+intro: "Everything in lobster ravioli is handwork: thin pasta, a delicate filling and a bisque made from the shells. The result is elegant."
 date: 2026-11-21
 status: reconstruction
 review: true
@@ -209,7 +209,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "4c5bd10d7d8cf9fb"
+  sourceHash: "77ed817325cfd6da"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

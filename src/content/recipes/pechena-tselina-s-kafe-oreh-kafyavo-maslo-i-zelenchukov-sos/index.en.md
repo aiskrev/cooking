@@ -115,7 +115,7 @@ steps:
     text: Measure the ingredients and prepare the equipment.
     photo: 02-pechena-stapka-2.webp
   - title: Celeriac
-    text: Peel and cut two thick discs. Brown in butter and finish in a 180°C oven until the centres are extremely tender.
+    text: Peel and cut two thick discs. Brown in butter and finish in a 180 °C oven until the centres are extremely tender.
     photo: 03-pechena-stapka-3.webp
   - title: Purée
     text: Cook the trimmings and blend with butter into a smooth cream.
@@ -133,7 +133,7 @@ allergens:
   - Celery
 translation:
   status: published
-  sourceHash: 153a0c725f709c9d
+  sourceHash: 6e6a700e66cb8ac4
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

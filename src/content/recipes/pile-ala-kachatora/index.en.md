@@ -1,6 +1,6 @@
 ---
 title: Pollo alla Cacciatora with Tomato, Red Wine, Black Olives and Rosemary
-description: Chicken legs are seared golden and braised in a sauce of tomato, red wine, black olives and rosemary. This is how hunter’s chicken is cooked in Tuscany – simple, but with deep flavour. The sauce is reduced to a thick glaze that is spooned
+description: Chicken legs are seared golden and braised in a sauce of tomato, red wine, black olives and rosemary. This is how hunter’s chicken is cooked in Tuscany – simple, but with deep flavour.
 intro: Chicken legs are seared golden and braised in a sauce of tomato, red wine, black olives and rosemary. This is how hunter’s chicken is cooked in Tuscany – simple, but with deep flavour. The sauce is reduced to a thick glaze that is spooned over the meat.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -140,7 +140,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: c203cd1395404db5
+  sourceHash: 9ac9549f5e772b03
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

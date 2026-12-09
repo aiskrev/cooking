@@ -143,7 +143,7 @@ steps:
     time: 10
     photo: 03-glazirano-stapka-3.webp
   - title: Braise
-    text: Add onion, garlic, half the ras el hanout and stock. Cover and braise at 150°C for about 3 hours until tender.
+    text: Add onion, garlic, half the ras el hanout and stock. Cover and braise at 150 °C for about 3 hours until tender.
     cue: The meat yields to a fork but keeps its shape.
     time: 180
     photo: 04-glazirano-stapka-4.webp
@@ -171,7 +171,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "490e82e590dea774"
+  sourceHash: "855d5949e1dfda36"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

@@ -139,14 +139,14 @@ steps:
     text: Arrange everything in a clay casserole, beginning with meat and firmer vegetables. Add tomato, paprika and a little water.
     photo: 04-balgarski-stapka-5.webp
   - title: Bake
-    text: Bake covered at 170°C until tender, introducing delicate vegetables later where appropriate. Finish with parsley.
+    text: Bake covered at 170 °C until tender, introducing delicate vegetables later where appropriate. Finish with parsley.
     photo: 05-balgarski-stapka-6.webp
 tips:
   - Gyuvech does not mean throwing everything into the pot simultaneously. Respecting each vegetable's cooking time produces a dramatically better dish.
 allergens: []
 translation:
   status: published
-  sourceHash: a846a8c5de1bb5c5
+  sourceHash: 57b0b00ee2a8e48f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

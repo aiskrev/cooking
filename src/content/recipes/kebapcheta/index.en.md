@@ -194,7 +194,7 @@ storage: Raw – up to 24 hours in the refrigerator or up to 3 months in the fre
 allergens: []
 translation:
   status: published
-  sourceHash: 81a685f70f6b4220
+  sourceHash: 9b26a8f9e38613a0
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20
