@@ -56,8 +56,40 @@ test('без dist или без оригинали – код 2', () => {
   assert.equal(run(path.join(os.tmpdir(), 'няма-такава-папка')).status, 2);
 });
 
-test('етапът е в конвейера веднага след сглобяването и преди проверката на защитата', () => {
+test('маха и неизползвани заглавни снимки от src/assets/site (и през символна връзка към друга папка)', (t) => {
+  const { tmp, content, dist } = fixture();
+  t.after(() => fs.rmSync(tmp, { recursive: true, force: true }));
+  // на сървъра src/assets/site е монтирана отделно; тук е символна връзка към папка извън assets
+  const real = path.join(tmp, 'siteorig');
+  fs.mkdirSync(real, { recursive: true });
+  const banner = Buffer.from('JFIF-site-banner-original'), used = Buffer.from('JFIF-site-banner-used-one');
+  fs.writeFileSync(path.join(real, 'trapeza-pano.jpg'), banner);
+  fs.writeFileSync(path.join(real, 'banitsa-kadar-1.webp'), used);
+  fs.writeFileSync(path.join(real, 'manifest.json'), '{}');
+  const assets = path.join(tmp, 'assets');
+  fs.mkdirSync(assets, { recursive: true });
+  fs.symlinkSync(real, path.join(assets, 'site'), 'junction');
+  fs.writeFileSync(path.join(dist, '_astro', 'trapeza-pano.AbC123.jpg'), banner); // без препратка – маха се
+  fs.writeFileSync(path.join(dist, '_astro', 'banitsa-kadar-1.XyZ789_Q1.webp'), Buffer.from('watermarked-banner')); // производна
+  const r = run(dist, '--content', content, '--assets', assets);
+  assert.equal(r.status, 0, r.stderr);
+  assert.match(r.stdout, /Махнати копия на оригинали: 2 \(оригинали: 3, от тях в .*assets: 2\)/);
+  assert.equal(fs.existsSync(path.join(dist, '_astro', 'trapeza-pano.AbC123.jpg')), false);
+  assert.ok(fs.existsSync(path.join(dist, '_astro', 'banitsa-kadar-1.XyZ789_Q1.webp')));
+});
+
+test('без папка assets скриптът работи само с рецептите', (t) => {
+  const { tmp, content, dist } = fixture();
+  t.after(() => fs.rmSync(tmp, { recursive: true, force: true }));
+  const r = run(dist, '--content', content, '--assets', path.join(tmp, 'няма'));
+  assert.equal(r.status, 0, r.stderr);
+  assert.match(r.stdout, /Махнати копия на оригинали: 1 \(оригинали: 1, от тях в .*: 0\)/);
+});
+
+test('етапът е в конвейера веднага след сглобяването, преди проверката на защитата, и обхваща src/assets', () => {
   const src = fs.readFileSync(path.join(root, 'cms/lib/publish.mjs'), 'utf8');
   const build = src.indexOf("['сглобяване на сайта'"), prune = src.indexOf('scripts/prune-raw-originals.mjs'), check = src.indexOf('scripts/check-image-protection.mjs');
   assert.ok(build > 0 && prune > build && check > prune);
+  const line = src.split('\n').find((l) => l.includes('scripts/prune-raw-originals.mjs'));
+  assert.match(line, /'--assets', path\.join\(ctx\.config\.appDir, 'src\/assets'\)/);
 });
