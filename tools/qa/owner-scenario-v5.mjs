@@ -42,6 +42,12 @@ async function pick(text, mode) {
   await pk.locator('button', { hasText: mode === 'move' ? 'Премести' : 'Копирай' }).last().click();
   await page.waitForTimeout(1500);
 }
+const parsePreview = (html) => ({
+  hero: decodeURIComponent(/class="hero-fig"><img class="hero-photo" src="[^"]*\/([^/"]+)"/.exec(html)?.[1] ?? ''),
+  more: [...(/<section class="more-photos">([\s\S]*?)<\/section>/.exec(html)?.[1] ?? '').matchAll(/src="[^"]*\/([^/"?]+)[^"]*"/g)].map((m) => decodeURIComponent(m[1])),
+});
+// прегледът (както сайтът): горе „Герой“ (или заглавната), снимките към стъпки са в стъпките, останалите – в „Още снимки“ по реда на галерията
+const wantPreview = (d, o) => { const hero = d.hero && o.includes(d.hero) ? d.hero : d.cover; const st = new Set((d.steps ?? []).map((x) => x.photo).filter(Boolean)); return { hero, more: o.filter((x) => x !== hero && !st.has(x)) }; };
 const statePath = `${OUT}/owner-state.json`;
 const st = fs.existsSync(statePath) && PHASE !== 'owner1' ? JSON.parse(fs.readFileSync(statePath, 'utf8')) : {};
 
@@ -159,17 +165,16 @@ try {
     await S(28, 'отваряне на свързаната рецепта от библиотеката', async () => { await page.locator('.photo-grid figure a').first().click(); await page.waitForURL(/\/edit/); return [/audit-a\/edit/.test(page.url()), page.url()]; });
     await S(29, 'преглед BG (бутон „Преглед“): снимките в реда на галерията', async () => {
       await page.waitForSelector('.vgal .vcard'); const [p] = await Promise.all([ctx.waitForEvent('page'), page.locator('a.btn', { hasText: /^Преглед$/ }).first().click()]);
-      await p.waitForLoadState('load'); const imgs = await p.$$eval('img', (xs) => xs.map((x) => decodeURIComponent((x.getAttribute('src') || '').split('/').pop().split('?')[0])));
+      await p.waitForLoadState('load'); const got = parsePreview(await p.content());
       await p.screenshot({ path: `${OUT}/owner-29-preview-bg.png`, fullPage: false }); await p.close();
-      const seq = imgs.filter((f) => st.final.includes(f)); const want = st.final.filter((f) => seq.includes(f));
-      return [same(seq, want) && seq.length >= st.final.length - 1, `${seq.length} снимки в прегледа`];
+      const w = wantPreview(await data(A), st.final); return [got.hero === w.hero && same(got.more, w.more), `горе ${got.hero === w.hero ? 'героят' : got.hero}; „Още снимки“ ${got.more.length} в реда на галерията: ${same(got.more, w.more)}`];
     });
     await S(30, 'преглед EN (страница „Превод“ → „Преглед на английската версия“)', async () => {
       await page.goto(`${BASE}/admin/recipes/${A}/translation`);
       const [p] = await Promise.all([ctx.waitForEvent('page'), page.locator('a', { hasText: 'Преглед на английската версия' }).click()]);
-      await p.waitForLoadState('load'); const imgs = await p.$$eval('img', (xs) => xs.map((x) => decodeURIComponent((x.getAttribute('src') || '').split('/').pop().split('?')[0])));
+      await p.waitForLoadState('load'); const got = parsePreview(await p.content());
       await p.screenshot({ path: `${OUT}/owner-30-preview-en.png` }); await p.close();
-      const seq = imgs.filter((f) => st.final.includes(f)); return [same(seq, st.final.filter((f) => seq.includes(f))) && seq.length > 0, `${seq.length} снимки, ред като в галерията`];
+      const w = wantPreview(await data(A), st.final); return [got.hero === w.hero && same(got.more, w.more), `EN: горе като BG ${got.hero === w.hero}; „Още снимки“ ${got.more.length} в реда на галерията: ${same(got.more, w.more)}`];
     });
     await S(31, 'изход', async () => { await page.locator('form[action="/admin/logout"] button').click(); await page.waitForURL(/login/); return [true, ''] });
     await S(32, 'повторен вход', async () => { await login(page, { email: process.env.E2E_ADMIN_EMAIL, password: process.env.E2E_ADMIN_PASSWORD }); return [!/login/.test(page.url()), ''] });

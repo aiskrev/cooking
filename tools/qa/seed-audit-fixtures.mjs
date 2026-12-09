@@ -60,7 +60,8 @@ async function recipe(slug, title, labels, hue, extra = () => ({})) {
   const data = { ...cur, photos, cover: Object.keys(photos).at(-1) ?? '', ...extra(Object.keys(photos)) };
   if (!data.cover) delete data.cover;
   writeRecipe(ctx, slug, data, '');
-  const en = { title: `EN ${title}`, description: `Isolated audit recipe (${slug}).`, photos: Object.fromEntries(Object.entries(photos).map(([f, m]) => [f, { alt: `EN audit ${m.alt}`, caption: `EN caption`, order: m.order }])) };
+  // пълен набор полета (схемата на сайта за EN ги изисква – иначе сглобяването в стейджинг спира)
+  const en = { ...data, title: `EN ${title}`, description: `Isolated audit recipe (${slug}).`, photos: Object.fromEntries(Object.entries(photos).map(([f, m]) => [f, { alt: `EN audit ${m.alt}`, caption: `EN caption`, order: m.order }])) };
   writeTranslation(ctx, slug, { ...en, translation: { status: 'draft' } }, '');
 }
 const A = Array.from({ length: 10 }, (_, i) => `IMG${String(i + 1).padStart(2, '0')}`);
@@ -81,7 +82,7 @@ if (fA1 && !fs.existsSync(path.join(cdir, fA1))) {
   c.photos[fA1] = { alt: 'Одит В: същото име като IMG01 на А, друго съдържание', order: 4 };
   c.photos['same-content-as-a05.webp'] = { alt: 'Одит В: същото съдържание като IMG05 на А', order: 5 };
   writeRecipe(ctx, 'audit-c', c, '');
-  const en = { title: 'EN Одит рецепта В', description: 'Isolated audit recipe (audit-c).', photos: Object.fromEntries(Object.entries(c.photos).map(([f, m]) => [f, { alt: `EN ${m.alt}`, order: m.order }])), translation: { status: 'draft' } };
+  const en = { ...c, title: 'EN Одит рецепта В', description: 'Isolated audit recipe (audit-c).', photos: Object.fromEntries(Object.entries(c.photos).map(([f, m]) => [f, { alt: `EN ${m.alt}`, order: m.order }])), translation: { status: 'draft' } };
   writeTranslation(ctx, 'audit-c', en, '');
   await applyRotation(ctx, 'audit-c', ids['audit-c:C01'], 90);
 }
