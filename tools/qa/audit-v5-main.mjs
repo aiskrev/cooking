@@ -360,6 +360,7 @@ export async function run(H) {
   await T('UPL-001', 'качване на 10 файла наведнъж (имена 1..10 в разбъркан ред): всички се появяват; естествен ред 1,2,…,10', async () => {
     await open(page, A); const a0 = await order(page, A); const names = ['10', '02', '07', '01', '05', '03', '09', '04', '08', '06'];
     await page.setInputFiles('#file-input', names.map((n, i) => ({ name: `${n}.png`, mimeType: 'image/png', buffer: makePng(640, 480, 1000 + Number(RUN) * 50 + i) })));
+    await page.click("#upl-go"); // §26: преглед преди качване – потвърждение
     await count(page, a0.length + 10, 30000); await saved(page); const a1 = await order(page, A); const added = a1.filter((x) => !a0.includes(x));
     const infos = (await call(page, 'GET', `/admin/api/recipes/${A}/photos`)).data.items; const orig = added.map((f) => infos.find((i) => i.file === f)?.originalName ?? '?');
     const natural = same(orig, [...orig].sort((x, y) => x.localeCompare(y, 'bg', { numeric: true })));
@@ -368,12 +369,14 @@ export async function run(H) {
   await T('UPL-002', 'смесен пакет: празен файл и не-снимка се отхвърлят с ясна грешка, валидните се качват', async () => {
     const a0 = (await order(page, A)).length;
     await page.setInputFiles('#file-input', [{ name: 'prazen.jpg', mimeType: 'image/jpeg', buffer: Buffer.alloc(0) }, { name: 'tekst.jpg', mimeType: 'image/jpeg', buffer: Buffer.from('това не е снимка') }, { name: 'снимка с интервал.png', mimeType: 'image/png', buffer: makePng(500, 400, 2000 + Number(RUN)) }]);
+    await page.click("#upl-go"); // §26: преглед преди качване – потвърждение
     await page.waitForTimeout(3500); const t = await page.locator('.upl').innerText().catch(() => ''); const a1 = (await order(page, A)).length;
     return [a1 === a0 + 1 && /(празен|невалид|не е|грешка|формат)/i.test(t), `+${a1 - a0}; ${t.replace(/\s+/g, ' ').slice(0, 140)}`];
   });
   await T('UPL-003', 'качване чрез пускане на файл върху полето за качване', async () => {
     const a0 = (await order(page, A)).length; const b64 = makePng(500, 400, 3000 + Number(RUN)).toString('base64');
     await page.evaluate(async (b) => { const bin = Uint8Array.from(atob(b), (c) => c.charCodeAt(0)); const dt = new DataTransfer(); dt.items.add(new File([bin], 'pusnat.png', { type: 'image/png' })); const z = document.querySelector('.dropzone, .dz, [data-dropzone]') || document.querySelector('#file-input')?.closest('label, div'); for (const t of ['dragenter', 'dragover', 'drop']) z.dispatchEvent(new DragEvent(t, { bubbles: true, cancelable: true, dataTransfer: dt })); }, b64);
+    await page.click("#upl-go"); // §26: преглед преди качване – потвърждение
     await count(page, a0 + 1, 15000); return [(await order(page, A)).length === a0 + 1, ''];
   });
   await T('UPL-004', 'визуализации на входящите снимки и подреждане преди окончателното добавяне (§26)', async () => ['NOT IMPLEMENTED', 'качването добавя снимките веднага; няма преглед/подреждане преди това']);

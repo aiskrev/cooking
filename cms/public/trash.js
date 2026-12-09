@@ -7,6 +7,9 @@ if (grid) {
   const count = document.getElementById('trash-count');
   const bRestore = document.getElementById('trash-restore');
   const bPurge = document.getElementById('trash-purge');
+  const tInput = document.getElementById('trash-target');
+  const bOther = document.getElementById('trash-restore-other');
+  const slugOk = () => !!tInput && [...document.querySelectorAll('#trash-recipes option')].some((o) => o.value === tInput.value.trim());
   const cards = () => [...grid.querySelectorAll('.tcard')];
   const chosen = () => cards().filter((c) => !c.hidden && c.querySelector('.tchk')?.checked);
   const item = (c) => JSON.parse(c.dataset.item);
@@ -14,6 +17,7 @@ if (grid) {
     const n = chosen().length;
     count.textContent = `Избрани: ${n}`;
     if (bRestore) { bRestore.disabled = !n; bRestore.textContent = n ? `Върни избраните (${n})` : 'Върни избраните'; }
+    if (bOther) { bOther.disabled = !n || !slugOk(); bOther.textContent = n ? `Върни в тази рецепта (${n})` : 'Върни в тази рецепта'; }
     if (bPurge) { bPurge.disabled = !n; bPurge.textContent = n ? `Изтрий окончателно избраните (${n})` : 'Изтрий окончателно избраните'; }
     cards().forEach((c) => c.classList.toggle('sel', !!c.querySelector('.tchk')?.checked));
   };
@@ -38,6 +42,18 @@ if (grid) {
       const r = await api('/admin/api/media/trash/restore-bulk', { json: { items: sel.map(item) } });
       const bad = r.results.filter((x) => !x.ok);
       toast(bad.length ? `Върнати: ${r.restored}. Не са върнати: ${bad.length} (${bad[0].error})` : `Върнати: ${r.restored}. Снимките са на старите си места.`, !!bad.length);
+      setTimeout(() => location.reload(), bad.length ? 2500 : 900);
+    } catch (e) { toast(e.message, true); paint(); }
+  });
+  tInput?.addEventListener('input', paint);
+  bOther?.addEventListener('click', async () => {
+    const sel = chosen(); if (!sel.length || !slugOk()) return;
+    const target = tInput.value.trim();
+    bOther.disabled = true;
+    try {
+      const r = await api('/admin/api/media/trash/restore-bulk', { json: { items: sel.map(item), target } });
+      const bad = r.results.filter((x) => !x.ok);
+      toast(bad.length ? `Върнати в „${target}“: ${r.restored}. Не са върнати: ${bad.length} (${bad[0].error})` : `Върнати в „${target}“: ${r.restored}. Снимките са последни в галерията.`, !!bad.length);
       setTimeout(() => location.reload(), bad.length ? 2500 : 900);
     } catch (e) { toast(e.message, true); paint(); }
   });

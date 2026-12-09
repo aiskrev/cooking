@@ -136,6 +136,7 @@ try {
       await page.goto(`${BASE}/admin/recipes/${A}/edit`); await page.waitForSelector('.vgal .vcard'); const a0 = await order(A); st.beforeUpload = a0;
       const names = ['Ново 3', 'Ново 1', 'Ново 10', 'Ново 2', 'Ново 5', 'Ново 4', 'Ново 7', 'Ново 6', 'Ново 9', 'Ново 8'];
       await page.setInputFiles('#file-input', names.map((n, i) => ({ name: `${n}.png`, mimeType: 'image/png', buffer: makePng(720, 540, 7000 + i) })));
+      await page.click("#upl-go"); // §26: преглед преди качване – потвърждение
       await page.waitForFunction((n) => document.querySelectorAll('.vgal .vcard').length === n, a0.length + 10, { timeout: 60000 }); await saved();
       st.uploaded = (await order(A)).filter((f) => !a0.includes(f)); return [st.uploaded.length === 10, `${st.uploaded.length} нови`];
     });

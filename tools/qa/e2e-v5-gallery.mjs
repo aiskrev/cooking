@@ -204,6 +204,7 @@ try {
     expect((await domOrder(page))[3] === fileBefore && (await serverOrder(page))[3] === fileBefore, 'замяна: мястото и името в галерията се пазят');
     const n0 = (await domOrder(page)).length;
     await page.setInputFiles('#file-input', [{ name: 'nova.png', mimeType: 'image/png', buffer: makePng(1000, 700, 300 + Number(RUN)) }]);
+    await page.click("#upl-go"); // §26: преглед преди качване – потвърждение
     await page.waitForFunction((n) => document.querySelectorAll('.vgal .vcard').length === n + 1, n0, { timeout: 15000 }).catch(() => {});
     expect((await domOrder(page)).length === n0 + 1, 'качване: новата снимка се появява в галерията');
     const badge = page.locator('.vgal .vcard').last().locator('.vbadge-btn');

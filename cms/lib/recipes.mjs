@@ -116,7 +116,7 @@ export function normalize(input, existing = {}) {
   d.photos = {};
   for (const [file, m] of Object.entries(input.photos ?? {})) {
     const o = { alt: str(m?.alt) };
-    optStr(o, 'caption', m?.caption); optStr(o, 'session', m?.session); optStr(o, 'provenance', m?.provenance);
+    optStr(o, 'caption', m?.caption); optStr(o, 'stage', m?.stage); optStr(o, 'session', m?.session); optStr(o, 'provenance', m?.provenance);
     if (Number.isInteger(m?.order)) o.order = m.order;
     { const { override } = normalizeOverride(m?.wm); if (override) o.wm = override; } // настройка на знака за снимката (Защита на медията) – не се губи при запис
     d.photos[file] = o;

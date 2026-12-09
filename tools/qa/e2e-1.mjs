@@ -111,6 +111,7 @@ expect((await admin.locator('#pubpanel .badge').first().innerText()).includes('�
 // ---- Качване на снимки ----
 const png = (n) => ({ name: `снимка-${n}.png`, mimeType: 'image/png', buffer: makePng(900, 600, n) });
 await admin.setInputFiles('#file-input', [png(1), png(2), png(3), { name: 'не-е-картинка.png', mimeType: 'image/png', buffer: Buffer.from('<?php echo 1; ?> това не е изображение, но е достатъчно дълго') }]);
+await admin.click("#upl-go"); // §26: преглед преди качване – потвърждение
 await admin.waitForSelector('.pcard[data-file]', { timeout: 30000 });
 await settle(admin, 1500);
 expect((await admin.locator('.pcard[data-file]').count()) === 3, `C4 качени са 3 снимки, четвъртият файл (текст под име .png) е отхвърлен (${await admin.locator('.pcard[data-file]').count()})`);
@@ -118,6 +119,7 @@ expect((await admin.locator('.upl').innerText()).includes('отхвърлена'
 const loaded = await admin.locator('.pcard img').evaluateAll((imgs) => imgs.every((i) => i.complete && i.naturalWidth > 0));
 expect(loaded, 'C6 умалените копия се виждат');
 await admin.setInputFiles('#file-input', [png(1)]);
+await admin.click("#upl-go"); // §26: преглед преди качване – потвърждение
 await settle(admin, 1500);
 expect((await admin.locator('.upl').innerText()).includes('вече е качена') && (await admin.locator('.pcard[data-file]').count()) === 3, 'C7 повторно качване на същата снимка се отхвърля като дубликат');
 const files = await admin.locator('.pcard[data-file]').evaluateAll((n) => n.map((x) => x.dataset.file));
@@ -200,6 +202,7 @@ expect((await pubGet(`/bg/recepti/${state.slug}/`)).status() === 404, 'C22 че�
 
 // ---- Публикуване: блокери, после публикуване на рецептата ----
 await admin.setInputFiles('#file-input', [png(7)]);
+await admin.click("#upl-go"); // §26: преглед преди качване – потвърждение
 await settle(admin, 1800);
 await admin.locator('[data-state=published]').click();
 await settle(admin, 800);
