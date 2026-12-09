@@ -8,6 +8,8 @@ document.addEventListener('click', async (e) => {
   const b = e.target.closest('[data-api][data-method="DELETE"]');
   if (!b) return;
   e.preventDefault(); e.stopImmediatePropagation();
+  // този обработчик изпреварва общия – затова сам пита за потвърждение (иначе „Изтрий окончателно“ трие без въпрос)
+  if (b.dataset.confirm && !(await confirmDialog(b.dataset.confirm, { ok: b.textContent.trim() || 'Да', danger: b.classList.contains('danger') }))) return;
   try { await api(b.dataset.api, { method: 'DELETE', json: b.dataset.body ? JSON.parse(b.dataset.body) : undefined }); location.reload(); } catch (err) { toast(err.message, true); }
 }, true);
 

@@ -13,6 +13,7 @@ const L = (arr) => arr.map((f) => label[f] ?? f).join(',');
 const R = [];
 const t0 = Date.now();
 async function T(id, desc, fn) {
+  if (process.env.ONLY && !new RegExp(process.env.ONLY).test(id)) return; // само за отстраняване на грешки; пълните прогони са без филтър
   const s = Date.now();
   try {
     const r = await fn();

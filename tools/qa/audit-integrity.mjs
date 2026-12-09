@@ -38,7 +38,11 @@ for (const slug of fs.readdirSync(ctx.config.contentDir).filter((s) => s.startsW
     brokenRoles: ['cover', 'hero', 'social'].filter((k) => d[k] && !files.includes(d[k])),
     brokenSteps: (d.steps ?? []).map((s, i) => [i + 1, s?.photo]).filter(([, p]) => p && !files.includes(p)).map(([i]) => i),
     coverMissing: files.length > 0 && !d.cover,
-    en: e ? { keysMatch: Object.keys(e.photos ?? {}).sort().join() === keys.sort().join(), orderMatch: keys.every((k) => (e.photos ?? {})[k]?.order === meta[k]?.order) } : null,
+    // EN: снимки само в EN (остарели) са грешка; нови снимки само в BG чакат превод (предупреждение); редът се сверява за общите
+    en: e ? (() => {
+      const ep = e.photos ?? {}; const shared = keys.filter((k) => k in ep);
+      return { extraInEn: Object.keys(ep).filter((k) => !(k in meta)), pendingTranslation: keys.filter((k) => !(k in ep)), orderMatch: shared.every((k) => ep[k]?.order === meta[k]?.order), status: e.translation?.status ?? null };
+    })() : null,
   };
   R.recipes[slug] = x;
   const bad = [];
@@ -48,13 +52,14 @@ for (const slug of fs.readdirSync(ctx.config.contentDir).filter((s) => s.startsW
   if (x.brokenRoles.length) bad.push('невалидна роля: ' + x.brokenRoles.join(','));
   if (x.brokenSteps.length) bad.push('невалидна снимка на стъпка: ' + x.brokenSteps.join(','));
   if (x.coverMissing) bad.push('няма заглавна');
-  if (x.en && !x.en.keysMatch) bad.push('EN ключовете се различават');
-  if (x.en && !x.en.orderMatch) bad.push('EN редът се различава');
+  if (x.en && x.en.extraInEn.length) bad.push('в EN има снимки, които ги няма в BG: ' + x.en.extraInEn.join(','));
+  if (x.en && !x.en.orderMatch) bad.push('EN редът на общите снимки се различава');
+  if (x.en && x.en.pendingTranslation.length) (R.warnings ??= []).push(`${slug}: ${x.en.pendingTranslation.length} нови снимки чакат превод (EN статус: ${x.en.status})`);
   if (bad.length) R.problems.push(`${slug}: ${bad.join('; ')}`);
 }
 R.audit = Object.fromEntries(ctx.db.all("SELECT action, COUNT(*) AS n FROM audit_events WHERE action LIKE 'media.%' GROUP BY action").map((r) => [r.action, r.n]));
 R.ok = R.problems.length === 0 && R.originals.changed.length === 0;
 fs.writeFileSync(out, JSON.stringify(R, null, 1));
-console.log(JSON.stringify({ ok: R.ok, originals: { checked: R.originals.checked, same: R.originals.same, changed: R.originals.changed.length, missing: R.originals.missing.length }, problems: R.problems, audit: R.audit }));
+console.log(JSON.stringify({ ok: R.ok, originals: { checked: R.originals.checked, same: R.originals.same, changed: R.originals.changed.length, missing: R.originals.missing.length }, problems: R.problems, warnings: R.warnings ?? [], audit: R.audit }));
 ctx.db.close();
 process.exit(R.ok ? 0 : 1);

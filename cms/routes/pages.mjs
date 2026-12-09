@@ -191,7 +191,7 @@ ${isNew ? '' : langTabs(slug, 'bg')}
     if (c.req.query('lang') === 'en') {
       const tr = readTranslation(ctx, slug);
       if (!tr || tr.error) return c.text('Няма превод на тази рецепта.', 404);
-      return c.html(renderPreview(ctx, { slug, data: tr.data, body: '' }, { lang: 'en', publication: r.data.publication ?? 'published' }));
+      return c.html(renderPreview(ctx, { slug, data: tr.data, body: '' }, { lang: 'en', publication: r.data.publication ?? 'published', orderData: r.data }));
     }
     return c.html(renderPreview(ctx, r));
   });

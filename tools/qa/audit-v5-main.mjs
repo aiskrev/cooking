@@ -109,8 +109,12 @@ export async function run(H) {
   const trashCount = async () => { const p = await ctx.newPage(); await p.goto(BASE + '/admin/media/trash'); const n = await p.locator('#trash-grid .tcard').count(); await p.close(); return n; };
   await T('DEL-001', 'изтриване на първата (обикновена) снимка: без модален прозорец, известие с „Отмени“, кошче +1, преномериране', async () => {
     await open(page, A); cur = await order(page, A); const t0n = await trashCount();
-    const f = cur[0]; const isSpecial = [IMG(10), IMG(5), IMG(6), IMG(4)].includes(f);
-    if (isSpecial) return ['NOT VERIFIED', 'първата снимка има роля – виж DEP-*'];
+    const special = [IMG(10), IMG(5), IMG(6), IMG(4)];
+    if (special.includes(cur[0])) {
+      // първата има роля (заглавна/герой/социална/стъпка – това е DEP-*): обикновена снимка се слага първа с Alt+Home
+      const k = cur.findIndex((x) => !special.includes(x)); await card(page, k).focus(); await page.keyboard.press('Alt+Home'); await saved(page); cur = await order(page, A);
+    }
+    const f = cur[0]; if (special.includes(f)) return [false, 'не успях да сложа обикновена снимка първа'];
     await card(page, 0).locator('.vbtn.danger').click(); await count(page, 9);
     const modal = await page.locator('dialog[open]').count(); const toast = await page.locator('.toast .toast-act').isVisible();
     const want = cur.filter((x) => x !== f); const [ok, d] = await check(page, A, want, 'без първата'); const tn = await trashCount();
@@ -169,7 +173,17 @@ export async function run(H) {
     const r = (await recipe(page, A)).data; const back = same(await order(page, A), cur);
     return [okDel && n === 3 && back && /3/.test(t) && !!r.photos[IMG(5)]?.alt && /геро/i.test(t), `диалог: ${t.slice(0, 90)}; кошче ${n}; върнати по местата ${back}; герой след връщане: ${label[r.hero] ?? '—'}`];
   });
-  await T('BULK-002', 'отказ на групово изтриване не променя нищо', async () => { await open(page, A); cur = await order(page, A); await card(page, 1).locator('.vsel').check(); await card(page, 2).locator('.vsel').check(); await page.locator('.gal-selbar button', { hasText: 'Изтрий избраните' }).click(); await page.locator('dialog[open] button', { hasText: 'Отказ' }).click(); const ok = same(await order(page, A), cur); await page.locator('.gal-selbar button', { hasText: 'Премахни избора' }).click(); return [ok, '']; });
+  await T('BULK-002', 'отказ на групово изтриване не променя нищо и запазва избора', async () => {
+    let step = 'отваряне'; try {
+      await open(page, A); cur = await order(page, A);
+      step = 'избор 2 и 3'; await card(page, 1).locator('.vsel').check(); await card(page, 2).locator('.vsel').check();
+      step = 'Изтрий избраните'; await page.locator('.gal-selbar button', { hasText: 'Изтрий избраните' }).click({ timeout: 5000 });
+      step = 'Отказ'; await page.locator('dialog[open] button', { hasText: 'Отказ' }).click({ timeout: 5000 });
+      const ok = same(await order(page, A), cur); const kept = await page.locator('.vcard.sel').count();
+      step = 'Премахни избора'; if (kept) await page.locator('.gal-selbar button', { hasText: 'Премахни избора' }).click({ timeout: 5000 });
+      return [ok && kept === 2, `редът е същият: ${ok}; изборът след отказ: ${kept}`];
+    } catch (e) { return [false, `стъпка „${step}“: ${e.message.split('\n')[0]}`]; }
+  });
   await T('BULK-003', 'изтриване на единствената снимка (рецепта с 1 снимка): празна галерия, няма невалидна заглавна', async () => {
     await open(page, 'audit-one'); await card(page, 0).locator('.vbtn.danger').click(); await page.locator('dialog[open] button', { hasText: 'Изтрий' }).click().catch(() => {}); await count(page, 0);
     const r = (await recipe(page, 'audit-one')).data; const empty = await page.locator('.vgal .empty').isVisible(); return [!r.cover && Object.keys(r.photos ?? {}).length === 0 && empty, `cover ${r.cover ?? '—'}`];
@@ -183,8 +197,16 @@ export async function run(H) {
     const dl = p2.locator('dialog[open]'); await dl.waitFor({ timeout: 4000 }).catch(() => {}); const t = await dl.innerText().catch(() => ''); const toastTxt = await p2.locator('.toast').innerText().catch(() => '');
     if (await dl.count()) await dl.locator('button', { hasText: 'Отказ' }).click().catch(() => {});
     await p2.close(); await page.locator('.toast .toast-act').click().catch(() => {}); await page.waitForTimeout(800);
+    // почистване: ако „Отмени“ е изтекло, снимката се връща от кошчето – следващите проверки (XMOVE-004) разчитат на нея
+    let fix = 'отменено с „Отмени“';
+    if (!(await order(page, A)).includes(f)) {
+      // в кошчето файлът е с префикс от времето – връща се през „Върни“ на картата му (както би направил човек)
+      await page.goto(BASE + '/admin/media/trash'); const tc = page.locator('#trash-grid .tcard', { hasText: f }).first();
+      await tc.locator('button', { hasText: 'Върни' }).click(); await page.waitForTimeout(1500); fix = 'върната от кошчето („Отмени“ беше изтекло)';
+    }
+    const back = (await order(page, A)).includes(f);
     const falseOk = /преместени в кошчето/.test(toastTxt) && !/променена/.test(t);
-    return [/променена от друг/.test(t) && !falseOk, `диалог: ${t.slice(0, 60)} | известие: ${toastTxt.slice(0, 60)}`];
+    return [/променена от друг/.test(t) && !falseOk, `диалог: ${t.slice(0, 60)} | известие: ${toastTxt.slice(0, 60)} | ${label[f]}: ${fix}; в А: ${back}`];
   });
 
   // ================= Местене и копиране между рецепти =================
@@ -216,8 +238,10 @@ export async function run(H) {
     return [!ra.steps[0].photo && !ra.social && b1.length === b0 + 2 && !(await order(page, A)).some((x) => g.includes(x)), `стъпка 1: ${ra.steps[0].photo ?? '—'}, социална: ${ra.social ?? '—'}`];
   });
   await T('XMOVE-004', 'конфликт на имена: файлът на В със същото име като IMG01 на А се мести в А → преименуван, IMG01 на А е непокътнат', async () => {
-    await open(page, C); const f = IMG(1); await cardOf(page, f).locator('.vsel').check(); await page.locator('.gal-selbar button', { hasText: 'Премести в друга рецепта' }).click(); await pick('Одит рецепта А', 'move', 'end');
-    const a = await order(page, A); const renamed = a.at(-1); return [a.includes(f) && renamed !== f && /-2\.webp$/.test(renamed), `ново име ${renamed}`];
+    const f = IMG(1); const a0 = await order(page, A); const st0 = await imgOk(page, `/admin/media/card/${A}/${f}`);
+    await open(page, C); await cardOf(page, f).locator('.vsel').check(); await page.locator('.gal-selbar button', { hasText: 'Премести в друга рецепта' }).click(); await pick('Одит рецепта А', 'move', 'end');
+    const a = await order(page, A); const renamed = a.find((x) => !a0.includes(x));
+    return [a0.includes(f) && a.includes(f) && renamed !== f && /-2\.webp$/.test(renamed ?? ''), `ново име ${renamed}; преди местенето IMG01 в реда на А: ${a0.includes(f)}, файлът HTTP ${st0}`];
   });
   await T('XMOVE-005', 'несъществуваща цел (API): 4xx, източникът не се променя', async () => { const a = await order(page, A); const r = await call(page, 'POST', `/admin/api/recipes/${A}/photos/transfer`, { files: [a[0]], to: 'no-such-recipe', mode: 'move' }); return [r.status >= 400 && r.status < 500 && same(await order(page, A), a), `HTTP ${r.status}`]; });
   await T('XMOVE-006', 'прекъсната връзка при местене: грешка за потребителя, източникът е непроменен', async () => {
@@ -300,10 +324,15 @@ export async function run(H) {
   });
   await T('CONC-002', 'А сменя заглавната, Б (остарял) сменя заглавната: Б получава конфликт, не презаписва тихо', async () => {
     await open(page, A); const p2 = await ctx.newPage(); await open(p2, A); const o = await order(page, A);
-    await cardOf(page, o[3]).locator('.vbtn', { hasText: 'Заглавна' }).click(); await page.waitForTimeout(600);
-    await cardOf(p2, o[5]).locator('.vbtn', { hasText: 'Заглавна' }).click(); const dl = p2.locator('dialog[open]'); await dl.waitFor({ timeout: 4000 }).catch(() => {}); const t = await dl.innerText().catch(() => '');
+    const cv0 = (await recipe(page, A)).data.cover; const [x, y] = o.filter((f) => f !== cv0);   // две снимки, които не са заглавна
+    const m0 = (await recipe(page, A)).mtime;
+    await cardOf(page, x).locator('.vbtn', { hasText: 'Заглавна' }).click(); await page.waitForTimeout(800);
+    const m1 = (await recipe(page, A)).mtime; const afterA = (await recipe(page, A)).data.cover;
+    await cardOf(p2, y).locator('.vbtn', { hasText: 'Заглавна' }).click(); const dl = p2.locator('dialog[open]'); await dl.waitFor({ timeout: 4000 }).catch(() => {}); const t = await dl.innerText().catch(() => '');
+    const toastTxt = await p2.locator('.toast').innerText().catch(() => '');
     await dl.locator('button', { hasText: 'Отказ' }).click().catch(() => {}); await p2.close().catch(() => {});
-    const r = (await recipe(page, A)).data; return [/променена от друг/.test(t) && r.cover === o[3], `диалог: ${t.slice(0, 50)}; cover ${label[r.cover] ?? r.cover}`];
+    const r = (await recipe(page, A)).data;
+    return [/променена от друг/.test(t) && r.cover === x, `A: ${label[cv0] ?? cv0}→${label[afterA] ?? afterA} (mtime ${m0 === m1 ? 'НЕ се смени' : 'сменен'}); Б → ${label[y] ?? y}: диалог „${t.slice(0, 50)}“, известие „${toastTxt.slice(0, 50)}“; накрая ${label[r.cover] ?? r.cover}`];
   });
 
   // ================= Преглед на цял екран =================
@@ -316,9 +345,11 @@ export async function run(H) {
   });
   await T('VIEW-002', 'увеличение +/−/по екрана и действията в прегледа (заглавна, изтрий, още: премести, завърти, изрежи, замени)', async () => {
     await card(page, 0).locator('.vimg').click(); const v = page.locator('dialog.viewer[open]'); await v.waitFor();
-    const btns = await v.locator('button').allInnerTexts(); await page.keyboard.press('Escape');
-    const need = ['+', '−', 'По екрана', 'Заглавна', 'Изтрий']; const extra = ['Премести', 'Завърти', 'Изрежи', 'Замени'];
-    const has = (s) => btns.some((b) => b.includes(s)); const missing = [...need, ...extra].filter((s) => !has(s));
+    const btns = await v.locator('button').allInnerTexts();
+    const labels = await v.locator('button').evaluateAll((xs) => xs.map((x) => `${x.innerText} ${x.getAttribute('aria-label') ?? ''}`.toLowerCase()));
+    await page.keyboard.press('Escape');
+    const need = ['+', '−', 'по екрана', 'заглавна', 'изтрий']; const extra = ['премести', 'друга рецепта', 'завърти надясно', 'завърти наляво', 'изрежи', 'замени'];
+    const has = (s) => labels.some((b) => b.includes(s)); const missing = [...need, ...extra].filter((s) => !has(s));
     return [missing.length === 0 ? true : need.every(has) ? 'PARTIAL' : false, missing.length ? `липсват: ${missing.join(', ')}` : btns.join('|').slice(0, 100)];
   });
 
@@ -365,7 +396,9 @@ export async function run(H) {
 
   // ================= Кошче: окончателно изтриване и права =================
   await T('TRASH-001', 'окончателно изтриване (собственик): изисква потвърждение, файлът изчезва от кошчето, записано в журнала', async () => {
-    await open(page, 'audit-fifty'); await card(page, 49).locator('.vbtn.danger').click(); await count(page, 49);
+    await open(page, 'audit-fifty'); const o = await order(page, 'audit-fifty'); const cv = (await recipe(page, 'audit-fifty')).data.cover;
+    const f = [...o].reverse().find((x) => x !== cv); await cardOf(page, f).locator('.vbtn.danger').click();
+    if (!(await count(page, o.length - 1))) return [false, 'изтриването в галерията не стана'];
     await page.goto(BASE + '/admin/media/trash'); await page.locator('#trash-q').fill('петдесет'); const v = page.locator('#trash-grid .tcard:not([hidden])'); const n0 = await v.count();
     await v.first().locator('button', { hasText: 'Изтрий окончателно' }).click(); const dl = page.locator('dialog[open]'); const t = await dl.innerText(); await dl.locator('button.danger, button', { hasText: /Да|Изтрий/ }).first().click(); await page.waitForTimeout(1500);
     await page.goto(BASE + '/admin/media/trash'); await page.locator('#trash-q').fill('петдесет'); const n1 = await page.locator('#trash-grid .tcard:not([hidden])').count();
@@ -391,7 +424,8 @@ export async function run(H) {
     roles: (p, o) => call(p, 'POST', `/admin/api/recipes/${A}/photos/roles`, { cover: o[2] }),
     restore: (p) => call(p, 'POST', '/admin/api/media/trash/restore-bulk', { items: [{ slug: A, name: '1700000000000-x.webp' }] }),
     purge: (p) => call(p, 'DELETE', '/admin/api/media/trash', { slug: A, name: '1700000000000-x.webp' }),
-    original: async (p, o) => ({ status: await p.evaluate(async (u) => (await fetch(u)).status, `/admin/media/original/${A}/${o[0]}`) }),
+    // без да следва пренасочването към страницата за вход (иначе 200 от формата за вход би изглеждало като достъп)
+    original: async (p, o) => ({ status: await p.evaluate(async (u) => { const r = await fetch(u, { redirect: 'manual' }); return r.type === 'opaqueredirect' ? 302 : r.status; }, `/admin/media/original/${A}/${o[0]}`) }),
   };
   const expectAllowed = { admin: ['layout', 'trash', 'transfer', 'roles', 'restore', 'purge', 'original'], editor: ['layout', 'trash', 'transfer', 'roles', 'restore', 'original'], translator: ['original'], moderator: [], viewer: ['original'] };
   for (const [role, n] of Object.entries(roleCtx)) {
@@ -434,8 +468,9 @@ export async function run(H) {
   // ================= Достъпност (axe-core) =================
   for (const [id, url] of [['A11Y-editor', `/admin/recipes/${A}/edit`], ['A11Y-trash', '/admin/media/trash'], ['A11Y-recipes', '/admin/recipes'], ['A11Y-dashboard', '/admin'], ['A11Y-library', '/admin/media/library']]) {
     await T(id, `axe-core (WCAG 2.2 AA правила) на ${url}: без критични/сериозни нарушения`, async () => {
-      await page.goto(BASE + url, { waitUntil: 'load' }); await page.addScriptTag({ path: '/qa/node_modules/axe-core/axe.min.js' });
-      const res = await page.evaluate(async () => { const r = await window.axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'] } }); return r.violations.map((v) => ({ id: v.id, impact: v.impact, n: v.nodes.length })); });
+      // axe-core през DevTools протокола (page.evaluate) – политиката за сигурност (CSP) на администрацията забранява вграден скрипт
+      await page.goto(BASE + url, { waitUntil: 'load' }); await page.evaluate(fs.readFileSync('/qa/node_modules/axe-core/axe.min.js', 'utf8'));
+      const res = await page.evaluate(async () => { const r = await window.axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa'] } }); return r.violations.map((v) => ({ id: v.id, impact: v.impact, n: v.nodes.length, targets: v.nodes.slice(0, 5).map((x) => x.target.join(' ')), why: v.nodes[0]?.failureSummary?.slice(0, 300) })); });
       fs.writeFileSync(`${OUT}/axe-run${RUN}-${id}.json`, JSON.stringify(res, null, 1));
       const bad = res.filter((v) => ['critical', 'serious'].includes(v.impact)); return [bad.length === 0, res.map((v) => `${v.id}(${v.impact},${v.n})`).join(' ')];
     });
@@ -456,12 +491,14 @@ export async function run(H) {
   }
   await T('TOUCH-001', 'телефон (докосване): задържане върху снимката и влачене мести снимката', async () => {
     const n = await newPage(browser, { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true, deviceScaleFactor: 2 }); await login(n.page, { email: process.env.E2E_ADMIN_EMAIL, password: PW }); await open(n.page, A);
+    // както човек: първият ред е видим под заглавието (не под лентата за запис долу), а пръстът стига до него без превъртане
+    await card(n.page, 0).evaluate((e) => window.scrollBy(0, e.getBoundingClientRect().top - 150)); await n.page.waitForTimeout(150);
     const o = await order(n.page, A); const cdp = await n.ctx.newCDPSession(n.page); const a = await card(n.page, 2).locator('.vimg').boundingBox(); const b = await card(n.page, 0).locator('.vimg').boundingBox();
     const pt = (x, y) => [{ x, y, id: 1 }]; const ax = a.x + a.width / 2, ay = a.y + a.height / 2;
     await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: pt(ax, ay) }); await n.page.waitForTimeout(550);
     for (let k = 1; k <= 10; k++) await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: pt(ax + ((b.x + 10 - ax) * k) / 10, ay + ((b.y + b.height / 2 - ay) * k) / 10) });
     await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] }); await saved(n.page); const o2 = await order(n.page, A); await n.ctx.close();
-    return [o2[0] === o[2], `${L(o.slice(0, 3))} → ${L(o2.slice(0, 3))}`];
+    return [o2[0] === o[2], `${L(o.slice(0, 3))} → ${L(o2.slice(0, 3))}; от (${Math.round(ax)},${Math.round(ay)}) към (${Math.round(b.x + 10)},${Math.round(b.y + b.height / 2)}) при екран 390×844`];
   });
   await T('TOUCH-002', 'телефон: кратко докосване на снимката отваря прегледа; задържане без местене я избира', async () => {
     const n = await newPage(browser, { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true }); await login(n.page, { email: process.env.E2E_ADMIN_EMAIL, password: PW }); await open(n.page, A);
@@ -474,7 +511,8 @@ export async function run(H) {
   // ================= Производителност (малък синтетичен обем) =================
   await T('PERF-001', 'галерия с 50 снимки: време до показване, брой заявки за изображения, без пълни резолюции', async () => {
     const imgs = []; const h = (r) => { if (/\/admin\/media\//.test(r.url())) imgs.push(r.url()); }; page.on('request', h);
-    const s = Date.now(); await page.goto(`${BASE}/admin/recipes/audit-fifty/edit`); await page.waitForFunction(() => document.querySelectorAll('.vgal .vcard').length >= 49); const ms = Date.now() - s;
+    const nWant = (await order(page, 'audit-fifty')).length; // по-ранните проверки на кошчето махат снимки от тази рецепта
+    const s = Date.now(); await page.goto(`${BASE}/admin/recipes/audit-fifty/edit`); await page.waitForFunction((n) => document.querySelectorAll('.vgal .vcard').length >= n, nWant); const ms = Date.now() - s;
     await page.waitForTimeout(800); page.off('request', h); const full = imgs.filter((u) => /\/photo\/|\/original\//.test(u)).length;
     const nodes = await page.evaluate(() => document.querySelectorAll('*').length);
     fs.writeFileSync(`${OUT}/perf-run${RUN}.json`, JSON.stringify({ galleryReadyMs: ms, imageRequests: imgs.length, fullSize: full, domNodes: nodes }, null, 1));
@@ -492,12 +530,20 @@ export async function run(H) {
 
   // ================= Преглед BG/EN =================
   await T('PREV-001', 'прегледът BG и EN показва снимките в реда от галерията', async () => {
-    const o = await order(page, A); const rx = (html) => [...html.matchAll(/\/(?:admin\/media\/(?:photo|card|thumb)|media)\/audit-a\/([A-Za-z0-9._-]+\.(?:webp|jpe?g|png|avif))/g)].map((m) => m[1]);
-    const bg = rx(await page.evaluate(async () => (await fetch('/admin/recipes/audit-a/preview')).text())); const en = rx(await page.evaluate(async () => (await fetch('/admin/recipes/audit-a/preview?lang=en')).text()));
-    const uniq = (a) => a.filter((x, i) => a.indexOf(x) === i); const ub = uniq(bg), ue = uniq(en);
-    if (!ub.length) return ['NOT VERIFIED', 'прегледът не съдържа разпознаваеми адреси на снимки'];
-    const cv = (await recipe(page, A)).data.cover; const rest = o.filter((x) => x !== cv); const okB = same(ub.filter((x) => x !== cv), rest.filter((x) => ub.includes(x)));
-    return [okB && same(ub, ue), `BG ${ub.length} снимки, EN ${ue.length}; ред ${okB}`];
+    // горе: „Герой“ (или заглавната); „Още снимки“: всички останали без снимките към стъпки, в реда на галерията – както на сайта
+    const o = await order(page, A); const d = (await recipe(page, A)).data;
+    const parse = (html) => ({
+      hero: /class="hero-fig"><img class="hero-photo" src="[^"]*\/([^/"]+)"/.exec(html)?.[1],
+      more: [...(/<section class="more-photos">([\s\S]*?)<\/section>/.exec(html)?.[1] ?? '').matchAll(/src="[^"]*\/([^/"?]+)[^"]*"/g)].map((m) => decodeURIComponent(m[1])),
+    });
+    const bg = parse(await page.evaluate(async () => (await fetch('/admin/recipes/audit-a/preview')).text()));
+    const en = parse(await page.evaluate(async () => (await fetch('/admin/recipes/audit-a/preview?lang=en')).text()));
+    const hero = d.hero && o.includes(d.hero) ? d.hero : d.cover; const steps = new Set((d.steps ?? []).map((s) => s.photo).filter(Boolean));
+    const want = o.filter((x) => x !== hero && !steps.has(x));
+    // EN: снимките, които още чакат превод (нови качвания), не са в английската версия по замисъл – сравнява се редът на общите
+    const enHas = new Set(en.more.concat(en.hero ? [decodeURIComponent(en.hero)] : []));
+    const okB = decodeURIComponent(bg.hero ?? '') === hero && same(bg.more, want), okE = same(en.more, bg.more.filter((x) => enHas.has(x))) && en.hero === bg.hero && en.more.every((x) => bg.more.includes(x));
+    return [okB && okE, `горе ${label[decodeURIComponent(bg.hero ?? '')] ?? bg.hero} (очаквано ${label[hero] ?? hero}); „Още снимки“ BG ${bg.more.length} в реда на галерията: ${same(bg.more, want)}; EN ${en.more.length} (общите в същия ред): ${okE}`];
   });
 
   // ================= Журнал =================

@@ -29,7 +29,7 @@ for r in $(seq 1 "$RUNS"); do
   docker rm -f "$NET-cms" >/dev/null 2>&1 || true
   docker run -d --name "$NET-cms" --network "$NET" --network-alias cms "${VOLS[@]}" "${ENVS[@]}" "$IMG" >/dev/null
   waitup || { echo "CMS не стартира"; fail=1; continue; }
-  QARUN=(docker run --rm --network "$NET" --shm-size=1g -v "$W/tools/qa:/qa/t" -v "$OW:/out" -e BASE=http://cms:3000 -e RUN="$r" -e E2E_ADMIN_EMAIL -e E2E_ADMIN_PASSWORD -e OUT=/out "$QA")
+  QARUN=(docker run --rm --network "$NET" --shm-size=1g -v "$W/tools/qa:/qa/t" -v "$OW:/out" -e BASE=http://cms:3000 -e RUN="$r" -e ONLY="${ONLY:-}" -e E2E_ADMIN_EMAIL -e E2E_ADMIN_PASSWORD -e OUT=/out "$QA")
   "${QARUN[@]}" env PHASE=main node /qa/t/audit-v5.mjs 2>&1 | tee "$OUTD/audit-main-run$r.log" || true
   echo "--- рестарт на CMS ---"
   docker restart "$NET-cms" >/dev/null; waitup || fail=1

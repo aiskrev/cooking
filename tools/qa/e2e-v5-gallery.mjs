@@ -188,7 +188,7 @@ try {
     expect(after[3] === before[0], '„Още“ → „Премести на позиция…“ 4');
     const srcBefore = await card(page, 3).locator('.vimg img').getAttribute('src');
     await card(page, 3).locator('.vbtn', { hasText: 'Още' }).click();
-    await page.locator('.gal-menu button', { hasText: 'Завърти' }).click();
+    await page.locator('.gal-menu button', { hasText: 'Завърти надясно' }).click();   // менюто вече има и „Завърти наляво“
     await page.waitForTimeout(1200);
     const srcAfter = await card(page, 3).locator('.vimg img').getAttribute('src');
     expect(srcAfter !== srcBefore && !(await page.locator('.toast.bad:visible').count()), 'завъртане на 90° – миниатюрата се опреснява без грешка');

@@ -329,8 +329,11 @@ function photos() {
   dz.addEventListener('drop', (e) => { if (e.dataTransfer.files.length && !S.isNew) { e.preventDefault(); upload([...e.dataTransfer.files]); } });
   input.addEventListener('change', () => { upload([...input.files]); input.value = ''; });
 
+  // естествен ред по име: 1, 2, …, 10 (не 1, 10, 2); снимките се добавят в галерията в този ред
+  const natural = new Intl.Collator('bg', { numeric: true, sensitivity: 'base' });
   function upload(files) {
     if (!files.length) return;
+    files = [...files].sort((a, b) => natural.compare(a.name, b.name));
     upl.replaceChildren();
     const rows = files.map((f) => {
       const status = el('span', {}, 'чака…');
@@ -362,8 +365,8 @@ function photos() {
     xhr.send(fd);
   }
 
-  async function rotatePhoto(f) {
-    const next = (((S.rot?.[f] ?? 0) + 90) % 360);
+  async function rotatePhoto(f, step = 90) {
+    const next = ((((S.rot?.[f] ?? 0) + step) % 360) + 360) % 360;
     try {
       await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/media/${encodeURIComponent(f)}/rotate`, { json: { rotation: next } });
       (S.rot ||= {})[f] = next; delete S.crops[f]; S.v = Date.now(); draw(); toast('Снимката е завъртяна.');

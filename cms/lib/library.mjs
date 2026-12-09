@@ -61,6 +61,7 @@ export function listTrash(ctx) {
         slug, name, file: m[2], at: Number(m[1]), bytes: st.size, recipeExists: !!recipe, title: recipe?.data?.title ?? '',
         alt: note?.bg?.alt && !String(note.bg.alt).includes(PLACEHOLDER_ALT) ? String(note.bg.alt) : '', position: note?.bg?.order ?? null,
         roles, steps: Array.isArray(note?.steps) ? note.steps.map((i) => Number(i) + 1).filter((n) => n > 0) : [], by: note?.by ?? null, hasNote: !!note,
+        originalName: note?.media?.original_name ? String(note.media.original_name) : null,
       });
     }
   }

@@ -206,6 +206,26 @@ test('избор на рецепта: търсене по българско и 
   assert.ok(!ex.some((i) => i.slug === 'iztochnik'));
 });
 
+test('кошче: показва оригиналното име, възстановимостта и срока за пазене; няма автоматично изтриване', async () => {
+  const s = await order('iztochnik'); const f = s.at(-1);
+  ctx.db.run('INSERT INTO media_assets (recipe_slug, file, original_sha256, original_name, original_path, original_bytes, width, height, dhash, uploaded_by, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+    'iztochnik', f, 'x'.repeat(64), 'Моята снимка 12.jpg', '/nyama/original.jpg', 1, 10, 10, '0', null, Date.now());
+  const t = await b.req('POST', '/admin/api/recipes/iztochnik/photos/trash', { files: [f] });
+  assert.equal(t.status, 200, JSON.stringify(t.data));
+  const it = L.listTrash(ctx).find((x) => x.name === t.data.trashed[0].name);
+  assert.equal(it.originalName, 'Моята снимка 12.jpg');
+  const pg = await b.raw('GET', '/admin/media/trash', { json: false });
+  assert.equal(pg.status, 200);
+  const html = await pg.res.text();
+  assert.match(html, /Моята снимка 12\.jpg/);
+  assert.match(html, /Може да се върне/);
+  assert.match(html, /срок за пазене: още 30 дни/);
+  assert.match(html, /Автоматично изтриване не е включено/);
+  const u = await b.req('POST', '/admin/api/recipes/iztochnik/photos/untrash', { names: [t.data.trashed[0].name] });
+  assert.equal(u.status, 200);
+  assert.deepEqual(await order('iztochnik'), s);
+});
+
 test('целостта: всички файлове от началото съществуват някъде (рецепта или кошче) с непроменени байтове', () => {
   const all = new Set();
   for (const s of ['iztochnik', 'tsel', 'treta']) for (const f of fs.readdirSync(pdir(s))) all.add(sha(path.join(pdir(s), f)));

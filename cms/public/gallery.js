@@ -30,7 +30,9 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
   // ---------- Състояние на записа ----------
   const saveState = el('span', { class: 'gal-save', 'data-state': 'saved', role: 'status' }, 'Записано');
   const retryBtn = el('button', { type: 'button', class: 'btn small', hidden: true, onclick: () => flush() }, 'Опитай отново');
+  const loginLink = el('a', { class: 'btn small ghost', href: '/admin/login', target: '_blank', rel: 'noopener' }, 'Вход (нов раздел)');
   function setSave(state, text) {
+    if (state !== 'error') loginLink.remove();
     saveState.dataset.state = state;
     saveState.textContent = text ?? { saved: 'Записано', saving: 'Записване…', pending: 'Незапазени промени', error: 'Грешка при записването' }[state];
     retryBtn.hidden = state !== 'error';
@@ -69,12 +71,17 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     setSave('saving');
     inflight = (async () => {
       try {
-        const r = await api(`${base()}/photos/layout`, { method: 'PUT', json: { order, expectedMtime: S.mtime } });
+        const r = await api(`${base()}/photos/layout`, { method: 'PUT', json: { order, expectedMtime: S.mtime }, keepOn401: true });
         S.mtime = r.mtime; saved = r.order;
         setSave(same(current(), saved) ? 'saved' : 'pending', same(current(), saved) ? `Записано ${new Date().toLocaleTimeString('bg-BG', { hour: '2-digit', minute: '2-digit' })}` : undefined);
       } catch (e) {
         if (e instanceof ApiError && e.status === 409 && e.data?.conflict) await conflict();
-        else { setSave('error', e.status === 0 ? 'Няма връзка – подредбата не е записана' : 'Грешка при записването: ' + e.message); say('Подредбата не беше записана. Опитайте отново.'); }
+        else if (e.status === 401) {
+          setSave('error', 'Сесията е изтекла – подредбата не е записана. Влезте отново в нов раздел и натиснете „Опитай отново“.');
+          if (!loginLink.isConnected) retryBtn.after(loginLink);
+          say('Сесията е изтекла. Подредбата е запазена тук, докато влезете отново.');
+        }
+        else { setSave('error', e.status === 0 ? 'Подредбата не беше записана поради прекъсване на връзката.' : 'Грешка при записването: ' + e.message); say('Подредбата не беше записана. Опитайте отново.'); }
       } finally {
         inflight = null;
         if (queued) { queued = false; flush(); }
@@ -136,13 +143,17 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     const roles = files.map(roleOf);
     const isCover = files.some((f, i) => roles[i].cover && S.d.cover === f);
     const stepLinks = roles.flatMap((r) => r.steps);
-    const special = isCover || roles.some((r) => r.hero || r.social) || stepLinks.length;
+    const isHero = !!S.d.hero && files.includes(S.d.hero), isSocial = !!S.d.social && files.includes(S.d.social);
+    const special = isCover || isHero || isSocial || stepLinks.length;
     if (files.length > 1 || special) {
-      const parts = [`Да се преместят ли ${files.length === 1 ? 'снимката' : files.length + ' снимки'} в кошчето?`];
-      if (isCover) { const rest = current().filter((f) => !files.includes(f)); parts.push(rest.length ? `Сред тях е заглавната снимка – новата заглавна ще бъде снимка „${pad(current().indexOf(rest[0]) + 1)}“ (може да я смените).` : 'Сред тях е заглавната снимка, а други снимки не остават.'); }
+      const one = files.length === 1;
+      const parts = [`Да се преместят ли ${one ? 'снимката' : files.length + ' снимки'} от тази рецепта в кошчето?`];
+      if (isCover) { const rest = current().filter((f) => !files.includes(f)); parts.push(rest.length ? `${one ? 'Това е' : 'Сред тях е'} заглавната снимка – новата заглавна ще бъде снимка „${pad(current().indexOf(rest[0]) + 1)}“ (може да я смените).` : `${one ? 'Това е' : 'Сред тях е'} заглавната снимка, а други снимки не остават – рецептата ще е без снимка.`); }
+      if (isHero) parts.push(`${one ? 'Снимката е' : 'Сред тях е'} „Герой“ (голямата снимка горе на страницата) – след изтриването там ще се показва заглавната.`);
+      if (isSocial) parts.push(`${one ? 'Снимката е' : 'Сред тях е'} социалната снимка (при споделяне) – след изтриването ще се ползва заглавната.`);
       if (stepLinks.length) parts.push(`Свързани стъпки: ${[...new Set(stepLinks)].join(', ')} – ще останат без снимка.`);
-      parts.push('Снимките могат да се върнат с „Отмени“ или от кошчето.');
-      if (!(await confirmDialog(parts.join(' '), { ok: files.length > 1 ? `Изтрий ${files.length} снимки` : 'Изтрий снимката', danger: true }))) return;
+      parts.push(one ? 'Снимката може да се върне с „Отмени“ или от кошчето.' : 'Снимките могат да се върнат с „Отмени“ или от кошчето.');
+      if (!(await confirmDialog(parts.join(' '), { ok: files.length > 1 ? `Изтрий ${files.length} снимки` : 'Изтрий снимката', danger: true }))) return false; // отказ – изборът остава
     }
     await flush();
     try {
@@ -153,7 +164,8 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
       const msg = files.length === 1 ? 'Снимката е преместена в кошчето.' : `${files.length} снимки са преместени в кошчето.`;
       say(msg + (r.coverChanged ? ' Заглавната е сменена.' : ''));
       toastAction(msg + (r.coverChanged ? ` Нова заглавна: снимка ${current().indexOf(r.coverChanged) + 1}.` : ''), { onAction: undo });
-    } catch (e) { if (e.data?.conflict) await conflict(); else toast(e.message, true); }
+      return true;
+    } catch (e) { if (e.data?.conflict) await conflict(); else toast(e.message, true); return false; }
   }
 
   async function undo() {
@@ -280,7 +292,9 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
       el('div', { class: 'vw-body' }, B('‹', () => { i--; show(); }, { class: 'vw-nav', 'aria-label': 'Предишна снимка' }), stage, B('›', () => { i++; show(); }, { class: 'vw-nav', 'aria-label': 'Следваща снимка' })),
       el('div', { class: 'vw-bottom' }, cap, el('div', { class: 'btn-row' }, bCover,
         B('Премести…', async () => { const p = await promptDialog(`Нова позиция (1–${current().length}):`, String(i + 1), { ok: 'Премести', label: 'Позиция', type: 'number' }); const n = parseInt(p, 10); if (n >= 1) { const f = current()[i]; moveGroup([f], n - 1); i = current().indexOf(f); show(); } }),
-        onRotate ? B('⟳ Завърти', async () => { await onRotate(current()[i]); S.v = Date.now(); show(); }) : null,
+        onRotate ? B('⟲', async () => { await onRotate(current()[i], -90); S.v = Date.now(); show(); }, { 'aria-label': 'Завърти наляво', title: 'Завърти наляво' }) : null,
+        onRotate ? B('⟳ Завърти', async () => { await onRotate(current()[i], 90); S.v = Date.now(); show(); }, { 'aria-label': 'Завърти надясно', title: 'Завърти надясно' }) : null,
+        B('Друга рецепта…', () => { const f = current()[i]; close(); transfer([f], 'move'); }),
         onCrop ? B('Изрежи', () => { const f = current()[i]; close(); onCrop(f); }) : null,
         B('Замени', () => { const f = current()[i]; close(); replacePhoto(f); }),
         B('🗑 Изтрий', async () => { const f = current()[i]; await trash([f]); show(); }, { class: 'btn small danger' }))));
@@ -322,11 +336,14 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
   function moreMenu(f, anchorBtn) {
     document.querySelector('.gal-menu')?.remove();
     const i = current().indexOf(f), n = current().length;
+    const cols = colsNow();
     const items = [
-      ['Премести в началото', () => moveGroup([f], 0), i === 0],
-      ['Премести наляво / нагоре', () => moveGroup([f], i - 1), i === 0],
-      ['Премести надясно / надолу', () => moveGroup([f], i + 1), i === n - 1],
-      ['Премести в края', () => moveGroup([f], n - 1), i === n - 1],
+      ['⇤ Премести в началото', () => moveGroup([f], 0), i === 0],
+      ['← Премести наляво', () => moveGroup([f], i - 1), i === 0],
+      ['→ Премести надясно', () => moveGroup([f], i + 1), i === n - 1],
+      ['↑ Премести нагоре (ред по-горе)', () => moveGroup([f], Math.max(0, i - cols)), i < cols || cols < 2],
+      ['↓ Премести надолу (ред по-долу)', () => moveGroup([f], Math.min(n - 1, i + cols)), i + cols > n - 1 || cols < 2],
+      ['⇥ Премести в края', () => moveGroup([f], n - 1), i === n - 1],
       ['Премести на позиция…', async () => { const p = await promptDialog(`Нова позиция (1–${n}):`, String(i + 1), { ok: 'Премести', label: 'Позиция', type: 'number' }); const k = parseInt(p, 10); if (k >= 1 && k <= n) moveGroup([f], k - 1); else if (p != null) toast(`Въведете число от 1 до ${n}.`, true); }],
       null,
       ['Прегледай на цял екран', () => viewer(f)],
@@ -336,7 +353,8 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
       ['Премести в друга рецепта…', () => transfer([f], 'move')],
       ['Копирай в друга рецепта…', () => transfer([f], 'copy')],
       ['Замени снимката…', () => replacePhoto(f)],
-      onRotate ? ['Завърти на 90°', async () => { await onRotate(f); S.v = Date.now(); draw(); }] : null,
+      onRotate ? ['⟳ Завърти надясно (90°)', async () => { await onRotate(f, 90); S.v = Date.now(); draw(); }] : null,
+      onRotate ? ['⟲ Завърти наляво (90°)', async () => { await onRotate(f, -90); S.v = Date.now(); draw(); }] : null,
       onCrop ? ['Изрежи…', () => onCrop(f)] : null,
     ];
     const menu = el('div', { class: 'gal-menu', role: 'menu', 'aria-label': `Действия за снимка ${i + 1}` });
@@ -388,7 +406,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     el('button', { type: 'button', class: 'btn small secondary', onclick: async () => { const n = current().length; const p = await promptDialog(`От позиция (1–${n - sel.size + 1}):`, '1', { ok: 'Премести', label: 'Позиция', type: 'number' }); const k = parseInt(p, 10); if (k >= 1) moveGroup([...sel], k - 1); } }, 'На позиция…'),
     el('button', { type: 'button', class: 'btn small secondary', onclick: () => transfer([...sel], 'move') }, 'Премести в друга рецепта'),
     el('button', { type: 'button', class: 'btn small secondary', onclick: () => transfer([...sel], 'copy') }, 'Копирай в друга рецепта'),
-    el('button', { type: 'button', class: 'btn small danger', onclick: () => trash([...sel]).then(() => { sel.clear(); drawSelection(); }) }, '🗑 Изтрий избраните'),
+    el('button', { type: 'button', class: 'btn small danger', onclick: () => trash([...sel]).then((ok) => { if (ok) { sel.clear(); drawSelection(); } }) }, '🗑 Изтрий избраните'),
     el('button', { type: 'button', class: 'btn small ghost', onclick: () => { sel.clear(); drawSelection(); say('Изборът е изчистен.'); } }, 'Премахни избора'));
   const grid = el('ol', { class: 'vgal', 'aria-label': 'Снимки на рецептата. Интервал избира, Alt и стрелка премества, Delete изтрива, Enter отваря.' });
   const root = el('div', { class: 'gal-wrap' },
@@ -401,7 +419,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
   size.addEventListener('change', applyView); fit.addEventListener('change', applyView); applyView();
 
   function drawSelection() {
-    grid.querySelectorAll('.vcard').forEach((li) => { const on = sel.has(li.dataset.file); li.classList.toggle('sel', on); li.setAttribute('aria-selected', String(on)); const c = li.querySelector('.vsel'); if (c) c.checked = on; });
+    grid.querySelectorAll('.vcard').forEach((li) => { const on = sel.has(li.dataset.file); li.classList.toggle('sel', on); if (li.dataset.label) li.setAttribute('aria-label', li.dataset.label.replace(/:/, on ? ', избрана:' : ':')); const c = li.querySelector('.vsel'); if (c) c.checked = on; });
     selBar.hidden = !sel.size;
     selCount.textContent = `Избрани: ${sel.size} ${sel.size === 1 ? 'снимка' : 'снимки'}`;
   }
@@ -414,7 +432,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     order.forEach((f, i) => {
       const r = roleOf(f); const inf = info.get(f); const m = S.d.photos[f] || {};
       const altOk = (m.alt || '').length >= 5 && !(m.alt || '').includes('(добавете описание)');
-      const li = el('li', { class: 'vcard' + (sel.has(f) ? ' sel' : '') + (r.cover ? ' is-cover' : ''), tabindex: (focusFile ? focusFile === f : i === 0) ? '0' : '-1', 'data-file': f, role: 'group', 'aria-selected': String(sel.has(f)), 'aria-label': `Снимка ${i + 1} от ${order.length}${r.cover ? ', заглавна' : ''}: ${label(f)}` });
+      const li = el('li', { class: 'vcard' + (sel.has(f) ? ' sel' : '') + (r.cover ? ' is-cover' : ''), tabindex: (focusFile ? focusFile === f : i === 0) ? '0' : '-1', 'data-file': f, 'data-label': `Снимка ${i + 1} от ${order.length}${r.cover ? ', заглавна' : ''}: ${label(f)}`, 'aria-label': `Снимка ${i + 1} от ${order.length}${r.cover ? ', заглавна' : ''}${sel.has(f) ? ', избрана' : ''}: ${label(f)}` });
       const chk = el('input', { type: 'checkbox', class: 'vsel', 'aria-label': `Избери снимка ${i + 1}`, checked: sel.has(f) });
       chk.addEventListener('click', (e) => { e.stopPropagation(); toggle(f, e.shiftKey ? 'range' : 'toggle'); });
       const fig = el('div', { class: 'vimg', title: 'Хванете и преместете • Щракнете за преглед' },
@@ -444,10 +462,16 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
   }
 
   // ---------- Клавиатура ----------
+  /** Колко карти има на ред в момента (по действителното разположение, не по изчисление на ширината). */
+  function colsNow() {
+    const cs = grid.querySelectorAll('.vcard'); if (!cs.length) return 1;
+    const top = cs[0].offsetTop; let k = 0; while (k < cs.length && cs[k].offsetTop === top) k++;
+    return Math.max(1, k);
+  }
   grid.addEventListener('keydown', (e) => {
     const li = e.target.closest('.vcard'); if (!li || e.target !== li) return;
     const f = li.dataset.file; const order = current(); const i = order.indexOf(f);
-    const cols = Math.max(1, Math.round(grid.clientWidth / (li.offsetWidth || 1)));
+    const cols = colsNow();
     const dir = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -cols, ArrowDown: cols }[e.key];
     const focusAt = (k) => { const t = grid.children[Math.max(0, Math.min(order.length - 1, k))]; if (t) { grid.querySelectorAll('.vcard').forEach((x) => (x.tabIndex = -1)); t.tabIndex = 0; t.focus(); focusFile = t.dataset.file; } };
     if (e.altKey && (dir || e.key === 'Home' || e.key === 'End')) {
@@ -469,19 +493,20 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     if (k === 'z' && !e.shiftKey) { e.preventDefault(); undo(); } else if ((k === 'z' && e.shiftKey) || k === 'y') { e.preventDefault(); redo(); }
   });
 
-  // ---------- Влачене (мишка: от самата снимка; докосване: от дръжката ⠿ или след задържане върху снимката) ----------
+  // ---------- Влачене (мишка: от снимката, от празно място в картата или от дръжката ⠿; докосване: от дръжката или след задържане) ----------
   let drag = null;
+  // маркерът е тънка лента в абсолютна позиция – не заема клетка в мрежата, затова картите не се разместват под показалеца
   const marker = el('li', { class: 'vmarker', 'aria-hidden': 'true' });
   let ghost = null;
   grid.addEventListener('pointerdown', (e) => {
     const li = e.target.closest('.vcard'); if (!li) return;
-    if (e.target.closest('button:not(.vhandle), input, a')) return;            // бутоните и отметката не започват влачене
+    if (e.target.closest('button:not(.vhandle), input, a, select, textarea, label')) return; // бутоните и отметката не започват влачене
     if (e.pointerType === 'mouse' && e.button !== 0) return;
     const onHandle = !!e.target.closest('.vhandle'); const onImg = !!e.target.closest('.vimg');
-    if (!onHandle && !onImg) return;
+    if (e.pointerType !== 'mouse' && !onHandle && !onImg) return;                // докосване на текста в картата = превъртане на страницата
     const f = li.dataset.file;
-    drag = { pending: true, f, li, x: e.clientX, y: e.clientY, id: e.pointerId, touch: e.pointerType !== 'mouse', onHandle, t0: Date.now() };
-    if (onHandle) e.preventDefault();
+    drag = { pending: true, f, li, x: e.clientX, y: e.clientY, id: e.pointerId, touch: e.pointerType !== 'mouse', onHandle, onImg, mod: e.ctrlKey || e.metaKey, shift: e.shiftKey, t0: Date.now() };
+    if (onHandle || (!onImg && !drag.touch)) e.preventDefault();                 // без маркиране на текст при влачене от картата
     if (drag.touch && !onHandle) drag.hold = setTimeout(() => { if (drag?.pending) { drag.armed = true; li.classList.add('armed'); navigator.vibrate?.(15); } }, 380);
   });
   function begin() {
@@ -511,6 +536,13 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
   /** Мястото за пускане според показалеца (индекс сред неподвижните снимки) и видимият маркер. */
   function place() {
     const { cx, cy } = drag;
+    // показалецът извън галерията (странично меню, заглавие, друга част от страницата) → няма място за пускане: пускането отказва
+    // над галерията или в зоните за автоматично превъртане (горе/долу на екрана) пускането остава валидно (в началото/края)
+    const g = grid.getBoundingClientRect(); const zone = Math.min(90, window.innerHeight / 6);
+    if (cx < g.left - 24 || cx > g.right + 24 || (cy > g.bottom + 48 && cy < window.innerHeight - zone)) {
+      drag.target = null; marker.remove(); ghost?.classList.add('out'); return;
+    }
+    ghost?.classList.remove('out');
     const items = [...grid.querySelectorAll('.vcard:not(.dragging)')];
     let target = items.length;
     for (let k = 0; k < items.length; k++) {
@@ -519,7 +551,12 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     }
     if (target === drag.target && marker.isConnected) return;
     drag.target = target;
-    marker.remove(); if (items[target]) items[target].before(marker); else grid.append(marker);
+    // лентата стои в процепа преди целевата карта (или след последната) – в координатите на галерията
+    const ref = items[target] ?? items[items.length - 1]; if (!ref) { marker.remove(); return; }
+    const r = ref.getBoundingClientRect(); const gap = parseFloat(getComputedStyle(grid).columnGap) || 14;
+    const x = (items[target] ? r.left - gap / 2 : r.right + gap / 2) - g.left;
+    Object.assign(marker.style, { left: `${x - 3}px`, top: `${r.top - g.top}px`, height: `${r.height}px` });
+    if (!marker.isConnected) grid.append(marker);
   }
   /** Превъртане, докато показалецът стои до горния или долния край (без да се мърда). */
   function edgeScroll() {
@@ -533,18 +570,24 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     if (!drag) return;
     clearTimeout(drag.hold); drag.li.classList.remove('armed'); cancelAnimationFrame(drag.raf);
     const d = drag; drag = null;
-    if (d.pending) { // щракване без влачене: снимка → преглед
-      if (!cancel && !d.onHandle && Date.now() - d.t0 < 600 && !d.armed) viewer(d.f);
-      else if (d.armed) toggle(d.f); // задържане без местене на докосване → избор
+    if (d.pending) { // щракване без влачене
+      if (cancel) return;
+      if (d.mod) toggle(d.f);                                  // Ctrl/Cmd + щракване → добавя/маха от избора
+      else if (d.shift) toggle(d.f, 'range');                  // Shift + щракване → поредица
+      else if (d.armed) toggle(d.f);                           // задържане без местене на докосване → избор
+      else if (d.onImg && Date.now() - d.t0 < 600) viewer(d.f); // снимка → преглед
       return;
     }
     marker.remove(); ghost?.remove(); ghost = null; document.body.classList.remove('gal-dragging');
     grid.querySelectorAll('.dragging').forEach((x) => x.classList.remove('dragging'));
-    if (cancel || d.target == null) { say('Преместването е отказано.'); return; }
+    if (cancel || d.target == null) { say('Преместването е отказано.'); if (!cancel) toast('Пуснахте снимката извън галерията – редът не е променен.'); return; }
     // target е индекс сред неподвижните снимки – точно това очаква moveGroup
     moveGroup(d.files, d.target);
   };
-  grid.addEventListener('pointerup', () => end(false));
+  window.addEventListener('pointerup', () => end(false));   // и когато бутонът е пуснат извън галерията
+  // докосване: след задържане (или от дръжката) пръстът мести снимката, а не превърта страницата – иначе браузърът
+  // поема жеста (touch-action: pan-y) и прекъсва влаченето при преминаване към друг ред
+  grid.addEventListener('touchmove', (e) => { if (drag && (drag.armed || drag.onHandle || !drag.pending)) e.preventDefault(); }, { passive: false });
   grid.addEventListener('pointercancel', () => end(true));
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && drag && !drag.pending) end(true); });
   grid.addEventListener('dragstart', (e) => e.preventDefault());

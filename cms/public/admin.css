@@ -215,7 +215,7 @@ body.gal-dragging .gcard { cursor: grabbing; }
 .gal-save[data-state='error'] { background: var(--bad-bg); color: var(--bad); } .gal-save[data-state='error']::before { content: '!'; }
 .gal-selbar { position: sticky; top: .5rem; z-index: 6; display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .5rem; padding: .6rem .8rem; margin-bottom: .75rem; background: var(--surface); border: 2px solid var(--accent); border-radius: var(--radius); box-shadow: var(--shadow); }
 .gal-selbar strong { margin-right: .5rem; }
-.vgal { --min: 230px; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(var(--min), 100%), 1fr)); gap: 14px; }
+.vgal { --min: 230px; position: relative; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(var(--min), 100%), 1fr)); gap: 14px; }
 .vgal[data-size='s'] { --min: 160px; } .vgal[data-size='l'] { --min: 330px; }
 .vcard { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; container-type: inline-size; gap: .35rem; padding: .5rem; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; outline: none; transition: box-shadow .12s, border-color .12s; }
 .vcard:focus-visible { box-shadow: 0 0 0 3px var(--copper); }
@@ -236,13 +236,21 @@ body.gal-dragging .gcard { cursor: grabbing; }
 .vacts { display: grid; grid-template-columns: 1fr 1fr auto; gap: .3rem; }
 .vbtn { min-height: 40px; padding: .3rem .5rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 8px; font: 600 .85rem var(--font); cursor: pointer; white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; display: inline-flex; align-items: center; justify-content: center; gap: .3rem; }
 .vbtn:hover { background: var(--surface-2); }
-.vbtn[aria-pressed='true'] { background: var(--copper); border-color: var(--copper); color: #fff; }
+.vbtn[aria-pressed='true'] { background: #8a5428; border-color: #8a5428; color: #fff; } /* по-тъмна мед: контраст с белия надпис ≈ 6:1 (WCAG AA) */
 .vbtn.danger { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 40%, var(--line)); }
 .vbtn.danger:hover { background: var(--bad-bg); }
 .vgal[data-size='s'] .vbtn { font-size: .78rem; padding: .25rem .35rem; }
 .vbtn .vi { font-size: 1rem; line-height: 1; }
-@container (max-width: 260px) { .vbtn .vl { display: none; } .vacts { grid-template-columns: repeat(3, 1fr); } .vbtn .vi { font-size: 1.15rem; } }
-.vmarker { list-style: none; border-radius: 12px; border: 3px dashed var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); min-height: 120px; }
+/* тясна карта: иконата над надписа (надписът остава видим); само в много тясна карта остава иконата, а името е в aria-label и title */
+@container (max-width: 270px) { .vacts { grid-template-columns: repeat(3, 1fr); } .vbtn { flex-direction: column; gap: 0; min-height: 44px; padding: .2rem .25rem; font-size: .72rem; } .vbtn .vi { font-size: 1.05rem; } }
+@container (max-width: 175px) { .vbtn .vl { display: none; } .vbtn .vi { font-size: 1.15rem; } }
+/* мястото за пускане: тънка лента в процепа между картите (абсолютна – не разбутва мрежата) */
+.vmarker { position: absolute; z-index: 5; width: 6px; border-radius: 3px; background: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 25%, transparent); pointer-events: none; list-style: none; }
+.vmarker::before, .vmarker::after { content: ''; position: absolute; left: -5px; width: 16px; height: 16px; border-radius: 50%; background: var(--accent); }
+.vmarker::before { top: -8px; } .vmarker::after { bottom: -8px; }
+.vghost.out { opacity: .55; filter: grayscale(1); outline: 3px dashed var(--bad); }
+.vcard { user-select: none; -webkit-user-select: none; cursor: grab; }
+.vcard :is(button, input, a) { cursor: pointer; }
 .vghost { position: fixed; left: 0; top: 0; z-index: 80; pointer-events: none; width: 140px; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,.35); opacity: .92; }
 .vghost img { width: 100%; display: block; }
 .vghost span { position: absolute; right: 6px; top: 6px; background: var(--accent); color: var(--accent-ink); border-radius: 999px; padding: 0 .5rem; font-weight: 700; }

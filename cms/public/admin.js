@@ -6,7 +6,7 @@ export class ApiError extends Error {
 }
 
 /** JSON заявка към API-то. Хвърля ApiError със съобщение на български. */
-export async function api(url, { method = 'POST', json, form, signal } = {}) {
+export async function api(url, { method = 'POST', json, form, signal, keepOn401 = false } = {}) {
   const headers = { 'x-csrf-token': csrf() };
   let body;
   if (form) body = form; else if (json !== undefined) { headers['content-type'] = 'application/json'; body = JSON.stringify(json); }
@@ -15,7 +15,8 @@ export async function api(url, { method = 'POST', json, form, signal } = {}) {
   catch (e) { throw new ApiError('Няма връзка със сървъра.', null, 0); }
   let data = null;
   try { data = await res.json(); } catch { /* не е JSON */ }
-  if (res.status === 401) { location.href = '/admin/login?next=' + encodeURIComponent(location.pathname); throw new ApiError('Сесията е изтекла.', data, 401); }
+  // keepOn401: страницата остава (незаписаните промени не се губят), а извикващият показва как да се влезе отново
+  if (res.status === 401) { if (!keepOn401) location.href = '/admin/login?next=' + encodeURIComponent(location.pathname); throw new ApiError('Сесията е изтекла.', data, 401); }
   if (!res.ok) throw new ApiError(data?.error || `Грешка ${res.status}`, data, res.status);
   return data;
 }

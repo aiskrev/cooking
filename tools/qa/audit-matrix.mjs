@@ -53,6 +53,10 @@ const R = [
   ['REQ-38-01', '§38', 'Журнал на действията със снимки', ['AUDIT-001']],
   ['REQ-39-01', '§39', 'Производителност (50 снимки, автоматичен запис, търсене)', ['PERF-001', 'PERF-002', 'PERF-003']],
   ['REQ-40-01', '§40', 'Предварителен преглед BG/EN в реда на галерията', ['PREV-001']],
+  ['REQ-42-01', '§42', 'Резервно копие и възстановяване: ред, роли и снимки като преди', ['BACKUP-MUTATE', 'BACKUP-ORDER', 'BACKUP-ROLES', 'BACKUP-IMAGES']],
+  ['REQ-43-01', '§43', 'Сценарий на собственика (44 стъпки) през видимия интерфейс', ['OWNER-UI', 'OWNER-INTEGRITY']],
+  ['REQ-43-02', '§43', '60-стъпковият сценарий от v5 (автоматичните проверки на галерията, 3 повторения)', ['E2E-GALLERY']],
+  ['REQ-47-01', '§47', 'Стейджинг: публикуване и публичните страници BG/EN с очаквания ред, заглавна и герой', ['OWNER-STAGING']],
   ['REQ-41-01', '§41', 'Целостта на данните след всички действия (валидатор, препратки, номера)', ['INTEGRITY-RECIPES', 'VALIDATE']],
 ];
 
@@ -67,10 +71,31 @@ for (const f of fs.readdirSync(dir).filter((x) => /^integrity-run\d+\.json$/.tes
   const push = (id, ok) => { const a = results.get(id) ?? []; a.push(ok ? 'PASS' : 'FAIL'); results.set(id, a); };
   push('INTEGRITY-ORIGINALS', j.originals.changed.length === 0);
   push('INTEGRITY-RECIPES', j.problems.length === 0);
-  push('INTEGRITY-EN', !Object.values(j.recipes).some((x) => x.en && (!x.en.keysMatch || !x.en.orderMatch)));
+  push('INTEGRITY-EN', !Object.values(j.recipes).some((x) => x.en && ('keysMatch' in x.en ? !x.en.keysMatch || !x.en.orderMatch : x.en.extraInEn.length || !x.en.orderMatch)));
 }
 for (const f of fs.readdirSync(dir).filter((x) => /^validate-run\d+\.txt$/.test(x))) {
   const t = fs.readFileSync(path.join(dir, f), 'utf8'); const a = results.get('VALIDATE') ?? []; a.push(/грешки: 0/.test(t) ? 'PASS' : 'FAIL'); results.set('VALIDATE', a);
+}
+// по избор: папка от run-v5-staging.sh (сценарий на собственика §43, стейджинг §47, резервно копие §42)
+const stage = process.argv[4];
+if (stage && fs.existsSync(stage)) {
+  const push = (id, st) => { const a = results.get(id) ?? []; a.push(st); results.set(id, a); };
+  for (const ph of ['owner1', 'owner2']) {
+    const f = path.join(stage, `owner-${ph}.json`); if (!fs.existsSync(f)) continue;
+    for (const s of JSON.parse(fs.readFileSync(f, 'utf8'))) push(s.step >= 36 && s.step <= 40 ? 'OWNER-STAGING' : 'OWNER-UI', s.status);
+  }
+  for (const ph of ['mutate', 'verify']) {
+    const f = path.join(stage, `staging-${ph}.json`); if (!fs.existsSync(f)) continue;
+    for (const s of JSON.parse(fs.readFileSync(f, 'utf8'))) push(s.id, s.status);
+  }
+  const oi = path.join(stage, 'owner-integrity.json');
+  if (fs.existsSync(oi)) { const j = JSON.parse(fs.readFileSync(oi, 'utf8')); push('OWNER-INTEGRITY', j.originals.changed.length === 0 && j.problems.length === 0 ? 'PASS' : 'FAIL'); }
+}
+// автоматичните браузърни проверки на галерията (e2e-v5-gallery.mjs, 3 повторения)
+for (let k = 1; k <= 3; k++) {
+  const f = `docs/admin/v5/evidence/v5-gallery-run${k}.json`; if (!fs.existsSync(f)) continue;
+  const j = JSON.parse(fs.readFileSync(f, 'utf8')); const list = j.results ?? j; const a = results.get('E2E-GALLERY') ?? [];
+  a.push(Array.isArray(list) && list.length && list.every((x) => x.ok ?? x.status === 'PASS') ? 'PASS' : 'FAIL'); results.set('E2E-GALLERY', a);
 }
 const statusOf = (tests) => {
   const all = tests.flatMap((t) => results.get(t) ?? []);
