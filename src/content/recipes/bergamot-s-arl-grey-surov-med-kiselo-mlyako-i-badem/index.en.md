@@ -1,7 +1,7 @@
 ---
-title: Bergamot with Earl Grey, Raw Honey, Cultured Yogurt and Almond
+title: Bergamot with Earl Grey, Raw Honey, Yogurt and Almond
 description: Bergamot curd, a white-chocolate mousse infused with Earl Grey, honey yogurt sorbet, dots of raw honey and a thin almond crisp.
-intro: Sharp bergamot acidity meets the tannins of Earl Grey and the dairy freshness of cultured yogurt. Honey connects the flavours while crisp almond provides contrast.
+intro: Sharp bergamot acidity meets the tannins of Earl Grey and the dairy freshness of yogurt. Honey connects the flavours while crisp almond provides contrast.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -99,7 +99,7 @@ ingredients:
         amount: 8
         unit: g
         scale: true
-      - name: thick cultured yogurt
+      - name: thick yogurt
         amount: 300
         unit: g
         scale: true
@@ -166,7 +166,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "21a496a8b9363e1e"
+  sourceHash: "ef1c41f85d662af1"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

@@ -213,7 +213,7 @@ storage: Keeps in the refrigerator for up to 3 days. Reheat gently with a spoonf
 allergens: []
 translation:
   status: published
-  sourceHash: 1d851c7c9e88308f
+  sourceHash: c5d0608b9db57fb1
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

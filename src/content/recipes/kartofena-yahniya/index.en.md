@@ -110,7 +110,7 @@ storage: Up to 3 days in the refrigerator. Reheat under a lid over low heat.
 allergens: []
 translation:
   status: published
-  sourceHash: 69816171adfe8165
+  sourceHash: c5e1550ab726e35a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

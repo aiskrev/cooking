@@ -1,7 +1,7 @@
 ---
-title: Wild Blueberry with Lavender, Rye, Brown Butter and Cultured Cream
-description: Compote and fresh wild blueberries, crisp rye crumble with brown butter, cultured-cream ice cream with a barely perceptible lavender note and drops of brown butter.
-intro: Sweet-tart blueberries meet the gently fermented freshness of cultured cream. Rye and brown butter contribute roasted depth while lavender remains almost imperceptible.
+title: Wild Blueberry with Lavender, Rye, Brown Butter and Soured Cream
+description: Compote and fresh wild blueberries, crisp rye crumble with brown butter, soured-cream ice cream with a barely perceptible lavender note and drops of brown butter.
+intro: Sweet-tart blueberries meet the gently fermented freshness of soured cream. Rye and brown butter contribute roasted depth while lavender remains almost imperceptible.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -55,8 +55,8 @@ photos:
     session: Photo session 7 (November 2026)
   06-divi-stapka-6.webp:
     order: 6
-    alt: "Wild blueberry with lavender and rye: Cultured-cream ice cream"
-    caption: Cultured-cream ice cream
+    alt: "Wild blueberry with lavender and rye: Soured-cream ice cream"
+    caption: Soured-cream ice cream
     session: Photo session 7 (November 2026)
   07-divi-stapka-7.webp:
     order: 9
@@ -75,14 +75,14 @@ photos:
     session: Photo session 7 (November 2026)
   10-gotovo-yastie.webp:
     order: 1
-    alt: "Wild blueberry with lavender and rye: The finished dessert: blueberries, rye crumble and cultured-cream ice cream"
-    caption: "The finished dessert: blueberries, rye crumble and cultured-cream ice cream"
+    alt: "Wild blueberry with lavender and rye: The finished dessert: blueberries, rye crumble and soured-cream ice cream"
+    caption: "The finished dessert: blueberries, rye crumble and soured-cream ice cream"
     session: Photo session 7 (November 2026)
 mise:
   - Weigh the lavender precisely – 0.2 g is a very small amount.
   - Heat the oven to 170 °C and line a tray with paper.
   - Chill the ice-cream container in the freezer.
-technique: A briefly cooked compote of half the blueberries with honey; brown butter; a crisp rye-flour crumble; ice cream or semifreddo of cultured cream with a barely perceptible lavender note.
+technique: A briefly cooked compote of half the blueberries with honey; brown butter; a crisp rye-flour crumble; ice cream or semifreddo of soured cream with a barely perceptible lavender note.
 temperature: The compote cooks only briefly – about 3–5 minutes. The butter browns over a medium heat for about 5 minutes until it smells nutty. The crumble bakes for about 15–20 minutes at 170 °C. The ice cream freezes for about 4 hours, stirred every 30 minutes without a machine.
 balance: The acidity of the blueberries and cream balances the sweetness of the honey; rye and brown butter add roasted depth, and the lavender is only a hint.
 ingredients:
@@ -91,7 +91,7 @@ ingredients:
         amount: 300
         unit: g
         scale: true
-      - name: cultured cream
+      - name: soured cream
         amount: 200
         unit: ml
         scale: true
@@ -139,10 +139,10 @@ steps:
     time: 25
     photo: 05-divi-stapka-5.webp
   - title: Frozen element
-    text: Very lightly infuse the cultured cream with lavender, strain and freeze as ice cream or semifreddo.
+    text: Very lightly infuse the soured cream with lavender, strain and freeze as ice cream or semifreddo.
     photo: 06-divi-stapka-6.webp
   - title: Serve
-    text: Arrange compote, fresh berries and rye crumble. Add a small quenelle of the frozen cultured cream and a few drops of brown butter.
+    text: Arrange compote, fresh berries and rye crumble. Add a small quenelle of the frozen soured cream and a few drops of brown butter.
     photo: 07-divi-stapka-7.webp
 tips:
   - If “lavender” is the first word that comes to mind when tasting, too much has already been used.
@@ -158,7 +158,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "e9da24f686ae06b0"
+  sourceHash: "21da6b3abe58672c"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

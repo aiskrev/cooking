@@ -1,6 +1,6 @@
 ---
-title: Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey
-description: Slowly poached and briefly roasted quince, cultured-yogurt mousse with honey, hazelnut praline and drops of chamomile syrup.
+title: Quince with Chamomile, Hazelnut, Yogurt and Honey
+description: Slowly poached and briefly roasted quince, yogurt mousse with honey, hazelnut praline and drops of chamomile syrup.
 intro: Long poaching transforms hard quince into translucent aromatic fruit. Yogurt contributes acidity, hazelnut roasted depth and chamomile and honey provide a delicate floral background.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
@@ -81,22 +81,22 @@ photos:
     session: Photo session 7 (November 2026)
   11-dopalnitelen-2.webp:
     order: 6
-    alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: The ingredients laid out for cooking"
+    alt: "Quince with Chamomile, Hazelnut, Yogurt and Honey: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-3.webp:
     order: 7
-    alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: The ingredients laid out for cooking (2)"
+    alt: "Quince with Chamomile, Hazelnut, Yogurt and Honey: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   13-dopalnitelen-4.webp:
     order: 8
-    alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: An additional frame from the preparation"
+    alt: "Quince with Chamomile, Hazelnut, Yogurt and Honey: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   14-dopalnitelen-5.webp:
     order: 9
-    alt: "Quince with Chamomile, Hazelnut, Cultured Yogurt and Honey: The ingredients laid out for cooking (3)"
+    alt: "Quince with Chamomile, Hazelnut, Yogurt and Honey: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"
 mise:
@@ -119,7 +119,7 @@ ingredients:
         amount: 100
         unit: g
         scale: true
-      - name: thick cultured yogurt
+      - name: thick yogurt
         amount: 300
         unit: g
         scale: true
@@ -180,7 +180,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "51fc1d7ec4ced60f"
+  sourceHash: "5749fd47e6bb57f9"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

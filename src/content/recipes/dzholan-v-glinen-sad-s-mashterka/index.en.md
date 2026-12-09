@@ -106,7 +106,7 @@ storage: Up to 3 days in the refrigerator; reheat covered in the oven.
 allergens: []
 translation:
   status: published
-  sourceHash: d66bfc296b0dad0f
+  sourceHash: 39ea4fd85f31c940
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

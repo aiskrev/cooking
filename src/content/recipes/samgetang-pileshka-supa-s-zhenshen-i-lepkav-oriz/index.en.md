@@ -125,7 +125,7 @@ tips:
 allergens: []
 translation:
   status: published
-  sourceHash: a2a708020b236e76
+  sourceHash: 80dbe0ea6e71a468
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

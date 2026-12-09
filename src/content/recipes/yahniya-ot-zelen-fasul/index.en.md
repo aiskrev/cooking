@@ -158,7 +158,7 @@ storage: Up to 3 days in the refrigerator, in a closed container.
 allergens: []
 translation:
   status: published
-  sourceHash: b0f9ed4f18666fb1
+  sourceHash: 37d928ab565bbeb8
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

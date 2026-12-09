@@ -1,7 +1,7 @@
 ---
-title: Arctic Char with Cucumber, Dill, Cultured Whey and Roe
-description: Arctic char cooked skin-side down to 63 °C, with cucumber ribbons and cylinders, a light cultured-whey and butter sauce, dill oil and roe.
-intro: Coral-coloured Arctic char remains succulent while cucumber adds chilled freshness and fermented dairy acidity from cultured whey makes the sauce almost weightless.
+title: Arctic Char with Cucumber, Dill, Fermented Whey and Roe
+description: Arctic char cooked skin-side down to 63 °C, with cucumber ribbons and cylinders, a light fermented-whey and butter sauce, dill oil and roe.
+intro: Coral-coloured Arctic char remains succulent while cucumber adds chilled freshness and the gentle tang of fermented whey makes the sauce almost weightless.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -80,27 +80,27 @@ photos:
     session: Photo session 7 (November 2026)
   11-dopalnitelen-3.webp:
     order: 5
-    alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: The ingredients laid out for cooking"
+    alt: "Arctic Char with Cucumber, Dill, Fermented Whey and Roe: The ingredients laid out for cooking"
     caption: "The ingredients laid out for cooking"
     session: "Additional session"
   12-dopalnitelen-4.webp:
     order: 6
-    alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: The ingredients laid out for cooking (2)"
+    alt: "Arctic Char with Cucumber, Dill, Fermented Whey and Roe: The ingredients laid out for cooking (2)"
     caption: "The ingredients laid out for cooking (2)"
     session: "Additional session"
   13-dopalnitelen-5.webp:
     order: 7
-    alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: An additional frame from the preparation"
+    alt: "Arctic Char with Cucumber, Dill, Fermented Whey and Roe: An additional frame from the preparation"
     caption: "An additional frame from the preparation"
     session: "Additional session"
   14-dopalnitelen-6.webp:
     order: 8
-    alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: The ingredients laid out for cooking (3)"
+    alt: "Arctic Char with Cucumber, Dill, Fermented Whey and Roe: The ingredients laid out for cooking (3)"
     caption: "The ingredients laid out for cooking (3)"
     session: "Additional session"
   15-dopalnitelen-7.webp:
     order: 14
-    alt: "Arctic Char with Cucumber, Dill, Cultured Whey and Roe: Making the sauce"
+    alt: "Arctic Char with Cucumber, Dill, Fermented Whey and Roe: Making the sauce"
     caption: "Making the sauce"
     session: "Additional session"
 mise:
@@ -118,7 +118,7 @@ ingredients:
       - name: cucumber
         amount: 1
         scale: true
-      - name: cultured whey
+      - name: fermented whey
         amount: 250
         unit: ml
         scale: true
@@ -179,7 +179,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "6886471128336c41"
+  sourceHash: "d18c9e087d1e75df"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

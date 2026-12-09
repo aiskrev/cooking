@@ -180,7 +180,7 @@ storage: Keeps in the refrigerator for up to 2 days; reheat covered with foil in
 allergens: []
 translation:
   status: published
-  sourceHash: b42bcc36b6d6ffe8
+  sourceHash: b074cdaf1adeffcb
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

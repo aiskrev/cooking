@@ -147,7 +147,7 @@ storage: Keeps in the refrigerator, covered with the dressing, for up to 3 days.
 allergens: []
 translation:
   status: published
-  sourceHash: ec4efc3d49ae99c8
+  sourceHash: 03c598bd487c995f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

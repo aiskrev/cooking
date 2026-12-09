@@ -175,7 +175,7 @@ storage: Roast lamb keeps in the refrigerator for up to 3 days; reheat covered i
 allergens: []
 translation:
   status: published
-  sourceHash: 3ee7709e07474690
+  sourceHash: 567749f9548bb9de
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

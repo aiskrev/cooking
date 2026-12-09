@@ -136,7 +136,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: e71978b3211e077a
+  sourceHash: 8ced79f6c76bcce4
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

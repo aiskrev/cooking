@@ -169,7 +169,7 @@ storage: Grilled meat keeps in the refrigerator for up to 2 days; reheat in the 
 allergens: []
 translation:
   status: published
-  sourceHash: e1e158aa094059cb
+  sourceHash: e0f8ac3a50eddaee
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

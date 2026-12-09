@@ -172,7 +172,7 @@ storage: Cooked kyufte keep in the refrigerator for up to 2 days; reheat in the 
 allergens: []
 translation:
   status: published
-  sourceHash: 353eb40e7ddfa432
+  sourceHash: b2d9bf84198141f8
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

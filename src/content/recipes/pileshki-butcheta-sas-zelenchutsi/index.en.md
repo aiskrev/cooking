@@ -120,7 +120,7 @@ storage: Up to 3 days in the refrigerator; the next day it is even tastier.
 allergens: []
 translation:
   status: published
-  sourceHash: 64dd7c2485830b8a
+  sourceHash: 1f9cfbde3aa7a07b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

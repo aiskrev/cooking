@@ -93,7 +93,7 @@ allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: 58dc26239a2dc3fe
+  sourceHash: 4af31db04f83a436
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -3,6 +3,7 @@ title: Sauerkraut Sarmi with Egg-and-Yogurt Liaison (Zastroyka)
 description: Sauerkraut sarmi with minced meat and rice, braised in a clay pot and served with a smooth liaison of egg and yogurt.
 intro: Cabbage sarmi are the winter of the Bulgarian table. The filling is fried beforehand, the sauerkraut leaves wrap it tightly, and the long, quiet cooking melds everything into one. The liaison is optional, but it makes them festive.
 date: 2026-11-18
+updated: 2026-12-08
 status: reconstruction
 review: true
 illustrative: true
@@ -24,23 +25,23 @@ difficulty: Advanced
 cover: 06-zelevi-stapka-6.webp
 photos:
   01-zelevi-stapka-1.webp:
-    order: 2
+    order: 7
     alt: "Sauerkraut sarmi: The ingredients for the cabbage sarmi"
     caption: The ingredients for the cabbage sarmi
   02-zelevi-stapka-2.webp:
-    order: 3
+    order: 6
     alt: "Sauerkraut sarmi: Preparing the filling"
     caption: Preparing the filling
   03-zelevi-stapka-3.webp:
-    order: 4
+    order: 5
     alt: "Sauerkraut sarmi: Rolling a cabbage sarma"
     caption: Rolling a cabbage sarma
   04-zelevi-stapka-4.webp:
-    order: 6
+    order: 4
     alt: "Sauerkraut sarmi: Pouring the liquid into the clay pot"
     caption: Pouring the liquid into the clay pot
   05-zelevi-stapka-5.webp:
-    order: 5
+    order: 3
     alt: "Sauerkraut sarmi: Whisking the liaison"
     caption: Whisking the liaison
   06-zelevi-stapka-6.webp:
@@ -48,7 +49,7 @@ photos:
     alt: "Sauerkraut sarmi: The finished cabbage sarmi with the liaison"
     caption: The finished cabbage sarmi with the liaison
   07-dopalnitelen-1.webp:
-    order: 7
+    order: 2
     alt: "Sauerkraut sarmi: Cabbage sarmi with liaison and paprika (second photo session)"
     caption: Cabbage sarmi with liaison and paprika (second photo session)
     session: Photo session 2 (May–June 2026)
@@ -156,7 +157,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 23b4552f5e0e4fd1
+  sourceHash: 571506751a7c6704
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

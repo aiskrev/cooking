@@ -1,7 +1,7 @@
 ---
-title: Plum with Sake, Shiso, Almond and Cultured Cream
-description: Roasted plums and plums poached in sake syrup, almond praline, cultured-cream ice cream and finely sliced shiso.
-intro: Roasted plum offers concentrated sweetness while poached fruit retains juice and structure. Sake and shiso provide delicate Japanese aroma and almond and cultured cream bring richness.
+title: Plum with Sake, Shiso, Almond and Soured Cream
+description: Roasted plums and plums poached in sake syrup, almond praline, soured-cream ice cream and finely sliced shiso.
+intro: Roasted plum offers concentrated sweetness while poached fruit retains juice and structure. Sake and shiso provide delicate Japanese aroma and almond and soured cream bring richness.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -30,8 +30,8 @@ cover: 09-gotovo-yastie.webp
 photos:
   01-sliva-stapka-1.webp:
     order: 2
-    alt: "Plum with sake and shiso: The ingredients: plums, sake, shiso, almonds and cultured cream"
-    caption: "The ingredients: plums, sake, shiso, almonds and cultured cream"
+    alt: "Plum with sake and shiso: The ingredients: plums, sake, shiso, almonds and soured cream"
+    caption: "The ingredients: plums, sake, shiso, almonds and soured cream"
     session: Photo session 7 (November 2026)
   02-sliva-stapka-2.webp:
     order: 3
@@ -50,8 +50,8 @@ photos:
     session: Photo session 7 (November 2026)
   05-sliva-stapka-5.webp:
     order: 6
-    alt: "Plum with sake and shiso: Almond praline and cultured-cream ice cream"
-    caption: Almond praline and cultured-cream ice cream
+    alt: "Plum with sake and shiso: Almond praline and soured-cream ice cream"
+    caption: Almond praline and soured-cream ice cream
     session: Photo session 7 (November 2026)
   06-sliva-stapka-6.webp:
     order: 9
@@ -75,14 +75,14 @@ photos:
     session: Photo session 7 (November 2026)
   10-dopalnitelen-3.webp:
     order: 8
-    alt: "Plum with Sake, Shiso, Almond and Cultured Cream: Straining the green sauce"
+    alt: "Plum with Sake, Shiso, Almond and Soured Cream: Straining the green sauce"
     caption: "Straining the green sauce"
     session: "Additional session"
 mise:
   - Wash the plums and set aside four for roasting and four for poaching.
   - Pat the shiso leaves dry.
   - Chill the ice-cream container in the freezer.
-technique: Roasting halved plums with sugar; poaching in a light sake syrup; almond praline; ice cream from lightly sweetened cultured cream.
+technique: Roasting halved plums with sugar; poaching in a light sake syrup; almond praline; ice cream from lightly sweetened soured cream.
 temperature: The plums roast for about 20 minutes at 180 °C. Poaching is over a low heat for about 8–10 minutes, without the syrup boiling. The ice cream freezes for about 4 hours, stirred every 30 minutes without a machine.
 balance: The acidity of plum and lemon balances the sweetness of the praline, and the cream rounds everything off. Shiso adds a fresh herbal aroma.
 ingredients:
@@ -102,7 +102,7 @@ ingredients:
         amount: 100
         unit: g
         scale: true
-      - name: cultured cream
+      - name: soured cream
         amount: 250
         unit: ml
         scale: true
@@ -135,7 +135,7 @@ steps:
     time: 10
     photo: 04-sliva-stapka-4.webp
   - title: Almond and cream
-    text: Toast the almonds and prepare praline. Freeze lightly sweetened cultured cream into ice cream.
+    text: Toast the almonds and prepare praline. Freeze lightly sweetened soured cream into ice cream.
     photo: 05-sliva-stapka-5.webp
   - title: Serve
     text: Combine roasted and poached plum, almond praline and ice cream. Add a little sake syrup and very finely sliced shiso.
@@ -154,7 +154,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "8dca2160ebf062b8"
+  sourceHash: "94618523aa80e45c"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01
