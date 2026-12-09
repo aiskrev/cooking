@@ -17,7 +17,7 @@ export const YEAR_MODES = ['none', 'single', 'range'];
 
 /**
  * Роли на публичните изображения и най-голямата дълга страна (px), която се разпространява.
- * Начални стойности за преглед от собственика – НЕ са окончателни. Никога не се увеличава над оригинала.
+ * Одобрени от собственика на 09.12.2026 (решение D – препоръката от docs/image-protection/14). Никога не се увеличава над оригинала.
  */
 export const ROLES = {
   hero: { label: 'Герой/заглавна', maxLongEdge: 1600 },
@@ -32,7 +32,7 @@ export const ROLES = {
 };
 export const DEFAULT_ROLE = 'gallery';
 
-/** Под тази ширина (px) на резултата се ползва само монограмата (текстът не се чете). Емпирична начална стойност. */
+/** Под тази ширина (px) на резултата се ползва само монограмата (текстът не се чете). Одобрено на 09.12.2026. */
 export const MONOGRAM_ONLY_BELOW = 700;
 
 export const DEFAULT_SETTINGS = Object.freeze({
@@ -43,7 +43,7 @@ export const DEFAULT_SETTINGS = Object.freeze({
   insetPct: 4, // отстъп от ръба, % от по-късата страна
   primaryOpacity: 0.28, // одобрено от собственика: вариант C, 0.28
   secondaryEnabled: true,
-  secondaryOpacity: 0.08,
+  secondaryOpacity: 0.08, // одобрено (решение C): вторичен знак включен, 0.08–0.10
   scale: 1,
   adaptiveContrast: true,
   mode: 'auto', // auto = избор по яркостта на мястото; light/dark = принудително
@@ -51,11 +51,11 @@ export const DEFAULT_SETTINGS = Object.freeze({
   monogramText: 'МК',
   domainLabel: 'recipes.ai-commercestudio.com',
   // Носител на авторските права: САМО когато е изрично зададен от собственика. Празно = без „©“ (не се измисля носител).
-  copyrightHolder: '',
+  copyrightHolder: '', // решение E (09.12.2026): празно, докато собственикът не въведе потвърдено име/фирма
   copyrightYearMode: 'none',
   copyrightYearStart: null,
   socialOpacityBoost: 1.3, // социалните изображения са с малко по-силен знак
-  printOpacityFactor: 1, // 1 = непроменен при печат (препоръка)
+  printOpacityFactor: 1, // 1 = непроменен знак при печат (одобрено 09.12.2026)
   roleMax: Object.fromEntries(Object.entries(ROLES).map(([k, v]) => [k, v.maxLongEdge])),
 });
 
