@@ -14,6 +14,7 @@ import { thumbnail, quotaUsed, mediaFor } from '../lib/media.mjs';
 import { permissionsOf, ROLES } from '../lib/rbac.mjs';
 import { healthWarnings } from '../lib/reports.mjs';
 import { categoryList } from '../lib/categories.mjs';
+import { pendingChanges, listTrashedRecipes } from '../lib/lifecycle.mjs';
 import { commentCounts, listAdminComments, ratingOverview, ratingsFor, STATUS_BG } from '../lib/community.mjs';
 
 const SITE_STATE = {
@@ -54,23 +55,25 @@ export function registerPages(app, ctx) {
     const counts = commentCounts(ctx);
     const rating = ratingOverview(ctx);
     const rel = currentRelease(ctx);
-    const pending = rows.filter((r) => r.site === 'pending' || r.site === 'removing');
+    const pend = pendingChanges(ctx); // включва и рецептите в кошчето, които още са на сайта
+    const trashed = listTrashedRecipes(ctx).length;
+    const lastDraft = [...rows].filter((r) => r.publication === 'draft').sort((a, b) => b.updatedMs - a.updatedMs)[0];
     const recent = [...rows].sort((a, b) => b.updatedMs - a.updatedMs).slice(0, 8);
     const recentComments = listAdminComments(ctx, { status: '', per: 5 }).rows;
     const review = rows.filter((r) => r.review || r.status === 'review' || r.status === 'incomplete').length;
     const stat = (n, l) => `<div class="stat"><div class="n">${n}</div><div class="l">${esc(l)}</div></div>`;
     const body = `
-<div class="page-head"><h1>Табло</h1><div class="btn-row"><a class="btn" href="/admin/recipes/new">Нова рецепта</a><a class="btn secondary" href="/admin/publish">Публикуване</a><a class="btn secondary" href="/admin/media/library">Качи снимки</a><a class="btn secondary" href="/admin/cuisines">Кухни</a><a class="btn secondary" href="/admin/backups">Резервно копие</a></div></div>
+<div class="page-head"><h1>Табло</h1><div class="btn-row"><a class="btn" href="/admin/recipes/new">Добави рецепта</a><a class="btn secondary" href="/admin/recipes">Намери рецепта</a>${lastDraft ? `<a class="btn secondary" href="/admin/recipes/${esc(lastDraft.slug)}/edit">Продължи чернова</a>` : ''}<a class="btn secondary" href="/admin/media/library">Снимки</a><a class="btn secondary" href="/admin/publish">${pend.total ? `Публикувай промените (${pend.total})` : 'Публикуване'}</a><a class="btn secondary" href="/admin/recipes/trash">Кошче${trashed ? ` (${trashed})` : ''}</a><a class="btn secondary" href="/admin/backups">Резервно копие</a></div></div>
 <section class="stats" aria-label="Обобщение">
   ${stat(rows.length, 'Рецепти общо')}${stat(rows.filter((r) => r.publication === 'published').length, 'Публикувани')}
-  ${stat(rows.filter((r) => r.publication === 'draft').length, 'Чернови')}${stat(review, 'За редакторски преглед')}
+  ${stat(rows.filter((r) => r.publication === 'draft').length, 'Чернови')}${stat(rows.filter((r) => r.publication === 'archived').length, 'Архивирани')}${stat(trashed, 'В кошчето')}${stat(pend.total, 'Чакащи промени за сайта')}${stat(review, 'За редакторски преглед')}
   ${stat(rows.filter((r) => { const t = readTranslation(ctx, r.slug); return t && !t.error && t.data.translation?.status === 'published'; }).length, 'Публикувани преводи (EN)')}${stat(rows.reduce((n, r) => n + r.photos, 0), 'Качени снимки')}${stat(counts.pending, 'Коментари за одобрение')}
   ${stat(rating.total.count ? `${String(rating.total.average).replace('.', ',')} ★ <span class="small muted">(${rating.total.count})</span>` : '—', rating.total.count ? 'Средна оценка от посетители' : 'Още няма оценки')}
 </section>
 ${(() => { const w = healthWarnings(ctx); return w.length ? `<section class="card" aria-labelledby="h-warn"><h2 id="h-warn">Какво изисква внимание</h2><ul>${w.map((x) => `<li>${badge(x.level === 'bad' ? 'Важно' : 'Внимание', x.level)} <a href="${esc(x.href)}">${esc(x.msg)}</a></li>`).join('')}</ul></section>` : '<section class="card"><h2>Какво изисква внимание</h2><p class="muted">Няма открити проблеми.</p></section>'; })()}
 <section class="card" aria-labelledby="h-site"><h2 id="h-site">Сайт</h2>
   <p>Текуща публикувана версия: <strong>${rel ? esc(rel.id) : 'няма'}</strong>${rel?.created_at ? ` · ${fmtDate(rel.created_at)}` : ''}.</p>
-  ${pending.length ? notice('warn', `<strong>${plural(pending.length, 'рецепта чака', 'рецепти чакат')} публикуване на сайта:</strong> ${pending.slice(0, 6).map((r) => `<a href="/admin/recipes/${esc(r.slug)}/edit">${esc(r.title)}</a>`).join(', ')}${pending.length > 6 ? ' …' : ''}`) : '<p class="muted">Няма непубликувани промени.</p>'}
+  ${pend.total ? notice('warn', `<strong>${plural(pend.total, 'промяна чака', 'промени чакат')} публикуване на сайта:</strong> нови ${pend.added.length + pend.restored.length}, обновени ${pend.updated.length}, за сваляне ${pend.removed.length}. ${[...pend.added, ...pend.restored, ...pend.updated, ...pend.removed].slice(0, 6).map((r) => esc(r.title)).join(', ')}${pend.total > 6 ? ' …' : ''}`) : '<p class="muted">Няма непубликувани промени.</p>'}
   <p><a class="btn small" href="/admin/publish">Към публикуването</a></p>
 </section>
 <section class="card" aria-labelledby="h-rec"><h2 id="h-rec">Последни рецепти</h2>
@@ -107,45 +110,6 @@ ${recentComments.length ? recentComments.map((m) => commentCard(m, true)).join('
   ${!compact ? `<form class="reply-form" data-reply-form="${m.id}" hidden><label for="r${m.id}">Отговор от редакцията</label><textarea id="r${m.id}" maxlength="${ctx.config.comments.maxBody}" required></textarea><button class="btn small" type="submit">Публикувай отговора</button></form>` : ''}
 </article>`;
   }
-
-  // ---------- Рецепти ----------
-  app.get('/admin/recipes', (c) => {
-    const q = (c.req.query('q') || '').trim().toLowerCase();
-    const f = { pub: c.req.query('pub') || '', collection: c.req.query('collection') || '', category: c.req.query('category') || '', review: c.req.query('review') || '' };
-    const page = Math.max(1, Number(c.req.query('page')) || 1);
-    let rows = recipeRows();
-    if (q) rows = rows.filter((r) => (r.title + ' ' + r.slug + ' ' + r.tags.join(' ')).toLowerCase().includes(q));
-    if (f.pub) rows = rows.filter((r) => r.publication === f.pub);
-    if (f.collection) rows = rows.filter((r) => r.collection === f.collection);
-    if (f.category) rows = rows.filter((r) => r.category === f.category);
-    if (f.review === '1') rows = rows.filter((r) => r.review || r.status === 'review' || r.status === 'incomplete');
-    if (f.review === 'pending') rows = rows.filter((r) => r.site === 'pending' || r.site === 'removing');
-    rows.sort((a, b) => b.updatedMs - a.updatedMs);
-    const per = 25, pages = Math.max(1, Math.ceil(rows.length / per)), slice = rows.slice((page - 1) * per, page * per);
-    const vocab = vocabulary(ctx);
-    const opt = (v, label, cur) => `<option value="${esc(v)}"${cur === v ? ' selected' : ''}>${esc(label)}</option>`;
-    const qs = (p) => '?' + new URLSearchParams({ ...Object.fromEntries(Object.entries({ q, ...f }).filter(([, v]) => v)), page: String(p) });
-    const body = `
-<div class="page-head"><h1>Рецепти <span class="muted small">(${rows.length})</span></h1><a class="btn" href="/admin/recipes/new">Нова рецепта</a></div>
-<form class="filters" method="get" action="/admin/recipes" role="search">
-  <div><label for="q">Търсене</label><input id="q" name="q" type="search" value="${esc(q)}" placeholder="заглавие, адрес, етикет"></div>
-  <div><label for="pub">Публикуване</label><select id="pub" name="pub">${opt('', 'Всички', f.pub)}${Object.entries(PUBLICATIONS).map(([k, v]) => opt(k, v, f.pub)).join('')}</select></div>
-  <div><label for="collection">Раздел</label><select id="collection" name="collection">${opt('', 'Всички', f.collection)}${Object.entries(COLLECTIONS).map(([k, v]) => opt(k, v, f.collection)).join('')}</select></div>
-  <div><label for="category">Категория</label><select id="category" name="category">${opt('', 'Всички', f.category)}${vocab.categories.map((x) => opt(x.name, x.name, f.category)).join('')}</select></div>
-  <div><label for="review">Преглед</label><select id="review" name="review">${opt('', 'Всички', f.review)}${opt('1', 'Чакат редакторски преглед', f.review)}${opt('pending', 'Чакат публикуване на сайта', f.review)}</select></div>
-  <div><button class="btn secondary" type="submit">Филтрирай</button></div>
-</form>
-<div class="card">${table(['~Снимка', 'Рецепта', 'Раздел и категория', 'Състояние', 'Превод (EN)', 'Снимки', 'Обновена', '~Действия'], slice.map((r) => [
-    thumbImg(r),
-    `<a href="/admin/recipes/${esc(r.slug)}/edit"><strong>${esc(r.title)}</strong></a><br><span class="muted small">${esc(r.slug)}</span>${r.error ? `<br>${badge('Грешка във файла', 'bad')}` : ''}`,
-    `${esc(COLLECTIONS[r.collection] ?? r.collection)}<br><span class="muted small">${esc(r.category)}</span>`,
-    `${pubBadge(r.publication)} ${r.review ? badge('Чака преглед', 'info') : ''}<br>${siteBadge(r.site)}`,
-    `<a href="/admin/recipes/${esc(r.slug)}/translation">${trBadge(r.slug)}</a>`, r.photos, `<span class="nowrap">${fmtDay(r.updatedMs)}</span>`,
-    `<div class="btn-row"><a class="btn small" href="/admin/recipes/${esc(r.slug)}/edit">Редактирай</a><a class="btn small ghost" href="/admin/recipes/${esc(r.slug)}/preview" target="_blank" rel="noopener">Преглед</a></div>`,
-  ]), 'Няма рецепти по зададените условия.')}
-${pages > 1 ? `<nav class="pager" aria-label="Страници">${page > 1 ? `<a class="btn small ghost" href="${qs(page - 1)}">← Назад</a>` : ''}<span class="muted">Страница ${page} от ${pages}</span>${page < pages ? `<a class="btn small ghost" href="${qs(page + 1)}">Напред →</a>` : ''}</nav>` : ''}</div>`;
-    return render(c, { title: 'Рецепти', active: 'recipes', body, scripts: ['/admin/assets/admin.js'] });
-  });
 
   // ---------- Редактор ----------
   const blankModel = () => ({
@@ -333,31 +297,6 @@ ${slug ? `<section class="card"><h2>Отделни оценки: ${esc(titles.ge
     ]), 'Няма оценки.')}</section>` : ''}
 ${notice('', '<strong>Ограничение:</strong> посетителят се познава само по гост-бисквитка. Това не доказва, че един човек е един глас – подходящо е за локален преглед, но преди публично пускане е нужна потвърдена самоличност (виж docs/RATINGS_COMMENTS_DESIGN.md).')}`;
     return render(c, { title: 'Оценки', active: 'ratings', body, scripts: ['/admin/assets/admin.js'] });
-  });
-
-  // ---------- Публикуване ----------
-  app.get('/admin/publish', (c) => {
-    const rows = recipeRows();
-    const rel = currentRelease(ctx);
-    const changed = rows.filter((r) => r.site === 'pending' || r.site === 'removing');
-    const releases = listReleases(ctx);
-    const jobs = lastJobs(ctx, 8);
-    const cur = currentReleaseId(ctx);
-    const body = `<div class="page-head"><h1>Публикуване на сайта</h1></div>
-<section class="card"><h2>Как работи</h2><p>Промените по рецептите се записват веднага, но <strong>публичният сайт се променя само при публикуване</strong>: сглобява се нова версия в отделна папка, проверява се (връзки, структурирани данни, снимки) и чак тогава се включва с една атомарна смяна. Ако нещо се провали, остава старата версия. Предишните версии могат да се върнат оттук.</p></section>
-<section class="card" aria-labelledby="h-state"><h2 id="h-state">Текущо състояние</h2>
-<p>Публикувана версия: <strong>${rel ? esc(rel.id) : 'няма'}</strong>${rel?.created_at ? ` · ${fmtDate(rel.created_at)}` : ''}</p>
-${changed.length ? `${notice('warn', `<strong>${plural(changed.length, 'рецепта чака', 'рецепти чакат')}:</strong><ul>${changed.map((r) => `<li><a href="/admin/recipes/${esc(r.slug)}/edit">${esc(r.title)}</a> – ${esc(SITE_STATE[r.site][0])}</li>`).join('')}</ul>`)}` : '<p class="muted">Няма промени, които да чакат публикуване.</p>'}
-<div class="btn-row"><button type="button" class="btn" data-publish-start>Публикувай сайта</button><span class="muted small">Със студен кеш за снимките отнема десетки минути; обикновено – около 1–3 минути.</span></div>
-<div data-publish-box hidden style="margin-top:1rem"><p><strong data-publish-stage></strong></p><div class="progress" aria-hidden="true"><i></i></div><pre class="log" data-publish-log tabindex="0" aria-label="Журнал на сглобяването"></pre></div></section>
-<section class="card"><h2>Версии</h2>${table(['Версия', 'Създадена', 'Рецепти', 'Бележка', '~Действия'], releases.map((r) => [
-      `<strong>${esc(r.id)}</strong> ${r.id === cur ? badge('Текуща', 'ok') : ''}`, fmtDate(r.created_at), r.recipe_count ?? '—', esc(r.note ?? (r.source === 'seed' ? 'Начална версия' : '')),
-      r.id === cur ? '' : `<button class="btn small ghost" data-api="/admin/api/publish/rollback" data-body='${JSON.stringify({ id: r.id })}' data-confirm="Да се включи ли версия ${esc(r.id)}? Публичният сайт веднага ще се върне към нея.">Върни тази версия</button>`,
-    ]), 'Няма версии.')}</section>
-<section class="card"><h2>Последни сглобявания</h2>${table(['Начало', 'Версия', 'Резултат', 'Етап', 'Грешка'], jobs.map((j) => [
-      fmtDate(j.started_at), esc(j.release_id ?? ''), j.status === 'succeeded' ? badge('Успешно', 'ok') : j.status === 'running' ? badge('В ход', 'warn') : badge('Неуспешно', 'bad'), esc(j.stage ?? ''), esc(j.error ?? ''),
-    ]), 'Още няма сглобявания.')}</section>`;
-    return render(c, { title: 'Публикуване', active: 'publish', body, scripts: ['/admin/assets/admin.js'] });
   });
 
   // ---------- Настройки ----------

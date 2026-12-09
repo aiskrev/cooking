@@ -135,7 +135,7 @@ const box = document.querySelector('[data-publish-box]');
 if (box) {
   const stage = box.querySelector('[data-publish-stage]'), log = box.querySelector('[data-publish-log]'), bar = box.querySelector('.progress i');
   const startBtn = document.querySelector('[data-publish-start]');
-  const stages = ['проверка на рецептите', 'сглобяване на сайта', 'индекс за търсене', 'проверка на връзките', 'проверка на структурираните данни', 'проверка на снимките', 'включване'];
+  const stages = ['проверка на рецептите', 'сглобяване на сайта', 'индекс за търсене', 'проверка на връзките', 'проверка на структурираните данни', 'проверка на снимките', 'проверка на защитата на снимките', 'проверка на премахнатите рецепти', 'включване'];
   let timer;
   const poll = async () => {
     try {
@@ -146,11 +146,11 @@ if (box) {
       log.scrollTop = log.scrollHeight;
       const idx = Math.max(0, stages.indexOf(r.job.stage));
       if (r.job.status === 'running') {
-        stage.textContent = `В ход: ${r.job.stage}…`; bar.style.width = Math.round(((idx + 0.5) / stages.length) * 100) + '%';
+        stage.textContent = `В ход: ${r.job.stage}… (${Math.round((Date.now() - r.job.startedAt) / 1000)} с)`; bar.style.width = Math.round(((idx + 0.5) / stages.length) * 100) + '%';
         if (startBtn) startBtn.disabled = true;
         timer = setTimeout(poll, 3000);
       } else if (r.job.status === 'succeeded') {
-        stage.textContent = 'Готово – новата версия е включена.'; bar.style.width = '100%';
+        stage.textContent = `Готово – новата версия ${r.job.releaseId || ''} е включена${r.job.finishedAt ? ' в ' + new Date(r.job.finishedAt).toLocaleTimeString('bg-BG').replace(/\.$/, '') : ''}.`; bar.style.width = '100%';
         if (startBtn) startBtn.disabled = false;
         if (sessionStorage.getItem('publishWatching')) { sessionStorage.removeItem('publishWatching'); toast('Сайтът е публикуван.'); setTimeout(() => location.reload(), 1200); }
       } else {
@@ -161,7 +161,14 @@ if (box) {
     } catch (err) { stage.textContent = err.message; }
   };
   startBtn?.addEventListener('click', async () => {
-    if (!(await confirmDialog('Да се сглоби и публикува ли новата версия на сайта?', { ok: 'Публикувай' }))) return;
+    let scope = 'Да се сглоби и публикува ли новата версия на сайта?';
+    try {
+      const p = await api('/admin/api/publish/pending', { method: 'GET' });
+      const t = (a) => a.slice(0, 5).map((x) => x.title).join(', ') + (a.length > 5 ? ` и още ${a.length - 5}` : '');
+      const parts = [p.added.length && `нови: ${p.added.length} (${t(p.added)})`, p.restored.length && `възстановени: ${p.restored.length}`, p.updated.length && `обновени: ${p.updated.length} (${t(p.updated)})`, p.removed.length && `ще изчезнат от сайта: ${p.removed.length} (${t(p.removed)})`].filter(Boolean);
+      scope = p.total ? `Ще се публикуват ВСИЧКИ чакащи промени (${p.total}) – ${parts.join('; ')}. Сайтът се сглобява цял. Ако нещо не успее, текущата версия остава.` : 'Няма чакащи промени. Да се сглоби ли сайтът въпреки това?';
+    } catch { /* общият текст */ }
+    if (!(await confirmDialog(scope, { ok: 'Публикувай' }))) return;
     try { await api('/admin/api/publish', { json: {} }); sessionStorage.setItem('publishWatching', '1'); box.hidden = false; poll(); }
     catch (err) { toast(err.message, true); }
   });

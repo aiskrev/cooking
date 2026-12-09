@@ -3,7 +3,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawn } from 'node:child_process';
-import { slugs, contentHash, readRecipe } from './recipes.mjs';
+import { slugs, contentHash, readRecipe, listPhotoFiles } from './recipes.mjs';
+import { readRegistry } from './cuisine-store.mjs';
 import { readTranslation } from './translations.mjs';
 
 const CURRENT = 'current';
@@ -64,6 +65,9 @@ export function siteState(release, summary, hash) {
   return inLive ? 'removing' : 'none';
 }
 
+/** Кратко описание на рецептата във версията: за да се вижда КАКВО е променено (категория, кухня, снимки), не само „нещо“. */
+export const metaOf = (ctx, slug, data) => ({ title: data.title ?? slug, category: data.category ?? '', cuisines: [...(readRegistry(ctx)?.assignments?.[slug] ?? [])].sort(), photos: listPhotoFiles(ctx, slug).length });
+
 export function currentManifest(ctx) {
   const m = {};
   for (const s of slugs(ctx)) {
@@ -72,7 +76,7 @@ export function currentManifest(ctx) {
       // английската страница е публикувана само ако преводът е със статус „published“ (виж src/lib/recipes.ts)
       const tr = readTranslation(ctx, s);
       const en = tr && !tr.error && tr.data.translation?.status === 'published';
-      m[s] = { hash: contentHash(ctx, s), locales: en ? ['bg', 'en'] : ['bg'] };
+      m[s] = { hash: contentHash(ctx, s), locales: en ? ['bg', 'en'] : ['bg'], meta: metaOf(ctx, s, r.data) };
     }
   }
   return m;
@@ -95,7 +99,8 @@ function runStage(ctx, name, cmd, args, env, logFd) {
 /** Стартира сглобяване във фонов режим. Връща {jobId} или {error}. */
 export function startBuild(ctx, userId, { note = '' } = {}) {
   if (runningJob(ctx)) return { error: 'Вече тече сглобяване. Изчакайте го да приключи.' };
-  const id = 'r-' + stamp();
+  let id = 'r-' + stamp();
+  for (let n = 2; fs.existsSync(path.join(ctx.config.releasesDir, id)) || ctx.db.get('SELECT 1 AS x FROM site_releases WHERE id = ?', id); n++) id = `r-${stamp()}-${n}`; // две сглобявания в една секунда не споделят версия
   // Astro премества снимки с rename(), което не работи между различни файлови системи: сглобява се в папка на същата файлова система
   // като кода (/app/.build), а готовата версия се копира в тома „releases“ и чак тогава се включва.
   const tmp = path.join(ctx.config.appDir, '.build', id);
@@ -103,6 +108,7 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
   const logPath = path.join(ctx.paths.logs, `build-${id}.log`);
   const jobId = ctx.db.run('INSERT INTO build_jobs (status, stage, started_at, release_id, log_path, triggered_by) VALUES (?, ?, ?, ?, ?, ?)', 'running', 'старт', Date.now(), id, logPath, userId ?? null).id;
   const manifest = currentManifest(ctx); // снимка на съдържанието в момента на стартиране
+  const prevManifest = currentRelease(ctx)?.manifest ?? {};
   const actor = userId ? (ctx.db.get('SELECT email FROM admin_users WHERE id = ?', userId)?.email ?? 'admin') : 'system';
   ctx.audit(actor, 'publish.start', id, { jobId });
   (async () => {
@@ -110,7 +116,7 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
     const logFd = fs.openSync(logPath, 'a');
     const env = { ASTRO_OUT_DIR: tmp, SITE_URL: ctx.config.siteUrl, INDEXABLE: ctx.config.indexable ? '1' : '', MEDIA_PROTECTION_FILE: path.join(ctx.config.contentDir, '_media-protection.json') };
     const bin = (n) => path.join(ctx.config.appDir, 'node_modules/.bin', n);
-    const stages = [
+    const stages = ctx.buildStages ? ctx.buildStages({ tmp, env, bin }) : [
       ['проверка на рецептите', 'node', ['scripts/validate-recipes.mjs', ctx.config.contentDir]],
       ['проверка на превода BG/EN', 'node', ['scripts/translations.mjs', 'check', '--content', ctx.config.contentDir]],
       ['сглобяване на сайта', bin('astro'), ['build']],
@@ -121,6 +127,9 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
       // Защита на снимките: всяка снимка в версията е със знак, няма копия на оригинали. При провал версията НЕ се включва.
       ['проверка на защитата на снимките', 'node', ['scripts/check-image-protection.mjs', tmp, '--content', ctx.config.contentDir]],
     ];
+    // V6: всяка рецепта, която е във включената версия, но не е в новата, трябва наистина да липсва в сглобеното (стари страници, карта на сайта, емисии)
+    const removed = Object.keys(prevManifest).filter((x) => !Object.prototype.hasOwnProperty.call(manifest, x));
+    if (removed.length) stages.push(['проверка на премахнатите рецепти', 'node', ['scripts/check-removals.mjs', tmp, '--slugs', removed.join(',')]]);
     let error = null;
     try {
       for (const [name, cmd, args] of stages) {

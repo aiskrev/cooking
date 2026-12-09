@@ -16,6 +16,7 @@ import { translationInfo, createSkeleton, saveTranslation, approveCurrent, setTr
 import { extractSource, extractEnglishPayload } from '../../scripts/lib/translation.mjs';
 import { clearWorkflow } from '../lib/workflow.mjs';
 import { qrSvg } from '../lib/qr.mjs';
+import { trashRecipe } from '../lib/lifecycle.mjs';
 
 export function registerApi(app, ctx) {
   const A = '/admin/api';
@@ -122,15 +123,10 @@ export function registerApi(app, ctx) {
     const [r, e] = loadOr404(c); if (e) return e;
     const input = await json(c);
     if (input?.confirm !== r.slug) return err(c, 400, 'Потвърдете, като въведете адреса на рецептата.');
-    if ((r.data.publication ?? 'published') === 'published') return err(c, 409, 'Публикувана рецепта не се изтрива. Първо я архивирайте или върнете в чернова.');
-    const dest = path.join(ctx.paths.trash, 'recipes');
-    fs.mkdirSync(dest, { recursive: true });
-    moveSync(path.join(ctx.config.contentDir, r.slug), path.join(dest, `${r.slug}-${Date.now()}`));
-    ctx.db.run('DELETE FROM media_assets WHERE recipe_slug = ?', r.slug);
-    clearWorkflow(ctx, r.slug);
-    ctx.db.run('DELETE FROM recipe_autosaves WHERE slug = ?', r.slug);
-    ctx.audit(who(c).email, 'recipe.delete', r.slug, null, c.get('ip'));
-    return c.json({ ok: true });
+    const out = trashRecipe(ctx, r.slug, { userId: who(c).id, email: who(c).email });
+    if (!out.ok) return err(c, 409, out.error);
+    ctx.audit(who(c).email, 'recipe.delete', r.slug, { id: out.id, wasLive: out.wasLive }, c.get('ip'));
+    return c.json(out);
   });
 
   // ---- Превод на английски (index.en.md до оригинала; снимките са общи) ----

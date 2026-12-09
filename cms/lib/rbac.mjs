@@ -5,7 +5,8 @@
 //   recipes.read      четене на рецепти, чернови, ревизии, преглед
 //   recipes.write     създаване и редакция на рецепти (без смяна на състоянието „публикувана“)
 //   recipes.publish   публикуване/връщане в чернова/архивиране на отделна рецепта (смяна на състоянието)
-//   recipes.delete    изтриване на чернова (в кошче)
+//   recipes.delete    преместване на рецепта в кошчето (възстановимо) и връщане от кошчето
+//   recipes.purge     окончателно изтриване на рецепта от кошчето (само собственик)
 //   media.read        преглед на медийната библиотека
 //   media.write       качване, подреждане, роли, изрязване, изтриване на снимки
 //   translations.write  редакция на английския превод и на описанията на снимките (alt) в превода
@@ -29,7 +30,7 @@ export const ROLES = {
 };
 
 const ALL = [
-  'recipes.read', 'recipes.write', 'recipes.publish', 'recipes.delete', 'media.read', 'media.write', 'translations.write',
+  'recipes.read', 'recipes.write', 'recipes.publish', 'recipes.delete', 'recipes.purge', 'media.read', 'media.write', 'translations.write',
   'taxonomy.read', 'taxonomy.write', 'site.read', 'site.publish', 'community.moderate', 'audit.read', 'backup.create',
   'backup.restore', 'users.manage', 'settings.read', 'settings.write',
 ];
@@ -37,7 +38,7 @@ const ALL = [
 export const ROLE_PERMISSIONS = {
   owner: ALL,
   // администраторът управлява съдържанието и сайта; потребителите и възстановяването са само на собственика
-  admin: ALL.filter((p) => !['users.manage', 'backup.restore'].includes(p)),
+  admin: ALL.filter((p) => !['users.manage', 'backup.restore', 'recipes.purge'].includes(p)),
   // редакторът създава и редактира; публикуването (на рецепта и на сайта) се дава поотделно чрез can_publish
   editor: ['recipes.read', 'recipes.write', 'media.read', 'media.write', 'translations.write', 'taxonomy.read', 'site.read'],
   translator: ['recipes.read', 'media.read', 'translations.write', 'taxonomy.read', 'site.read'],
@@ -122,6 +123,12 @@ export const ROUTES = [
   R('GET', /^\/admin\/api\/recipes\/.*$/, 'recipes.read'),
   // рецепти: смяна на състояние и изтриване
   R('POST', /^\/admin\/api\/recipes\/[^/]+\/state$/, 'recipes.publish'),
+  // V6: масови действия (правото за всяко действие се проверява в обработчика), кошче за рецепти
+  R('POST', /^\/admin\/api\/recipes\/bulk$/, 'recipes.read'),
+  R('POST', /^\/admin\/api\/recipes\/[^/]+\/trash$/, 'recipes.delete'),
+  R('POST', /^\/admin\/api\/recipe-trash\/restore$/, 'recipes.delete'),
+  R('POST', /^\/admin\/api\/recipe-trash\/purge$/, 'recipes.purge'),
+  R('GET', /^\/admin\/api\/publish\/pending$/, 'site.read'),
   R('DELETE', /^\/admin\/api\/recipes\/[^/]+$/, 'recipes.delete'),
   // рецепти: запис, дублиране, ревизии
   R('*', /^\/admin\/api\/recipes(\/.*)?$/, 'recipes.write'),

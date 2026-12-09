@@ -1,0 +1,3223 @@
+<system-reminder>
+Linked sessions now (status, not an instruction): watermark = local_79fde64e-af27-4266-bcee-3b27e7582ec5 (done, PR #67). To message one, SendMessage with `to` set to its id; list_sessions {"linked": true} has titles, folders and branches.
+</system-reminder>
+
+
+
+
+<pasted_content id="c278">
+# MASTER IMPLEMENTATION, REMEDIATION AND INDEPENDENT ACCEPTANCE PROMPT
+
+## ADMIN CMS V6 — COMPLETE RECIPE LIFECYCLE MANAGEMENT, PREMIUM UX, MEDIA MANAGEMENT, PUBLICATION CONSISTENCY AND FULL SYSTEM AUDIT
+
+**Project:** Български вкус Мишлен — Bulgarian Taste Michelin
+
+**GitHub:** https://github.com/aiskrev/cooking
+
+**Production website:** https://recipes.ai-commercestudio.com
+
+**Administration panel:** https://recipes.ai-commercestudio.com/admin
+
+**Execution mode:** STRICT — IMPLEMENTATION AND VERIFICATION
+
+**Priority:** CRITICAL
+
+**Scope:** Complete administration system, existing and previously requested functionality, recipe lifecycle, photograph management, public website synchronization, UI/UX, architecture, security and data integrity.
+
+---
+
+# 01. PROFESSIONAL ROLE
+
+Act simultaneously as a:
+
+- Principal Software Architect.
+- Principal Full-Stack Engineer.
+- Senior CMS Architect.
+- Senior Product Designer.
+- Principal UI/UX Architect.
+- Digital Asset Management Architect.
+- Senior Database Engineer.
+- Principal Application Security Architect.
+- Senior DevOps Engineer.
+- Site Reliability Engineer.
+- Principal QA Architect.
+- Senior Playwright Automation Engineer.
+- Accessibility Specialist.
+- Independent Software Auditor.
+- Release Acceptance Manager.
+
+You are responsible for inspecting, correcting, completing, improving and independently verifying the existing administration panel.
+
+You are NOT being asked merely to provide recommendations.
+
+You are NOT being asked to create another mockup.
+
+You are NOT being asked to write documentation instead of implementing functionality.
+
+You must deliver working functionality supported by independently verifiable evidence.
+
+---
+
+# 02. OWNER REQUIREMENTS — ABSOLUTE PRIORITY
+
+The owner wants complete control over the website through the administration panel.
+
+The owner must be able to perform routine content management without using:
+
+- Terminal.
+- SSH.
+- Git.
+- GitHub.
+- Docker commands.
+- SQL.
+- Markdown files.
+- YAML files.
+- JSON files.
+- Manual filesystem operations.
+- Manual deployment commands.
+
+All routine editorial operations must be available through a convenient graphical browser interface.
+
+The owner explicitly requires the ability to:
+
+1. Create recipes.
+2. Open existing recipes.
+3. Edit every recipe field.
+4. Save recipe changes.
+5. Preview recipes.
+6. Publish recipes.
+7. Update published recipes.
+8. Move recipes between categories.
+9. Move recipes between national cuisines.
+10. Change recipe presentation order where applicable.
+11. Archive recipes.
+12. Unpublish recipes.
+13. Delete recipes.
+14. Delete multiple recipes.
+15. Recover deleted recipes.
+16. Publish changes after deletion.
+17. Verify that deleted recipes disappear from the public website.
+18. Move photographs.
+19. Rearrange photographs.
+20. Delete individual photographs.
+21. Delete multiple photographs.
+22. Move photographs between recipes.
+23. Copy photographs between recipes.
+24. Restore photographs.
+25. Change cover photographs.
+26. Manage Bulgarian and English content.
+27. Manage all content through an intuitive interface.
+
+The administration panel must be significantly easier to use than its current implementation.
+
+Recipe management and photograph management are the two highest-priority areas.
+
+---
+
+# 03. ABSOLUTE NON-NEGOTIABLE RULES
+
+DO NOT:
+
+- Rewrite the entire CMS unnecessarily.
+- Create a second administration system.
+- Remove existing working functionality.
+- Accidentally delete existing recipes.
+- Accidentally delete existing photographs.
+- Overwrite original photographs.
+- Modify existing culinary content without explicit editorial action.
+- Change ingredients, quantities, preparation methods, cooking temperatures or cooking times during migration.
+- Break existing Bulgarian or English translations.
+- Change existing public URLs unnecessarily.
+- Introduce broken references.
+- Disable authentication.
+- Weaken MFA.
+- Bypass RBAC.
+- Remove CSRF protection.
+- Expose private original photographs.
+- Commit credentials or secrets.
+- Publish synthetic test content to production.
+- Run destructive tests against production.
+- Activate automatic permanent deletion of content without owner approval.
+- Merge changes or deploy to production without explicit authorization.
+- Introduce paid external services without approval.
+
+Do not claim that functionality is complete merely because its source code exists.
+
+Do not claim that functionality works because an API returns HTTP 200.
+
+Do not mark unexecuted tests as PASS.
+
+Do not fabricate test results, screenshots, metrics or execution logs.
+
+Preserve all existing user changes and uncommitted work.
+
+---
+
+# 04. RECOVER ALL PREVIOUS REQUIREMENTS
+
+Locate all previous administration panel requirements and implementation prompts.
+
+Include:
+
+- Original enterprise CMS implementation requirements.
+- Admin CMS v2.
+- Admin CMS v3.
+- Admin CMS v4.
+- Admin CMS v5.
+- Premium UI/UX redesign requirements.
+- Previous 50-section implementation prompt.
+- Previous independent verification prompt.
+- Previous photograph management requirements.
+- Previous security requirements.
+- Existing watermark requirements where implemented.
+- Previous audit findings.
+- Previously reported defects.
+- Remaining implementation backlog.
+
+Inspect:
+
+- Previous conversation context where available.
+- Git history.
+- Pull requests.
+- Repository documentation.
+- Existing audit reports.
+- Existing traceability matrices.
+
+Do not silently discard old requirements.
+
+Do not treat this prompt as permission to remove functionality requested previously.
+
+Create a consolidated immutable requirements baseline:
+
+`docs/admin/v6/audit/ORIGINAL-CONSOLIDATED-REQUIREMENTS.md`
+
+If earlier requirements cannot be recovered, document the missing information.
+
+Do not invent historical requirements.
+
+---
+
+# 05. CURRENT REPOSITORY AUDIT
+
+Inspect the latest repository state.
+
+Record:
+
+- Current branch.
+- Default branch.
+- Current HEAD commit.
+- Current working tree status.
+- Open pull requests.
+- Recent merged pull requests.
+- Current CMS version.
+- Existing migrations.
+- Dependency versions.
+- Current deployment architecture.
+
+Inspect all relevant source directories.
+
+At minimum, inspect whether the following previously identified files remain applicable:
+
+- `cms/app.mjs`
+- `cms/server.mjs`
+- `cms/cli.mjs`
+- `cms/routes/pages.mjs`
+- `cms/routes/api.mjs`
+- `cms/routes/ops.mjs`
+- `cms/routes/workflow.mjs`
+- `cms/routes/cuisines.mjs`
+- `cms/routes/auth.mjs`
+- `cms/routes/access.mjs`
+- `cms/public/admin.css`
+- `cms/public/admin.js`
+- `cms/public/editor.js`
+- `cms/public/gallery.js`
+- `cms/public/ops.js`
+- `cms/public/settings.js`
+- `cms/public/translation.js`
+- `cms/views/ui.mjs`
+- `cms/views/preview.mjs`
+- `cms/lib/recipes.mjs`
+- `cms/lib/photos.mjs`
+- `cms/lib/media.mjs`
+- `cms/lib/library.mjs`
+- `cms/lib/categories.mjs`
+- `cms/lib/cuisines.mjs`
+- `cms/lib/workflow.mjs`
+- `cms/lib/publish.mjs`
+- `cms/lib/backup.mjs`
+- `cms/lib/translations.mjs`
+- `cms/lib/rbac.mjs`
+- `cms/lib/db.mjs`
+- `cms/migrations/`
+- `cms/test/`
+- `src/`
+- `scripts/`
+- `tools/qa/`
+- `docs/admin/`
+- `docs/admin/v5/`
+- Docker and deployment configuration.
+- Caddy configuration.
+- Cloudflare integration.
+- GitHub Actions workflows.
+
+Discover newly introduced files instead of assuming that historical paths remain current.
+
+Inspect the previous PRs and their successors, particularly PR #57 through PR #61 and all subsequent CMS changes.
+
+Produce a complete source-code audit.
+
+---
+
+# 06. ARCHITECTURE VERIFICATION
+
+Determine the actual current architecture.
+
+Historically, the project has used:
+
+- Astro.
+- Node.js.
+- Hono.
+- SQLite.
+- Markdown/YAML recipe content.
+- Bulgarian and English recipe versions.
+- Sharp image processing.
+- Pagefind search.
+- Docker.
+- Caddy.
+- Cloudflare.
+- Release-based static site publication.
+
+Verify whether this architecture remains current.
+
+Document:
+
+1. The authoritative source of recipe content.
+2. The authoritative source of gallery ordering.
+3. The authoritative source of publication status.
+4. The location of original photographs.
+5. The location of generated derivatives.
+6. The relationship between BG and EN versions.
+7. The relationship between SQLite and Markdown files.
+8. How revisions are stored.
+9. How recipes are deleted.
+10. How photographs are deleted.
+11. How deleted content is recovered.
+12. How public releases are generated.
+13. How previous releases are retained.
+14. How the public website receives administrative changes.
+15. How Cloudflare caches public content.
+16. How backups restore the complete system.
+
+Identify architecture inconsistencies and potential data-loss scenarios.
+
+Do not replace the existing architecture unless justified by concrete evidence.
+
+---
+
+# 07. DATA PROTECTION BASELINE
+
+Before implementation or remediation, generate a complete inventory.
+
+Record actual current counts rather than historical estimates.
+
+Inventory:
+
+- Recipes.
+- Bulgarian recipe versions.
+- English recipe versions.
+- Published recipes.
+- Draft recipes.
+- Archived recipes.
+- Deleted recipes.
+- Categories.
+- Cuisines.
+- Tags.
+- Recipe slugs.
+- Recipe URLs.
+- Recipe content hashes.
+- Photograph files.
+- Photograph SHA-256 checksums.
+- Gallery order.
+- Cover associations.
+- Hero associations.
+- Social image associations.
+- Preparation-step associations.
+- Revisions.
+- Comments.
+- Ratings.
+- Favorites.
+- Cooked-recipe records, if supported.
+- Media trash.
+- Recipe trash.
+- Existing backups.
+- Existing releases.
+
+Identify existing broken references separately from newly introduced regressions.
+
+Create a recoverable baseline.
+
+Every unexplained loss or unintended modification is a P0 release blocker.
+
+---
+
+# 08. ISOLATED DEVELOPMENT AND QA ENVIRONMENT
+
+Prepare isolated environments for implementation and verification.
+
+Use:
+
+- Separate database.
+- Separate content directory.
+- Separate media directory.
+- Separate original photographs directory.
+- Separate trash.
+- Separate backup directory.
+- Separate publication releases.
+- Synthetic administrator accounts.
+- Synthetic recipes.
+- Synthetic photographs.
+
+Ensure test builds cannot overwrite production.
+
+Ensure test email notifications cannot reach real customers.
+
+Use read-only production snapshots where authorized and necessary.
+
+Do not use production files as writable QA fixtures.
+
+Do not execute destructive operations until isolation has been verified.
+
+---
+
+# 09. COMPLETE ADMINISTRATION INFORMATION ARCHITECTURE
+
+The administration panel must have intuitive navigation.
+
+Create or improve the following structure.
+
+## Съдържание
+
+- Начало.
+- Всички рецепти.
+- Добави рецепта.
+- Чернови.
+- Публикувани рецепти.
+- Архивирани рецепти.
+- Кошче за рецепти.
+- Категории.
+- Национални кухни.
+- Преводи.
+
+## Снимки
+
+- Всички снимки.
+- Качи снимки.
+- Дубликати.
+- Кошче за снимки.
+
+## Публикуване
+
+- Непубликувани промени.
+- За преглед.
+- Насрочени публикации.
+- Публикуване на сайта.
+- История на публикациите.
+
+## Общност
+
+- Коментари.
+- Оценки.
+- Потребители.
+
+## Система
+
+- Справки.
+- SEO.
+- Резервни копия.
+- Настройки.
+- Журнал.
+
+Display only authorized modules.
+
+Separate everyday editorial operations from advanced system administration.
+
+Frequently used functions must not be hidden several menus deep.
+
+---
+
+# 10. ADMIN DASHBOARD REDESIGN
+
+The dashboard must provide real, actionable information.
+
+Display:
+
+- Total recipes.
+- Published recipes.
+- Draft recipes.
+- Archived recipes.
+- Deleted recipes.
+- Recipes with unpublished changes.
+- Total photographs.
+- Missing translations.
+- Pending comments.
+- Recent editorial activity.
+- Current publication status.
+- Last successful publication.
+- Current release identifier.
+
+Add prominent quick actions:
+
+- Добави рецепта.
+- Намери рецепта.
+- Редактирай рецепта.
+- Управление на снимките.
+- Продължи чернова.
+- Виж непубликуваните промени.
+- Публикувай промените.
+- Отвори кошчето.
+
+All metrics must come from actual data.
+
+Do not display invented statistics.
+
+---
+
+# 11. RECIPE LIBRARY — COMPLETE REDESIGN
+
+The recipe library must be the primary content management workspace.
+
+Provide both:
+
+- Visual grid view.
+- Detailed list view.
+
+Every recipe must display:
+
+- Cover photograph.
+- Bulgarian title.
+- English title where appropriate.
+- Category.
+- National cuisine.
+- Number of photographs.
+- Translation status.
+- Publication status.
+- Last modified date.
+- Unpublished changes indicator.
+
+Provide immediately discoverable actions:
+
+- Редактирай.
+- Снимки.
+- Преглед.
+- Премести.
+- Дублирай.
+- Архивирай.
+- Премахни от сайта.
+- Изтрий.
+
+Additional secondary actions may be placed in a context menu.
+
+Do not hide all essential actions behind three-dot menus.
+
+The owner must be able to locate and edit a recipe immediately.
+
+---
+
+# 12. RECIPE SEARCH, FILTERING AND SORTING
+
+Implement fast search.
+
+Search by:
+
+- Bulgarian title.
+- English title.
+- Category.
+- Cuisine.
+- Ingredient where supported.
+- Tags.
+- Recipe address where useful.
+
+Provide filters:
+
+- All recipes.
+- Published.
+- Draft.
+- Archived.
+- Deleted.
+- Unpublished changes.
+- Missing photographs.
+- Missing cover.
+- Missing translation.
+- Category.
+- Cuisine.
+
+Provide sorting:
+
+- Alphabetical.
+- Recently modified.
+- Recently created.
+- Publication date.
+- Number of photographs.
+- Editorial order where supported.
+
+Implement pagination or efficient virtualization.
+
+Persist user preferences and relevant filters.
+
+Search and filters must remain functional with thousands of recipes.
+
+---
+
+# 13. COMPLETE RECIPE EDITOR
+
+The owner must be able to edit all recipe content visually.
+
+Provide organized editing sections.
+
+## Основна информация
+
+- Bulgarian title.
+- English title.
+- Short description.
+- Full description.
+- Category.
+- National cuisine.
+- Tags.
+- Difficulty.
+- Portions.
+- Preparation time.
+- Cooking time.
+- Total time.
+
+## Продукти
+
+- Ingredient name.
+- Quantity.
+- Unit.
+- Ingredient groups.
+- Notes.
+- Add ingredient.
+- Edit ingredient.
+- Delete ingredient.
+- Reorder ingredients.
+
+## Начин на приготвяне
+
+- Preparation steps.
+- Step title where supported.
+- Step description.
+- Associated photograph.
+- Add step.
+- Edit step.
+- Delete step.
+- Reorder steps.
+
+## Снимки
+
+Complete visual photograph management.
+
+## Допълнителна информация
+
+- Allergens.
+- Nutritional information where supported.
+- Chef notes.
+- Serving instructions.
+- Storage instructions.
+- Other existing recipe metadata.
+
+## Преводи
+
+- Bulgarian version.
+- English version.
+- Translation status.
+- Missing fields.
+- Stale translations.
+
+## SEO
+
+- Page title.
+- Description.
+- Social photograph.
+- Existing SEO metadata.
+
+## Публикуване
+
+- Current status.
+- Preview.
+- Publish.
+- Unpublish.
+- Archive.
+- Delete.
+- Restore where applicable.
+
+## История
+
+- Previous revisions.
+- Modification dates.
+- Modified by.
+- Restore revision.
+- Compare revisions where required.
+
+Preserve all existing supported fields.
+
+Do not silently remove fields that are not listed above.
+
+---
+
+# 14. RECIPE EDITOR USABILITY
+
+Provide a persistent action toolbar.
+
+Include:
+
+- Recipe title.
+- Current status.
+- Save status.
+- Save.
+- Preview.
+- Publish.
+- Back to recipes.
+
+The owner must not need to scroll to the bottom of a long form to save changes.
+
+Use tabs or well-organized sections.
+
+Keep editing context when switching between tabs.
+
+Do not discard unsaved ingredient or preparation changes when opening the photograph gallery.
+
+Provide:
+
+- Clear field labels.
+- Helpful placeholders.
+- Inline validation.
+- Meaningful error messages.
+- Confirmation before losing unsaved changes.
+- Local recovery of interrupted editing where appropriate.
+- Server-side autosave where safe.
+
+Avoid unnecessary technical terminology.
+
+---
+
+# 15. EDITING EXISTING RECIPES — MANDATORY P0
+
+Verify that every existing recipe can be opened and edited.
+
+The owner must be able to:
+
+1. Change the recipe title.
+2. Change its description.
+3. Modify ingredients.
+4. Add ingredients.
+5. Remove ingredients.
+6. Reorder ingredients.
+7. Modify preparation instructions.
+8. Add preparation steps.
+9. Remove preparation steps.
+10. Reorder preparation steps.
+11. Change portions.
+12. Change times.
+13. Change category.
+14. Change cuisine.
+15. Change photographs.
+16. Change cover.
+17. Edit translations.
+18. Save changes.
+19. Preview changes.
+20. Publish changes.
+
+Changes must survive:
+
+- Browser refresh.
+- Navigation.
+- Logout and login.
+- CMS service restart.
+
+Public content must change only according to the documented publication workflow.
+
+Do not automatically expose unsaved or unapproved editorial changes.
+
+---
+
+# 16. MOVING RECIPES BETWEEN CATEGORIES
+
+This is a mandatory owner requirement.
+
+Every recipe must provide a visible action:
+
+„Премести в друга категория“
+
+Display a searchable category selector.
+
+The owner must be able to:
+
+- Select one recipe.
+- Select a destination category.
+- Confirm the change.
+- Save the change.
+- Publish the change.
+
+Where multiple category associations are supported, distinguish:
+
+- Change primary category.
+- Add additional category.
+- Remove category association.
+- Replace category.
+
+Do not create a duplicate recipe.
+
+Do not create a second Bulgarian or English version.
+
+Do not alter recipe ingredients or photographs.
+
+Do not change its stable identity.
+
+Preserve the public URL whenever possible.
+
+After publication:
+
+- The recipe appears in the destination category.
+- The previous category no longer lists it if the association was removed.
+- Counts update correctly.
+- Search filters update correctly.
+- Related recipe sections remain consistent.
+
+If changing category affects the URL under the actual architecture, implement an explicitly documented redirect strategy and validate it.
+
+---
+
+# 17. MOVING RECIPES BETWEEN NATIONAL CUISINES
+
+Provide a visible action:
+
+„Промени националната кухня“
+
+Allow movement between existing cuisines.
+
+Provide a searchable bilingual cuisine selector.
+
+Authorized users must be able to create a new cuisine where appropriate.
+
+Verify that moving a recipe:
+
+- Preserves its stable identity.
+- Preserves all photographs.
+- Preserves BG/EN content.
+- Preserves comments.
+- Preserves ratings.
+- Preserves favorites.
+- Preserves other user associations.
+- Updates cuisine pages after publication.
+- Updates search and filtering.
+- Does not create duplicated recipes.
+
+Do not automatically rewrite culinary content based on the new cuisine.
+
+---
+
+# 18. MANUAL RECIPE ORDERING
+
+Determine whether public recipe collections support editorial ordering.
+
+Where applicable, provide:
+
+- Drag-and-drop ordering.
+- Move to beginning.
+- Move to end.
+- Move to specified position.
+- Featured recipe ordering.
+- Category-level ordering.
+- Cuisine-level ordering.
+
+Distinguish editorial ordering from automatic sorting by date or alphabet.
+
+Make the active sorting mode understandable.
+
+Do not claim that changing the administration list order changes public order unless this behavior is actually implemented.
+
+Persist manually configured public ordering.
+
+Verify the published result.
+
+---
+
+# 19. BULK RECIPE MANAGEMENT
+
+Implement multi-selection in the recipe library.
+
+Provide:
+
+- Select individual recipes.
+- Select all visible recipes.
+- Clear selection.
+- Explicit selection count.
+- Range selection where appropriate.
+
+Available bulk operations must include:
+
+- Change category.
+- Change cuisine.
+- Archive.
+- Unpublish.
+- Move to recipe trash.
+- Restore.
+- Mark for publication where appropriate.
+
+Example:
+
+„Избрани: 12 рецепти“
+
+[ Премести ] [ Архивирай ] [ Изтрий ]
+
+Before destructive bulk actions, clearly show:
+
+- Number of recipes.
+- Selected recipe titles.
+- Number currently published.
+- Affected language versions.
+- Expected public website consequences.
+- Recovery availability.
+
+Never perform an ambiguous global operation.
+
+Provide accurate per-item outcomes or atomic processing.
+
+Never report complete success when only some items were processed.
+
+---
+
+# 20. RECIPE LIFECYCLE STATE MACHINE
+
+Define a clear recipe lifecycle.
+
+At minimum support the following user-visible concepts:
+
+- Чернова.
+- За преглед.
+- Готова за публикуване.
+- Публикувана.
+- Публикувана с непубликувани промени.
+- Насрочена.
+- Премахната от сайта.
+- Архивирана.
+- В кошчето.
+
+Adapt these concepts to the actual existing data model.
+
+Do not introduce incompatible duplicate state systems.
+
+Separate:
+
+1. Editorial state.
+2. Desired publication state.
+3. Actual deployed public state.
+4. Pending publication changes.
+5. Deletion or recovery state.
+
+A recipe must not be labeled as publicly published merely because it has been marked for publication.
+
+Use actual release information.
+
+Document valid state transitions.
+
+Reject invalid transitions.
+
+Test every mandatory transition.
+
+---
+
+# 21. SAVE VS PUBLISH — CRITICAL DISTINCTION
+
+The owner must clearly understand the difference between saving and publishing.
+
+## Save
+
+Saves administrative changes.
+
+Does not necessarily change the live public website.
+
+## Preview
+
+Shows the current editorial version.
+
+Does not publish it.
+
+## Publish
+
+Makes approved changes visible through the appropriate public release process.
+
+## Delete
+
+Moves the recipe into a recoverable deleted state.
+
+The public removal workflow must be explicitly communicated.
+
+## Unpublish
+
+Removes public visibility while preserving editable content.
+
+## Archive
+
+Preserves content while removing it from ordinary active workflows, with clearly documented public visibility behavior.
+
+These actions must never be conflated.
+
+Use understandable Bulgarian status messages.
+
+Example:
+
+„Промените са записани, но все още не са публикувани на сайта.“
+
+Example:
+
+„Рецептата е преместена в кошчето. Публикувай промените, за да бъде премахната и от публичния сайт.“
+
+---
+
+# 22. RECIPE DELETION — CRITICAL P0
+
+Every recipe must have an understandable delete action.
+
+Use:
+
+„Изтрий рецепта“
+
+The normal delete operation must be recoverable.
+
+Do not immediately destroy recipe content and original photographs.
+
+Move the recipe into a dedicated recipe trash or equivalent recoverable state.
+
+Before deletion, show:
+
+- Recipe title.
+- Cover photograph.
+- Current publication status.
+- Bulgarian and English versions.
+- Number of photographs.
+- Associated comments and ratings where relevant.
+- Whether publication is required to remove it from the public website.
+- Recovery information.
+
+After successful deletion:
+
+1. Remove the recipe from the normal active administration library.
+2. Add it to the recipe trash.
+3. Preserve recipe content.
+4. Preserve recoverable metadata.
+5. Preserve original photographs according to policy.
+6. Record an audit event.
+7. Mark public removal as pending if it was previously published.
+8. Display a direct publication action.
+
+Do not leave the owner wondering whether the recipe is actually removed from the website.
+
+---
+
+# 23. PUBLIC WEBSITE REMOVAL AFTER RECIPE DELETION
+
+THIS IS ONE OF THE MOST IMPORTANT REQUIREMENTS IN THE ENTIRE ASSIGNMENT.
+
+The following workflow MUST work reliably:
+
+1. Open a published recipe.
+2. Delete the recipe through the administration panel.
+3. Save the deletion state.
+4. Click “Публикувай промените”.
+5. Complete the publication process.
+6. Verify that the recipe is no longer publicly accessible.
+
+The deleted recipe must disappear from all applicable public content surfaces:
+
+- Bulgarian recipe page.
+- English recipe page.
+- Recipe catalog.
+- Category page.
+- Cuisine page.
+- Homepage sections.
+- Featured recipe sections.
+- Recent recipe sections.
+- Related recipes.
+- Public search results.
+- Pagefind search index.
+- Sitemap.
+- RSS feeds where present.
+- Public recipe APIs where present.
+- Public JSON data.
+- Structured data references.
+- Recommendation widgets.
+- Other generated indexes.
+
+A deleted recipe must not remain accessible because an old generated HTML file was left in the active release.
+
+Do not treat removing a database record as proof of public removal.
+
+Do not treat a successful build command as proof of public removal.
+
+Verify the actual resulting public release.
+
+---
+
+# 24. DELETED RECIPE URL BEHAVIOR
+
+After successful publication of deletion, test the old recipe URLs.
+
+Both BG and EN URLs must behave appropriately.
+
+Use:
+
+- HTTP 404.
+- HTTP 410 where intentionally supported.
+- A legitimate redirect where an approved replacement exists.
+
+Do not return HTTP 200 with a misleading “recipe not found” page.
+
+Do not redirect all deleted recipes to the homepage merely to hide broken routing.
+
+Avoid soft-404 behavior.
+
+Verify:
+
+- HTTP response status.
+- Final destination.
+- Canonical metadata.
+- Language alternates.
+- Sitemap exclusion.
+- Search index exclusion.
+- Related recipe exclusion.
+
+Document the chosen URL policy.
+
+Preserve SEO for unrelated recipes.
+
+---
+
+# 25. RECIPE TRASH
+
+Implement or complete a dedicated recipe trash interface.
+
+Display:
+
+- Cover photograph.
+- Recipe title.
+- Category.
+- Cuisine.
+- Deleted date.
+- Deleted by.
+- Previous publication state.
+- Number of photographs.
+- Bulgarian and English versions.
+- Recovery availability.
+
+Provide actions:
+
+- Възстанови рецепта.
+- Прегледай изтритата рецепта.
+- Възстанови като чернова.
+- Изтрий окончателно.
+
+Support bulk restoration.
+
+Keep the recipe trash separate from the photograph trash.
+
+Propose a configurable retention policy.
+
+Do not automatically purge existing recipes during migration.
+
+Do not activate destructive scheduled cleanup without owner approval.
+
+---
+
+# 26. RECIPE RESTORATION
+
+Restore deleted recipes without requiring manual file operations.
+
+Test restoration of:
+
+- Bulgarian content.
+- English content.
+- Original slug.
+- Recipe identity.
+- Ingredients.
+- Preparation steps.
+- Categories.
+- Cuisine.
+- Gallery order.
+- Cover.
+- Hero.
+- Social photograph.
+- Step photographs.
+- Captions.
+- Alt text.
+- Revision history.
+- Relevant associated community data.
+
+If a slug collision has occurred, provide a safe conflict-resolution process.
+
+Do not overwrite another recipe.
+
+Do not automatically republish restored content without an explicit configured workflow.
+
+The preferred safe default is restoration as a draft or restored editorial item awaiting publication.
+
+After the owner chooses to publish, verify that the recipe returns to all appropriate public surfaces.
+
+---
+
+# 27. PERMANENT RECIPE DELETION
+
+Permanent deletion is different from ordinary deletion.
+
+Require:
+
+- Appropriate permissions.
+- Explicit confirmation.
+- Clear irreversible-action warning.
+- Dependency inspection.
+- Audit logging.
+- Safe backup handling.
+
+Inspect dependencies:
+
+- Shared photographs.
+- Original photographs.
+- Revisions.
+- Comments.
+- Ratings.
+- Favorites.
+- Related recipe associations.
+- Published releases.
+- Retained backups.
+
+Never remove photographs still required by another recipe.
+
+Do not claim that permanent deletion instantly erases all historical backups.
+
+Document retained copies and retention policies accurately.
+
+Only test permanent deletion against disposable synthetic fixtures.
+
+---
+
+# 28. UNPUBLISH AND ARCHIVE
+
+Provide separate actions:
+
+„Премахни от сайта“
+
+and:
+
+„Архивирай“
+
+Unpublish must preserve the recipe for future editing and republication.
+
+Archive must follow a clearly documented visibility policy.
+
+Do not implement archive as permanent deletion.
+
+Test:
+
+- Published → unpublished.
+- Unpublished → published.
+- Published → archived.
+- Archived → active.
+- Archived → deleted.
+- Deleted → restored.
+- Restored → published.
+
+Verify administration and public state after each transition.
+
+---
+
+# 29. PUBLICATION CENTER
+
+Create or improve a dedicated publication center.
+
+The owner must be able to see all pending website changes.
+
+Group changes by:
+
+- New recipes.
+- Updated recipes.
+- Deleted recipes.
+- Unpublished recipes.
+- Restored recipes.
+- Category changes.
+- Cuisine changes.
+- Photograph changes.
+- Translation changes.
+- Site settings changes.
+
+For every pending change show:
+
+- Recipe title or affected entity.
+- Change type.
+- Date.
+- Previous publication state.
+- Intended publication state.
+
+Provide a prominent action:
+
+„Публикувай промените на сайта“
+
+Before publication, show the actual scope.
+
+If publication includes all eligible pending changes, state this clearly.
+
+Do not label a full-site build as selective recipe publication.
+
+---
+
+# 30. PUBLICATION PROGRESS AND CONFIRMATION
+
+Publication must provide understandable feedback.
+
+Display:
+
+- Подготовка.
+- Проверка на съдържанието.
+- Обработка на снимките.
+- Генериране на страниците.
+- Обновяване на търсачката.
+- Проверка на новата версия.
+- Активиране на версията.
+- Обновяване на кеша, where applicable.
+- Успешно публикуване.
+- Неуспешно публикуване.
+
+Expose real progress where measurable.
+
+Do not fabricate progress percentages.
+
+Show:
+
+- Start time.
+- Current phase.
+- Elapsed time.
+- Completion time.
+- Publication result.
+- Release identifier.
+- Relevant errors.
+
+The owner must be able to navigate away and return without losing publication status.
+
+A successful publication must correspond to an actual activated release.
+
+---
+
+# 31. SELECTIVE PUBLICATION VS FULL PUBLICATION
+
+Inspect the current architecture.
+
+Determine whether publishing one recipe requires rebuilding the complete Astro website.
+
+If selective publication already exists, verify that it truly isolates intended changes.
+
+Test:
+
+- Recipe A has approved changes.
+- Recipe B has unapproved changes.
+- Recipe C is marked for deletion.
+- The owner publishes only Recipe A.
+
+Verify:
+
+- Recipe A is updated.
+- Recipe B remains unchanged publicly.
+- Recipe C remains publicly unchanged unless included.
+
+If true selective publication is not currently supported, do not implement misleading UI controls.
+
+Provide a safe full-publication workflow with a clear change summary.
+
+Treat selective publication as a separate architectural requirement if necessary.
+
+Do not introduce expensive or unreliable production builds merely to simulate one-click publication.
+
+---
+
+# 32. ATOMIC RELEASE MANAGEMENT
+
+Verify safe public release generation.
+
+Required workflow:
+
+1. Capture a consistent publication snapshot.
+2. Validate content.
+3. Generate a new release.
+4. Generate the search index.
+5. Validate expected output.
+6. Verify critical URLs.
+7. Verify expected deletions.
+8. Activate the new release atomically.
+9. Perform applicable cache invalidation.
+10. Verify the activated public release.
+
+If generation fails:
+
+- Preserve the previous working public release.
+- Do not expose a partially generated website.
+- Do not falsely report successful publication.
+- Preserve pending changes.
+- Provide actionable error messages.
+- Allow safe retry.
+
+Inspect existing release and symlink management before introducing changes.
+
+Preserve compatibility with existing deployment architecture.
+
+---
+
+# 33. PUBLICATION CONCURRENCY AND STALE RELEASE PROTECTION
+
+Test:
+
+- Two publication requests at the same time.
+- Double-clicking the publication button.
+- Editing a recipe during publication.
+- Deleting a recipe during publication.
+- Restoring a recipe during publication.
+- Moving a recipe during publication.
+- Service restart during publication.
+- Network interruption during publication.
+
+Prevent:
+
+- Older builds overriding newer releases.
+- Partial publication of inconsistent data.
+- Duplicate build jobs.
+- Loss of pending changes.
+- Unintended publication of unapproved content.
+
+Use appropriate locking, snapshots, version checks and idempotency.
+
+Ensure publication status reflects the snapshot actually deployed.
+
+---
+
+# 34. ROLLBACK SAFETY
+
+Verify existing rollback functionality.
+
+Rollback must not silently restore recipes that were intentionally removed.
+
+Before activating a previous public release, identify:
+
+- Recipes that would reappear.
+- Recipes that would disappear.
+- Older recipe content.
+- Older photograph associations.
+- Relevant SEO changes.
+
+Show the consequences to an authorized administrator.
+
+Require explicit confirmation where necessary.
+
+If emergency rollback restores an intentionally deleted recipe, clearly report that the recipe requires renewed public removal.
+
+Do not automatically reconcile editorial state by overwriting newer source content with older release data.
+
+Distinguish public release rollback from recipe revision restoration.
+
+---
+
+# 35. CLOUDFLARE AND CACHE CONSISTENCY
+
+Inspect the actual Cloudflare and Caddy configuration.
+
+Verify whether the public website uses:
+
+- CDN caching.
+- HTML caching.
+- Cache Rules.
+- Browser caching.
+- Image caching.
+- Search index caching.
+- Service workers where applicable.
+
+After deletion and publication, verify that old cached recipe pages do not remain publicly served beyond the documented policy.
+
+Inspect:
+
+- Origin response.
+- Public edge response.
+- Normal cached request.
+- Fresh browser request.
+- Relevant cache headers.
+- Search index asset version.
+
+Implement targeted cache invalidation or a safe versioning strategy where necessary and supported.
+
+Avoid broad cache purges unless justified.
+
+Do not request or expose Cloudflare credentials in chat.
+
+Test production cache behavior non-destructively unless explicitly authorized.
+
+---
+
+# 36. PHOTOGRAPH MANAGEMENT — PRESERVE ALL V5 REQUIREMENTS
+
+All previously requested photograph-management functionality remains mandatory.
+
+The owner must be able to:
+
+- See large photograph previews.
+- Drag the photograph itself.
+- Move photographs between positions.
+- Move photographs between rows.
+- Move multiple photographs together.
+- Delete individual photographs.
+- Delete multiple photographs.
+- Undo appropriate actions.
+- Restore deleted photographs.
+- Move photographs between recipes.
+- Copy photographs between recipes.
+- Upload multiple photographs.
+- Upload supported ZIP archives.
+- Replace photographs.
+- Crop photographs.
+- Rotate photographs.
+- Restore originals.
+- Select covers.
+- Select Hero photographs.
+- Select social photographs.
+- Associate photographs with preparation steps.
+- Edit alt text.
+- Edit captions.
+- Open fullscreen preview.
+
+Do not remove existing media features while improving recipe management.
+
+---
+
+# 37. VISUAL GALLERY USER EXPERIENCE
+
+Every photograph card must contain:
+
+- Large preview.
+- Current sequence number.
+- Selection checkbox.
+- Drag affordance.
+- Cover indicator.
+- Relevant image role indicators.
+- Visible delete action.
+- Contextual actions.
+
+Provide:
+
+- Configurable thumbnail size.
+- Fullscreen preview.
+- Next and previous navigation.
+- Keyboard controls.
+- Touch-compatible movement.
+- Alternative movement controls.
+
+Frequently used actions must be immediately discoverable.
+
+Dragging must not accidentally activate deletion or fullscreen preview.
+
+Clicking delete must not initiate dragging.
+
+---
+
+# 38. PHOTOGRAPH AUTOSAVE
+
+After photograph movement:
+
+- Update the gallery immediately.
+- Renumber photographs.
+- Persist the new order.
+- Display the actual save status.
+
+Use:
+
+- Записване...
+- Записано.
+- Незапазени промени.
+- Грешка при записването.
+
+Do not report saved state before server confirmation.
+
+Protect against delayed requests overwriting newer arrangements.
+
+Verify persistence after:
+
+- Refresh.
+- Navigation.
+- Logout and login.
+- Service restart.
+
+Do not trigger a complete public website build after every photograph movement.
+
+---
+
+# 39. PHOTOGRAPH DELETION AND RECOVERY
+
+Verify that deleting a photograph:
+
+- Removes the correct association.
+- Preserves unrelated photographs.
+- Maintains gallery ordering.
+- Updates sequence numbers.
+- Handles cover dependencies.
+- Handles Hero dependencies.
+- Handles social image dependencies.
+- Handles preparation-step dependencies.
+- Updates BG/EN associations consistently.
+- Creates a recoverable record.
+- Supports restoration.
+
+Distinguish:
+
+- Remove from recipe.
+- Move to global photograph trash.
+- Permanently delete asset.
+
+Deletion of one association must not destroy an image still used elsewhere.
+
+Verify public removal after authorized publication.
+
+Preserve original quality.
+
+---
+
+# 40. CROSS-RECIPE PHOTO MOVEMENT AND COPYING
+
+Provide separate understandable actions:
+
+„Премести в друга рецепта“
+
+„Копирай в друга рецепта“
+
+For movement:
+
+- Remove the source association.
+- Create the destination association.
+- Preserve original quality.
+- Preserve relevant metadata.
+- Handle source image roles safely.
+
+For copying:
+
+- Preserve the source association.
+- Create the destination association.
+- Preserve original quality.
+
+Provide searchable destination recipes and placement options.
+
+Handle filename collisions safely.
+
+Test transactional consistency across SQLite, content files and media storage.
+
+Failed operations must not cause image loss.
+
+Do not require downloading and re-uploading photographs.
+
+---
+
+# 41. IMAGE PROTECTION AND WATERMARK COMPATIBILITY
+
+Inspect whether a watermark or photograph protection pipeline has already been implemented.
+
+Preserve existing requirements where applicable.
+
+Verify compatibility with:
+
+- Upload.
+- Crop.
+- Rotation.
+- Replacement.
+- Gallery movement.
+- Cross-recipe movement.
+- Copying.
+- Restoration.
+- Publication.
+- Thumbnail generation.
+- Responsive derivatives.
+- Social photographs.
+
+Original photographs must remain protected according to authorization rules.
+
+Do not accidentally publish unprotected originals.
+
+Do not introduce duplicate watermarks during repeated publication.
+
+Do not modify original images during ordinary administrative operations.
+
+Do not claim that screenshots can be technically prevented in all circumstances.
+
+---
+
+# 42. BILINGUAL CONTENT CONSISTENCY
+
+The website is bilingual.
+
+Verify both Bulgarian and English versions for every relevant operation.
+
+Test:
+
+- Create.
+- Edit.
+- Save.
+- Preview.
+- Category change.
+- Cuisine change.
+- Recipe movement.
+- Photograph movement.
+- Photograph deletion.
+- Publication.
+- Unpublication.
+- Archive.
+- Recipe deletion.
+- Restoration.
+
+Preserve stable language relationships.
+
+Detect missing translations.
+
+Detect outdated translations.
+
+Do not silently overwrite valid English content during Bulgarian edits.
+
+Do not automatically invent translations or alter culinary information without the appropriate editorial workflow.
+
+When a complete recipe is deleted, verify removal of both language versions unless a separately supported language-specific operation was explicitly chosen.
+
+---
+
+# 43. COMMUNITY DATA AND DEPENDENCIES
+
+Inspect all existing public user functionality.
+
+Include where implemented:
+
+- Favorites.
+- Ratings.
+- Comments.
+- Cooked recipes.
+- Shopping lists.
+- User profiles.
+
+Define appropriate behavior when a recipe is:
+
+- Edited.
+- Moved.
+- Unpublished.
+- Archived.
+- Deleted.
+- Restored.
+
+A category change must not destroy existing comments or ratings.
+
+A soft-deleted recipe must not remain publicly accessible through favorites or related user pages.
+
+Handle unavailable recipes gracefully.
+
+Preserve recoverable associations where appropriate.
+
+Do not expose private user data in audit reports.
+
+Do not unnecessarily destroy user-generated content.
+
+---
+
+# 44. GLOBAL MEDIA LIBRARY
+
+Audit and improve the media library.
+
+Provide:
+
+- Grid view.
+- List view.
+- Search.
+- Filtering.
+- Sorting.
+- Pagination.
+- Lazy loading.
+- Thumbnail sizing.
+- Bulk selection.
+- Related recipe information.
+- Direct access to the associated recipe.
+
+Filters:
+
+- Recipe.
+- Cuisine.
+- Category.
+- Date.
+- Image role.
+- File type.
+- Duplicate status.
+- Unassociated media.
+- Deleted media.
+
+Do not require knowledge of internal filenames or filesystem paths.
+
+Inspect duplicate detection.
+
+Distinguish exact duplicate files from visually similar photographs.
+
+Do not claim perceptual duplicate detection unless implemented and tested.
+
+---
+
+# 45. CATEGORY AND CUISINE MANAGEMENT
+
+Verify complete management capabilities.
+
+Include:
+
+- Create.
+- Edit.
+- Rename.
+- Archive.
+- Merge.
+- Recover where supported.
+- Safe deletion.
+- Ordering.
+- Parent category relationships where implemented.
+- Cover image where implemented.
+- Associated recipe counts.
+- Bulgarian and English labels.
+
+When deleting or merging a populated category:
+
+- Show affected recipes.
+- Require explicit reassignment where necessary.
+- Preserve recipes.
+- Preserve photographs.
+- Preserve public URL behavior.
+- Prevent orphaned references.
+
+Deleting a category must not accidentally delete its recipes.
+
+---
+
+# 46. COMPLETE UI/UX AUDIT
+
+Inspect every reachable administration page in a real browser.
+
+For every page evaluate:
+
+- Discoverability.
+- Navigation.
+- Visual hierarchy.
+- Typography.
+- Spacing.
+- Readability.
+- Control placement.
+- Consistency.
+- Number of required interactions.
+- Excessive scrolling.
+- Unnecessary dialogs.
+- Destructive action safety.
+- Error handling.
+- Loading feedback.
+- Empty states.
+- Responsive behavior.
+- Keyboard accessibility.
+
+Audit:
+
+- Dashboard.
+- Recipe library.
+- Recipe editor.
+- Photograph gallery.
+- Media library.
+- Recipe trash.
+- Photograph trash.
+- Categories.
+- Cuisines.
+- Translations.
+- Editorial workflow.
+- Publication center.
+- Publication history.
+- Reports.
+- SEO.
+- Backups.
+- Comments.
+- Ratings.
+- Users.
+- Settings.
+- Audit journal.
+
+Fix actual usability problems.
+
+Do not redesign working screens solely for cosmetic reasons.
+
+---
+
+# 47. PREMIUM DESIGN SYSTEM
+
+Make the interface visually consistent and professional.
+
+Use:
+
+- Consistent typography.
+- Logical spacing.
+- Consistent button hierarchy.
+- Clearly distinguished destructive actions.
+- Large photograph previews.
+- Understandable icons.
+- Accessible focus indicators.
+- Clear status indicators.
+- Consistent dialogs.
+- Consistent notifications.
+
+Support:
+
+- Light theme.
+- Dark theme.
+- System theme.
+- Persistent user preference.
+
+Avoid:
+
+- Tiny controls.
+- Excessive technical terminology.
+- Excessive cards.
+- Unnecessary gradients.
+- Unnecessary animation.
+- Hidden essential actions.
+- Poor contrast.
+- Oversized empty areas.
+- Crowded toolbars.
+
+The owner should feel that the administration panel is a mature professional editorial application.
+
+---
+
+# 48. BULGARIAN LANGUAGE QUALITY
+
+The administration panel must use natural Bulgarian.
+
+Review all:
+
+- Menus.
+- Buttons.
+- Tooltips.
+- Dialogs.
+- Status messages.
+- Error messages.
+- Validation messages.
+- Notifications.
+- Empty states.
+
+Prefer:
+
+- Редактирай рецепта.
+- Запази.
+- Публикувай.
+- Премести.
+- Изтрий.
+- Възстанови.
+- Премахни от сайта.
+- Непубликувани промени.
+- Публикуването приключи успешно.
+- Промените са записани.
+
+Do not expose ordinary users to:
+
+- Commit.
+- Build job.
+- Slug.
+- Asset identifier.
+- Database transaction.
+- Filesystem path.
+
+Technical diagnostics may remain available in advanced administrative views.
+
+---
+
+# 49. MEASURABLE USER EXPERIENCE IMPROVEMENT
+
+The owner requested an approximately tenfold improvement in usability.
+
+Do not invent a tenfold improvement claim.
+
+Measure the previous and current interface under equivalent conditions.
+
+Benchmark:
+
+| Task | Target |
+|---|---|
+| Find recipe | Direct search |
+| Open recipe | One direct action |
+| Open gallery | One direct action from recipe |
+| Move photograph | One drag interaction |
+| Delete ordinary photograph | One direct recoverable action |
+| Change cover | One direct action |
+| Change category | Clear selector and save |
+| Change cuisine | Clear selector and save |
+| Delete recipe | Visible action and appropriate confirmation |
+| Publish deletion | Direct publication action |
+| Restore recipe | Direct recovery action and confirmation where necessary |
+| Publish restored recipe | Clear publication workflow |
+| Find pending changes | Direct navigation |
+| Check publication result | No technical tools required |
+
+Record:
+
+- Before clicks.
+- After clicks.
+- Before task time.
+- After task time.
+- Navigation steps.
+- Failed interactions.
+- Required scrolling.
+- User-facing errors.
+
+Use repeatable measurements.
+
+Distinguish automated benchmarks from actual owner usability testing.
+
+---
+
+# 50. RESPONSIVE DESIGN
+
+Test the complete administration interface at:
+
+- 360 px.
+- 390 px.
+- 768 px.
+- 1024 px.
+- 1280 px.
+- 1440 px.
+- 1920 px.
+- 2560 px.
+
+Test:
+
+- Recipe search.
+- Recipe editing.
+- Category changes.
+- Cuisine changes.
+- Recipe deletion.
+- Recipe restoration.
+- Photograph movement.
+- Photograph deletion.
+- Upload.
+- Publication.
+- Publication status.
+
+Verify:
+
+- No horizontal overflow.
+- No inaccessible controls.
+- No clipped dialogs.
+- No hidden action buttons.
+- Appropriate touch target sizes.
+- Functional touch input.
+
+Use mobile browser emulation and physical devices where available.
+
+Clearly distinguish physical-device testing from emulated testing.
+
+---
+
+# 51. ACCESSIBILITY AUDIT
+
+Target WCAG 2.2 AA.
+
+Verify:
+
+- Text contrast.
+- Visible focus.
+- Keyboard navigation.
+- Accessible labels.
+- Dialog focus management.
+- Screen-reader announcements.
+- Accessible drag-and-drop alternatives.
+- Error announcements.
+- Save status announcements.
+- Publication status announcements.
+- Reduced-motion preferences.
+- Appropriate touch targets.
+
+Run automated accessibility testing using appropriate tools.
+
+Perform manual keyboard-only workflows.
+
+Do not claim full WCAG compliance from an automated scan alone.
+
+---
+
+# 52. SECURITY AND RBAC AUDIT
+
+Verify every relevant administrative role.
+
+Inspect the actual role definitions.
+
+Test:
+
+- Owner.
+- Administrator.
+- Editor.
+- Translator.
+- Moderator.
+- Viewer.
+- Unauthenticated visitor.
+
+Test authorization for:
+
+- Recipe creation.
+- Recipe editing.
+- Recipe movement.
+- Recipe deletion.
+- Bulk recipe deletion.
+- Recipe restoration.
+- Permanent recipe deletion.
+- Publication.
+- Unpublication.
+- Photograph movement.
+- Photograph deletion.
+- Cross-recipe photograph movement.
+- Original photograph access.
+- Backup management.
+- User management.
+
+Verify server-side authorization.
+
+Do not rely only on hidden frontend buttons.
+
+Inspect:
+
+- Authentication.
+- MFA.
+- Session management.
+- CSRF.
+- IDOR.
+- XSS.
+- SQL injection protection.
+- Path traversal prevention.
+- Upload validation.
+- ZIP Slip prevention.
+- Archive limits.
+- Security headers.
+- Rate limiting.
+- Secret handling.
+- Dependency vulnerabilities.
+
+Perform security testing only within authorized environments.
+
+Every confirmed unresolved critical or high-severity security defect is a release blocker.
+
+---
+
+# 53. DATA CONSISTENCY AND CONCURRENT EDITING
+
+Test simultaneous administration sessions.
+
+Scenarios:
+
+- Two administrators edit the same recipe.
+- One deletes a recipe while another edits it.
+- One moves a recipe while another changes its category.
+- One restores a recipe while another attempts deletion.
+- One changes photograph order while another deletes a photograph.
+- One publishes while another saves changes.
+
+Verify:
+
+- Stable identities.
+- Revision validation.
+- Conflict detection.
+- Safe retries.
+- Idempotency.
+- Meaningful conflict messages.
+- No silent overwrites.
+- No unexplained losses.
+- No corrupted references.
+
+Do not use array indexes as permanent entity identifiers.
+
+Ensure consistency between filesystem operations and database operations.
+
+---
+
+# 54. BACKUP AND RESTORE
+
+Verify complete backup coverage.
+
+Include:
+
+- Database.
+- Recipe content.
+- Bulgarian versions.
+- English versions.
+- Original photographs.
+- Generated media where necessary.
+- Image associations.
+- Revisions.
+- Recipe trash.
+- Photograph trash.
+- Relevant configuration.
+- Publication metadata.
+
+Generate and verify checksums.
+
+Restore into a clean isolated environment.
+
+Verify:
+
+- Application startup.
+- Administrator login.
+- Recipe counts.
+- Photograph counts.
+- Original checksums.
+- Gallery order.
+- Recipe states.
+- Translation consistency.
+- Recipe recovery.
+- Photograph recovery.
+- Publication capability.
+
+A backup file existing on disk does not prove recoverability.
+
+Actual restoration is mandatory.
+
+---
+
+# 55. PERFORMANCE AND SCALABILITY
+
+Benchmark with representative synthetic content.
+
+Test:
+
+- 500 recipes.
+- 1,000 recipes.
+- 5,000 recipes.
+- 5,000 photographs.
+- 20,000 photographs.
+- 50,000 photograph associations.
+
+Measure:
+
+- Recipe search latency.
+- Recipe list rendering.
+- Editor load time.
+- Gallery rendering.
+- Media library response time.
+- Save latency.
+- Bulk category changes.
+- Bulk recipe deletion.
+- Photograph movement.
+- Publication resource consumption.
+- CPU.
+- Memory.
+- Storage.
+
+Avoid loading all full-resolution photographs into browser memory.
+
+Use efficient thumbnails and pagination.
+
+Do not overload the production VPS.
+
+Measure production build constraints separately.
+
+Do not claim unsupported performance capacity.
+
+---
+
+# 56. MANDATORY TEST FIXTURES
+
+Create synthetic recipes.
+
+## Recipe A
+
+- Published.
+- Bulgarian and English versions.
+- Category A.
+- Cuisine A.
+- Ten distinct photographs.
+- Independent cover, Hero and social image.
+- Preparation-step photographs.
+- Comments and ratings where supported.
+
+## Recipe B
+
+- Published.
+- Bulgarian and English versions.
+- Different category.
+- Different cuisine.
+- Five distinct photographs.
+
+## Recipe C
+
+- Draft.
+- Unpublished changes.
+- Photograph filename collisions.
+- Shared or copied photographs where supported.
+
+## Additional fixtures
+
+- Archived recipe.
+- Deleted recipe.
+- Recipe with one photograph.
+- Recipe with no photographs if supported.
+- Recipe with missing translation.
+- Recipe with a large gallery.
+
+Use unique identifiers and image checksums.
+
+Do not use identical placeholder photographs when testing image identity.
+
+---
+
+# 57. MANDATORY REAL BROWSER TESTS
+
+Use Playwright with actual Chromium execution.
+
+Where feasible, include Firefox and WebKit.
+
+Execute actual visible UI interactions.
+
+Do not use private APIs or database manipulation to complete owner acceptance workflows.
+
+Capture:
+
+- Screenshots.
+- Before and after screenshots.
+- Playwright traces.
+- Relevant videos.
+- Console errors.
+- Network failures.
+- Actual assertions.
+
+Store evidence under:
+
+`qa-output/admin-v6-audit/`
+
+Do not commit passwords, cookies or authenticated browser-state files.
+
+---
+
+# 58. MANDATORY RECIPE EDITING ACCEPTANCE TEST
+
+Execute the following scenario:
+
+1. Log in.
+2. Open the recipe library.
+3. Search for Recipe A.
+4. Open Recipe A.
+5. Edit its Bulgarian title.
+6. Edit its English title.
+7. Modify description.
+8. Add an ingredient.
+9. Edit an ingredient.
+10. Remove a synthetic ingredient.
+11. Reorder ingredients.
+12. Modify a preparation step.
+13. Add a preparation step.
+14. Reorder preparation steps.
+15. Change portions.
+16. Change preparation time.
+17. Change cooking time.
+18. Change category.
+19. Change cuisine.
+20. Change cover photograph.
+21. Move photograph 10 to position 1.
+22. Save.
+23. Refresh.
+24. Verify all edited fields.
+25. Log out.
+26. Log in.
+27. Verify persistence.
+28. Restart the isolated CMS.
+29. Verify persistence.
+30. Open Bulgarian preview.
+31. Open English preview.
+32. Publish to staging.
+33. Verify Bulgarian public page.
+34. Verify English public page.
+35. Verify the new category.
+36. Verify the new cuisine.
+37. Verify updated public search.
+38. Verify unrelated recipes remain unchanged.
+
+Every step requires an actual result.
+
+---
+
+# 59. MANDATORY RECIPE MOVEMENT ACCEPTANCE TEST
+
+Execute:
+
+1. Open Recipe A.
+2. Record its stable identity.
+3. Record its original URL.
+4. Record original category and cuisine.
+5. Record recipe content hashes.
+6. Record photograph checksums.
+7. Move Recipe A to another category using the UI.
+8. Change its national cuisine using the UI.
+9. Save.
+10. Refresh.
+11. Verify the new associations.
+12. Verify unchanged recipe identity.
+13. Verify unchanged original photographs.
+14. Publish.
+15. Verify the destination category page.
+16. Verify the destination cuisine page.
+17. Verify removal from previous collections where expected.
+18. Verify public recipe URLs.
+19. Verify comments and ratings.
+20. Verify both language versions.
+21. Verify search.
+22. Verify no duplicate recipe exists.
+
+Repeat for bulk movement of three synthetic recipes.
+
+---
+
+# 60. MANDATORY RECIPE DELETION AND PUBLICATION TEST
+
+THIS TEST IS NON-NEGOTIABLE.
+
+Execute the complete workflow.
+
+## Before deletion
+
+1. Confirm Recipe A exists in administration.
+2. Confirm BG public page returns HTTP 200.
+3. Confirm EN public page returns HTTP 200.
+4. Confirm it appears in the category.
+5. Confirm it appears in the cuisine.
+6. Confirm it appears in search.
+7. Confirm it appears in the sitemap.
+8. Record existing photograph checksums.
+9. Record current release identifier.
+
+## Delete through administration
+
+10. Open Recipe A.
+11. Click “Изтрий рецепта”.
+12. Verify correct recipe title in the confirmation.
+13. Verify the public removal explanation.
+14. Confirm deletion.
+15. Verify the recipe disappears from the active administration list.
+16. Verify the recipe appears in the recipe trash.
+17. Verify recoverable content remains intact.
+18. Verify pending public removal is displayed.
+
+## Publish deletion
+
+19. Open the publication center.
+20. Verify Recipe A appears as pending removal.
+21. Click “Публикувай промените”.
+22. Observe the actual publication job.
+23. Verify successful release activation.
+24. Record the new release identifier.
+
+## Verify the actual public website
+
+25. Request the old Bulgarian URL.
+26. Verify appropriate HTTP 404, 410 or legitimate approved redirect.
+27. Request the old English URL.
+28. Verify appropriate HTTP behavior.
+29. Search for Recipe A.
+30. Verify it is absent from public search.
+31. Open its previous category.
+32. Verify it is absent.
+33. Open its previous cuisine.
+34. Verify it is absent.
+35. Verify removal from sitemap.
+36. Verify removal from homepage sections where applicable.
+37. Verify removal from related recipe sections.
+38. Verify removal from RSS where applicable.
+39. Verify no stale public recipe API entry.
+40. Verify cache behavior.
+41. Verify unrelated Recipe B remains accessible.
+42. Verify unrelated photographs remain unchanged.
+43. Verify Recipe A remains recoverable.
+44. Verify audit journal.
+
+Any failure in this workflow is P0.
+
+---
+
+# 61. MANDATORY RECIPE RESTORATION AND REPUBLICATION TEST
+
+Continue from the previous deletion test.
+
+1. Open recipe trash.
+2. Locate Recipe A.
+3. Click restore.
+4. Verify restoration outcome.
+5. Verify the original recipe identity.
+6. Verify Bulgarian content.
+7. Verify English content.
+8. Verify ingredients.
+9. Verify preparation instructions.
+10. Verify category.
+11. Verify cuisine.
+12. Verify all intended photographs.
+13. Verify photograph checksums.
+14. Verify gallery ordering.
+15. Verify cover.
+16. Verify Hero.
+17. Verify social photograph.
+18. Verify preparation-step images.
+19. Verify preserved community associations where applicable.
+20. Verify that the public website has not changed prematurely.
+21. Mark Recipe A for publication.
+22. Publish changes.
+23. Verify BG public URL returns HTTP 200.
+24. Verify EN public URL returns HTTP 200.
+25. Verify correct category.
+26. Verify correct cuisine.
+27. Verify search inclusion.
+28. Verify sitemap inclusion.
+29. Verify no duplicate recipe.
+30. Verify audit journal.
+
+Restoration must not require terminal commands.
+
+---
+
+# 62. MANDATORY BULK RECIPE DELETION TEST
+
+Create three disposable published recipes.
+
+Execute:
+
+1. Select all three.
+2. Verify selection count.
+3. Open bulk deletion.
+4. Verify the exact selected recipes.
+5. Confirm recoverable deletion.
+6. Verify all three enter recipe trash.
+7. Verify pending public removal.
+8. Publish.
+9. Verify all three BG URLs are removed.
+10. Verify all three EN URLs are removed.
+11. Verify all three are absent from search.
+12. Verify all three are absent from applicable category and cuisine pages.
+13. Verify unrelated recipes remain available.
+14. Restore all three.
+15. Verify their content.
+16. Republish.
+17. Verify all three return correctly.
+
+Test partial failures.
+
+Test stale selections.
+
+Test cancellation.
+
+Never report success for recipes that were not deleted or restored.
+
+---
+
+# 63. MANDATORY UNPUBLISH AND ARCHIVE TEST
+
+Test unpublishing separately from deletion.
+
+Verify:
+
+- Recipe remains editable.
+- Recipe is not permanently deleted.
+- Original photographs remain intact.
+- Publication removes public access.
+- Search and sitemap update.
+- Recipe can be republished.
+
+Test archive separately.
+
+Verify documented archive behavior.
+
+Do not implement both actions as ambiguous synonyms for deletion.
+
+---
+
+# 64. MANDATORY FAILED PUBLICATION TEST
+
+Simulate a controlled publication failure after a recipe is marked for deletion.
+
+Verify:
+
+1. Previous public release remains active.
+2. The CMS does not report successful publication.
+3. Pending removal remains visible.
+4. The owner receives an understandable error.
+5. The deleted recipe remains recoverable.
+6. Retrying publication works after correcting the failure.
+7. The new release removes the intended recipe.
+8. Unrelated content remains available.
+
+Repeat with:
+
+- Search index generation failure.
+- Image processing failure.
+- Insufficient storage.
+- Invalid content.
+- Interrupted release activation where safely reproducible.
+
+Do not perform failure injection against production.
+
+---
+
+# 65. MANDATORY PHOTO MANAGEMENT ACCEPTANCE TEST
+
+Execute the complete original Admin CMS v5 photograph acceptance scenario.
+
+At minimum verify:
+
+1. Open gallery with ten distinct photographs.
+2. Drag photograph 10 to position 1 using the actual image.
+3. Verify automatic save.
+4. Refresh.
+5. Verify persisted order.
+6. Move another image to the end.
+7. Select three images.
+8. Move selected images as a group.
+9. Undo.
+10. Redo.
+11. Delete one image.
+12. Undo deletion.
+13. Delete three images.
+14. Restore three images.
+15. Change cover.
+16. Change Hero independently.
+17. Open fullscreen preview.
+18. Upload ten images simultaneously.
+19. Replace an image.
+20. Crop an image.
+21. Rotate an image.
+22. Verify original checksums.
+23. Move images into another recipe.
+24. Copy images between recipes.
+25. Verify source and destination.
+26. Refresh.
+27. Log out and log in.
+28. Restart isolated CMS.
+29. Verify BG/EN previews.
+30. Publish to staging.
+31. Verify actual public galleries.
+
+Repeat the critical scenarios three independent times.
+
+---
+
+# 66. AUTOMATED TEST EXECUTION
+
+Discover actual project test commands.
+
+Run applicable existing commands, including:
+
+`bash tools/run-cms-tests.sh`
+
+`npm run validate`
+
+`npm run translations:check`
+
+`npm run check`
+
+`npm run build`
+
+Run existing and new:
+
+- Unit tests.
+- Integration tests.
+- API tests.
+- Migration tests.
+- RBAC tests.
+- Authentication tests.
+- Recipe tests.
+- Media tests.
+- Publication tests.
+- Backup tests.
+- Restore tests.
+- Playwright tests.
+
+For each command record:
+
+- Exact command.
+- Commit SHA.
+- Environment.
+- Execution duration.
+- Exit code.
+- Passed tests.
+- Failed tests.
+- Skipped tests.
+- Flaky tests.
+- Relevant evidence.
+
+Do not remove failing tests.
+
+Do not weaken assertions.
+
+Do not replace meaningful tests with mocked successes.
+
+---
+
+# 67. REQUIREMENTS TRACEABILITY MATRIX
+
+Create:
+
+`docs/admin/v6/audit/REQUIREMENTS-TRACEABILITY-MATRIX.csv`
+
+`docs/admin/v6/audit/REQUIREMENTS-TRACEABILITY-MATRIX.json`
+
+Assign each atomic requirement a unique identifier.
+
+Examples:
+
+- V6-RECIPE-EDIT-001
+- V6-RECIPE-MOVE-001
+- V6-RECIPE-DELETE-001
+- V6-RECIPE-RESTORE-001
+- V6-PUBLISH-001
+- V6-PUBLIC-REMOVE-001
+- V6-PHOTO-MOVE-001
+- V6-PHOTO-DELETE-001
+- V6-UX-001
+- V6-SECURITY-001
+
+For each requirement include:
+
+- Original requirement.
+- Source prompt.
+- Priority.
+- Source file and line.
+- Implementation status.
+- Runtime verification status.
+- Test case.
+- Expected result.
+- Actual result.
+- Evidence.
+- Defect reference.
+- Initial status.
+- Final status.
+
+Use:
+
+- PASS.
+- FAIL.
+- PARTIAL.
+- NOT IMPLEMENTED.
+- NOT VERIFIED.
+- BLOCKED.
+- NOT APPLICABLE.
+- FLAKY.
+
+Code presence is not runtime verification.
+
+Do not count PARTIAL or NOT VERIFIED as PASS.
+
+---
+
+# 68. INITIAL INDEPENDENT AUDIT
+
+Before fixing defects, preserve the initial findings.
+
+Create:
+
+`docs/admin/v6/audit/INITIAL-AUDIT-REPORT-BG.md`
+
+`docs/admin/v6/audit/INITIAL-REQUIREMENTS-MATRIX.json`
+
+`docs/admin/v6/audit/INITIAL-TEST-RESULTS.json`
+
+`docs/admin/v6/audit/DEFECT-REGISTER.csv`
+
+For each defect document:
+
+- Defect ID.
+- Priority.
+- Severity.
+- Affected requirement.
+- Reproduction steps.
+- Expected result.
+- Actual result.
+- Screenshot or trace.
+- Source files.
+- Root cause.
+- Proposed correction.
+- Regression test.
+
+Do not overwrite the initial report after remediation.
+
+---
+
+# 69. DEFECT REMEDIATION AND MISSING FEATURES
+
+After the initial audit, fix confirmed defects.
+
+For every defect:
+
+1. Reproduce.
+2. Capture evidence.
+3. Determine root cause.
+4. Add a failing regression test where practical.
+5. Implement a safe correction.
+6. Execute targeted tests.
+7. Execute related regression tests.
+8. Repeat the original browser workflow.
+9. Record the fixing commit.
+10. Update the defect register.
+
+Implement missing mandatory functionality where safely possible within the authorized architecture.
+
+Do not stop after documenting a defect that you can safely correct.
+
+Do not hide defects by disabling functionality.
+
+If a mandatory requirement needs a separate owner decision, document the blocker and provide the specific required decision.
+
+---
+
+# 70. FINAL FULL REGRESSION AUDIT
+
+After implementation and remediation, execute a second complete audit.
+
+Use a clean isolated environment.
+
+Repeat all relevant tests.
+
+Repeat the critical recipe lifecycle and publication scenarios at least three independent times.
+
+Repeat the critical photograph-management scenarios at least three independent times.
+
+Verify:
+
+- Existing functionality.
+- New functionality.
+- All previous mandatory requirements.
+- Public website behavior.
+- Security.
+- Performance.
+- Accessibility.
+- Data integrity.
+- Backup and restore.
+
+Do not test only the files changed during remediation.
+
+Do not report only the most successful run.
+
+Any inconsistent behavior must be marked FLAKY until resolved.
+
+---
+
+# 71. FINAL DATA INTEGRITY COMPARISON
+
+Generate final inventories.
+
+Compare against the initial baseline.
+
+Verify:
+
+- No unexplained recipe deletion.
+- No unexplained recipe modification.
+- No unexplained Bulgarian content modification.
+- No unexplained English content modification.
+- No missing original photographs.
+- No unexpected original photograph modification.
+- No unexpected gallery-order change.
+- No broken references.
+- No unexpected user data loss.
+- No unexplained URL changes.
+
+Exclude only documented intentional test mutations.
+
+Required unexplained losses: ZERO.
+
+Produce a complete difference report.
+
+---
+
+# 72. STRICT ACCEPTANCE GATES
+
+The CMS cannot receive full acceptance unless mandatory requirements are verified.
+
+Required:
+
+| Gate | Result |
+|---|---|
+| Recipe creation | PASS |
+| Recipe editing | PASS |
+| Recipe persistence | PASS |
+| Recipe category movement | PASS |
+| Recipe cuisine movement | PASS |
+| Bulk recipe movement | PASS |
+| Recipe deletion | PASS |
+| Bulk recipe deletion | PASS |
+| Recipe trash | PASS |
+| Recipe restoration | PASS |
+| Recipe unpublication | PASS |
+| Recipe publication | PASS |
+| Publication after deletion | PASS |
+| Public BG removal after deletion | PASS |
+| Public EN removal after deletion | PASS |
+| Search removal after deletion | PASS |
+| Sitemap removal after deletion | PASS |
+| Category and cuisine consistency | PASS |
+| Cache behavior | PASS |
+| Restoration and republication | PASS |
+| Failed publication recovery | PASS |
+| Photograph movement | PASS |
+| Photograph deletion | PASS |
+| Bulk photograph deletion | PASS |
+| Cross-recipe photograph movement | PASS |
+| Cross-recipe photograph copying | PASS |
+| Photograph restoration | PASS |
+| Autosave | PASS |
+| BG/EN consistency | PASS |
+| Existing regression tests | PASS |
+| Critical browser tests | 3/3 |
+| Backup restoration | PASS |
+| Unresolved critical security defects | 0 |
+| Unresolved high-severity security defects | 0 |
+| Unexplained recipe losses | 0 |
+| Unexplained photograph losses | 0 |
+| Newly introduced broken references | 0 |
+| Mandatory P0 requirements | 100% PASS |
+| Mandatory P1 requirements | 100% PASS |
+
+A single failed mandatory gate prevents unconditional acceptance.
+
+---
+
+# 73. DOCUMENTATION DELIVERABLES
+
+Create:
+
+`docs/admin/v6/00-EXECUTIVE-SUMMARY-BG.md`
+
+`docs/admin/v6/01-CURRENT-STATE-AUDIT.md`
+
+`docs/admin/v6/02-TARGET-ARCHITECTURE.md`
+
+`docs/admin/v6/03-RECIPE-LIFECYCLE.md`
+
+`docs/admin/v6/04-RECIPE-EDITOR.md`
+
+`docs/admin/v6/05-RECIPE-MOVEMENT.md`
+
+`docs/admin/v6/06-RECIPE-DELETION-AND-TRASH.md`
+
+`docs/admin/v6/07-RECIPE-RESTORATION.md`
+
+`docs/admin/v6/08-PUBLICATION-WORKFLOW.md`
+
+`docs/admin/v6/09-PUBLIC-REMOVAL-VERIFICATION.md`
+
+`docs/admin/v6/10-CACHE-AND-RELEASE-CONSISTENCY.md`
+
+`docs/admin/v6/11-MEDIA-MANAGEMENT.md`
+
+`docs/admin/v6/12-UI-UX-DESIGN.md`
+
+`docs/admin/v6/13-SECURITY-REPORT.md`
+
+`docs/admin/v6/14-PERFORMANCE-REPORT.md`
+
+`docs/admin/v6/15-ACCESSIBILITY-REPORT.md`
+
+`docs/admin/v6/16-BACKUP-RESTORE.md`
+
+`docs/admin/v6/17-DEPLOYMENT-ROLLBACK.md`
+
+`docs/admin/v6/18-OWNER-GUIDE-BG.md`
+
+Additionally create under `docs/admin/v6/audit/`:
+
+- ORIGINAL-CONSOLIDATED-REQUIREMENTS.md
+- REQUIREMENTS-TRACEABILITY-MATRIX.csv
+- REQUIREMENTS-TRACEABILITY-MATRIX.json
+- INITIAL-AUDIT-REPORT-BG.md
+- INITIAL-TEST-RESULTS.json
+- DEFECT-REGISTER.csv
+- RECIPE-INVENTORY-BEFORE.csv
+- RECIPE-INVENTORY-AFTER.csv
+- MEDIA-INVENTORY-BEFORE.csv
+- MEDIA-INVENTORY-AFTER.csv
+- CONTENT-DIFFERENCES.csv
+- RECIPE-LIFECYCLE-TEST-REPORT.md
+- RECIPE-DELETION-PUBLICATION-TEST-REPORT.md
+- MEDIA-MANAGEMENT-TEST-REPORT.md
+- BEFORE-AFTER-UX-BENCHMARK.md
+- PUBLIC-WEBSITE-REGRESSION.md
+- FINAL-DATA-INTEGRITY-REPORT.md
+- FINAL-REQUIREMENTS-MATRIX.csv
+- FINAL-REQUIREMENTS-MATRIX.json
+- FINAL-TEST-RESULTS.json
+- FINAL-SECURITY-REPORT.md
+- FINAL-PRODUCTION-READINESS.md
+- KNOWN-LIMITATIONS.md
+- OWNER-ACTIONS-REQUIRED-BG.md
+- FINAL-AUDIT-REPORT-BG.md
+- CHECKPOINT.md
+
+Do not create empty placeholder reports.
+
+---
+
+# 74. FINAL OWNER REPORT IN BULGARIAN
+
+Answer individually:
+
+1. Мога ли да създавам рецепти?
+2. Мога ли да редактирам всички полета?
+3. Мога ли да добавям и трия продукти?
+4. Мога ли да редактирам и местя стъпките?
+5. Мога ли да местя рецепти между категории?
+6. Мога ли да променям националната кухня?
+7. Мога ли да местя няколко рецепти наведнъж?
+8. Мога ли да изтрия отделна рецепта?
+9. Мога ли да изтрия няколко рецепти?
+10. Мога ли да възстановя изтрита рецепта?
+11. Мога ли да премахна рецепта от сайта без окончателно изтриване?
+12. Мога ли да публикувам направените промени?
+13. Изчезва ли изтритата рецепта след публикуване?
+14. Изчезва ли българската версия?
+15. Изчезва ли английската версия?
+16. Изчезва ли от търсачката?
+17. Изчезва ли от категориите?
+18. Изчезва ли от националните кухни?
+19. Изчезва ли от sitemap?
+20. Обновява ли се кешът правилно?
+21. Мога ли да възстановя и публикувам рецептата отново?
+22. Мога ли да местя снимките свободно?
+23. Мога ли да трия отделни снимки?
+24. Мога ли да трия няколко снимки?
+25. Мога ли да местя снимки между рецепти?
+26. Мога ли да копирам снимки между рецепти?
+27. Мога ли да възстановявам снимки?
+28. Запазва ли се подредбата автоматично?
+29. Мога ли да сменя заглавната снимка лесно?
+30. Работи ли всичко след презареждане?
+31. Работи ли всичко след рестарт?
+32. Работи ли интерфейсът на телефон?
+33. Работи ли интерфейсът на таблет?
+34. По-удобен ли е панелът от предишната версия?
+35. Какво е измереното подобрение?
+36. Има ли загубени рецепти?
+37. Има ли загубени снимки?
+38. Има ли счупени препратки?
+39. Има ли нерешени проблеми със сигурността?
+40. Проверен ли е публичният сайт след публикуване?
+41. Кои функции остават неизпълнени?
+42. Кои функции остават непроверени?
+43. Готова ли е версията за production?
+44. Внедрена ли е действително?
+45. Какво трябва да направи собственикът?
+
+For every answer provide:
+
+- Status.
+- Tested commit.
+- Evidence.
+- Remaining limitation where applicable.
+
+Do not answer all questions with YES without supporting evidence.
+
+---
+
+# 75. RELEASE MANAGEMENT
+
+Create a dedicated development and remediation branch.
+
+Suggested name:
+
+`feature/admin-cms-v6-complete-recipe-lifecycle`
+
+Preserve current owner changes.
+
+Create logical commits.
+
+Prepare a pull request containing:
+
+- Complete implementation summary.
+- Defect register.
+- Before/after screenshots.
+- Recipe lifecycle demonstration.
+- Deletion and publication evidence.
+- Photograph management evidence.
+- Test results.
+- Data integrity report.
+- Security report.
+- Migration instructions.
+- Rollback instructions.
+- Remaining limitations.
+
+Do not merge without explicit owner approval.
+
+Do not deploy without explicit owner approval.
+
+Do not assume that GitHub merge equals production deployment.
+
+Verify the actual deployed commit when authorized.
+
+---
+
+# 76. FINAL EXECUTION ORDER
+
+START NOW.
+
+Do not stop after creating a plan.
+
+Execute in this order.
+
+## Phase 1 — Discovery
+
+- Inspect latest code.
+- Recover previous requirements.
+- Inspect existing administration pages.
+- Record architecture.
+- Create inventory.
+- Prepare isolated QA.
+
+## Phase 2 — Initial independent audit
+
+- Execute existing tests.
+- Execute real browser workflows.
+- Identify missing features.
+- Identify defects.
+- Preserve initial evidence.
+
+## Phase 3 — Recipe management remediation
+
+- Complete recipe editor.
+- Complete recipe movement.
+- Complete category and cuisine movement.
+- Complete bulk operations.
+- Complete recipe deletion.
+- Complete recipe trash.
+- Complete restoration.
+- Complete unpublication and archive.
+
+## Phase 4 — Publication remediation
+
+- Complete pending changes interface.
+- Complete publication center.
+- Verify atomic releases.
+- Verify publication after deletion.
+- Verify BG/EN public removal.
+- Verify search and sitemap.
+- Verify cache behavior.
+- Verify rollback and failure recovery.
+
+## Phase 5 — Photograph management remediation
+
+- Verify and complete all v5 requirements.
+- Fix movement.
+- Fix deletion.
+- Fix restoration.
+- Fix copying.
+- Fix autosave.
+- Fix dependencies.
+
+## Phase 6 — User experience
+
+- Improve the complete administration interface.
+- Simplify workflows.
+- Improve visual navigation.
+- Improve Bulgarian terminology.
+- Improve mobile and tablet usability.
+- Improve accessibility.
+
+## Phase 7 — Security and integrity
+
+- Complete security audit.
+- Complete RBAC verification.
+- Complete concurrency verification.
+- Complete backup restoration.
+- Complete data integrity verification.
+
+## Phase 8 — Independent final acceptance
+
+- Execute complete regression.
+- Repeat critical scenarios three times.
+- Verify public staging releases.
+- Calculate actual requirements completion.
+- Produce final Bulgarian report.
+
+Maintain a durable checkpoint:
+
+`docs/admin/v6/audit/CHECKPOINT.md`
+
+After every phase record:
+
+- Completed work.
+- Current commit.
+- Evidence.
+- Open defects.
+- Remaining requirements.
+- Exact next action.
+
+If interrupted by context or execution limits, preserve all progress and resume from the checkpoint.
+
+---
+
+# 77. FINAL DIRECTIVE
+
+The owner wants to manage the complete culinary website through an intuitive browser administration panel.
+
+The most important practical scenario is:
+
+CREATE RECIPE.
+
+EDIT RECIPE.
+
+MOVE RECIPE.
+
+SAVE RECIPE.
+
+PUBLISH RECIPE.
+
+DELETE RECIPE.
+
+PUBLISH THE DELETION.
+
+VERIFY THAT THE RECIPE HAS DISAPPEARED FROM THE PUBLIC WEBSITE.
+
+RESTORE RECIPE.
+
+REPUBLISH RECIPE.
+
+VERIFY THAT IT HAS RETURNED CORRECTLY.
+
+All of this must work without manual intervention through terminal, filesystem, database or deployment commands.
+
+The same applies to everyday photograph management.
+
+Do not deliver an attractive interface with unreliable backend behavior.
+
+Do not deliver working APIs without discoverable interface controls.
+
+Do not deliver successful tests without real browser verification.
+
+Do not deliver documentation instead of completed functionality.
+
+Find every relevant defect.
+
+Fix every safely resolvable mandatory defect.
+
+Execute the tests again.
+
+Protect all existing content.
+
+Provide concrete evidence.
+
+Report limitations honestly.
+
+The final system must be a professional, intuitive, secure and reliable culinary CMS.
+
+**AUDIT EVERYTHING.**
+
+**IMPLEMENT WHAT IS MISSING.**
+
+**FIX WHAT DOES NOT WORK.**
+
+**VERIFY THE ACTUAL PUBLIC WEBSITE.**
+
+**DO NOT DECLARE SUCCESS WITHOUT EVIDENCE.**
+
+**END OF MASTER PROMPT**
+</pasted_content id="c278">
+
+като не прескачаш нито една от стъпките !!!!

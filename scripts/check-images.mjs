@@ -4,6 +4,11 @@ import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 
+// Публичните производни носят САМО собствения XMP на конвейера за защита на снимките (src/lib/watermark/xmp.mjs): без EXIF/GPS/IPTC и без чужд XMP.
+// Колко пълен и верен е той се проверява от check-image-protection.mjs; тук само се отхвърля всичко останало (снимка с чужди метаданни).
+const OWN_NS = 'https://recipes.ai-commercestudio.com/ns/image-protection/1.0/';
+const ownXmp = (xmp) => { const t = Buffer.isBuffer(xmp) ? xmp.toString('utf8') : String(xmp); return t.includes(OWN_NS) && !/GPS|exif:|tiff:|photoshop:|Iptc4xmp/i.test(t); };
+
 const dist = path.resolve(process.argv[2] || 'dist');
 const src = path.resolve('src/content/recipes');
 let errors = 0;
@@ -31,7 +36,7 @@ for (const o of originals) {
   const same = (distSizes.get(buf.length) || []).filter((p) => fs.readFileSync(p).equals(buf));
   if (!same.length) continue;
   const m = await sharp(buf).metadata();
-  if (m.exif || m.xmp || m.iptc || m.tifftagPhotoshop || (m.width ?? 0) > 1600) err(`необработен оригинал ${path.relative(src, o)} се намира в dist: ${same[0]}`);
+  if (m.exif || (m.xmp && !ownXmp(m.xmp)) || m.iptc || m.tifftagPhotoshop || (m.width ?? 0) > 1600) err(`необработен оригинал ${path.relative(src, o)} се намира в dist: ${same[0]}`);
   else copiedClean++;
 }
 console.log(`Файлове в src: ${originals.length}; необработени оригинали в dist: няма; идентични копия на вече обработени снимки (без метаданни, ≤ 1600 px): ${copiedClean}.`);
@@ -40,7 +45,7 @@ console.log(`Файлове в src: ${originals.length}; необработен�
 let withMeta = 0;
 for (const f of imgFiles) {
   const m = await sharp(path.join(astroDir, f)).metadata();
-  if (m.exif || m.xmp || m.iptc || m.tifftagPhotoshop) { withMeta++; err(`${f} съдържа метаданни (exif/xmp/iptc)`); }
+  if (m.exif || (m.xmp && !ownXmp(m.xmp)) || m.iptc || m.tifftagPhotoshop) { withMeta++; err(`${f} съдържа метаданни (exif/xmp/iptc)`); }
 }
 console.log(`Проверени ${imgFiles.length} изходни снимки за EXIF/XMP/IPTC: ${withMeta} с метаданни.`);
 

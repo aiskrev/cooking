@@ -10,6 +10,7 @@ import { cfAccessSettings, verifyCfJwt } from './lib/cfaccess.mjs';
 import { requiredPermission, permissionsOf } from './lib/rbac.mjs';
 import { registerAuthRoutes } from './routes/auth.mjs';
 import { registerPages } from './routes/pages.mjs';
+import { registerLifecycle } from './routes/lifecycle.mjs';
 import { registerApi } from './routes/api.mjs';
 import { registerPublic } from './routes/public.mjs';
 import { registerAccount } from './routes/account.mjs';
@@ -96,6 +97,7 @@ export function createApp(ctx) {
   });
 
   registerAuthRoutes(app, ctx);
+  registerLifecycle(app, ctx); // V6: списък на рецептите, кошче, масови действия, център за публикуване (преди страниците)
   registerPages(app, ctx);
   registerPhotoOps(app, ctx);
   registerApi(app, ctx);

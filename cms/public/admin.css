@@ -344,3 +344,17 @@ dialog.cmdk { width: min(640px, 94vw); padding: 0; border-radius: 14px; }
 .lib-details summary { cursor: pointer; color: var(--muted); font-size: .85rem; }
 .lib-details dl { display: grid; grid-template-columns: auto 1fr; gap: .1rem .6rem; margin: .3rem 0 0; } .lib-details dd { margin: 0; overflow-wrap: anywhere; }
 .lib-bar { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: .4rem 0 .8rem; }
+
+/* V6: списък на рецептите, плочки, кошче, център за публикуване */
+.rc-actions{flex-wrap:wrap;gap:.3rem}
+.rc-viewbar{align-items:center;margin:.5rem 0}
+.rc-bar{position:sticky;top:0;z-index:5}
+.rc-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
+.rc-card{position:relative;border:1px solid var(--line,#ddd);border-radius:10px;overflow:hidden;background:var(--card,#fff);display:flex;flex-direction:column}
+.rc-card.sel,tr.sel{outline:2px solid var(--gold,#b8913f)}
+.rc-card .rc-img{width:100%;height:170px;object-fit:cover;display:block;background:#eee}
+.rc-card .rc-meta{padding:.6rem .8rem;display:grid;gap:.3rem}
+.rc-card .rc-actions{padding:0 .8rem .8rem}
+.rc-pick{position:absolute;top:.4rem;left:.4rem;background:rgba(255,255,255,.9);border-radius:6px;padding:.25rem .4rem;z-index:1}
+.rc-chk,.rt-chk{width:1.25rem;height:1.25rem}
+.pend-group{margin:.8rem 0}.pend-group h3{margin:.2rem 0}.pend-group ul{margin:.3rem 0 0 1.2rem}
