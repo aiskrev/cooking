@@ -504,12 +504,12 @@ function sidePanel() {
   side.append(el('div', { class: 'card', id: 'pubpanel' }, el('h2', {}, 'Публикуване'),
     el('p', {}, el('span', { class: 'badge ' + (pub === 'published' ? 'ok' : pub === 'draft' ? 'warn' : '') }, ENUM.publications[pub])), stateText ? el('p', { class: 'muted small' }, stateText) : null,
     S.isNew ? el('p', { class: 'muted small' }, 'Новата рецепта се създава като чернова.') : el('div', { class: 'btn-row' },
-      pub !== 'published' ? el('button', { type: 'button', class: 'btn', 'data-state': 'published', onclick: () => setState('published') }, 'Публикувай рецептата') : el('button', { type: 'button', class: 'btn secondary', onclick: () => setState('draft') }, 'Върни в чернова'),
+      pub !== 'published' ? el('button', { type: 'button', class: 'btn', 'data-state': 'published', onclick: () => setState('published') }, 'Публикувай рецептата') : el('button', { type: 'button', class: 'btn secondary', onclick: () => setState('draft') }, 'Премахни от сайта'),
       pub !== 'archived' ? el('button', { type: 'button', class: 'btn ghost', onclick: () => setState('archived') }, 'Архивирай') : null),
     S.blockers?.length ? el('div', { class: 'notice warn' }, el('strong', {}, 'Преди публикуване:'), el('ul', { class: 'errlist' }, S.blockers.map((b) => el('li', {}, b)))) : null,
     el('p', { class: 'muted small' }, 'Публикуването на рецептата я включва за сайта, а самият сайт се обновява от страница „Публикуване“.'),
     !S.isNew ? el('div', { class: 'btn-row' }, el('button', { type: 'button', class: 'btn small ghost', onclick: duplicate }, 'Дублирай'),
-      pub !== 'published' ? el('button', { type: 'button', class: 'btn small danger', onclick: remove }, 'Изтрий') : null) : null));
+      el('button', { type: 'button', class: 'btn small danger', onclick: remove }, 'Изтрий рецептата')) : null));
   if (!S.isNew) {
     side.append(el('div', { class: 'card', id: 'revpanel' }, el('h2', {}, 'Ревизии'),
       S.revisions.length ? el('ul', { class: 'rep-list' }, S.revisions.slice(0, 12).map((r, i) => el('li', { class: 'rep-item', style: 'grid-template-columns:1fr auto' },
@@ -557,9 +557,18 @@ async function duplicate() {
   try { const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/duplicate`, { json: {} }); S.dirty = false; location.href = r.url; } catch (err) { toast(err.message, true); }
 }
 async function remove() {
-  const t = await promptDialog(`Това изтрива рецептата (премества я в кошче). За потвърждение въведете адреса „${S.slug}“:`, '', { ok: 'Изтрий', label: 'Адрес на рецептата' });
-  if (t == null) return;
-  try { await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}`, { method: 'DELETE', json: { confirm: t } }); S.dirty = false; location.href = '/admin/recipes'; } catch (err) { toast(err.message, true); }
+  if (S.dirty && !(await save({ quiet: true }))) return;
+  let i; try { i = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/impact`, { method: 'GET' }); } catch (err) { toast(err.message, true); return; }
+  const lines = [`„${i.title}“ ще бъде преместена в кошчето за рецепти.`,
+    `Съдържанието (BG${i.hasTranslation ? ' и EN' : ''}), ${i.photos} снимки и оригиналите се пазят и рецептата може да бъде възстановена.`,
+    i.comments || i.ratings || i.favorites ? `Коментарите (${i.comments}), оценките (${i.ratings}) и любимите (${i.favorites}) не се трият.` : '',
+    i.live ? 'Рецептата още е на сайта. Тя ще изчезне оттам (BG и EN страница, търсене, категории, кухни, карта на сайта) след „Публикувай промените“.' : 'Рецептата не е на сайта – публикуване не е нужно.'].filter(Boolean);
+  if (!(await confirmDialog(lines.join(' '), { ok: 'Премести в кошчето', danger: true }))) return;
+  try {
+    const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/trash`, { json: {} }); S.dirty = false;
+    sessionStorage.setItem('acs-flash', JSON.stringify({ msg: r.wasLive ? 'Рецептата е в кошчето. Публикувайте промените, за да бъде премахната и от сайта.' : 'Рецептата е в кошчето.', publish: !!r.wasLive }));
+    location.href = '/admin/recipes';
+  } catch (err) { toast(err.message, true); }
 }
 async function restore(rev) {
   if (!(await confirmDialog(`Да се върне ли ревизия № ${rev}? Текущото състояние остава в историята.`, { ok: 'Върни' }))) return;

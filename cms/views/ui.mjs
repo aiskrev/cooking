@@ -6,7 +6,8 @@ const NAV_GROUPS = [
   ['Съдържание', [
     ['/admin', 'Табло', 'dashboard', null],
     ['/admin/recipes', 'Рецепти', 'recipes', 'recipes.read'],
-    ['/admin/recipes/new', 'Нова рецепта', 'new', 'recipes.write'],
+    ['/admin/recipes/new', 'Добави рецепта', 'new', 'recipes.write'],
+    ['/admin/recipes/trash', 'Кошче за рецепти', 'recipetrash', 'recipes.read'],
     ['/admin/media', 'Медия', 'media', 'media.read'],
     ['/admin/media/trash', 'Кошче за снимки', 'trash', 'media.read'],
     ['/admin/translations', 'Преводи', 'translations', 'recipes.read'],

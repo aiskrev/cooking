@@ -139,7 +139,7 @@ test('41–43. преглед (предварителен изглед) е до�
   assert.equal((await adminClient(app, { ip: '203.0.113.8' }).raw('GET', `/admin/recipes/${slug}/preview`, { json: false })).status, 302);
 });
 
-test('44–46. публикуване на рецептата: докато снимките нямат описание (alt) – отказ с причини; после успех; публикувана не се изтрива', async () => {
+test('44–46. публикуване на рецептата: докато снимките нямат описание (alt) – отказ с причини; после успех; публикувана рецепта се изтрива възстановимо', async () => {
   const blocked = await b.req('POST', `/admin/api/recipes/${slug}/state`, { publication: 'published' });
   assert.equal(blocked.status, 422);
   assert.ok(blocked.data.blockers.some((x) => /alt/.test(x)), 'отказът казва какво липсва');
@@ -150,7 +150,16 @@ test('44–46. публикуване на рецептата: докато сн
   const st = await b.req('POST', `/admin/api/recipes/${slug}/state`, { publication: 'published' });
   assert.equal(st.status, 200, JSON.stringify(st.data));
   assert.equal(st.data.needsSitePublish, true, 'промяната чака публикуване на сайта');
-  assert.equal((await b.req('DELETE', `/admin/api/recipes/${slug}`, { confirm: slug })).status, 409);
+  // V6: и публикувана рецепта се изтрива, но възстановимо (кошче); публичното сваляне става чрез публикуване на сайта
+  const del = await b.req('DELETE', `/admin/api/recipes/${slug}`, { confirm: slug });
+  assert.equal(del.status, 200, JSON.stringify(del.data));
+  assert.equal(fs.existsSync(path.join(ctx.config.contentDir, slug, 'index.md')), false, 'вече не е сред активните рецепти');
+  const ent = (await import('../lib/lifecycle.mjs')).listTrashedRecipes(ctx).find((x) => x.slug === slug);
+  assert.ok(ent, 'рецептата е в кошчето');
+  const back = await b.req('POST', '/admin/api/recipe-trash/restore', { ids: [ent.id] });
+  assert.equal(back.status, 200, JSON.stringify(back.data));
+  assert.equal(read().data.publication, 'draft', 'възстановява се като чернова');
+  assert.equal((await b.req('POST', `/admin/api/recipes/${slug}/state`, { publication: 'published' })).status, 200);
 });
 
 test('47–48. замяна на снимка: същата идентичност, редът/заглавната/стъпката останват; старата версия е в кошчето', async () => {
