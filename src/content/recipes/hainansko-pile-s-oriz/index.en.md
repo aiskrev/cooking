@@ -1,6 +1,6 @@
 ---
 title: Hainanese Chicken Rice
-description: The whole chicken is poached gently in a broth with ginger and spring onion, and the rice is cooked in the same broth, taking up its flavour. It is served sliced with chilli sauce, ginger sauce and soy sauce. A national dish of Singapore
+description: The whole chicken is poached gently in a broth with ginger and spring onion, and the rice is cooked in the same broth, taking up its flavour. It is served sliced with chilli sauce, ginger sauce and soy sauce.
 intro: The whole chicken is poached gently in a broth with ginger and spring onion, and the rice is cooked in the same broth, taking up its flavour. It is served sliced with chilli sauce, ginger sauce and soy sauce. A national dish of Singapore with simplicity and deep flavour.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08

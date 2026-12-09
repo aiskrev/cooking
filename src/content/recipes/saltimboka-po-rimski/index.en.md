@@ -1,6 +1,6 @@
 ---
 title: Saltimbocca alla Romana
-description: Thin veal escalopes are topped with prosciutto and a sage leaf and fried quickly in butter. The pan is deglazed with white wine and a little butter for a glossy sauce. The name means “jumps in the mouth”, and the dish takes less than half
+description: Thin veal escalopes are topped with prosciutto and a sage leaf and fried quickly in butter. The pan is deglazed with white wine and a little butter for a glossy sauce.
 intro: Thin veal escalopes are topped with prosciutto and a sage leaf and fried quickly in butter. The pan is deglazed with white wine and a little butter for a glossy sauce. The name means “jumps in the mouth”, and the dish takes less than half an hour.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08

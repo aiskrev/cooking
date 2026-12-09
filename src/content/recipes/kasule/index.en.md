@@ -1,6 +1,6 @@
 ---
 title: Cassoulet
-description: The cassoulet of southern France is a slow-baked stew of white beans, duck confit, sausage and pork. The beans are pre-cooked and layered with the meat, and a golden breadcrumb crust forms on top. The longer it cooks, the better it tastes
+description: The cassoulet of southern France is a slow-baked stew of white beans, duck confit, sausage and pork. The beans are pre-cooked and layered with the meat, and a golden breadcrumb crust forms on top.
 intro: The cassoulet of southern France is a slow-baked stew of white beans, duck confit, sausage and pork. The beans are pre-cooked and layered with the meat, and a golden breadcrumb crust forms on top. The longer it cooks, the better it tastes.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -140,7 +140,7 @@ allergens:
   - Gluten
 translation:
   status: published
-  sourceHash: 2161ce08f30bf014
+  sourceHash: f885df4859cd151f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

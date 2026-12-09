@@ -1,6 +1,6 @@
 ---
 title: Osso Buco alla Milanese with Gremolata
-description: Veal shanks with their marrow are floured and seared in butter, then braised for a long time in white wine, stock and vegetables until the meat leaves the bone. The juices are reduced to a glossy sauce, and a gremolata of lemon zest, pars
+description: Veal shanks with their marrow are floured and seared in butter, then braised for a long time in white wine, stock and vegetables until the meat leaves the bone.
 intro: Veal shanks with their marrow are floured and seared in butter, then braised for a long time in white wine, stock and vegetables until the meat leaves the bone. The juices are reduced to a glossy sauce, and a gremolata of lemon zest, parsley and garlic adds freshness at the end.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -147,7 +147,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 6af291fc16294437
+  sourceHash: 38c25c5aa8161328
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

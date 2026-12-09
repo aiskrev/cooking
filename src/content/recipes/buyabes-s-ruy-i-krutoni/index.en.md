@@ -1,6 +1,6 @@
 ---
 title: Bouillabaisse with Rouille and Croûtons
-description: The fish soup of Marseille is made from several kinds of fish, fennel, tomatoes and saffron. The fish is served in the bowl with the fragrant broth and beside it croûtons with rouille, a saffron garlic mayonnaise. The bread soaks up the b
+description: The fish soup of Marseille is made from several kinds of fish, fennel, tomatoes and saffron. The fish is served in the bowl with the fragrant broth and beside it croûtons with rouille, a saffron garlic mayonnaise.
 intro: The fish soup of Marseille is made from several kinds of fish, fennel, tomatoes and saffron. The fish is served in the bowl with the fragrant broth and beside it croûtons with rouille, a saffron garlic mayonnaise. The bread soaks up the broth and completes the dish.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08

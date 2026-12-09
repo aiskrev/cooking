@@ -1,6 +1,6 @@
 ---
 title: Agnolotti del Plin with Roast Meat Sauce
-description: The Piedmontese agnolotti are small filled pillows of thin egg pasta. The filling is roast meat, cabbage and Parmesan, and the sauce is the juices of the same roast enriched with butter. Each piece is pinched by hand, so the dish is slow
+description: The Piedmontese agnolotti are small filled pillows of thin egg pasta. The filling is roast meat, cabbage and Parmesan, and the sauce is the juices of the same roast enriched with butter.
 intro: The Piedmontese agnolotti are small filled pillows of thin egg pasta. The filling is roast meat, cabbage and Parmesan, and the sauce is the juices of the same roast enriched with butter. Each piece is pinched by hand, so the dish is slow but very rewarding.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -140,7 +140,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: cdfa4e67ebdf050d
+  sourceHash: 05e3840038ade79d
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

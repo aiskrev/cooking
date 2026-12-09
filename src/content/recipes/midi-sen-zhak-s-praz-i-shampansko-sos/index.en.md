@@ -1,6 +1,6 @@
 ---
 title: Scallops with Leeks and Champagne Sauce
-description: Scallops are dried, seasoned and seared for minutes until golden outside and juicy inside. Finely sliced leeks are sweated in butter and set underneath, and the sauce is made from Champagne, stock and butter. The dish is light but very el
+description: Scallops are dried, seasoned and seared for minutes until golden outside and juicy inside. Finely sliced leeks are sweated in butter and set underneath, and the sauce is made from Champagne, stock and butter.
 intro: Scallops are dried, seasoned and seared for minutes until golden outside and juicy inside. Finely sliced leeks are sweated in butter and set underneath, and the sauce is made from Champagne, stock and butter. The dish is light but very elegant.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -158,7 +158,7 @@ allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: a3452bafdfebddbd
+  sourceHash: 54bcd08e9fc05a05
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

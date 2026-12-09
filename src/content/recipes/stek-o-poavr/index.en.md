@@ -1,6 +1,6 @@
 ---
 title: Steak au Poivre
-description: A thick fillet is coated in crushed black pepper and seared in butter. In the same pan a sauce is made with cognac, veal stock and cream, picking up everything stuck to the bottom. The dish is quick, and the pepper gives it its sharp, aro
+description: A thick fillet is coated in crushed black pepper and seared in butter. In the same pan a sauce is made with cognac, veal stock and cream, picking up everything stuck to the bottom.
 intro: A thick fillet is coated in crushed black pepper and seared in butter. In the same pan a sauce is made with cognac, veal stock and cream, picking up everything stuck to the bottom. The dish is quick, and the pepper gives it its sharp, aromatic character.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08

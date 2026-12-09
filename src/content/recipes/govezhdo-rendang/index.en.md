@@ -1,6 +1,6 @@
 ---
 title: Beef Rendang
-description: The beef is cooked slowly in coconut milk and a paste of shallot, garlic, ginger, galangal, lemongrass and dried chillies. The liquid gradually reduces until the meat fries in its own fat and becomes dark, dry and deeply aromatic. An Indo
+description: The beef is cooked slowly in coconut milk and a paste of shallot, garlic, ginger, galangal, lemongrass and dried chillies.
 intro: The beef is cooked slowly in coconut milk and a paste of shallot, garlic, ginger, galangal, lemongrass and dried chillies. The liquid gradually reduces until the meat fries in its own fat and becomes dark, dry and deeply aromatic. An Indonesian dish for special occasions.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -140,7 +140,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 3268a930745cab43
+  sourceHash: 2c82c81a8ab39bbe
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

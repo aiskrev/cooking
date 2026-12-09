@@ -1,6 +1,6 @@
 ---
 title: Tagliatelle al Ragù Bolognese
-description: The ragù is cooked over very low heat with minced meat, pancetta, vegetables, wine and a little tomato until it is rich and almost sweet. Homemade egg tagliatelle cook in minutes and are tossed through the sauce. Parmesan is grated over e
+description: The ragù is cooked over very low heat with minced meat, pancetta, vegetables, wine and a little tomato until it is rich and almost sweet. Homemade egg tagliatelle cook in minutes and are tossed through the sauce.
 intro: The ragù is cooked over very low heat with minced meat, pancetta, vegetables, wine and a little tomato until it is rich and almost sweet. Homemade egg tagliatelle cook in minutes and are tossed through the sauce. Parmesan is grated over each portion.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08

@@ -1,6 +1,6 @@
 ---
 title: Risotto alla Milanese with Saffron and Parmesan
-description: The classic risotto of Milan is creamy and golden from the saffron. The rice is toasted in butter and shallot and finished slowly with hot stock until it absorbs the liquid and keeps a slight bite in the centre. At the end it is beaten wi
+description: The classic risotto of Milan is creamy and golden from the saffron. The rice is toasted in butter and shallot and finished slowly with hot stock until it absorbs the liquid and keeps a slight bite in the centre.
 intro: The classic risotto of Milan is creamy and golden from the saffron. The rice is toasted in butter and shallot and finished slowly with hot stock until it absorbs the liquid and keeps a slight bite in the centre. At the end it is beaten with butter and Parmesan and served at once, while it is still loose and glossy.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -141,7 +141,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 193c484ac04a5673
+  sourceHash: f80303734ce8d188
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

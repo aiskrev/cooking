@@ -1,6 +1,6 @@
 ---
 title: Bossam – Boiled Pork Belly with Cabbage and Ssamjang
-description: Pork belly is simmered slowly with ginger, garlic and spring onion until tender and juicy. Thin slices are wrapped in crisp napa cabbage leaves and brushed with spicy ssamjang made from soybean paste and chilli. The warm meat against the
+description: Pork belly is simmered slowly with ginger, garlic and spring onion until tender and juicy. Thin slices are wrapped in crisp napa cabbage leaves and brushed with spicy ssamjang made from soybean paste and chilli.
 intro: Pork belly is simmered slowly with ginger, garlic and spring onion until tender and juicy. Thin slices are wrapped in crisp napa cabbage leaves and brushed with spicy ssamjang made from soybean paste and chilli. The warm meat against the cool leaf is the contrast that makes the dish so loved.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
@@ -126,7 +126,7 @@ allergens:
   - Gluten
 translation:
   status: published
-  sourceHash: 74587d712595a155
+  sourceHash: f03fbd05ffbebbc1
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -1,6 +1,6 @@
 ---
 title: Pigeon with Peas and Pearl Onions
-description: The pigeon is divided, seared in butter and finished in the oven so it stays pink. Young peas and pearl onions are braised separately with butter and stock. The sauce is made from the bones, thyme and a little stock and thickened with but
+description: The pigeon is divided, seared in butter and finished in the oven so it stays pink. Young peas and pearl onions are braised separately with butter and stock.
 intro: The pigeon is divided, seared in butter and finished in the oven so it stays pink. Young peas and pearl onions are braised separately with butter and stock. The sauce is made from the bones, thyme and a little stock and thickened with butter.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08

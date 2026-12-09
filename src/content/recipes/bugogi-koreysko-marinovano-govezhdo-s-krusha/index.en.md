@@ -1,6 +1,6 @@
 ---
 title: Bulgogi – Korean Marinated Beef with Pear
-description: Thinly sliced beef is marinated in grated Asian pear, soy sauce, garlic and ginger, which tenderise it and give a light sweetness. Over high heat the marinade caramelises within minutes and coats the meat in a glossy crust. Spring onion a
+description: Thinly sliced beef is marinated in grated Asian pear, soy sauce, garlic and ginger, which tenderise it and give a light sweetness. Over high heat the marinade caramelises within minutes and coats the meat in a glossy crust.
 intro: Thinly sliced beef is marinated in grated Asian pear, soy sauce, garlic and ginger, which tenderise it and give a light sweetness. Over high heat the marinade caramelises within minutes and coats the meat in a glossy crust. Spring onion and sesame add freshness and a crisp accent.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
@@ -136,7 +136,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 8ced79f6c76bcce4
+  sourceHash: a17d8d9a789b479b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -1,6 +1,6 @@
 ---
 title: Charcoal-Grilled Wagyu with Charred Negi and Wasabi Butter
-description: Marbled wagyu is grilled for only minutes over fierce heat, until its fat begins to melt and smoke. Charred Japanese leek adds sweetness and a trace of bitterness, while soy sauce with sake and mirin reduces to a glossy glaze. A little wa
+description: Marbled wagyu is grilled for only minutes over fierce heat, until its fat begins to melt and smoke. Charred Japanese leek adds sweetness and a trace of bitterness, while soy sauce with sake and mirin reduces to a glossy glaze.
 intro: Marbled wagyu is grilled for only minutes over fierce heat, until its fat begins to melt and smoke. Charred Japanese leek adds sweetness and a trace of bitterness, while soy sauce with sake and mirin reduces to a glossy glaze. A little wasabi butter finishes the rich flavour.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated). There is no photograph of the plated dish – the cover shows the grilled wagyu.
 date: 2026-12-02
@@ -131,7 +131,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 533687ec8e4d0ba7
+  sourceHash: 94eaaa5365b6a65e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

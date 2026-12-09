@@ -1,6 +1,6 @@
 ---
 title: Bistecca alla Fiorentina with Salt, Black Pepper and Tuscan Olive Oil
-description: Bistecca alla Fiorentina is a demonstration of excellent beef and control of fire, not a platform for sauces and garnishes. A thick T-bone or porterhouse is cooked over very strong dry heat so the outside forms a distinct crust while the
+description: Bistecca alla Fiorentina is a demonstration of excellent beef and control of fire, not a platform for sauces and garnishes.
 intro: Bistecca alla Fiorentina is a demonstration of excellent beef and control of fire, not a platform for sauces and garnishes. A thick T-bone or porterhouse is cooked over very strong dry heat so the outside forms a distinct crust while the inside stays pink and juicy. Salt, black pepper and quality Tuscan olive oil are the only additions.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -116,7 +116,7 @@ tips:
 allergens: []
 translation:
   status: published
-  sourceHash: 66f6f81ed72917ca
+  sourceHash: aeadcd8a03a49960
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -1,6 +1,6 @@
 ---
 title: Lobster Thermidor
-description: Cooked lobsters are halved, the meat is chopped and returned to the shell in a sauce of cognac, white wine, cream, mustard and tarragon. Cheese is sprinkled on top and the dish is baked to a golden crust. A classic of French restaurants,
+description: Cooked lobsters are halved, the meat is chopped and returned to the shell in a sauce of cognac, white wine, cream, mustard and tarragon. Cheese is sprinkled on top and the dish is baked to a golden crust.
 intro: Cooked lobsters are halved, the meat is chopped and returned to the shell in a sauce of cognac, white wine, cream, mustard and tarragon. Cheese is sprinkled on top and the dish is baked to a golden crust. A classic of French restaurants, suited to a special occasion.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -144,7 +144,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 376ceb21fde45e23
+  sourceHash: a9a87f5368f39ee8
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

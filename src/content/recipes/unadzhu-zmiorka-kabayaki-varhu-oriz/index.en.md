@@ -1,6 +1,6 @@
 ---
 title: Unaju – Kabayaki Eel over Rice
-description: The eel is grilled over charcoal and glazed several times with a sweet and salty sauce until its crust turns dark and glossy. It rests on warm Japanese rice that soaks up the sauce. A pinch of sansho adds a light citrus and peppery aroma
+description: The eel is grilled over charcoal and glazed several times with a sweet and salty sauce until its crust turns dark and glossy. It rests on warm Japanese rice that soaks up the sauce.
 intro: The eel is grilled over charcoal and glazed several times with a sweet and salty sauce until its crust turns dark and glossy. It rests on warm Japanese rice that soaks up the sauce. A pinch of sansho adds a light citrus and peppery aroma at the end.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02

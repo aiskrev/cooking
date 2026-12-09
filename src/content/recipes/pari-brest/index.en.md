@@ -1,6 +1,6 @@
 ---
 title: Paris-Brest
-description: A ring of choux pastry sprinkled with sliced almonds is cut in half and filled with hazelnut cream. The dessert was created in honour of the Paris–Brest cycle race and looks like a wheel. Crisp pastry and tender cream make an irresistible
+description: A ring of choux pastry sprinkled with sliced almonds is cut in half and filled with hazelnut cream. The dessert was created in honour of the Paris–Brest cycle race and looks like a wheel. Crisp pastry contrasts with the tender cream.
 intro: A ring of choux pastry sprinkled with sliced almonds is cut in half and filled with hazelnut cream. The dessert was created in honour of the Paris–Brest cycle race and looks like a wheel. Crisp pastry contrasts with the tender cream.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
