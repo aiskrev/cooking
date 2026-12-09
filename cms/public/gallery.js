@@ -148,7 +148,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     if (files.length > 1 || special) {
       const one = files.length === 1;
       const parts = [`Да се преместят ли ${one ? 'снимката' : files.length + ' снимки'} от тази рецепта в кошчето?`];
-      if (isCover) { const rest = current().filter((f) => !files.includes(f)); parts.push(rest.length ? `${one ? 'Това е' : 'Сред тях е'} заглавната снимка – новата заглавна ще бъде снимка „${pad(current().indexOf(rest[0]) + 1)}“ (може да я смените).` : `${one ? 'Това е' : 'Сред тях е'} заглавната снимка, а други снимки не остават – рецептата ще е без снимка.`); }
+      if (isCover) { const rest = current().filter((f) => !files.includes(f)); parts.push(rest.length ? `${one ? 'Това е' : 'Сред тях е'} заглавната снимка – новата заглавна ще бъде снимка „${pad(current().indexOf(rest[0]) + 1)}“ (може да я смените).` : `${one ? 'Това е' : 'Сред тях е'} заглавната снимка, а други снимки не остават – рецептата ще е без снимка.${S.d.publication === 'published' ? ' Внимание: публикувана рецепта без снимка спира публикуването на целия сайт (проверката изисква снимка), докато не добавите нова или не върнете тази.' : ''}`); }
       if (isHero) parts.push(`${one ? 'Снимката е' : 'Сред тях е'} „Герой“ (голямата снимка горе на страницата) – след изтриването там ще се показва заглавната.`);
       if (isSocial) parts.push(`${one ? 'Снимката е' : 'Сред тях е'} социалната снимка (при споделяне) – след изтриването ще се ползва заглавната.`);
       if (stepLinks.length) parts.push(`Свързани стъпки: ${[...new Set(stepLinks)].join(', ')} – ще останат без снимка.`);

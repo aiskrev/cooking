@@ -59,7 +59,10 @@ try {
   if (PHASE === 'owner1') {
     await S(1, 'вход', async () => { await login(page, { email: process.env.E2E_ADMIN_EMAIL, password: process.env.E2E_ADMIN_PASSWORD }); return [!/login/.test(page.url()), page.url()]; });
     await S(2, 'търсене на рецепта (Ctrl+K → „Одит рецепта А“ → Enter)', async () => {
-      await page.keyboard.press('Control+k'); const q = page.locator('dialog.cmdk[open] input'); await q.waitFor(); await q.pressSequentially('Одит рецепта А', { delay: 30 });
+      // точно след входа скриптът на страницата може още да се зарежда – Ctrl+K се натиска отново, докато търсенето се отвори
+      await page.waitForLoadState('networkidle'); const q = page.locator('dialog.cmdk[open] input');
+      for (let k = 0; k < 5 && !(await q.count()); k++) { await page.keyboard.press('Control+k'); await q.waitFor({ timeout: 2000 }).catch(() => {}); }
+      await q.pressSequentially('Одит рецепта А', { delay: 30 });
       await page.waitForFunction(() => document.querySelector('.cmdk a[aria-selected="true"]')?.textContent.includes('Одит рецепта А'), null, { timeout: 8000 });
       await page.keyboard.press('Enter'); await page.waitForURL(/audit-a\/edit/); return [true, page.url()];
     });
@@ -171,7 +174,7 @@ try {
     });
     await S(30, 'преглед EN (страница „Превод“ → „Преглед на английската версия“)', async () => {
       await page.goto(`${BASE}/admin/recipes/${A}/translation`);
-      const [p] = await Promise.all([ctx.waitForEvent('page'), page.locator('a', { hasText: 'Преглед на английската версия' }).click()]);
+      const [p] = await Promise.all([ctx.waitForEvent('page'), page.locator('a', { hasText: 'Преглед на английската версия' }).first().click()]);
       await p.waitForLoadState('load'); const got = parsePreview(await p.content());
       await p.screenshot({ path: `${OUT}/owner-30-preview-en.png` }); await p.close();
       const w = wantPreview(await data(A), st.final); return [got.hero === w.hero && same(got.more, w.more), `EN: горе като BG ${got.hero === w.hero}; „Още снимки“ ${got.more.length} в реда на галерията: ${same(got.more, w.more)}`];

@@ -70,7 +70,8 @@ await recipe('audit-b', 'Одит рецепта Б', ['B01', 'B02', 'B03', 'B04
 await recipe('audit-c', 'Одит рецепта В', ['C01', 'C02', 'C03'], 120);
 await recipe('audit-one', 'Одит една снимка', ['ONE'], 60);
 await recipe('audit-fifty', 'Одит петдесет снимки', Array.from({ length: 50 }, (_, i) => `F${String(i + 1).padStart(2, '0')}`), 300);
-await recipe('audit-zero', 'Одит без снимки', [], 0);
+// без снимки – чернова: публикувана рецепта без снимка спира публикуването (D-21), а стейджингът публикува всички тестови рецепти
+await recipe('audit-zero', 'Одит без снимки', [], 0, () => ({ publication: 'draft' }));
 
 // В: файл със същото име като IMG01 от А, но друго съдържание; същото съдържание като IMG05 под друго име; завъртане на C01
 const cdir = photoDir(ctx, 'audit-c');

@@ -185,8 +185,11 @@ export async function run(H) {
     } catch (e) { return [false, `стъпка „${step}“: ${e.message.split('\n')[0]}`]; }
   });
   await T('BULK-003', 'изтриване на единствената снимка (рецепта с 1 снимка): празна галерия, няма невалидна заглавна', async () => {
-    await open(page, 'audit-one'); await card(page, 0).locator('.vbtn.danger').click(); await page.locator('dialog[open] button', { hasText: 'Изтрий' }).click().catch(() => {}); await count(page, 0);
-    const r = (await recipe(page, 'audit-one')).data; const empty = await page.locator('.vgal .empty').isVisible(); return [!r.cover && Object.keys(r.photos ?? {}).length === 0 && empty, `cover ${r.cover ?? '—'}`];
+    await open(page, 'audit-one'); await card(page, 0).locator('.vbtn.danger').click(); const warn = (await page.locator('dialog[open]').innerText().catch(() => '')).replace(/s+/g, ' ');
+    await page.locator('dialog[open] button', { hasText: 'Изтрий' }).click().catch(() => {}); await count(page, 0);
+    // D-21: публикуваната рецепта остава без снимка → потвърждението предупреждава, че публикуването на сайта ще спре
+    const r = (await recipe(page, 'audit-one')).data; const empty = await page.locator('.vgal .empty').isVisible(); const warned = /спира публикуването/.test(warn);
+    return [!r.cover && Object.keys(r.photos ?? {}).length === 0 && empty && warned, `cover ${r.cover ?? '—'}; предупреждение за публикуването: ${warned}`];
   });
   await T('BULK-004', 'остарял раздел изтрива снимка, вече изтрита другаде: конфликт, не „успех“', async () => {
     await open(page, A); cur = await order(page, A); const p2 = await ctx.newPage(); await open(p2, A);
