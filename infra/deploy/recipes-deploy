@@ -1,0 +1,132 @@
+#!/usr/bin/env bash
+# Контролирано внедряване на сайта с рецепти; инсталира се като /usr/local/sbin/recipes-deploy (root:root, 0750).
+#   recipes-deploy deploy sha-<40 hex>   резервно копие, теглене на образа, обновяване на кода, рестарт, проверка
+#   recipes-deploy rollback              връща предишния образ (не пипа данните и версиите на сайта)
+#   recipes-deploy build-site            сглобява и включва нова версия на сайта (отнема минути, ~2 GB памет)
+#   recipes-deploy status                работещ образ, комит, състояние и текуща версия на сайта
+# `deploy` чете краткотраен токен на GitHub от първия ред на стандартния вход (никога от аргументите).
+# Токенът се ползва само за теглене на образа и на кода и не се записва на диска.
+# При неуспешна проверка след рестарта се връща предишният образ. Нищо тук не трие томове или версии.
+set -euo pipefail
+
+ROOT=${RECIPES_ROOT:-/opt/recipes}
+COMPOSE_FILE=$ROOT/docker-compose.prod.yml
+IMAGE_REPO=${RECIPES_IMAGE_REPO:-ghcr.io/aiskrev/recipes-cms}
+GIT_URL=${RECIPES_GIT_URL:-https://github.com/aiskrev/cooking.git}
+CONTAINER=${RECIPES_CONTAINER:-recipes-cms-1}
+HEALTH_TIMEOUT=${RECIPES_HEALTH_TIMEOUT:-180}
+BUILD_TIMEOUT=${RECIPES_BUILD_TIMEOUT:-1500}
+RELEASE_RE='^sha-[0-9a-f]{40}$'
+
+cd "$ROOT"
+exec 9>"$ROOT/.deploy.lock"
+flock -n 9 || { echo "друго внедряване върви в момента" >&2; exit 75; }
+
+log() { printf '%s %s\n' "$(date -u +%FT%TZ)" "$*"; }
+git() { command git -c "safe.directory=$ROOT" "$@"; }   # /opt/recipes принадлежи на друг потребител; root го приема само за този път
+compose() { docker compose -f "$COMPOSE_FILE" "$@"; }
+cli() { compose exec -T cms node --disable-warning=ExperimentalWarning cms/cli.mjs "$@"; }
+
+wait_healthy() {
+  local waited=0 state
+  while [ "$waited" -lt "$HEALTH_TIMEOUT" ]; do
+    state=$(docker inspect -f '{{if .State.Health}}{{.State.Health.Status}}{{else}}none{{end}}' "$CONTAINER" 2>/dev/null || echo missing)
+    [ "$state" = healthy ] && return 0
+    sleep 5; waited=$((waited + 5))
+  done
+  return 1
+}
+
+latest_prev() { docker images recipes-cms --format '{{.Tag}}' | grep '^prev-' | sort -r | head -n 1 || true; }
+
+restore_prev() {
+  local prev=$1
+  [ -n "$prev" ] || { echo "няма предишен образ" >&2; return 1; }
+  docker tag "recipes-cms:$prev" recipes-cms:prod
+  compose up -d --no-deps cms
+  wait_healthy
+}
+
+do_deploy() {
+  local release=${1:-} token
+  [[ $release =~ $RELEASE_RE ]] || { echo "невалидна версия" >&2; exit 64; }
+  IFS= read -r token || true
+  [ -n "$token" ] || { echo "липсва токен на стандартния вход" >&2; exit 65; }
+  local sha=${release#sha-} stamp prev_tag old_head
+  stamp=$(date -u +%Y%m%d%H%M%S)
+  prev_tag=prev-$stamp
+  old_head=$(git rev-parse HEAD)
+
+  log "1/6 запазвам текущия образ като recipes-cms:$prev_tag (комит на кода: $old_head)"
+  docker tag recipes-cms:prod "recipes-cms:$prev_tag"
+
+  log "2/6 резервно копие със съдържанието и оригиналите"
+  cli backup --with-content --with-originals | tail -n 2
+  cli verify-backup "$(compose exec -T cms sh -c 'ls -1dt /data/backups/*/ | head -n 1')" | tail -n 1
+
+  log "3/6 тегля образа $IMAGE_REPO:$release"
+  CFG_DIR=$(mktemp -d)
+  trap 'rm -rf "${CFG_DIR:-}"' EXIT
+  printf '%s' "$token" | DOCKER_CONFIG=$CFG_DIR docker login ghcr.io -u x-access-token --password-stdin > /dev/null
+  DOCKER_CONFIG=$CFG_DIR docker pull --quiet "$IMAGE_REPO:$release" > /dev/null
+  rm -rf "$CFG_DIR"
+
+  log "4/6 обновявам кода и съдържанието до $sha (само напред; нищо не се презаписва)"
+  local auth; auth=$(printf 'x-access-token:%s' "$token" | base64 -w0)
+  git -c "http.extraHeader=Authorization: Basic $auth" fetch --quiet "$GIT_URL" main
+  git merge-base --is-ancestor "$sha" FETCH_HEAD || { echo "комитът не е в main" >&2; exit 66; }
+  git merge --ff-only "$sha" > /dev/null
+
+  log "5/6 пускам новия образ"
+  docker tag "$IMAGE_REPO:$release" recipes-cms:prod
+  compose up -d --no-deps cms
+  if ! wait_healthy; then
+    log "НЕУСПЕХ: контейнерът не стана здрав – връщам recipes-cms:$prev_tag"
+    restore_prev "$prev_tag" || true
+    echo "Кодът на сървъра остава на $sha (стар комит: $old_head); данните не са пипани." >&2
+    exit 70
+  fi
+
+  log "6/6 готово: образ $release, здрав контейнер, комит $sha"
+  cli status | tail -n 2
+}
+
+do_rollback() {
+  local prev; prev=$(latest_prev)
+  log "връщам recipes-cms:$prev"
+  restore_prev "$prev" || { echo "връщането не успя" >&2; exit 70; }
+  log "върнато; кодът на сървъра (git) не е връщан – при нужда: git -C $ROOT checkout <стар комит> -- cms scripts src docker-compose.prod.yml"
+}
+
+do_build_site() {
+  local name=build-$(date -u +%Y%m%d%H%M%S) waited=0
+  log "сглобявам сайта (журнал /data/logs/$name.log в контейнера)"
+  compose exec -T cms sh -c 'mkdir -p /data/logs'
+  compose exec -d cms sh -c "node --disable-warning=ExperimentalWarning cms/cli.mjs build > /data/logs/$name.log 2>&1"
+  while [ "$waited" -lt "$BUILD_TIMEOUT" ]; do
+    sleep 10; waited=$((waited + 10))
+    if compose exec -T cms sh -c "grep -q 'Готово' /data/logs/$name.log" 2>/dev/null; then
+      compose exec -T cms sh -c "tail -n 3 /data/logs/$name.log"; log "сайтът е сглобен"; return 0
+    fi
+    if compose exec -T cms sh -c "grep -q 'НЕУСПЕШНО' /data/logs/$name.log" 2>/dev/null; then
+      compose exec -T cms sh -c "tail -n 20 /data/logs/$name.log" >&2; echo "сглобяването е неуспешно" >&2; exit 71
+    fi
+    [ $((waited % 60)) -eq 0 ] && log "още сглобявам… (${waited}s)"
+  done
+  echo "сглобяването не приключи за ${BUILD_TIMEOUT}s" >&2; exit 72
+}
+
+do_status() {
+  printf 'образ: %s\n' "$(docker inspect -f '{{.Image}}' "$CONTAINER" 2>/dev/null | cut -c1-19)"
+  printf 'състояние: %s\n' "$(docker inspect -f '{{.State.Status}}/{{if .State.Health}}{{.State.Health.Status}}{{end}}' "$CONTAINER" 2>/dev/null)"
+  printf 'комит на кода: %s\n' "$(git rev-parse --short=12 HEAD)"
+  cli status 2>/dev/null | tail -n 1 || true
+}
+
+case "${1:-}" in
+  deploy) do_deploy "${2:-}" ;;
+  rollback) do_rollback ;;
+  build-site) do_build_site ;;
+  status) do_status ;;
+  *) echo "употреба: recipes-deploy deploy sha-<комит> | rollback | build-site | status" >&2; exit 64 ;;
+esac
