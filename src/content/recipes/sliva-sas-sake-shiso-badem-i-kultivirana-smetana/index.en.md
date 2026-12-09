@@ -138,7 +138,7 @@ steps:
     text: Toast the almonds and prepare praline. Freeze lightly sweetened soured cream into ice cream.
     photo: 05-sliva-stapka-5.webp
   - title: Serve
-    text: Combine roasted and poached plum, almond praline and ice cream. Add a little sake syrup and very finely sliced shiso.
+    text: Arrange the roasted and poached plums, almond praline and ice cream. Add a little sake syrup and very finely sliced shiso.
     photo: 06-sliva-stapka-6.webp
 tips:
   - Shiso should contribute aroma rather than resemble a green salad piled over dessert.
@@ -154,7 +154,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "94618523aa80e45c"
+  sourceHash: "2a01763cbaef6f9a"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

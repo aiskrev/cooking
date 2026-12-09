@@ -44,6 +44,15 @@ for (const slug of fs.readdirSync(root).sort()) {
   const bg = fs.existsSync(path.join(dir, 'index.md')) ? read(path.join(dir, 'index.md')) : null;
   const en = fs.existsSync(path.join(dir, 'index.en.md')) ? read(path.join(dir, 'index.en.md')) : null;
 
+  // Латински букви, скрити в български думи (визуално еднакви с кирилицата: a, e, o, c…) – чупят търсенето и сортирането.
+  if (bg) {
+    for (const line of bg.text.split('\n')) {
+      if (/^\s*(provenance|context|sourceName):/.test(line)) continue;
+      const mixed = line.match(/[^\s"'(),;:.!?–—-]*(?:[а-яА-Я][A-Za-z]|[A-Za-z][а-яА-Я])[^\s"'(),;:.!?–—-]*/);
+      if (mixed && !/^(https?:|www\.)/.test(mixed[0])) errors.push(`${slug} [bg]: латинска буква в българска дума „${mixed[0]}“`);
+    }
+  }
+
   for (const [lang, rec] of [['bg', bg], ['en', en]]) {
     if (!rec) continue;
     for (const field of ['description', 'intro']) {
