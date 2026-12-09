@@ -2,7 +2,7 @@
 # Стартира се САМО на ръка (Actions -> Release -> Run workflow) от клона main; push не пуска нищо.
 # Образът е ghcr.io/aiskrev/recipes-cms:sha-<комит> и никога не се презаписва; сървърът го тегли, не сглобява нищо.
 #
-# Среда `production` (задължителен рецензент = собственикът, само клон main):
+# Среда `production` (само клон main; задължителен рецензент е недостъпен в безплатния план за частни хранилища, затова внедряването се пуска само на ръка от собственика – виж проверката на github.actor):
 #   променливи  DEPLOY_SSH_HOST (напр. deploy-ssh.ai-commercestudio.com), DEPLOY_KNOWN_HOSTS
 #   тайни       DEPLOY_SSH_KEY, CF_ACCESS_CLIENT_ID, CF_ACCESS_CLIENT_SECRET
 # Бегачът стига до сървъра през Cloudflare Tunnel (service token), не се отваря входящ порт.
@@ -90,7 +90,7 @@ jobs:
   deploy:
     name: Внедряване на production
     needs: image
-    if: github.ref == 'refs/heads/main' && inputs.action != 'build-only'
+    if: github.ref == 'refs/heads/main' && inputs.action != 'build-only' && github.actor == 'aiskrev'
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     # Кратък токен само за четене на пакета и на кода; важи само докато върви тази задача и не се пази на сървъра.
