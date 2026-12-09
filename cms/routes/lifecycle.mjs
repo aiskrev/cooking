@@ -83,7 +83,7 @@ ${perms.has('recipes.delete') ? btn('trash', 'Изтрий', ' data-danger="1"')
 <div class="gal-selbar rc-bar" id="rc-bar" role="toolbar" aria-label="Действия с избраните рецепти" hidden>
   <strong id="rc-count" role="status" aria-live="polite">Избрани: 0</strong>
   ${perms.has('recipes.write') ? '<button type="button" class="btn small" data-bulk="move">Премести</button>' : ''}
-  ${perms.has('recipes.publish') ? '<button type="button" class="btn small ghost" data-bulk="archive">Архивирай</button><button type="button" class="btn small ghost" data-bulk="unpublish">Премахни от сайта</button>' : ''}
+  ${perms.has('recipes.publish') ? '<button type="button" class="btn small ghost" data-bulk="publish">Маркирай за публикуване</button><button type="button" class="btn small ghost" data-bulk="archive">Архивирай</button><button type="button" class="btn small ghost" data-bulk="unpublish">Премахни от сайта</button>' : ''}
   ${perms.has('recipes.delete') ? '<button type="button" class="btn small danger" data-bulk="trash">Изтрий</button>' : ''}
   <button type="button" class="btn small ghost" data-bulk="clear">Изчисти избора</button>
 </div>
@@ -151,8 +151,8 @@ ${res.pages > 1 ? `<nav class="pager" aria-label="Страници">${res.page >
     const cname = Object.fromEntries(cuisines.map((x) => [x.id, x.bg]));
     const prev = { published: 'Публикувана', draft: 'Чернова', archived: 'Архивирана' };
     const cards = items.map((i) => `<li class="tcard" data-id="${esc(i.id)}" data-slug="${esc(i.slug)}" data-title="${esc(i.title)}">
-<label class="tsel"><input type="checkbox" class="rt-chk" aria-label="Избери „${esc(i.title)}“"${canRestore ? '' : ' disabled'}>
-${i.cover ? `<img loading="lazy" src="/admin/media/recipe-trash-thumb/${esc(i.id)}/${esc(i.cover)}" alt="">` : '<span class="thumb" aria-hidden="true"></span>'}</label>
+<label class="tsel"><input type="checkbox" class="rt-chk tchk" aria-label="Избери „${esc(i.title)}“"${canRestore ? '' : ' disabled'}></label>
+${i.cover ? `<img loading="lazy" src="/admin/media/recipe-trash-thumb/${esc(i.id)}/${esc(i.cover)}" alt="">` : '<span class="thumb" aria-hidden="true"></span>'}
 <div class="tmeta"><strong>${esc(i.title)}</strong><br><span class="muted small">${esc(i.category || 'без категория')} · ${esc(i.cuisines.map((x) => cname[x] ?? x).join(', ') || 'без кухня')}</span><br>
 <span class="muted small">Изтрита ${fmtDate(i.deletedAt)}${i.deletedBy ? ` от ${esc(i.deletedBy)}` : ''} · била: ${esc(prev[i.prevPublication] ?? i.prevPublication)} · ${plural(i.photos, 'снимка', 'снимки')} · ${i.hasTranslation ? 'BG + EN' : 'само BG'}</span>
 ${i.slugTaken ? `<br>${badge('Адресът е зает от друга рецепта', 'warn')}` : ''}${i.legacy ? `<br>${badge('Изтрита от по-стара версия – без бележка', '')}` : ''}</div>

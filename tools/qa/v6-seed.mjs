@@ -55,13 +55,17 @@ async function make(slug, title, n, tag, o = {}, { translate = false } = {}) {
   return files;
 }
 
+const EXTRA = process.argv[3] === 'extra';
+const disposables = async () => { for (const i of [1, 2, 3]) await make(`qa-disp-${i}`, `Тест за масово изтриване ${i}`, 1, `D${i}`, { category: 'Основни ястия' }); };
+if (EXTRA) { await disposables(); console.log('Добавени 3 за еднократна употреба.'); process.exit(0); }
 await make('qa-recipe-a', 'Тест рецепта А', 10, 'A', { category: 'Супи', featured: true }, { translate: true });
 await make('qa-recipe-b', 'Тест рецепта Б', 5, 'B', { category: 'Мезета и закуски' }, { translate: true });
 await make('qa-recipe-c', 'Тест чернова В', 3, 'C', { category: 'Основни ястия', publication: 'draft' });
 await make('qa-archived', 'Тест архивирана', 2, 'R', { category: 'Десерти', publication: 'archived' });
 await make('qa-one-photo', 'Тест с една снимка', 1, 'O', { category: 'Мезета и закуски' });
 await make('qa-no-photo', 'Тест без снимки', 0, 'N', { category: 'Супи', publication: 'draft' });
+await disposables();
 await make('qa-big', 'Тест с голяма галерия', 24, 'G', { category: 'Основни ястия' });
 for (const [s, c] of [['qa-recipe-a', 'italian'], ['qa-recipe-b', 'japanese'], ['qa-one-photo', 'bulgarian']]) setRecipeCuisines(ctx, s, [c]);
-fs.writeFileSync(`${ctx.config.contentDir}/_media-protection.json`, JSON.stringify({ settings: { enabled: false } }));
+// знакът остава включен (целевото състояние на сайта): публикуването без него се отхвърля от проверката на защитата на снимките
 console.log('Готово. Рецепти:', fs.readdirSync(ctx.config.contentDir).filter((x) => x.startsWith('qa-')).join(', '));
