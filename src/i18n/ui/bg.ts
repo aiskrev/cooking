@@ -53,7 +53,7 @@ export const bg = {
   // ---- Колекции ----
   'collection.traditional.name': 'Традиционна българска кухня',
   'collection.traditional.description': 'Класиката на българската трапеза – подробно и с уважение към традицията.',
-  'collection.fine-dining.name': 'Съвременна авторска кухня',
+  'collection.fine-dining.name': 'Авторска кухня',
   'collection.fine-dining.description': 'Ресторантска техника, прецизно поднасяне и вдъхновение от световната кухня.',
   'collection.traditional.short': 'Българска класика',
   'collection.fine-dining.short': 'Авторска кухня',
@@ -129,7 +129,7 @@ export const bg = {
   'disc.col.lead': 'Традиционната българска трапеза и съвременната кухня с ресторантски подход.',
   'disc.col.trad.title': 'Българска традиционна кухня',
   'disc.col.trad.text': 'Глинени гювечета, скара, баници и сезонни ястия от българската трапеза.',
-  'disc.col.fine.title': 'Съвременна фина кухня',
+  'disc.col.fine.title': 'Авторска кухня',
   'disc.col.fine.text': 'Авторски рецепти с прецизна техника и фина подредба, вдъхновени от ресторантската кухня.',
   'disc.col.open': 'Към рецептите',
   'disc.dish.heading': 'Вид ястие',
