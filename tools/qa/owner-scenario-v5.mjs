@@ -19,7 +19,8 @@ async function S(n, what, fn) {
   if (x.status === 'FAIL') await page.screenshot({ path: `${OUT}/owner-fail-${n}.png` }).catch(() => {});
   return x.status === 'PASS';
 }
-const get = (u) => page.evaluate(async (x) => { const r = await fetch(x); try { return await r.json(); } catch { return null; } }, u);
+// четене от API със сесията на браузъра, но без да зависи от текущата страница (страницата за публикуване се презарежда сама)
+const get = async (u) => { const r = await ctx.request.get(BASE + u); try { return await r.json(); } catch { return null; } };
 const order = async (s) => (await get(`/admin/api/recipes/${s}/photos`)).items.map((i) => i.file);
 const data = async (s) => (await get(`/admin/api/recipes/${s}`)).data;
 const alt = (d, f) => d.photos?.[f]?.alt ?? f;
@@ -191,36 +192,58 @@ try {
     await login(page, { email: process.env.E2E_ADMIN_EMAIL, password: process.env.E2E_ADMIN_PASSWORD });
     await S(34, 'рестарт на изолирания CMS (изпълнен от скрипта преди тази фаза)', async () => [true, 'docker restart']);
     await S(35, 'след рестарта: ред, заглавна и Б са същите', async () => [same(await order(A), st.final) && (await data(A)).cover === st.finalCover && same(await order(B), st.bOrder), '']);
+    // Преводът на А чака преглед след качването (по замисъл не се публикува). За да се провери и публичната английска страница,
+    // преводът на В (сценарият не го докосва) се попълва на английски и се записва като публикуван – през същия път като
+    // страницата „Превод“ (PUT …/translation; CMS сам превежда таксономията и мерните единици и проверява пълнотата).
+    st.enC = await page.evaluate(async () => {
+      const csrf = document.querySelector('meta[name=csrf-token]')?.content;
+      const tr = await (await fetch('/admin/api/recipes/audit-c/translation')).json();
+      const en = (v, p) => (typeof v === 'string' ? `EN audit text ${p}` : Array.isArray(v) ? v.map((x, i) => en(x, `${p}.${i}`)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, en(x, `${p}.${k}`)])) : v);
+      const payload = en(tr.source, 'c');
+      const r = await fetch('/admin/api/recipes/audit-c/translation', { method: 'PUT', headers: { 'content-type': 'application/json', 'x-csrf-token': csrf }, body: JSON.stringify({ payload, status: 'published', reviewed: true, expectedMtime: tr.translation?.mtime }) });
+      return { http: r.status, body: (await r.text()).slice(0, 600) };
+    });
+    console.log('превод на В → публикуван:', JSON.stringify(st.enC));
     await S(36, 'публикуване в стейджинг („Публикуване“ → „Публикувай сайта“)', async () => {
       await page.locator('nav a', { hasText: 'Публикуване' }).click(); await page.waitForLoadState('load');
       const j = await publishAndWait(page, 30 * 60 * 1000); st.job = j; return [j?.status === 'succeeded', `${j?.status}${j?.error ? ' – ' + j.error : ''}`];
     });
     const dA = await data(A); const altOf = (f) => alt(dA, f);
     const find = async (q) => (await (await fetch(`${WEB}/__find?q=${encodeURIComponent(q)}`)).json()).pages;
-    const pagePhotos = async (url) => {
-      await page.goto(url, { waitUntil: 'load' });
-      return page.evaluate(() => ({
-        hero: document.querySelector('.hero-fig img')?.getAttribute('alt') ?? null,
-        story: [...document.querySelectorAll('#snimki img')].map((i) => i.getAttribute('alt')).filter((a, i, xs) => a && xs.indexOf(a) === i),
-        title: document.querySelector('h1')?.textContent?.trim(),
-      }));
+    // публичната страница се отваря в отделен раздел (сесията в CMS остава); снимките се разпознават по data-key (рецепта/файл) –
+    // в карусела alt е празен (името е в aria-label на връзката), затова не се сравнява по описание
+    const pub = await ctx.newPage();
+    const pagePhotos = async (url, shotName) => {
+      await pub.goto(url, { waitUntil: 'load' }); await pub.screenshot({ path: `${OUT}/${shotName}` });
+      return pub.evaluate(() => {
+        const key = (el) => el?.getAttribute('data-key')?.split('/').pop() ?? null;
+        const story = [...document.querySelectorAll('#snimki [data-key]')].map(key);
+        return { hero: key(document.querySelector('.hero-fig [data-key]')), story: story.filter((x, i) => story.indexOf(x) === i), title: document.querySelector('h1')?.textContent?.trim() };
+      });
     };
     const pages = await find('audit-a').catch(() => []);
     st.pages = pages;
     const bgUrl = pages.find((p) => !p.startsWith('en/') && !p.startsWith('/en/')), enUrl = pages.find((p) => /^\/?en\//.test(p));
     let bg = null, en = null;
-    await S(37, 'публичната страница BG се отваря', async () => { if (!bgUrl) return [false, `няма страница: ${JSON.stringify(pages)}`]; bg = await pagePhotos(`${WEB}/${bgUrl.replace(/^\//, '')}`); await page.screenshot({ path: `${OUT}/owner-37-public-bg.png` }); return [!!bg.title, `${bgUrl} – ${bg.title}`]; });
+    await S(37, 'публичната страница BG се отваря', async () => { if (!bgUrl) return [false, `няма страница: ${JSON.stringify(pages)}`]; bg = await pagePhotos(`${WEB}/${bgUrl.replace(/^\//, '')}`, 'owner-37-public-bg.png'); return [!!bg.title, `${bgUrl} – ${bg.title}`]; });
     await S(38, 'публичната страница EN се отваря', async () => {
-      if (!enUrl) return ['NOT VERIFIED', 'английската страница не е сглобена (преводът чака преглед след качването – по замисъл не се публикува)'];
-      en = await pagePhotos(`${WEB}/${enUrl.replace(/^\//, '')}`); await page.screenshot({ path: `${OUT}/owner-38-public-en.png` }); return [!!en.title, `${enUrl} – ${en.title}`];
+      if (enUrl) { en = await pagePhotos(`${WEB}/${enUrl.replace(/^\//, '')}`, 'owner-38-public-en.png'); return [!!en.title, `${enUrl} – ${en.title}`]; }
+      // А: преводът чака преглед → английската страница на А правилно не е публикувана; проверява се публикуваният превод на В
+      const trA = await get(`/admin/api/recipes/${A}/translation`); const aStatus = trA?.status ?? trA?.translation?.status ?? trA?.info?.status;
+      const cPages = await find('audit-c').catch(() => []); const cEn = cPages.find((p) => /^\/?en\//.test(p));
+      if (st.enC?.http !== 200 || !cEn) return ['NOT VERIFIED', `А: английската не е публикувана (статус ${aStatus}); В: превод → ${st.enC?.http}, страница ${cEn ?? 'няма'}`];
+      const dC = await data('audit-c'); const wantC = [dC.cover, ...st.otherRecipes['audit-c'].filter((f) => f !== dC.cover)];
+      const enC = await pagePhotos(`${WEB}/${cEn.replace(/^\//, '')}`, 'owner-38-public-en.png'); const okOrder = same(enC.story, wantC);
+      return [!!enC.title && /^EN /.test(enC.title) && okOrder && aStatus !== 'published', `В (EN): ${cEn} – „${enC.title}“, ${enC.story.length} кадъра в реда на галерията: ${okOrder}; А (EN): не е публикувана, статус „${aStatus}“ (чака преглед след качването – по замисъл)`];
     });
     await S(39, 'редът на снимките в карусела е като в галерията (заглавната първа)', async () => {
-      const want = [st.finalCover, ...st.final.filter((f) => f !== st.finalCover)].map(altOf);
-      const got = bg?.story ?? []; const ok = same(got, want.filter((a) => got.includes(a))) && got.length >= want.length - 1;
-      return [ok, `${got.length} кадъра; първи: ${got[0]}`];
+      // сайтът: каруселът започва със заглавната, после всички снимки в реда на галерията
+      const want = [st.finalCover, ...st.final.filter((f) => f !== st.finalCover)];
+      const got = bg?.story ?? []; return [same(got, want), `${got.length} от ${want.length} кадъра в очаквания ред: ${same(got, want)}; първи: ${altOf(got[0])}`];
     });
     await S(40, 'заглавна и „Герой“ на публичната страница', async () => {
-      const heroAlt = altOf(dA.hero && st.final.includes(dA.hero) ? dA.hero : st.finalCover); return [bg?.hero === heroAlt && bg?.story?.[0] === altOf(st.finalCover), `герой: ${bg?.hero}`];
+      const hero = dA.hero && st.final.includes(dA.hero) ? dA.hero : st.finalCover;
+      return [bg?.hero === hero && bg?.story?.[0] === st.finalCover, `герой: ${altOf(bg?.hero)}; първи в карусела (заглавната): ${altOf(bg?.story?.[0])}`];
     });
     await S(41, 'несвързаните рецепти не са променени', async () => {
       const bad = []; for (const [s, o] of Object.entries(st.otherRecipes ?? {})) if (o && !same(await order(s), o)) bad.push(s); return [bad.length === 0, bad.join(', ') || 'audit-c, audit-fifty без промяна'];
