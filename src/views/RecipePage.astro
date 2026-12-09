@@ -10,7 +10,7 @@ import Community from '../components/Community.astro';
 import { getRecipes, getPhotos, getRelated, categoryName, type Photo as PhotoT, type Recipe } from '../lib/recipes';
 import { ogImage, schemaImages, stepImageUrl, thumbUrl } from '../lib/images';
 import { isoDuration, slugify } from '../lib/text';
-import { siteText, site } from '../site.config';
+import { siteText, authorName } from '../site.config';
 import { href, t, tn, formatMinutes, formatDate, portionsLabel, localeInfo, termLabel, type Locale } from '../i18n';
 import { ingredientLine, type Ing } from '../i18n/ingredients';
 
@@ -82,7 +82,7 @@ const jsonLd = {
   inLanguage: localeInfo[locale].lang,
   url,
   mainEntityOfPage: url,
-  author: { '@type': 'Organization', name: site.author },
+  author: { '@type': 'Organization', name: authorName[locale] },
   datePublished: d.date.toISOString().slice(0, 10),
   ...(d.updated ? { dateModified: d.updated.toISOString().slice(0, 10) } : {}),
   ...(ldImages.length ? { image: ldImages } : {}),
