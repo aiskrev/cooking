@@ -97,7 +97,7 @@ async function doTrash(slugs) {
   const impacts = await Promise.all(slugs.slice(0, 50).map((s) => api(`/admin/api/recipes/${encodeURIComponent(s)}/impact`, { method: 'GET' }).catch(() => null)));
   for (const i of impacts) if (i) { if (i.live) live++; photos += i.photos; if (i.hasTranslation) tr++; }
   const names = slugs.slice(0, 10).map(titleOf).join('; ') + (slugs.length > 10 ? ` … и още ${slugs.length - 10}` : '');
-  const msg = `${slugs.length === 1 ? 'Рецептата' : `${slugs.length} рецепти`} ще се преместят в кошчето за рецепти: ${names}. Публикувани сега на сайта: ${live}. Езикови версии за изтриване от сайта: BG${tr ? ' и EN (' + tr + ')' : ''}. Снимки: ${photos}. Всичко се пази и може да бъде възстановено.${live ? ' От сайта рецептите изчезват едва след „Публикувай промените“.' : ''}`;
+  const msg = `${slugs.length === 1 ? 'Рецептата ще се премести' : `${slugs.length} рецепти ще се преместят`} в кошчето за рецепти: ${names}. Публикувани сега на сайта: ${live}. Езикови версии за изтриване от сайта: BG${tr ? ' и EN (' + tr + ')' : ''}. Снимки: ${photos}. Всичко се пази и може да бъде възстановено.${live ? ' От сайта рецептите изчезват едва след „Публикувай промените“.' : ''}`;
   if (!(await confirmDialog(msg, { ok: slugs.length === 1 ? 'Премести в кошчето' : `Премести ${slugs.length} в кошчето`, danger: true }))) return;
   const out = await runBulk('trash', slugs); if (!out) return;
   report('В кошчето', out); after(out, live > 0);

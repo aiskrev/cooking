@@ -13,6 +13,6 @@ for r in $(seq 1 "$RUNS"); do
   docker run --rm --shm-size=1g -v "$W/tools/qa:/qa/t" -v "$W/$DEST:/out" \
     -e BASE=http://host.docker.internal:3100 -e SITE=http://host.docker.internal:3101 -e RUN="$r" -e SLUG="$SLUG" -e OUT=/out \
     -e E2E_ADMIN_EMAIL=qa-owner@example.invalid -e E2E_ADMIN_PASSWORD="$PW" \
-    "${QA_IMAGE:-recipes-qa:latest}" node /qa/t/v6-lifecycle-e2e.mjs 2>&1 | tee "$DEST/lifecycle-run$r.log" || fail=1
+    "${QA_IMAGE:-recipes-qa:latest}" node /qa/t/${E2E_SCRIPT:-v6-lifecycle-e2e.mjs} 2>&1 | tee "$DEST/lifecycle-run$r.log" || fail=1
 done
 exit $fail

@@ -150,7 +150,7 @@ if (box) {
         if (startBtn) startBtn.disabled = true;
         timer = setTimeout(poll, 3000);
       } else if (r.job.status === 'succeeded') {
-        stage.textContent = `Готово – новата версия ${r.job.releaseId || ''} е включена${r.job.finishedAt ? ' в ' + new Date(r.job.finishedAt).toLocaleTimeString('bg-BG') : ''}.`; bar.style.width = '100%';
+        stage.textContent = `Готово – новата версия ${r.job.releaseId || ''} е включена${r.job.finishedAt ? ' в ' + new Date(r.job.finishedAt).toLocaleTimeString('bg-BG').replace(/\.$/, '') : ''}.`; bar.style.width = '100%';
         if (startBtn) startBtn.disabled = false;
         if (sessionStorage.getItem('publishWatching')) { sessionStorage.removeItem('publishWatching'); toast('Сайтът е публикуван.'); setTimeout(() => location.reload(), 1200); }
       } else {
