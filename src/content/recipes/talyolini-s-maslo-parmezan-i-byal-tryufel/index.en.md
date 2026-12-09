@@ -111,13 +111,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-talyolini-stapka-2.webp
-  - title: Knead the flour with
+  - title: Knead the flour
     text: Knead the flour with the yolks and egg and rest the dough for 30 minutes.
     photo: 03-talyolini-stapka-3.webp
-  - title: Roll it out thinly
+  - title: Roll it out
     text: Roll it out thinly and cut it into fine tagliolini.
     photo: 04-talyolini-stapka-4.webp
-  - title: Boil the pasta for
+  - title: Boil the pasta for 1 minute
     text: Boil the pasta for 1 minute and toss it in butter, Parmesan and a little pasta water.
     photo: 05-talyolini-stapka-5.webp
   - title: Serve with thin shavings
@@ -131,7 +131,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 5be009a58b6536b5
+  sourceHash: 3a430f62a7163ad2
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

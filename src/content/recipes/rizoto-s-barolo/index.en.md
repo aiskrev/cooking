@@ -113,10 +113,10 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-rizoto-stapka-2.webp
-  - title: Sweat the shallot in
+  - title: Sweat the shallot
     text: Sweat the shallot in butter and toast the rice for 2 minutes.
     photo: 03-rizoto-stapka-3.webp
-  - title: Add the wine in
+  - title: Add the wine
     text: Add the wine in stages, stirring constantly.
     photo: 04-rizoto-stapka-4.webp
   - title: Continue with hot stock
@@ -132,7 +132,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: cb39f6c1cd19eb00
+  sourceHash: 20329463407c4906
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

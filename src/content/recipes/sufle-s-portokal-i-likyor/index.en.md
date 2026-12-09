@@ -117,13 +117,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-sufle-stapka-2.webp
-  - title: Make a custard from
+  - title: Make a custard
     text: Make a custard from milk, butter and flour with the orange zest and vanilla.
     photo: 03-sufle-stapka-3.webp
-  - title: Add the yolks and
+  - title: Add the yolks
     text: Add the yolks and liqueur.
     photo: 04-sufle-stapka-4.webp
-  - title: Whisk the whites with
+  - title: Whisk the whites
     text: Whisk the whites with sugar and fold them in gently.
     photo: 05-sufle-stapka-5.webp
   - title: Bake in buttered moulds

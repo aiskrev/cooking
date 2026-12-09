@@ -123,7 +123,7 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-tortelini-stapka-2.webp
-  - title: Simmer the chicken and
+  - title: Simmer the chicken
     text: Simmer the chicken and meat with the vegetables for 2 hours for a clear broth.
     photo: 03-tortelini-stapka-3.webp
   - title: Mix the mortadella
@@ -132,7 +132,7 @@ steps:
   - title: Roll out the dough
     text: Roll out the dough, place the filling, pinch and shape the tortellini.
     photo: 05-tortelini-stapka-5.webp
-  - title: Cook them in the
+  - title: Cook them
     text: Cook them in the broth for 4 minutes and serve hot.
     photo: 06-tortelini-stapka-6.webp
 tips:

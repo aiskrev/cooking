@@ -120,13 +120,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-kenel-stapka-2.webp
-  - title: Blend the fish with
+  - title: Blend the fish
     text: Blend the fish with the eggs and cream into a smooth mixture.
     photo: 03-kenel-stapka-3.webp
-  - title: Shape the quenelles with
+  - title: Shape the quenelles
     text: Shape the quenelles with two spoons and poach them gently.
     photo: 04-kenel-stapka-4.webp
-  - title: Make the sauce from
+  - title: Make the sauce
     text: Make the sauce from shellfish, tomato purée, cognac and cream.
     photo: 05-kenel-stapka-5.webp
   - title: Arrange the quenelles
@@ -141,7 +141,7 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: 8a7328eef1b67274
+  sourceHash: 627b8763031e1e26
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -115,10 +115,10 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-stek-stapka-2.webp
-  - title: Season the meat and
+  - title: Season the meat
     text: Season the meat and coat it in crushed pepper.
     photo: 03-stek-stapka-3.webp
-  - title: Sear in butter for
+  - title: Sear in butter for 3–4 minutes
     text: Sear in butter for 3–4 minutes on each side and rest.
     photo: 04-stek-stapka-4.webp
   - title: In the same pan
@@ -133,7 +133,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 367ac0d0db264988
+  sourceHash: 814a609c022c1b71
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

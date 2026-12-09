@@ -103,13 +103,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-krem-stapka-2.webp
-  - title: Heat the cream with
+  - title: Heat the cream
     text: Heat the cream with the vanilla and let it infuse.
     photo: 03-krem-stapka-3.webp
-  - title: Whisk the yolks with
+  - title: Whisk the yolks
     text: Whisk the yolks with the sugar and add the cream.
     photo: 04-krem-stapka-4.webp
-  - title: Pour into moulds and
+  - title: Pour into moulds
     text: Pour into moulds and bake in a water bath at 150 °C for 40 minutes.
     photo: 05-krem-stapka-5.webp
   - title: Chill
@@ -123,7 +123,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 027dc7cad12558d3
+  sourceHash: 2e69420af7080232
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

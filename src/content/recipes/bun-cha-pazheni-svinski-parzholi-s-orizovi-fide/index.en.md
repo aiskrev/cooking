@@ -124,13 +124,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-bun-stapka-2.webp
-  - title: Mix the meat with
+  - title: Mix the meat
     text: Mix the meat with fish sauce, sugar and garlic and let it marinate.
     photo: 03-bun-stapka-3.webp
   - title: Shape meatballs and grill
     text: Shape meatballs and grill them with the pork belly.
     photo: 04-bun-stapka-4.webp
-  - title: Stir the sauce from
+  - title: Stir the sauce
     text: Stir the sauce from fish sauce, lime, sugar and water with the carrot.
     photo: 05-bun-stapka-5.webp
   - title: Serve with the noodles
@@ -141,7 +141,7 @@ tips:
 allergens: []
 translation:
   status: published
-  sourceHash: 5e824d5d761c1ed6
+  sourceHash: 4708694fd68f7f2f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

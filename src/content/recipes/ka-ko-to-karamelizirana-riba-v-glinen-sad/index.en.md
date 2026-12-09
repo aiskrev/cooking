@@ -120,16 +120,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-ka-stapka-2.webp
-  - title: Season the fish with
+  - title: Season the fish
     text: Season the fish with fish sauce, garlic and pepper.
     photo: 03-ka-stapka-3.webp
-  - title: Caramelise the sugar in
+  - title: Caramelise the sugar
     text: Caramelise the sugar in the clay pot to golden.
     photo: 04-ka-stapka-4.webp
-  - title: Add the fish and
+  - title: Add the fish
     text: Add the fish and coconut water and cook over low heat for 30 minutes.
     photo: 05-ka-stapka-5.webp
-  - title: Reduce the sauce and
+  - title: Reduce the sauce
     text: Reduce the sauce and sprinkle with spring onion and chilli.
     photo: 06-ka-stapka-6.webp
 tips:
@@ -138,7 +138,7 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: e1ea4319ff58ec39
+  sourceHash: a4553834c0392e88
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

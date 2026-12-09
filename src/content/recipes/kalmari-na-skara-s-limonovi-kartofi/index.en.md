@@ -76,22 +76,22 @@ ingredients:
         scale: false
 steps:
   - title: Boil the potatoes
-    text: Boil the potatoes in their skins in salted water for 12 minutes
+    text: Boil the potatoes in their skins in salted water for 12 minutes.
   - title: Roast the potatoes
-    text: Drizzle with the olive oil
+    text: Drizzle with the olive oil.
   - title: Marinate the squid
-    text: Score the squid bodies on one side in a crosshatch. Toss with the olive oil
+    text: Score the squid bodies on one side in a crosshatch. Toss with the olive oil.
   - title: Grill the squid
     text: Cook on a very hot grill or griddle pan for 1–2 minutes per side until white and slightly curled.
   - title: Serve
-    text: Slice the squid into rings
+    text: Slice the squid into rings.
 tips:
   - Squid is cooked either very briefly or for a long time – anything in between makes it rubbery.
 allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: 68d07ff1de936c94
+  sourceHash: 2bf544857bc2e8aa
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -128,10 +128,10 @@ steps:
   - title: Sear the sausage
     text: Sear the sausage, pork belly and duck legs.
     photo: 04-kasule-stapka-4.webp
-  - title: Layer the beans and
+  - title: Layer the beans
     text: Layer the beans and meat in a clay pot with the tomato sauce.
     photo: 05-kasule-stapka-5.webp
-  - title: Sprinkle with breadcrumbs and
+  - title: Sprinkle with breadcrumbs
     text: Sprinkle with breadcrumbs and bake at 160 °C for 2 hours until golden.
     photo: 06-kasule-stapka-6.webp
 tips:
@@ -140,7 +140,7 @@ allergens:
   - Gluten
 translation:
   status: published
-  sourceHash: f885df4859cd151f
+  sourceHash: f0dc9e63ec8adaaf
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

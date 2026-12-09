@@ -130,7 +130,7 @@ steps:
   - title: Add the potatoes
     text: Add the potatoes, then the fish and prawns.
     photo: 05-buyabes-stapka-5.webp
-  - title: Whisk the rouille from
+  - title: Whisk the rouille
     text: Whisk the rouille from yolks, garlic and oil and serve with the croûtons.
     photo: 06-buyabes-stapka-6.webp
 tips:
@@ -143,7 +143,7 @@ allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: e549dac8518c0537
+  sourceHash: 823a0180c8c87355
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

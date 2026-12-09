@@ -118,7 +118,7 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-char-stapka-2.webp
-  - title: Cut the meat into
+  - title: Cut the meat
     text: Cut the meat into long strips and mix with the marinade.
     photo: 03-char-stapka-3.webp
   - title: Leave in the fridge
@@ -137,7 +137,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 75b41ef3acb60237
+  sourceHash: 0db48f3b17b5d68e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

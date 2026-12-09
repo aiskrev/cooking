@@ -120,10 +120,10 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-vitelo-stapka-2.webp
-  - title: Tie the meat and
+  - title: Tie the meat
     text: Tie the meat and simmer it for 70 minutes in a vegetable and white wine broth.
     photo: 03-vitelo-stapka-3.webp
-  - title: Cool it in the
+  - title: Cool it
     text: Cool it in the broth and slice it very thinly.
     photo: 04-vitelo-stapka-4.webp
   - title: Blend tuna
@@ -141,7 +141,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: d50b941aab8e4e82
+  sourceHash: 475cf4bc24d0f4e1
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

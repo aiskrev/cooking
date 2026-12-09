@@ -118,16 +118,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-hainansko-stapka-2.webp
-  - title: Poach the chicken for
+  - title: Poach the chicken for 40 minutes
     text: Poach the chicken for 40 minutes in broth with ginger and spring onion and chill it in iced water.
     photo: 03-hainansko-stapka-3.webp
-  - title: Fry the rice with
+  - title: Fry the rice
     text: Fry the rice with garlic and cook it in the broth.
     photo: 04-hainansko-stapka-4.webp
-  - title: Make the sauces from
+  - title: Make the sauces
     text: Make the sauces from ginger, chilli and soy sauce.
     photo: 05-hainansko-stapka-5.webp
-  - title: Slice the chicken and
+  - title: Slice the chicken
     text: Slice the chicken and serve with the rice and sauces.
     photo: 06-hainansko-stapka-6.webp
 tips:
@@ -136,7 +136,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 5afe1f6e0b1a41e6
+  sourceHash: 322bb2a2da1613e6
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

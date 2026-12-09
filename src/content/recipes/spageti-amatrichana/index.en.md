@@ -113,13 +113,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-spageti-stapka-2.webp
-  - title: Fry the guanciale until
+  - title: Fry the guanciale
     text: Fry the guanciale until crisp and add the chilli.
     photo: 03-spageti-stapka-3.webp
   - title: Pour in the wine
     text: Pour in the wine and let it evaporate.
     photo: 04-spageti-stapka-4.webp
-  - title: Add the tomatoes and
+  - title: Add the tomatoes
     text: Add the tomatoes and cook the sauce for 15 minutes.
     photo: 05-spageti-stapka-5.webp
   - title: Cook the pasta
@@ -132,7 +132,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: b568e07ecce37939
+  sourceHash: c4f6ea94a3237ae7
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

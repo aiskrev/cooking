@@ -100,13 +100,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-kacho-stapka-2.webp
-  - title: Toast the pepper in
+  - title: Toast the pepper
     text: Toast the pepper in a dry pan until fragrant.
     photo: 03-kacho-stapka-3.webp
-  - title: Cook the spaghetti and
+  - title: Cook the spaghetti
     text: Cook the spaghetti and save a cup of the pasta water.
     photo: 04-kacho-stapka-4.webp
-  - title: Add the pasta to
+  - title: Add the pasta
     text: Add the pasta to the pepper with a little water and stir.
     photo: 05-kacho-stapka-5.webp
   - title: Take off the heat
@@ -119,7 +119,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 156fc252298fc6ba
+  sourceHash: 1d91b8bf41e9c39c
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

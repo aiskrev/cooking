@@ -99,20 +99,20 @@ ingredients:
         scale: false
 steps:
   - title: Roast the aubergines
-    text: Halve the aubergines lengthwise
+    text: Halve the aubergines lengthwise.
   - title: Roast the chickpeas
-    text: Pat the chickpeas dry
+    text: Pat the chickpeas dry.
   - title: Make the sauce
-    text: Whisk the tahini with the lemon juice
+    text: Whisk the tahini with the lemon juice.
   - title: Serve
-    text: Arrange the aubergines
+    text: Arrange the aubergines.
 tips:
   - If the tahini seizes when the lemon goes in, keep adding water a spoonful at a time – it will turn smooth again.
 allergens:
   - Sesame
 translation:
   status: published
-  sourceHash: e37bb1bdd3ff25df
+  sourceHash: bb4bc100bec28ed5
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

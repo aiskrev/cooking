@@ -80,20 +80,20 @@ steps:
   - title: Prepare the skin
     text: Pat the skin dry and prick it densely with a knife. Rub the underside with the five-spice and the skin with the coarse salt and leave uncovered in the fridge for 12 hours.
   - title: Slow roast
-    text: Wipe off the salt
+    text: Wipe off the salt.
   - title: Crisp the skin
     text: Raise the oven to 230 °C and roast for 25–30 minutes more until the skin puffs and crackles.
   - title: Caramelise the pineapple
-    text: Dice the pineapple and cook in a pan with the sugar for 5 minutes. Add the grated ginger
+    text: Dice the pineapple and cook in a pan with the sugar for 5 minutes. Add the grated ginger.
   - title: Serve
-    text: Rest the meat for 10 minutes
+    text: Rest the meat for 10 minutes.
 tips:
   - Dry skin is the secret – the longer it sits uncovered in the fridge, the crispier it gets.
 allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 4571c0258f59c776
+  sourceHash: 9c3e47c890acb3be
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

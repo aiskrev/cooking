@@ -117,7 +117,7 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-artishotsi-stapka-2.webp
-  - title: Trim the artichokes and
+  - title: Trim the artichokes
     text: Trim the artichokes and drop them into lemon water.
     photo: 03-artishotsi-stapka-3.webp
   - title: Sweat the onion
@@ -126,7 +126,7 @@ steps:
   - title: Add the artichokes
     text: Add the artichokes, wine and herbs and cook covered for 25 minutes.
     photo: 05-artishotsi-stapka-5.webp
-  - title: Reduce the sauce and
+  - title: Reduce the sauce
     text: Reduce the sauce and serve with lemon slices.
     photo: 06-artishotsi-stapka-6.webp
 tips:
@@ -135,7 +135,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: b69419e432fec609
+  sourceHash: 691a007897ed1a1e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

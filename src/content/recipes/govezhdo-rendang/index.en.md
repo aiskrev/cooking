@@ -124,10 +124,10 @@ steps:
   - title: Blend the shallots
     text: Blend the shallots, garlic, ginger and chillies into a paste.
     photo: 03-govezhdo-stapka-3.webp
-  - title: Fry the paste with
+  - title: Fry the paste
     text: Fry the paste with the spices until fragrant.
     photo: 04-govezhdo-stapka-4.webp
-  - title: Add the meat and
+  - title: Add the meat
     text: Add the meat and coconut milk and cook for 2 hours over low heat.
     photo: 05-govezhdo-stapka-5.webp
   - title: Continue until the liquid

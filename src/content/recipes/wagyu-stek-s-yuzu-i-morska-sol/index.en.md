@@ -109,7 +109,7 @@ steps:
   - title: Temper the meat
     text: Take the wagyu out of the fridge 30 minutes ahead and pat dry. Do not salt it in advance.
   - title: Make the ponzu
-    text: Mix the yuzu juice
+    text: Mix the yuzu juice.
   - title: Sear
     text: Heat a dry cast-iron pan until very hot. Sear the steak for 60–90 seconds per side – its own fat is enough.
   - title: Rest
@@ -124,7 +124,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 7907c035e5da1590
+  sourceHash: 0e8cb6a5ceeeeec7
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

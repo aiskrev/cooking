@@ -114,7 +114,7 @@ steps:
   - title: Whisk the yolks
     text: Whisk the yolks, egg, cheese and pepper.
     photo: 04-karbonara-stapka-4.webp
-  - title: Cook the spaghetti and
+  - title: Cook the spaghetti
     text: Cook the spaghetti and transfer it to the pan with the guanciale.
     photo: 05-karbonara-stapka-5.webp
   - title: Off the heat
@@ -128,7 +128,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 4741d0c51db83c2a
+  sourceHash: ded60b07d839c106
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

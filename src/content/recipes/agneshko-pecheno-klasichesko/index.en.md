@@ -87,13 +87,13 @@ ingredients:
         scale: false
 steps:
   - title: Season the meat
-    text: Salt the lamb
+    text: Salt the lamb and sprinkle it with black and red pepper.
   - title: Roast covered
-    text: Add the water
+    text: Add the water.
   - title: Add the onions
     text: Cut the spring onions into large pieces and spread around the meat with half the mint and the butter.
   - title: Brown
-    text: Uncover and roast for 30–40 minutes more
+    text: Uncover and roast for 30–40 minutes more.
   - title: Serve
     text: Scatter with the remaining fresh mint and serve with the roasting juices.
 tips:
@@ -102,7 +102,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 398a2a108d5e8bd8
+  sourceHash: 6d36f2b3dc89da08
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

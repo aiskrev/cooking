@@ -121,13 +121,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-pot-stapka-2.webp
-  - title: Cover the meat with
+  - title: Cover the meat with cold water
     text: Cover the meat with cold water and bring to the boil, skimming the foam.
     photo: 03-pot-stapka-3.webp
   - title: Add the onion
     text: Add the onion, bay leaf and pepper and cook for 2½ hours.
     photo: 04-pot-stapka-4.webp
-  - title: Add the vegetables and
+  - title: Add the vegetables
     text: Add the vegetables and simmer another 30 minutes.
     photo: 05-pot-stapka-5.webp
   - title: Serve the meat
@@ -141,7 +141,7 @@ allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: 8b98aa91f51a96e2
+  sourceHash: f050e8158f38a45b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

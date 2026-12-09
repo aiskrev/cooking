@@ -119,16 +119,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-agneshki-stapka-2.webp
-  - title: Sear the rack on
+  - title: Sear the rack
     text: Sear the rack on all sides in a pan and let it cool a little.
     photo: 03-agneshki-stapka-3.webp
-  - title: Brush with mustard and
+  - title: Brush with mustard
     text: Brush with mustard and press on the crust of breadcrumbs, parsley and garlic.
     photo: 04-agneshki-stapka-4.webp
   - title: Roast at 200 °C
     text: Roast at 200 °C for 15 minutes and rest.
     photo: 05-agneshki-stapka-5.webp
-  - title: Make a sauce from
+  - title: Make a sauce
     text: Make a sauce from the juices and stock and serve the sliced rack.
     photo: 06-agneshki-stapka-6.webp
 tips:
@@ -139,7 +139,7 @@ allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: 9204f3f613280076
+  sourceHash: bae37217df035ba2
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

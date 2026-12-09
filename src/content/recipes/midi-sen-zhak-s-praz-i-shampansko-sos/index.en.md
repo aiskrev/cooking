@@ -138,16 +138,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-midi-stapka-2.webp
-  - title: Dry the scallops and
+  - title: Dry the scallops
     text: Dry the scallops and season with salt and pepper.
     photo: 03-midi-stapka-3.webp
-  - title: Sweat the leeks and
+  - title: Sweat the leeks
     text: Sweat the leeks and shallot in butter until soft.
     photo: 04-midi-stapka-4.webp
-  - title: Sear the scallops for
+  - title: Sear the scallops for 90 seconds
     text: Sear the scallops for 90 seconds on each side.
     photo: 05-midi-stapka-5.webp
-  - title: Reduce the Champagne with
+  - title: Reduce the Champagne
     text: Reduce the Champagne with the stock and cream and spoon over the dish.
     photo: 06-midi-stapka-6.webp
 tips:
@@ -158,7 +158,7 @@ allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: 54bcd08e9fc05a05
+  sourceHash: b065fd1f35d4bcb8
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -95,9 +95,9 @@ steps:
   - title: Activate the yeast
     text: Dissolve the yeast and 1 tbsp sugar in the milk warmed to about 37 °C and leave for 10 minutes.
   - title: Make the dough
-    text: Add the eggs
+    text: Add the eggs.
   - title: Shape
-    text: With oiled hands tear off pieces of dough
+    text: With oiled hands tear off pieces of dough.
   - title: Fry
     text: Fry the buhti in oil at 170 °C for 1–2 minutes per side until golden and drain.
   - title: Serve
@@ -110,7 +110,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: db3d1b1e933caf07
+  sourceHash: bf9dc4fbc1c850c2
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

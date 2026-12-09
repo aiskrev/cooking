@@ -105,7 +105,7 @@ steps:
   - title: Grill over very strong
     text: Grill over very strong embers for 4–5 minutes on each side without piercing it.
     photo: 04-bisteka-stapka-4.webp
-  - title: Also sear it on
+  - title: Also sear it on the bone side
     text: Also sear it on the bone side, standing it upright for about 2 minutes.
     photo: 05-bisteka-stapka-5.webp
   - title: Rest for 10 minutes

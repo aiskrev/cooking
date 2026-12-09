@@ -84,18 +84,18 @@ steps:
   - title: Boil the potatoes
     text: Cook the potatoes in salted water for 15–18 minutes and halve them.
   - title: Make the dressing
-    text: Whisk 4 tbsp olive oil with the lemon juice
+    text: Whisk 4 tbsp olive oil with the lemon juice.
   - title: Char the tentacles
-    text: Cut off the tentacles
+    text: Cut off the tentacles.
   - title: Serve
-    text: Toss the potatoes with the olives
+    text: Toss the potatoes with the olives.
 tips:
   - Cook the octopus without salt – the meat softens more evenly.
 allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: ee4b2b42a1ceecd4
+  sourceHash: 87d9ffebbd162779
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

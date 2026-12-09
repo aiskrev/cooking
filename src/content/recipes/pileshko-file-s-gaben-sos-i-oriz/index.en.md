@@ -85,22 +85,22 @@ ingredients:
         scale: false
 steps:
   - title: Cook the rice
-    text: Rinse the rice
+    text: Rinse the rice.
   - title: Sear the chicken
-    text: Slice the fillets into two thinner escalopes
+    text: Slice the fillets into two thinner escalopes.
   - title: Cook the mushrooms
-    text: In the same pan add the butter
+    text: In the same pan add the butter.
   - title: Make the sauce
     text: Pour in the stock and cream and simmer for 3–4 minutes until lightly thickened. Return the chicken and cook it in the sauce for 3 minutes more.
   - title: Serve
-    text: Plate the rice and chicken
+    text: Plate the rice and chicken.
 tips:
   - Chicken is done at 74 °C in the thickest part – juicy and safe.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 5ee6d895769fd6a3
+  sourceHash: eb693705f06ea037
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

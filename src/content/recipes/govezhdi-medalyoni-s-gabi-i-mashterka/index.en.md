@@ -74,15 +74,15 @@ ingredients:
         scale: false
 steps:
   - title: Temper the meat
-    text: Take the medallions out 30 minutes before cooking
+    text: Take the medallions out 30 minutes before cooking.
   - title: Sear the medallions
-    text: Heat the oil in a heavy pan over high heat. Sear the medallions for 3 minutes per side
+    text: Heat the oil in a heavy pan over high heat. Sear the medallions for 3 minutes per side.
   - title: Cook the mushrooms
-    text: In the same pan add the remaining butter
+    text: In the same pan add the remaining butter.
   - title: Make the sauce
     text: Pour in the wine and reduce by half. Add the stock and simmer for 4–5 minutes more until lightly thickened.
   - title: Serve
-    text: Set the medallions on the mushrooms
+    text: Set the medallions on the mushrooms.
 tips:
   - For medium rare take the meat off at 52 °C – it climbs to about 55 °C while resting.
 allergens:
@@ -90,7 +90,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 1cda1237ab93d008
+  sourceHash: f8daba6e4a4da309
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

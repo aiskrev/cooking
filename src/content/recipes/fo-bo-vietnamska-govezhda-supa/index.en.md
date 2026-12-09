@@ -131,7 +131,7 @@ steps:
   - title: Simmer them for 4
     text: Simmer them for 4 hours with the spices and fish sauce.
     photo: 04-fo-stapka-4.webp
-  - title: Strain the broth and
+  - title: Strain the broth
     text: Strain the broth and cook the noodles.
     photo: 05-fo-stapka-5.webp
   - title: Top with thinly sliced

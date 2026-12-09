@@ -114,13 +114,13 @@ steps:
   - title: Pound the escalopes thinner
     text: Pound the escalopes thinner and season them.
     photo: 03-saltimboka-stapka-3.webp
-  - title: Top each with a
+  - title: Top each
     text: Top each with a slice of prosciutto and a sage leaf and secure with a toothpick.
     photo: 04-saltimboka-stapka-4.webp
-  - title: Fry in butter for
+  - title: Fry in butter for 2 minutes
     text: Fry in butter for 2 minutes on each side, ham side down first.
     photo: 05-saltimboka-stapka-5.webp
-  - title: Deglaze the pan with
+  - title: Deglaze the pan
     text: Deglaze the pan with wine and butter and spoon over the sauce.
     photo: 06-saltimboka-stapka-6.webp
 tips:
@@ -131,7 +131,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: cb01f0fbc87bd675
+  sourceHash: 8ab96bba076104de
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

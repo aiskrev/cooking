@@ -134,13 +134,13 @@ steps:
   - title: Clean the fish
     text: Clean the fish, season it and dredge in flour.
     photo: 03-sol-stapka-3.webp
-  - title: Fry in butter for
+  - title: Fry in butter for 4–5 minutes
     text: Fry in butter for 4–5 minutes on each side until golden.
     photo: 04-sol-stapka-4.webp
-  - title: Add more butter to
+  - title: Add more butter
     text: Add more butter to the pan and let it turn nut-brown.
     photo: 05-sol-stapka-5.webp
-  - title: Add lemon juice and
+  - title: Add lemon juice
     text: Add lemon juice and parsley and spoon over the fish.
     photo: 06-sol-stapka-6.webp
 tips:
@@ -151,7 +151,7 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: c57b4df78d6f019b
+  sourceHash: 1ad28ac1fe15f80f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -68,15 +68,15 @@ steps:
   - title: Prepare the breasts
     text: Score the skin in a diamond pattern without cutting the meat. Salt generously and leave for 20 minutes at room temperature.
   - title: Render the skin
-    text: Place the breasts skin-side down in a cold pan and cook over low to medium heat for 12–14 minutes
+    text: Place the breasts skin-side down in a cold pan and cook over low to medium heat for 12–14 minutes.
   - title: Finish the meat
     text: Turn the breasts and cook for 2–3 minutes. Rest for 8 minutes.
   - title: Make the sauce
-    text: In 1 tbsp of the duck fat soften the finely chopped shallot for 2 minutes. Add the wine and reduce by half
+    text: In 1 tbsp of the duck fat soften the finely chopped shallot for 2 minutes. Add the wine and reduce by half.
   - title: Finish the sauce
-    text: Strain
+    text: Strain.
   - title: Serve
-    text: Slice the breasts
+    text: Slice the breasts.
 tips:
   - Always start in a cold pan – the fat under the skin renders gradually and the skin turns thin and crisp.
 allergens:
@@ -84,7 +84,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 0a2623fb48098d86
+  sourceHash: 41ba4869be156055
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

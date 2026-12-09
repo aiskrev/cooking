@@ -85,7 +85,7 @@ steps:
   - title: Sear the scallops
     text: Dry and salt the scallops and sear in the remaining oil and 10 g butter for 90 seconds on one side and 60 seconds on the other.
   - title: Serve
-    text: Plate the purée
+    text: Plate the purée.
 tips:
   - Brown butter is ready when it stops crackling and smells of hazelnuts – seconds later it can burn.
 allergens:
@@ -93,7 +93,7 @@ allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: 35c266834cef9aec
+  sourceHash: b6387e5f2892616b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02
