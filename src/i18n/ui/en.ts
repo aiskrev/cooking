@@ -42,7 +42,7 @@ export const en: Record<UiKey, string> = {
   'home.featured': 'Featured recipes',
   'home.byType': 'Browse by type of dish',
   'home.allTraditional': 'All traditional recipes →',
-  'home.allFine': 'All fine-dining recipes →',
+  'home.allFine': 'All signature cuisine recipes →',
   'home.journey': 'Photo journey',
   'home.journeyFrom': 'From ingredients to plate: {title}',
   'home.toRecipe': 'Go to the recipe →',
@@ -54,10 +54,10 @@ export const en: Record<UiKey, string> = {
   // ---- Collections ----
   'collection.traditional.name': 'Traditional Bulgarian Cuisine',
   'collection.traditional.description': 'Recipes from the Bulgarian table – detailed, and respectful of technique.',
-  'collection.fine-dining.name': 'Contemporary Interpretations and Fine Dining',
+  'collection.fine-dining.name': 'Signature cuisine',
   'collection.fine-dining.description': 'Restaurant technique, precise plating and international influences.',
   'collection.traditional.short': 'Traditional',
-  'collection.fine-dining.short': 'Fine dining',
+  'collection.fine-dining.short': 'Signature cuisine',
 
   // ---- Catalogue and filters ----
   'catalog.title': 'All recipes',
@@ -130,7 +130,7 @@ export const en: Record<UiKey, string> = {
   'disc.col.lead': 'The traditional Bulgarian table and contemporary cooking with a restaurant approach.',
   'disc.col.trad.title': 'Bulgarian Traditional Cuisine',
   'disc.col.trad.text': 'Clay-pot stews, grills, pies and seasonal dishes from the Bulgarian table.',
-  'disc.col.fine.title': 'Contemporary Fine Dining',
+  'disc.col.fine.title': 'Signature cuisine',
   'disc.col.fine.text': 'Signature recipes with precise technique and refined plating, inspired by restaurant cooking.',
   'disc.col.open': 'View recipes',
   'disc.dish.heading': 'Dish type',
