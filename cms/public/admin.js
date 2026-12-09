@@ -6,7 +6,7 @@ export class ApiError extends Error {
 }
 
 /** JSON заявка към API-то. Хвърля ApiError със съобщение на български. */
-export async function api(url, { method = 'POST', json, form, signal } = {}) {
+export async function api(url, { method = 'POST', json, form, signal, keepOn401 = false } = {}) {
   const headers = { 'x-csrf-token': csrf() };
   let body;
   if (form) body = form; else if (json !== undefined) { headers['content-type'] = 'application/json'; body = JSON.stringify(json); }
@@ -15,7 +15,8 @@ export async function api(url, { method = 'POST', json, form, signal } = {}) {
   catch (e) { throw new ApiError('Няма връзка със сървъра.', null, 0); }
   let data = null;
   try { data = await res.json(); } catch { /* не е JSON */ }
-  if (res.status === 401) { location.href = '/admin/login?next=' + encodeURIComponent(location.pathname); throw new ApiError('Сесията е изтекла.', data, 401); }
+  // keepOn401: страницата остава (незаписаните промени не се губят), а извикващият показва как да се влезе отново
+  if (res.status === 401) { if (!keepOn401) location.href = '/admin/login?next=' + encodeURIComponent(location.pathname); throw new ApiError('Сесията е изтекла.', data, 401); }
   if (!res.ok) throw new ApiError(data?.error || `Грешка ${res.status}`, data, res.status);
   return data;
 }
@@ -24,8 +25,22 @@ let toastTimer;
 export function toast(msg, bad = false) {
   let t = document.querySelector('.toast');
   if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.setAttribute('aria-live', 'polite'); document.body.append(t); }
-  t.textContent = msg; t.classList.toggle('bad', bad); t.hidden = false;
+  t.replaceChildren(document.createTextNode(msg)); t.classList.toggle('bad', bad); t.hidden = false;
   clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, bad ? 8000 : 3500);
+}
+
+/** Известие с действие (напр. „Отмени“). Остава по-дълго; действието се извиква веднъж. */
+export function toastAction(msg, { label = 'Отмени', onAction, bad = false, ms = 10000 } = {}) {
+  let t = document.querySelector('.toast');
+  if (!t) { t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.setAttribute('aria-live', 'polite'); document.body.append(t); }
+  t.replaceChildren(document.createTextNode(msg + ' '));
+  if (onAction) {
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'toast-act'; b.textContent = label;
+    b.addEventListener('click', () => { t.hidden = true; onAction(); }, { once: true });
+    t.append(b);
+  }
+  t.classList.toggle('bad', bad); t.hidden = false;
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, ms);
 }
 
 function dialog(build) {
@@ -152,3 +167,54 @@ if (box) {
   });
   poll();
 }
+
+// ---- v5: бързо търсене от всяка страница (Ctrl+K или бутона „Търсене…“): рецепти по заглавие (BG/EN), адрес, категория, кухня и страниците от менюто ----
+(function commandPalette() {
+  if (window.__cmdk) return; window.__cmdk = true;
+  const escH = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (s) => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
+  const pages = () => [...document.querySelectorAll('.side nav a')].map((a) => ({ href: a.getAttribute('href'), label: a.textContent.trim() }));
+  let dlg = null;
+  async function open() {
+    if (dlg) return;
+    dlg = document.createElement('dialog'); dlg.className = 'cmdk'; dlg.setAttribute('aria-label', 'Бързо търсене');
+    dlg.innerHTML = '<input type="search" role="combobox" aria-expanded="true" aria-controls="cmdk-list" aria-autocomplete="list" placeholder="Рецепта, страница… (Enter отваря, Esc затваря)" autocomplete="off"><ul id="cmdk-list" role="listbox" aria-label="Резултати"></ul><div class="cmdk-foot">↑↓ избор · Enter отваря · Esc затваря</div>';
+    document.body.append(dlg); dlg.showModal();
+    const inp = dlg.querySelector('input'), list = dlg.querySelector('ul');
+    let sel = 0, seq = 0, timer;
+    const links = () => [...list.querySelectorAll('a')];
+    const mark = () => links().forEach((a, i) => { a.setAttribute('aria-selected', String(i === sel)); if (i === sel) { a.scrollIntoView({ block: 'nearest' }); inp.setAttribute('aria-activedescendant', a.id); } });
+    async function run() {
+      const q = inp.value.trim(), my = ++seq;
+      const pg = pages().filter((p) => !q || norm(p.label).includes(norm(q))).slice(0, q ? 6 : 8);
+      let recipes = [], note = '';
+      if (q.length >= 2) {
+        try { recipes = (await api('/admin/api/media/recipes?q=' + encodeURIComponent(q), { method: 'GET' })).items.slice(0, 12); }
+        catch (e) { note = e.status === 403 ? 'Търсенето на рецепти изисква право за преглед на медията.' : e.message; }
+      }
+      if (my !== seq) return;
+      const st = { published: 'публикувана', draft: 'чернова', archived: 'архив' };
+      let k = 0;
+      list.innerHTML = (recipes.length ? '<li class="cmdk-sec" role="presentation">Рецепти</li>' + recipes.map((r) => `<li role="presentation"><a role="option" id="cmdk-${k++}" href="/admin/recipes/${encodeURIComponent(r.slug)}/edit">${r.cover ? `<img src="/admin/media/thumb/${encodeURIComponent(r.slug)}/${encodeURIComponent(r.cover)}" alt="" loading="lazy">` : '<span class="cmdk-ico" aria-hidden="true">🍽</span>'}<span><strong>${escH(r.title)}</strong><br><span class="muted small">${escH([r.category, r.cuisine, `${r.photos} снимки`, st[r.publication]].filter(Boolean).join(' · '))}</span></span></a></li>`).join('') : '')
+        + (pg.length ? '<li class="cmdk-sec" role="presentation">Страници</li>' + pg.map((p) => `<li role="presentation"><a role="option" id="cmdk-${k++}" href="${escH(p.href)}"><span class="cmdk-ico" aria-hidden="true">→</span><span>${escH(p.label)}</span></a></li>`).join('') : '')
+        + (note ? `<li class="cmdk-sec" role="presentation">${escH(note)}</li>` : '')
+        + (!recipes.length && !pg.length ? `<li class="cmdk-sec" role="presentation">${q.length < 2 ? 'Напишете поне 2 букви.' : 'Няма намерени резултати.'}</li>` : '');
+      sel = 0; mark();
+    }
+    inp.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(run, 150); });
+    inp.addEventListener('keydown', (e) => {
+      const n = links().length;
+      if (e.key === 'ArrowDown' && n) { e.preventDefault(); sel = (sel + 1) % n; mark(); }
+      else if (e.key === 'ArrowUp' && n) { e.preventDefault(); sel = (sel - 1 + n) % n; mark(); }
+      else if (e.key === 'Enter' && n) { e.preventDefault(); location.href = links()[sel].getAttribute('href'); }
+    });
+    const close = () => { dlg?.close(); dlg?.remove(); dlg = null; };
+    dlg.addEventListener('close', () => { dlg?.remove(); dlg = null; });
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+    run(); inp.focus();
+  }
+  document.addEventListener('keydown', (e) => {
+    if ((e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === 'k') { e.preventDefault(); open(); }
+  });
+  document.addEventListener('click', (e) => { if (e.target.closest('#cmdk-open')) open(); });
+})();

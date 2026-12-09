@@ -1,0 +1,105 @@
+{
+ "originals": {
+  "checked": 69,
+  "same": 69,
+  "changed": [],
+  "missing": []
+ },
+ "recipes": {
+  "audit-a": {
+   "photos": 20,
+   "contiguous": true,
+   "metaWithoutFile": [],
+   "fileWithoutMeta": [],
+   "brokenRoles": [],
+   "brokenSteps": [],
+   "coverMissing": false,
+   "en": {
+    "keysMatch": false,
+    "orderMatch": false
+   }
+  },
+  "audit-b": {
+   "photos": 8,
+   "contiguous": true,
+   "metaWithoutFile": [],
+   "fileWithoutMeta": [],
+   "brokenRoles": [],
+   "brokenSteps": [],
+   "coverMissing": false,
+   "en": {
+    "keysMatch": true,
+    "orderMatch": true
+   }
+  },
+  "audit-c": {
+   "photos": 4,
+   "contiguous": true,
+   "metaWithoutFile": [],
+   "fileWithoutMeta": [],
+   "brokenRoles": [],
+   "brokenSteps": [],
+   "coverMissing": false,
+   "en": {
+    "keysMatch": true,
+    "orderMatch": true
+   }
+  },
+  "audit-fifty": {
+   "photos": 50,
+   "contiguous": true,
+   "metaWithoutFile": [],
+   "fileWithoutMeta": [],
+   "brokenRoles": [],
+   "brokenSteps": [],
+   "coverMissing": false,
+   "en": {
+    "keysMatch": true,
+    "orderMatch": true
+   }
+  },
+  "audit-one": {
+   "photos": 0,
+   "contiguous": true,
+   "metaWithoutFile": [],
+   "fileWithoutMeta": [],
+   "brokenRoles": [],
+   "brokenSteps": [],
+   "coverMissing": false,
+   "en": {
+    "keysMatch": true,
+    "orderMatch": true
+   }
+  },
+  "audit-zero": {
+   "photos": 0,
+   "contiguous": true,
+   "metaWithoutFile": [],
+   "fileWithoutMeta": [],
+   "brokenRoles": [],
+   "brokenSteps": [],
+   "coverMissing": false,
+   "en": {
+    "keysMatch": true,
+    "orderMatch": true
+   }
+  }
+ },
+ "problems": [
+  "audit-a: EN ключовете се различават; EN редът се различава"
+ ],
+ "audit": {
+  "media.copy": 2,
+  "media.crop": 1,
+  "media.move": 4,
+  "media.reorder": 40,
+  "media.replace": 1,
+  "media.restore": 4,
+  "media.roles": 5,
+  "media.rotate": 1,
+  "media.trash": 10,
+  "media.untrash": 3,
+  "media.upload": 3
+ },
+ "ok": false
+}

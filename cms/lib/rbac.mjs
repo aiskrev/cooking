@@ -105,7 +105,7 @@ export const ROUTES = [
   R('POST', /^\/admin\/api\/taxonomy\/translate$/, 'translations.write'),
   R('*', /^\/admin\/api\/(taxonomy|cuisines|categories)(\/.*)?$/, 'taxonomy.write'),
   // кошче за снимки
-  R('POST', /^\/admin\/api\/media\/trash\/restore$/, 'media.write'),
+  R('POST', /^\/admin\/api\/media\/trash\/(restore|restore-bulk)$/, 'media.write'),
   R('DELETE', /^\/admin\/api\/media\/trash$/, 'recipes.delete'),
   // медия
   R('GET', /^\/admin\/media(\/.*)?$/, 'media.read'),

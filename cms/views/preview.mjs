@@ -2,7 +2,8 @@
 // (src/views/RecipePage.astro) и същите стилове, но с обикновени <img> към временни умалени копия. Не е „пикселно“ идентичен
 // (без srcset, лайтбокс и режим „готвене“); окончателният вид се проверява след публикуване.
 import { esc } from '../lib/util.mjs';
-import { COLLECTIONS, STATUSES, PUBLICATIONS, listPhotoFiles } from '../lib/recipes.mjs';
+import { COLLECTIONS, STATUSES, PUBLICATIONS } from '../lib/recipes.mjs';
+import { orderedFiles } from '../lib/photos.mjs';
 
 const L = {
   bg: {
@@ -36,17 +37,21 @@ function fmtAmount(n, dec) {
   return String(Math.round(n * 10) / 10).replace('.', dec);
 }
 
-export function renderPreview(ctx, { slug, data: d, body }, { lang = 'bg', publication = null } = {}) {
+export function renderPreview(ctx, { slug, data: d, body }, { lang = 'bg', publication = null, orderData = null } = {}) {
   const T = L[lang] ?? L.bg;
   const fmtMin = (m) => { const h = Math.floor(m / 60), r = m % 60; return [h ? `${h} ${T.h}` : '', r || !h ? `${r} ${T.min}` : ''].filter(Boolean).join(' '); };
-  const files = listPhotoFiles(ctx, slug);
+  // редът е като в галерията (поле order на българската версия), не азбучен по име на файла – така е и на публичната
+  // страница; английският преглед ползва същия ред, иначе снимките, които още чакат превод, отиват накрая
+  const files = orderedFiles(ctx, slug, orderData ?? d);
   const meta = (f) => d.photos?.[f] ?? { alt: '' };
   const src = (f) => `/admin/media/photo/${encodeURIComponent(slug)}/${encodeURIComponent(f)}`;
   const img = (f, cls = '') => `<img class="${cls}" src="${src(f)}" alt="${esc(meta(f).alt)}" loading="lazy" style="width:100%;height:auto">`;
   const total = (d.prepTime ?? 0) + (d.cookTime ?? 0) + (d.restTime ?? 0);
   const cover = d.cover && files.includes(d.cover) ? d.cover : files[0];
   const stepFiles = new Set((d.steps ?? []).map((s) => s.photo).filter(Boolean));
-  const extras = files.filter((f) => f !== cover && !stepFiles.has(f));
+  // горе е „Герой“, ако е избран (иначе заглавната) – както в src/views/RecipePage.astro
+  const hero = d.hero && files.includes(d.hero) ? d.hero : cover;
+  const extras = files.filter((f) => f !== hero && !stepFiles.has(f));
   const unit = (u, a) => (lang === 'en' && a !== undefined && Math.abs(a - 1) > 1e-9 && UNIT_PLURAL[u] ? UNIT_PLURAL[u] : u);
   const ing = (d.ingredients ?? []).map((g) => `${g.title ? `<h3>${esc(g.title)}</h3>` : ''}<ul class="ing-list">${g.items.map((i) => {
     const text = typeof i === 'string' ? i : [i.amount ? fmtAmount(i.amount, T.dec) : '', unit(i.unit, i.amount), i.name].filter(Boolean).join(' ') + (i.note ? ` (${i.note})` : '');
@@ -82,7 +87,7 @@ export function renderPreview(ctx, { slug, data: d, body }, { lang = 'bg', publi
     <dl class="facts"><div><dt>${T.prep}</dt><dd>${fmtMin(d.prepTime ?? 0)}</dd></div><div><dt>${T.cook}</dt><dd>${fmtMin(d.cookTime ?? 0)}</dd></div>
     ${d.restTime ? `<div><dt>${T.rest}</dt><dd>${fmtMin(d.restTime)}</dd></div>` : ''}<div><dt>${T.total}</dt><dd>${fmtMin(total)}</dd></div><div><dt>${T.servings}</dt><dd>${d.servings}</dd></div>${d.difficulty ? `<div><dt>${T.difficulty}</dt><dd>${esc(d.difficulty)}</dd></div>` : ''}</dl>
     <p class="muted meta-line">${esc(d.category)}${d.method?.length ? ' · ' + esc(d.method.join(', ')) : ''}${d.cuisine ? ' · ' + esc(d.cuisine) : ''}</p>
-  </div>${cover ? `<figure class="hero-fig">${img(cover, 'hero-photo')}${d.illustrative ? `<p class="photo-note"><span class="badge">${T.illustrative}</span></p>` : ''}</figure>` : ''}</header>
+  </div>${hero ? `<figure class="hero-fig">${img(hero, 'hero-photo')}${d.illustrative ? `<p class="photo-note"><span class="badge">${T.illustrative}</span></p>` : ''}</figure>` : ''}</header>
   ${d.illustrative ? `<div class="notice illustrative" role="note"><strong>${T.illustrative}</strong><p>${esc(T.illustrativeText)}</p></div>` : ''}
   <div class="recipe-grid">
     <section class="ingredients" aria-labelledby="h-s"><h2 id="h-s">${T.ingredients}</h2>${ing}${d.mise?.length ? `<div class="mise"><h3>${T.mise}</h3><ul>${d.mise.map((m) => `<li>${esc(m)}</li>`).join('')}</ul></div>` : ''}</section>

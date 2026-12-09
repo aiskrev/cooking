@@ -17,7 +17,7 @@ import { FIELDS, flatten, saveSettings } from '../lib/sitesettings.mjs';
 import { TRANSLATION_STATUS_LABELS } from '../lib/translations.mjs';
 import { libraryItems, filterLibrary, listTrash, restoreTrashed, purgeTrashed, PER_PAGE } from '../lib/library.mjs';
 
-const mb = (n) => (n >= 1024 ** 3 ? (n / 1024 ** 3).toFixed(2) + ' GB' : (n / 1024 ** 2).toFixed(1) + ' MB');
+const mb = (n) => (n >= 1024 ** 3 ? (n / 1024 ** 3).toFixed(2) + ' GB' : n >= 1024 ** 2 ? (n / 1024 ** 2).toFixed(1) + ' MB' : Math.max(1, Math.round(n / 1024)) + ' KB');
 const sha8 = (s) => s.slice(0, 12);
 
 export function registerOps(app, ctx) {
@@ -258,13 +258,39 @@ ${pages > 1 ? `<nav class="pager" aria-label="Страници">${page > 1 ? `<a
   app.get('/admin/media/trash', (c) => {
     const items = listTrash(ctx);
     const perms = permissionsOf(c.get('user'));
-    const body = `<div class="page-head"><h1>Кошче за снимки</h1><a class="btn secondary" href="/admin/media/library">← Библиотека</a></div>
-${notice('', 'Изтритите от галерията снимки се пазят тук. „Върни“ ги слага обратно в рецептата с временно описание (трябва да се попълни преди публикуване). Окончателното изтриване е необратимо и е позволено само на роли с право за изтриване.')}
-<section class="card">${table(['Рецепта', 'Файл', 'Изтрита', 'Размер', '~Действия'], items.map((i) => [
-      i.recipeExists ? `<a href="/admin/recipes/${esc(i.slug)}/edit">${esc(i.slug)}</a>` : `${esc(i.slug)} ${badge('няма рецепта', 'bad')}`, `<code>${esc(i.file)}</code>`, fmtDate(i.at), mb(i.bytes),
-      `<div class="btn-row">${perms.has('media.write') && i.recipeExists ? `<button class="btn small" data-api="${A}/media/trash/restore" data-body='${esc(JSON.stringify({ slug: i.slug, name: i.name }))}'>Върни</button>` : ''}${perms.has('recipes.delete') ? `<button class="btn small danger" data-api="${A}/media/trash" data-method="DELETE" data-body='${esc(JSON.stringify({ slug: i.slug, name: i.name }))}' data-confirm="Да се изтрие ли окончателно „${esc(i.file)}“? Това не може да се върне.">Изтрий окончателно</button>` : ''}</div>`,
-    ]), 'Кошчето е празно.')}</section>`;
-    return render(c, { title: 'Кошче', active: 'media', body });
+    const users = new Map(ctx.db.all('SELECT id, display_name, email FROM admin_users').map((u) => [u.id, u.display_name || u.email]));
+    const roleName = { cover: 'Беше заглавна', hero: 'Беше герой', social: 'Беше социална' };
+    const canRestore = perms.has('media.write'), canPurge = perms.has('recipes.delete');
+    // предложено правило за срок на пазене (30 дни по подразбиране); само се показва – автоматично изтриване НЯМА
+    const keepDays = Math.max(1, Number(process.env.TRASH_RETENTION_DAYS) || 30);
+    const left = (at) => Math.ceil((at + keepDays * 864e5 - Date.now()) / 864e5);
+    const cards = items.map((i) => {
+      const key = esc(JSON.stringify({ slug: i.slug, name: i.name }));
+      const search = esc(`${i.title} ${i.slug} ${i.file} ${i.originalName ?? ''} ${i.alt}`.toLowerCase());
+      const d = left(i.at);
+      return `<li class="tcard" data-item='${key}' data-search="${search}">
+<label class="tsel"><input type="checkbox" class="tchk" aria-label="Избери ${esc(i.file)}"${i.recipeExists || canPurge ? '' : ' disabled'}></label>
+<img loading="lazy" src="/admin/media/trash-thumb/${esc(i.slug)}/${esc(i.name)}" alt="${esc(i.alt || i.file)}">
+<div class="small"><strong>${i.recipeExists ? `<a href="/admin/recipes/${esc(i.slug)}/edit#photos">${esc(i.title || i.slug)}</a>` : `${esc(i.slug)} ${badge('рецептата я няма', 'bad')}`}</strong><br>
+${i.alt ? `<span>${esc(i.alt.slice(0, 90))}</span><br>` : ''}<span class="muted">Файл: ${esc(i.originalName ?? i.file)}${i.originalName && i.originalName !== i.file ? ` <span title="Име в рецептата">(${esc(i.file)})</span>` : ''}</span><br>
+<span class="muted">Изтрита ${fmtDate(i.at)}${i.by != null && users.has(i.by) ? ` от ${esc(users.get(i.by))}` : ''} · ${mb(i.bytes)}${i.position ? ` · беше № ${i.position}` : ''}</span><br>
+<span class="muted">${i.recipeExists ? 'Може да се върне' : 'Не може да се върне (рецептата я няма)'} · ${d > 0 ? `срок за пазене: още ${plural(d, 'ден', 'дни')}` : 'срокът за пазене е изтекъл (не се изтрива автоматично)'}</span><br>
+${i.roles.map((r) => badge(roleName[r] ?? r, 'info')).join('')}${i.steps.length ? badge('Стъпка ' + i.steps.join(', '), 'info') : ''}${i.file.startsWith('replaced-') ? badge('Стара версия (заменена)', 'info') : i.hasNote ? '' : badge('стар запис – без описание', 'warn')}</div>
+<div class="btn-row">${canRestore && i.recipeExists ? `<button class="btn small" data-api="${A}/media/trash/restore" data-body='${key}'>Върни</button>` : ''}${canPurge ? `<button class="btn small danger" data-api="${A}/media/trash" data-method="DELETE" data-body='${key}' data-confirm="Да се изтрие ли окончателно „${esc(i.file)}“? Това не може да се върне.">Изтрий окончателно</button>` : ''}</div></li>`;
+    }).join('');
+    const body = `<div class="page-head"><h1>Кошче за снимки</h1><div class="btn-row"><a class="btn secondary" href="/admin/media/library">← Библиотека</a></div></div>
+${notice('', 'Изтритите от галерията снимки се пазят тук. „Върни“ слага снимката обратно на старото ѝ място в рецептата – с описанието, подписа и връзката със стъпката, ако не са заети междувременно. За стари записи (отпреди бележките) описанието е временно и трябва да се попълни. Окончателното изтриване е необратимо и е позволено само на роли с право за изтриване.')}
+<p class="muted small">Правило за пазене (предложение): снимките стоят в кошчето поне ${plural(keepDays, 'ден', 'дни')}. Автоматично изтриване не е включено – кошчето се чисти само ръчно, след решение на собственика.</p>
+${items.length ? `<div class="gal-selbar trash-bar" role="toolbar" aria-label="Действия с кошчето">
+<input type="search" id="trash-q" placeholder="Търсене по рецепта, файл или описание" aria-label="Търсене в кошчето">
+<button type="button" class="btn small ghost" id="trash-all">Избери всички видими</button>
+<strong id="trash-count" role="status">Избрани: 0</strong>
+${canRestore ? '<button type="button" class="btn small" id="trash-restore" disabled>Върни избраните</button>' : ''}
+${canPurge ? '<button type="button" class="btn small danger" id="trash-purge" disabled>Изтрий окончателно избраните</button>' : ''}
+</div>
+<p class="muted small" role="status" id="trash-total">${plural(items.length, 'снимка', 'снимки')} в кошчето.</p>
+<ul class="tgrid" id="trash-grid">${cards}</ul>` : '<div class="empty">Кошчето е празно.</div>'}`;
+    return render(c, { title: 'Кошче', active: 'trash', body, scripts: ['/admin/assets/admin.js', '/admin/assets/ops.js', '/admin/assets/trash.js'] });
   });
   app.post(`${A}/media/trash/restore`, async (c) => {
     const b = await json(c); if (!b) return err(c, 400, 'Невалидна заявка.');

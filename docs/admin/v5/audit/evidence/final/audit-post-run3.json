@@ -1,0 +1,60 @@
+{
+ "phase": "post",
+ "run": "3",
+ "at": "2026-12-09T04:45:51.742Z",
+ "ms": 6185,
+ "tally": {
+  "PASS": 7
+ },
+ "results": [
+  {
+   "id": "PERSIST-RESTART-audit-a",
+   "desc": "редът на audit-a е същият след рестарт и нов вход",
+   "status": "PASS",
+   "detail": "IMG05,IMG07,IMG09,IMG01,IMG02,B02,umxfn3isq-0ea985ba-2.webp,IMG08,umxfn8ndq-58625fd7.webp,umxfn8ng4-9c5a35dc.webp,umxfn8nid-b4de18e1.webp,umxfn8nks-54cfa7e6.webp,umxfn8nn5-a98e2bac.webp,umxfn8npj-c71724f0.webp,umxfn8nry-f862c7a3.webp,umxfn8nuc-e226f48f.webp,umxfn8nx7-7eedfdeb.webp,umxfn8nzn-68d1010f.webp,umxfn8onu-3290bc82.webp,umxfn8rkz-4d960ea2.webp",
+   "ms": 971
+  },
+  {
+   "id": "PERSIST-RESTART-audit-b",
+   "desc": "редът на audit-b е същият след рестарт и нов вход",
+   "status": "PASS",
+   "detail": "IMG06,IMG04,B01,IMG03,B03,B04,B05,IMG10",
+   "ms": 781
+  },
+  {
+   "id": "PERSIST-RESTART-audit-c",
+   "desc": "редът на audit-c е същият след рестарт и нов вход",
+   "status": "PASS",
+   "detail": "C01,C02,C03,same-content-as-a05.webp",
+   "ms": 758
+  },
+  {
+   "id": "PERSIST-RESTART-audit-one",
+   "desc": "редът на audit-one е същият след рестарт и нов вход",
+   "status": "PASS",
+   "detail": "",
+   "ms": 592
+  },
+  {
+   "id": "PERSIST-RESTART-audit-fifty",
+   "desc": "редът на audit-fifty е същият след рестарт и нов вход",
+   "status": "PASS",
+   "detail": "F50,F01,F02,F04,F07,F06,F05,F08,F09,F10,F11,F12,F13,F14,F15,F16,F17,F18,F19,F20,F21,F22,F23,F24,F25,F26,F27,F28,F29,F30,F31,F32,F33,F34,F35,F36,F37,F38,F39,F40,F41,F42,F43,F44,F45,F46,F47,F48",
+   "ms": 1033
+  },
+  {
+   "id": "PERSIST-RESTART-ROLES",
+   "desc": "заглавна/герой/социална на А са същите след рестарт",
+   "status": "PASS",
+   "detail": "{\"cover\":\"IMG09\",\"hero\":\"IMG05\"}",
+   "ms": 145
+  },
+  {
+   "id": "TRASH-RESTART",
+   "desc": "кошчето е същото след рестарт; връщане след рестарт",
+   "status": "PASS",
+   "detail": "върнати 1",
+   "ms": 500
+  }
+ ]
+}

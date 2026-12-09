@@ -1,0 +1,22 @@
+[
+ {
+  "id": "BACKUP-LOGIN",
+  "status": "PASS",
+  "detail": "вход след възстановяването"
+ },
+ {
+  "id": "BACKUP-ORDER",
+  "status": "PASS",
+  "detail": "19 снимки, ред като преди изтриването: true"
+ },
+ {
+  "id": "BACKUP-ROLES",
+  "status": "PASS",
+  "detail": "заглавна/герой/социална"
+ },
+ {
+  "id": "BACKUP-IMAGES",
+  "status": "PASS",
+  "detail": "миниатюри HTTP: 200"
+ }
+]
