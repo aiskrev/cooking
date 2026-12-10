@@ -84,16 +84,16 @@ steps:
   - title: Crisp the skin
     text: Raise the oven to 230 °C and roast for 25–30 minutes more until the skin puffs and crackles.
   - title: Caramelise the pineapple
-    text: Dice the pineapple and cook in a pan with the sugar for 5 minutes. Add the grated ginger.
+    text: Dice half a pineapple and cook in a pan with 2 tbsp brown sugar for 5 minutes. Add 20 g grated ginger, 2 tbsp soy sauce and 1 tbsp rice vinegar and stir.
   - title: Serve
-    text: Rest the meat for 10 minutes.
+    text: Rest the meat for 10 minutes, cut it into pieces and serve with the pineapple and 3 spring onions cut into rings.
 tips:
   - Dry skin is the secret – the longer it sits uncovered in the fridge, the crispier it gets.
 allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 8369474eaf91056f
+  sourceHash: 0d923ea03ef386bd
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

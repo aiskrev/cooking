@@ -122,9 +122,9 @@ steps:
   - title: Cook the sea bass
     text: Pat the fillets dry, salt them and cook in a pan with olive oil until golden on both sides.
   - title: Sear the prawns
-    text: In another pan heat the remaining oil and the butter. Sear the prawns with the garlic, add the wine and lemon juice and cook until they curl.
+    text: In another pan heat the remaining oil and 30 g butter. Sear the 12 prawns with the garlic, add 100 ml wine and the lemon juice and cook until they curl.
   - title: Serve
-    text: Arrange the fennel and artichokes on the plates, set the sea bass and prawns on top and sprinkle with dill.
+    text: Arrange the fennel and artichokes on the plates, set the sea bass and prawns on top and sprinkle with 2 tbsp dill.
 tips:
   - Prawns are done when they curl into a "C" – an "O" means they are overcooked.
 allergens:
@@ -134,7 +134,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 17e83141fca18eec
+  sourceHash: c64f8345b6712a77
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -75,9 +75,9 @@ steps:
   - title: Render the skin
     text: Cook skin-side down in a cold pan over low to medium heat for 12–14 minutes.
   - title: Caramelise the peaches
-    text: Cut the peaches into eighths and caramelise them in a pan with the brown sugar and cinnamon until golden.
+    text: Cut 2 peaches into eighths and caramelise them in a pan with 1 tsp brown sugar and a pinch of cinnamon until golden.
   - title: Make the sauce
-    text: Soften the finely chopped shallot for 2 minutes. Pour in the wine and reduce by half, add the stock and rosemary and cook to a light syrup.
+    text: Soften the finely chopped shallot for 2 minutes. Pour in 150 ml wine and reduce by half, add 150 ml stock and the rosemary sprig and cook to a light syrup.
   - title: Finish the sauce
     text: Strain and whisk in the cold butter off the heat.
   - title: Serve
@@ -89,7 +89,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 0a515a58aa494da6
+  sourceHash: 0dd562d0c464dad6
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -95,7 +95,7 @@ steps:
   - title: Activate the yeast
     text: Dissolve the yeast and 1 tbsp sugar in the milk warmed to about 37 °C and leave for 10 minutes.
   - title: Make the dough
-    text: Add the eggs, the salt, the oil for the dough and the flour and knead a soft dough. Leave it to rise.
+    text: Add the eggs, 1 tsp salt, 3 tbsp oil and 500 g flour and knead a soft dough. Leave it to rise.
   - title: Shape
     text: With oiled hands tear off pieces of dough.
   - title: Fry
@@ -110,7 +110,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: a983f11946890ee3
+  sourceHash: 83aef4427c31e341
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

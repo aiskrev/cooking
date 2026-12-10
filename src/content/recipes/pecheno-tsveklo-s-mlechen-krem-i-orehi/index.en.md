@@ -75,13 +75,13 @@ steps:
   - title: Roast the beetroot
     text: Wash the beetroot, wrap it in foil and roast until tender.
   - title: Peel and dress
-    text: Cool slightly, peel and cut the beetroot and dress it with olive oil, balsamic vinegar, honey and salt.
+    text: Cool slightly, peel and cut the beetroot and dress it with 3 tbsp olive oil, 1 tbsp balsamic vinegar, 1 tbsp honey and salt.
   - title: Make the cream
-    text: Whisk the strained yogurt with the cheese and garlic to a smooth cream.
+    text: Whisk 200 g strained yogurt with 80 g cheese and 1 garlic clove to a smooth cream.
   - title: Toast the walnuts
     text: Toast the walnuts in a dry pan for 3–4 minutes and chop roughly.
   - title: Serve
-    text: Spread the cream on a plate, arrange the beetroot on top and sprinkle with the walnuts and fresh dill.
+    text: Spread the cream on a plate, arrange the beetroot on top and sprinkle with 60 g walnuts and 2 tbsp fresh dill.
 tips:
   - Roasted beetroot is sweeter and more intense than boiled – no water to wash out the flavour.
 allergens:
@@ -89,7 +89,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 9fff0b3da9192b03
+  sourceHash: 3a210a982d9a8498
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

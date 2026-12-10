@@ -117,13 +117,13 @@ ingredients:
         scale: false
 steps:
   - title: Season the meat
-    text: Make deep cuts in the leg and push in the garlic cloves. Rub the meat with the oil, dried mint, savory, red pepper, salt and black pepper.
+    text: Make deep cuts in the leg and push in 8 garlic cloves. Rub the meat with 4 tbsp oil, 1 tbsp dried mint, 1 tsp savory, 1 tsp paprika, salt and black pepper.
   - title: Set up the tin
-    text: Put the roughly chopped onions in the roasting tin, pour in the wine and the water and set the leg on top.
+    text: Put 2 roughly chopped onions in the roasting tin, pour in 200 ml wine and 300 ml water and set the leg on top.
   - title: Roast covered
     text: Cover with foil and roast at 160 °C for 3 hours.
   - title: Brown
-    text: Remove the foil and roast a little longer, until the meat is browned.
+    text: Remove the foil and roast for about 15 minutes more, until the meat is browned.
   - title: Serve
     text: Rest the meat for 15 minutes.
 tips:
@@ -132,7 +132,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: bee4b9ec5b1b7645
+  sourceHash: 473ae3696c97f6ff
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

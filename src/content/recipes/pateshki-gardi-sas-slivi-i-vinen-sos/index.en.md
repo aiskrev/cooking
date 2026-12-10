@@ -73,7 +73,7 @@ ingredients:
         scale: false
 steps:
   - title: Roast the plums
-    text: Halve and stone the plums and roast them with the sugar, cinnamon stick and star anise until they release their juices.
+    text: Halve and stone 6 plums and roast them with 1 tbsp brown sugar, the cinnamon stick and the star anise until they release their juices.
   - title: Render the skin
     text: Score the skin of the breasts in a crosshatch.
   - title: Make the sauce
@@ -87,7 +87,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 9a3aae6e61a0421d
+  sourceHash: a268f1ca8015f7a5
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02
