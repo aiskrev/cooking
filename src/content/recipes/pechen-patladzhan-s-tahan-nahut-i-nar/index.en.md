@@ -99,20 +99,20 @@ ingredients:
         scale: false
 steps:
   - title: Roast the aubergines
-    text: Halve the aubergines lengthwise, brush with olive oil, season with salt and roast until tender.
+    text: Halve 2 aubergines lengthwise, brush with some of the 4 tbsp olive oil, season with salt and roast until tender.
   - title: Roast the chickpeas
-    text: Pat the chickpeas dry, season with olive oil, cumin and salt and roast until crisp.
+    text: Pat 240 g chickpeas dry, season with olive oil, 1 tsp cumin and salt and roast until crisp.
   - title: Make the sauce
-    text: Whisk the tahini with the lemon juice, garlic, salt and cold water to a smooth sauce.
+    text: Whisk 3 tbsp tahini with 2 tbsp lemon juice, the garlic, salt and 3 tbsp cold water to a smooth sauce.
   - title: Serve
-    text: Arrange the aubergines, spoon over the tahini sauce and sprinkle with the chickpeas, pomegranate seeds and mint leaves.
+    text: Arrange the aubergines, spoon over the tahini sauce and sprinkle with the chickpeas, the seeds of half a pomegranate and 10 mint leaves.
 tips:
   - If the tahini seizes when the lemon goes in, keep adding water a spoonful at a time – it will turn smooth again.
 allergens:
   - Sesame
 translation:
   status: published
-  sourceHash: bb0dc51047758c9f
+  sourceHash: 68a5d7935c580d75
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

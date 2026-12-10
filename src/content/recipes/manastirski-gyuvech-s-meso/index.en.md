@@ -125,9 +125,9 @@ steps:
   - title: Add the vegetables
     text: Add the chopped onions and mushrooms and cook for 8 minutes. Stir in the paprika off the heat and pour in the wine.
   - title: Braise
-    text: Add the chopped tomatoes and cook until they release their juices.
+    text: Add the 3 chopped tomatoes and cook until they release their juices.
   - title: Fill the pot
-    text: Transfer to a clay pot, add the rice, the olives and the hot water and stir.
+    text: Transfer to a clay pot, add 150 g rice, 80 g olives and 600 ml hot water and stir.
   - title: Bake
     text: Cover and bake at 180 °C for 45–50 minutes until the rice is tender. Uncover for the last 10 minutes.
 tips:
@@ -136,7 +136,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: c4455c4325bb1bea
+  sourceHash: e7128385fb3c64cd
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

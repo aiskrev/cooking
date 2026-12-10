@@ -78,20 +78,20 @@ steps:
   - title: Boil the potatoes
     text: Boil the potatoes in their skins in salted water for 12 minutes.
   - title: Roast the potatoes
-    text: Halve the potatoes, drizzle with the olive oil, lemon zest and juice and the dried oregano, season with salt and black pepper and roast until golden.
+    text: Halve 800 g small potatoes, drizzle with 4 tbsp olive oil, the lemon zest and juice and 1 tsp dried oregano, season with salt and black pepper and roast until golden.
   - title: Marinate the squid
-    text: Score the squid bodies on one side in a crosshatch. Toss with the olive oil, chopped garlic and some of the lemon juice.
+    text: Score the bodies of 800 g squid on one side in a crosshatch. Toss with 3 tbsp olive oil, 2 chopped garlic cloves and some of the lemon juice.
   - title: Grill the squid
     text: Cook on a very hot grill or griddle pan for 1–2 minutes per side until white and slightly curled.
   - title: Serve
-    text: Slice the squid into rings, sprinkle with parsley and serve with the lemon potatoes.
+    text: Slice the squid into rings, sprinkle with 3 tbsp parsley and serve with the lemon potatoes.
 tips:
   - Squid is cooked either very briefly or for a long time – anything in between makes it rubbery.
 allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: 1aaa04aa2efc6240
+  sourceHash: 3fc4c56b68e26c84
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -79,7 +79,7 @@ steps:
   - title: Render the skin
     text: Cook skin-side down in a cold pan over low to medium heat for 12–14 minutes.
   - title: Make the sauce
-    text: Soften the finely chopped shallot in 1 tbsp duck fat for 2 minutes. Add the wine and reduce by half. Add the stock, blackberries, vinegar and honey and cook to a light syrup. Whisk in the cold butter off the heat.
+    text: Soften the finely chopped shallot in 1 tbsp duck fat for 2 minutes. Add 150 ml wine and reduce by half. Add 150 ml stock, 120 g blackberries, 1 tsp vinegar and 1 tsp honey and cook to a light syrup. Whisk in 20 g cold butter off the heat.
   - title: Serve
     text: Slice the breasts and serve with the sauce and fresh blackberries.
 tips:
@@ -89,7 +89,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 0e5faa0b7c273d78
+  sourceHash: f8d82658da2ed678
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

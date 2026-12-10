@@ -63,13 +63,13 @@ ingredients:
         scale: false
 steps:
   - title: Poach the pears
-    text: Peel the pears and poach them in the wine with the sugar, cloves and star anise until tender.
+    text: Peel 2 pears and poach them in 400 ml wine with 40 g sugar, 2 cloves and 1 star anise until tender.
   - title: Prepare the breasts
     text: Score the skin in a crosshatch.
   - title: Render the skin
     text: Cook skin-side down in a cold pan over low to medium heat for 12–14 minutes.
   - title: Make the sauce
-    text: Lift out the pears. Strain 200 ml of the wine, add the stock and reduce to a light syrup. Whisk in the cold butter off the heat.
+    text: Lift out the pears. Strain 200 ml of the wine, add 100 ml stock and reduce to a light syrup. Whisk in 20 g cold butter off the heat.
   - title: Serve
     text: Slice the breasts and the pears into a fan and spoon over the sauce.
 tips:
@@ -79,7 +79,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: ca508147b1314012
+  sourceHash: 96bf5547046a0158
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -85,11 +85,11 @@ ingredients:
         scale: false
 steps:
   - title: Brown the meat
-    text: Cut the beef into 4 cm cubes. Toss in the flour, season with salt and brown in batches in hot oil until deeply coloured.
+    text: Cut 1.2 kg beef into 4 cm cubes. Toss in 1 tbsp flour, season with salt and brown in batches in 3 tbsp hot oil until deeply coloured.
   - title: Soften the vegetables
-    text: In the same pot cook the chopped onion, carrots, celery and garlic. Add the tomato purée and fry it briefly.
+    text: In the same pot cook 2 chopped onions, 3 carrots, 2 celery sticks and 3 garlic cloves. Add 2 tbsp tomato purée and fry it briefly.
   - title: Deglaze
-    text: Pour in the wine and scrape up the bottom of the pot. Return the meat and add the stock, bay leaves and thyme.
+    text: Pour in 300 ml wine and scrape up the bottom of the pot. Return the meat and add 1 L stock, 2 bay leaves and 4 sprigs of thyme.
   - title: Braise
     text: Cover and simmer gently for 2 hours or braise in the oven at 160 °C for the same time.
   - title: Add the barley
@@ -104,7 +104,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 00c382d3338b3638
+  sourceHash: a6913c8362add4f3
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

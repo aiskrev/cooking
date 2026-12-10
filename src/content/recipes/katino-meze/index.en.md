@@ -112,11 +112,11 @@ ingredients:
         scale: false
 steps:
   - title: Fry the meat
-    text: Cut the pork into thin strips. Season with salt and black pepper and fry in the oil over high heat until golden.
+    text: Cut 600 g pork into thin strips. Season with salt and black pepper and fry in 3 tbsp oil over high heat until golden.
   - title: Cook the vegetables
-    text: In the same pan add the butter. Cook the chopped onion, mushrooms and garlic until golden.
+    text: In the same pan add 20 g butter. Cook 1 chopped onion, 250 g mushrooms and 2 garlic cloves until golden.
   - title: Make the sauce
-    text: Return the meat. Pour in the wine, add the mustard and savory and cook until the sauce thickens. Add the paprika and parsley at the end.
+    text: Return the meat. Pour in 150 ml wine, add 1 tsp mustard and 1 tsp savory and cook until the sauce thickens. Add 1 tsp paprika and 2 tbsp parsley at the end.
   - title: Serve
     text: Stir in the sliced gherkins and serve in a clay dish.
 tips:
@@ -127,7 +127,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: cefe50d15caa09a5
+  sourceHash: 7e36eeb9da22235a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

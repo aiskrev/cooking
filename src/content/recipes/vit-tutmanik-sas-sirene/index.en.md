@@ -103,11 +103,11 @@ ingredients:
         scale: false
 steps:
   - title: Make the dough
-    text: Dissolve the yeast and sugar in the warm milk. Add the yogurt.
+    text: Dissolve 7 g yeast and 1 tsp sugar in 300 ml warm milk. Add 100 g yogurt, 2 eggs, 50 ml oil, 1.5 tsp salt and 600 g flour and knead a soft dough.
   - title: Roll out
     text: Divide the dough into 3 and roll each into a long strip 12 cm wide.
   - title: Fill and roll
-    text: Brush the strips with the butter, sprinkle with the cheese and roll them up. Coil them in the tin.
+    text: Brush the strips with some of the melted butter, sprinkle with 300 g cheese and roll them up. Coil them in the tin.
   - title: Prove
     text: Leave covered for 30 minutes and brush with the beaten yolk.
   - title: Bake
@@ -120,7 +120,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: a011e8af66ecd371
+  sourceHash: 39aaad676f054e05
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

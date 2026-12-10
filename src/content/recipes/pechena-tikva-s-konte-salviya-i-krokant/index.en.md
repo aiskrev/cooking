@@ -84,13 +84,13 @@ ingredients:
         scale: false
 steps:
   - title: Roast the squash
-    text: Cut the squash into 2 cm thick slices, brush with olive oil, season with salt and roast until the edges caramelise.
+    text: Cut 1 kg squash into 2 cm thick slices, brush with 3 tbsp olive oil, season with salt and roast until the edges caramelise.
   - title: Make the brittle
-    text: Toast the seeds in a dry pan for 3 minutes, add the honey and leave to set into a brittle.
+    text: Toast 50 g seeds in a dry pan for 3 minutes, add 1 tbsp honey and leave to set into a brittle.
   - title: Fry the sage
     text: Heat the butter until nut-brown and fry the sage leaves for 30 seconds until crisp.
   - title: Serve
-    text: Arrange the squash, grate the Comté over it, add the brittle and fried sage and sprinkle with the chilli flakes.
+    text: Arrange the squash, grate 80 g Comté over it, add the brittle and fried sage and sprinkle with a pinch of chilli flakes.
 tips:
   - Comté aged 18 months or more has a nutty flavour that sits beautifully next to sweet squash.
 allergens:
@@ -98,7 +98,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 2b7cff3215a3c561
+  sourceHash: 18ef9877dcc0c20b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

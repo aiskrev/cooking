@@ -85,22 +85,22 @@ ingredients:
         scale: false
 steps:
   - title: Cook the rice
-    text: Rinse the rice and cook it in salted water until tender.
+    text: Rinse 250 g rice and cook it in 500 ml salted water until tender.
   - title: Sear the chicken
-    text: Slice the fillets into two thinner escalopes, season with salt and black pepper. Sear in the oil on both sides until golden and remove.
+    text: Slice 600 g fillets into two thinner escalopes, season with salt and black pepper. Sear in 2 tbsp oil on both sides until golden and remove.
   - title: Cook the mushrooms
-    text: In the same pan add the butter. Cook the chopped onion, mushrooms and garlic until golden.
+    text: In the same pan add 20 g butter. Cook 1 chopped onion, 300 g mushrooms and 2 garlic cloves until golden.
   - title: Make the sauce
     text: Pour in the stock and cream and simmer for 3–4 minutes until lightly thickened. Return the chicken and cook it in the sauce for 3 minutes more.
   - title: Serve
-    text: Plate the rice and chicken, spoon over the sauce and sprinkle with parsley.
+    text: Plate the rice and chicken, spoon over the sauce and sprinkle with 2 tbsp parsley.
 tips:
   - Chicken is done at 74 °C in the thickest part – juicy and safe.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: b1a098a055853053
+  sourceHash: 2e2ccc1d38381e1f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

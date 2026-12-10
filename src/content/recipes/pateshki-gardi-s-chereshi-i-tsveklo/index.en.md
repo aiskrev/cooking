@@ -119,7 +119,7 @@ steps:
   - title: Render the skin
     text: Score the skin of the breasts in a crosshatch. Cook skin-side down in a cold pan over low to medium heat until the fat renders and the skin crisps. Turn briefly and rest the meat.
   - title: Make the sauce
-    text: Pour the wine into the pan and reduce by half. Add the stock, cherries, honey and balsamic vinegar and cook to a light syrup. Whisk in the cold butter off the heat.
+    text: Pour 150 ml wine into the pan and reduce by half. Add 100 ml stock, 150 g cherries, 1 tsp honey and 1 tsp balsamic vinegar and cook to a light syrup. Whisk in 20 g cold butter off the heat.
   - title: Serve
     text: Slice the breasts and serve with the beetroot and the sauce.
 tips:
@@ -129,7 +129,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: ae66703e5979a9b7
+  sourceHash: 5fddeeab69a3dd0e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

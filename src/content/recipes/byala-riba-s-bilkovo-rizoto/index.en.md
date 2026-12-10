@@ -89,7 +89,7 @@ ingredients:
         scale: false
 steps:
   - title: Make the herb purée
-    text: Blanch the parsley, dill and basil, chill them and blend into a smooth purée.
+    text: Blanch 1 bunch of parsley, half a bunch of dill and 10 basil leaves, chill them and blend into a smooth purée.
   - title: Toast the rice
     text: Sweat the finely chopped shallots in 20 g of the butter for 3 minutes. Add the rice and stir for 2 minutes until the grains turn translucent at the edges.
   - title: Cook the risotto
@@ -97,7 +97,7 @@ steps:
   - title: Cook the fish
     text: Pat the fillets dry and salt them. Fry skin-side down in the olive oil for 4 minutes over medium-high heat.
   - title: Finish the risotto
-    text: Take the rice off the heat and stir in the remaining butter, the Parmesan and the herb purée.
+    text: Take the rice off the heat and stir in the remaining 30 g butter, 50 g Parmesan and the herb purée.
   - title: Serve
     text: Spoon the risotto into deep plates and set the fish on top.
 tips:
@@ -108,7 +108,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 6c7e86c40588b39d
+  sourceHash: 0d8381e3b9b80bc7
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02
