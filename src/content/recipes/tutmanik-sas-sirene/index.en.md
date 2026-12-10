@@ -99,9 +99,9 @@ ingredients:
         scale: false
 steps:
   - title: Make the dough
-    text: Dissolve the yeast and sugar in the warm milk. Add the yogurt.
+    text: Dissolve the yeast and sugar in the warm milk. Add the yogurt, one egg, the oil, the salt and the flour and knead a soft dough.
   - title: Add the cheese
-    text: Flatten the dough.
+    text: Flatten the dough and work in the crumbled cheese.
   - title: Shape
     text: Place the dough in a buttered round tin.
   - title: Bake
@@ -114,7 +114,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 3d8188bfe628db8f
+  sourceHash: 28ab2a8b278087c4
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

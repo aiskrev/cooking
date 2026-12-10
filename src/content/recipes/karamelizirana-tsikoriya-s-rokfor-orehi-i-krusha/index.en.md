@@ -125,7 +125,7 @@ steps:
     text: Measure the stock and butter, chop the shallot and prepare the cheese and walnuts.
     photo: 02-karamelizirana-stapka-2.webp
   - title: Halve the endive
-    text: Halve lengthwise.
+    text: Halve the endives lengthwise.
     photo: 03-karamelizirana-stapka-3.webp
   - title: Caramelise the endive
     text: Strongly caramelise cut-side down and add butter and a little stock. Cook until the centres are tender.
@@ -156,7 +156,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "098eb8447b45085e"
+  sourceHash: "ed16de0d531d7aea"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

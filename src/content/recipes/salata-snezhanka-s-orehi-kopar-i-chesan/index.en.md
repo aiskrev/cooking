@@ -133,7 +133,7 @@ steps:
     time: 5
     photo: 05-salata-stapka-5.webp
   - title: Mix the salad
-    text: Combine yogurt, cucumber, garlic, half the dill and two-thirds of the walnuts.
+    text: Combine the yogurt, cucumber, garlic, half the dill and two-thirds of the walnuts.
     photo: 06-salata-stapka-6.webp
   - title: Chill and shape
     text: Chill for at least 30 minutes. Shape into one generous quenelle or soft round and finish with walnut, dill and a few drops of sunflower oil.
@@ -152,7 +152,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 8109aedf067985ac
+  sourceHash: 933a78f13342c1bd
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

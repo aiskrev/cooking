@@ -101,13 +101,13 @@ ingredients:
         scale: true
 steps:
   - title: Poach the pears
-    text: Boil the water with the sugar and saffron. Peel the pears.
+    text: Boil the water with the sugar and saffron. Peel the pears and poach them in the syrup until tender.
   - title: Make the pastry
-    text: Rub the flour.
+    text: Rub the flour with the cold butter and icing sugar into crumbs. Add the egg yolk and cold water and bring together into a smooth dough.
   - title: Make the cream
-    text: Beat the butter with the sugar.
+    text: Beat the butter with the sugar, add the egg and the ground almonds and mix to a smooth cream.
   - title: Assemble
-    text: Roll out the pastry.
+    text: Roll out the pastry, line the tartlet tins with it, fill with the almond cream and arrange the pears on top.
   - title: Bake
     text: Bake at 180 °C for 25–28 minutes until golden. Brush with a little reduced syrup for shine.
 tips:
@@ -119,7 +119,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 10af9941a74f980f
+  sourceHash: 1833026ebd816ede
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

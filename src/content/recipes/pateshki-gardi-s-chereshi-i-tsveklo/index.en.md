@@ -117,11 +117,11 @@ steps:
   - title: Roast the beetroot
     text: Wrap the beetroot in foil and roast at 200 °C for 50–60 minutes. Peel, cut into wedges and dress with olive oil and vinegar.
   - title: Render the skin
-    text: Score the skin of the breasts in a crosshatch.
+    text: Score the skin of the breasts in a crosshatch. Cook skin-side down in a cold pan over low to medium heat until the fat renders and the skin crisps. Turn briefly and rest the meat.
   - title: Make the sauce
-    text: Pour the wine into the pan and reduce by half. Add the stock.
+    text: Pour the wine into the pan and reduce by half. Add the stock, cherries, honey and balsamic vinegar and cook to a light syrup. Whisk in the cold butter off the heat.
   - title: Serve
-    text: Slice the breasts.
+    text: Slice the breasts and serve with the beetroot and the sauce.
 tips:
   - Out of cherry season, frozen cherries work just as well for the sauce.
 allergens:
@@ -129,7 +129,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 8259c9085d76a061
+  sourceHash: ae66703e5979a9b7
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -74,9 +74,9 @@ steps:
   - title: Make the sauce
     text: In 1 tbsp of the duck fat soften the finely chopped shallot for 2 minutes. Add the wine and reduce by half.
   - title: Finish the sauce
-    text: Strain.
+    text: Strain the sauce, add the pomegranate, pomegranate molasses, honey and thyme and cook to a light syrup. Whisk in the cold butter off the heat.
   - title: Serve
-    text: Slice the breasts.
+    text: Slice the breasts and serve with the sauce and pomegranate seeds.
 tips:
   - Always start in a cold pan – the fat under the skin renders gradually and the skin turns thin and crisp.
 allergens:
@@ -84,7 +84,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 41ba4869be156055
+  sourceHash: 355348dead3c4843
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

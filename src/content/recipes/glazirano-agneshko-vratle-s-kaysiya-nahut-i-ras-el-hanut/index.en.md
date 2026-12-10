@@ -139,7 +139,7 @@ steps:
     text: Portion the meat, measure the stock and spices and chop the onion and garlic.
     photo: 02-glazirano-stapka-2.webp
   - title: Sear the lamb
-    text: Sear the neck deeply.
+    text: Salt the neck and sear it deeply on all sides in hot butter and a little olive oil.
     time: 10
     photo: 03-glazirano-stapka-3.webp
   - title: Braise
@@ -171,7 +171,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "855d5949e1dfda36"
+  sourceHash: "7dcca85a3056985f"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

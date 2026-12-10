@@ -73,13 +73,13 @@ ingredients:
         scale: false
 steps:
   - title: Roast the plums
-    text: Halve and stone the plums.
+    text: Halve and stone the plums and roast them with the sugar, cinnamon stick and star anise until they release their juices.
   - title: Render the skin
     text: Score the skin of the breasts in a crosshatch.
   - title: Make the sauce
     text: Pour the wine into the pan and reduce by half. Add the stock and the juices from the roasted plums and simmer for 5 minutes. Whisk in the cold butter.
   - title: Serve
-    text: Slice the breasts.
+    text: Slice the breasts and serve with the plums and the sauce.
 tips:
   - Tarter dark plums balance the fat better than very sweet ones.
 allergens:
@@ -87,7 +87,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 6f263df329e9e6fc
+  sourceHash: 9a3aae6e61a0421d
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02
