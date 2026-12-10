@@ -110,3 +110,18 @@
 - **Липсваща точка** в края на ~230 стъпки (BG и EN).
 - Контролни суми на 74 превода обновени. След поправките: валидация 314 рецепти, 0 грешки; превод 312 пълни, 0 остарели; език – без грешки; стъпки без крайна пунктуация – 0.
 - Не е правено: четене на всички 314 × 2 текста от край до край; пасажите, където източникът (публикацията във Facebook) е непълен, не могат да се допълват без оригинала.
+
+## Трети пас: заглавия и въведения на английски (2026-12-09, нощ)
+
+- Прочетени са английските заглавия, въведения и описания на **всичките 314 рецепти**: езикът е естествен, фактически грешки не са намерени. Не са прочетени стъпките и съветите на всяка рецепта (за тях – автоматичното сравнение BG↔EN от втория пас).
+- Единно изписване на заглавията: Title Case и „–“ (63 заглавия, PR #81); единно „yogurt“ в 14 рецепти.
+- По решение на собственика колекцията „fine-dining“ е „Авторска кухня“ (BG) и „Signature cuisine“ (EN) навсякъде (PR #80).
+- Решения на собственика: „до готовност“ без указание в 3 рецепти – оставено; шаблонните първи стъпки в 85 рецепти – оставени, защото автоматично сглобените списъци са граматически лоши (български имена на съставки в бройна форма, английски с количества).
+- Публикувано до `r-20261209200355`. Остава непрочетено: стъпките и съветите на всички рецепти от край до край.
+
+## Четвърти пас: стъпки и съвети (2026-12-10)
+
+- Прочетени на английски стъпките и съветите на първите 40 рецепти (по азбучен ред на адреса). Езикови грешки не са намерени: изреченията са граматични и естествени, мерките и температурите са в единния вид.
+- Автоматична проверка на всичките 314 рецепти показа **39 рецепти със съкратени стъпки в самия български източник** (напр. „Разтрийте брашното.“, „Налейте водата.“ без количества, време и температура). Проверена е историята в git: пълният текст никога не е съществувал в хранилището, така че загубата е при първоначалното импортиране, не при превода. Без оригиналите не мога да го възстановя без измисляне, а правилото е „без измислени данни“.
+- Засегнати рецепти: `agneshko-pecheno-klasichesko`, `bademovi-tartaleti-s-shafranova-krusha`, `bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen`, `bavno-zadusheno-govezhdo-s-perlen-echemik`, `buhti-traditsionna-retsepta`, `bulgarski-buhti-s-kiselo-mlyako-i-sirene`, `byala-riba-s-bilkovo-rizoto`, `elensko-file-s-tselina-i-sos-ot-kapini`, `glazirano-agneshko-vratle-s-kaysiya-nahut-i-ras-el-hanut`, `hek-s-nahut-pikiyo-chorizo-maslo-i-magdanoz`, `hrupkavi-svinski-gardi-s-ananas`, `kalmari-na-skara-s-limonovi-kartofi`, `karameliziran-banan-s-rom-byalo-miso-fastak-i-shokolad`, `karamelizirana-tsikoriya-s-rokfor-orehi-i-krusha`, `katino-meze`, `lavrak-s-artishok-rezene-i-skaridi`, `manastirski-gyuvech-s-meso`, `midi-sen-zhak-s-karfiol-i-kafyavo-maslo`, `oktopod-s-kartofi-maslini-i-limon`, `pateshki-gardi-s-chereshi-i-tsveklo`, `pateshki-gardi-s-kapini-i-vinen-sos`, `pateshki-gardi-s-krusha-i-vinen-sos`, `pateshki-gardi-s-nar-i-vinen-sos`, `pateshki-gardi-s-praskova-i-vinen-sos`, `pateshki-gardi-sas-slivi-i-vinen-sos`, `pateshki-gardi-sas-smokini-i-vinen-sos`, `pechen-patladzhan-s-tahan-nahut-i-nar`, `pechena-tikva-s-konte-salviya-i-krokant`, `pecheni-cherveni-chushki-s-chesan-i-magdanoz`, `pecheno-tsveklo-s-mlechen-krem-i-orehi`, `pileshko-file-s-gaben-sos-i-oriz`, `proleten-grah-s-pushena-rikota-konserviran-limon-i-grahov-bulon`, `salata-snezhanka-s-orehi-kopar-i-chesan`, `shopska-salata-s-pechena-chushka`, `tutmanik-sas-sirene`, `vit-tutmanik-sas-sirene`, `wagyu-stek-s-yuzu-i-morska-sol`, `zeleni-asperzhi-s-shamfastak-konserviran-limon-i-div-chesan`.
+- Решение за собственика: тези 39 рецепти (и 85-те с шаблонна първа стъпка) се допълват ръчно или от първоизточника; иначе остават кратки, но верни.
