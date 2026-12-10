@@ -1,7 +1,7 @@
 ---
 title: Roasted Red Peppers with Garlic and Parsley
 description: Red peppers roasted until the skins blacken, peeled without rinsing and dressed with garlic crushed with salt, wine vinegar, sunflower oil and parsley.
-intro: The sweetness of properly roasted pepper is the principal flavour. Garlic, parsley, vinegar and sunflower oil simply sharpen its smoky succulence.
+intro: The sweetness of properly roasted pepper is the main flavour. Garlic, parsley, vinegar and sunflower oil simply sharpen its smoky succulence.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -133,7 +133,7 @@ steps:
     text: Combine with vinegar, sunflower oil and finely chopped parsley.
     photo: 06-pecheni-stapka-6.webp
   - title: Arrange
-    text: Fold each pepper into an elegant ribbon or roll, arrange on ceramic tableware and dress sparingly.
+    text: Fold each pepper into a ribbon or roll, arrange on a ceramic plate and spoon over a little of the garlic dressing.
     photo: 07-pecheni-stapka-7.webp
 tips:
   - Never rinse peeled roasted peppers under running water. The flavour disappears along with the seeds.
@@ -147,7 +147,7 @@ storage: Keeps in the refrigerator, covered with the dressing, for up to 3 days.
 allergens: []
 translation:
   status: published
-  sourceHash: 03c598bd487c995f
+  sourceHash: d7dfe92035fc0af4
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

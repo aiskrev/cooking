@@ -78,40 +78,40 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 320 g Arborio rice
+      - name: Arborio rice
         amount: 320
         unit: g
         scale: true
-      - name: 1 l hot veal stock
+      - name: hot veal stock
         amount: 1
         unit: L
         scale: true
-      - name: 1 shallot
+      - name: shallot
         amount: 1
         unit: head
         scale: true
-      - name: 80 ml white wine
+      - name: white wine
         amount: 80
         unit: ml
         scale: true
-      - name: 1 g saffron
+      - name: saffron
         amount: 1
         unit: g
         scale: true
-      - name: 60 g butter
+      - name: butter
         amount: 60
         unit: g
         scale: true
-      - name: 70 g Parmesan
+      - name: Parmesan
         amount: 70
         unit: g
         scale: true
-      - name: 20 g bone marrow
+      - name: bone marrow
         amount: 20
         unit: g
         note: optional
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -122,13 +122,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-rizoto-stapka-2.webp
-  - title: Sweat the finely chopped
+  - title: Sweat the shallot
     text: Sweat the finely chopped shallot in butter and add the rice.
     photo: 03-rizoto-stapka-3.webp
   - title: Pour in the wine
     text: Pour in the wine and, once it evaporates, add the stock a ladle at a time.
     photo: 04-rizoto-stapka-4.webp
-  - title: Add the saffron dissolved
+  - title: Add the saffron
     text: Add the saffron dissolved in a little stock and stir for 18 minutes.
     photo: 05-rizoto-stapka-5.webp
   - title: Take off the heat
@@ -141,7 +141,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: f80303734ce8d188
+  sourceHash: 27401cf92df801c2
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

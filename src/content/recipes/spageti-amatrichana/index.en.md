@@ -79,30 +79,30 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 200 g bucatini
+      - name: bucatini
         amount: 200
         unit: g
         scale: true
-      - name: 120 g guanciale or pancetta
+      - name: guanciale or pancetta
         amount: 120
         unit: g
         scale: true
-      - name: 400 g peeled tomatoes
+      - name: peeled tomatoes
         amount: 400
         unit: g
         scale: true
-      - name: 50 ml white wine
+      - name: white wine
         amount: 50
         unit: ml
         scale: true
-      - name: 60 g pecorino romano
+      - name: pecorino romano
         amount: 60
         unit: g
         scale: true
-      - name: 1 chilli
+      - name: chilli
         amount: 1
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -132,7 +132,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: c4f6ea94a3237ae7
+  sourceHash: 97ce070d2b8934eb
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

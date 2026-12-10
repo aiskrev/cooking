@@ -1,0 +1,3 @@
+[
+ {"batch":"E12","slug":"pateshki-gardi-sas-slivi-i-vinen-sos","lang":"en","field":"ingredients[3].name","before":"      - name: cinnamon\n","after":"      - name: cinnamon stick\n","check":"cinnamon stick","reason":"semantic parity: BG „1 пръчка канела“, EN read '1 cinnamon'; step 1 already says 'the cinnamon stick'"}
+]

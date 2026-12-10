@@ -1,5 +1,5 @@
 ---
-title: Wild Blueberry with Lavender, Rye, Brown Butter and Soured Cream
+title: Wild Blueberries with Lavender, Rye, Brown Butter and Soured Cream
 description: Compote and fresh wild blueberries, crisp rye crumble with brown butter, soured-cream ice cream with a barely perceptible lavender note and drops of brown butter.
 intro: Sweet-tart blueberries meet the gently fermented freshness of soured cream. Rye and brown butter contribute roasted depth while lavender remains almost imperceptible.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
@@ -110,7 +110,7 @@ ingredients:
       - name: lemon
         amount: 0.5
         scale: true
-      - name: food-grade culinary lavender
+      - name: food-grade lavender
         amount: 0.2
         unit: g
         scale: true
@@ -138,11 +138,11 @@ steps:
     avoid: Butter goes from brown to burnt in seconds – do not leave it unattended.
     time: 25
     photo: 05-divi-stapka-5.webp
-  - title: Frozen element
+  - title: Ice cream
     text: Very lightly infuse the soured cream with lavender, strain and freeze as ice cream or semifreddo.
     photo: 06-divi-stapka-6.webp
   - title: Serve
-    text: Arrange compote, fresh berries and rye crumble. Add a small quenelle of the frozen soured cream and a few drops of brown butter.
+    text: Arrange compote, fresh berries and rye crumble. Add a small quenelle of the ice cream and a few drops of brown butter.
     photo: 07-divi-stapka-7.webp
 tips:
   - If “lavender” is the first word that comes to mind when tasting, too much has already been used.
@@ -158,7 +158,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "21da6b3abe58672c"
+  sourceHash: "60137686b96895a8"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

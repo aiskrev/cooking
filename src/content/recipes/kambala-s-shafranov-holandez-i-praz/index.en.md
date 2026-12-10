@@ -116,7 +116,7 @@ ingredients:
         amount: 3
         unit: sprig
         scale: true
-      - name: garlic cloves
+      - name: garlic
         amount: 2
         unit: clove
         scale: true
@@ -230,7 +230,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "56bc170a10182284"
+  sourceHash: "0c0e8fcf1515c08d"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

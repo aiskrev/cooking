@@ -77,26 +77,26 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 200 g glutinous rice
+      - name: glutinous rice
         amount: 200
         unit: g
         scale: true
-      - name: 250 ml coconut milk
+      - name: coconut milk
         amount: 250
         unit: ml
         scale: true
-      - name: 3 tbsp sugar
+      - name: sugar
         amount: 3
         unit: tbsp
         scale: true
-      - name: ½ tsp salt
+      - name: salt
         amount: 0.5
         unit: tsp
         scale: true
-      - name: 2 ripe mangoes
+      - name: ripe mangoes
         amount: 2
         scale: true
-      - name: 1 tbsp toasted yellow mung beans
+      - name: toasted yellow mung beans
         amount: 1
         unit: tbsp
         scale: true
@@ -125,7 +125,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 38d91d13c5404023
+  sourceHash: 4925a61ca17a54fa
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

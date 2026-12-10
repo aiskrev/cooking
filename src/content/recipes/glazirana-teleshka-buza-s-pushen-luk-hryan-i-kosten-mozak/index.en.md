@@ -1,7 +1,7 @@
 ---
 title: Glazed Beef Cheek with Smoked Onion, Horseradish and Bone-Marrow Jus
 description: Beef cheek braised for about 3 hours in wine and stock and glazed to a shine, on smoked onion purée, with bone-marrow jus and fresh horseradish.
-intro: Long braising transforms beef cheek into exceptionally tender meat before a dark wine glaze coats the surface. Smoked onion brings sweetness, horseradish sharpness and bone marrow gives the jus a silky richness.
+intro: Long braising transforms beef cheek into meltingly tender meat, which is then coated in a dark wine glaze. Smoked onion brings sweetness, horseradish sharpness and bone marrow gives the jus a silky richness.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -140,7 +140,7 @@ steps:
     text: Measure the wine and stock and prepare the shallots, garlic and thyme.
     photo: 02-glazirana-stapka-2.webp
   - title: Trim and season
-    text: Trim heavy membrane from the cheeks and season.
+    text: Trim the tough membranes from the cheeks and season with salt.
     photo: 03-glazirana-stapka-3.webp
   - title: Sear and braise
     text: Brown deeply on every surface. Add shallot and garlic, deglaze with 250 ml wine, then add stock and thyme. Cover and braise at 150 °C for roughly 3 hours until very tender.
@@ -148,19 +148,19 @@ steps:
     time: 195
     photo: 04-glazirana-stapka-4.webp
   - title: Smoked onion
-    text: Halve the onions and strongly caramelise cut-side down. Finish in the oven until completely soft and blend with 20 g butter. Add only a controlled smoky note.
+    text: Halve the onions and strongly caramelise cut-side down. Finish in the oven until completely soft and blend with 20 g butter. For a light smoky note, use a little naturally smoked butter or a brief, controlled smoking.
     time: 50
     photo: 05-glazirana-stapka-5.webp
   - title: Bone-marrow jus
-    text: Strain and degrease the braising liquor. Add the remaining 50 ml wine and reduce to roughly 150 ml. Remove from aggressive heat and emulsify with roasted marrow and cold butter.
+    text: Strain and degrease the braising liquor. Add the remaining 50 ml wine and reduce to roughly 150 ml. Take off the high heat and emulsify with roasted marrow and cold butter.
     avoid: Do not boil the jus after the marrow and butter – the emulsion splits.
     time: 20
     photo: 06-glazirana-stapka-6.webp
   - title: Glaze and serve
-    text: Return the cheeks to several spoonfuls of jus and glaze repeatedly until glossy. Make a base of onion purée, position the cheek and surround with jus. Grate a small amount of fresh horseradish over the meat immediately before serving.
+    text: Return the cheeks to several spoonfuls of jus and glaze repeatedly until glossy. Make a base of onion purée, place the cheek on it and finish with the jus. Grate a small amount of fresh horseradish over the meat immediately before serving.
     photo: 07-glazirana-stapka-7.webp
 tips:
-  - The cheek is ready when a knife enters with almost no resistance while the portion can still retain its shape.
+  - The cheek is ready when a knife enters with almost no resistance but the meat still holds its shape.
   - Horseradish loses its heat quickly – grate it at the last moment.
 mistakes:
   - A cheek taken out too early – it stays tough.
@@ -173,7 +173,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "1d34e9100521a00d"
+  sourceHash: "9556d45cbe74e32d"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

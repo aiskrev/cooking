@@ -79,7 +79,7 @@ photos:
 mise: []
 ingredients:
   - items:
-      - name: "говеждо плешка"
+      - name: "говежда плешка"
         amount: 800
         unit: "г"
         scale: true

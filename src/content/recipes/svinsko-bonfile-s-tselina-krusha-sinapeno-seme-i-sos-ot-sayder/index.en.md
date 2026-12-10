@@ -1,7 +1,7 @@
 ---
 title: Pork Tenderloin with Celeriac, Pear, Mustard Seed & Cider Jus
-description: Juicy pork develops a strong golden crust while celeriac contributes creamy earthy sweetness and pear and cider bring fruit acidity. Pickled mustard seeds provide small spicy accents.
-intro: Juicy pork develops a strong golden crust while celeriac contributes creamy earthy sweetness and pear and cider bring fruit acidity. Pickled mustard seeds provide small spicy accents.
+description: Juicy pork gets a deep golden crust, the celeriac brings a creamy, earthy sweetness, and the pear and cider add a fruity acidity. Pickled mustard seeds add small spicy accents.
+intro: Juicy pork gets a deep golden crust, the celeriac brings a creamy, earthy sweetness, and the pear and cider add a fruity acidity. Pickled mustard seeds add small spicy accents.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
 status: reconstruction
@@ -148,19 +148,19 @@ steps:
   - title: Mustard and pear
     text: Cook the mustard seeds for 10 minutes, drain and pickle in cider vinegar. Gently poach thin pear slices in a little cider.
   - title: Pork
-    text: Trim and sear the tenderloin whole. Add butter and sage and finish to at least 63 °C, followed by a 3-minute rest.
+    text: Trim and sear the tenderloin whole. Add butter and sage and finish to at least 63 °C, then rest for 3 minutes.
     photo: 04-svinsko-stapka-5.webp
-  - title: Jus and service
+  - title: Jus and serving
     text: Sweat the shallot, add cider and reduce. Add stock and reduce again. Slice the pork into thick medallions and arrange with celeriac, pear, mustard seeds and jus.
     photo: 05-svinsko-stapka-6.webp
 tips:
-  - The pear should retain its shape. Turning it into compote would push the dish too far toward sweetness.
+  - The pear should keep its shape – a compote would make the dish too sweet.
 allergens:
   - Milk and dairy
   - Celery
 translation:
   status: published
-  sourceHash: 754b2d764cf47243
+  sourceHash: fc37f6aeb346f2d1
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

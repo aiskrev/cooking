@@ -31,7 +31,7 @@ photos:
 mise:
   - Peel the vegetables and cut them into large pieces.
   - Grate the tomatoes or chop them finely.
-technique: The meat is fried to colour, the vegetables are sweated, and everything is brought to maturity covered over low heat.
+technique: The meat is fried to colour, the vegetables are sweated, and everything is braised, covered, over low heat.
 temperature: After the initial boil the heat is low – the sauce barely bubbles. Chicken is safe at 74 °C at least, but the drumsticks turn tender after a longer braise.
 balance: The sweetness of the carrots and the peppers, the acidity of the tomatoes and the soft, juicy meat.
 ingredients:
@@ -120,7 +120,7 @@ storage: Up to 3 days in the refrigerator; the next day it is even tastier.
 allergens: []
 translation:
   status: published
-  sourceHash: 1f9cfbde3aa7a07b
+  sourceHash: c79feb50b2582fd7
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

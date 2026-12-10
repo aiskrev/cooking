@@ -140,7 +140,7 @@ steps:
   - title: Lay out the ingredients
     text: Lay out the foie gras, figs, hazelnuts, brioche and wine.
     photo: 01-fuagra-stapka-1.webp
-  - title: Prepare the counter
+  - title: Slice
     text: Slice the foie gras and the brioche.
     photo: 02-fuagra-stapka-2.webp
   - title: Prepare the garnishes
@@ -181,7 +181,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "9b756e182886dca2"
+  sourceHash: "4e6a8eba170973dd"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

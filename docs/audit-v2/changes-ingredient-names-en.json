@@ -1,0 +1,5018 @@
+[
+ {
+  "slug": "agneshki-kar-s-bilkova-korichka",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "garlic cloves, lightly crushed",
+  "after": "garlic, lightly crushed",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "agneshki-kar-s-bilkova-korichka",
+  "lang": "en",
+  "field": "ingredients[14].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "agneshki-kar-s-persie-i-dzhonska-gorchitsa",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 rack of lamb",
+  "after": "rack of lamb",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "agneshki-kar-s-persie-i-dzhonska-gorchitsa",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "2 tbsp mustard",
+  "after": "mustard",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "agneshki-kar-s-persie-i-dzhonska-gorchitsa",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "60 g breadcrumbs",
+  "after": "breadcrumbs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "agneshki-kar-s-persie-i-dzhonska-gorchitsa",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 bunch of parsley",
+  "after": "parsley",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "agneshki-kar-s-persie-i-dzhonska-gorchitsa",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "agneshki-kar-s-persie-i-dzhonska-gorchitsa",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "40 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "agneshki-kar-s-persie-i-dzhonska-gorchitsa",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 shallot",
+  "after": "shallot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "agneshki-kar-s-persie-i-dzhonska-gorchitsa",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "150 ml lamb stock",
+  "after": "lamb stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "agneshki-kar-s-persie-i-dzhonska-gorchitsa",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 sprig of thyme",
+  "after": "sprig of thyme",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "agneshki-kotleti-s-pyure-ot-pashtarnak",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "agneshko-kare-s-bilkova-korichka-morkovi-i-nar",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "garlic clove",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "anyoloti-del-plin-sas-sos-ot-pecheno-meso",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "300 g 00 flour",
+  "after": "00 flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "anyoloti-del-plin-sas-sos-ot-pecheno-meso",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "3 eggs",
+  "after": "eggs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "anyoloti-del-plin-sas-sos-ot-pecheno-meso",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "300 g roast veal and pork",
+  "after": "roast veal and pork",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "anyoloti-del-plin-sas-sos-ot-pecheno-meso",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "100 g braised cabbage",
+  "after": "braised cabbage",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "anyoloti-del-plin-sas-sos-ot-pecheno-meso",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "60 g Parmesan",
+  "after": "Parmesan",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "anyoloti-del-plin-sas-sos-ot-pecheno-meso",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 egg for the filling",
+  "after": "egg for the filling",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "anyoloti-del-plin-sas-sos-ot-pecheno-meso",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "80 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "anyoloti-del-plin-sas-sos-ot-pecheno-meso",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "150 ml roasting juices",
+  "after": "roasting juices",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "anyoloti-del-plin-sas-sos-ot-pecheno-meso",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "artishotsi-a-la-barigul",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "6 small artichokes",
+  "after": "small artichokes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "artishotsi-a-la-barigul",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "1 carrot",
+  "after": "carrot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "artishotsi-a-la-barigul",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "artishotsi-a-la-barigul",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 lemon",
+  "after": "lemon",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "artishotsi-a-la-barigul",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "150 ml white wine",
+  "after": "white wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "artishotsi-a-la-barigul",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "100 ml olive oil",
+  "after": "olive oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "artishotsi-a-la-barigul",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "3 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "artishotsi-a-la-barigul",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 sprig of thyme",
+  "after": "sprig of thyme",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "artishotsi-a-la-barigul",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 bunch of parsley",
+  "after": "parsley",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bavno-gotveno-kozye-meso-s-furmi-i-rozova-harisa",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "bavno-zadusheno-govezhdo-s-perlen-echemik",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "250 g cooked rice",
+  "after": "cooked rice",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "150 g beef, cut into thin strips",
+  "after": "beef, cut into thin strips",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "100 g spinach",
+  "after": "spinach",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "100 g soybean sprouts",
+  "after": "soybean sprouts",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 carrot",
+  "after": "carrot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 courgette",
+  "after": "courgette",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "4 shiitake mushrooms",
+  "after": "shiitake mushrooms",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "2 eggs",
+  "after": "eggs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "2 tbsp gochujang",
+  "after": "gochujang",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 tbsp soy sauce",
+  "after": "soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[10].name",
+  "before": "1 tbsp sesame oil",
+  "after": "sesame oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[11].name",
+  "before": "1 garlic clove",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bibimbap-s-govezhdo-zelenchutsi-i-parzheno-yayce",
+  "lang": "en",
+  "field": "ingredients[12].name",
+  "before": "1 tsp sesame seeds",
+  "after": "sesame seeds",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bisteka-ala-fiorentina",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 thick T-bone steak",
+  "after": "thick T-bone steak",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bisteka-ala-fiorentina",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "10 g coarse sea salt",
+  "after": "coarse sea salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bisteka-ala-fiorentina",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "4 g coarsely ground black pepper",
+  "after": "coarsely ground black pepper",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bisteka-ala-fiorentina",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "30 ml Tuscan extra virgin olive oil",
+  "after": "Tuscan extra virgin olive oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "800 g pork belly",
+  "after": "pork belly",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "1 napa cabbage",
+  "after": "napa cabbage",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "6 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 piece of ginger",
+  "after": "piece of ginger",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "4 spring onions",
+  "after": "spring onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "2 tbsp doenjang paste",
+  "after": "doenjang paste",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 tbsp gochujang paste",
+  "after": "gochujang paste",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 tbsp sesame oil",
+  "after": "sesame oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bosam-varena-svinska-garda-sas-zele-i-samdzhang",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 tbsp sesame seeds",
+  "after": "sesame seeds",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "400 g thinly sliced beef",
+  "after": "thinly sliced beef",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "1 Asian pear",
+  "after": "Asian pear",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "4 tbsp soy sauce",
+  "after": "soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 tbsp brown sugar",
+  "after": "brown sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 tbsp sesame oil",
+  "after": "sesame oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "4 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 ginger root",
+  "after": "ginger root",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "3 spring onions",
+  "after": "spring onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bugogi-koreysko-marinovano-govezhdo-s-krusha",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 tbsp sesame seeds",
+  "after": "sesame seeds",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "400 g pork belly",
+  "after": "pork belly",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "300 g minced pork",
+  "after": "minced pork",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "200 g rice noodles",
+  "after": "rice noodles",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "4 tbsp fish sauce",
+  "after": "fish sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 tbsp sugar",
+  "after": "sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "2 limes",
+  "after": "limes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "3 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 chilli",
+  "after": "chilli",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 carrot",
+  "after": "carrot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "bun-cha-pazheni-svinski-parzholi-s-orizovi-fide",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 bunch of fresh herbs",
+  "after": "fresh herbs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "buyabes-s-ruy-i-krutoni",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "800 g mixed white fish",
+  "after": "mixed white fish",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "buyabes-s-ruy-i-krutoni",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "200 g prawns",
+  "after": "prawns",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "buyabes-s-ruy-i-krutoni",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "2 potatoes",
+  "after": "potatoes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "buyabes-s-ruy-i-krutoni",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 fennel bulb",
+  "after": "fennel bulb",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "buyabes-s-ruy-i-krutoni",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 tomatoes",
+  "after": "tomatoes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "buyabes-s-ruy-i-krutoni",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "buyabes-s-ruy-i-krutoni",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 g saffron",
+  "after": "saffron",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "buyabes-s-ruy-i-krutoni",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "2 egg yolks",
+  "after": "egg yolks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "buyabes-s-ruy-i-krutoni",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 garlic clove",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "buyabes-s-ruy-i-krutoni",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "4 slices of bread",
+  "after": "bread",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "char-siu-glazirana-svinska-pleshka",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "800 g pork shoulder",
+  "after": "pork shoulder",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "char-siu-glazirana-svinska-pleshka",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "4 tbsp soy sauce",
+  "after": "soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "char-siu-glazirana-svinska-pleshka",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "3 tbsp hoisin",
+  "after": "hoisin",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "char-siu-glazirana-svinska-pleshka",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "3 tbsp honey",
+  "after": "honey",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "char-siu-glazirana-svinska-pleshka",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 tbsp rice wine",
+  "after": "rice wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "char-siu-glazirana-svinska-pleshka",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 tsp five-spice",
+  "after": "five-spice",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "char-siu-glazirana-svinska-pleshka",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "3 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "char-siu-glazirana-svinska-pleshka",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 tsp red vinegar",
+  "after": "red vinegar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "chavanmushi-s-krab-shiytake-i-ginko",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "2 eggs",
+  "after": "eggs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "chavanmushi-s-krab-shiytake-i-ginko",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "300 ml cooled dashi",
+  "after": "cooled dashi",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "chavanmushi-s-krab-shiytake-i-ginko",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 tsp light soy sauce",
+  "after": "light soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "chavanmushi-s-krab-shiytake-i-ginko",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 tsp mirin",
+  "after": "mirin",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "chavanmushi-s-krab-shiytake-i-ginko",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "80 g crab meat",
+  "after": "crab meat",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "chavanmushi-s-krab-shiytake-i-ginko",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "4 shiitake mushrooms",
+  "after": "shiitake mushrooms",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "chavanmushi-s-krab-shiytake-i-ginko",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "6 ginkgo nuts",
+  "after": "ginkgo nuts",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "2 black cod fillets, 160 g each",
+  "after": "black cod fillets, 160 g each",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "100 g white miso",
+  "after": "white miso",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "3 tbsp sake",
+  "after": "sake",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "2 tbsp mirin",
+  "after": "mirin",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 tbsp sugar",
+  "after": "sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "200 g daikon",
+  "after": "daikon",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "500 ml water",
+  "after": "water",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "10 g kombu",
+  "after": "kombu",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "15 g bonito flakes",
+  "after": "bonito flakes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 tsp light soy sauce",
+  "after": "light soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "cherna-treska-v-miso-s-daykon-i-dashi",
+  "lang": "en",
+  "field": "ingredients[11].name",
+  "before": "1 spring onion",
+  "after": "spring onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "fo-bo-vietnamska-govezhda-supa",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 kg beef bones",
+  "after": "beef bones",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "fo-bo-vietnamska-govezhda-supa",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "400 g beef",
+  "after": "beef",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "fo-bo-vietnamska-govezhda-supa",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "fo-bo-vietnamska-govezhda-supa",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 ginger root",
+  "after": "ginger root",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "fo-bo-vietnamska-govezhda-supa",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 cinnamon stick",
+  "after": "cinnamon stick",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "fo-bo-vietnamska-govezhda-supa",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "2 star anise",
+  "after": "star anise",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "fo-bo-vietnamska-govezhda-supa",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "3 cloves",
+  "after": "cloves",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "fo-bo-vietnamska-govezhda-supa",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "300 g rice noodles",
+  "after": "rice noodles",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "fo-bo-vietnamska-govezhda-supa",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "2 tbsp fish sauce",
+  "after": "fish sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "fo-bo-vietnamska-govezhda-supa",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 lime",
+  "after": "lime",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "fo-bo-vietnamska-govezhda-supa",
+  "lang": "en",
+  "field": "ingredients[10].name",
+  "before": "1 bunch of basil",
+  "after": "basil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "frenska-luchena-supa",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 kg onions",
+  "after": "onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "frenska-luchena-supa",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "50 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "frenska-luchena-supa",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 l beef stock",
+  "after": "beef stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "frenska-luchena-supa",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "100 ml white wine",
+  "after": "white wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "frenska-luchena-supa",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "4 slices of baguette",
+  "after": "baguette",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "frenska-luchena-supa",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "150 g grated Gruyère",
+  "after": "grated Gruyère",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "frenska-luchena-supa",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 sprig of thyme",
+  "after": "sprig of thyme",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "frenska-luchena-supa",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 bay leaf",
+  "after": "bay leaf",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "frenska-luchena-supa",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "galub-s-grah-i-lukcheta-po-frenski",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "2 pigeons",
+  "after": "pigeons",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "galub-s-grah-i-lukcheta-po-frenski",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "300 g fresh peas",
+  "after": "fresh peas",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "galub-s-grah-i-lukcheta-po-frenski",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "12 pearl onions",
+  "after": "pearl onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "galub-s-grah-i-lukcheta-po-frenski",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "2 shallots",
+  "after": "shallots",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "galub-s-grah-i-lukcheta-po-frenski",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "40 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "galub-s-grah-i-lukcheta-po-frenski",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "150 ml stock",
+  "after": "stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "galub-s-grah-i-lukcheta-po-frenski",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 sprig of thyme",
+  "after": "sprig of thyme",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "galub-s-grah-i-lukcheta-po-frenski",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "2 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "galub-s-grah-i-lukcheta-po-frenski",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdi-medalyoni-s-gabi-i-mashterka",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "govezhdo-burginyon",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "800 g beef chuck",
+  "after": "beef chuck",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-burginyon",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "150 g bacon",
+  "after": "bacon",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-burginyon",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "300 ml red wine",
+  "after": "red wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-burginyon",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "300 ml beef stock",
+  "after": "beef stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-burginyon",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 carrots",
+  "after": "carrots",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-burginyon",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "12 pearl onions",
+  "after": "pearl onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-burginyon",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "200 g mushrooms",
+  "after": "mushrooms",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-burginyon",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "2 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-burginyon",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 bay leaf",
+  "after": "bay leaf",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-burginyon",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "40 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "2 beef fillets of 180 g",
+  "after": "beef fillets of 180 g",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "200 g celeriac",
+  "after": "celeriac",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "100 ml milk",
+  "after": "milk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "40 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 shallot",
+  "after": "shallot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "100 ml veal stock",
+  "after": "veal stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "50 ml Madeira",
+  "after": "Madeira",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "15 g truffle",
+  "after": "truffle",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-rendang",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 kg beef chuck",
+  "after": "beef chuck",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-rendang",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "400 ml coconut milk",
+  "after": "coconut milk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-rendang",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "6 shallots",
+  "after": "shallots",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-rendang",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "4 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-rendang",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 ginger root",
+  "after": "ginger root",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-rendang",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "2 lemongrass stalks",
+  "after": "lemongrass stalks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-rendang",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "4 dried chillies",
+  "after": "dried chillies",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-rendang",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "2 tbsp tamarind",
+  "after": "tamarind",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-rendang",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 cinnamon stick",
+  "after": "cinnamon stick",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "govezhdo-rendang",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "2 lime leaves",
+  "after": "lime leaves",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "guzher-sirenesti-kuhnichki",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "125 ml water",
+  "after": "water",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "guzher-sirenesti-kuhnichki",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "125 ml milk",
+  "after": "milk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "guzher-sirenesti-kuhnichki",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "100 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "guzher-sirenesti-kuhnichki",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "150 g flour",
+  "after": "flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "guzher-sirenesti-kuhnichki",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "4 eggs",
+  "after": "eggs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "guzher-sirenesti-kuhnichki",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "100 g grated Gruyère",
+  "after": "grated Gruyère",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "guzher-sirenesti-kuhnichki",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 pinch of nutmeg",
+  "after": "nutmeg",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "guzher-sirenesti-kuhnichki",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "hainansko-pile-s-oriz",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 whole chicken",
+  "after": "whole chicken",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "hainansko-pile-s-oriz",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "300 g rice",
+  "after": "rice",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "hainansko-pile-s-oriz",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 ginger root",
+  "after": "ginger root",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "hainansko-pile-s-oriz",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "4 spring onions",
+  "after": "spring onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "hainansko-pile-s-oriz",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "3 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "hainansko-pile-s-oriz",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "3 tbsp soy sauce",
+  "after": "soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "hainansko-pile-s-oriz",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 tbsp sesame oil",
+  "after": "sesame oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "hainansko-pile-s-oriz",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 lime",
+  "after": "lime",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "hainansko-pile-s-oriz",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "2 chillies",
+  "after": "chillies",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ka-ko-to-karamelizirana-riba-v-glinen-sad",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "600 g fish steaks",
+  "after": "fish steaks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ka-ko-to-karamelizirana-riba-v-glinen-sad",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "3 tbsp fish sauce",
+  "after": "fish sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ka-ko-to-karamelizirana-riba-v-glinen-sad",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "3 tbsp sugar",
+  "after": "sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ka-ko-to-karamelizirana-riba-v-glinen-sad",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "200 ml coconut water",
+  "after": "coconut water",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ka-ko-to-karamelizirana-riba-v-glinen-sad",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "3 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ka-ko-to-karamelizirana-riba-v-glinen-sad",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "2 shallots",
+  "after": "shallots",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ka-ko-to-karamelizirana-riba-v-glinen-sad",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 chilli",
+  "after": "chilli",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ka-ko-to-karamelizirana-riba-v-glinen-sad",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "3 spring onions",
+  "after": "spring onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ka-ko-to-karamelizirana-riba-v-glinen-sad",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 tsp black pepper",
+  "after": "black pepper",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kacho-e-pepe",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "200 g spaghetti",
+  "after": "spaghetti",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kacho-e-pepe",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "100 g grated pecorino romano",
+  "after": "grated pecorino romano",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kacho-e-pepe",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "2 tsp coarsely ground black pepper",
+  "after": "coarsely ground black pepper",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kacho-e-pepe",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kalmari-na-skara-s-limonovi-kartofi",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "kambala-s-shafranov-holandez-i-praz",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "500 g chicken thighs",
+  "after": "chicken thighs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "400 ml coconut milk",
+  "after": "coconut milk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "3 tbsp red curry paste",
+  "after": "red curry paste",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "400 ml stock",
+  "after": "stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "200 g egg noodles",
+  "after": "egg noodles",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 tbsp curry powder",
+  "after": "curry powder",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 tbsp fish sauce",
+  "after": "fish sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 shallot",
+  "after": "shallot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "2 tbsp pickled mustard greens",
+  "after": "pickled mustard greens",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 lime",
+  "after": "lime",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kao-soy-severno-taylandsko-kari-s-nudli-i-pile",
+  "lang": "en",
+  "field": "ingredients[10].name",
+  "before": "1 tbsp chilli oil",
+  "after": "chilli oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "karbonara",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "200 g spaghetti",
+  "after": "spaghetti",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "karbonara",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "120 g guanciale or pancetta",
+  "after": "guanciale or pancetta",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "karbonara",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "3 egg yolks",
+  "after": "egg yolks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "karbonara",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 egg",
+  "after": "egg",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "karbonara",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "60 g pecorino romano",
+  "after": "pecorino romano",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "karbonara",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 tsp coarsely ground black pepper",
+  "after": "coarsely ground black pepper",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kashmirski-rogan-dzhosh",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "800 g lamb",
+  "after": "lamb",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kashmirski-rogan-dzhosh",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "200 g yogurt",
+  "after": "yogurt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kashmirski-rogan-dzhosh",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "2 tbsp Kashmiri chilli powder",
+  "after": "Kashmiri chilli powder",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kashmirski-rogan-dzhosh",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 ginger root",
+  "after": "ginger root",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kashmirski-rogan-dzhosh",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "4 cardamom pods",
+  "after": "cardamom pods",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kashmirski-rogan-dzhosh",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 cinnamon stick",
+  "after": "cinnamon stick",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kashmirski-rogan-dzhosh",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "4 cloves",
+  "after": "cloves",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kashmirski-rogan-dzhosh",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "3 tbsp oil",
+  "after": "oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kashmirski-rogan-dzhosh",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 tsp salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kasule",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "500 g white beans",
+  "after": "white beans",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kasule",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "4 duck legs",
+  "after": "duck legs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kasule",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "300 g sausage",
+  "after": "sausage",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kasule",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "300 g pork belly",
+  "after": "pork belly",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kasule",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 tomatoes",
+  "after": "tomatoes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kasule",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kasule",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 carrot",
+  "after": "carrot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kasule",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "4 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kasule",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 tbsp breadcrumbs",
+  "after": "breadcrumbs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kasule",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 sprig of thyme",
+  "after": "sprig of thyme",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "katino-meze",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "kenel-ot-riba-sas-sos-nantyua",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "400 g white fish",
+  "after": "white fish",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kenel-ot-riba-sas-sos-nantyua",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "2 eggs",
+  "after": "eggs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kenel-ot-riba-sas-sos-nantyua",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "200 ml cream",
+  "after": "cream",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kenel-ot-riba-sas-sos-nantyua",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "100 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kenel-ot-riba-sas-sos-nantyua",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "60 g flour",
+  "after": "flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kenel-ot-riba-sas-sos-nantyua",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "200 g shellfish",
+  "after": "shellfish",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kenel-ot-riba-sas-sos-nantyua",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 tbsp tomato purée",
+  "after": "tomato purée",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kenel-ot-riba-sas-sos-nantyua",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "50 ml cognac",
+  "after": "cognac",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kenel-ot-riba-sas-sos-nantyua",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "200 ml milk",
+  "after": "milk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "kenel-ot-riba-sas-sos-nantyua",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "konfi-ot-patitsa-s-leshta",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "4 duck legs",
+  "after": "duck legs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "konfi-ot-patitsa-s-leshta",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "2 tbsp coarse salt",
+  "after": "coarse salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "konfi-ot-patitsa-s-leshta",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "200 g green lentils",
+  "after": "green lentils",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "konfi-ot-patitsa-s-leshta",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 carrot",
+  "after": "carrot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "konfi-ot-patitsa-s-leshta",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "konfi-ot-patitsa-s-leshta",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 sprig of thyme",
+  "after": "sprig of thyme",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "konfi-ot-patitsa-s-leshta",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 bay leaves",
+  "after": "bay leaves",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "konfi-ot-patitsa-s-leshta",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "300 ml stock",
+  "after": "stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "konfi-ot-patitsa-s-leshta",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "30 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "koreyski-galbi-na-skara-s-krusha",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 kg beef short ribs, cut flanken style into thin strips on the bone",
+  "after": "beef short ribs, cut flanken style into thin strips on the bone",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "koreyski-galbi-na-skara-s-krusha",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "1 Asian pear",
+  "after": "Asian pear",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "koreyski-galbi-na-skara-s-krusha",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "5 tbsp soy sauce",
+  "after": "soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "koreyski-galbi-na-skara-s-krusha",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "2 tbsp brown sugar",
+  "after": "brown sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "koreyski-galbi-na-skara-s-krusha",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 tbsp sesame oil",
+  "after": "sesame oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "koreyski-galbi-na-skara-s-krusha",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "6 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "koreyski-galbi-na-skara-s-krusha",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 piece of ginger, about 3 cm",
+  "after": "piece of ginger, about 3 cm",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "koreyski-galbi-na-skara-s-krusha",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "4 spring onions",
+  "after": "spring onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "krem-bryule",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "500 ml cream",
+  "after": "cream",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "krem-bryule",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "6 egg yolks",
+  "after": "egg yolks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "krem-bryule",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "100 g sugar",
+  "after": "sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "krem-bryule",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 vanilla pod",
+  "after": "vanilla pod",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "krem-bryule",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "4 tbsp sugar for the crust",
+  "after": "sugar for the crust",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "lakirana-patitsa-sas-slivi",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 whole duck",
+  "after": "whole duck",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "lakirana-patitsa-sas-slivi",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "4 tbsp honey",
+  "after": "honey",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "lakirana-patitsa-sas-slivi",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "3 tbsp soy sauce",
+  "after": "soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "lakirana-patitsa-sas-slivi",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "4 plums",
+  "after": "plums",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "lakirana-patitsa-sas-slivi",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 ginger root",
+  "after": "ginger root",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "lakirana-patitsa-sas-slivi",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "4 spring onions",
+  "after": "spring onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "lakirana-patitsa-sas-slivi",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 tbsp rice wine",
+  "after": "rice wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "lakirana-patitsa-sas-slivi",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 tsp five-spice",
+  "after": "five-spice",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "lavrak-s-artishok-rezene-i-skaridi",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "mango-s-lepkav-oriz-i-kokosov-krem",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "200 g glutinous rice",
+  "after": "glutinous rice",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mango-s-lepkav-oriz-i-kokosov-krem",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "250 ml coconut milk",
+  "after": "coconut milk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mango-s-lepkav-oriz-i-kokosov-krem",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "3 tbsp sugar",
+  "after": "sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mango-s-lepkav-oriz-i-kokosov-krem",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "½ tsp salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mango-s-lepkav-oriz-i-kokosov-krem",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 ripe mangoes",
+  "after": "ripe mangoes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mango-s-lepkav-oriz-i-kokosov-krem",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 tbsp toasted yellow mung beans",
+  "after": "toasted yellow mung beans",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mapo-tofu",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "400 g tofu",
+  "after": "tofu",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mapo-tofu",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "150 g minced meat",
+  "after": "minced meat",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mapo-tofu",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "2 tbsp doubanjiang paste",
+  "after": "doubanjiang paste",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mapo-tofu",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "3 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mapo-tofu",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 ginger root",
+  "after": "ginger root",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mapo-tofu",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 tsp Sichuan pepper",
+  "after": "Sichuan pepper",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mapo-tofu",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "150 ml stock",
+  "after": "stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mapo-tofu",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 tbsp starch",
+  "after": "starch",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "mapo-tofu",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "3 spring onions",
+  "after": "spring onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "600 g beef shoulder",
+  "after": "beef shoulder",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "400 ml coconut milk",
+  "after": "coconut milk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "3 tbsp massaman paste",
+  "after": "massaman paste",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "3 potatoes",
+  "after": "potatoes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "6 shallots",
+  "after": "shallots",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "50 g roasted peanuts",
+  "after": "roasted peanuts",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 cinnamon stick",
+  "after": "cinnamon stick",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "3 cardamom pods",
+  "after": "cardamom pods",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "2 bay leaves",
+  "after": "bay leaves",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "2 tbsp fish sauce",
+  "after": "fish sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[10].name",
+  "before": "1 tbsp palm sugar",
+  "after": "palm sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "masaman-taylandsko-kari-s-govezhdo-kartofi-i-fastatsi",
+  "lang": "en",
+  "field": "ingredients[11].name",
+  "before": "1 tbsp tamarind",
+  "after": "tamarind",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "midi-sen-zhak-s-praz-i-shampansko-sos",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "8 scallops",
+  "after": "scallops",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "midi-sen-zhak-s-praz-i-shampansko-sos",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "2 leeks",
+  "after": "leeks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "midi-sen-zhak-s-praz-i-shampansko-sos",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 shallot",
+  "after": "shallot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "midi-sen-zhak-s-praz-i-shampansko-sos",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "100 ml Champagne",
+  "after": "Champagne",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "midi-sen-zhak-s-praz-i-shampansko-sos",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "100 ml fish stock",
+  "after": "fish stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "midi-sen-zhak-s-praz-i-shampansko-sos",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "80 ml cream",
+  "after": "cream",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "midi-sen-zhak-s-praz-i-shampansko-sos",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "50 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "midi-sen-zhak-s-praz-i-shampansko-sos",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 lemon",
+  "after": "lemon",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "midi-sen-zhak-s-praz-i-shampansko-sos",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 sprig of chives",
+  "after": "chives",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "omar-termidor",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "2 lobsters",
+  "after": "lobsters",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "omar-termidor",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "50 ml cognac",
+  "after": "cognac",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "omar-termidor",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "100 ml white wine",
+  "after": "white wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "omar-termidor",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "200 ml cream",
+  "after": "cream",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "omar-termidor",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 tbsp mustard",
+  "after": "mustard",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "omar-termidor",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 shallot",
+  "after": "shallot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "omar-termidor",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 sprig of tarragon",
+  "after": "tarragon",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "omar-termidor",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "60 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "omar-termidor",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "60 g grated Gruyère",
+  "after": "grated Gruyère",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "omar-termidor",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 egg yolk",
+  "after": "egg yolk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ossobuko-po-milanski-s-gremolata",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "4 cross-cut veal shanks",
+  "after": "cross-cut veal shanks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ossobuko-po-milanski-s-gremolata",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "3 tbsp flour",
+  "after": "flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ossobuko-po-milanski-s-gremolata",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "60 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ossobuko-po-milanski-s-gremolata",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 carrot",
+  "after": "carrot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ossobuko-po-milanski-s-gremolata",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 celery stalk",
+  "after": "celery stalk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ossobuko-po-milanski-s-gremolata",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ossobuko-po-milanski-s-gremolata",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "200 ml white wine",
+  "after": "white wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ossobuko-po-milanski-s-gremolata",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "400 ml veal stock",
+  "after": "veal stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ossobuko-po-milanski-s-gremolata",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 lemon",
+  "after": "lemon",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ossobuko-po-milanski-s-gremolata",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 bunch of parsley",
+  "after": "parsley",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ossobuko-po-milanski-s-gremolata",
+  "lang": "en",
+  "field": "ingredients[10].name",
+  "before": "1 garlic clove",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "paren-lavrak-s-dzhindzhifil-i-zelen-luk",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 whole sea bass",
+  "after": "whole sea bass",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "paren-lavrak-s-dzhindzhifil-i-zelen-luk",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "3 tbsp soy sauce",
+  "after": "soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "paren-lavrak-s-dzhindzhifil-i-zelen-luk",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "2 tbsp rice wine",
+  "after": "rice wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "paren-lavrak-s-dzhindzhifil-i-zelen-luk",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 ginger root",
+  "after": "ginger root",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "paren-lavrak-s-dzhindzhifil-i-zelen-luk",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "4 spring onions",
+  "after": "spring onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "paren-lavrak-s-dzhindzhifil-i-zelen-luk",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "3 tbsp oil",
+  "after": "oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "paren-lavrak-s-dzhindzhifil-i-zelen-luk",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 tsp sugar",
+  "after": "sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "paren-lavrak-s-dzhindzhifil-i-zelen-luk",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pari-brest",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "125 ml water",
+  "after": "water",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pari-brest",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "100 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pari-brest",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "150 g flour",
+  "after": "flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pari-brest",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "4 eggs",
+  "after": "eggs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pari-brest",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "50 g sliced almonds",
+  "after": "sliced almonds",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pari-brest",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "200 g hazelnut paste",
+  "after": "hazelnut paste",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pari-brest",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "250 ml milk",
+  "after": "milk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pari-brest",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "4 egg yolks",
+  "after": "egg yolks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pari-brest",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "80 g sugar",
+  "after": "sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pari-brest",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 tbsp icing sugar",
+  "after": "icing sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pechen-artishok-s-bademi-i-bilkov-sos",
+  "lang": "en",
+  "field": "ingredients[13].name",
+  "before": "garlic clove",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "pechen-patladzhan-s-tahan-nahut-i-nar",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "garlic clove",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "pecheno-tselinovo-kori-s-gubi-i-tryufel",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "pecheno-tsveklo-s-mlechen-krem-i-orehi",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "garlic clove",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "petel-vav-vino-kok-o-ven",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "4 chicken legs",
+  "after": "chicken legs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "petel-vav-vino-kok-o-ven",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "150 g bacon",
+  "after": "bacon",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "petel-vav-vino-kok-o-ven",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "12 pearl onions",
+  "after": "pearl onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "petel-vav-vino-kok-o-ven",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "200 g mushrooms",
+  "after": "mushrooms",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "petel-vav-vino-kok-o-ven",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 carrots",
+  "after": "carrots",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "petel-vav-vino-kok-o-ven",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "400 ml red wine",
+  "after": "red wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "petel-vav-vino-kok-o-ven",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "200 ml stock",
+  "after": "stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "petel-vav-vino-kok-o-ven",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "2 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "petel-vav-vino-kok-o-ven",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 sprig of thyme",
+  "after": "sprig of thyme",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "petel-vav-vino-kok-o-ven",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "30 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-ala-kachatora",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "8 skin-on chicken legs",
+  "after": "skin-on chicken legs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-ala-kachatora",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "400 g peeled tomatoes",
+  "after": "peeled tomatoes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-ala-kachatora",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "150 ml red wine",
+  "after": "red wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-ala-kachatora",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "100 g black olives",
+  "after": "black olives",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-ala-kachatora",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-ala-kachatora",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "3 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-ala-kachatora",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 sprigs of rosemary",
+  "after": "sprigs of rosemary",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-ala-kachatora",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "4 tbsp olive oil",
+  "after": "olive oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-ala-kachatora",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "200 ml chicken stock",
+  "after": "chicken stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-ala-kachatora",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-sas-smrachkuli-i-vinen-sos",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "2 skin-on chicken breasts",
+  "after": "skin-on chicken breasts",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-sas-smrachkuli-i-vinen-sos",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "30 g dried morels",
+  "after": "dried morels",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-sas-smrachkuli-i-vinen-sos",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 shallot",
+  "after": "shallot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-sas-smrachkuli-i-vinen-sos",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "100 ml white wine",
+  "after": "white wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-sas-smrachkuli-i-vinen-sos",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "100 ml chicken stock",
+  "after": "chicken stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-sas-smrachkuli-i-vinen-sos",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "100 ml cream",
+  "after": "cream",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-sas-smrachkuli-i-vinen-sos",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "40 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-sas-smrachkuli-i-vinen-sos",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 sprig of thyme",
+  "after": "sprig of thyme",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pile-sas-smrachkuli-i-vinen-sos",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pileshko-file-s-gaben-sos-i-oriz",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "pot-o-fo",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 kg beef on the bone",
+  "after": "beef on the bone",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pot-o-fo",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "4 carrots",
+  "after": "carrots",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pot-o-fo",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "2 leeks",
+  "after": "leeks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pot-o-fo",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "2 turnips",
+  "after": "turnips",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pot-o-fo",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 celery stalk",
+  "after": "celery stalk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pot-o-fo",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 onion studded with cloves",
+  "after": "onion studded with cloves",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pot-o-fo",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 bay leaf",
+  "after": "bay leaf",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pot-o-fo",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "10 peppercorns",
+  "after": "peppercorns",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pot-o-fo",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 tbsp coarse salt",
+  "after": "coarse salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pot-o-fo",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "2 tbsp mustard",
+  "after": "mustard",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "praz-s-vinegret-i-leshnitsi",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "8 slender leeks",
+  "after": "slender leeks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "praz-s-vinegret-i-leshnitsi",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "2 eggs",
+  "after": "eggs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "praz-s-vinegret-i-leshnitsi",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "40 g hazelnuts",
+  "after": "hazelnuts",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "praz-s-vinegret-i-leshnitsi",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 tbsp mustard",
+  "after": "mustard",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "praz-s-vinegret-i-leshnitsi",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 tbsp wine vinegar",
+  "after": "wine vinegar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "praz-s-vinegret-i-leshnitsi",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "5 tbsp oil",
+  "after": "oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "praz-s-vinegret-i-leshnitsi",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 bunch of chives",
+  "after": "chives",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "praz-s-vinegret-i-leshnitsi",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "pudpudak-s-artishok-i-tsitrus",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "rasmalay",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 l milk for the cheese",
+  "after": "milk for the cheese",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rasmalay",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "2 tbsp lemon juice",
+  "after": "lemon juice",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rasmalay",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 l milk for the sauce",
+  "after": "milk for the sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rasmalay",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "120 g sugar",
+  "after": "sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rasmalay",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 g saffron",
+  "after": "saffron",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rasmalay",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "4 cardamom pods",
+  "after": "cardamom pods",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rasmalay",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "30 g pistachios",
+  "after": "pistachios",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rasmalay",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 tbsp semolina",
+  "after": "semolina",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ratatuy",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 aubergine",
+  "after": "aubergine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ratatuy",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "2 courgettes",
+  "after": "courgettes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ratatuy",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "2 peppers",
+  "after": "peppers",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ratatuy",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "4 tomatoes",
+  "after": "tomatoes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ratatuy",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ratatuy",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "3 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ratatuy",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "5 tbsp olive oil",
+  "after": "olive oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ratatuy",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 bunch of basil",
+  "after": "basil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ratatuy",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 sprig of thyme",
+  "after": "sprig of thyme",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "ratatuy",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-po-milanski-sas-shafran-i-parmezan",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "320 g Arborio rice",
+  "after": "Arborio rice",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-po-milanski-sas-shafran-i-parmezan",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "1 l hot veal stock",
+  "after": "hot veal stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-po-milanski-sas-shafran-i-parmezan",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 shallot",
+  "after": "shallot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-po-milanski-sas-shafran-i-parmezan",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "80 ml white wine",
+  "after": "white wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-po-milanski-sas-shafran-i-parmezan",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 g saffron",
+  "after": "saffron",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-po-milanski-sas-shafran-i-parmezan",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "60 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-po-milanski-sas-shafran-i-parmezan",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "70 g Parmesan",
+  "after": "Parmesan",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-po-milanski-sas-shafran-i-parmezan",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "20 g bone marrow",
+  "after": "bone marrow",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-po-milanski-sas-shafran-i-parmezan",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-s-barolo",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "320 g Arborio rice",
+  "after": "Arborio rice",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-s-barolo",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "500 ml Barolo red wine",
+  "after": "Barolo red wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-s-barolo",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "600 ml hot stock",
+  "after": "hot stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-s-barolo",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 shallot",
+  "after": "shallot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-s-barolo",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "60 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-s-barolo",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "80 g Parmesan",
+  "after": "Parmesan",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "rizoto-s-barolo",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "saltimboka-po-rimski",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "8 thin veal escalopes",
+  "after": "thin veal escalopes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "saltimboka-po-rimski",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "8 slices of prosciutto",
+  "after": "slices of prosciutto",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "saltimboka-po-rimski",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "8 sage leaves",
+  "after": "sage leaves",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "saltimboka-po-rimski",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "60 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "saltimboka-po-rimski",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "100 ml white wine",
+  "after": "white wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "saltimboka-po-rimski",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "2 tbsp flour",
+  "after": "flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "saltimboka-po-rimski",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 young chicken, about 800 g",
+  "after": "young chicken, about 800 g",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "80 g glutinous rice",
+  "after": "glutinous rice",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 ginseng root",
+  "after": "ginseng root",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "4 dried jujubes",
+  "after": "dried jujubes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "8 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "3 spring onions",
+  "after": "spring onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "samgetang-pileshka-supa-s-zhenshen-i-lepkav-oriz",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1.5 l water",
+  "after": "water",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "soba-s-patitsa-i-prepechen-praz",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 duck breast, about 300 g",
+  "after": "duck breast, about 300 g",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "soba-s-patitsa-i-prepechen-praz",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "160 g buckwheat flour",
+  "after": "buckwheat flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "soba-s-patitsa-i-prepechen-praz",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "40 g wheat flour",
+  "after": "wheat flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "soba-s-patitsa-i-prepechen-praz",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "100 ml water",
+  "after": "water",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "soba-s-patitsa-i-prepechen-praz",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "600 ml dashi",
+  "after": "dashi",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "soba-s-patitsa-i-prepechen-praz",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "3 tbsp soy sauce",
+  "after": "soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "soba-s-patitsa-i-prepechen-praz",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 tbsp mirin",
+  "after": "mirin",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "soba-s-patitsa-i-prepechen-praz",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "2 tbsp sake",
+  "after": "sake",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "soba-s-patitsa-i-prepechen-praz",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "3 Japanese leeks",
+  "after": "Japanese leeks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sol-menyer-s-limonovo-maslo",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "2 whole flatfish",
+  "after": "whole flatfish",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sol-menyer-s-limonovo-maslo",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "4 tbsp flour",
+  "after": "flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sol-menyer-s-limonovo-maslo",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "80 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sol-menyer-s-limonovo-maslo",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 lemon",
+  "after": "lemon",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sol-menyer-s-limonovo-maslo",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 bunch of parsley",
+  "after": "parsley",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sol-menyer-s-limonovo-maslo",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sol-menyer-s-limonovo-maslo",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 pinch of white pepper",
+  "after": "white pepper",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "spageti-amatrichana",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "200 g bucatini",
+  "after": "bucatini",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "spageti-amatrichana",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "120 g guanciale or pancetta",
+  "after": "guanciale or pancetta",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "spageti-amatrichana",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "400 g peeled tomatoes",
+  "after": "peeled tomatoes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "spageti-amatrichana",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "50 ml white wine",
+  "after": "white wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "spageti-amatrichana",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "60 g pecorino romano",
+  "after": "pecorino romano",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "spageti-amatrichana",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 chilli",
+  "after": "chilli",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "spageti-amatrichana",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "stek-o-poavr",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "2 beef fillets of 200 g",
+  "after": "beef fillets of 200 g",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "stek-o-poavr",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "2 tbsp coarsely crushed black pepper",
+  "after": "coarsely crushed black pepper",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "stek-o-poavr",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "40 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "stek-o-poavr",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 shallot",
+  "after": "shallot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "stek-o-poavr",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "50 ml cognac",
+  "after": "cognac",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "stek-o-poavr",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "100 ml veal stock",
+  "after": "veal stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "stek-o-poavr",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "100 ml cream",
+  "after": "cream",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "stek-o-poavr",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-s-portokal-i-likyor",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "250 ml milk",
+  "after": "milk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-s-portokal-i-likyor",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "40 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-s-portokal-i-likyor",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "40 g flour",
+  "after": "flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-s-portokal-i-likyor",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "4 egg yolks",
+  "after": "egg yolks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-s-portokal-i-likyor",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "5 egg whites",
+  "after": "egg whites",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-s-portokal-i-likyor",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "80 g sugar",
+  "after": "sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-s-portokal-i-likyor",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 orange",
+  "after": "orange",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-s-portokal-i-likyor",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "30 ml orange liqueur",
+  "after": "orange liqueur",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-s-portokal-i-likyor",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 vanilla pod",
+  "after": "vanilla pod",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-sas-sirene",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "40 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-sas-sirene",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "40 g flour",
+  "after": "flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-sas-sirene",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "250 ml milk",
+  "after": "milk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-sas-sirene",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "100 g grated Gruyère",
+  "after": "grated Gruyère",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-sas-sirene",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "4 egg yolks",
+  "after": "egg yolks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-sas-sirene",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "5 egg whites",
+  "after": "egg whites",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-sas-sirene",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 pinch of nutmeg",
+  "after": "nutmeg",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "sufle-sas-sirene",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "syaolunbao-parni-knedli-sas-supa",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "250 g flour",
+  "after": "flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "syaolunbao-parni-knedli-sas-supa",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "120 ml hot water",
+  "after": "hot water",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "syaolunbao-parni-knedli-sas-supa",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "300 g minced pork",
+  "after": "minced pork",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "syaolunbao-parni-knedli-sas-supa",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "150 g jellied broth",
+  "after": "jellied broth",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "syaolunbao-parni-knedli-sas-supa",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 ginger root",
+  "after": "ginger root",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "syaolunbao-parni-knedli-sas-supa",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "3 spring onions",
+  "after": "spring onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "syaolunbao-parni-knedli-sas-supa",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 tbsp soy sauce",
+  "after": "soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "syaolunbao-parni-knedli-sas-supa",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 tbsp rice wine",
+  "after": "rice wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "syaolunbao-parni-knedli-sas-supa",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 tsp sesame oil",
+  "after": "sesame oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyatele-s-ragu-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "300 g 00 flour",
+  "after": "00 flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyatele-s-ragu-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "3 eggs",
+  "after": "eggs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyatele-s-ragu-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "400 g minced meat",
+  "after": "minced meat",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyatele-s-ragu-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "80 g pancetta",
+  "after": "pancetta",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyatele-s-ragu-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 carrot",
+  "after": "carrot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyatele-s-ragu-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 celery stalk",
+  "after": "celery stalk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyatele-s-ragu-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyatele-s-ragu-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "100 ml white wine",
+  "after": "white wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyatele-s-ragu-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "2 tbsp tomato purée",
+  "after": "tomato purée",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyatele-s-ragu-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "60 g Parmesan",
+  "after": "Parmesan",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyolini-s-maslo-parmezan-i-byal-tryufel",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "200 g 00 flour",
+  "after": "00 flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyolini-s-maslo-parmezan-i-byal-tryufel",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "8 egg yolks",
+  "after": "egg yolks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyolini-s-maslo-parmezan-i-byal-tryufel",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 egg",
+  "after": "egg",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyolini-s-maslo-parmezan-i-byal-tryufel",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "60 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyolini-s-maslo-parmezan-i-byal-tryufel",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "60 g Parmesan",
+  "after": "Parmesan",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyolini-s-maslo-parmezan-i-byal-tryufel",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "talyolini-s-maslo-parmezan-i-byal-tryufel",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "20 g white truffle",
+  "after": "white truffle",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshka-buza-s-topinambur-madeyra-i-leshnik",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "garlic cloves",
+  "after": "garlic",
+  "reason": "\"garlic cloves\" repeats unit clove"
+ },
+ {
+  "slug": "teleshki-zhlezi-s-luk-shalot",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "500 g veal sweetbreads",
+  "after": "veal sweetbreads",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshki-zhlezi-s-luk-shalot",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "6 shallots",
+  "after": "shallots",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshki-zhlezi-s-luk-shalot",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "60 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshki-zhlezi-s-luk-shalot",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "50 ml Madeira",
+  "after": "Madeira",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshki-zhlezi-s-luk-shalot",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "100 ml veal stock",
+  "after": "veal stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshki-zhlezi-s-luk-shalot",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "2 tbsp flour",
+  "after": "flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshki-zhlezi-s-luk-shalot",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 garlic cloves",
+  "after": "garlic",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshki-zhlezi-s-luk-shalot",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 sprig of thyme",
+  "after": "sprig of thyme",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshki-zhlezi-s-luk-shalot",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshko-blanket-s-gabi-i-luk",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "800 g veal shoulder",
+  "after": "veal shoulder",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshko-blanket-s-gabi-i-luk",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "1 carrot",
+  "after": "carrot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshko-blanket-s-gabi-i-luk",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 leek",
+  "after": "leek",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshko-blanket-s-gabi-i-luk",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshko-blanket-s-gabi-i-luk",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "200 g mushrooms",
+  "after": "mushrooms",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshko-blanket-s-gabi-i-luk",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "12 pearl onions",
+  "after": "pearl onions",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshko-blanket-s-gabi-i-luk",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "40 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshko-blanket-s-gabi-i-luk",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "40 g flour",
+  "after": "flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshko-blanket-s-gabi-i-luk",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "2 egg yolks",
+  "after": "egg yolks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "teleshko-blanket-s-gabi-i-luk",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "1 lemon",
+  "after": "lemon",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "300 g large prawns",
+  "after": "large prawns",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "800 ml stock",
+  "after": "stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "2 stalks lemongrass",
+  "after": "stalks lemongrass",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 galangal root",
+  "after": "galangal root",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "4 lime leaves",
+  "after": "lime leaves",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "150 g mushrooms",
+  "after": "mushrooms",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 tbsp chilli paste",
+  "after": "chilli paste",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "2 tbsp fish sauce",
+  "after": "fish sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "2 limes",
+  "after": "limes",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tom-yam-gung-lyuta-i-kisela-taylandska-supa-sas-skaridi",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "2 red chillies",
+  "after": "red chillies",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tortelini-v-bulyon",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "300 g 00 flour",
+  "after": "00 flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tortelini-v-bulyon",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "3 eggs",
+  "after": "eggs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tortelini-v-bulyon",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 chicken",
+  "after": "chicken",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tortelini-v-bulyon",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "300 g beef",
+  "after": "beef",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tortelini-v-bulyon",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "1 carrot",
+  "after": "carrot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tortelini-v-bulyon",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 celery stalk",
+  "after": "celery stalk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tortelini-v-bulyon",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tortelini-v-bulyon",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "100 g mortadella",
+  "after": "mortadella",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tortelini-v-bulyon",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "80 g ham",
+  "after": "ham",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "tortelini-v-bulyon",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "80 g Parmesan",
+  "after": "Parmesan",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "unadzhu-zmiorka-kabayaki-varhu-oriz",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "2 eel fillets, 150 g each",
+  "after": "eel fillets, 150 g each",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "unadzhu-zmiorka-kabayaki-varhu-oriz",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "300 g sushi rice",
+  "after": "sushi rice",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "unadzhu-zmiorka-kabayaki-varhu-oriz",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "3 tbsp soy sauce",
+  "after": "soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "unadzhu-zmiorka-kabayaki-varhu-oriz",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "3 tbsp mirin",
+  "after": "mirin",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "unadzhu-zmiorka-kabayaki-varhu-oriz",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "2 tbsp sake",
+  "after": "sake",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "unadzhu-zmiorka-kabayaki-varhu-oriz",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 tbsp sugar",
+  "after": "sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "unadzhu-zmiorka-kabayaki-varhu-oriz",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 tsp sansho",
+  "after": "sansho",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "unadzhu-zmiorka-kabayaki-varhu-oriz",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 spring onion",
+  "after": "spring onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "300 g wagyu",
+  "after": "wagyu",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "4 Japanese leeks (negi)",
+  "after": "Japanese leeks (negi)",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "30 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 tsp freshly grated wasabi",
+  "after": "freshly grated wasabi",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "3 tbsp soy sauce",
+  "after": "soy sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "2 tbsp sake",
+  "after": "sake",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vagyu-na-darveni-vaglishta-s-prepechen-praz-i-uasabi-maslo",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 tbsp mirin",
+  "after": "mirin",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vitelo-tonato-studeno-teleshko-s-tunetsov-sos",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "800 g veal round",
+  "after": "veal round",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vitelo-tonato-studeno-teleshko-s-tunetsov-sos",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "1 carrot",
+  "after": "carrot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vitelo-tonato-studeno-teleshko-s-tunetsov-sos",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "1 celery stalk",
+  "after": "celery stalk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vitelo-tonato-studeno-teleshko-s-tunetsov-sos",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "1 onion",
+  "after": "onion",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vitelo-tonato-studeno-teleshko-s-tunetsov-sos",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "200 g tuna in olive oil",
+  "after": "tuna in olive oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vitelo-tonato-studeno-teleshko-s-tunetsov-sos",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "3 anchovies",
+  "after": "anchovies",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vitelo-tonato-studeno-teleshko-s-tunetsov-sos",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 egg yolks",
+  "after": "egg yolks",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vitelo-tonato-studeno-teleshko-s-tunetsov-sos",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "100 ml olive oil",
+  "after": "olive oil",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vitelo-tonato-studeno-teleshko-s-tunetsov-sos",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 lemon",
+  "after": "lemon",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "vitelo-tonato-studeno-teleshko-s-tunetsov-sos",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "2 tbsp capers",
+  "after": "capers",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zayek-s-gorchitsa-i-estragon",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "1 rabbit in pieces",
+  "after": "rabbit in pieces",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zayek-s-gorchitsa-i-estragon",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "3 tbsp mustard",
+  "after": "mustard",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zayek-s-gorchitsa-i-estragon",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "100 ml white wine",
+  "after": "white wine",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zayek-s-gorchitsa-i-estragon",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "200 ml stock",
+  "after": "stock",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zayek-s-gorchitsa-i-estragon",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "150 ml cream",
+  "after": "cream",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zayek-s-gorchitsa-i-estragon",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "1 shallot",
+  "after": "shallot",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zayek-s-gorchitsa-i-estragon",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "1 bunch of tarragon",
+  "after": "tarragon",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zayek-s-gorchitsa-i-estragon",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "40 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zayek-s-gorchitsa-i-estragon",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zelena-lazanya-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "300 g 00 flour",
+  "after": "00 flour",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zelena-lazanya-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "3 eggs",
+  "after": "eggs",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zelena-lazanya-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "100 g spinach",
+  "after": "spinach",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zelena-lazanya-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "400 g meat ragù",
+  "after": "meat ragù",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zelena-lazanya-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "500 ml béchamel",
+  "after": "béchamel",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zelena-lazanya-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "100 g Parmesan",
+  "after": "Parmesan",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zelena-lazanya-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "40 g butter",
+  "after": "butter",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zelena-lazanya-po-bolonski",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "1 pinch of salt",
+  "after": "salt",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+  "lang": "en",
+  "field": "ingredients[0].name",
+  "before": "400 g chicken breast",
+  "after": "chicken breast",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+  "lang": "en",
+  "field": "ingredients[1].name",
+  "before": "400 ml coconut milk",
+  "after": "coconut milk",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+  "lang": "en",
+  "field": "ingredients[2].name",
+  "before": "3 tbsp green curry paste",
+  "after": "green curry paste",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+  "lang": "en",
+  "field": "ingredients[3].name",
+  "before": "150 g small aubergines",
+  "after": "small aubergines",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+  "lang": "en",
+  "field": "ingredients[4].name",
+  "before": "100 g green peas",
+  "after": "green peas",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+  "lang": "en",
+  "field": "ingredients[5].name",
+  "before": "10 Thai basil leaves",
+  "after": "Thai basil leaves",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "2 lime leaves",
+  "after": "lime leaves",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+  "lang": "en",
+  "field": "ingredients[7].name",
+  "before": "2 tbsp fish sauce",
+  "after": "fish sauce",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+  "lang": "en",
+  "field": "ingredients[8].name",
+  "before": "1 tsp palm sugar",
+  "after": "palm sugar",
+  "reason": "quantity repeated in name"
+ },
+ {
+  "slug": "zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek",
+  "lang": "en",
+  "field": "ingredients[9].name",
+  "before": "2 green chillies",
+  "after": "green chillies",
+  "reason": "quantity repeated in name"
+ }
+]

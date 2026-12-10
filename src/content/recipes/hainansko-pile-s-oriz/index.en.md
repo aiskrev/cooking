@@ -79,36 +79,36 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 whole chicken
+      - name: whole chicken
         amount: 1
         scale: true
-      - name: 300 g rice
+      - name: rice
         amount: 300
         unit: g
         scale: true
-      - name: 1 ginger root
+      - name: ginger root
         amount: 1
         scale: true
-      - name: 4 spring onions
+      - name: spring onions
         amount: 4
         unit: sprig
         scale: true
-      - name: 3 garlic cloves
+      - name: garlic
         amount: 3
         unit: clove
         scale: true
-      - name: 3 tbsp soy sauce
+      - name: soy sauce
         amount: 3
         unit: tbsp
         scale: true
-      - name: 2 tbsp sesame oil
+      - name: sesame oil
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 lime
+      - name: lime
         amount: 1
         scale: true
-      - name: 2 chillies
+      - name: chillies
         amount: 2
         scale: true
 steps:
@@ -118,7 +118,7 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-hainansko-stapka-2.webp
-  - title: Poach the chicken for 40 minutes
+  - title: Poach the chicken
     text: Poach the chicken for 40 minutes in broth with ginger and spring onion and chill it in iced water.
     photo: 03-hainansko-stapka-3.webp
   - title: Fry the rice
@@ -136,7 +136,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 322bb2a2da1613e6
+  sourceHash: a843e04723715298
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

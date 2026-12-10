@@ -1,7 +1,7 @@
 ---
-title: Rainbow Trout with Sorrel, Toasted Almond, Brown Butter and Trout Roe
+title: Rainbow Trout with Sorrel, Toasted Almonds, Brown Butter and Trout Roe
 description: A crisp-skinned rainbow trout fillet on potato purée, with brown butter, sorrel, toasted almonds and trout roe.
-intro: Exceptionally crisp skin contrasts with moist trout flesh. Sorrel delivers bright acidity, brown butter brings hazelnut aroma and restrained trout roe contributes small bursts of salinity.
+intro: Exceptionally crisp skin contrasts with moist trout flesh. Sorrel delivers bright acidity, brown butter brings hazelnut aroma and the trout roe adds small bursts of saltiness.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -110,7 +110,7 @@ mise:
   - Wash and dry the sorrel.
 technique: Potato purée with butter; trout cooked mostly skin-side down until crisp; brown butter (beurre noisette) with fish stock; sorrel added at the last moment.
 temperature: The potatoes boil for about 20 minutes. The fish cooks skin-side down over a medium heat for about 5–6 minutes and is finished to 63 °C at the centre. The butter browns for about 3–4 minutes until it smells nutty.
-balance: The acidity of sorrel and lemon balances the brown butter and the purée; almonds add crunch and roe salinity.
+balance: The acidity of sorrel and lemon balances the brown butter and the purée; the almonds add crunch and the roe saltiness.
 ingredients:
   - items:
       - name: trout fillets, 170 g each
@@ -155,21 +155,21 @@ steps:
   - title: Fillet
     text: Fillet the trout and remove the pin bones.
     photo: 03-dagova-stapka-3.webp
-  - title: Potato component
+  - title: Potato purée
     text: Cook the potatoes until tender and blend into a smooth purée with 20 g butter.
     time: 20
     photo: 04-dagova-stapka-4.webp
   - title: Trout
-    text: Dry the skin thoroughly and cook predominantly skin-side down. Finish safely without drying the flesh.
+    text: Dry the skin thoroughly and cook predominantly skin-side down. Finish to 63 °C at the centre without drying out the flesh.
     cue: The skin is crisp and golden and the flesh just opaque.
     time: 8
     photo: 05-dagova-stapka-5.webp
   - title: Sorrel and brown butter
-    text: Toast the almonds. Brown the remaining butter, add fish stock and introduce the sorrel immediately before serving so its freshness is preserved.
+    text: Toast the almonds. Brown the remaining butter, add fish stock and add the sorrel immediately before serving so its freshness is preserved.
     avoid: Do not cook the sorrel – it loses its colour and freshness.
     photo: 06-dagova-stapka-6.webp
   - title: Serve
-    text: Spoon the potato onto the plate, place trout skin-side up and finish with sorrel, toasted almonds and restrained trout roe.
+    text: Spoon the potato onto the plate, place trout skin-side up and finish with sorrel, toasted almonds and a little trout roe.
 tips:
   - Sorrel belongs at the end. Prolonged heating quickly destroys both its colour and freshness.
   - Dry the skin with paper and salt it just before it goes into the pan.
@@ -185,7 +185,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "68aa1182ced0bdab"
+  sourceHash: "8d12e667168b4ebb"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

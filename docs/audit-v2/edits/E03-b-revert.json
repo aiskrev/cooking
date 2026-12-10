@@ -1,0 +1,3 @@
+[
+ {"batch":"E03","slug":"buyabes-s-ruy-i-krutoni","lang":"en","field":"description","before":"a saffron garlic mayonnaise. The bread soaks up the broth and completes the dish.\r\nintro:","after":"a saffron garlic mayonnaise.\r\nintro:","check":"a saffron garlic mayonnaise.","reason":"REVERT of E03-b #8: EN description exceeded the 240-character limit (translations check: 'description е над 240 знака'); the sentence remains in the EN intro"}
+]

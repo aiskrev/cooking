@@ -1,0 +1,7 @@
+[
+ {"batch":"E06","slug":"govezhdo-rendang","lang":"bg","field":"ingredients[0].name","before":"      - name: \"говеждо плешка\"","after":"      - name: \"говежда плешка\"","check":"говежда плешка","reason":"gender agreement"},
+ {"batch":"E06","slug":"govezhdo-rendang","lang":"bg","field":"ingredients[8].name","before":"      - name: \"канела\"","after":"      - name: \"канелена пръчка\"","check":"канелена пръчка","reason":"„1 канела“ unclear; EN 'cinnamon stick'; amount unchanged"},
+ {"batch":"E06","slug":"govezhdo-rendang","lang":"bg","field":"steps[4].title","before":"  - title: \"Добавете месото и кокосовото\"","after":"  - title: \"Добавете месото и кокосовото мляко\"","check":"Добавете месото и кокосовото мляко","reason":"truncated title"},
+ {"batch":"E06","slug":"govezhdo-rendang","lang":"bg","field":"steps[5].title","before":"  - title: \"Продължете\"","after":"  - title: \"Изварете течността\"","check":"Изварете течността","reason":"vague title"},
+ {"batch":"E06","slug":"govezhdo-rendang","lang":"en","field":"steps[5].title","before":"  - title: Continue until the liquid","after":"  - title: Cook off the liquid","check":"Cook off the liquid","reason":"truncated title"}
+]

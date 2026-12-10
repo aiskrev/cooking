@@ -79,37 +79,37 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 rabbit in pieces
+      - name: rabbit in pieces
         amount: 1
         scale: true
-      - name: 3 tbsp mustard
+      - name: mustard
         amount: 3
         unit: tbsp
         scale: true
-      - name: 100 ml white wine
+      - name: white wine
         amount: 100
         unit: ml
         scale: true
-      - name: 200 ml stock
+      - name: stock
         amount: 200
         unit: ml
         scale: true
-      - name: 150 ml cream
+      - name: cream
         amount: 150
         unit: ml
         scale: true
-      - name: 1 shallot
+      - name: shallot
         amount: 1
         scale: true
-      - name: 1 bunch of tarragon
+      - name: tarragon
         amount: 1
         unit: bunch
         scale: true
-      - name: 40 g butter
+      - name: butter
         amount: 40
         unit: g
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true

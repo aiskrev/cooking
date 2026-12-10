@@ -1,7 +1,7 @@
 ---
 title: Pink Grapefruit with Campari, Extra-Virgin Olive Oil, Rosemary and White Chocolate
 description: Pink grapefruit segments, Campari granita, a white chocolate crémeux emulsified with fruity olive oil and a subtle note of rosemary.
-intro: The bitterness of grapefruit and Campari is balanced by creamy white chocolate. Fruity olive oil introduces silkiness while rosemary remains a subtle Mediterranean aroma.
+intro: The bitterness of grapefruit and Campari is balanced by creamy white chocolate. Fruity olive oil adds silkiness while rosemary remains a subtle Mediterranean aroma.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
 status: reconstruction
@@ -136,7 +136,7 @@ steps:
     text: Melt white chocolate with cream, cool slightly and emulsify with olive oil. Infuse very briefly with rosemary, then remove it.
     cue: The crémeux is smooth and glossy, with no separated fat.
   - title: Serve
-    text: Arrange grapefruit segments, small portions of crémeux and granita. Finish with a few drops of excellent olive oil.
+    text: Arrange grapefruit segments, small portions of crémeux and granita. Finish with a few drops of good olive oil.
     photo: 05-roz-stapka-6.webp
 tips:
   - Rosemary belongs in the background. It should not turn the dessert into a Christmas tree.
@@ -144,7 +144,7 @@ tips:
 mistakes:
   - Membrane left on the segments – bitter and chewy.
   - Emulsifying the crémeux while hot – the oil separates.
-plating: "A chilled shallow bowl: grapefruit segments, a small portion of crémeux, granita on top and a few drops of olive oil."
+plating: "A chilled deep plate: grapefruit segments, a small portion of crémeux, granita on top and a few drops of olive oil."
 serving: Straight away, while the granita is cold and fluffy.
 storage: The granita keeps in the freezer for up to 3 days (scrape again before serving); the crémeux in the refrigerator for up to 2 days. Assemble just before serving.
 allergens:

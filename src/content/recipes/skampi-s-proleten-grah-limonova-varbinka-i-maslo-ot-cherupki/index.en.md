@@ -1,7 +1,7 @@
 ---
 title: Scampi with Spring Pea, Lemon Verbena and Shellfish Butter
 description: Scampi tails cooked briefly until pearly, on a purée of spring peas with whole peas and a butter sauce from roasted shells, infused with lemon verbena.
-intro: Sweet scampi meat receives minimal cooking while peas and lemon verbena reinforce its freshness. A butter emulsion built from the shells brings the course together in a concentrated marine sauce.
+intro: The sweet scampi meat is cooked only briefly, while the peas and lemon verbena bring out its freshness. A butter emulsion made from the shells ties everything together in a concentrated sauce that tastes of the sea.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -82,9 +82,9 @@ mise:
   - Keep the scampi on ice until the last moment.
   - Dice the butter and chill it – it must be cold for the emulsion.
   - Prepare a bowl of iced water for the peas.
-technique: A sauce of roasted shells, wine and stock emulsified with cold butter; blanched peas – half blended; a brief verbena infusion; minimal cooking of the tails.
+technique: A sauce of roasted shells, wine and stock emulsified with cold butter; blanched peas – half blended; a brief verbena infusion; very brief cooking of the tails.
 temperature: The shells roast over a high heat for about 5 minutes, then the sauce reduces for about 15 minutes and is emulsified over a low heat without boiling. The peas are blanched for 1–2 minutes. The tails cook for about 2–3 minutes.
-balance: The sweetness of scampi and peas, the freshness of verbena and lemon and the buttery richness of the sauce – no element should dominate.
+balance: The sweetness of scampi and peas, the freshness of verbena and lemon and the buttery richness of the sauce – nothing should dominate.
 ingredients:
   - items:
       - name: large scampi
@@ -162,7 +162,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "f999ffb82cd8dedb"
+  sourceHash: "918ab62a712e4e26"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

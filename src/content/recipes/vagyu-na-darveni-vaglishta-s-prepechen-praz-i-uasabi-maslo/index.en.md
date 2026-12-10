@@ -74,31 +74,31 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 300 g wagyu
+      - name: wagyu
         amount: 300
         unit: g
         scale: true
-      - name: 4 Japanese leeks (negi)
+      - name: Japanese leeks (negi)
         amount: 4
         unit: sprig
         scale: true
-      - name: 30 g butter
+      - name: butter
         amount: 30
         unit: g
         scale: true
-      - name: 1 tsp freshly grated wasabi
+      - name: freshly grated wasabi
         amount: 1
         unit: tsp
         scale: true
-      - name: 3 tbsp soy sauce
+      - name: soy sauce
         amount: 3
         unit: tbsp
         scale: true
-      - name: 2 tbsp sake
+      - name: sake
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 tbsp mirin
+      - name: mirin
         amount: 1
         unit: tbsp
         scale: true
@@ -131,7 +131,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 94eaaa5365b6a65e
+  sourceHash: e7f21dd925dd9ec9
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

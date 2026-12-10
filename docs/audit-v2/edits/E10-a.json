@@ -1,0 +1,4 @@
+[
+ {"batch":"E10","slug":"morski-dyavol-s-chorizo-i-pyure-ot-byal-bob","lang":"bg","field":"technique","before":"монтиране на бульона с масло","after":"разбиване на студено масло в бульона","reason":"calque „монтиране“ (house style)"},
+ {"batch":"E10","slug":"morski-grebenki-s-karfiol-i-leshnitsi","lang":"bg","field":"description","before":"description: \"Златно запечени","after":"description: \"Златисто запечени","check":"Златисто запечени","reason":"idiomatic form („златисто“)"}
+]

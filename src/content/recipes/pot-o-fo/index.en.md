@@ -79,38 +79,38 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 kg beef on the bone
+      - name: beef on the bone
         amount: 1
         unit: kg
         scale: true
-      - name: 4 carrots
+      - name: carrots
         amount: 4
         scale: true
-      - name: 2 leeks
+      - name: leeks
         amount: 2
         scale: true
-      - name: 2 turnips
+      - name: turnips
         amount: 2
         scale: true
-      - name: 1 celery stalk
+      - name: celery stalk
         amount: 1
         unit: sprig
         scale: true
-      - name: 1 onion studded with cloves
+      - name: onion studded with cloves
         amount: 1
         unit: head
         scale: true
-      - name: 1 bay leaf
+      - name: bay leaf
         amount: 1
         scale: true
-      - name: 10 peppercorns
+      - name: peppercorns
         amount: 10
         scale: true
-      - name: 1 tbsp coarse salt
+      - name: coarse salt
         amount: 1
         unit: tbsp
         scale: true
-      - name: 2 tbsp mustard
+      - name: mustard
         amount: 2
         unit: tbsp
         scale: true
@@ -121,7 +121,7 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-pot-stapka-2.webp
-  - title: Cover the meat with cold water
+  - title: Bring the meat to the boil
     text: Cover the meat with cold water and bring to the boil, skimming the foam.
     photo: 03-pot-stapka-3.webp
   - title: Add the onion
@@ -141,7 +141,7 @@ allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: f050e8158f38a45b
+  sourceHash: 1dbae8d406872ed2
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

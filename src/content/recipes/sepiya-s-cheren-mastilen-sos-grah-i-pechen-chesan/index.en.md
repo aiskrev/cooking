@@ -215,7 +215,7 @@ steps:
     text: Return the tentacles to a little of the sauce for a minute, add the peas and stir.
     photo: 05-sepiya-stapka-6.webp
   - title: Plate
-    text: Pour the ink sauce into the centre of a shallow bowl. Top with the cuttlefish pieces and tentacles, the peas, cloves of roasted garlic and half a charred lemon. Garnish with microgreens.
+    text: Pour the ink sauce into the centre of a deep plate. Top with the cuttlefish pieces and tentacles, the peas, cloves of roasted garlic and half a charred lemon. Garnish with microgreens.
     photo: 06-sepiya-stapka-7.webp
 tips:
   - A large cuttlefish becomes more tender after 30 minutes in the freezer before cutting.
@@ -229,7 +229,7 @@ substitutions:
   - Instead of cuttlefish – squid.
   - Instead of fish stock – vegetable stock.
   - Instead of mint – parsley.
-plating: "A pale shallow bowl: a black mirror of sauce, the cuttlefish in the centre, peas around it, two cloves of roasted garlic, half a lemon and microgreens."
+plating: "A pale deep plate: a black mirror of sauce, the cuttlefish in the centre, peas around it, two cloves of roasted garlic, half a lemon and microgreens."
 serving: "At once, hot. Good non-alcoholic pairings: thyme lemonade or sparkling water with lemon."
 storage: Best eaten at once. The sauce keeps in the refrigerator for up to 2 days.
 allergens:

@@ -1,0 +1,44 @@
+# Проверки на всяка pull заявка към main: тестове на администрацията (включително двуезичното
+# съдържание), валидиране на рецептите, езикова проверка и проверка на преводите.
+# Нищо не се публикува и няма достъп до тайни; публикуването си остава в release.yml (само на ръка).
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Тестове и проверки на съдържанието
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: docker/setup-buildx-action@v3
+      - name: Сглоби образа за проверки
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          target: cms
+          load: true
+          tags: recipes-cms:ci
+          cache-from: type=gha,scope=cms
+          cache-to: type=gha,mode=max,scope=cms
+      - name: Тестове на администрацията и двуезичното съдържание
+        env:
+          CMS_TEST_IMAGE: recipes-cms:ci
+        run: bash tools/run-cms-tests.sh
+      - name: Валидиране на рецептите, преводите и езика
+        run: |
+          docker run --rm \
+            -v "$PWD/src/content/recipes:/app/src/content/recipes:ro" \
+            -v "$PWD/src/assets/site:/app/src/assets/site:ro" \
+            -v "$PWD/translations:/app/translations:ro" \
+            -w /app recipes-cms:ci sh -c 'node scripts/validate-recipes.mjs && node scripts/translations.mjs check && node scripts/check-language-style.mjs'

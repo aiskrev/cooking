@@ -98,29 +98,29 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 2 whole flatfish
+      - name: whole flatfish
         amount: 2
         scale: true
-      - name: 4 tbsp flour
+      - name: flour
         amount: 4
         unit: tbsp
         scale: true
-      - name: 80 g butter
+      - name: butter
         amount: 80
         unit: g
         scale: true
-      - name: 1 lemon
+      - name: lemon
         amount: 1
         scale: true
-      - name: 1 bunch of parsley
+      - name: parsley
         amount: 1
         unit: bunch
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
-      - name: 1 pinch of white pepper
+      - name: white pepper
         amount: 1
         unit: pinch
         scale: true
@@ -134,13 +134,13 @@ steps:
   - title: Clean the fish
     text: Clean the fish, season it and dredge in flour.
     photo: 03-sol-stapka-3.webp
-  - title: Fry in butter for 4–5 minutes
+  - title: Fry the fish
     text: Fry in butter for 4–5 minutes on each side until golden.
     photo: 04-sol-stapka-4.webp
-  - title: Add more butter
+  - title: Brown the butter
     text: Add more butter to the pan and let it turn nut-brown.
     photo: 05-sol-stapka-5.webp
-  - title: Add lemon juice
+  - title: Add the lemon and parsley
     text: Add lemon juice and parsley and spoon over the fish.
     photo: 06-sol-stapka-6.webp
 tips:
@@ -151,7 +151,7 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: 1ad28ac1fe15f80f
+  sourceHash: 7db91c77f4571e47
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

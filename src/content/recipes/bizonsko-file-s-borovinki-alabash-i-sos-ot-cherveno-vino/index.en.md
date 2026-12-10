@@ -1,7 +1,7 @@
 ---
-title: Bison Tenderloin with Wild Blueberry, Rutabaga & Red-Wine Jus
-description: Lean bison develops a deeply caramelised crust while silky rutabaga purée softens its rich character. Wild blueberries bring restrained acidity, while concentrated red-wine jus is finished with just a trace of juniper and young spruce.
-intro: Lean bison develops a deeply caramelised crust while silky rutabaga purée softens its rich character. Wild blueberries bring restrained acidity, while concentrated red-wine jus is finished with just a trace of juniper and young spruce.
+title: Bison Tenderloin with Wild Blueberries, Rutabaga and Red Wine Jus
+description: Lean bison develops a deeply caramelised crust while silky rutabaga purée softens its rich character. Wild blueberries bring fresh acidity, while concentrated red-wine jus is finished with just a trace of juniper and young spruce.
+intro: Lean bison develops a deeply caramelised crust while silky rutabaga purée softens its rich character. Wild blueberries bring fresh acidity, while concentrated red-wine jus is finished with just a trace of juniper and young spruce.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated). There is no photograph of the plated dish – the cover shows the seared tenderloin.
 date: 2026-12-02
 status: reconstruction
@@ -117,10 +117,10 @@ steps:
     text: Measure the ingredients and prepare the equipment.
     photo: 02-bizonsko-stapka-2.webp
   - title: Make the rutabaga purée
-    text: Peel and dice the rutabaga. Cook until completely tender, drain and blend with the cream and 15 g butter until exceptionally smooth.
+    text: Peel and dice the rutabaga. Cook until completely tender, drain and blend with the cream and 15 g butter until smooth and silky.
     photo: 03-bizonsko-stapka-3.webp
   - title: Sear the bison
-    text: Pat the meat completely dry and season immediately before cooking. Sear in a very hot heavy pan until deeply browned. Add 15 g butter and thyme and baste with the foaming butter. Cook to at least 63 °C internally and rest for at least 3 minutes.
+    text: Pat the meat completely dry and season immediately before cooking. Heat a heavy pan with the oil and sear the meat until deeply browned. Add 15 g butter and thyme and baste with the foaming butter. Cook to at least 63 °C internally and rest for at least 3 minutes.
   - title: Make the jus
     text: Sweat the shallot in the same pan. Deglaze with red wine and add lightly crushed juniper and a very small amount of spruce. Reduce, add beef stock and continue reducing until glossy. Strain and finish with cold butter.
     photo: 04-bizonsko-stapka-5.webp
@@ -134,7 +134,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: b57bc9b55d344c9a
+  sourceHash: 355f5be3fdc21322
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

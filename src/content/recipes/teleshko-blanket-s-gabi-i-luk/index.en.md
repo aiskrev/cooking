@@ -1,6 +1,6 @@
 ---
 title: Veal Blanquette with Mushrooms and Pearl Onions
-description: A blanquette is a white stew with no browning. The veal is simmered slowly in stock with vegetables and then covered with a delicate sauce of the same stock, butter, flour and egg yolk.
+description: A blanquette is a white stew with no browning. The veal simmers slowly in stock with vegetables and is then covered with a delicate sauce of that stock, butter, flour and egg yolk. Mushrooms and pearl onions go in at the end.
 intro: A blanquette is a white stew with no browning. The veal is simmered slowly in stock with vegetables and then covered with a delicate sauce of the same stock, butter, flour and egg yolk. Mushrooms and pearl onions are fried lightly and added at the end.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
@@ -99,39 +99,39 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 800 g veal shoulder
+      - name: veal shoulder
         amount: 800
         unit: g
         scale: true
-      - name: 1 carrot
+      - name: carrot
         amount: 1
         scale: true
-      - name: 1 leek
+      - name: leek
         amount: 1
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 200 g mushrooms
+      - name: mushrooms
         amount: 200
         unit: g
         scale: true
-      - name: 12 pearl onions
+      - name: pearl onions
         amount: 12
         scale: true
-      - name: 40 g butter
+      - name: butter
         amount: 40
         unit: g
         scale: true
-      - name: 40 g flour
+      - name: flour
         amount: 40
         unit: g
         scale: true
-      - name: 2 egg yolks
+      - name: egg yolks
         amount: 2
         scale: true
-      - name: 1 lemon
+      - name: lemon
         amount: 1
         scale: true
 steps:
@@ -141,13 +141,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-teleshko-stapka-2.webp
-  - title: Simmer the meat for 70 minutes
+  - title: Simmer the meat
     text: Simmer the meat for 70 minutes in a vegetable stock.
     photo: 03-teleshko-stapka-3.webp
   - title: Fry the mushrooms
     text: Fry the mushrooms and pearl onions lightly in butter.
     photo: 04-teleshko-stapka-4.webp
-  - title: Make a sauce
+  - title: Make the sauce
     text: Make a sauce from butter, flour and strained stock.
     photo: 05-teleshko-stapka-5.webp
   - title: Thicken with yolks
@@ -161,7 +161,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: ffdacf67cd7135dd
+  sourceHash: c921f8bb3b294d60
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

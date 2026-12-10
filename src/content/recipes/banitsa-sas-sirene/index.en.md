@@ -138,6 +138,87 @@ photos:
     alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: An additional frame from the preparation"
     caption: An additional frame from the preparation
     session: Additional session
+  01-banitsa-stapka-1.webp:
+    alt: "Cheese banitsa: Filo sheets, feta, eggs, butter and yogurt laid out for preparation"
+    caption: Filo sheets, feta, eggs, butter and yogurt laid out for preparation
+  06-banitsa-stapka-6.webp:
+    alt: "Cheese banitsa: Melted butter foaming in a copper pan"
+    caption: Melted butter foaming in a copper pan
+  07-banitsa-stapka-7.webp:
+    alt: "Cheese banitsa: The banitsa baking in the oven"
+    caption: The banitsa baking in the oven
+  10-dopalnitelen-1.webp:
+    alt: "Cheese banitsa: Ingredients laid out for preparation: flour, eggs, cottage cheese, butter and a rolling pin"
+    caption: "Ingredients laid out for preparation: flour, eggs, cottage cheese, butter and a rolling pin"
+    session: Photo session 1 (June 2026)
+  15-dopalnitelen-6.webp:
+    alt: "Cheese banitsa: Spiral banitsa with a slice cut, served with milk, honey and jam"
+    caption: Spiral banitsa with a slice cut, served with milk, honey and jam
+    session: Photo session 1 (June 2026)
+  17-dopalnitelen-7.webp:
+    alt: "Cheese banitsa: The banitsa torn open to show the filling, with yogurt, honey and jam around it"
+    caption: The banitsa torn open to show the filling, with yogurt, honey and jam around it
+    session: Additional session
+  18-dopalnitelen-8.webp:
+    alt: "Cheese banitsa: Torn-open banitsa beside a glass of milk, a bowl of yogurt and jam"
+    caption: Torn-open banitsa beside a glass of milk, a bowl of yogurt and jam
+    session: Additional session
+  19-dopalnitelen-9.webp:
+    alt: "Cheese banitsa: Filo sheets, feta, eggs, butter and yogurt on a marble surface"
+    caption: Filo sheets, feta, eggs, butter and yogurt on a marble surface
+    session: Additional session
+  21-dopalnitelen-11.webp:
+    alt: "Cheese banitsa: Whisking the cheese and eggs together in a bowl"
+    caption: Whisking the cheese and eggs together in a bowl
+    session: Additional session
+  24-dopalnitelen-14.webp:
+    alt: "Cheese banitsa: Golden banitsa in the tin in the oven"
+    caption: Golden banitsa in the tin in the oven
+    session: Additional session
+  28-dopalnitelen-18.webp:
+    alt: "Cheese banitsa: The crumbled cheese and egg mixture in a bowl, with melted butter beside it"
+    caption: The crumbled cheese and egg mixture in a bowl, with melted butter beside it
+    session: Additional session
+  29-dopalnitelen-19.webp:
+    alt: "Cheese banitsa: Baked banitsa with a slice cut and served on a plate, beside cheese, butter and yogurt"
+    caption: Baked banitsa with a slice cut and served on a plate, beside cheese, butter and yogurt
+    session: Additional session
+  30-dopalnitelen-20.webp:
+    alt: "Cheese banitsa: Brushing a filo sheet with butter over the filling in the tin"
+    caption: Brushing a filo sheet with butter over the filling in the tin
+    session: Additional session
+  33-dopalnitelen-23.webp:
+    alt: "Cheese banitsa: Baked banitsa in the tin with a piece cut away and the filling visible"
+    caption: Baked banitsa in the tin with a piece cut away and the filling visible
+    session: Additional session
+  35-dopalnitelen-25.webp:
+    alt: "Cheese banitsa: Filo sheets on a wooden board with feta, eggs and butter around them"
+    caption: Filo sheets on a wooden board with feta, eggs and butter around them
+    session: Additional session
+  36-dopalnitelen-26.webp:
+    alt: "Cheese banitsa: Filo sheets on a wooden board, with bowls of crumbled cheese and beaten egg beside them"
+    caption: Filo sheets on a wooden board, with bowls of crumbled cheese and beaten egg beside them
+    session: Additional session
+  39-dopalnitelen-29.webp:
+    alt: "Cheese banitsa: Hands laying a filo sheet over the filling in the tin"
+    caption: Hands laying a filo sheet over the filling in the tin
+    session: Additional session
+  41-dopalnitelen-31.webp:
+    alt: "Cheese banitsa: Close-up cross-section of the banitsa: layers of filo around the cheese filling"
+    caption: "Close-up cross-section of the banitsa: layers of filo around the cheese filling"
+    session: Additional session
+  42-dopalnitelen-32.webp:
+    alt: "Cheese banitsa: Cutting the banitsa with a knife, the filling visible"
+    caption: Cutting the banitsa with a knife, the filling visible
+    session: Additional session
+  43-dopalnitelen-33.webp:
+    alt: "Cheese banitsa: A slice of banitsa on a ceramic plate"
+    caption: A slice of banitsa on a ceramic plate
+    session: Additional session
+  44-dopalnitelen-34.webp:
+    alt: "Cheese banitsa: A whole banitsa with a slice cut out, on a ceramic plate"
+    caption: A whole banitsa with a slice cut out, on a ceramic plate
+    session: Additional session
 mise:
   - Take the filo out of the refrigerator 30 minutes ahead – cold sheets break when unfolded.
   - Melt half of the butter and let it cool slightly; you will need the other half at the end.
@@ -237,7 +318,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 9f7cad7d9fdaf3ab
+  sourceHash: 2e3be0a7a1a7e5d7
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

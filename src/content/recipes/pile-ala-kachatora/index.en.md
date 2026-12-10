@@ -77,41 +77,41 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 8 skin-on chicken legs
+      - name: skin-on chicken legs
         amount: 8
         scale: true
-      - name: 400 g peeled tomatoes
+      - name: peeled tomatoes
         amount: 400
         unit: g
         scale: true
-      - name: 150 ml red wine
+      - name: red wine
         amount: 150
         unit: ml
         scale: true
-      - name: 100 g black olives
+      - name: black olives
         amount: 100
         unit: g
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 3 garlic cloves
+      - name: garlic
         amount: 3
         unit: clove
         scale: true
-      - name: 2 sprigs of rosemary
+      - name: sprigs of rosemary
         amount: 2
         scale: true
-      - name: 4 tbsp olive oil
+      - name: olive oil
         amount: 4
         unit: tbsp
         scale: true
-      - name: 200 ml chicken stock
+      - name: chicken stock
         amount: 200
         unit: ml
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -140,7 +140,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 9ac9549f5e772b03
+  sourceHash: 082e58efca7dd0e0
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

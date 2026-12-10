@@ -98,36 +98,36 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 8 scallops
+      - name: scallops
         amount: 8
         scale: true
-      - name: 2 leeks
+      - name: leeks
         amount: 2
         unit: sprig
         scale: true
-      - name: 1 shallot
+      - name: shallot
         amount: 1
         scale: true
-      - name: 100 ml Champagne
+      - name: Champagne
         amount: 100
         unit: ml
         scale: true
-      - name: 100 ml fish stock
+      - name: fish stock
         amount: 100
         unit: ml
         scale: true
-      - name: 80 ml cream
+      - name: cream
         amount: 80
         unit: ml
         scale: true
-      - name: 50 g butter
+      - name: butter
         amount: 50
         unit: g
         scale: true
-      - name: 1 lemon
+      - name: lemon
         amount: 1
         scale: true
-      - name: 1 sprig of chives
+      - name: chives
         amount: 1
         unit: sprig
         scale: true
@@ -144,7 +144,7 @@ steps:
   - title: Sweat the leeks
     text: Sweat the leeks and shallot in butter until soft.
     photo: 04-midi-stapka-4.webp
-  - title: Sear the scallops for 90 seconds
+  - title: Sear the scallops
     text: Sear the scallops for 90 seconds on each side.
     photo: 05-midi-stapka-5.webp
   - title: Reduce the Champagne
@@ -158,7 +158,7 @@ allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: b065fd1f35d4bcb8
+  sourceHash: 7bac2e2f312064ad
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

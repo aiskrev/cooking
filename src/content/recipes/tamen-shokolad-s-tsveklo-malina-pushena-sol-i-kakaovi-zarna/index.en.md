@@ -1,7 +1,7 @@
 ---
 title: Dark Chocolate with Beetroot, Raspberry, Smoked Salt and Cocoa Nib
 description: A silky 72% dark chocolate cream, roasted beetroot gel, raspberry sorbet, cocoa nibs, a thin chocolate crisp and a few crystals of smoked salt.
-intro: Dark chocolate and earthy roasted beetroot share natural bitterness and depth while raspberry cuts through the richness with assertive acidity. Cocoa nibs contribute crunch and smoked salt remains an almost invisible final accent.
+intro: Dark chocolate and earthy roasted beetroot share a natural bitterness and depth, while the sharp acidity of the raspberry cuts through the richness. Cocoa nibs add crunch, and the smoked salt is an almost invisible final touch.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -136,17 +136,17 @@ steps:
     time: 10
     photo: 03-tamen-stapka-3.webp
   - title: Beetroot gel
-    text: Roast the beetroot wrapped in foil until completely tender. Blend 120 g with lemon and minimal sugar, then pass through a fine sieve into a smooth gel.
+    text: Roast the beetroot wrapped in foil until completely tender. Blend 120 g with a little lemon and very little sugar, then pass through a fine sieve into a smooth gel.
     time: 60
     photo: 04-tamen-stapka-4.webp
   - title: Raspberry sorbet
     text: Blend 180 g raspberries and strain out the seeds. Freeze into sorbet.
     photo: 05-tamen-stapka-5.webp
   - title: Cocoa and chocolate crisp
-    text: Toast the cocoa nibs. Melt the remaining 50 g chocolate and form an extremely thin crisp.
+    text: Toast the cocoa nibs. Melt the remaining 50 g chocolate and make a very thin crisp.
     photo: 06-tamen-stapka-6.webp
   - title: Serve
-    text: Shape a broad quenelle of chocolate crémeux. Add a small scoop of raspberry sorbet and precise beetroot dots. Finish with cocoa nibs and the chocolate crisp, then add only a few crystals of smoked salt.
+    text: Shape a broad quenelle of chocolate crémeux. Add a small scoop of raspberry sorbet and a few dots of beetroot gel. Finish with cocoa nibs and the chocolate crisp, then add only a few crystals of smoked salt.
     photo: 07-tamen-stapka-7.webp
 tips:
   - Beetroot should make the chocolate taste deeper; the dessert should never start tasting like chocolate beet salad.
@@ -161,7 +161,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "bb274325df56d30d"
+  sourceHash: "49abe84f6f9d1c78"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

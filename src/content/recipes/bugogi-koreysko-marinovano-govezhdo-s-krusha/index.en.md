@@ -73,41 +73,41 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 400 g thinly sliced beef
+      - name: thinly sliced beef
         amount: 400
         unit: g
         scale: true
-      - name: 1 Asian pear
+      - name: Asian pear
         amount: 1
         scale: true
-      - name: 4 tbsp soy sauce
+      - name: soy sauce
         amount: 4
         unit: tbsp
         scale: true
-      - name: 1 tbsp brown sugar
+      - name: brown sugar
         amount: 1
         unit: tbsp
         scale: true
-      - name: 1 tbsp sesame oil
+      - name: sesame oil
         amount: 1
         unit: tbsp
         scale: true
-      - name: 4 garlic cloves
+      - name: garlic
         amount: 4
         unit: clove
         scale: true
-      - name: 1 ginger root
+      - name: ginger root
         amount: 1
         scale: true
-      - name: 3 spring onions
+      - name: spring onions
         amount: 3
         unit: sprig
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 1 tbsp sesame seeds
+      - name: sesame seeds
         amount: 1
         unit: tbsp
         scale: true
@@ -128,7 +128,7 @@ steps:
     text: Stir-fry the meat with the sliced onion over very high heat for 3–4 minutes until the marinade caramelises.
     photo: 05-bugogi-stapka-5.webp
   - title: Plate and serve
-    text: Serve on a plate and sprinkle with spring onion and sesame.
+    text: Arrange on a plate and sprinkle with spring onion and sesame.
     photo: 06-bugogi-stapka-6.webp
 tips:
   - "Do not marinate for more than 2 hours: pear tenderises the meat, but after that it turns mushy."
@@ -136,7 +136,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: a17d8d9a789b479b
+  sourceHash: 19eca1eb0ef02856
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

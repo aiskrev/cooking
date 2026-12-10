@@ -79,38 +79,38 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 400 g tofu
+      - name: tofu
         amount: 400
         unit: g
         scale: true
-      - name: 150 g minced meat
+      - name: minced meat
         amount: 150
         unit: g
         scale: true
-      - name: 2 tbsp doubanjiang paste
+      - name: doubanjiang paste
         amount: 2
         unit: tbsp
         scale: true
-      - name: 3 garlic cloves
+      - name: garlic
         amount: 3
         unit: clove
         scale: true
-      - name: 1 ginger root
+      - name: ginger root
         amount: 1
         scale: true
-      - name: 1 tsp Sichuan pepper
+      - name: Sichuan pepper
         amount: 1
         unit: tsp
         scale: true
-      - name: 150 ml stock
+      - name: stock
         amount: 150
         unit: ml
         scale: true
-      - name: 1 tbsp starch
+      - name: starch
         amount: 1
         unit: tbsp
         scale: true
-      - name: 3 spring onions
+      - name: spring onions
         amount: 3
         unit: sprig
         scale: true
@@ -139,7 +139,7 @@ allergens:
   - Gluten
 translation:
   status: published
-  sourceHash: 31762cb0e1cf9f1b
+  sourceHash: c7e312fee572bb2c
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

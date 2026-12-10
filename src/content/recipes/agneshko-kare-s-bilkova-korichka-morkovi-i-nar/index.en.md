@@ -63,7 +63,7 @@ ingredients:
         amount: 1
         unit: tbsp
         scale: true
-      - name: garlic clove
+      - name: garlic
         amount: 1
         unit: clove
         scale: true

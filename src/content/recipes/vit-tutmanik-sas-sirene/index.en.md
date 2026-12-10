@@ -99,7 +99,7 @@ ingredients:
         amount: 80
         unit: g
         scale: true
-      - name: egg yolk for brushing
+      - name: 1 egg yolk for brushing
         scale: false
 steps:
   - title: Make the dough
@@ -120,7 +120,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 39aaad676f054e05
+  sourceHash: 0a224cfca5b437f0
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

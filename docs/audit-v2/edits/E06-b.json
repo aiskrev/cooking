@@ -1,0 +1,4 @@
+[
+ {"batch":"E06","slug":"gubeno-konsome-s-tryufel","lang":"bg","field":"steps[2].text","before":"къркайте 45–60 минути","after":"къкрете 45–60 минути","reason":"typo"},
+ {"batch":"E06","slug":"gubeno-konsome-s-tryufel","lang":"bg","field":"balance","before":"Земята на гъбите е балансирана","after":"Землистият вкус на гъбите е балансиран","reason":"literal calque 'earthiness'"}
+]

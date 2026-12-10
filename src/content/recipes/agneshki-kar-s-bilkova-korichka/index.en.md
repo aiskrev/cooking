@@ -98,7 +98,7 @@ mise:
   - Roast the aubergines whole over an open flame or on a grill until charred (about 20 minutes), until soft.
   - Prepare the small onions and cherry tomatoes on a tray.
 technique: Searing in a pan with butter, basting with aromatics, sticking on a herb crust with mustard, roasting to pink, resting. The smoked purée is made from roasted, drained aubergines.
-temperature: The pan is very hot for searing (about 1.5 minutes per side). After the crust – oven at 200 °C (180 °C fan) for 10–14 minutes until 52–54 °C at the core. During the rest the temperature reaches 56–58 °C (medium). For better done – up to 60 °C.
+temperature: The pan is very hot for searing (about 1.5 minutes per side). After the crust – oven at 200 °C (180 °C fan) for 10–14 minutes until 52–54 °C at the core. During the rest the temperature reaches 56–58 °C (medium). If you prefer it more done, take it to 60 °C.
 balance: Lamb is sweet and rich, so the mustard, the lemon in the purée and the acidity of the sauce balance it. Rosemary is strong – use it sparingly.
 ingredients:
   - title: For the rack of lamb
@@ -127,7 +127,7 @@ ingredients:
         amount: 2
         unit: sprig
         scale: true
-      - name: garlic cloves, lightly crushed
+      - name: garlic, lightly crushed
         amount: 4
         unit: clove
         scale: true
@@ -164,7 +164,7 @@ ingredients:
         amount: 3
         note: about 900 g
         scale: true
-      - name: garlic cloves
+      - name: garlic
         amount: 2
         unit: clove
         scale: true
@@ -235,7 +235,7 @@ steps:
     time: 15
     photo: 03-agneshki-stapka-3.webp
   - title: Sear the rack
-    text: Heat a pan with the oil. Sear the rack for 1.5 minutes on every side until golden. Reduce the heat, add the butter, rosemary and garlic and baste the meat with the foaming butter several times.
+    text: Heat the olive oil in a pan. Sear the rack for 1.5 minutes on every side until golden. Reduce the heat, add the butter, rosemary and garlic and baste the meat with the foaming butter several times.
     cue: The crust is golden and the butter smells of rosemary.
     time: 6
     photo: 04-agneshki-stapka-4.webp
@@ -277,7 +277,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "a180c0c28e68c273"
+  sourceHash: "f29d357b0035bfb0"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

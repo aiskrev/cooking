@@ -1,7 +1,7 @@
 ---
 title: Char Siu – Glazed Pork Shoulder
-description: The Cantonese roast pork shoulder is marinated overnight in soy sauce, hoisin, honey and spices, then roasted at high heat while being brushed constantly with the marinade. The result is a red, glossy glaze and tender meat.
-intro: The Cantonese roast pork shoulder is marinated overnight in soy sauce, hoisin, honey and spices, then roasted at high heat while being brushed constantly with the marinade. The result is a red, glossy glaze and tender meat. It is sliced thinly and served on a plate with its sauce.
+description: The Cantonese roast pork shoulder is marinated overnight in soy sauce, hoisin, honey and spices, then roasted at a high temperature while being brushed constantly with the marinade. The result is a red, glossy glaze and tender meat.
+intro: The Cantonese roast pork shoulder is marinated overnight in soy sauce, hoisin, honey and spices, then roasted at a high temperature while being brushed constantly with the marinade. The result is a red, glossy glaze and tender meat. It is sliced thinly and served on a plate with its sauce.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
 status: reconstruction
@@ -79,35 +79,35 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 800 g pork shoulder
+      - name: pork shoulder
         amount: 800
         unit: g
         scale: true
-      - name: 4 tbsp soy sauce
+      - name: soy sauce
         amount: 4
         unit: tbsp
         scale: true
-      - name: 3 tbsp hoisin
+      - name: hoisin
         amount: 3
         unit: tbsp
         scale: true
-      - name: 3 tbsp honey
+      - name: honey
         amount: 3
         unit: tbsp
         scale: true
-      - name: 2 tbsp rice wine
+      - name: rice wine
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 tsp five-spice
+      - name: five-spice
         amount: 1
         unit: tsp
         scale: true
-      - name: 3 garlic cloves
+      - name: garlic
         amount: 3
         unit: clove
         scale: true
-      - name: 1 tsp red vinegar
+      - name: red vinegar
         amount: 1
         unit: tsp
         scale: true
@@ -137,7 +137,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 0db48f3b17b5d68e
+  sourceHash: 78fcdae1d76434a4
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

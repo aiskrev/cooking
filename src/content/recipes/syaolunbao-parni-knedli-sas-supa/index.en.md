@@ -78,38 +78,38 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 250 g flour
+      - name: flour
         amount: 250
         unit: g
         scale: true
-      - name: 120 ml hot water
+      - name: hot water
         amount: 120
         unit: ml
         scale: true
-      - name: 300 g minced pork
+      - name: minced pork
         amount: 300
         unit: g
         scale: true
-      - name: 150 g jellied broth
+      - name: jellied broth
         amount: 150
         unit: g
         scale: true
-      - name: 1 ginger root
+      - name: ginger root
         amount: 1
         scale: true
-      - name: 3 spring onions
+      - name: spring onions
         amount: 3
         unit: sprig
         scale: true
-      - name: 2 tbsp soy sauce
+      - name: soy sauce
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 tbsp rice wine
+      - name: rice wine
         amount: 1
         unit: tbsp
         scale: true
-      - name: 1 tsp sesame oil
+      - name: sesame oil
         amount: 1
         unit: tsp
         scale: true
@@ -120,16 +120,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-syaolunbao-stapka-2.webp
-  - title: Knead the flour
+  - title: Make the dough
     text: Knead the flour with hot water and rest the dough.
     photo: 03-syaolunbao-stapka-3.webp
-  - title: Mix the mince
+  - title: Make the filling
     text: Mix the mince with cubes of jellied broth and the seasonings.
     photo: 04-syaolunbao-stapka-4.webp
-  - title: Roll out circles
+  - title: Shape the dumplings
     text: Roll out circles, fill them and pleat.
     photo: 05-syaolunbao-stapka-5.webp
-  - title: Steam for 10–12 minutes
+  - title: Steam the dumplings
     text: Steam for 10–12 minutes in a bamboo basket.
     photo: 06-syaolunbao-stapka-6.webp
 tips:
@@ -140,7 +140,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: fb8af6260ea091f6
+  sourceHash: 1261ec3d7a12359f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

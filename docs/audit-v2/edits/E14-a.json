@@ -1,0 +1,8 @@
+[
+ {"batch":"E14","slug":"pileshki-hapki-na-tigan","lang":"bg","field":"tips[1]","before":"Сосът от кисело мляко и чесън се връзва отлично.","after":"Към тях отлично подхожда сос от кисело мляко и чесън.","reason":"calque „се връзва“"},
+ {"batch":"E14","slug":"pileshki-paprikash-s-pyure","lang":"bg","field":"intro","before":"Паприкашът е ястие, което печели от внимание към детайла:","after":"Паприкашът иска внимание към подробностите:","reason":"calque „печели от внимание към детайла“"},
+ {"batch":"E14","slug":"pileshki-paprikash-s-pyure","lang":"en","field":"intro","before":"Paprikash is a dish that wins from attention to detail:","after":"Paprikash rewards attention to detail:","reason":"unidiomatic 'wins from'"},
+ {"batch":"E14","slug":"pileshki-zelevi-sarmi-s-kiselo-mlyako","lang":"bg","field":"balance","before":"хладка сметанова мекота","after":"хладна, кремава мекота","reason":"„хладка“ means lukewarm; the yogurt is served cold"},
+ {"batch":"E14","slug":"pileshko-kiev-sas-zeleno-maslo","lang":"bg","field":"technique","before":"довършва готвенето без да изгаря","after":"довършва готвенето, без да изгаря","reason":"punctuation"},
+ {"batch":"E14","slug":"pileshko-kiev-sas-zeleno-maslo","lang":"bg","field":"steps[3].title","before":"  - title: \"Запечете\"","after":"  - title: \"Изпържете\"","check":"Изпържете","reason":"the step deep-fries (EN 'Fry'); step 5 is the oven finish"}
+]

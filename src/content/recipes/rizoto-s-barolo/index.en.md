@@ -78,31 +78,31 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 320 g Arborio rice
+      - name: Arborio rice
         amount: 320
         unit: g
         scale: true
-      - name: 500 ml Barolo red wine
+      - name: Barolo red wine
         amount: 500
         unit: ml
         scale: true
-      - name: 600 ml hot stock
+      - name: hot stock
         amount: 600
         unit: ml
         scale: true
-      - name: 1 shallot
+      - name: shallot
         amount: 1
         unit: head
         scale: true
-      - name: 60 g butter
+      - name: butter
         amount: 60
         unit: g
         scale: true
-      - name: 80 g Parmesan
+      - name: Parmesan
         amount: 80
         unit: g
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -132,7 +132,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 20329463407c4906
+  sourceHash: bf5a979c6f961bed
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

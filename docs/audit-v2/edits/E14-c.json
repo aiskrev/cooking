@@ -1,0 +1,6 @@
+[
+ {"batch":"E14","slug":"rasmalay","lang":"bg","field":"steps[2].title","before":"  - title: \"Накисвайте млякото\"","after":"  - title: \"Пресечете млякото\"","check":"Пресечете млякото","reason":"wrong verb „накисвайте“ (EN 'Curdle')"},
+ {"batch":"E14","slug":"rasmalay","lang":"bg","field":"steps[2].text","before":"Накисвайте млякото с лимонов сок, за да получите прясно сирене и го изцедете.","after":"Пресечете млякото с лимоновия сок, за да получите прясно сирене, и го изцедете.","reason":"wrong verb „накисвайте“; punctuation"},
+ {"batch":"E14","slug":"rasmalay","lang":"bg","field":"tips[0]","before":"Омесвайте сиренето докато","after":"Омесвайте сиренето, докато","reason":"punctuation"},
+ {"batch":"E14","slug":"ratatuy","lang":"bg","field":"steps[2].title","before":"  - title: \"Нарежете зеленчуците на кубчета\"","after":"  - title: \"Нарежете зеленчуците\"","check":"Нарежете зеленчуците","reason":"title copied from step text"}
+]

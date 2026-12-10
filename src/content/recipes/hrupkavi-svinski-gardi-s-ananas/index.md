@@ -62,7 +62,7 @@ ingredients:
         amount: 2
         unit: "с. л."
         scale: true
-      - name: "ориз оцет"
+      - name: "оризов оцет"
         amount: 1
         unit: "с. л."
         scale: true

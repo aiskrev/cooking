@@ -77,34 +77,34 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 125 ml water
+      - name: water
         amount: 125
         unit: ml
         scale: true
-      - name: 125 ml milk
+      - name: milk
         amount: 125
         unit: ml
         scale: true
-      - name: 100 g butter
+      - name: butter
         amount: 100
         unit: g
         scale: true
-      - name: 150 g flour
+      - name: flour
         amount: 150
         unit: g
         scale: true
-      - name: 4 eggs
+      - name: eggs
         amount: 4
         scale: true
-      - name: 100 g grated Gruyère
+      - name: grated Gruyère
         amount: 100
         unit: g
         scale: true
-      - name: 1 pinch of nutmeg
+      - name: nutmeg
         amount: 1
         unit: pinch
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -121,7 +121,7 @@ steps:
   - title: Beat in the eggs
     text: Beat in the eggs one by one once the dough has cooled and add the cheese.
     photo: 04-guzher-stapka-4.webp
-  - title: Pipe balls onto baking
+  - title: Pipe the balls
     text: Pipe balls onto baking paper.
     photo: 05-guzher-stapka-5.webp
   - title: Bake at 200 °C
@@ -136,7 +136,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: f715859134e89f64
+  sourceHash: 0f92932e6d59840b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

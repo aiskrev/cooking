@@ -149,7 +149,7 @@ steps:
     time: 10
     photo: 06-bergamot-stapka-6.webp
   - title: Serve
-    text: Arrange bergamot curd, Earl Grey mousse and a small scoop of yogurt sorbet. Add restrained honey dots and almond crisp.
+    text: Arrange bergamot curd, Earl Grey mousse and a small scoop of yogurt sorbet. Add small dots of honey and the almond crisp.
     photo: 07-bergamot-stapka-7.webp
 tips:
   - Earl Grey should provide aroma and tannin, not make the dessert taste like a cup of cold tea.
@@ -166,7 +166,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "ef1c41f85d662af1"
+  sourceHash: "843e49b901d8a44b"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

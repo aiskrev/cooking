@@ -111,7 +111,7 @@ ingredients:
         amount: 3
         unit: sprig
         scale: true
-      - name: garlic cloves
+      - name: garlic
         amount: 3
         unit: clove
         scale: true

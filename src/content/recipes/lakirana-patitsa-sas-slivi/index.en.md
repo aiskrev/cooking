@@ -79,32 +79,32 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 whole duck
+      - name: whole duck
         amount: 1
         scale: true
-      - name: 4 tbsp honey
+      - name: honey
         amount: 4
         unit: tbsp
         scale: true
-      - name: 3 tbsp soy sauce
+      - name: soy sauce
         amount: 3
         unit: tbsp
         scale: true
-      - name: 4 plums
+      - name: plums
         amount: 4
         scale: true
-      - name: 1 ginger root
+      - name: ginger root
         amount: 1
         scale: true
-      - name: 4 spring onions
+      - name: spring onions
         amount: 4
         unit: sprig
         scale: true
-      - name: 2 tbsp rice wine
+      - name: rice wine
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 tsp five-spice
+      - name: five-spice
         amount: 1
         unit: tsp
         scale: true

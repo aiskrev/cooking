@@ -1,0 +1,8 @@
+[
+ {"batch":"E15","slug":"ravioli-s-omar-i-sos-bisk","lang":"bg","field":"steps[3].text","before":"къркайте 25 минути","after":"къкрете 25 минути","reason":"typo „къркайте“"},
+ {"batch":"E15","slug":"riba-mech-s-pushen-patladzhan-kapersi-bosilek-i-domatena-voda","lang":"bg","field":"steps[5].text","before":"За консервативна безопасност рибата се готви до 63 °C","after":"За по-сигурно рибата се готви до 63 °C","reason":"calque „консервативна безопасност“; temperature unchanged"},
+ {"batch":"E15","slug":"riba-mech-s-pushen-patladzhan-kapersi-bosilek-i-domatena-voda","lang":"bg","field":"tips[0]","before":"силно ароматна — не я","after":"силно ароматна – не я","reason":"house style: en dash"},
+ {"batch":"E15","slug":"riba-mech-s-pushen-patladzhan-kapersi-bosilek-i-domatena-voda","lang":"en","field":"steps[5].text","before":"For a conservative safety endpoint, finfish is cooked to 63 °C or until opaque and separating easily.","after":"To be safe, cook the fish to 63 °C or until it is opaque and flakes easily.","reason":"jargon 'conservative safety endpoint', 'finfish'; mirrors BG; temperature unchanged"},
+ {"batch":"E15","slug":"riba-sveti-petar-s-kamchatski-krab-tselina-i-sos-ot-rakoobrazni","lang":"bg","field":"steps[7].title","before":"  - title: \"Аранжирайте\"","after":"  - title: \"Подредете\"","check":"Подредете","reason":"house style: calque „Аранжирайте“; photo alts use the recipe title"},
+ {"batch":"E15","slug":"riba-sveti-petar-s-kamchatski-krab-tselina-i-sos-ot-rakoobrazni","lang":"bg","field":"balance","before":"от доматите и бренди –","after":"от доматите и брендито –","reason":"missing article"}
+]

@@ -78,29 +78,29 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 8 thin veal escalopes
+      - name: thin veal escalopes
         amount: 8
         scale: true
-      - name: 8 slices of prosciutto
+      - name: slices of prosciutto
         amount: 8
         scale: true
-      - name: 8 sage leaves
+      - name: sage leaves
         amount: 8
         unit: leaf
         scale: true
-      - name: 60 g butter
+      - name: butter
         amount: 60
         unit: g
         scale: true
-      - name: 100 ml white wine
+      - name: white wine
         amount: 100
         unit: ml
         scale: true
-      - name: 2 tbsp flour
+      - name: flour
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -111,13 +111,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-saltimboka-stapka-2.webp
-  - title: Pound the escalopes thinner
+  - title: Pound the escalopes
     text: Pound the escalopes thinner and season them.
     photo: 03-saltimboka-stapka-3.webp
-  - title: Top each
+  - title: Top with prosciutto
     text: Top each with a slice of prosciutto and a sage leaf and secure with a toothpick.
     photo: 04-saltimboka-stapka-4.webp
-  - title: Fry in butter for 2 minutes
+  - title: Fry
     text: Fry in butter for 2 minutes on each side, ham side down first.
     photo: 05-saltimboka-stapka-5.webp
   - title: Deglaze the pan
@@ -131,7 +131,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 8ab96bba076104de
+  sourceHash: 45bce2c86e08d1be
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

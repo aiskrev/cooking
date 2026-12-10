@@ -165,7 +165,7 @@ mise:
   - Peel the pears and cut into eighths; separate the cabbage into leaves and cut out the thick ribs.
 technique: Jointing a bird, slow-braising the legs, roasting bones for a dark sauce, searing breasts skin-side down and butter-basting, chestnut purée, a crisp crumble, caramelising pears and blanching cabbage.
 temperature: The legs are braised in the oven at 150 °C for about 1 hour 30 minutes, until the meat begins to come away from the bone. The bones are roasted at 210 °C for 30–35 minutes. The breasts are seared skin-side down over medium-high heat for 6–7 minutes, turned and finished to 64–65 °C at the core; after resting they reach about 67 °C and stay juicy.
-balance: Chestnuts are sweet and earthy, so the pear and the wine in the sauce bring acidity and the cabbage a slight bitterness. The crumble adds the texture the soft elements lack.
+balance: Chestnuts are sweet and earthy, so the pear and the wine in the sauce bring acidity and the cabbage a slight bitterness. The crumble adds the texture the soft parts of the dish lack.
 ingredients:
   - title: For the bird
     items:
@@ -364,7 +364,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "ba13dafd388f3dec"
+  sourceHash: "76d0cf984d2ef683"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

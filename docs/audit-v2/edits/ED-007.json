@@ -1,0 +1,7 @@
+[
+ {"batch":"ED-007","slug":"buhti-traditsionna-retsepta","lang":"en","field":"ingredients[7].name","before":"      - name: frying oil","after":"      - name: 500 ml oil for frying","check":"500 ml oil for frying","reason":"quantity missing in EN (BG „500 мл олио за пържене“); pre-existing in HEAD"},
+ {"batch":"ED-007","slug":"buhti-traditsionna-retsepta","lang":"en","field":"ingredients[8].name","before":"      - name: icing sugar for dusting","after":"      - name: 3 tbsp icing sugar for dusting","check":"3 tbsp icing sugar for dusting","reason":"quantity missing in EN (BG „3 с. л. пудра захар за поръсване“)"},
+ {"batch":"ED-007","slug":"bulgarski-buhti-s-kiselo-mlyako-i-sirene","lang":"en","field":"ingredients[8].name","before":"      - name: frying oil","after":"      - name: 500 ml oil for frying","check":"500 ml oil for frying","reason":"quantity missing in EN (BG „500 мл олио за пържене“)"},
+ {"batch":"ED-007","slug":"tutmanik-sas-sirene","lang":"en","field":"ingredients[9].name","before":"      - name: butter for brushing","after":"      - name: 30 g butter for brushing","check":"30 g butter for brushing","reason":"quantity missing in EN (BG „30 г масло за намазване“)"},
+ {"batch":"ED-007","slug":"vit-tutmanik-sas-sirene","lang":"en","field":"ingredients[10].name","before":"      - name: egg yolk for brushing","after":"      - name: 1 egg yolk for brushing","check":"1 egg yolk for brushing","reason":"quantity missing in EN (BG „1 жълтък за намазване“)"}
+]

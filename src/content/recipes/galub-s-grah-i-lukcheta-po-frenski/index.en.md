@@ -98,35 +98,35 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 2 pigeons
+      - name: pigeons
         amount: 2
         scale: true
-      - name: 300 g fresh peas
+      - name: fresh peas
         amount: 300
         unit: g
         scale: true
-      - name: 12 pearl onions
+      - name: pearl onions
         amount: 12
         scale: true
-      - name: 2 shallots
+      - name: shallots
         amount: 2
         scale: true
-      - name: 40 g butter
+      - name: butter
         amount: 40
         unit: g
         scale: true
-      - name: 150 ml stock
+      - name: stock
         amount: 150
         unit: ml
         scale: true
-      - name: 1 sprig of thyme
+      - name: sprig of thyme
         amount: 1
         scale: true
-      - name: 2 garlic cloves
+      - name: garlic
         amount: 2
         unit: clove
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -155,7 +155,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 12a5a8f8785782fb
+  sourceHash: f7db01c90da56f85
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

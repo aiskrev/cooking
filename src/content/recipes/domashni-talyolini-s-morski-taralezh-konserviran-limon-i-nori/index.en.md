@@ -1,7 +1,7 @@
 ---
 title: Handmade Tagliolini with Sea Urchin, Preserved Lemon and Nori
 description: Fresh tagliolini of tipo 00 flour and eggs in a velvety emulsion of butter, concentrated shellfish stock and sea urchin, with preserved lemon and nori.
-intro: Fine handmade pasta is coated in a velvety emulsion of butter, concentrated shellfish stock and sea urchin. Preserved lemon provides controlled acidity while nori amplifies the marine character.
+intro: Fine handmade pasta is coated in a velvety emulsion of butter, concentrated shellfish stock and sea urchin. Preserved lemon gives a measured acidity and nori deepens the taste of the sea.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -136,7 +136,7 @@ steps:
     text: Cut the preserved lemon and prepare the nori.
     photo: 04-domashni-stapka-4.webp
   - title: Marine reduction
-    text: Reduce wine and shellfish stock to about a third. Remove from aggressive heat and gradually emulsify with cold butter.
+    text: Reduce wine and shellfish stock to about a third. Take off the high heat and gradually whisk in the cold butter.
     time: 10
     photo: 05-domashni-stapka-5.webp
   - title: Finish the pasta
@@ -145,7 +145,7 @@ steps:
     time: 2
     photo: 06-domashni-stapka-6.webp
   - title: Serve
-    text: Twirl the tagliolini high on a warm plate. Add pristine sea-urchin lobes, finely chopped preserved lemon and a restrained dusting of nori.
+    text: Twirl the tagliolini high on a warm plate. Add the remaining whole sea-urchin lobes, finely chopped preserved lemon and nori powder.
     photo: 07-domashni-stapka-7.webp
 tips:
   - Sea urchin prefers residual warmth, not boiling heat. Excessive temperature destroys its delicate texture.
@@ -165,7 +165,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "e2f2555c613fdb58"
+  sourceHash: "17e47653897e5dcd"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

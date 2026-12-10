@@ -1,7 +1,7 @@
 ---
 title: Courgette Flower with Sheep Ricotta, Saffron, Pine Nut & Courgette Jus
-description: A delicate courgette flower is filled with airy sheep's-milk ricotta and cooked carefully to preserve its structure. Saffron and pine nut add aroma and richness without disguising the courgette.
-intro: A delicate courgette flower is filled with airy sheep's-milk ricotta and cooked carefully to preserve its structure. Saffron and pine nut add aroma and richness without disguising the courgette.
+description: A delicate courgette flower is filled with airy sheep's-milk ricotta and cooked carefully to keep its shape. Saffron and pine nuts add aroma and richness without disguising the courgette.
+intro: A delicate courgette flower is filled with airy sheep's-milk ricotta and cooked carefully to keep its shape. Saffron and pine nuts add aroma and richness without disguising the courgette.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
 status: reconstruction
@@ -131,7 +131,7 @@ steps:
     text: Whip the ricotta with salt and 10 ml olive oil. Fill the flowers carefully and twist the tips only lightly.
     photo: 03-tsvyat-stapka-3.webp
   - title: Courgette
-    text: Cut the baby courgettes into clean elongated shapes and glaze with butter and a little stock.
+    text: Cut the baby courgettes into even elongated pieces and glaze with butter and a little stock.
   - title: Sauce
     text: Infuse part of the stock with saffron and reduce. Blend toasted pine nuts with a little stock and olive oil into a cream.
     photo: 04-tsvyat-stapka-5.webp
@@ -139,12 +139,12 @@ steps:
     text: Steam or gently cook the filled flowers in a covered pan only until the flowers soften and filling is hot. Arrange with baby courgette, pine-nut cream and saffron sauce.
     photo: 05-tsvyat-stapka-6.webp
 tips:
-  - The flower should remain recognisable. Once it collapses completely, the beautiful idea becomes merely ricotta with courgette.
+  - The flower should remain recognisable. If it falls apart, you are left with just ricotta and courgette.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 9d15a0b2720a3c35
+  sourceHash: 7fba86ed31629f0a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

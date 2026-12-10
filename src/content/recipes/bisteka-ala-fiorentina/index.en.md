@@ -76,19 +76,19 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 thick T-bone steak
+      - name: thick T-bone steak
         amount: 1
         note: 1.4–1.6 kg, about 5 cm thick
         scale: true
-      - name: 10 g coarse sea salt
+      - name: coarse sea salt
         amount: 10
         unit: g
         scale: true
-      - name: 4 g coarsely ground black pepper
+      - name: coarsely ground black pepper
         amount: 4
         unit: g
         scale: true
-      - name: 30 ml Tuscan extra virgin olive oil
+      - name: Tuscan extra virgin olive oil
         amount: 30
         unit: ml
         scale: true
@@ -102,13 +102,13 @@ steps:
   - title: Take the meat out
     text: Take the meat out of the fridge 1 hour ahead so it is at room temperature.
     photo: 03-bisteka-stapka-3.webp
-  - title: Grill over very strong
+  - title: Grill over the embers
     text: Grill over very strong embers for 4–5 minutes on each side without piercing it.
     photo: 04-bisteka-stapka-4.webp
   - title: Also sear it on the bone side
     text: Also sear it on the bone side, standing it upright for about 2 minutes.
     photo: 05-bisteka-stapka-5.webp
-  - title: Rest for 10 minutes
+  - title: Rest and carve
     text: Rest for 10 minutes, carve from the bone and season with salt, pepper and oil.
     photo: 06-bisteka-stapka-6.webp
 tips:
@@ -116,7 +116,7 @@ tips:
 allergens: []
 translation:
   status: published
-  sourceHash: aeadcd8a03a49960
+  sourceHash: 78dcfa30d967edb5
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

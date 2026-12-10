@@ -79,37 +79,37 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 kg onions
+      - name: onions
         amount: 1
         unit: kg
         scale: true
-      - name: 50 g butter
+      - name: butter
         amount: 50
         unit: g
         scale: true
-      - name: 1 l beef stock
+      - name: beef stock
         amount: 1
         unit: L
         scale: true
-      - name: 100 ml white wine
+      - name: white wine
         amount: 100
         unit: ml
         scale: true
-      - name: 4 slices of baguette
+      - name: baguette
         amount: 4
         unit: slice
         scale: true
-      - name: 150 g grated Gruyère
+      - name: grated Gruyère
         amount: 150
         unit: g
         scale: true
-      - name: 1 sprig of thyme
+      - name: sprig of thyme
         amount: 1
         scale: true
-      - name: 1 bay leaf
+      - name: bay leaf
         amount: 1
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true

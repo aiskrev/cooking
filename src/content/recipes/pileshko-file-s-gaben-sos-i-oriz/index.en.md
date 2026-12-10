@@ -49,7 +49,7 @@ ingredients:
       - name: onion
         amount: 1
         scale: true
-      - name: garlic cloves
+      - name: garlic
         amount: 2
         unit: clove
         scale: true

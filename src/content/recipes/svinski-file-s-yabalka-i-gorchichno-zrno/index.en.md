@@ -191,7 +191,7 @@ steps:
     text: Put down the purée, slices of meat, diced cucumber and apple, and spoon over the sauce.
     photo: 07-svinski-stapka-7.webp
 tips:
-  - Pork does not need to be well done at 63 °C – let the rest do the work.
+  - Pork does not need to be well done – 63 °C is enough, and resting does the rest.
   - The garnish is better at room temperature.
 mistakes:
   - Overcooking the meat – it becomes dry.
@@ -209,7 +209,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "65c10658cab38a99"
+  sourceHash: "89faecb2469facbb"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

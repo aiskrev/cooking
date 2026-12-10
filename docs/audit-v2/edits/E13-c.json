@@ -1,0 +1,7 @@
+[
+ {"batch":"E13","slug":"pile-sas-smrachkuli-i-vinen-sos","lang":"bg","field":"description","before":"description: \"Пилешките гърди с кожа се запечат","after":"description: \"Пилешките гърди с кожа се запичат","check":"Пилешките гърди с кожа се запичат","reason":"wrong verb form „запечат“"},
+ {"batch":"E13","slug":"pile-sas-smrachkuli-i-vinen-sos","lang":"bg","field":"intro","before":"intro: \"Пилешките гърди с кожа се запечат","after":"intro: \"Пилешките гърди с кожа се запичат","check":"Пилешките гърди с кожа се запичат","reason":"wrong verb form „запечат“"},
+ {"batch":"E13","slug":"pileshki-butcheta-sas-zelenchutsi","lang":"bg","field":"technique","before":"всичко се дозрява покрито","after":"всичко се задушава покрито","reason":"calque „дозрява“"},
+ {"batch":"E13","slug":"pileshki-butcheta-sas-zelenchutsi","lang":"bg","field":"plating","before":"Бутче с зеленчуци","after":"Бутче със зеленчуци","reason":"„със“ before з (house style)"},
+ {"batch":"E13","slug":"pileshki-butcheta-sas-zelenchutsi","lang":"en","field":"technique","before":"everything is brought to maturity covered over low heat","after":"everything is braised, covered, over low heat","reason":"calque; mirrors BG"}
+]

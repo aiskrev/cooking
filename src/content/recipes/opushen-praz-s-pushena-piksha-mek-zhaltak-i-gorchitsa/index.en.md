@@ -196,20 +196,20 @@ steps:
     text: Prepare a smooth potato purée. Gently poach the haddock and separate into natural flakes.
     photo: 04-opushen-stapka-4.webp
   - title: Yolk and sauce
-    text: For a safer home version, use pasteurised yolks for the flowing component. Whisk mustard into reduced leek stock and finish with butter.
+    text: For a safer version at home, use pasteurised yolks. Whisk mustard into reduced leek stock and finish with butter.
     photo: 05-opushen-stapka-5.webp
   - title: Serve
-    text: Position the charred leek over the potato component, add haddock and yolk, then spoon the sauce around the plate and finish with chives.
+    text: Place the charred leek on the potato purée, add haddock and yolk, then spoon the sauce around the plate and finish with chives.
     photo: 06-opushen-stapka-6.webp
 tips:
-  - Smoked haddock already contributes substantial salinity, so taste the complete dish before adding final salt.
+  - Smoked haddock is already salty – taste the whole dish before the final seasoning.
 allergens:
   - Eggs
   - Milk and dairy
   - Mustard
 translation:
   status: published
-  sourceHash: 96c83f8c6ec7dae1
+  sourceHash: 3a36a84f28d2a3ae
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

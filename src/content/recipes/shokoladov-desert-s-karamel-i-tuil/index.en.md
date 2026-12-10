@@ -1,7 +1,7 @@
 ---
 title: Chocolate Dessert with Salted Caramel, Chocolate Tuile and Cocoa Crumb
 description: Dark chocolate mousse as a quenelle, salted caramel, a crisp chocolate tuile and cocoa crumb.
-intro: "A good chocolate dessert is a play of textures: soft mousse, crisp tuile, sticky caramel and crumb. The base is good dark chocolate and a skill for tempering. The salt in the caramel balances the bitterness."
+intro: "A good chocolate dessert is a play of textures: soft mousse, crisp tuile, sticky caramel and crumb. The base is good dark chocolate and the skill to temper it. The salt in the caramel balances the bitterness."
 date: 2026-11-21
 status: reconstruction
 review: true
@@ -151,7 +151,7 @@ steps:
     text: Lay out the chocolate, cream, sugar, butter and salt.
     photo: 01-shokoladov-stapka-1.webp
   - title: Prepare the mise en place
-    text: Lay out the small bowls with each component.
+    text: Set out the small bowls for each part of the dessert.
     photo: 02-shokoladov-stapka-2.webp
   - title: Temper the chocolate
     text: Spread part of the melted chocolate on a marble counter and work it until it sets, then mix it with the remaining part.
@@ -191,7 +191,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "2a661013a4c08885"
+  sourceHash: "9896b4d2868e63fc"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

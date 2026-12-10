@@ -51,7 +51,7 @@ ingredients:
         amount: 1
         unit: tbsp
         scale: true
-      - name: cinnamon
+      - name: cinnamon stick
         amount: 1
         scale: true
       - name: star anise

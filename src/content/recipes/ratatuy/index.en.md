@@ -79,38 +79,38 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 aubergine
+      - name: aubergine
         amount: 1
         scale: true
-      - name: 2 courgettes
+      - name: courgettes
         amount: 2
         scale: true
-      - name: 2 peppers
+      - name: peppers
         amount: 2
         scale: true
-      - name: 4 tomatoes
+      - name: tomatoes
         amount: 4
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 3 garlic cloves
+      - name: garlic
         amount: 3
         unit: clove
         scale: true
-      - name: 5 tbsp olive oil
+      - name: olive oil
         amount: 5
         unit: tbsp
         scale: true
-      - name: 1 bunch of basil
+      - name: basil
         amount: 1
         unit: bunch
         scale: true
-      - name: 1 sprig of thyme
+      - name: sprig of thyme
         amount: 1
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -138,7 +138,7 @@ tips:
 allergens: []
 translation:
   status: published
-  sourceHash: 14acf8ea97ac9e05
+  sourceHash: ca9204f3f0aea5f0
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

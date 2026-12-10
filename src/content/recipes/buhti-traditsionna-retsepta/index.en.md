@@ -87,9 +87,9 @@ ingredients:
         amount: 3
         unit: tbsp
         scale: true
-      - name: frying oil
+      - name: 500 ml oil for frying
         scale: false
-      - name: icing sugar for dusting
+      - name: 3 tbsp icing sugar for dusting
         scale: false
 steps:
   - title: Activate the yeast
@@ -110,7 +110,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 83aef4427c31e341
+  sourceHash: 68e40014e7eb6975
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

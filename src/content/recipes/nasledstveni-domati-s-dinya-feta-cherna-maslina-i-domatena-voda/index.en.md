@@ -1,7 +1,7 @@
 ---
 title: Heirloom Tomato with Watermelon, Aged Feta, Black Olive and Tomato Water
 description: Heirloom tomatoes in different shapes, lightly compressed watermelon, aged feta, crumbs of dried black olive and clear tomato water.
-intro: This is not a salad but a concentrated portrait of summer tomato. Its sweetness is echoed by watermelon, feta adds salinity, black olive bitterness and clear tomato water intensifies flavour without weight.
+intro: This is not a salad but a concentrated portrait of summer tomato. Its sweetness is echoed by watermelon, feta adds saltiness, black olive bitterness and clear tomato water intensifies flavour without weight.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -149,7 +149,7 @@ steps:
     text: Arrange tomato and watermelon freely but precisely. Add feta and olive. Season with oil and vinegar and pour the tomato water around the composition.
     photo: 07-nasledstveni-stapka-7.webp
 tips:
-  - Do not serve the tomatoes ice-cold. Excessive chilling suppresses the aroma that makes the entire dish worthwhile.
+  - Do not serve the tomatoes ice-cold – chilling dulls their aroma, and the aroma is the point of the dish.
   - Salt the tomatoes just before serving – otherwise they release juice.
 mistakes:
   - Pressed pulp in the muslin – the tomato water turns cloudy.
@@ -161,7 +161,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "f4c69a4788055202"
+  sourceHash: "d83ce8cd86abc7bf"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

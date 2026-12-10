@@ -78,35 +78,35 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 6 small artichokes
+      - name: small artichokes
         amount: 6
         scale: true
-      - name: 1 carrot
+      - name: carrot
         amount: 1
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 1 lemon
+      - name: lemon
         amount: 1
         scale: true
-      - name: 150 ml white wine
+      - name: white wine
         amount: 150
         unit: ml
         scale: true
-      - name: 100 ml olive oil
+      - name: olive oil
         amount: 100
         unit: ml
         scale: true
-      - name: 3 garlic cloves
+      - name: garlic
         amount: 3
         unit: clove
         scale: true
-      - name: 1 sprig of thyme
+      - name: sprig of thyme
         amount: 1
         scale: true
-      - name: 1 bunch of parsley
+      - name: parsley
         amount: 1
         unit: bunch
         scale: true
@@ -135,7 +135,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 691a007897ed1a1e
+  sourceHash: 942e04289c3e7ffe
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

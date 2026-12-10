@@ -78,33 +78,33 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 2 beef fillets of 200 g
+      - name: beef fillets of 200 g
         amount: 2
         scale: true
-      - name: 2 tbsp coarsely crushed black pepper
+      - name: coarsely crushed black pepper
         amount: 2
         unit: tbsp
         scale: true
-      - name: 40 g butter
+      - name: butter
         amount: 40
         unit: g
         scale: true
-      - name: 1 shallot
+      - name: shallot
         amount: 1
         scale: true
-      - name: 50 ml cognac
+      - name: cognac
         amount: 50
         unit: ml
         scale: true
-      - name: 100 ml veal stock
+      - name: veal stock
         amount: 100
         unit: ml
         scale: true
-      - name: 100 ml cream
+      - name: cream
         amount: 100
         unit: ml
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -118,10 +118,10 @@ steps:
   - title: Season the meat
     text: Season the meat and coat it in crushed pepper.
     photo: 03-stek-stapka-3.webp
-  - title: Sear in butter for 3–4 minutes
+  - title: Sear the meat
     text: Sear in butter for 3–4 minutes on each side and rest.
     photo: 04-stek-stapka-4.webp
-  - title: In the same pan
+  - title: Fry the shallot
     text: In the same pan fry the shallot and add the cognac.
     photo: 05-stek-stapka-5.webp
   - title: Pour in the stock
@@ -133,7 +133,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 814a609c022c1b71
+  sourceHash: 0a0b23be9c159e3e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

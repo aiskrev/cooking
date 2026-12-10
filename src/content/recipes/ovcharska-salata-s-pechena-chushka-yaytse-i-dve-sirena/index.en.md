@@ -1,7 +1,7 @@
 ---
 title: Bulgarian Shepherd’s Salad with Roasted Pepper, Egg and Two Cheeses
 description: A generous shepherd’s salad with tomatoes, cucumber, roasted pepper, sautéed mushrooms, hard-boiled egg, ham, white brined cheese and kashkaval.
-intro: This generous Bulgarian salad combines fresh vegetables, roasted pepper, mushrooms, egg, ham and two cheeses. Precision plating keeps every component distinct rather than collapsing everything into one large mixture.
+intro: This generous Bulgarian salad combines fresh vegetables, roasted pepper, mushrooms, egg, ham and two cheeses. Arranging rather than tossing keeps each ingredient distinct instead of turning everything into one heap.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -192,7 +192,7 @@ steps:
     text: Arrange the vegetable base before adding egg, mushrooms and ham. Finish with both cheeses and parsley.
     photo: 07-ovcharska-stapka-7.webp
 tips:
-  - Ovcharska is deliberately generous, but generosity does not need to become visual chaos.
+  - Ovcharska is a generous salad, but that does not mean a muddle – every ingredient has its own place on the plate.
   - Dress the vegetables just before serving so they do not release water.
 mistakes:
   - Eggs boiled too long – the yolk turns grey.
@@ -205,7 +205,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 3953a4c1874b4365
+  sourceHash: d0281d6eeb70efc9
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

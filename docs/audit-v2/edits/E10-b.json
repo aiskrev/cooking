@@ -1,0 +1,7 @@
+[
+ {"batch":"E10","slug":"nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda","lang":"bg","field":"tips[0]","before":"Не охлаждайте доматите до ледено състояние — ниската температура убива аромата, заради който правим цялото упражнение.","after":"Не охлаждайте доматите до ледено състояние – студът отнема аромата им, а той е смисълът на ястието.","reason":"em dash; calques („убива“, „упражнение“)"},
+ {"batch":"E10","slug":"nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda","lang":"en","field":"tips[0]","before":"Do not serve the tomatoes ice-cold. Excessive chilling suppresses the aroma that makes the entire dish worthwhile.","after":"Do not serve the tomatoes ice-cold – chilling dulls their aroma, and the aroma is the point of the dish.","reason":"AI-style wording; mirrors BG"},
+ {"batch":"E10","slug":"nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda","lang":"en","field":"intro","before":"feta adds salinity","after":"feta adds saltiness","reason":"'salinity' unnatural in a recipe"},
+ {"batch":"E10","slug":"ohlyuvi-po-burgundski-s-chesnovo-pyure-i-bilkovo-maslo","lang":"bg","field":"mise[1]","before":"Нарежете шалота и чесъна ситно, а магданоза – на ситно.","after":"Нарежете ситно шалота, чесъна и магданоза.","reason":"redundant construction"},
+ {"batch":"E10","slug":"oktopod-s-hrupkavo-chorizo-pecheni-chushki-i-kartofeno-pyure","lang":"bg","field":"steps[6].title","before":"  - title: \"Аранжирайте\"","after":"  - title: \"Подредете\"","check":"Подредете","reason":"calque „аранжирайте“"}
+]

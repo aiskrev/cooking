@@ -166,7 +166,7 @@ tips:
   - Ripe strawberries are the key.
   - Keep the plates cold.
 mistakes:
-  - Overcooked chocolate.
+  - Overheated chocolate.
   - Warm strawberries.
 substitutions:
   - Instead of strawberries – raspberries.
@@ -178,7 +178,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "4f2672897f0c34e1"
+  sourceHash: "481b246d80322d75"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

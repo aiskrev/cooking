@@ -1,0 +1,5 @@
+[
+ {"batch":"E08","slug":"kordon-blyo","lang":"bg","field":"balance","before":"острота, която разрежда всичко останало","after":"острота, която освежава всичко останало","reason":"calque of 'cuts through' („разрежда“ = dilutes)"},
+ {"batch":"E08","slug":"koreyski-galbi-na-skara-s-krusha","lang":"bg","field":"steps[3].title","before":"  - title: \"Замаринувайте месото\"","after":"  - title: \"Мариновайте месото\"","check":"Мариновайте месото","reason":"house style („Мариновайте“)"},
+ {"batch":"E08","slug":"krem-bryule","lang":"bg","field":"steps[2].text","before":"и я оставете да се влее","after":"и я оставете да се ароматизира","reason":"calque of 'infuse' („да се влее“ = to flow in)"}
+]

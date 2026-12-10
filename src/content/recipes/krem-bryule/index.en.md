@@ -78,21 +78,21 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 500 ml cream
+      - name: cream
         amount: 500
         unit: ml
         scale: true
-      - name: 6 egg yolks
+      - name: egg yolks
         amount: 6
         scale: true
-      - name: 100 g sugar
+      - name: sugar
         amount: 100
         unit: g
         scale: true
-      - name: 1 vanilla pod
+      - name: vanilla pod
         amount: 1
         scale: true
-      - name: 4 tbsp sugar for the crust
+      - name: sugar for the crust
         amount: 4
         unit: tbsp
         scale: true
@@ -123,7 +123,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 2e69420af7080232
+  sourceHash: c0b8af060674ccef
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

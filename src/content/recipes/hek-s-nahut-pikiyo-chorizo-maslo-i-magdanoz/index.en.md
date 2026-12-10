@@ -129,7 +129,7 @@ steps:
     text: Measure the stock and olive oil, peel the garlic and dice the chorizo.
     photo: 02-hek-stapka-2.webp
   - title: Chickpea and piquillo
-    text: Warm the chickpeas with a little stock and garlic and blend with olive oil until exceptionally smooth. Cut the peppers into clean strips.
+    text: Warm the chickpeas with a little stock and garlic and blend with olive oil until very smooth. Cut the peppers into clean strips.
     cue: The cream is silky smooth and falls slowly from the spoon.
     time: 10
     photo: 03-hek-stapka-3.webp
@@ -161,7 +161,7 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: "ed7f52bb43f712b2"
+  sourceHash: "d661749fa5d8674a"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

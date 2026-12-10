@@ -1,7 +1,7 @@
 ---
 title: Roasted Red Cabbage with Blackcurrant, Rye and Mustard Seed
 description: A thick red cabbage wedge with its core attached, seared and roasted to caramelised edges, with blackcurrant, pickled mustard seeds, crisp rye bread and vegetable jus.
-intro: Aggressive roasting caramelises the cabbage edges while the centre remains succulent. Blackcurrant provides acidity, rye crisp adds texture and pickled mustard seeds deliver small spicy bursts.
+intro: Hard roasting caramelises the cabbage edges while the centre remains succulent. Blackcurrant provides acidity, rye crisp adds texture and pickled mustard seeds deliver small spicy bursts.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -153,10 +153,10 @@ steps:
     time: 20
     photo: 06-pecheno-stapka-6.webp
   - title: Serve
-    text: Use the roasted cabbage as the main element. Add blackcurrant, mustard seeds and rye crisp, finishing with a spoonful of vegetable jus.
+    text: Place the roasted cabbage in the centre of the plate. Add blackcurrant, mustard seeds and rye crisp, finishing with a spoonful of vegetable jus.
     photo: 07-pecheno-stapka-7.webp
 tips:
-  - Keep the core attached. It preserves the architectural structure of the cabbage wedge.
+  - Keep the core attached – it holds the wedge together.
   - Let the cabbage sear without moving it – that is how the dark edges form.
 mistakes:
   - Wedges without the core – they fall apart while roasting.
@@ -171,7 +171,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "0a44dd85ab0ef536"
+  sourceHash: "78e9a18fb9fb7426"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

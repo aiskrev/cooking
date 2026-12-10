@@ -78,33 +78,33 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 8 slender leeks
+      - name: slender leeks
         amount: 8
         scale: true
-      - name: 2 eggs
+      - name: eggs
         amount: 2
         scale: true
-      - name: 40 g hazelnuts
+      - name: hazelnuts
         amount: 40
         unit: g
         scale: true
-      - name: 1 tbsp mustard
+      - name: mustard
         amount: 1
         unit: tbsp
         scale: true
-      - name: 2 tbsp wine vinegar
+      - name: wine vinegar
         amount: 2
         unit: tbsp
         scale: true
-      - name: 5 tbsp oil
+      - name: oil
         amount: 5
         unit: tbsp
         scale: true
-      - name: 1 bunch of chives
+      - name: chives
         amount: 1
         unit: bunch
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -115,7 +115,7 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-praz-stapka-2.webp
-  - title: Boil the leeks for 12 minutes
+  - title: Boil the leeks
     text: Boil the leeks for 12 minutes until tender and chill them.
     photo: 03-praz-stapka-3.webp
   - title: Boil the eggs
@@ -135,7 +135,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: b2093a85d106abb9
+  sourceHash: 744d1ec7706c8162
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

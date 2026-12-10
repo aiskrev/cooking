@@ -1,7 +1,7 @@
 ---
 title: Sour Cherry with Poppy Seed, Sour Cream, Dark Rye and Vanilla-Almond
 description: Compote and fresh sour cherries, a light vanilla sour-cream mousse, crisp dark-rye and almond crumble and toasted poppy seeds.
-intro: The assertive acidity of sour cherry is softened by cultured sour cream while poppy and dark rye create an earthy crisp foundation. Vanilla and almond provide a gentle aromatic finish.
+intro: The sharp acidity of the sour cherry is softened by the sour cream, while poppy seeds and dark rye make an earthy, crisp base. Vanilla and almond give a gentle, aromatic finish.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -149,14 +149,14 @@ steps:
     time: 20
     photo: 06-vishna-stapka-6.webp
   - title: Serve
-    text: Arrange cherry compote and fresh cherries, add sour-cream mousse and finish with rye crumble and poppy crisp.
+    text: Arrange cherry compote and fresh cherries, add sour-cream mousse and finish with the rye crumble and toasted poppy seeds.
 tips:
-  - The dessert should remain clearly tart. Do not try to cure every sour cherry with additional sugar.
+  - The dessert should remain clearly tart. Do not try to fix the tartness with more sugar.
   - Add the crumble at the last moment – otherwise it softens from the compote.
 mistakes:
   - An over-sweet compote – the character of the cherry is lost.
   - Over-dried dark crumble – it turns bitter.
-plating: "A dark flat plate: compote and fresh cherries, a quenelle of sour-cream mousse, rye crumble and a poppy-seed crisp."
+plating: "A dark flat plate: compote and fresh cherries, a quenelle of sour-cream mousse, rye crumble and toasted poppy seeds."
 serving: Chilled, straight after plating.
 storage: The compote keeps in the refrigerator for up to 3 days, the crumble in an airtight container for up to a week.
 allergens:
@@ -165,7 +165,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "b46dd1bee95f129e"
+  sourceHash: "7bdfd6ccadcc3555"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

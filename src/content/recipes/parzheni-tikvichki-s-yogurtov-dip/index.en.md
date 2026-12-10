@@ -1,7 +1,7 @@
 ---
 title: Fried Courgettes with Garlic Yogurt Sauce
 description: Crisp fried courgettes rolled in flour, with a cold sauce of yogurt, garlic and dill.
-intro: The simplest summer meze – and one of the fastest to disappear from the table. The courgettes are salted so that they release their water and fried in hot oil, and cold yogurt with garlic is their essential partner.
+intro: The simplest summer meze – and one of the fastest to disappear from the table. The courgettes are salted so that they release their water and fried in hot oil, and cold garlic yogurt always goes with them.
 date: 2026-11-18
 status: reconstruction
 review: true

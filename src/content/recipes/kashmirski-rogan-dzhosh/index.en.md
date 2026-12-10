@@ -99,35 +99,35 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 800 g lamb
+      - name: lamb
         amount: 800
         unit: g
         scale: true
-      - name: 200 g yogurt
+      - name: yogurt
         amount: 200
         unit: g
         scale: true
-      - name: 2 tbsp Kashmiri chilli powder
+      - name: Kashmiri chilli powder
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 ginger root
+      - name: ginger root
         amount: 1
         scale: true
-      - name: 4 cardamom pods
+      - name: cardamom pods
         amount: 4
         scale: true
-      - name: 1 cinnamon stick
+      - name: cinnamon stick
         amount: 1
         scale: true
-      - name: 4 cloves
+      - name: cloves
         amount: 4
         scale: true
-      - name: 3 tbsp oil
+      - name: oil
         amount: 3
         unit: tbsp
         scale: true
-      - name: 1 tsp salt
+      - name: salt
         amount: 1
         unit: tsp
         scale: true
@@ -144,7 +144,7 @@ steps:
   - title: Fry the whole spices
     text: Fry the whole spices in oil and add the meat.
     photo: 04-kashmirski-stapka-4.webp
-  - title: Braise covered for 80
+  - title: Braise the meat
     text: Braise covered for 80 minutes over low heat.
     photo: 05-kashmirski-stapka-5.webp
   - title: Let the sauce thicken
@@ -156,7 +156,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: be199f5b83f54b91
+  sourceHash: 369bc7222f01bbec
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -1,0 +1,6 @@
+[
+ {"batch":"E08","slug":"kruscha-poshirana-v-shafran-s-vanilov-krem","lang":"bg","field":"steps[3].title","before":"  - title: \"Пошира крушите\"","after":"  - title: \"Поширайте крушите\"","check":"Поширайте крушите","reason":"wrong verb form (imperative needed)"},
+ {"batch":"E08","slug":"kruscha-poshirana-v-shafran-s-vanilov-krem","lang":"bg","field":"steps[3].text","before":"text: \"Пошира крушите в сиропа","after":"text: \"Поширайте крушите в сиропа","check":"Поширайте крушите в сиропа","reason":"wrong verb form (imperative needed)"},
+ {"batch":"E08","slug":"kruscha-poshirana-v-shafran-s-vanilov-krem","lang":"bg","field":"balance","before":"Сладкото от захарта е балансирано от","after":"Сладостта на захарта е балансирана от","reason":"„сладкото“ means jam; agreement"},
+ {"batch":"E08","slug":"kyufteta-sas-zadusheni-chushki","lang":"bg","field":"technique","before":"Кюфтетата се запечатват в тиган","after":"Кюфтетата се запичат в тиган","reason":"calque „запечатват“ (house style)"}
+]

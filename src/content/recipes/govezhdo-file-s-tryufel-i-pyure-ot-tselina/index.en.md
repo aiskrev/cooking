@@ -78,37 +78,37 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 2 beef fillets of 180 g
+      - name: beef fillets of 180 g
         amount: 2
         scale: true
-      - name: 200 g celeriac
+      - name: celeriac
         amount: 200
         unit: g
         scale: true
-      - name: 100 ml milk
+      - name: milk
         amount: 100
         unit: ml
         scale: true
-      - name: 40 g butter
+      - name: butter
         amount: 40
         unit: g
         scale: true
-      - name: 1 shallot
+      - name: shallot
         amount: 1
         scale: true
-      - name: 100 ml veal stock
+      - name: veal stock
         amount: 100
         unit: ml
         scale: true
-      - name: 50 ml Madeira
+      - name: Madeira
         amount: 50
         unit: ml
         scale: true
-      - name: 15 g truffle
+      - name: truffle
         amount: 15
         unit: g
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -122,13 +122,13 @@ steps:
   - title: Cook the celeriac
     text: Cook the celeriac in milk and purée it with butter.
     photo: 03-govezhdo-stapka-3.webp
-  - title: Sear the fillets for 3 minutes
+  - title: Sear the fillets
     text: Sear the fillets for 3 minutes on each side and rest them.
     photo: 04-govezhdo-stapka-4.webp
   - title: Reduce the stock
     text: Reduce the stock with Madeira and shallot to a glossy sauce.
     photo: 05-govezhdo-stapka-5.webp
-  - title: Arrange the purée
+  - title: Plate
     text: Arrange the purée, fillet and sauce and garnish with truffle.
     photo: 06-govezhdo-stapka-6.webp
 tips:
@@ -138,7 +138,7 @@ allergens:
   - Celery
 translation:
   status: published
-  sourceHash: 65264980fd9e6d25
+  sourceHash: 9eeb9e794d0f730d
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

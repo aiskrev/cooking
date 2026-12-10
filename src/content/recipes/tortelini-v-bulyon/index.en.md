@@ -79,40 +79,40 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 300 g 00 flour
+      - name: 00 flour
         amount: 300
         unit: g
         scale: true
-      - name: 3 eggs
+      - name: eggs
         amount: 3
         scale: true
-      - name: 1 chicken
+      - name: chicken
         amount: 1
         scale: true
-      - name: 300 g beef
+      - name: beef
         amount: 300
         unit: g
         scale: true
-      - name: 1 carrot
+      - name: carrot
         amount: 1
         scale: true
-      - name: 1 celery stalk
+      - name: celery stalk
         amount: 1
         unit: sprig
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 100 g mortadella
+      - name: mortadella
         amount: 100
         unit: g
         scale: true
-      - name: 80 g ham
+      - name: ham
         amount: 80
         unit: g
         scale: true
-      - name: 80 g Parmesan
+      - name: Parmesan
         amount: 80
         unit: g
         scale: true
@@ -126,13 +126,13 @@ steps:
   - title: Simmer the chicken
     text: Simmer the chicken and meat with the vegetables for 2 hours for a clear broth.
     photo: 03-tortelini-stapka-3.webp
-  - title: Mix the mortadella
+  - title: Make the filling
     text: Mix the mortadella, ham and Parmesan into a filling.
     photo: 04-tortelini-stapka-4.webp
   - title: Roll out the dough
     text: Roll out the dough, place the filling, pinch and shape the tortellini.
     photo: 05-tortelini-stapka-5.webp
-  - title: Cook them
+  - title: Cook the tortellini
     text: Cook them in the broth for 4 minutes and serve hot.
     photo: 06-tortelini-stapka-6.webp
 tips:
@@ -144,7 +144,7 @@ allergens:
   - Celery
 translation:
   status: published
-  sourceHash: 0ba53f7a88c3a240
+  sourceHash: b22c79e9a752cada
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -79,40 +79,40 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 500 g white beans
+      - name: white beans
         amount: 500
         unit: g
         scale: true
-      - name: 4 duck legs
+      - name: duck legs
         amount: 4
         scale: true
-      - name: 300 g sausage
+      - name: sausage
         amount: 300
         unit: g
         scale: true
-      - name: 300 g pork belly
+      - name: pork belly
         amount: 300
         unit: g
         scale: true
-      - name: 2 tomatoes
+      - name: tomatoes
         amount: 2
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 1 carrot
+      - name: carrot
         amount: 1
         scale: true
-      - name: 4 garlic cloves
+      - name: garlic
         amount: 4
         unit: clove
         scale: true
-      - name: 1 tbsp breadcrumbs
+      - name: breadcrumbs
         amount: 1
         unit: tbsp
         scale: true
-      - name: 1 sprig of thyme
+      - name: sprig of thyme
         amount: 1
         scale: true
 steps:

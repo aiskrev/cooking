@@ -78,41 +78,41 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 125 ml water
+      - name: water
         amount: 125
         unit: ml
         scale: true
-      - name: 100 g butter
+      - name: butter
         amount: 100
         unit: g
         scale: true
-      - name: 150 g flour
+      - name: flour
         amount: 150
         unit: g
         scale: true
-      - name: 4 eggs
+      - name: eggs
         amount: 4
         scale: true
-      - name: 50 g sliced almonds
+      - name: sliced almonds
         amount: 50
         unit: g
         scale: true
-      - name: 200 g hazelnut paste
+      - name: hazelnut paste
         amount: 200
         unit: g
         scale: true
-      - name: 250 ml milk
+      - name: milk
         amount: 250
         unit: ml
         scale: true
-      - name: 4 egg yolks
+      - name: egg yolks
         amount: 4
         scale: true
-      - name: 80 g sugar
+      - name: sugar
         amount: 80
         unit: g
         scale: true
-      - name: 1 tbsp icing sugar
+      - name: icing sugar
         amount: 1
         unit: tbsp
         scale: true
@@ -123,16 +123,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-pari-stapka-2.webp
-  - title: Boil the water
+  - title: Make the choux pastry
     text: Boil the water with the butter and flour and beat in the eggs.
     photo: 03-pari-stapka-3.webp
-  - title: Pipe a ring onto
+  - title: Bake the ring
     text: Pipe a ring onto paper, sprinkle with almonds and bake at 190 °C for 40 minutes.
     photo: 04-pari-stapka-4.webp
-  - title: Make a custard
+  - title: Make the cream
     text: Make a custard from yolks, milk and sugar and mix it with the hazelnut paste.
     photo: 05-pari-stapka-5.webp
-  - title: Cut the ring
+  - title: Fill the ring
     text: Cut the ring, fill with the cream and dust with icing sugar.
     photo: 06-pari-stapka-6.webp
 tips:
@@ -144,7 +144,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 7184a5f80bb091c2
+  sourceHash: b08cd02d10377d79
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

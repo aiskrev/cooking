@@ -94,7 +94,7 @@ photos:
     session: Photo session 3 (November 2026)
 mise:
   - Halve the figs.
-  - Beat the cheese with the cream into a cream.
+  - Beat the cheese with the cream until smooth.
   - Prepare the walnuts.
 technique: Caramelising figs, a walnut praline, a cream of goat's cheese.
 temperature: The figs roast for 8–10 minutes at 200 °C. The caramel is cooked to 170 °C.
@@ -158,7 +158,7 @@ steps:
     text: Lay out the figs, cheese, honey, walnuts and flowers.
     photo: 01-smokini-stapka-1.webp
   - title: Prepare the mise en place
-    text: Lay out the small bowls with each component.
+    text: Set out the small bowls for each part of the dessert.
     photo: 02-smokini-stapka-2.webp
   - title: Cut the figs
     text: Halve the figs and arrange them on a tray.
@@ -194,7 +194,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "787b211f31ee293a"
+  sourceHash: "0c670400808454e9"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

@@ -1,7 +1,7 @@
 ---
-title: Chestnut with Pear Eau-de-Vie, Burnt Caramel, Bay Leaf & Crème Fraîche
-description: Roasted chestnut brings warm nutty depth while pear contributes juice and fragrance. Burnt caramel introduces controlled bitterness, crème fraîche acidity and bay leaf an unusual but delicate final aroma.
-intro: Roasted chestnut brings warm nutty depth while pear contributes juice and fragrance. Burnt caramel introduces controlled bitterness, crème fraîche acidity and bay leaf an unusual but delicate final aroma.
+title: Chestnut with Pear Eau-de-Vie, Burnt Caramel, Bay Leaf and Crème Fraîche
+description: Roasted chestnut brings warm nutty depth while pear adds juice and fragrance. Burnt caramel adds a measured bitterness, crème fraîche acidity and bay leaf an unusual but delicate final note.
+intro: Roasted chestnut brings warm nutty depth while pear adds juice and fragrance. Burnt caramel adds a measured bitterness, crème fraîche acidity and bay leaf an unusual but delicate final note.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
 status: reconstruction
@@ -124,12 +124,12 @@ steps:
   - title: Serve
     text: Shape a broad quenelle of chestnut crémeux. Arrange poached pear alongside and add a small scoop of bay-leaf ice cream. Finish with bitter caramel and a thin dark-chocolate crisp.
 tips:
-  - The caramel should be pleasantly bitter rather than burnt. The line is narrow, and that is exactly where the interesting flavour lives.
+  - The caramel should be pleasantly bitter but not burnt – the line is narrow.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: ea2cffcfa3ebde3d
+  sourceHash: 6ade9334a9f2f905
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

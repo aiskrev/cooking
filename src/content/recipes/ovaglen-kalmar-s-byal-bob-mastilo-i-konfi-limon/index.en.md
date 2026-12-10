@@ -1,7 +1,7 @@
 ---
 title: Charred Squid with White Bean, Squid Ink, Confit Lemon and Parsley
 description: Diagonally scored squid seared fast over fierce heat, on white-bean cream, with a glossy squid-ink sauce, preserved lemon and parsley oil.
-intro: Aggressive heat gives squid deep colour without turning the flesh rubbery. White bean provides creaminess, squid ink concentrates marine flavour and lemon and parsley bring bright contrast.
+intro: Fierce heat gives squid deep colour without turning the flesh rubbery. White bean provides creaminess, squid ink concentrates marine flavour and lemon and parsley bring bright contrast.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -169,7 +169,7 @@ steps:
     time: 10
     photo: 06-ovaglen-stapka-6.webp
   - title: Sear the squid
-    text: Cook the squid rapidly in a very hot pan until safely done.
+    text: Cook the squid rapidly in a very hot pan until just done.
     cue: The flesh is just opaque and the edges are caramelised.
     time: 4
     photo: 07-ovaglen-stapka-7.webp
@@ -177,7 +177,7 @@ steps:
     text: Arrange over white-bean cream and finish with ink sauce, finely cut preserved lemon and parsley oil.
     photo: 08-ovaglen-stapka-8.webp
 tips:
-  - "Avoid lazy medium cooking with squid: either fast and fierce or deliberately long and slow."
+  - "Squid does not take a few minutes over medium heat – cook it either fast and fierce or long and slow."
   - Squid ink stains everything – wear an apron and use a dark board.
 mistakes:
   - Squid cooked for several minutes over a medium heat – it turns rubbery.
@@ -191,7 +191,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "f6f2690af87d33b5"
+  sourceHash: "3fd9a3c39f37568c"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

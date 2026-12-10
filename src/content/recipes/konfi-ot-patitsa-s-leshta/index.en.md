@@ -77,35 +77,35 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 4 duck legs
+      - name: duck legs
         amount: 4
         scale: true
-      - name: 2 tbsp coarse salt
+      - name: coarse salt
         amount: 2
         unit: tbsp
         scale: true
-      - name: 200 g green lentils
+      - name: green lentils
         amount: 200
         unit: g
         scale: true
-      - name: 1 carrot
+      - name: carrot
         amount: 1
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 1 sprig of thyme
+      - name: sprig of thyme
         amount: 1
         scale: true
-      - name: 2 bay leaves
+      - name: bay leaves
         amount: 2
         scale: true
-      - name: 300 ml stock
+      - name: stock
         amount: 300
         unit: ml
         scale: true
-      - name: 30 g butter
+      - name: butter
         amount: 30
         unit: g
         scale: true

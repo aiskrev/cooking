@@ -1,0 +1,3 @@
+[
+ {"batch":"ED-007","slug":"pileshka-supa-sas-zastroyka-i-fide","lang":"en","field":"ingredients[last].name","before":"      - name: lemon\n        note: for serving","after":"      - name: ½ lemon\n        note: for serving","check":"½ lemon","reason":"quantity missing in EN (BG „½ лимон“, за сервиране); found by the new regression test, missed by the first scan"}
+]

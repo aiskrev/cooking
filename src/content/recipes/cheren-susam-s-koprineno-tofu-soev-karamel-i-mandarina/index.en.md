@@ -1,5 +1,5 @@
 ---
-title: Black Sesame with Silken Tofu, Soy Caramel, Mandarin & Rice Crisp
+title: Black Sesame with Silken Tofu, Soy Caramel, Mandarin and Rice Crisp
 description: Deep nutty black sesame contrasts with bright mandarin. Silken tofu creates an exceptionally light mousse, soy caramel adds salty-sweet depth and rice contributes delicate crunch.
 intro: Deep nutty black sesame contrasts with bright mandarin. Silken tofu creates an exceptionally light mousse, soy caramel adds salty-sweet depth and rice contributes delicate crunch.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated). There is no photograph of the plated dessert – the cover shows the components.
@@ -125,7 +125,7 @@ steps:
     text: Caramelise the sugar, deglaze with cream and carefully incorporate the soy sauce. Prepare mandarin gel or use clean supremes. Dry a thin layer of cooked rice until crisp.
     photo: 05-cheren-stapka-5.webp
   - title: Serve
-    text: Alternate black-sesame crémeux and tofu mousse, adding mandarin and restrained soy caramel. Position the rice crisp vertically for height.
+    text: Alternate black-sesame crémeux and tofu mousse, adding mandarin and a little soy caramel. Position the rice crisp vertically for height.
 tips:
   - Soy should function like salt in the caramel, not like sushi sauce.
 allergens:
@@ -134,7 +134,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: c2e1de331dad936a
+  sourceHash: 6d11d7d444772718
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

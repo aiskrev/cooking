@@ -78,36 +78,36 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 2 skin-on chicken breasts
+      - name: skin-on chicken breasts
         amount: 2
         scale: true
-      - name: 30 g dried morels
+      - name: dried morels
         amount: 30
         unit: g
         scale: true
-      - name: 1 shallot
+      - name: shallot
         amount: 1
         scale: true
-      - name: 100 ml white wine
+      - name: white wine
         amount: 100
         unit: ml
         scale: true
-      - name: 100 ml chicken stock
+      - name: chicken stock
         amount: 100
         unit: ml
         scale: true
-      - name: 100 ml cream
+      - name: cream
         amount: 100
         unit: ml
         scale: true
-      - name: 40 g butter
+      - name: butter
         amount: 40
         unit: g
         scale: true
-      - name: 1 sprig of thyme
+      - name: sprig of thyme
         amount: 1
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -137,7 +137,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: ac932d88327fac7b
+  sourceHash: 3f317a5ab2fc4c2a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

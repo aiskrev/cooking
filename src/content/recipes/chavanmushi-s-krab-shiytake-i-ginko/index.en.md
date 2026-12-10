@@ -71,29 +71,29 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 2 eggs
+      - name: eggs
         amount: 2
         scale: true
-      - name: 300 ml cooled dashi
+      - name: cooled dashi
         amount: 300
         unit: ml
         scale: true
-      - name: 1 tsp light soy sauce
+      - name: light soy sauce
         amount: 1
         unit: tsp
         scale: true
-      - name: 1 tsp mirin
+      - name: mirin
         amount: 1
         unit: tsp
         scale: true
-      - name: 80 g crab meat
+      - name: crab meat
         amount: 80
         unit: g
         scale: true
-      - name: 4 shiitake mushrooms
+      - name: shiitake mushrooms
         amount: 4
         scale: true
-      - name: 6 ginkgo nuts
+      - name: ginkgo nuts
         amount: 6
         scale: true
       - name: yuzu zest

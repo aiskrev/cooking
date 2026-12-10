@@ -1,7 +1,7 @@
 ---
 title: Veal Sweetbreads with Shallots
-description: Veal sweetbreads are soaked, blanched and pressed overnight to become smooth. They are then seared golden in butter and served on caramelised shallots with a Madeira sauce. A delicacy that demands patience, but is extremely tender.
-intro: Veal sweetbreads are soaked, blanched and pressed overnight to become smooth. They are then seared golden in butter and served on caramelised shallots with a Madeira sauce. A delicacy that demands patience, but is extremely tender.
+description: Veal sweetbreads are soaked, blanched and pressed overnight to become smooth. They are then seared golden in butter and served on caramelised shallots with a Madeira sauce. A delicacy that demands patience, but is very tender.
+intro: Veal sweetbreads are soaked, blanched and pressed overnight to become smooth. They are then seared golden in butter and served on caramelised shallots with a Madeira sauce. A delicacy that demands patience, but is very tender.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
 status: reconstruction
@@ -78,37 +78,37 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 500 g veal sweetbreads
+      - name: veal sweetbreads
         amount: 500
         unit: g
         scale: true
-      - name: 6 shallots
+      - name: shallots
         amount: 6
         scale: true
-      - name: 60 g butter
+      - name: butter
         amount: 60
         unit: g
         scale: true
-      - name: 50 ml Madeira
+      - name: Madeira
         amount: 50
         unit: ml
         scale: true
-      - name: 100 ml veal stock
+      - name: veal stock
         amount: 100
         unit: ml
         scale: true
-      - name: 2 tbsp flour
+      - name: flour
         amount: 2
         unit: tbsp
         scale: true
-      - name: 2 garlic cloves
+      - name: garlic
         amount: 2
         unit: clove
         scale: true
-      - name: 1 sprig of thyme
+      - name: sprig of thyme
         amount: 1
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -138,7 +138,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 547ee2ee4d64f435
+  sourceHash: 33753b2576650681
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

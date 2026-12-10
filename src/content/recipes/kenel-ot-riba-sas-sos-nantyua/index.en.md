@@ -74,42 +74,42 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 400 g white fish
+      - name: white fish
         amount: 400
         unit: g
         scale: true
-      - name: 2 eggs
+      - name: eggs
         amount: 2
         scale: true
-      - name: 200 ml cream
+      - name: cream
         amount: 200
         unit: ml
         scale: true
-      - name: 100 g butter
+      - name: butter
         amount: 100
         unit: g
         scale: true
-      - name: 60 g flour
+      - name: flour
         amount: 60
         unit: g
         scale: true
-      - name: 200 g shellfish
+      - name: shellfish
         amount: 200
         unit: g
         scale: true
-      - name: 2 tbsp tomato purée
+      - name: tomato purée
         amount: 2
         unit: tbsp
         scale: true
-      - name: 50 ml cognac
+      - name: cognac
         amount: 50
         unit: ml
         scale: true
-      - name: 200 ml milk
+      - name: milk
         amount: 200
         unit: ml
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true

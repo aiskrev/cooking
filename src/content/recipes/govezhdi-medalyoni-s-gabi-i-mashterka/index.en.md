@@ -47,7 +47,7 @@ ingredients:
       - name: shallots
         amount: 2
         scale: true
-      - name: garlic cloves
+      - name: garlic
         amount: 3
         unit: clove
         scale: true

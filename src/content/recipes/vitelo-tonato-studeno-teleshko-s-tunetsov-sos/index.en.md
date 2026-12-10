@@ -77,39 +77,39 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 800 g veal round
+      - name: veal round
         amount: 800
         unit: g
         scale: true
-      - name: 1 carrot
+      - name: carrot
         amount: 1
         scale: true
-      - name: 1 celery stalk
+      - name: celery stalk
         amount: 1
         unit: sprig
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 200 g tuna in olive oil
+      - name: tuna in olive oil
         amount: 200
         unit: g
         scale: true
-      - name: 3 anchovies
+      - name: anchovies
         amount: 3
         scale: true
-      - name: 2 egg yolks
+      - name: egg yolks
         amount: 2
         scale: true
-      - name: 100 ml olive oil
+      - name: olive oil
         amount: 100
         unit: ml
         scale: true
-      - name: 1 lemon
+      - name: lemon
         amount: 1
         scale: true
-      - name: 2 tbsp capers
+      - name: capers
         amount: 2
         unit: tbsp
         scale: true
@@ -123,10 +123,10 @@ steps:
   - title: Tie the meat
     text: Tie the meat and simmer it for 70 minutes in a vegetable and white wine broth.
     photo: 03-vitelo-stapka-3.webp
-  - title: Cool it
+  - title: Cool the meat
     text: Cool it in the broth and slice it very thinly.
     photo: 04-vitelo-stapka-4.webp
-  - title: Blend tuna
+  - title: Make the sauce
     text: Blend tuna, anchovies, egg yolks, lemon juice and olive oil into a smooth sauce.
     photo: 05-vitelo-stapka-5.webp
   - title: Arrange the slices
@@ -141,7 +141,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 475cf4bc24d0f4e1
+  sourceHash: 952ebb55605fbd05
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

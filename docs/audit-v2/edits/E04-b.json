@@ -1,0 +1,289 @@
+[
+ {
+  "batch": "E04",
+  "slug": "divi-borovinki-s-lavandula-raz-kafyavo-maslo-i-kultivirana-smetana",
+  "lang": "en",
+  "field": "title",
+  "before": "title: Wild Blueberry with Lavender, Rye, Brown Butter and Soured Cream",
+  "after": "title: Wild Blueberries with Lavender, Rye, Brown Butter and Soured Cream",
+  "check": "Wild Blueberries with Lavender, Rye, Brown Butter and Soured Cream",
+  "reason": "plural as in BG „Диви боровинки“; slug unchanged"
+ },
+ {
+  "batch": "E04",
+  "slug": "divi-borovinki-s-lavandula-raz-kafyavo-maslo-i-kultivirana-smetana",
+  "lang": "en",
+  "field": "ingredients[6].name",
+  "before": "      - name: food-grade culinary lavender",
+  "after": "      - name: food-grade lavender",
+  "check": "food-grade lavender",
+  "reason": "redundant 'culinary'"
+ },
+ {
+  "batch": "E04",
+  "slug": "divi-borovinki-s-lavandula-raz-kafyavo-maslo-i-kultivirana-smetana",
+  "lang": "en",
+  "field": "steps[5].title",
+  "before": "  - title: Frozen element",
+  "after": "  - title: Ice cream",
+  "check": "Ice cream",
+  "reason": "jargon; BG „Сладолед“"
+ },
+ {
+  "batch": "E04",
+  "slug": "divi-borovinki-s-lavandula-raz-kafyavo-maslo-i-kultivirana-smetana",
+  "lang": "en",
+  "field": "steps[6].text",
+  "before": "quenelle of the frozen soured cream",
+  "after": "quenelle of the ice cream",
+  "reason": "mirrors BG „кнела от сладоледа“"
+ },
+ {
+  "batch": "E04",
+  "slug": "divi-borovinki-s-lavandula-raz-kafyavo-maslo-i-kultivirana-smetana",
+  "lang": "bg",
+  "field": "steps[4].text",
+  "before": "Смесете част с ръжено брашно и захар",
+  "after": "Смесете част от него с ръженото брашно и захарта",
+  "reason": "incomplete phrase"
+ },
+ {
+  "batch": "E04",
+  "slug": "domashni-galushki-s-magdanoz",
+  "lang": "bg",
+  "field": "substitutions[0]",
+  "before": "Рязано копърно или магданозено масло.",
+  "after": "Копърно или магданозено масло.",
+  "reason": "stray word „Рязано“; EN 'Dill or parsley butter'"
+ },
+ {
+  "batch": "E04",
+  "slug": "domashni-talyolini-s-morski-taralezh-konserviran-limon-i-nori",
+  "lang": "bg",
+  "field": "steps[4].text",
+  "before": "Отстранете от силния огън и монтирайте постепенно със студено масло.",
+  "after": "Свалете от силния огън и постепенно разбийте в редукцията студеното масло.",
+  "reason": "jargon „монтирайте“"
+ },
+ {
+  "batch": "E04",
+  "slug": "domashni-talyolini-s-morski-taralezh-konserviran-limon-i-nori",
+  "lang": "en",
+  "field": "steps[4].text",
+  "before": "Remove from aggressive heat and gradually emulsify with cold butter.",
+  "after": "Take off the high heat and gradually whisk in the cold butter.",
+  "reason": "'aggressive heat'"
+ },
+ {
+  "batch": "E04",
+  "slug": "domashni-talyolini-s-morski-taralezh-konserviran-limon-i-nori",
+  "lang": "en",
+  "field": "intro",
+  "before": "Preserved lemon provides controlled acidity while nori amplifies the marine character.",
+  "after": "Preserved lemon gives a measured acidity and nori deepens the taste of the sea.",
+  "reason": "AI-style wording; mirrors BG"
+ },
+ {
+  "batch": "E04",
+  "slug": "domashni-talyolini-s-morski-taralezh-konserviran-limon-i-nori",
+  "lang": "en",
+  "field": "steps[6].text",
+  "before": "Add pristine sea-urchin lobes, finely chopped preserved lemon and a restrained dusting of nori.",
+  "after": "Add the remaining whole sea-urchin lobes, finely chopped preserved lemon and nori powder.",
+  "reason": "'pristine'/'restrained'; parity with BG „останалите цели лобове“"
+ },
+ {
+  "batch": "E04",
+  "slug": "domashni-talyolini-s-morski-taralezh-konserviran-limon-i-nori",
+  "lang": "bg",
+  "field": "tips[0]",
+  "before": "не кипенето — прекалената",
+  "after": "не кипенето – прекалената",
+  "reason": "house style: en dash"
+ },
+ {
+  "batch": "E04",
+  "slug": "domati-s-yagodi-i-domatena-voda",
+  "lang": "en",
+  "field": "ingredients[dish].name",
+  "before": "      - name: basil leaves\n        amount: 1",
+  "after": "      - name: packet of basil leaves\n        amount: 1",
+  "check": "packet of basil leaves",
+  "reason": "rendered as '1 basil leaves'; BG „1 пакетче листа босилек“"
+ },
+ {
+  "batch": "E04",
+  "slug": "domati-s-yagodi-i-domatena-voda",
+  "lang": "bg",
+  "field": "steps[5].text",
+  "before": "оформете кнедли от сиренето",
+  "after": "оформете кнели от сиренето",
+  "reason": "quenelle is „кнела“ („кнедла“ = dumpling)"
+ },
+ {
+  "batch": "E04",
+  "slug": "domati-s-yagodi-i-domatena-voda",
+  "lang": "bg",
+  "field": "steps[6].text",
+  "before": "сложете кнедла сирене",
+  "after": "сложете кнела сирене",
+  "reason": "quenelle is „кнела“"
+ },
+ {
+  "batch": "E04",
+  "slug": "domati-s-yagodi-i-domatena-voda",
+  "lang": "bg",
+  "field": "plating",
+  "before": "домати, ягоди, кнедла сирене,",
+  "after": "домати, ягоди, кнела сирене,",
+  "reason": "quenelle is „кнела“"
+ },
+ {
+  "batch": "E04",
+  "slug": "domati-s-yagodi-i-domatena-voda",
+  "lang": "bg",
+  "field": "photos alt+caption",
+  "before": "    alt: \"Домати с ягоди, босилек и бистра доматена вода: Оформяне на кнедла от сирене с лъжица\"\n    caption: \"Оформяне на кнедла от сирене с лъжица\"",
+  "after": "    alt: \"Домати с ягоди, босилек и бистра доматена вода: Оформяне на кнела от сирене с лъжица\"\n    caption: \"Оформяне на кнела от сирене с лъжица\"",
+  "reason": "same term in photo caption",
+  "check": "Оформяне на кнела от сирене с лъжица"
+ },
+ {
+  "batch": "E04",
+  "slug": "domati-s-yagodi-i-domatena-voda",
+  "lang": "bg",
+  "field": "photos alt+caption",
+  "before": "    alt: \"Домати с ягоди, босилек и бистра доматена вода: Домат с кнедла сирене – близък план\"\n    caption: \"Домат с кнедла сирене – близък план\"",
+  "after": "    alt: \"Домати с ягоди, босилек и бистра доматена вода: Домат с кнела сирене – близък план\"\n    caption: \"Домат с кнела сирене – близък план\"",
+  "reason": "same term in photo caption",
+  "check": "Домат с кнела сирене – близък план"
+ },
+ {
+  "batch": "E04",
+  "slug": "domati-s-yagodi-i-domatena-voda",
+  "lang": "en",
+  "field": "tips[1]",
+  "before": "Serve in a chilled plate.",
+  "after": "Serve on a chilled plate.",
+  "reason": "preposition"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "intro",
+  "before": "Йогуртът дава киселинност,",
+  "after": "Киселото мляко дава киселинност,",
+  "reason": "house style: кисело мляко (title uses it)"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "ingredients[3].name",
+  "before": "      - name: \"гъст кисело мляко\"",
+  "after": "      - name: \"гъсто кисело мляко\"",
+  "check": "гъсто кисело мляко",
+  "reason": "gender agreement"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "steps[0].text",
+  "before": "лешниците, йогурта, меда",
+  "after": "лешниците, киселото мляко, меда",
+  "reason": "house style"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "steps[5].title",
+  "before": "  - title: \"Йогурт и лешник\"",
+  "after": "  - title: \"Кисело мляко и лешник\"",
+  "check": "Кисело мляко и лешник",
+  "reason": "house style"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "steps[5].text",
+  "before": "Направете йогурт мус или замразен крем",
+  "after": "Направете мус от кисело мляко или замразен крем",
+  "reason": "house style; calque „йогурт мус“"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "steps[7].text",
+  "before": "дюлята, йогурта, лешника",
+  "after": "дюлята, киселото мляко, лешника",
+  "reason": "house style"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "technique",
+  "before": "мус или замразен крем от йогурт;",
+  "after": "мус или замразен крем от кисело мляко;",
+  "reason": "house style"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "balance",
+  "before": "Киселината на йогурта и лимона",
+  "after": "Киселината на киселото мляко и лимона",
+  "reason": "house style"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "plating",
+  "before": "кнела йогурт,",
+  "after": "кнела кисело мляко,",
+  "reason": "house style"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "serving",
+  "before": "Топла дюля с хладен йогурт,",
+  "after": "Топла дюля с хладно кисело мляко,",
+  "reason": "house style"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "mistakes[1]",
+  "before": "Твърде много мед в йогурта",
+  "after": "Твърде много мед в киселото мляко",
+  "reason": "house style"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "bg",
+  "field": "tips[0]",
+  "before": "да кисне дълго — приятният",
+  "after": "да кисне дълго – приятният",
+  "reason": "house style: en dash"
+ },
+ {
+  "batch": "E04",
+  "slug": "dyulya-s-layka-leshnik-kultiviran-yogurt-i-med",
+  "lang": "en",
+  "field": "tips[0]",
+  "before": "Pleasant floral aroma can quickly",
+  "after": "A pleasant floral aroma can quickly",
+  "reason": "missing article"
+ }
+]

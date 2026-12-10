@@ -180,7 +180,7 @@ steps:
   - title: Lay out the ingredients
     text: Lay out the meat, foie gras, brioche, truffle, wine and butter.
     photo: 01-beef-stapka-1.webp
-  - title: Prepare the counter
+  - title: Prepare the components
     text: Trim and pat the meat dry, trim the brioche and slice the truffle.
     photo: 02-beef-stapka-2.webp
   - title: Season the meat
@@ -224,7 +224,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "cee52521fa8aba26"
+  sourceHash: "223cc2452e8f6b00"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

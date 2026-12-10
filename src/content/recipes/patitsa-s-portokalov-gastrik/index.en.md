@@ -146,7 +146,7 @@ steps:
     photo: 06-patitsa-stapka-6.webp
 tips:
   - The rendered duck fat is excellent for roast potatoes – do not throw it away.
-  - "The rest is essential: without it the meat loses its juice when cut."
+  - "Do not skip the rest: without it the meat loses its juice when cut."
 mistakes:
   - A hot pan from the start – the skin burns, and a layer of fat is left under it.
   - Boiling the sauce after the butter has gone in – it separates.
@@ -160,7 +160,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 430eb5927e4cf9c9
+  sourceHash: 3f5d070a3b64d708
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

@@ -79,37 +79,37 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 600 g fish steaks
+      - name: fish steaks
         amount: 600
         unit: g
         scale: true
-      - name: 3 tbsp fish sauce
+      - name: fish sauce
         amount: 3
         unit: tbsp
         scale: true
-      - name: 3 tbsp sugar
+      - name: sugar
         amount: 3
         unit: tbsp
         scale: true
-      - name: 200 ml coconut water
+      - name: coconut water
         amount: 200
         unit: ml
         scale: true
-      - name: 3 garlic cloves
+      - name: garlic
         amount: 3
         unit: clove
         scale: true
-      - name: 2 shallots
+      - name: shallots
         amount: 2
         scale: true
-      - name: 1 chilli
+      - name: chilli
         amount: 1
         scale: true
-      - name: 3 spring onions
+      - name: spring onions
         amount: 3
         unit: sprig
         scale: true
-      - name: 1 tsp black pepper
+      - name: black pepper
         amount: 1
         unit: tsp
         scale: true
@@ -138,7 +138,7 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: a4553834c0392e88
+  sourceHash: 1eed73b26e4b09c7
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

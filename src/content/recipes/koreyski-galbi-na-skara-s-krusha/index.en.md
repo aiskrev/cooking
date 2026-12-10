@@ -78,33 +78,33 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 1 kg beef short ribs, cut flanken style into thin strips on the bone
+      - name: beef short ribs, cut flanken style into thin strips on the bone
         amount: 1
         unit: kg
         scale: true
-      - name: 1 Asian pear
+      - name: Asian pear
         amount: 1
         scale: true
-      - name: 5 tbsp soy sauce
+      - name: soy sauce
         amount: 5
         unit: tbsp
         scale: true
-      - name: 2 tbsp brown sugar
+      - name: brown sugar
         amount: 2
         unit: tbsp
         scale: true
-      - name: 2 tbsp sesame oil
+      - name: sesame oil
         amount: 2
         unit: tbsp
         scale: true
-      - name: 6 garlic cloves
+      - name: garlic
         amount: 6
         unit: clove
         scale: true
-      - name: 1 piece of ginger, about 3 cm
+      - name: piece of ginger, about 3 cm
         amount: 1
         scale: true
-      - name: 4 spring onions
+      - name: spring onions
         amount: 4
         unit: sprig
         scale: true
@@ -132,7 +132,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 118a7130e0b0945e
+  sourceHash: 078d5a9e7b873dc0
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

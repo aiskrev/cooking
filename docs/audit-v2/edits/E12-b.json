@@ -1,0 +1,11 @@
+[
+ {"batch":"E12","slug":"patitsa-s-krvavo-portokalovo-i-endiviya","lang":"bg","field":"steps[6].text","before":"тънки резена","after":"тънки резени","reason":"grammar (counted form after an adjective)"},
+ {"batch":"E12","slug":"patitsa-s-portokalov-gastrik","lang":"bg","field":"balance","before":"оцетът и портокалът я разрязват","after":"оцетът и портокалът я уравновесяват","reason":"calque „разрязват“"},
+ {"batch":"E12","slug":"patitsa-s-portokalov-gastrik","lang":"en","field":"tips[1]","before":"The rest is essential:","after":"Do not skip the rest:","reason":"AI-style word 'essential'"},
+ {"batch":"E12","slug":"pavlova-s-gorski-plodove","lang":"bg","field":"description","before":"Купа от крехък мускалин с мек маршмелоу център","after":"Кошник от хрупкава меринга с мек център като маршмелоу","reason":"non-standard word „мускалин“; consistency with „мерингата“ in ingredients and the intro „белтъчен кошник“"},
+ {"batch":"E12","slug":"pavlova-s-gorski-plodove","lang":"bg","field":"intro","before":"остива във фурната","after":"изстива във фурната","reason":"typo"},
+ {"batch":"E12","slug":"pechen-ananas-s-estragon-cheren-laym-makadamiya-i-kokosova-voda","lang":"bg","field":"tips[0]","before":"Черният лайм е подправка — ако десертът стане горчив, рендето е било прекалено ентусиазирано.","after":"Черният лайм е подправка – ако десертът горчи, сте настъргали твърде много.","reason":"em dash; calque „ентусиазирано ренде“"},
+ {"batch":"E12","slug":"pechen-ananas-s-estragon-cheren-laym-makadamiya-i-kokosova-voda","lang":"bg","field":"steps[5].text","before":"микроскопично количество","after":"съвсем малко","reason":"unnatural phrasing"},
+ {"batch":"E12","slug":"pechen-ananas-s-estragon-cheren-laym-makadamiya-i-kokosova-voda","lang":"en","field":"tips[0]","before":"Black lime is seasoning. If the dessert becomes bitter, the grater became too enthusiastic.","after":"Black lime is a seasoning – if the dessert turns bitter, you have grated too much.","reason":"AI-style wording; mirrors BG"},
+ {"batch":"E12","slug":"pechen-ananas-s-estragon-cheren-laym-makadamiya-i-kokosova-voda","lang":"en","field":"steps[5].text","before":"a microscopic amount of","after":"a very little","reason":"unnatural phrasing; mirrors BG"}
+]

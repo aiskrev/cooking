@@ -125,14 +125,14 @@ steps:
     text: Prepare a light mousse from white chocolate and cream. Toast the pecans and make a crisp crumble.
     photo: 04-pechen-stapka-5.webp
   - title: Serve
-    text: Use roasted carrot as the principal element, adding mousse, blood orange and pecan. Finish with a minimal amount of fresh ginger or mild ginger syrup.
+    text: Place the roasted carrot in the centre of the plate and add the mousse, blood orange and pecan. Finish with a very little fresh ginger or mild ginger syrup.
 tips:
   - If the dessert starts resembling deconstructed carrot cake, the more interesting idea has been lost.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: d9b727f5f0708826
+  sourceHash: ec136dd20373f492
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

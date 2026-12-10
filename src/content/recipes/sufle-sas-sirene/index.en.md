@@ -1,7 +1,7 @@
 ---
 title: Cheese Soufflé
-description: A creamy sauce with grated Gruyère is combined with egg yolks and gently folded into stiffly beaten whites. In buttered moulds the soufflé rises in the oven to a golden crown. It is served at once, before it falls.
-intro: A creamy sauce with grated Gruyère is combined with egg yolks and gently folded into stiffly beaten whites. In buttered moulds the soufflé rises in the oven to a golden crown. It is served at once, before it falls.
+description: A béchamel with grated Gruyère is combined with egg yolks and gently folded into stiffly beaten whites. In buttered moulds the soufflé rises in the oven to a golden crown. It is served at once, before it falls.
+intro: A béchamel with grated Gruyère is combined with egg yolks and gently folded into stiffly beaten whites. In buttered moulds the soufflé rises in the oven to a golden crown. It is served at once, before it falls.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
 status: reconstruction
@@ -77,33 +77,33 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 40 g butter
+      - name: butter
         amount: 40
         unit: g
         scale: true
-      - name: 40 g flour
+      - name: flour
         amount: 40
         unit: g
         scale: true
-      - name: 250 ml milk
+      - name: milk
         amount: 250
         unit: ml
         scale: true
-      - name: 100 g grated Gruyère
+      - name: grated Gruyère
         amount: 100
         unit: g
         scale: true
-      - name: 4 egg yolks
+      - name: egg yolks
         amount: 4
         scale: true
-      - name: 5 egg whites
+      - name: egg whites
         amount: 5
         scale: true
-      - name: 1 pinch of nutmeg
+      - name: nutmeg
         amount: 1
         unit: pinch
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -123,7 +123,7 @@ steps:
   - title: Fold the two mixtures
     text: Fold the two mixtures together gently and fill the buttered moulds.
     photo: 05-sufle-stapka-5.webp
-  - title: Bake at 190 °C
+  - title: Bake the soufflé
     text: Bake at 190 °C for 25 minutes and serve immediately.
     photo: 06-sufle-stapka-6.webp
 tips:
@@ -135,7 +135,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 2c399786309e4ce5
+  sourceHash: 897ceed5aed10c7a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

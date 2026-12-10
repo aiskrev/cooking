@@ -77,19 +77,19 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 200 g spaghetti
+      - name: spaghetti
         amount: 200
         unit: g
         scale: true
-      - name: 100 g grated pecorino romano
+      - name: grated pecorino romano
         amount: 100
         unit: g
         scale: true
-      - name: 2 tsp coarsely ground black pepper
+      - name: coarsely ground black pepper
         amount: 2
         unit: tsp
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -119,7 +119,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 1d91b8bf41e9c39c
+  sourceHash: 273d2f11161ccf5b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -168,14 +168,14 @@ steps:
     time: 20
     photo: 05-kartof-stapka-5.webp
   - title: Yeast and broth
-    text: Toast the yeast gently until it develops nutty bread aromas. Thoroughly clean the potato skins, roast with onion, add stock and simmer gently. Strain extremely finely.
+    text: Toast the yeast gently until it develops nutty bread aromas. Thoroughly clean the potato skins, roast with onion, add stock and simmer gently. Strain very finely.
     time: 35
     photo: 06-kartof-stapka-6.webp
   - title: Serve
-    text: Place a small amount of purée on the plate and position the fondant potato on top. Add buttermilk, toasted yeast and chives. Pour the clear broth around the potato.
+    text: Place a small amount of purée on the plate and set the fondant potato on top. Add buttermilk, toasted yeast and chives. Pour the clear broth around the potato.
     photo: 07-kartof-stapka-7.webp
 tips:
-  - The potato is the protagonist here. Do not bury it beneath garnishes competing for attention.
+  - The potato is the focus here – do not bury it under garnishes that distract from it.
   - Waxy varieties hold their shape better than floury ones.
 mistakes:
   - A floury potato – the fondant falls apart.
@@ -187,7 +187,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "2ffb4ba57710e0db"
+  sourceHash: "609bb7c34fe326b6"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

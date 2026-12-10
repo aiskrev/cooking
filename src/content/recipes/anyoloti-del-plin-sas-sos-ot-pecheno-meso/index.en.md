@@ -79,37 +79,37 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 300 g 00 flour
+      - name: 00 flour
         amount: 300
         unit: g
         scale: true
-      - name: 3 eggs
+      - name: eggs
         amount: 3
         scale: true
-      - name: 300 g roast veal and pork
+      - name: roast veal and pork
         amount: 300
         unit: g
         scale: true
-      - name: 100 g braised cabbage
+      - name: braised cabbage
         amount: 100
         unit: g
         scale: true
-      - name: 60 g Parmesan
+      - name: Parmesan
         amount: 60
         unit: g
         scale: true
-      - name: 1 egg for the filling
+      - name: egg for the filling
         amount: 1
         scale: true
-      - name: 80 g butter
+      - name: butter
         amount: 80
         unit: g
         scale: true
-      - name: 150 ml roasting juices
+      - name: roasting juices
         amount: 150
         unit: ml
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -140,7 +140,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 05e3840038ade79d
+  sourceHash: 07c3fba26f8dae63
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

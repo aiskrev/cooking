@@ -1,0 +1,12 @@
+[
+ {"batch":"E13","slug":"pecheno-tselinovo-kori-s-gubi-i-tryufel","lang":"bg","field":"intro","before":"с нежна коремна консистенция","after":"с нежна, почти месеста консистенция","reason":"wrong word „коремна“; EN 'almost meaty'"},
+ {"batch":"E13","slug":"pecheno-tselinovo-kori-s-gubi-i-tryufel","lang":"bg","field":"steps[4].text","before":"къркайте","after":"къкрете","reason":"typo"},
+ {"batch":"E13","slug":"pecheno-tselinovo-kori-s-gubi-i-tryufel","lang":"bg","field":"ingredients.name","before":"      - name: \"резен магданоз\"","after":"      - name: \"нарязан магданоз\"","check":"нарязан магданоз","reason":"wrong word „резен“ (EN 'chopped parsley'); amount unchanged"},
+ {"batch":"E13","slug":"petel-vav-vino-kok-o-ven","lang":"bg","field":"description","before":"description: \"Пилешките бутчета се запечват","after":"description: \"Пилешките бутчета се запичат","check":"Пилешките бутчета се запичат","reason":"non-standard verb form „запечват“"},
+ {"batch":"E13","slug":"petel-vav-vino-kok-o-ven","lang":"bg","field":"intro","before":"intro: \"Пилешките бутчета се запечват","after":"intro: \"Пилешките бутчета се запичат","check":"Пилешките бутчета се запичат","reason":"non-standard verb form „запечват“"},
+ {"batch":"E13","slug":"pile-ala-kachatora","lang":"bg","field":"description","before":"description: \"Пилешките бутчета се запечат","after":"description: \"Пилешките бутчета се запичат","check":"Пилешките бутчета се запичат","reason":"wrong verb form „запечат“"},
+ {"batch":"E13","slug":"pile-ala-kachatora","lang":"bg","field":"intro","before":"intro: \"Пилешките бутчета се запечат","after":"intro: \"Пилешките бутчета се запичат","check":"Пилешките бутчета се запичат","reason":"wrong verb form „запечат“"},
+ {"batch":"E13","slug":"pile-ala-kachatora","lang":"bg","field":"intro","before":"Сосът се свежда до гъста глазура","after":"Сосът се редуцира до гъста глазура","reason":"calque „свежда“"},
+ {"batch":"E13","slug":"pile-ala-kachatora","lang":"bg","field":"steps[5].title","before":"  - title: \"Свийте соса до гъстота\"","after":"  - title: \"Сгъстете соса\"","check":"Сгъстете соса","reason":"calque „свийте“"},
+ {"batch":"E13","slug":"pile-ala-kachatora","lang":"bg","field":"steps[5].text","before":"    text: \"Свийте соса до гъстота и полейте","after":"    text: \"Сгъстете соса и полейте","check":"Сгъстете соса и полейте","reason":"calque „свийте“"}
+]

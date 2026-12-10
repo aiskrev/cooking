@@ -104,48 +104,48 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 2 black cod fillets, 160 g each
+      - name: black cod fillets, 160 g each
         amount: 2
         scale: true
-      - name: 100 g white miso
+      - name: white miso
         amount: 100
         unit: g
         scale: true
-      - name: 3 tbsp sake
+      - name: sake
         amount: 3
         unit: tbsp
         scale: true
-      - name: 2 tbsp mirin
+      - name: mirin
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 tbsp sugar
+      - name: sugar
         amount: 1
         unit: tbsp
         scale: true
-      - name: 200 g daikon
+      - name: daikon
         amount: 200
         unit: g
         scale: true
-      - name: 500 ml water
+      - name: water
         amount: 500
         unit: ml
         scale: true
-      - name: 10 g kombu
+      - name: kombu
         amount: 10
         unit: g
         scale: true
-      - name: 15 g bonito flakes
+      - name: bonito flakes
         amount: 15
         unit: g
         scale: true
-      - name: 1 tsp light soy sauce
+      - name: light soy sauce
         amount: 1
         unit: tsp
         scale: true
       - name: yuzu zest
         scale: false
-      - name: 1 spring onion
+      - name: spring onion
         amount: 1
         unit: sprig
         scale: true

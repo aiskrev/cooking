@@ -79,41 +79,41 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 2 lobsters
+      - name: lobsters
         amount: 2
         scale: true
-      - name: 50 ml cognac
+      - name: cognac
         amount: 50
         unit: ml
         scale: true
-      - name: 100 ml white wine
+      - name: white wine
         amount: 100
         unit: ml
         scale: true
-      - name: 200 ml cream
+      - name: cream
         amount: 200
         unit: ml
         scale: true
-      - name: 2 tbsp mustard
+      - name: mustard
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 shallot
+      - name: shallot
         amount: 1
         scale: true
-      - name: 1 sprig of tarragon
+      - name: tarragon
         amount: 1
         unit: sprig
         scale: true
-      - name: 60 g butter
+      - name: butter
         amount: 60
         unit: g
         scale: true
-      - name: 60 g grated Gruyère
+      - name: grated Gruyère
         amount: 60
         unit: g
         scale: true
-      - name: 1 egg yolk
+      - name: egg yolk
         amount: 1
         scale: true
 steps:
@@ -123,16 +123,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-omar-stapka-2.webp
-  - title: Boil the lobsters for 8 minutes
+  - title: Boil the lobsters
     text: Boil the lobsters for 8 minutes, halve them and remove the meat.
     photo: 03-omar-stapka-3.webp
-  - title: Fry the shallot
+  - title: Make the sauce
     text: Fry the shallot, add the cognac and wine and thicken with the cream and mustard.
     photo: 04-omar-stapka-4.webp
-  - title: Mix the meat
+  - title: Fill the shells
     text: Mix the meat with the sauce and fill the shells.
     photo: 05-omar-stapka-5.webp
-  - title: Sprinkle with cheese
+  - title: Bake
     text: Sprinkle with cheese and bake until golden.
     photo: 06-omar-stapka-6.webp
 tips:
@@ -144,7 +144,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 399e01aeaa7c652a
+  sourceHash: 78069ea125d2345a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

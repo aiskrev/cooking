@@ -78,39 +78,39 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 800 g mixed white fish
+      - name: mixed white fish
         amount: 800
         unit: g
         scale: true
-      - name: 200 g prawns
+      - name: prawns
         amount: 200
         unit: g
         scale: true
-      - name: 2 potatoes
+      - name: potatoes
         amount: 2
         scale: true
-      - name: 1 fennel bulb
+      - name: fennel bulb
         amount: 1
         scale: true
-      - name: 2 tomatoes
+      - name: tomatoes
         amount: 2
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 1 g saffron
+      - name: saffron
         amount: 1
         unit: g
         scale: true
-      - name: 2 egg yolks
+      - name: egg yolks
         amount: 2
         scale: true
-      - name: 1 garlic clove
+      - name: garlic
         amount: 1
         unit: clove
         scale: true
-      - name: 4 slices of bread
+      - name: bread
         amount: 4
         unit: slice
         scale: true
@@ -143,7 +143,7 @@ allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: 823a0180c8c87355
+  sourceHash: 5cf4416026f7720f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

@@ -79,41 +79,41 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 300 g 00 flour
+      - name: 00 flour
         amount: 300
         unit: g
         scale: true
-      - name: 3 eggs
+      - name: eggs
         amount: 3
         scale: true
-      - name: 400 g minced meat
+      - name: minced meat
         amount: 400
         unit: g
         scale: true
-      - name: 80 g pancetta
+      - name: pancetta
         amount: 80
         unit: g
         scale: true
-      - name: 1 carrot
+      - name: carrot
         amount: 1
         scale: true
-      - name: 1 celery stalk
+      - name: celery stalk
         amount: 1
         unit: sprig
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 100 ml white wine
+      - name: white wine
         amount: 100
         unit: ml
         scale: true
-      - name: 2 tbsp tomato purée
+      - name: tomato purée
         amount: 2
         unit: tbsp
         scale: true
-      - name: 60 g Parmesan
+      - name: Parmesan
         amount: 60
         unit: g
         scale: true
@@ -130,10 +130,10 @@ steps:
   - title: Pour in the wine
     text: Pour in the wine and tomato purée and cook over low heat for 2½ hours.
     photo: 04-talyatele-stapka-4.webp
-  - title: Knead
+  - title: Make the tagliatelle
     text: Knead, roll and cut the egg dough into tagliatelle.
     photo: 05-talyatele-stapka-5.webp
-  - title: Cook the pasta for 3 minutes
+  - title: Cook the pasta
     text: Cook the pasta for 3 minutes and toss it in the ragù with Parmesan.
     photo: 06-talyatele-stapka-6.webp
 tips:
@@ -146,7 +146,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 91cd8acead0391ce
+  sourceHash: e21078438a032fdb
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

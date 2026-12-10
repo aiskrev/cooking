@@ -1,7 +1,7 @@
 ---
 title: Caramelised Endive with Roquefort, Walnut, Pear and Endive Jus
 description: Belgian endive caramelised cut-side down and braised in butter and stock, with Roquefort cream, toasted walnuts, fresh pear and endive jus.
-intro: Endive bitterness softens through deep caramelisation while Roquefort and walnut provide saline and roasted richness. Fresh pear supplies the sweetness needed to finish the balance.
+intro: Endive bitterness softens through deep caramelisation while Roquefort and walnut add salty, toasted richness. Fresh pear adds sweetness and completes the balance.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -140,7 +140,7 @@ steps:
     time: 15
     photo: 06-karamelizirana-stapka-6.webp
   - title: Serve
-    text: Position the caramelised endive with small dots of Roquefort cream, fresh pear and walnut. Finish with endive jus.
+    text: Place the caramelised endive with small dots of Roquefort cream, fresh pear and walnut. Finish with endive jus.
     photo: 07-karamelizirana-stapka-7.webp
 tips:
   - Roquefort is powerful. A few grams too many can turn the endive into a garnish for the cheese.
@@ -156,7 +156,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "ed16de0d531d7aea"
+  sourceHash: "3fb4a57f1a388fe3"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

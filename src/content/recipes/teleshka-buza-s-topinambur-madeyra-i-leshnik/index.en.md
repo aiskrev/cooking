@@ -1,7 +1,7 @@
 ---
 title: Braised Veal Cheek with Jerusalem Artichoke, Madeira & Hazelnut
-description: Slow-braised veal cheek is pressed and glazed to a polished lacquer. Jerusalem artichoke contributes sweet earthy depth, Madeira richness and toasted hazelnut crisp contrast.
-intro: Slow-braised veal cheek is pressed and glazed to a polished lacquer. Jerusalem artichoke contributes sweet earthy depth, Madeira richness and toasted hazelnut crisp contrast.
+description: Slow-braised veal cheek is pressed and glazed to a glossy, almost lacquered finish. Jerusalem artichoke brings a sweet, earthy note, Madeira a sweet depth and toasted hazelnut a crisp contrast.
+intro: Slow-braised veal cheek is pressed and glazed to a glossy, almost lacquered finish. Jerusalem artichoke brings a sweet, earthy note, Madeira a sweet depth and toasted hazelnut a crisp contrast.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
 status: reconstruction
@@ -101,7 +101,7 @@ ingredients:
       - name: shallot
         amount: 1
         scale: true
-      - name: garlic cloves
+      - name: garlic
         amount: 2
         unit: clove
         scale: true
@@ -138,7 +138,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 10a3726d65e1a1f3
+  sourceHash: c06ce1187939bfc0
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -80,40 +80,40 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 400 g pork belly
+      - name: pork belly
         amount: 400
         unit: g
         scale: true
-      - name: 300 g minced pork
+      - name: minced pork
         amount: 300
         unit: g
         scale: true
-      - name: 200 g rice noodles
+      - name: rice noodles
         amount: 200
         unit: g
         scale: true
-      - name: 4 tbsp fish sauce
+      - name: fish sauce
         amount: 4
         unit: tbsp
         scale: true
-      - name: 2 tbsp sugar
+      - name: sugar
         amount: 2
         unit: tbsp
         scale: true
-      - name: 2 limes
+      - name: limes
         amount: 2
         scale: true
-      - name: 3 garlic cloves
+      - name: garlic
         amount: 3
         unit: clove
         scale: true
-      - name: 1 chilli
+      - name: chilli
         amount: 1
         scale: true
-      - name: 1 carrot
+      - name: carrot
         amount: 1
         scale: true
-      - name: 1 bunch of fresh herbs
+      - name: fresh herbs
         amount: 1
         unit: bunch
         scale: true
@@ -131,7 +131,7 @@ steps:
     text: Shape meatballs and grill them with the pork belly.
     photo: 04-bun-stapka-4.webp
   - title: Stir the sauce
-    text: Stir the sauce from fish sauce, lime, sugar and water with the carrot.
+    text: Stir together the fish sauce, lime juice, sugar and water for the sauce and add the carrot.
     photo: 05-bun-stapka-5.webp
   - title: Serve with the noodles
     text: Serve with the noodles, herbs and sauce.
@@ -141,7 +141,7 @@ tips:
 allergens: []
 translation:
   status: published
-  sourceHash: 4708694fd68f7f2f
+  sourceHash: c368d5a004607d3a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

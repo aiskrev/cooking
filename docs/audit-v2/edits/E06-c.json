@@ -1,0 +1,14 @@
+[
+ {"batch":"E06","slug":"guzher-sirenesti-kuhnichki","lang":"bg","field":"steps[4].title","before":"  - title: \"Изстискайте топчета върху хартия\"","after":"  - title: \"Оформете топчетата\"","check":"Оформете топчетата","reason":"title copied from the text"},
+ {"batch":"E06","slug":"guzher-sirenesti-kuhnichki","lang":"en","field":"steps[4].title","before":"  - title: Pipe balls onto baking","after":"  - title: Pipe the balls","check":"Pipe the balls","reason":"truncated title"},
+ {"batch":"E06","slug":"hainansko-pile-s-oriz","lang":"bg","field":"steps[2].text","before":"леденоста вода","after":"ледена вода","reason":"typo"},
+ {"batch":"E06","slug":"hainansko-pile-s-oriz","lang":"bg","field":"steps[2].title","before":"  - title: \"Сварете пилето 40 минути\"","after":"  - title: \"Сварете пилето\"","check":"Сварете пилето","reason":"title copied from the text"},
+ {"batch":"E06","slug":"hainansko-pile-s-oriz","lang":"bg","field":"steps[4].title","before":"  - title: \"Пригответе сосовете от джинджифил\"","after":"  - title: \"Пригответе сосовете\"","check":"Пригответе сосовете","reason":"truncated title"},
+ {"batch":"E06","slug":"hainansko-pile-s-oriz","lang":"en","field":"steps[2].title","before":"  - title: Poach the chicken for 40 minutes","after":"  - title: Poach the chicken","check":"Poach the chicken","reason":"title copied from the text"},
+ {"batch":"E06","slug":"hek-s-nahut-pikiyo-chorizo-maslo-i-magdanoz","lang":"bg","field":"intro","before":"Нежният хек остава безупречно бял и сочен,","after":"Нежният хек остава бял и сочен,","reason":"AI-style intensifier"},
+ {"batch":"E06","slug":"hek-s-nahut-pikiyo-chorizo-maslo-i-magdanoz","lang":"bg","field":"steps[3].title","before":"  - title: \"Чоризо масло\"","after":"  - title: \"Масло от чоризо\"","check":"Масло от чоризо","reason":"calque"},
+ {"batch":"E06","slug":"hek-s-nahut-pikiyo-chorizo-maslo-i-magdanoz","lang":"bg","field":"steps[6].text","before":"Поставете нахутеното пюре,","after":"Поставете пюрето от нахут,","reason":"non-existent adjective „нахутеното“"},
+ {"batch":"E06","slug":"hek-s-nahut-pikiyo-chorizo-maslo-i-magdanoz","lang":"bg","field":"temperature","before":"без да запържва.","after":"без да се запържва.","reason":"missing reflexive particle"},
+ {"batch":"E06","slug":"hek-s-nahut-pikiyo-chorizo-maslo-i-magdanoz","lang":"en","field":"steps[2].text","before":"until exceptionally smooth.","after":"until very smooth.","reason":"AI-style word; parity BG „много гладък“"},
+ {"batch":"E06","slug":"hrupkavi-svinski-gardi-s-ananas","lang":"bg","field":"ingredients[5].name","before":"      - name: \"ориз оцет\"","after":"      - name: \"оризов оцет\"","check":"оризов оцет","reason":"grammar; step 4 already says „оризов оцет“"}
+]

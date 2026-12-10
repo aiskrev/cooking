@@ -79,39 +79,39 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 kg beef chuck
+      - name: beef chuck
         amount: 1
         unit: kg
         scale: true
-      - name: 400 ml coconut milk
+      - name: coconut milk
         amount: 400
         unit: ml
         scale: true
-      - name: 6 shallots
+      - name: shallots
         amount: 6
         scale: true
-      - name: 4 garlic cloves
+      - name: garlic
         amount: 4
         unit: clove
         scale: true
-      - name: 1 ginger root
+      - name: ginger root
         amount: 1
         scale: true
-      - name: 2 lemongrass stalks
+      - name: lemongrass stalks
         amount: 2
         unit: sprig
         scale: true
-      - name: 4 dried chillies
+      - name: dried chillies
         amount: 4
         scale: true
-      - name: 2 tbsp tamarind
+      - name: tamarind
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 cinnamon stick
+      - name: cinnamon stick
         amount: 1
         scale: true
-      - name: 2 lime leaves
+      - name: lime leaves
         amount: 2
         scale: true
 steps:
@@ -130,7 +130,7 @@ steps:
   - title: Add the meat
     text: Add the meat and coconut milk and cook for 2 hours over low heat.
     photo: 05-govezhdo-stapka-5.webp
-  - title: Continue until the liquid
+  - title: Cook off the liquid
     text: Continue until the liquid cooks away and the meat darkens.
     photo: 06-govezhdo-stapka-6.webp
 tips:
@@ -140,7 +140,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 2c82c81a8ab39bbe
+  sourceHash: ac6ba06f490b5ab9
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

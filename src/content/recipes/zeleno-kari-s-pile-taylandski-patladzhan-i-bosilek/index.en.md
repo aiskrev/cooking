@@ -67,43 +67,43 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 400 g chicken breast
+      - name: chicken breast
         amount: 400
         unit: g
         scale: true
-      - name: 400 ml coconut milk
+      - name: coconut milk
         amount: 400
         unit: ml
         scale: true
-      - name: 3 tbsp green curry paste
+      - name: green curry paste
         amount: 3
         unit: tbsp
         scale: true
-      - name: 150 g small aubergines
+      - name: small aubergines
         amount: 150
         unit: g
         scale: true
-      - name: 100 g green peas
+      - name: green peas
         amount: 100
         unit: g
         scale: true
-      - name: 10 Thai basil leaves
+      - name: Thai basil leaves
         amount: 10
         unit: leaf
         scale: true
-      - name: 2 lime leaves
+      - name: lime leaves
         amount: 2
         unit: leaf
         scale: true
-      - name: 2 tbsp fish sauce
+      - name: fish sauce
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 tsp palm sugar
+      - name: palm sugar
         amount: 1
         unit: tsp
         scale: true
-      - name: 2 green chillies
+      - name: green chillies
         amount: 2
         scale: true
 steps:

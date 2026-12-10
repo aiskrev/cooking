@@ -143,7 +143,7 @@ steps:
     text: Cut the celery and shallot and measure the cider and cream.
     photo: 02-midi-stapka-2.webp
   - title: Prepare
-    text: Clean the mussels thoroughly and discard damaged specimens.
+    text: Clean the mussels thoroughly and discard any damaged ones.
     photo: 03-midi-stapka-3.webp
   - title: Open the mussels
     text: Sweat the shallot, add mussels and cider, then cover. Cook only until the shells open. Discard any that remain closed after cooking.
@@ -157,9 +157,9 @@ steps:
     text: Slice the celery finely – some raw, some lightly cooked – and the apple thinly.
     photo: 06-midi-stapka-6.webp
   - title: Serve
-    text: Arrange the mussels with finely sliced raw and lightly cooked celery, thin apple and a controlled amount of emulsion. Finish with lovage oil.
+    text: Arrange the mussels with finely sliced raw and lightly cooked celery, thin apple and a little of the emulsion. Finish with lovage oil.
 tips:
-  - The emulsion should amplify the mussels rather than bury them beneath a sea of foam.
+  - The emulsion should bring out the mussels, not bury them under foam.
   - Taste before salting – the mussel liquor is salty.
 mistakes:
   - Mussels cooked long after opening – they turn rubbery.
@@ -174,7 +174,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "e09164fd3c1846c2"
+  sourceHash: "91c6f4bce7887a04"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

@@ -1,7 +1,7 @@
 ---
 title: Lobster Mushroom with Sweet Corn, Smoked Egg Yolk, Toasted Yeast and Mushroom Jus
 description: Deeply seared lobster mushroom on corn purée with charred kernels, smoked yolk, toasted yeast and a reduced mushroom jus.
-intro: Lobster mushroom takes the role of the principal protein through dense texture and deep caramelisation. Sweet corn softens its umami character while smoked yolk and toasted yeast add savoury concentration.
+intro: Lobster mushroom takes the place of meat on the plate – it has a dense texture and caramelises deeply. Sweet corn softens its umami character while smoked yolk and toasted yeast add savoury concentration.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
 status: reconstruction
@@ -182,11 +182,11 @@ steps:
     cue: The purée is smooth and velvety, and the kernels are golden with dark spots.
     photo: 04-omarova-stapka-4.webp
   - title: Mushroom jus and yeast
-    text: Reduce mushroom stock with shallot and thyme. Toast yeast gently until bread-like and nutty. Use pasteurised yolks for the soft smoked element.
+    text: Reduce mushroom stock with shallot and thyme. Toast yeast gently until bread-like and nutty. Use pasteurised yolks for the smoked yolk.
     cue: The jus coats the spoon and the yeast is golden and smells of toasted bread.
     photo: 05-omarova-stapka-5.webp
   - title: Cook and serve
-    text: Sear the mushrooms aggressively until caramelised. Arrange over corn purée and add yolk, toasted yeast, charred kernels and mushroom jus.
+    text: Sear the mushrooms hard until caramelised. Arrange over corn purée and add yolk, toasted yeast, charred kernels and mushroom jus.
     cue: The edges are deep golden and crisp, and the inside stays dense and juicy.
     time: 8
     photo: 06-omarova-stapka-6.webp
@@ -204,7 +204,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: cfd332f0401bb03e
+  sourceHash: bbd3efc766359a0b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

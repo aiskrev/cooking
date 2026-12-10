@@ -1,7 +1,7 @@
 ---
 title: Plum with Sake, Shiso, Almond and Soured Cream
 description: Roasted plums and plums poached in sake syrup, almond praline, soured-cream ice cream and finely sliced shiso.
-intro: Roasted plum offers concentrated sweetness while poached fruit retains juice and structure. Sake and shiso provide delicate Japanese aroma and almond and soured cream bring richness.
+intro: The roasted plum gives a concentrated sweetness, while the poached fruit keeps its juice and shape. Sake and shiso add a delicate Japanese aroma, and the almonds and soured cream bring richness.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -125,7 +125,7 @@ steps:
     text: Divide the plums, measure the sake and sugar and prepare the almonds and cream.
     photo: 02-sliva-stapka-2.webp
   - title: Roasted plums
-    text: Halve four plums, sprinkle lightly with sugar and roast until concentrated while maintaining structure.
+    text: Halve four plums, sprinkle lightly with sugar and roast until their flavour concentrates but they keep their shape.
     cue: The plums are caramelised on the cut side but have not collapsed.
     time: 20
     photo: 03-sliva-stapka-3.webp
@@ -141,7 +141,7 @@ steps:
     text: Arrange the roasted and poached plums, almond praline and ice cream. Add a little sake syrup and very finely sliced shiso.
     photo: 06-sliva-stapka-6.webp
 tips:
-  - Shiso should contribute aroma rather than resemble a green salad piled over dessert.
+  - The shiso should add aroma, not look like a green salad piled on the dessert.
   - Slice the shiso at the last moment – it darkens quickly.
 mistakes:
   - Roasting too long – the plums lose their shape.
@@ -154,7 +154,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "2a01763cbaef6f9a"
+  sourceHash: "acbb9bfb9528364a"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

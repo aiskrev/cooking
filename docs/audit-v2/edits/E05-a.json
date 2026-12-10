@@ -1,0 +1,13 @@
+[
+ {"batch":"E05","slug":"file-ot-divech-s-shvedska-ryapa-borovinki-i-hvoyna","lang":"bg","field":"steps[7].title","before":"  - title: \"Нарежете и аранжирайте\"","after":"  - title: \"Нарежете и подредете\"","check":"Нарежете и подредете","reason":"calque „аранжирайте“"},
+ {"batch":"E05","slug":"fo-bo-vietnamska-govezhda-supa","lang":"bg","field":"ingredients[4].name","before":"      - name: \"канела\"","after":"      - name: \"канелена пръчка\"","check":"канелена пръчка","reason":"„1 канела“ is unclear; EN 'cinnamon stick'; amount unchanged"},
+ {"batch":"E05","slug":"fo-bo-vietnamska-govezhda-supa","lang":"bg","field":"steps[3].title","before":"  - title: \"Варете ги 4 часа\"","after":"  - title: \"Варете бульона\"","check":"Варете бульона","reason":"title copied from the text"},
+ {"batch":"E05","slug":"fo-bo-vietnamska-govezhda-supa","lang":"bg","field":"steps[4].title","before":"  - title: \"Прецедете бульона и сварете\"","after":"  - title: \"Прецедете бульона и сварете фидето\"","check":"Прецедете бульона и сварете фидето","reason":"truncated title"},
+ {"batch":"E05","slug":"fo-bo-vietnamska-govezhda-supa","lang":"bg","field":"steps[5].title","before":"  - title: \"Покрийте с тънко нарязано\"","after":"  - title: \"Сервирайте\"","check":"Сервирайте","reason":"truncated title"},
+ {"batch":"E05","slug":"fo-bo-vietnamska-govezhda-supa","lang":"en","field":"steps[3].title","before":"  - title: Simmer them for 4","after":"  - title: Simmer the broth","check":"Simmer the broth","reason":"truncated title"},
+ {"batch":"E05","slug":"fo-bo-vietnamska-govezhda-supa","lang":"en","field":"steps[4].title","before":"  - title: Strain the broth","after":"  - title: Strain the broth and cook the noodles","check":"Strain the broth and cook the noodles","reason":"mirrors BG"},
+ {"batch":"E05","slug":"fo-bo-vietnamska-govezhda-supa","lang":"en","field":"steps[5].title","before":"  - title: Top with thinly sliced","after":"  - title: Serve","check":"Serve","reason":"truncated title"},
+ {"batch":"E05","slug":"fuagra-s-smokini-i-leshnitsi","lang":"bg","field":"steps[1].title","before":"  - title: \"Подгответе плота\"","after":"  - title: \"Нарежете\"","check":"Нарежете","reason":"„плот“ (counter) is a calque; the step only slices"},
+ {"batch":"E05","slug":"fuagra-s-smokini-i-leshnitsi","lang":"en","field":"steps[1].title","before":"  - title: Prepare the counter","after":"  - title: Slice","check":"Slice","reason":"mirrors BG"},
+ {"batch":"E05","slug":"galub-s-grah-i-lukcheta-po-frenski","lang":"bg","field":"steps[3].title","before":"  - title: \"Догответе във фурната 8\"","after":"  - title: \"Догответе във фурната\"","check":"Догответе във фурната","reason":"truncated title"}
+]

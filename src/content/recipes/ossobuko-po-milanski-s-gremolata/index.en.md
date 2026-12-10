@@ -78,44 +78,44 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 4 cross-cut veal shanks
+      - name: cross-cut veal shanks
         amount: 4
         scale: true
-      - name: 3 tbsp flour
+      - name: flour
         amount: 3
         unit: tbsp
         scale: true
-      - name: 60 g butter
+      - name: butter
         amount: 60
         unit: g
         scale: true
-      - name: 1 carrot
+      - name: carrot
         amount: 1
         scale: true
-      - name: 1 celery stalk
+      - name: celery stalk
         amount: 1
         unit: sprig
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 200 ml white wine
+      - name: white wine
         amount: 200
         unit: ml
         scale: true
-      - name: 400 ml veal stock
+      - name: veal stock
         amount: 400
         unit: ml
         scale: true
-      - name: 1 lemon
+      - name: lemon
         amount: 1
         scale: true
-      - name: 1 bunch of parsley
+      - name: parsley
         amount: 1
         unit: bunch
         scale: true
-      - name: 1 garlic clove
+      - name: garlic
         amount: 1
         unit: clove
         scale: true
@@ -126,13 +126,13 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-ossobuko-stapka-2.webp
-  - title: Dredge the pieces
+  - title: Sear the meat
     text: Dredge the pieces in flour and sear them on both sides in butter.
     photo: 03-ossobuko-stapka-3.webp
-  - title: Add the chopped vegetables
+  - title: Sweat the vegetables
     text: Add the chopped vegetables and sweat them for 5 minutes.
     photo: 04-ossobuko-stapka-4.webp
-  - title: Pour in the wine
+  - title: Braise the meat
     text: Pour in the wine and stock and cook covered for 2½ hours over low heat.
     photo: 05-ossobuko-stapka-5.webp
   - title: Strain the sauce
@@ -147,7 +147,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 32b2da0c01e028df
+  sourceHash: 9ff03311426e0e17
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

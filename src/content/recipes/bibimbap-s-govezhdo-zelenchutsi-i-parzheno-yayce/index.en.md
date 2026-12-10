@@ -79,51 +79,51 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 250 g cooked rice
+      - name: cooked rice
         amount: 250
         unit: g
         scale: true
-      - name: 150 g beef, cut into thin strips
+      - name: beef, cut into thin strips
         amount: 150
         unit: g
         scale: true
-      - name: 100 g spinach
+      - name: spinach
         amount: 100
         unit: g
         scale: true
-      - name: 100 g soybean sprouts
+      - name: soybean sprouts
         amount: 100
         unit: g
         scale: true
-      - name: 1 carrot
+      - name: carrot
         amount: 1
         scale: true
-      - name: 1 courgette
+      - name: courgette
         amount: 1
         scale: true
-      - name: 4 shiitake mushrooms
+      - name: shiitake mushrooms
         amount: 4
         scale: true
-      - name: 2 eggs
+      - name: eggs
         amount: 2
         scale: true
-      - name: 2 tbsp gochujang
+      - name: gochujang
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 tbsp soy sauce
+      - name: soy sauce
         amount: 1
         unit: tbsp
         scale: true
-      - name: 1 tbsp sesame oil
+      - name: sesame oil
         amount: 1
         unit: tbsp
         scale: true
-      - name: 1 garlic clove
+      - name: garlic
         amount: 1
         unit: clove
         scale: true
-      - name: 1 tsp sesame seeds
+      - name: sesame seeds
         amount: 1
         unit: tsp
         scale: true
@@ -153,7 +153,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: cc9fa17d9123d665
+  sourceHash: 9af799c3fdd850d1
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

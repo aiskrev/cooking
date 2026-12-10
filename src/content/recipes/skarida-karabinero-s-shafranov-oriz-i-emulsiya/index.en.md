@@ -85,7 +85,7 @@ mise:
   - Soak the saffron in warm water for 15 minutes.
   - Cube the butter for the emulsion and keep it cold.
   - Get an ice bath ready for the prawns after cleaning.
-technique: Separating the heads and shells, a quick sear in butter, flambéing with brandy, extracting flavour from the heads, mounting with cold butter, and a pan rice with saffron.
+technique: Separating the heads and shells, a quick sear in butter, flambéing with brandy, extracting flavour from the heads, whisking in cold butter, and a pan rice with saffron.
 temperature: The prawns are seared over high heat for 1–2 minutes a side, until the flesh is opaque and reaches 60–63 °C at the core. The emulsion is finished at 70–80 °C without boiling. The rice simmers for 16–18 minutes.
 balance: Tomato heightens the sweetness of the prawn, brandy gives depth and saffron colour and aroma. Salt goes in at the end, because the emulsion is concentrated.
 ingredients:
@@ -216,7 +216,7 @@ steps:
     text: Halve the tomatoes, dress them with olive oil, season and sear them for a minute in the same pan.
     time: 2
   - title: Plate
-    text: Pour 2–3 spoonfuls of emulsion into a shallow bowl. Shape a small mound of saffron rice in the centre, lean the prawn against it and add the tomatoes and basil leaves.
+    text: Pour 2–3 spoonfuls of emulsion into a deep plate. Shape a small mound of saffron rice in the centre, lean the prawn against it and add the tomatoes and basil leaves.
     photo: 07-skarida-stapka-8.webp
   - title: Finish
     text: Place the prawn with tweezers, adjust the garnishes and serve at once.
@@ -233,7 +233,7 @@ substitutions:
   - Instead of carabineros – large tiger prawns with heads.
   - Instead of bomba – risotto rice.
   - Instead of fish stock – a stock made from the prawn shells.
-plating: "A pale shallow bowl: an orange pool of emulsion, a small mound of saffron rice in the centre, the prawn curved around the rice, two or three tomato halves and basil leaves."
+plating: "A pale deep plate: an orange pool of emulsion, a small mound of saffron rice in the centre, the prawn curved around the rice, two or three tomato halves and basil leaves."
 serving: "At once, hot. Good non-alcoholic pairings: chilled chamomile tea with orange peel, or sparkling water with citrus."
 storage: Does not keep once assembled. The emulsion keeps in the refrigerator for up to 1 day and is reheated gently while whisking.
 allergens:
@@ -242,7 +242,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "43b2be33a386b511"
+  sourceHash: "b2d6c427cb20e794"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-24

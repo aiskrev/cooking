@@ -79,34 +79,34 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 2 eel fillets, 150 g each
+      - name: eel fillets, 150 g each
         amount: 2
         scale: true
-      - name: 300 g sushi rice
+      - name: sushi rice
         amount: 300
         unit: g
         scale: true
-      - name: 3 tbsp soy sauce
+      - name: soy sauce
         amount: 3
         unit: tbsp
         scale: true
-      - name: 3 tbsp mirin
+      - name: mirin
         amount: 3
         unit: tbsp
         scale: true
-      - name: 2 tbsp sake
+      - name: sake
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 tbsp sugar
+      - name: sugar
         amount: 1
         unit: tbsp
         scale: true
-      - name: 1 tsp sansho
+      - name: sansho
         amount: 1
         unit: tsp
         scale: true
-      - name: 1 spring onion
+      - name: spring onion
         amount: 1
         unit: sprig
         scale: true

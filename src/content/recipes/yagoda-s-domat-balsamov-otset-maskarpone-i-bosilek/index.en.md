@@ -117,16 +117,16 @@ steps:
     text: Measure the ingredients and prepare the equipment.
     photo: 02-yagoda-stapka-2.webp
   - title: Strawberries
-    text: Keep half fresh and macerate the remainder for 15 minutes with light sugar and lemon.
+    text: Keep half fresh and macerate the remainder for 15 minutes with a little sugar and lemon.
     photo: 03-yagoda-stapka-3.webp
   - title: Tomato
-    text: Blanch and peel the tomatoes. Blend some and strain into a clean tomato gel or essence with restrained sweetness.
+    text: Blanch and peel the tomatoes. Blend some and strain into a clean tomato gel or essence lightly sweetened.
     photo: 04-yagoda-stapka-4.webp
   - title: Mascarpone
-    text: Whip mascarpone and cream into a light crémeux. Blend basil with a little neutral oil and strain.
+    text: Whip mascarpone and cream into a light cream. Blend basil with a little neutral oil and strain.
     photo: 05-yagoda-stapka-5.webp
   - title: Serve
-    text: Use strawberries as the anchor, adding only a small amount of tomato. Finish with a mascarpone quenelle, several drops of balsamic and basil oil.
+    text: Arrange the strawberries as the base and add just a little tomato. Finish with a mascarpone quenelle, several drops of balsamic and basil oil.
     photo: 06-yagoda-stapka-6.webp
 tips:
   - The tomato should make the strawberry taste more like strawberry, not turn dessert into a sweet salad.
@@ -134,7 +134,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 12b4cdb6d07647f0
+  sourceHash: 1374221975dfef8f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

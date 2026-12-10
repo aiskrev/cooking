@@ -78,36 +78,36 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 250 ml milk
+      - name: milk
         amount: 250
         unit: ml
         scale: true
-      - name: 40 g butter
+      - name: butter
         amount: 40
         unit: g
         scale: true
-      - name: 40 g flour
+      - name: flour
         amount: 40
         unit: g
         scale: true
-      - name: 4 egg yolks
+      - name: egg yolks
         amount: 4
         scale: true
-      - name: 5 egg whites
+      - name: egg whites
         amount: 5
         scale: true
-      - name: 80 g sugar
+      - name: sugar
         amount: 80
         unit: g
         scale: true
-      - name: 1 orange
+      - name: orange
         amount: 1
         scale: true
-      - name: 30 ml orange liqueur
+      - name: orange liqueur
         amount: 30
         unit: ml
         scale: true
-      - name: 1 vanilla pod
+      - name: vanilla pod
         amount: 1
         scale: true
 steps:
@@ -126,7 +126,7 @@ steps:
   - title: Whisk the whites
     text: Whisk the whites with sugar and fold them in gently.
     photo: 05-sufle-stapka-5.webp
-  - title: Bake in buttered moulds
+  - title: Bake the soufflé
     text: Bake in buttered moulds at 190 °C for 20 minutes.
     photo: 06-sufle-stapka-6.webp
 tips:
@@ -137,7 +137,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 96651dee28e2c31f
+  sourceHash: 1ed7045516b9478e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08
