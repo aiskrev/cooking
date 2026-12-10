@@ -1,0 +1,6 @@
+[
+ {"batch":"E21","slug":"zeleno-kari-s-pile-taylandski-patladzhan-i-bosilek","lang":"bg","field":"steps[4].text","before":"със задушен ориз","after":"с ориз на пара","reason":"„задушен“ means braised; EN 'steamed rice'"},
+ {"batch":"E21","slug":"zelevi-sarmi","lang":"bg","field":"technique","before":"Застройката се темперира с горещ сос, за да не се пресече.","after":"В застройката постепенно се добавя горещ сос, за да не се пресече.","reason":"calque „темперира“"},
+ {"batch":"E21","slug":"zelnik","lang":"en","field":"substitutions[0]","before":"with sorrel, nettle or wood sorrel","after":"with dock, nettle or sorrel","reason":"parity: BG „лапад, коприва или киселец“ (wood sorrel is a different plant)"},
+ {"batch":"E21","slug":"zhabeshki-butcheta-v-bilkovo-maslo-s-pyure-ot-kreson","lang":"bg","field":"technique","before":"беурнуазет (кафяво масло) с каперси и лимон","after":"кафяво масло (beurre noisette) с каперси и лимон","reason":"garbled transliteration"}
+]

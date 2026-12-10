@@ -1,7 +1,7 @@
 ---
 title: Braised Abalone with Kombu, Baby Turnip and Sake
 description: Abalone braised slowly and gently with kombu, ginger, sake and dashi, with glazed baby turnips, daikon and a concentrated aromatic broth.
-intro: Abalone’s naturally dense muscle is softened through slow controlled cooking. Kombu and dashi provide deep umami while baby turnips add clean vegetal sweetness.
+intro: The dense flesh of the abalone softens with slow, careful cooking. Kombu and dashi give a deep umami, and the baby turnips a clean sweetness.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -133,12 +133,12 @@ steps:
     why: The muscle is naturally dense and needs careful cleaning and tenderising.
     photo: 03-zadusheno-stapka-3.webp
   - title: Braise gently
-    text: Combine the cleaned abalone with kombu, ginger, sake and dashi. Cook very gently until tender according to size, avoiding aggressive boiling.
+    text: Combine the cleaned abalone with kombu, ginger, sake and dashi. Cook very gently until tender according to size, without letting it boil hard.
     cue: A knife enters the abalone with slight resistance; the flesh is springy but not rubbery.
     time: 135
     photo: 04-zadusheno-stapka-4.webp
   - title: Turnips and daikon
-    text: Glaze the baby turnips in a little dashi and butter. Keep the daikon as a fine fresh or lightly seasoned component.
+    text: Glaze the baby turnips in a little dashi and butter. Leave the daikon fresh or pickle it lightly.
     time: 12
     photo: 05-zadusheno-stapka-5.webp
   - title: Broth
@@ -149,7 +149,7 @@ steps:
     text: Slice the abalone cleanly across the muscle and arrange with the turnips and daikon. Finish with a small amount of concentrated cooking broth.
     photo: 07-zadusheno-stapka-7.webp
 tips:
-  - Abalone responds well to either very brief or deliberately slow cooking. The indecisive middle ground is where rubbery texture often appears.
+  - Abalone does well with either very brief or very slow cooking. Anything in between usually makes it rubbery.
   - Buy abalone only from a reliable live-seafood supplier.
 mistakes:
   - A hard boil – the muscle tightens and turns rubbery.
@@ -163,7 +163,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "0c7311bd9edd12e8"
+  sourceHash: "17e17ea369188d55"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01
