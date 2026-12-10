@@ -128,11 +128,11 @@ steps:
   - title: Make the purée
     text: Peel and dice the celeriac and simmer in the milk with a pinch of salt for 20–25 minutes. Blend with 30 g butter until smooth.
   - title: Make the sauce
-    text: Reduce the wine with the crushed juniper and thyme by half. Add the stock.
+    text: Reduce the wine with the crushed juniper and thyme by half. Add the stock, the blackberries and the honey and cook until lightly thickened. Strain.
   - title: Sear the loin
     text: Salt the meat and sear in the oil in a hot pan for 8–10 minutes.
   - title: Serve
-    text: Slice the loin.
+    text: Rest the loin, slice it and serve on the purée with the sauce.
 tips:
   - Venison is lean and dries out quickly – take it off early and let it finish while resting.
 allergens:
@@ -141,7 +141,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 27b9440f5ac32579
+  sourceHash: 3505fe0a79424786
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

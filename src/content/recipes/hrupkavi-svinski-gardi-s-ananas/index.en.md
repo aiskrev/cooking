@@ -80,7 +80,7 @@ steps:
   - title: Prepare the skin
     text: Pat the skin dry and prick it densely with a knife. Rub the underside with the five-spice and the skin with the coarse salt and leave uncovered in the fridge for 12 hours.
   - title: Slow roast
-    text: Wipe off the salt.
+    text: Wipe the salt off the skin and roast slowly in a preheated oven until the meat is tender.
   - title: Crisp the skin
     text: Raise the oven to 230 °C and roast for 25–30 minutes more until the skin puffs and crackles.
   - title: Caramelise the pineapple
@@ -93,7 +93,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 9c3e47c890acb3be
+  sourceHash: 8369474eaf91056f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

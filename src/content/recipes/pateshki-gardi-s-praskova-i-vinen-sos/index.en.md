@@ -75,13 +75,13 @@ steps:
   - title: Render the skin
     text: Cook skin-side down in a cold pan over low to medium heat for 12–14 minutes.
   - title: Caramelise the peaches
-    text: Cut the peaches into eighths.
+    text: Cut the peaches into eighths and caramelise them in a pan with the brown sugar and cinnamon until golden.
   - title: Make the sauce
-    text: Soften the finely chopped shallot for 2 minutes.
+    text: Soften the finely chopped shallot for 2 minutes. Pour in the wine and reduce by half, add the stock and rosemary and cook to a light syrup.
   - title: Finish the sauce
     text: Strain and whisk in the cold butter off the heat.
   - title: Serve
-    text: Slice the breasts.
+    text: Slice the breasts and serve with the peaches and the sauce.
 tips:
   - Use ripe but firm peaches – they hold their shape in the hot pan.
 allergens:
@@ -89,7 +89,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 5d17396a9c251dff
+  sourceHash: 0a515a58aa494da6
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

@@ -129,7 +129,7 @@ steps:
     text: Measure the stock and butter and prepare the lemon and pistachios.
     photo: 02-zeleni-stapka-2.webp
   - title: Trim the asparagus
-    text: Trim the woody ends.
+    text: Trim the woody ends of the asparagus and peel the lower part.
     photo: 03-zeleni-stapka-3.webp
   - title: Asparagus
     text: Briefly poach half the spears and strongly sear the remainder in a pan.
@@ -161,7 +161,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "cc40433c48b5ac36"
+  sourceHash: "5d37f9c8cb2ad108"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

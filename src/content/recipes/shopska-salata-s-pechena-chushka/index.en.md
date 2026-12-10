@@ -74,11 +74,11 @@ ingredients:
         scale: false
 steps:
   - title: Cut the vegetables
-    text: Dice the tomatoes and cucumber.
+    text: Dice the tomatoes and cucumber, slice the red onion into thin rings and cut the roasted and green peppers into strips.
   - title: Dress
-    text: Combine the vegetables in a bowl.
+    text: Combine the vegetables in a bowl, season with salt, wine vinegar and sunflower oil and sprinkle with parsley.
   - title: Serve
-    text: Grate the cheese generously on top.
+    text: Grate the cheese generously on top and serve with a hot pepper.
 tips:
   - Salt lightly – the cheese on top brings plenty of salt.
 allergens:
@@ -86,7 +86,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: fca47ef06967ed1b
+  sourceHash: e01de33a1c01236e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

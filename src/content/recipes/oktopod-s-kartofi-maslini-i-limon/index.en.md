@@ -86,16 +86,16 @@ steps:
   - title: Make the dressing
     text: Whisk 4 tbsp olive oil with the lemon juice.
   - title: Char the tentacles
-    text: Cut off the tentacles.
+    text: Cut off the tentacles and char them on a very hot pan or grill until lightly crusted.
   - title: Serve
-    text: Toss the potatoes with the olives.
+    text: Toss the potatoes with the olives, the sliced red onion and the dressing. Add the charred tentacles and sprinkle with the smoked paprika and parsley.
 tips:
   - Cook the octopus without salt – the meat softens more evenly.
 allergens:
   - Molluscs
 translation:
   status: published
-  sourceHash: 87d9ffebbd162779
+  sourceHash: 969a72fc12cb2341
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

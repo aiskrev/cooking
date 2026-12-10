@@ -107,7 +107,7 @@ steps:
   - title: Roll out
     text: Divide the dough into 3 and roll each into a long strip 12 cm wide.
   - title: Fill and roll
-    text: Brush the strips with the butter.
+    text: Brush the strips with the butter, sprinkle with the cheese and roll them up. Coil them in the tin.
   - title: Prove
     text: Leave covered for 30 minutes and brush with the beaten yolk.
   - title: Bake
@@ -120,7 +120,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: c15766661a8558ec
+  sourceHash: a011e8af66ecd371
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02
