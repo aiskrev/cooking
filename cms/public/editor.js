@@ -91,7 +91,7 @@ function chips(label, key, vocabList, hint) {
   const add = () => { const v = input.value.replace(/,/g, '').trim(); if (v && !S.d[key].includes(v)) { S.d[key].push(v); markDirty(); draw(); } input.value = ''; };
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ',') { e.preventDefault(); add(); } });
   input.addEventListener('change', add);
-  box.append(el('label', { for: input.id }, label), input, dl, list, hint ? el('div', { class: 'hint' }, hint) : null);
+  box.append(el('label', { for: input.id }, label), input, dl, list, ...(hint ? [el('div', { class: 'hint' }, hint)] : []));
   draw(); return box;
 }
 /** Световни кухни на рецептата (отделен модул от категориите). Записва се веднага и чака публикуване на сайта като всяка промяна. */
@@ -222,7 +222,7 @@ function steps() {
     const list = el('ol', { class: 'rep-list', 'aria-label': 'Стъпки' });
     S.d.steps.forEach((s, i) => {
       const f = (k, label, tag = 'input', attrs = {}) => {
-        const n = el(tag, attrs); if (tag === 'textarea') n.value = s[k] ?? ''; else n.value = s[k] ?? '';
+        const n = el(tag, tag === 'input' ? { type: 'text', ...attrs } : attrs); if (tag === 'textarea') n.value = s[k] ?? ''; else n.value = s[k] ?? '';
         n.addEventListener('input', () => { s[k] = n.value; markDirty(); });
         return field(label, n);
       };

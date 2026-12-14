@@ -222,6 +222,9 @@ export function bulkApply(ctx, action, list, opts = {}) {
   if (!Array.isArray(list) || !list.length) return fail('Не са избрани рецепти.');
   const uniq = [...new Set(list.map(String))];
   if (uniq.length > BULK_MAX) return fail(`Най-много ${BULK_MAX} рецепти наведнъж.`);
+  // Речникът на категориите се извлича от ВСИЧКИ рецепти – веднъж за цялото действие, не за всяка рецепта (иначе 50 рецепти при 500 отнемат над 20 s).
+  const catName = action === 'category' ? String(opts.category ?? '').trim() : '';
+  const catKnown = !!catName && (opts.allowNew || vocabulary(ctx).categories.some((c) => c.name === catName));
   const results = uniq.map((slug) => {
     let r;
     try {
@@ -230,7 +233,7 @@ export function bulkApply(ctx, action, list, opts = {}) {
       else if (action === 'archive') r = setPublicationState(ctx, slug, 'archived', opts);
       else if (action === 'unpublish') r = setPublicationState(ctx, slug, 'draft', opts);
       else if (action === 'publish') r = setPublicationState(ctx, slug, 'published', opts);
-      else if (action === 'category') r = setCategory(ctx, slug, opts.category, opts);
+      else if (action === 'category') r = catName && !catKnown ? fail(`Категорията „${catName}“ не съществува.`) : setCategory(ctx, slug, catName, { ...opts, allowNew: catKnown });
       else r = moveToCuisine(ctx, slug, String(opts.cuisine ?? ''), { ...opts, add: action === 'cuisine-add' });
     } catch (e) { r = fail('Неочаквана грешка: ' + e.message); }
     return { slug, ok: !!r.ok, error: r.ok ? undefined : r.error };
