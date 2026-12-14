@@ -329,3 +329,54 @@ async function buildAndWait() {
   }
   throw new Error('сглобяването не приключи');
 }
+
+test('резервното копие включва кошчето: след загуба на съдържание и кошче изтрита рецепта се възстановява', async () => {
+  const B = await import('../lib/backup.mjs');
+  const slug = 'za-kopie';
+  fs.mkdirSync(dirOf(slug), { recursive: true });
+  fs.writeFileSync(path.join(dirOf(slug), 'index.md'), '---\ntitle: За копие\ncategory: Супи\npublication: draft\n---\n');
+  const t = L.trashRecipe(ctx, slug, { userId: ownerId, email: 'owner@example.invalid' });
+  assert.equal(t.ok, true, t.error);
+  const { dir } = B.createBackup(ctx, { withContent: true, stamp: '29990101000000' });
+  assert.equal(B.verifyBackup(dir).ok, true);
+  fs.rmSync(L.trashRoot(ctx), { recursive: true, force: true }); // загуба на кошчето (напр. нов сървър)
+  assert.equal(L.listTrashedRecipes(ctx).some((i) => i.slug === slug), false);
+  B.restoreContent(ctx, dir, { recoveryStamp: 'recovery-1' });
+  const item = L.listTrashedRecipes(ctx).find((i) => i.slug === slug);
+  assert.ok(item, 'изтритата рецепта е отново в кошчето');
+  assert.equal(L.restoreRecipe(ctx, item.id, { userId: ownerId, email: 'owner@example.invalid' }).ok, true);
+  assert.equal(hasRecipe(slug), true);
+});
+
+test('сигурност на новите адреси: без вход, без CSRF, без право, обхождане на пътища и XSS в заглавие', async () => {
+  const anon = adminClient(app, { ip: '198.51.100.7' });
+  for (const u of ['/admin/recipes', '/admin/recipes/trash', '/admin/publish']) assert.ok([302, 303, 401, 403].includes((await anon.raw('GET', u, { json: false })).status), 'без вход: ' + u);
+  assert.equal((await anon.raw('GET', '/admin/api/publish/pending')).status, 401);
+  for (const u of ['/admin/api/recipes/bulk', '/admin/api/recipes/supa-a/trash', '/admin/api/recipe-trash/restore', '/admin/api/recipe-trash/purge']) {
+    assert.ok([401, 403].includes((await anon.raw('POST', u, { body: {} })).status), 'без вход POST: ' + u);
+  }
+  const owner = await login('owner@example.invalid');
+  const noCsrf = await owner.raw('POST', '/admin/api/recipes/bulk', { body: { action: 'trash', slugs: ['supa-a'] }, headers: { 'x-csrf-token': 'грешен'.length ? 'bad' : '' } });
+  assert.equal(noCsrf.status, 403, 'без валиден CSRF');
+  assert.equal(hasRecipe('supa-a') || L.listTrashedRecipes(ctx).some((i) => i.slug === 'supa-a'), true);
+  const viewer = await login('viewer-sec@example.invalid', 'viewer');
+  for (const [u, body] of [['/admin/api/recipes/bulk', { action: 'trash', slugs: ['salata-c'] }], ['/admin/api/recipes/bulk', { action: 'archive', slugs: ['salata-c'] }], ['/admin/api/recipes/salata-c/trash', {}], ['/admin/api/recipe-trash/purge', { id: 'x-1', confirm: 'x' }]]) {
+    assert.equal((await viewer.raw('POST', u, { body })).status, 403, 'само преглед: ' + u);
+  }
+  for (const u of ['/admin/media/recipe-trash-thumb/..%2F..%2Fdata/cms.sqlite', '/admin/media/recipe-trash-thumb/za-1234567890123/..%2F..%2Fsecret.key']) {
+    assert.ok([400, 404, 415].includes((await owner.raw('GET', u, { json: false })).status), 'обхождане на път: ' + u);
+  }
+  for (const id of ['../..', '..\\..', 'supa-a/../../x']) {
+    const r = await owner.raw('POST', '/admin/api/recipe-trash/restore', { body: { id } });
+    assert.ok(r.status >= 400 || r.data?.ok === false || r.data?.results?.every((x) => !x.ok), 'възстановяване с лош идентификатор: ' + id + ' ' + JSON.stringify(r.data));
+  }
+  const evil = 'xss-probe';
+  const bad = '<img src=x onerror=alert(1)>';
+  fs.mkdirSync(dirOf(evil), { recursive: true });
+  fs.writeFileSync(path.join(dirOf(evil), 'index.md'), `---\ntitle: '${bad}'\ncategory: '${bad}'\npublication: draft\n---\n`);
+  const pageHtml = async (u) => (await (await owner.raw('GET', u, { json: false })).res.text());
+  assert.ok(!(await pageHtml('/admin/recipes?q=xss-probe')).includes(bad), 'списък: заглавието е екранирано');
+  assert.equal(L.trashRecipe(ctx, evil, { userId: ownerId, email: 'owner@example.invalid' }).ok, true);
+  assert.ok(!(await pageHtml('/admin/recipes/trash')).includes(bad), 'кошче: екранирано');
+  assert.ok(!(await pageHtml('/admin/publish')).includes(bad), 'публикуване: екранирано');
+});

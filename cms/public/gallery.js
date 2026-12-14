@@ -451,7 +451,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
         fig, badges,
         el('div', { class: 'vmeta muted small' }, [inf?.width ? `${inf.width}×${inf.height}` : null, inf?.bytes ? fmtSize(inf.bytes) : null].filter(Boolean).join(' · ') || ' '),
         el('div', { class: 'vacts' },
-          act(r.cover && S.d.cover === f ? '★' : '☆', 'Заглавна', () => makeCover(f), { 'aria-label': r.cover && S.d.cover === f ? `Снимка ${i + 1} е заглавната` : `Направи снимка ${i + 1} заглавна`, 'aria-pressed': String(!!(r.cover && S.d.cover === f)) }),
+          act(r.cover && S.d.cover === f ? '★' : '☆', 'Заглавна', () => makeCover(f), { 'aria-label': r.cover && S.d.cover === f ? `Заглавна: снимка ${i + 1}` : `Направи снимка ${i + 1} заглавна`, 'aria-pressed': String(!!(r.cover && S.d.cover === f)) }),
           act('🗑', 'Изтрий', () => trash([f]), { class: 'vbtn danger', 'aria-label': `Изтрий снимка ${i + 1} (в кошчето, може да се върне)` }),
           act('⋯', 'Още', (e) => moreMenu(f, e.currentTarget), { 'aria-haspopup': 'menu', 'aria-label': `Още действия за снимка ${i + 1}` })));
       grid.append(li);

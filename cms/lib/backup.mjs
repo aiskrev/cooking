@@ -22,6 +22,8 @@ export function createBackup(ctx, { withOriginals = false, withContent = false, 
   fs.chmodSync(path.join(dir, 'secret.key'), 0o600);
   if (withOriginals && fs.existsSync(ctx.paths.originals)) fs.cpSync(ctx.paths.originals, path.join(dir, 'originals'), { recursive: true });
   if (withContent) fs.cpSync(ctx.config.contentDir, path.join(dir, 'content'), { recursive: true });
+  // Кошчето (изтрити рецепти и снимки) е част от възстановимото съдържание: без него възстановяването губи „изтритите, но възстановими“.
+  if (withContent && fs.existsSync(ctx.paths.trash)) fs.cpSync(ctx.paths.trash, path.join(dir, 'trash'), { recursive: true });
   const files = walk(dir).filter((f) => f !== 'manifest.json' && f !== 'secret.key');
   const manifest = { version: 1, createdAt: new Date().toISOString(), withOriginals, withContent, files: Object.fromEntries(files.map((f) => [f, { sha256: sha(path.join(dir, f)), bytes: fs.statSync(path.join(dir, f)).size }])) };
   if (withContent) manifest.recipes = fs.readdirSync(path.join(dir, 'content'), { withFileTypes: true }).filter((e) => e.isDirectory() && fs.existsSync(path.join(dir, 'content', e.name, 'index.md'))).length;
@@ -60,6 +62,8 @@ export function restoreContent(ctx, dir, { recoveryStamp = 'recovery-' + Date.no
   fs.cpSync(ctx.config.contentDir, path.join(rec, 'content'), { recursive: true });
   for (const e of fs.readdirSync(ctx.config.contentDir)) fs.rmSync(path.join(ctx.config.contentDir, e), { recursive: true, force: true });
   fs.cpSync(path.join(dir, 'content'), ctx.config.contentDir, { recursive: true });
+  // Кошчето се допълва (без да трие по-нови записи); по-старите копия нямат папка trash/.
+  if (fs.existsSync(path.join(dir, 'trash'))) fs.cpSync(path.join(dir, 'trash'), ctx.paths.trash, { recursive: true });
   return { recovery: rec };
 }
 
