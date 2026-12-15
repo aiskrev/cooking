@@ -1,9 +1,10 @@
 ---
 title: Beef Bourguignon
-description: "The best-known braise of Burgundy: beef seared to a dark crust and cooked long in red wine with vegetables. Pearl onions, mushrooms and smoked bacon are fried separately and added at the end to keep their shape."
-intro: "The best-known braise of Burgundy: beef seared to a dark crust and cooked long in red wine with vegetables. Pearl onions, mushrooms and smoked bacon are fried separately and added at the end to keep their shape. The sauce is reduced to a glossy glaze."
+description: A classical Burgundian preparation in which deeply browned beef is slowly braised in Burgundy red wine and veal stock until tender and succulent.
+intro: A classical Burgundian preparation in which deeply browned beef is slowly braised in Burgundy red wine and veal stock until tender and succulent. The sauce is developed entirely from the concentrated braising liquor, while separately glazed pearl onions, sautéed mushrooms and crisp bacon retain their individual textures. The finished dish should be deeply vinous yet balanced, with a glossy jus that coats the beef without becoming heavy or overly thick.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -78,72 +79,100 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 800 g beef chuck
-        amount: 800
+      - name: boneless beef shoulder
+        amount: 900
         unit: g
         scale: true
-      - name: 150 g bacon
-        amount: 150
+      - name: thick-cut smoked bacon
+        amount: 180
         unit: g
         scale: true
-      - name: 300 ml red wine
-        amount: 300
+      - name: dry Burgundy red wine
+        amount: 750
         unit: ml
         scale: true
-      - name: 300 ml beef stock
-        amount: 300
+      - name: brown veal stock
+        amount: 400
         unit: ml
         scale: true
-      - name: 2 carrots
-        amount: 2
-        scale: true
-      - name: 12 pearl onions
-        amount: 12
-        scale: true
-      - name: 200 g mushrooms
-        amount: 200
+      - name: pearl onions, peeled
+        amount: 180
         unit: g
         scale: true
-      - name: 2 garlic cloves
-        amount: 2
-        unit: clove
+      - name: small button mushrooms
+        amount: 250
+        unit: g
         scale: true
-      - name: 1 bay leaf
+      - name: carrot
+        amount: 120
+        unit: g
+        scale: true
+      - name: yellow onion
+        amount: 120
+        unit: g
+        scale: true
+      - name: garlic cloves
+        amount: 2
+        scale: true
+      - name: tomato paste
+        amount: 25
+        unit: g
+        scale: true
+      - name: plain flour
+        amount: 20
+        unit: g
+        scale: true
+      - name: neutral oil
+        amount: 20
+        unit: ml
+        scale: true
+      - name: butter
+        amount: 35
+        unit: g
+        scale: true
+      - name: bay leaf
         amount: 1
         scale: true
-      - name: 40 g butter
-        amount: 40
+      - name: thyme sprigs
+        amount: 4
+        scale: true
+      - name: parsley sprigs
+        amount: 6
+        scale: true
+      - name: fine sea salt
+        amount: 8
+        unit: g
+        scale: true
+      - name: freshly ground black pepper
+        amount: 2
         unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Prepare and sear
+    text: "Cut the beef into approximately 5 cm cubes and dry thoroughly with kitchen paper. Cut the bacon into lardons approximately 8 mm thick. Dice the carrot and yellow onion into roughly 1 cm pieces and lightly crush the garlic. Heat a heavy casserole over medium heat. Add the bacon and cook for 5–7 minutes until its fat has rendered and the lardons are golden. Remove and reserve the bacon. Season the beef with 6 g of the salt and the black pepper. If there is not enough rendered bacon fat to form a thin film over the casserole, add the oil. Sear the beef in 3–4 batches over medium-high to high heat for approximately 2 minutes per side. Do not overcrowd the casserole: the objective is a pronounced dark-golden crust, not steaming in released moisture. Remove each browned batch."
     photo: 01-govezhdo-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Build the base and deglaze
+    text: Reduce the heat to medium. Add the carrot and diced onion to the same casserole and cook for 6–8 minutes until they begin to caramelise. Add the garlic for 30 seconds, then add the tomato paste and cook for 2 minutes until it turns brick red. Sprinkle in the flour, stir and cook for another 1 minute. Gradually pour in 250 ml of the wine while scraping all the caramelised fond from the base of the casserole. Allow the wine to simmer steadily for 6–8 minutes, reducing it by approximately half. Add the remaining 500 ml wine and the veal stock. Return the beef and any accumulated juices to the casserole. Add the bay leaf and thyme. The liquid should almost cover the meat.
     photo: 02-govezhdo-stapka-2.webp
-  - title: Sear the cubed meat
-    text: Sear the cubed meat to a dark crust and remove it.
+  - title: Braise and reduce
+    text: Cover the casserole and transfer it to an oven preheated to 160 °C. Braise for 2 hours 30 minutes to 3 hours, checking after the second hour. The beef is ready when a fork enters easily while the individual pieces still retain their shape. Carefully remove the beef. Pass the braising liquid through a fine sieve into a clean saucepan, pressing the aromatic vegetables gently without forcing them through the sieve. Remove excess surface fat. Reduce the liquid uncovered over moderate heat for 12–20 minutes until approximately 450 ml of concentrated, glossy sauce remains. It should lightly coat the back of a spoon without having the texture of a heavily flour-thickened sauce.
     photo: 03-govezhdo-stapka-3.webp
-  - title: Fry the bacon
-    text: Fry the bacon, carrot and garlic and add the wine and stock.
+  - title: Garnishes and final jus
+    text: Melt 15 g butter in a small sauté pan. Add the pearl onions, 100 ml water and the remaining 2 g salt. Cover and cook over low to moderate heat for 10 minutes. Remove the lid and continue cooking for 5–7 minutes until the water evaporates and the onions are tender and lightly glazed. Clean and halve the mushrooms, leaving the smallest ones whole. Heat a wide frying pan thoroughly, add the remaining 20 g butter and sauté the mushrooms for 5–6 minutes without overcrowding. They should be golden and relatively dry on the surface. Return the beef to the reduced jus together with the bacon and reheat very gently for 8–10 minutes. Finally add the pearl onions and mushrooms, turning them carefully only until coated with the sauce. Check the seasoning.
     photo: 04-govezhdo-stapka-4.webp
-  - title: Return the meat
-    text: Return the meat and cook covered for 3 hours at 150 °C.
+  - title: Serve
+    text: "Use well-warmed, wide shallow bowls. Arrange 5–6 pieces of beef in the centre of each serving, placing the pearl onions, mushrooms and bacon around them so that each component remains visible. Spoon approximately 80–90 ml of hot red-wine jus around and partially over the beef without completely submerging the mushrooms or bacon. Finish with finely chopped parsley immediately before serving. Keep the composition clean and focused: the beef is the centrepiece, the garnishes provide rhythm and textural contrast, while the sauce links the elements rather than concealing them."
     photo: 05-govezhdo-stapka-5.webp
-  - title: Fry the onions
-    text: Fry the onions and mushrooms separately, add them to the sauce and serve.
-    photo: 06-govezhdo-stapka-6.webp
 tips:
-  - The deep flavour comes from the dark crust on the meat – sear in small batches so it does not steam.
+  - The two decisive points are achieving genuine browning on the beef and reducing the braising liquor correctly. If the beef releases water, the pan is overcrowded; if the jus is too thin, reduce it separately rather than correcting it with additional flour.
 allergens:
   - Gluten
   - Milk and dairy
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 4697809eaa136c6f
+  sourceHash: 53d362fa938415cf
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

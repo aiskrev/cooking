@@ -1,0 +1,188 @@
+{
+  "slug": "txangurro-po-donostiyski",
+  "photos": {
+    "01-txangurro-stapka-1.webp": {
+      "sourceName": "Spain/Txangurro Preparation in a Professional Kitchen-3.png",
+      "sourceSha256": "e42f4a60313d782c2c495648ab1d884b617597fabb2f6b608038fdc900a5aaa8",
+      "sourceIdx": 45703,
+      "sourceBytes": 2785867,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-txangurro-stapka-2.webp": {
+      "sourceName": "Spain/Seafood Mise en Place with Crab and Leeks-8.png",
+      "sourceSha256": "e40291a625e4ac0fcc831a35eb493a29138bfbd8de88629c2a31e304143ac69b",
+      "sourceIdx": 45706,
+      "sourceBytes": 2981328,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-txangurro-stapka-3.webp": {
+      "sourceName": "Spain/Txangurro Donostiarra en Preparación-11.png",
+      "sourceSha256": "629ce7c9b00013bf08acdcf0fdb6d8817ddcddf135e62e649a029c615dff44e0",
+      "sourceIdx": 45708,
+      "sourceBytes": 2805019,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-txangurro-stapka-4.webp": {
+      "sourceName": "Spain/Golden Crab and Tomato Sauté-15.png",
+      "sourceSha256": "110e79a1e339603eb9aa52704a5674032b7a10b1769a5340eb323848ac84c389",
+      "sourceIdx": 45711,
+      "sourceBytes": 2610976,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-txangurro-stapka-5.webp": {
+      "sourceName": "Spain/Stuffed Crab Shell with Savory Filling-17.png",
+      "sourceSha256": "c3be27675278d3f21b7ae6704b07b4ea2d631bba48138e8f7518b9cb254b0fb1",
+      "sourceIdx": 45713,
+      "sourceBytes": 2478400,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Spain/Rustic Spider Crab Ingredient Spread-1.png",
+      "sourceSha256": "af89c140896676dc2587f85654581f0a35f4639a6c6f1f2edbb13e61bdb2d2f4",
+      "sourceIdx": 45701,
+      "sourceBytes": 3025315,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Spain/Rustic Crab Feast Mise en Place-2.png",
+      "sourceSha256": "6c6e7aafaebc65c1566377ee323d71ad63f567fbad54aff8e31c31f4f6b98965",
+      "sourceIdx": 45702,
+      "sourceBytes": 3116893,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Spain/Spider Crab Mise en Place-5.png",
+      "sourceSha256": "679309dcb514fa9aa3a818eeac7f1b38d58681fa2de1e261ac4f61f3b685ed0f",
+      "sourceIdx": 45704,
+      "sourceBytes": 2987720,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-4.webp": {
+      "sourceName": "Spain/Crab Preparation Mise en Place-6.png",
+      "sourceSha256": "b99c20f478bb188b7056549254ba6640cd491e73bca87e7e45bab493a7a89f0d",
+      "sourceIdx": 45705,
+      "sourceBytes": 2732356,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-5.webp": {
+      "sourceName": "Spain/Spider Crab Mise en Place-9.png",
+      "sourceSha256": "595dc3d0b3577e9e9be22339f82baefac835c579c32c67d2755609d17e0c5d64",
+      "sourceIdx": 45707,
+      "sourceBytes": 2775079,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-6.webp": {
+      "sourceName": "Spain/Sizzling Basque Crab Sofrito-12.png",
+      "sourceSha256": "5622a9d94d1672156cd87612441e95f9d18615e7d41ed0ed08a6ff2bfe363b66",
+      "sourceIdx": 45709,
+      "sourceBytes": 2894205,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-7.webp": {
+      "sourceName": "Spain/Crab, Tomato, and Leek Skillet-14.png",
+      "sourceSha256": "cb6d69730ef5b948f44c9a4616a83b81b89b14de9509663f2c6968575e28574b",
+      "sourceIdx": 45710,
+      "sourceBytes": 2836861,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-8.webp": {
+      "sourceName": "Spain/Golden Breadcrumb-Stuffed Crab Shell-16.png",
+      "sourceSha256": "57d981147a9b2bda36be4f8a9fd547e6762c4cf6993b99d01253dd37941a9a9a",
+      "sourceIdx": 45712,
+      "sourceBytes": 2608195,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-gotovo-yastie.webp": {
+      "sourceName": "Spain/Gourmet Crab Shell with Herb Garnish-18.png",
+      "sourceSha256": "3c38230a0fbe7c64774819f914915834e53a577964ac1d8864b815ec4376ff94",
+      "sourceIdx": 45714,
+      "sourceBytes": 2678706,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-9.webp": {
+      "sourceName": "Spain/Chef Extracting Crab Meat with Mise en Place-4.png",
+      "sourceSha256": "d2233e0dbd2f6260f1742f3609af6ba4cf418821ed3a145ece513270e7886ccf",
+      "sourceIdx": 45759,
+      "sourceBytes": 2706011,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-10.webp": {
+      "sourceName": "Spain/Basque Crab Prep in a Professional Kitchen-7.png",
+      "sourceSha256": "d17462828a4772516bfa2f6af99f85c1cc112fa3a958996433f58e7cee64ec5d",
+      "sourceIdx": 45760,
+      "sourceBytes": 2488746,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "17-dopalnitelen-11.webp": {
+      "sourceName": "Spain/Simmering Rustic Tomato Sofrito-10.png",
+      "sourceSha256": "b5e2e988326a080d1ef37743b1f306e623917c195296d0b9c6d9869b0860605e",
+      "sourceIdx": 45761,
+      "sourceBytes": 2518720,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "18-dopalnitelen-12.webp": {
+      "sourceName": "Spain/Simmering Crab Ragout in Tomato Sauce-13.png",
+      "sourceSha256": "7854165063b72d62e4ad7093d326cd80596465443fe97e3f2cf11d50dc809eac",
+      "sourceIdx": 45762,
+      "sourceBytes": 2545760,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "fb872e7cb7e1d538e1b27becc78abbb254f31cba223e4312224569a69d922fbd",
+  "excludedSources": [],
+  "importedAt": "2026-12-15T00:33:54.498Z"
+}

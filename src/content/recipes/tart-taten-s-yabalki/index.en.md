@@ -1,9 +1,10 @@
 ---
 title: Tarte Tatin with Apples
-description: An upside-down tart of caramelised apples on crisp pastry, served with vanilla ice cream and caramel sauce.
-intro: Tarte Tatin is baked upside down – first the caramel and the apples, then the pastry on top – and is turned out just before serving. The apples soften in the caramel and become dark and glossy, while the pastry stays crisp underneath.
+description: "Tarte Tatin places the apple completely at centre stage: the fruit cooks in butter and caramel until concentrated, glossy and tender while still retaining its shape."
+intro: "Tarte Tatin places the apple completely at centre stage: the fruit cooks in butter and caramel until concentrated, glossy and tender while still retaining its shape. Butter puff pastry bakes over the apples and becomes the crisp foundation after inversion. There is no ice cream or additional cream because the balance lies between apple acidity, caramel and buttery pastry."
 context: The photographs in this recipe show only the finished dish – the steps have no photographs.
 date: 2026-11-19
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -38,56 +39,43 @@ temperature: Oven at 200 °C (180 °C fan), 30–35 minutes. The caramel is abou
 balance: The caramel is sweet and slightly bitter, the apples sharp and soft. The cold vanilla ice cream on top balances the warm tart.
 ingredients:
   - items:
-      - name: firm apples
-        amount: 6
-        note: about 1 kg
+      - name: firm sweet-tart apples
+        amount: 1.4
+        unit: kg
         scale: true
-      - name: sugar
-        amount: 120
+      - name: fine granulated sugar
+        amount: 180
         unit: g
         scale: true
-      - name: butter
-        amount: 60
+      - name: unsalted butter
+        amount: 90
+        unit: g
+        scale: true
+      - name: all-butter puff pastry
+        amount: 280
         unit: g
         scale: true
       - name: lemon juice
-        amount: 1
-        unit: tsp
+        amount: 20
+        unit: ml
         scale: true
-      - name: vanilla pod
+      - name: fine sea salt
         amount: 1
-        note: or 1 tsp vanilla extract
+        unit: g
         scale: true
-      - name: ready-made puff pastry
-        amount: 1
-        unit: leaf
-        note: about 250 g
-        scale: true
-      - name: vanilla ice cream, for serving
-        scale: false
 steps:
-  - title: Make the caramel
-    text: Melt the sugar in the pan over medium heat, without stirring, until amber. Off the heat add the butter and the lemon juice and stir carefully.
-    cue: The caramel is the colour of dark honey.
-    avoid: The caramel is extremely hot – do not touch it and keep your face to one side.
-  - title: Prepare the apples
-    text: Arrange the quarters, rounded side down, in a circle, tightly, in the caramel. Cook over medium heat for 10 minutes until the caramel bubbles and the apples soften slightly.
-    why: Pre-cooking reduces the moisture that would otherwise make the tart watery.
-    time: 10
-  - title: Cover with pastry
-    text: Roll the puff pastry into a circle slightly larger than the pan. Cover the apples and tuck the edges inwards. Prick in several places.
-  - title: Bake
-    text: Bake for 30–35 minutes at 200 °C, until the pastry has puffed up and is dark golden.
-    time: 35
-  - title: Turn out
-    text: Leave it for 5 minutes. Run a knife around the edge, cover with a plate and turn it over in one movement. Rearrange the apples if they have moved.
-    avoid: Do not wait longer than 10 minutes – the caramel sets and sticks.
-    time: 5
-  - title: Serve
-    text: Cut into pieces and serve warm with a scoop of vanilla ice cream.
+  - title: Apples
+    text: Use a heavy approximately 24 cm frying pan or baking dish suitable for the oven. Peel the apples, cut them into halves and remove the cores. Add the 20 ml lemon juice and turn carefully to coat. Rest the apples for 10 minutes on a clean cloth, cut-side down, to remove surface moisture.
+  - title: Caramel
+    text: Spread the sugar evenly across the dry pan. Heat over moderate heat without aggressive stirring until the sugar melts and reaches an even medium-amber colour. Remove from the heat and carefully incorporate 70 g butter in cubes, swirling the pan. Add the salt. Arrange the apples very tightly over the caramel, rounded-side down. They will shrink during cooking, so avoid leaving large gaps.
+  - title: Caramelise the apples
+    text: Return the pan to medium-low heat. Cook for 20–25 minutes. Periodically baste the apples with the caramel and their released juices. After approximately 15 minutes, carefully turn each half before returning it to the compact arrangement. The apples should be approximately two-thirds cooked and amber-coloured, while the liquid should be thick and syrupy rather than watery.
+  - title: Puff pastry and baking
+    text: Preheat the oven to 190 °C. Roll the pastry to approximately 4 mm thickness and cut a circle approximately 2 cm wider than the pan. Dock the pastry evenly with a fork. Place it over the hot apples and tuck the edges down inside the pan. Brush the surface with the remaining 20 g melted butter. Bake for 30–35 minutes until the pastry is well risen and deeply golden, with thick caramel visible around the edges.
+  - title: Invert and serve
+    text: Rest the tart for exactly 8–10 minutes. This allows the caramel to stabilize slightly without setting hard. Place a large, warm, flat serving plate over the pan. Wearing protective oven gloves, invert in one confident movement and lift the pan vertically. If an apple remains attached to the pan, immediately return it to its position. Serve the Tarte Tatin warm, cut into 6 portions, without ice cream, cream or additional sauce. The caramelized apple should remain the visible hero of every serving.
 tips:
-  - Apples that do not fall apart (such as Golden Delicious or Granny Smith) are best.
-  - The tart is ready when the caramel bubbles around the edge of the pan.
+  - Timing the inversion is critical. Turn it too soon and fluid caramel can escape; wait too long and the caramel will set and glue the apples to the pan.
 mistakes:
   - Pale caramel – the tart is bland.
   - Bitter caramel – it is burnt, start again.
@@ -102,8 +90,8 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 3d49185b0567c598
+  sourceHash: c0577f36be0c2675
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-11-20
+  updated: 2026-12-15
 ---

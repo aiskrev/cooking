@@ -39,7 +39,10 @@ for (const loc of LOCALES) for (const slug of (fs.existsSync(path.join(dist, loc
   // Задължителни по Google
   if (!r.name) err(tag, 'липсва name');
   const imgs = [].concat(r.image || []);
-  if (!imgs.length) err(tag, 'липсва image (задължително)'); else for (const u of imgs) if (!abs.test(u)) err(tag, 'image не е абсолютен URL: ' + u);
+  // Рецепта без нито една снимка се публикува само с текст: тогава липсата на image е предупреждение, не грешка.
+  const photoDir = path.resolve('src/content/recipes', slug.name, 'photos');
+  const noPhotos = !fs.existsSync(photoDir) || !fs.readdirSync(photoDir).length;
+  if (!imgs.length) (noPhotos ? warn : err)(tag, noPhotos ? 'рецептата още няма снимка' : 'липсва image (задължително)'); else for (const u of imgs) if (!abs.test(u)) err(tag, 'image не е абсолютен URL: ' + u);
   // Препоръчителни по Google
   for (const k of ['author', 'datePublished', 'description', 'prepTime', 'cookTime', 'totalTime', 'recipeYield', 'recipeCategory', 'recipeIngredient', 'recipeInstructions', 'keywords']) {
     if (r[k] === undefined || r[k] === '' || (Array.isArray(r[k]) && !r[k].length)) warn(tag, `липсва препоръчителното поле ${k}`);

@@ -1,0 +1,128 @@
+{
+  "slug": "lavrak-v-luda-voda",
+  "photos": {
+    "01-lavrak-stapka-1.webp": {
+      "sourceName": "Italian/Sea Bass with Fresh Mediterranean Ingredients-3.webp",
+      "sourceSha256": "26f65ec5596a4fd017b049af4d10dea2cf4e260f62739e66345ce573cd0a5a9e",
+      "sourceIdx": 40103,
+      "sourceBytes": 1801472,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-lavrak-stapka-2.webp": {
+      "sourceName": "Italian/Mediterranean Fish Mise en Place-5.webp",
+      "sourceSha256": "22c097c668bf26ed04c65cc86b52be7bfa7a0c13476cb0c9b4ced7fc8df6767b",
+      "sourceIdx": 40105,
+      "sourceBytes": 1886954,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-lavrak-stapka-3.webp": {
+      "sourceName": "Italian/Simmering Branzino All’Acqua Pazza-8.webp",
+      "sourceSha256": "00e619f106e13b145578ed2fbae60a2ade75e28f1d2aff6443d4e610b3c3b418",
+      "sourceIdx": 40107,
+      "sourceBytes": 2019032,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-lavrak-stapka-4.webp": {
+      "sourceName": "Italian/Skillet Sea Bass with Tomatoes and Garlic-10.webp",
+      "sourceSha256": "62bebf0756d9c36e69b2513cf91fd9a8fcf65129e9c0f02f98739b814a04a00b",
+      "sourceIdx": 40109,
+      "sourceBytes": 2030984,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-lavrak-stapka-5.webp": {
+      "sourceName": "Italian/Sizzling Acqua Pazza Sea Bass Skillet-12.webp",
+      "sourceSha256": "3a5611c2f6e75080736abab1da6a14e5aef8e63dd1926a2a1e144e8cb3e2cc3c",
+      "sourceIdx": 40111,
+      "sourceBytes": 2101132,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Italian/Fresh Seabass Ingredients on Stainless Steel-1.webp",
+      "sourceSha256": "b9ba6f7da68ffde8662346b40873fefe7cdcdbb307cbedfd93c272a829a68235",
+      "sourceIdx": 40101,
+      "sourceBytes": 1776688,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Italian/Rustic Fish Preparation Still Life-2.webp",
+      "sourceSha256": "8482ca5f9dae749b5b5a39e641925e64924d24f10ac7dce55084aae36408eafa",
+      "sourceIdx": 40102,
+      "sourceBytes": 1884318,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Italian/Mediterranean Sea Bass Mise en Place-4.webp",
+      "sourceSha256": "21eb1ada05094448986ac2123a584faf263e8949636425029107d3cf0dbbf1f9",
+      "sourceIdx": 40104,
+      "sourceBytes": 1941396,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-4.webp": {
+      "sourceName": "Italian/Chef Filleting Sea Bass with Fresh Ingredients-7.webp",
+      "sourceSha256": "20c02f362a21b0b120f65790d3f4427329fd83782e2258073811c4bab891b981",
+      "sourceIdx": 40106,
+      "sourceBytes": 1862174,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-5.webp": {
+      "sourceName": "Italian/Simmering Cherry Tomato Herb Sauce-9.webp",
+      "sourceSha256": "ea70d92d800d28789e0a514e670389028d5de4231c439def958721efeb1e2e71",
+      "sourceIdx": 40108,
+      "sourceBytes": 1940178,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-6.webp": {
+      "sourceName": "Italian/Herb-Simmered Fish with Cherry Tomatoes-11.webp",
+      "sourceSha256": "8277d99cf6f823d2050742b616f642648f480f47359f6c2e4b5ba2e21b08cf6f",
+      "sourceIdx": 40110,
+      "sourceBytes": 1868002,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-gotovo-yastie.webp": {
+      "sourceName": "Italian/Mediterranean Sea Bass with Tomatoes-13.webp",
+      "sourceSha256": "b6da3b386d0e9ea46afd4e1024f57b100d25fe9ba5c0e1ab0ba0a8174fa099b7",
+      "sourceIdx": 40112,
+      "sourceBytes": 2132366,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "c355ba43283508114984e20f6219038bc6c60e07bfe645711c23e2de97b858dd",
+  "excludedSources": [],
+  "importedAt": "2026-12-15T00:31:24.144Z"
+}

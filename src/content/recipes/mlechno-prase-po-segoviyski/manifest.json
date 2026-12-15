@@ -1,0 +1,128 @@
+{
+  "slug": "mlechno-prase-po-segoviyski",
+  "photos": {
+    "01-mlechno-stapka-1.webp": {
+      "sourceName": "Spain/Salted Cochinillo in Brown Roasting Dish-3.png",
+      "sourceSha256": "295e0928cffc2d1c85d660f8edcc308f704ddfe19673f0ab457ceb4bb7227836",
+      "sourceIdx": 47003,
+      "sourceBytes": 2427395,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-mlechno-stapka-2.webp": {
+      "sourceName": "Spain/Rustic Salted Pork Roast-5.png",
+      "sourceSha256": "802257868c1d181438e074fe9bed7d44cb04280456a5198824f75c33d024cbc0",
+      "sourceIdx": 47005,
+      "sourceBytes": 2526473,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-mlechno-stapka-3.webp": {
+      "sourceName": "Spain/Golden-Brown Roast in a Clay Baking Dish-7.png",
+      "sourceSha256": "a9301ff5c4a3e778f304f8d3480b629ba55fd6a33d6ad9ac51ca43c6a0dd27d2",
+      "sourceIdx": 47007,
+      "sourceBytes": 2302594,
+      "sourceSize": "1674x940",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-mlechno-stapka-4.webp": {
+      "sourceName": "Spain/Crispy Roast Pork in Clay Dish-9.png",
+      "sourceSha256": "91bc822c3130b5479f3ca2f043f5cebdc03c8243b45d47b11cbb89d93ce174b3",
+      "sourceIdx": 47009,
+      "sourceBytes": 2709589,
+      "sourceSize": "1541x1021",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-mlechno-stapka-5.webp": {
+      "sourceName": "Spain/Golden-Brown Roasted Lechón-12.png",
+      "sourceSha256": "b4622a2682f875967a033f2ab9852bf353baf5439392bebf8cb051ead29d0b47",
+      "sourceIdx": 47011,
+      "sourceBytes": 2998707,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Spain/Raw Pork with Salt, Water, and Lard-1.png",
+      "sourceSha256": "736fda4ca0bcc185bdc5a8ce6edc0b7e4a2d38d2418288cb664b9c8f760d3965",
+      "sourceIdx": 47001,
+      "sourceBytes": 2714001,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Spain/Roast Pig Ingredients Overhead Still Life-2.png",
+      "sourceSha256": "4f06a14cc38616bfa11c6671f15098eb7c1a3c2cb04eb250e8295b262c6cbf4a",
+      "sourceIdx": 47002,
+      "sourceBytes": 2697349,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Spain/Pork Roast Prep with Salt and Lard-4.png",
+      "sourceSha256": "b9a629664d6531e61d543ae4697a436bf556ffda13bf0445bf21e73a801e0fa8",
+      "sourceIdx": 47004,
+      "sourceBytes": 2611476,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-4.webp": {
+      "sourceName": "Spain/Salt-Crusted Suckling Pig in Roasting Dish-6.png",
+      "sourceSha256": "8aff3b310d25c45bf562eacd0ad6738a183432a2c9b0bce068d32d2094a35fec",
+      "sourceIdx": 47006,
+      "sourceBytes": 2636823,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-5.webp": {
+      "sourceName": "Spain/Glossy Roast Pork in Clay Dish-8.png",
+      "sourceSha256": "260cbe45ed5d9e76e61f8499d227c3c336686eb36073874255eb8714694155cc",
+      "sourceIdx": 47008,
+      "sourceBytes": 2492990,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-6.webp": {
+      "sourceName": "Spain/Crispy Pork Roast in the Oven-10.png",
+      "sourceSha256": "a2febaaf60b8213b7fee0905f33d9a5592efb889eac63134986b78e508a28567",
+      "sourceIdx": 47010,
+      "sourceBytes": 2402020,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-gotovo-yastie.webp": {
+      "sourceName": "Spain/Crispy Roast Pork with Juices-11.png",
+      "sourceSha256": "cff4a2cc40fae14b5ce577ac93696212d219a048af3258ef2e8cf8cad54324ba",
+      "sourceIdx": 47012,
+      "sourceBytes": 2329057,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "75cd3bc860aac1622060d28bf2159086fb69600eb46bfa5f14adeed262e0c085",
+  "excludedSources": [],
+  "importedAt": "2026-12-15T00:34:26.677Z"
+}

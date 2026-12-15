@@ -1,0 +1,188 @@
+{
+  "slug": "gambas-al-ahilyo",
+  "photos": {
+    "01-gambas-stapka-1.webp": {
+      "sourceName": "Spain/Gambas al Ajillo Ingredient Arrangement-3.webp",
+      "sourceSha256": "0c27a5f76cd469ac2b8f116890ba68f85b6a9e4796567de3615dbe3b30af3380",
+      "sourceIdx": 45003,
+      "sourceBytes": 2138850,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-gambas-stapka-2.webp": {
+      "sourceName": "Spain/Rustic Shrimp Deveining Preparation-8.webp",
+      "sourceSha256": "ec41e00e1bbc34863dd2cc04cbe5e09ba37dfeeb923c36383ebce5cf5acf7d78",
+      "sourceIdx": 45006,
+      "sourceBytes": 1806324,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-gambas-stapka-3.webp": {
+      "sourceName": "Spain/Garlic Shrimp Mise en Scène-11.webp",
+      "sourceSha256": "c64b228212041a9eb980ef8a779570ab510570548685993bf62a6c7052013630",
+      "sourceIdx": 45008,
+      "sourceBytes": 1857660,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-gambas-stapka-4.webp": {
+      "sourceName": "Spain/Garlic Chili Prawns in Olive Oil-15.webp",
+      "sourceSha256": "1f2f6d65baac70a56deb15a5e64c3f23b132338cb7beeb67810d32f938c9659a",
+      "sourceIdx": 45011,
+      "sourceBytes": 2117438,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-gambas-stapka-5.webp": {
+      "sourceName": "Spain/Sizzling Garlic Shrimp with Chili and Parsley-17.webp",
+      "sourceSha256": "09ad4961f4cb6ccd250c96b60a0b0421d11893e8398fdb38cea84325a5d84606",
+      "sourceIdx": 45013,
+      "sourceBytes": 2319524,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Spain/Gambas al Ajillo Ingredient Spread-1.webp",
+      "sourceSha256": "b897095042ad1e1e8497cc1d4aaab35e6e4f0b5f85686b6ba875fbf986360075",
+      "sourceIdx": 45001,
+      "sourceBytes": 2231904,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Spain/Gambas al Ajillo Ingredient Spread-2.webp",
+      "sourceSha256": "48782cd2fc504c9d78e0540b30b3d48b767a0a2aa6bd3143aba8610b37a9a730",
+      "sourceIdx": 45002,
+      "sourceBytes": 2353620,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Spain/Rustic Gambas al Ajillo Ingredients-5.webp",
+      "sourceSha256": "ff670ba1677c0732b1a53d0cceb8f32c1f75f5625502f4721e5a5702647f3669",
+      "sourceIdx": 45004,
+      "sourceBytes": 2017680,
+      "sourceSize": "1535x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-4.webp": {
+      "sourceName": "Spain/Gambas al Ajillo Ingredient Still Life-6.webp",
+      "sourceSha256": "90772f7f8b6ac76b9a7623ef4d0c3f414ec448b841d6e775f599c7399e5db608",
+      "sourceIdx": 45005,
+      "sourceBytes": 1911338,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-5.webp": {
+      "sourceName": "Spain/Deveining Fresh Prawns with Kitchen Ingredients-9.webp",
+      "sourceSha256": "197730e7886a1c7d49f19164815b7bf209425209b298b4146b472640cbe7ead9",
+      "sourceIdx": 45007,
+      "sourceBytes": 1874620,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-6.webp": {
+      "sourceName": "Spain/Garlic Shrimp Skillet Ingredients-12.webp",
+      "sourceSha256": "ada0401633f9e6f907c5732f4c1fca831773942116d25226217f8fde3f7109f5",
+      "sourceIdx": 45009,
+      "sourceBytes": 1920378,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-dopalnitelen-7.webp": {
+      "sourceName": "Spain/Garlic Chili Shrimp Prep-14.webp",
+      "sourceSha256": "81f1055eda90c2f949007a9ac683ec7fc3f2f60cf6251e0ea22cd2da0270cc12",
+      "sourceIdx": 45010,
+      "sourceBytes": 1763702,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-8.webp": {
+      "sourceName": "Spain/Sizzling Garlic Chili Prawns-16.webp",
+      "sourceSha256": "71dda519ed43356290e866f35cb8a274e72d5ec4cd6567303c74fd1c1e8daf7e",
+      "sourceIdx": 45012,
+      "sourceBytes": 2115858,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "14-gotovo-yastie.webp": {
+      "sourceName": "Spain/Sizzling Garlic Chili Prawns-18.webp",
+      "sourceSha256": "ae5fa9f9dd1288b2c2445f9a4777badf82b80bacf73d060c5250afc3ffd73297",
+      "sourceIdx": 45014,
+      "sourceBytes": 2466950,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "15-dopalnitelen-9.webp": {
+      "sourceName": "Spain/Gambas al Ajillo Mise en Place-4.webp",
+      "sourceSha256": "300cbc585bcf1d91a9a446b955db40d5daeda06c86c9ee283e5b221b528ac5a2",
+      "sourceIdx": 45059,
+      "sourceBytes": 1858272,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "16-dopalnitelen-10.webp": {
+      "sourceName": "Spain/Deveining Shrimp on a Marble Countertop-7.webp",
+      "sourceSha256": "88a4a686da4563205346cbe4324a9ee0e3583502366ae01ed5d8ec80824006fa",
+      "sourceIdx": 45060,
+      "sourceBytes": 1838386,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "17-dopalnitelen-11.webp": {
+      "sourceName": "Spain/Gambas al Ajillo Ingredients on Marble-10.webp",
+      "sourceSha256": "17678996e4fa257a9913d366d63d662c1a5c2bebca4f39b60334331449942459",
+      "sourceIdx": 45061,
+      "sourceBytes": 2106138,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "18-dopalnitelen-12.webp": {
+      "sourceName": "Spain/Garlic Chili Prawns in Olive Oil-13.webp",
+      "sourceSha256": "8974103511b21459b9cd758bc720793c2ef7ac12c5bc18a3cc75133966188958",
+      "sourceIdx": 45062,
+      "sourceBytes": 1871526,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "79d8967179f296a51e452c6ff9a4745225144a41d3950287c439cf074eabc14d",
+  "excludedSources": [],
+  "importedAt": "2026-12-15T00:33:35.426Z"
+}

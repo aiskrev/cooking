@@ -1,9 +1,10 @@
 ---
 title: Chicken with Morels and Wine Sauce
-description: Skin-on chicken breasts are seared golden in butter. In the same pan dried morels are sweated with shallot, then white wine, stock and cream are added and reduced to a silky sauce. The dish is refined, though simple to make.
-intro: Skin-on chicken breasts are seared golden in butter. In the same pan dried morels are sweated with shallot, then white wine, stock and cream are added and reduced to a silky sauce. The dish is refined, though simple to make.
+description: This classical Jura pairing uses the earthy character of morels and the distinctive nutty profile of Vin Jaune around succulent skin-on chicken breast.
+intro: This classical Jura pairing uses the earthy character of morels and the distinctive nutty profile of Vin Jaune around succulent skin-on chicken breast. The morels are carefully rehydrated and thoroughly cooked, while the sauce develops through a reduction of Vin Jaune, chicken jus and cream. Its smooth richness contrasts with the properly browned chicken skin, which remains above the sauce during plating.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -22,7 +23,7 @@ tags:
 prepTime: 20
 cookTime: 30
 restTime: 0
-servings: 2
+servings: 4
 difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
@@ -78,67 +79,70 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 2 skin-on chicken breasts
-        amount: 2
+      - name: skin-on chicken suprêmes, approximately 220 g each
+        amount: 4
         scale: true
-      - name: 30 g dried morels
-        amount: 30
-        unit: g
-        scale: true
-      - name: 1 shallot
-        amount: 1
-        scale: true
-      - name: 100 ml white wine
-        amount: 100
-        unit: ml
-        scale: true
-      - name: 100 ml chicken stock
-        amount: 100
-        unit: ml
-        scale: true
-      - name: 100 ml cream
-        amount: 100
-        unit: ml
-        scale: true
-      - name: 40 g butter
+      - name: dried morels
         amount: 40
         unit: g
         scale: true
-      - name: 1 sprig of thyme
-        amount: 1
+      - name: Vin Jaune
+        amount: 250
+        unit: ml
         scale: true
-      - name: 1 pinch of salt
+      - name: chicken jus
+        amount: 300
+        unit: ml
+        scale: true
+      - name: double cream, 30–35% fat
+        amount: 200
+        unit: ml
+        scale: true
+      - name: shallot
+        amount: 60
+        unit: g
+        scale: true
+      - name: unsalted butter
+        amount: 50
+        unit: g
+        scale: true
+      - name: neutral oil
+        amount: 20
+        unit: ml
+        scale: true
+      - name: salt
+        amount: 7
+        unit: g
+        scale: true
+      - name: white pepper
         amount: 1
-        unit: pinch
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Morels
+    text: Cover the dried morels with 400 ml warm water and leave for 30 minutes. Lift them out carefully and rinse individually to remove grit. Pass 200 ml of the soaking liquid through a very fine sieve or filter and reserve it. Halve only the largest morels. Cook them with 15 g butter over moderate heat for 5 minutes, then add 100 ml of the reserved liquid and continue cooking for another 8–10 minutes. The morels should be thoroughly cooked.
     photo: 01-pile-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Chicken
+    text: Dry the suprêmes and season with 6 g salt and the white pepper. Heat a heavy frying pan, add the oil and place the chicken skin-side down. Cook over medium heat for 6–8 minutes until the skin is evenly golden. Turn for 2 minutes, add 20 g butter and baste for 1 minute.
     photo: 02-pile-stapka-2.webp
-  - title: Soak the morels
-    text: Soak the morels and squeeze them out.
+  - title: Finish cooking
+    text: Transfer the chicken to an oven at 180 °C for approximately 8–12 minutes, depending on thickness. Check the centre with a thermometer. The poultry must reach a minimum internal temperature of 74 °C. Rest the suprêmes for 5 minutes on a rack with the skin facing upwards.
     photo: 03-pile-stapka-3.webp
-  - title: Sear the breasts
-    text: Sear the breasts in butter until golden and remove them.
+  - title: Vin jaune sauce
+    text: Remove excess fat from the frying pan. Add the finely chopped shallot and cook for 2 minutes. Pour in the Vin Jaune and reduce for 7–10 minutes to approximately 80 ml. Add the chicken jus and remaining 100 ml strained morel soaking liquid. Reduce to approximately 250 ml. Add the cream and morels and simmer for 5–7 minutes until the sauce coats a spoon. Remove from the heat and mount with the remaining 15 g butter and remaining 1 g salt.
     photo: 04-pile-stapka-4.webp
-  - title: Sweat the morels
-    text: Sweat the morels with the shallot and add the wine, stock and cream.
+  - title: Serve
+    text: Use warmed flat plates. Position one suprême slightly off-centre with the skin facing upwards. Arrange the morels immediately beside the chicken. Spoon 60–70 ml Vin Jaune cream sauce around it, keeping the entire crisp skin dry and visible.
     photo: 05-pile-stapka-5.webp
-  - title: Return the chicken
-    text: Return the chicken to the sauce and cook for 10 minutes.
-    photo: 06-pile-stapka-6.webp
 tips:
-  - Strain the soaking water through a filter and add it to the sauce – all the aroma is in it.
+  - Never use morel soaking liquid directly from the bowl. Fine sediment can contain grit; filtering it extremely carefully is essential before it enters the sauce.
 allergens:
   - Milk and dairy
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: ac932d88327fac7b
+  sourceHash: f72c0c04325f4293
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

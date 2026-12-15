@@ -1,9 +1,10 @@
 ---
 title: Artichokes à la Barigoule
-description: Young artichokes are trimmed, the outer leaves removed, and braised in white wine with onion, carrot and lemon. The liquid is reduced to a light sauce, and the dish is served warm or cold. A typical Provençal starter.
-intro: Young artichokes are trimmed, the outer leaves removed, and braised in white wine with onion, carrot and lemon. The liquid is reduced to a light sauce, and the dish is served warm or cold. A typical Provençal starter.
+description: Artichauts à la Barigoule treats the artichoke as the central ingredient rather than as a background for a heavy sauce.
+intro: Artichauts à la Barigoule treats the artichoke as the central ingredient rather than as a background for a heavy sauce. The trimmed hearts are gently braised with carrot, onion, garlic, dry white wine and herbs until they absorb the aromatic cooking liquor while retaining their shape. Their own reduced braising liquid forms the light glaze that connects the earthy artichoke with the sweetness of carrot.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -78,65 +79,77 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 6 small artichokes
-        amount: 6
+      - name: medium globe artichokes, approximately 1.6 kg total
+        amount: 8
         scale: true
-      - name: 1 carrot
-        amount: 1
+      - name: lemons
+        amount: 2
         scale: true
-      - name: 1 onion
-        amount: 1
-        unit: head
+      - name: carrot
+        amount: 180
+        unit: g
         scale: true
-      - name: 1 lemon
-        amount: 1
-        scale: true
-      - name: 150 ml white wine
+      - name: yellow onion
         amount: 150
-        unit: ml
+        unit: g
         scale: true
-      - name: 100 ml olive oil
-        amount: 100
-        unit: ml
-        scale: true
-      - name: 3 garlic cloves
+      - name: garlic cloves
         amount: 3
-        unit: clove
         scale: true
-      - name: 1 sprig of thyme
+      - name: dry white wine
+        amount: 250
+        unit: ml
+        scale: true
+      - name: vegetable stock
+        amount: 400
+        unit: ml
+        scale: true
+      - name: extra-virgin olive oil
+        amount: 70
+        unit: ml
+        scale: true
+      - name: thyme sprigs
+        amount: 5
+        scale: true
+      - name: bay leaf
         amount: 1
         scale: true
-      - name: 1 bunch of parsley
+      - name: parsley
+        amount: 15
+        unit: g
+        scale: true
+      - name: fine sea salt
+        amount: 8
+        unit: g
+        scale: true
+      - name: black pepper
         amount: 1
-        unit: bunch
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
-    photo: 01-artishotsi-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
-    photo: 02-artishotsi-stapka-2.webp
   - title: Trim the artichokes
-    text: Trim the artichokes and drop them into lemon water.
+    text: Fill a large bowl with 2 l cold water and the juice of 1 lemon. Work with one artichoke at a time. Remove the tough outer leaves until the pale tender leaves are exposed. Cut away the firm upper third and shorten the stem to approximately 4 cm. Peel the fibrous exterior from the stem and base. Split the artichoke lengthways and remove the hairy choke using a small spoon. Immediately rub with the cut second lemon and place in the acidulated water.
+    photo: 01-artishotsi-stapka-1.webp
+  - title: Aromatic base
+    text: Cut the carrot into approximately 4 mm slices and the onion into fine half-moons. Heat 40 ml olive oil in a wide casserole over moderate heat. Add the onion and carrot with 3 g salt and cook for 6–8 minutes without significant browning. Add the halved garlic cloves, thyme and bay leaf and cook for another 1 minute.
+    photo: 02-artishotsi-stapka-2.webp
+  - title: White wine and braising
+    text: Drain the artichokes and dry them. Arrange the halves snugly over the vegetables. Add the white wine and simmer for 4–5 minutes to begin safely reducing the alcohol. Add the vegetable stock, remaining 5 g salt and black pepper. Cover with a circle of baking paper placed directly over the ingredients, then add a lid. Cook over low heat for 25–35 minutes. A knife should enter the base of the artichoke easily without causing it to fall apart.
     photo: 03-artishotsi-stapka-3.webp
-  - title: Sweat the onion
-    text: Sweat the onion, carrot and garlic in olive oil.
+  - title: Reduce and glaze
+    text: Carefully transfer the artichokes and carrots to a warm tray. Remove the thyme and bay leaf. Reduce the cooking liquid uncovered for 8–12 minutes until approximately 180 ml concentrated broth remains. Remove from the heat and whisk in the remaining 30 ml olive oil in a thin stream. Return the artichokes and turn carefully until coated in a fine glaze.
     photo: 04-artishotsi-stapka-4.webp
-  - title: Add the artichokes
-    text: Add the artichokes, wine and herbs and cook covered for 25 minutes.
+  - title: Serve
+    text: Use lightly warmed wide plates. Arrange 4 artichoke halves per serving, with two pieces allowed to overlap slightly. Distribute the carrots and onions between them. Spoon approximately 35–40 ml reduced cooking liquor around the vegetables and only lightly over them. Finish with finely chopped parsley. Keep the pale-green surfaces of the artichokes visible rather than submerging them beneath excessive liquid.
     photo: 05-artishotsi-stapka-5.webp
-  - title: Reduce the sauce
-    text: Reduce the sauce and serve with lemon slices.
-    photo: 06-artishotsi-stapka-6.webp
 tips:
-  - Put the artichokes in lemon water straight away – that way they do not darken.
+  - A trimmed artichoke oxidises within minutes. Transfer every prepared heart immediately into acidulated water, but dry it thoroughly before cooking.
 allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 691a007897ed1a1e
+  sourceHash: d330bfb595b17f1e
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

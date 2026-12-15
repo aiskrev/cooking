@@ -1,9 +1,10 @@
 ---
 title: Fish Quenelles with Sauce Nantua
-description: Delicate quenelles are made from fish purée, eggs and cream, shaped with two spoons and poached gently. They are then covered with an orange sauce of crayfish, butter and cream and baked to a golden crust. A classic of Lyonnaise cooking.
-intro: Delicate quenelles are made from fish purée, eggs and cream, shaped with two spoons and poached gently. They are then covered with an orange sauce of crayfish, butter and cream and baked to a golden crust. A classic of Lyonnaise cooking.
+description: Quenelles de Brochet use a classical French technique in which pike is transformed into a delicate, aerated mousseline stabilised with panade, egg and cream before being gently poached.
+intro: Quenelles de Brochet use a classical French technique in which pike is transformed into a delicate, aerated mousseline stabilised with panade, egg and cream before being gently poached. Sauce Nantua captures the aromatic depth of crayfish through a concentrated shellfish stock with tomato, Cognac and cream. The tender, almost silken quenelle contrasts with the firmer crayfish meat and the rich, smooth sauce.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -74,66 +75,111 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 400 g white fish
+      - name: "For the quenelles:"
+        scale: false
+      - name: skinless, boneless pike fillet
+        amount: 450
+        unit: g
+        scale: true
+      - name: whole milk
+        amount: 120
+        unit: ml
+        scale: true
+      - name: unsalted butter
+        amount: 45
+        unit: g
+        scale: true
+      - name: plain flour
+        amount: 70
+        unit: g
+        scale: true
+      - name: eggs, approximately 100 g without shells
+        amount: 2
+        scale: true
+      - name: double cream, 30–35% fat, very cold
+        amount: 180
+        unit: ml
+        scale: true
+      - name: fine sea salt
+        amount: 6
+        unit: g
+        scale: true
+      - name: white pepper
+        amount: 1
+        unit: g
+        scale: true
+      - name: freshly grated nutmeg
+        amount: 1
+        unit: g
+        scale: true
+      - name: "For Sauce Nantua:"
+        scale: false
+      - name: whole cooked crayfish
         amount: 400
         unit: g
         scale: true
-      - name: 2 eggs
-        amount: 2
-        scale: true
-      - name: 200 ml cream
-        amount: 200
-        unit: ml
-        scale: true
-      - name: 100 g butter
-        amount: 100
+      - name: unsalted butter
+        amount: 30
         unit: g
         scale: true
-      - name: 60 g flour
-        amount: 60
-        unit: g
-        scale: true
-      - name: 200 g shellfish
-        amount: 200
-        unit: g
-        scale: true
-      - name: 2 tbsp tomato purée
-        amount: 2
-        unit: tbsp
-        scale: true
-      - name: 50 ml cognac
+      - name: shallot
         amount: 50
+        unit: g
+        scale: true
+      - name: carrot
+        amount: 50
+        unit: g
+        scale: true
+      - name: tomato paste
+        amount: 20
+        unit: g
+        scale: true
+      - name: Cognac
+        amount: 40
         unit: ml
         scale: true
-      - name: 200 ml milk
-        amount: 200
+      - name: dry white wine
+        amount: 100
         unit: ml
         scale: true
-      - name: 1 pinch of salt
+      - name: fish fumet
+        amount: 400
+        unit: ml
+        scale: true
+      - name: double cream, 30–35% fat
+        amount: 180
+        unit: ml
+        scale: true
+      - name: cold butter
+        amount: 20
+        unit: g
+        scale: true
+      - name: fine sea salt
+        amount: 2
+        unit: g
+        scale: true
+      - name: cayenne pepper
         amount: 1
-        unit: pinch
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Panade and pike
+    text: Bring the milk and 45 g butter to a gentle boil. Add the flour all at once and stir vigorously over low heat for 2–3 minutes, until the panade pulls cleanly from the sides and a fine dry film forms on the bottom. Transfer to a bowl and cool completely. Cut the ice-cold pike into 2 cm cubes. Process it with the salt, white pepper and nutmeg to a fine paste, using short pulses to avoid warming the mixture. Add the cold panade and eggs and process until homogeneous. Pass through a fine sieve. Set the bowl over ice and progressively incorporate the 180 ml cold cream. The mousseline should remain smooth, glossy and cold. Refrigerate for 30 minutes.
     photo: 01-kenel-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Sauce nantua
+    text: Remove the crayfish meat and keep it refrigerated. Crush the shells relatively coarsely. Cook the shells with 30 g butter over moderate heat for 5 minutes. Add the finely chopped shallot and carrot and cook for another 4 minutes. Add the tomato paste and cook for 2 minutes. Remove the pan from any direct flame, add the Cognac and return it to the heat without flambéing. Reduce for 2–3 minutes. Add the wine and reduce by half, then add the fumet and simmer very gently for 25 minutes.
     photo: 02-kenel-stapka-2.webp
-  - title: Blend the fish
-    text: Blend the fish with the eggs and cream into a smooth mixture.
+  - title: Finish the sauce
+    text: Strain the crayfish base through a fine sieve into a clean saucepan. Reduce to approximately 300 ml. Add the 180 ml cream and cook over low to moderate heat for 8–10 minutes until the sauce is smooth and distinctly coats the back of a spoon. Add the 2 g salt and cayenne pepper. Remove from the heat and mount with the 20 g cold butter. Do not boil again after mounting.
     photo: 03-kenel-stapka-3.webp
-  - title: Shape the quenelles
-    text: Shape the quenelles with two spoons and poach them gently.
+  - title: Shape and poach
+    text: Bring a wide pan of water to 80–85 °C. Using two wet tablespoons, shape 8 even oval quenelles. Lower the quenelles carefully into the water and poach for 12–15 minutes, keeping the liquid below the boil. Turn once halfway through cooking. They should become firm externally and evenly cooked through the centre. Lift out with a slotted spoon and drain for 1 minute on a clean cloth. Warm the crayfish meat in a small quantity of Sauce Nantua for 1–2 minutes without vigorous boiling.
     photo: 04-kenel-stapka-4.webp
-  - title: Make the sauce
-    text: Make the sauce from shellfish, tomato purée, cognac and cream.
+  - title: Serve
+    text: Use warmed, wide shallow bowls. Arrange 2 quenelles parallel to each other, leaving a small space between them. Spoon approximately 80 ml Sauce Nantua around and partially over the quenelles. Arrange visible pieces of crayfish meat between them rather than burying everything beneath the sauce. The presentation should remain clean and pale, with the orange-red sauce clearly defining the quenelles.
     photo: 05-kenel-stapka-5.webp
-  - title: Arrange the quenelles
-    text: Arrange the quenelles, cover with the sauce and bake.
-    photo: 06-kenel-stapka-6.webp
 tips:
-  - The poaching water must barely tremble, not boil – otherwise the quenelles fall apart.
+  - Temperature is critical when making pike mousseline. If the fish and cream become excessively warm during processing, the emulsion can split and the quenelles will become grainy and heavy rather than
 allergens:
   - Gluten
   - Eggs
@@ -141,8 +187,8 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: 627b8763031e1e26
+  sourceHash: d2bbae2cbe050be7
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

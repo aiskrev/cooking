@@ -1,9 +1,10 @@
 ---
 title: Veal Blanquette with Mushrooms and Pearl Onions
-description: A blanquette is a white stew with no browning. The veal is simmered slowly in stock with vegetables and then covered with a delicate sauce of the same stock, butter, flour and egg yolk.
-intro: A blanquette is a white stew with no browning. The veal is simmered slowly in stock with vegetables and then covered with a delicate sauce of the same stock, butter, flour and egg yolk. Mushrooms and pearl onions are fried lightly and added at the end.
+description: "Blanquette de Veau deliberately avoids browning: the veal is gently poached and simmered so that both the meat and sauce remain pale. Its cooking liquor becomes a velouté finished with a cream-and-egg-yolk liaison."
+intro: "Blanquette de Veau deliberately avoids browning: the veal is gently poached and simmered so that both the meat and sauce remain pale. Its cooking liquor becomes a velouté finished with a cream-and-egg-yolk liaison. Pearl onions and mushrooms provide sweetness, earthiness and textural contrast without disturbing the delicate character of the sauce."
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -99,70 +100,103 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 800 g veal shoulder
-        amount: 800
+      - name: boneless veal shoulder
+        amount: 900
         unit: g
         scale: true
-      - name: 1 carrot
+      - name: cold water
+        amount: 1.4
+        unit: L
+        scale: true
+      - name: carrot
+        amount: 150
+        unit: g
+        scale: true
+      - name: leek, white part
+        amount: 120
+        unit: g
+        scale: true
+      - name: celery
+        amount: 80
+        unit: g
+        scale: true
+      - name: yellow onion, approximately 120 g
         amount: 1
         scale: true
-      - name: 1 leek
+      - name: cloves
+        amount: 2
+        scale: true
+      - name: bay leaf
         amount: 1
         scale: true
-      - name: 1 onion
-        amount: 1
-        unit: head
+      - name: thyme sprigs
+        amount: 4
         scale: true
-      - name: 200 g mushrooms
+      - name: pearl onions
         amount: 200
         unit: g
         scale: true
-      - name: 12 pearl onions
-        amount: 12
-        scale: true
-      - name: 40 g butter
-        amount: 40
+      - name: button mushrooms
+        amount: 250
         unit: g
         scale: true
-      - name: 40 g flour
-        amount: 40
+      - name: butter
+        amount: 60
         unit: g
         scale: true
-      - name: 2 egg yolks
-        amount: 2
+      - name: plain flour
+        amount: 45
+        unit: g
         scale: true
-      - name: 1 lemon
+      - name: double cream, 30–35% fat
+        amount: 150
+        unit: ml
+        scale: true
+      - name: egg yolk, approximately 20 g
         amount: 1
         scale: true
+      - name: lemon juice
+        amount: 20
+        unit: ml
+        scale: true
+      - name: salt
+        amount: 9
+        unit: g
+        scale: true
+      - name: white pepper
+        amount: 1
+        unit: g
+        scale: true
+      - name: parsley
+        amount: 10
+        unit: g
+        scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Gently cook the veal
+    text: Cut the veal into even pieces approximately 4–5 cm across. Do not brown it. Place it in a casserole with the cold water and gradually bring to a very gentle simmer. Skim impurities during the first 10 minutes. Add the thickly sliced carrot, leek, celery, onion studded with the cloves, bay leaf, thyme and 6 g salt. Maintain only the gentlest simmer for 75–90 minutes until the veal is tender. Do not allow a vigorous boil.
     photo: 01-teleshko-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Stock and garnishes
+    text: Remove the cooked veal and keep it covered. Carefully strain the stock without pressing the vegetables. Approximately 800 ml clear stock is required; if more remains, reduce it gently. Cook the pearl onions with 15 g butter, 100 ml of the stock and 2 g salt, covered, for 10–12 minutes. Halve the mushrooms and cook them with 10 g butter and 10 ml lemon juice over moderate heat for 5–6 minutes. They should soften while remaining pale; do not allow them to brown.
     photo: 02-teleshko-stapka-2.webp
-  - title: Simmer the meat for 70 minutes
-    text: Simmer the meat for 70 minutes in a vegetable stock.
+  - title: White velouté
+    text: Melt 35 g butter over low heat. Add the flour and cook for 2–3 minutes while stirring continuously. The roux must remain pale and should not develop a toasted aroma. Gradually whisk in 700 ml hot strained stock. Allow the sauce to simmer very gently for 15–20 minutes, stirring periodically. Pass the velouté through a fine sieve. It should be smooth, pale and thick enough to coat a spoon lightly.
     photo: 03-teleshko-stapka-3.webp
-  - title: Fry the mushrooms
-    text: Fry the mushrooms and pearl onions lightly in butter.
+  - title: Liaison and finishing
+    text: Whisk the cream with the egg yolk. Gradually mix in approximately 150 ml of the hot velouté to temper the yolk. Return this mixture to the remaining sauce over low heat. Once the liaison has been incorporated, never allow the sauce to boil. Heat to approximately 75–80 °C for 2–3 minutes, stirring continuously. Add the veal, onions and mushrooms and warm for 5 minutes. Finish with the remaining 10 ml lemon juice, remaining 1 g salt and the white pepper.
     photo: 04-teleshko-stapka-4.webp
-  - title: Make a sauce
-    text: Make a sauce from butter, flour and strained stock.
+  - title: Serve
+    text: Use warmed white or pale shallow bowls. Arrange the veal compactly in the centre and distribute the pearl onions and mushrooms between the pieces. Spoon approximately 100 ml velouté over each portion, leaving part of the meat and garnishes visible. Finish with the finely chopped parsley. The sauce should remain distinctly white to ivory, with no brown colouring.
     photo: 05-teleshko-stapka-5.webp
-  - title: Thicken with yolks
-    text: Thicken with yolks and lemon juice and add the meat and garnish.
-    photo: 06-teleshko-stapka-6.webp
 tips:
-  - Do not boil the sauce once the yolks are in – it will split.
+  - In a blanquette, the absence of browning is not an omission but a defining technique. Do not brown either the veal or the roux; doing so would fundamentally alter both the flavour profile and the characteristic pale colour.
 allergens:
   - Gluten
   - Eggs
   - Milk and dairy
 translation:
   status: published
-  sourceHash: ffdacf67cd7135dd
+  sourceHash: 666aaa73693d5cf4
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---
