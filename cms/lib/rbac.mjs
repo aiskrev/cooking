@@ -118,6 +118,7 @@ export const ROUTES = [
   R('GET', /^\/admin\/recipes\/[^/]+\/translation$/, 'recipes.read'),
   R('GET', /^\/admin\/api\/recipes\/[^/]+\/translation$/, 'recipes.read'),
   R('*', /^\/admin\/api\/recipes\/[^/]+\/translation(\/.*)?$/, 'translations.write'),
+  R('GET', /^\/admin\/recipes\/new$/, 'recipes.write'), // формулярът за нова рецепта е безсмислен без право за писане
   // рецепти: четене
   R('GET', /^\/admin\/recipes(\/.*)?$/, 'recipes.read'),
   R('GET', /^\/admin\/api\/recipes\/.*$/, 'recipes.read'),

@@ -39,6 +39,20 @@ export function deleteCategory(ctx, bg) {
 }
 export const forgetCategory = (ctx, bg) => { const cur = readCreated(ctx); if (cur.some((c) => c.bg === bg)) write(ctx, cur.filter((c) => c.bg !== bg)); };
 
+/**
+ * Преименуване в записите на самите категории (рецептите се сменят в api.mjs). `merging` = целта вече е съществувала (сливане):
+ * тогава нейните настройки остават, а старият запис се маха. Иначе празната категория, описанията, редът, родителят и корицата се запазват под новото име.
+ */
+export function renameCategory(ctx, from, to, { merging }) {
+  if (from === to) return;
+  const created = readCreated(ctx), meta = { ...readMeta(ctx) };
+  const nextCreated = merging ? created.filter((c) => c.bg !== from) : created.map((c) => (c.bg === from ? { ...c, bg: to } : c));
+  if (!merging && meta[from]) meta[to] = meta[from];
+  delete meta[from];
+  for (const [name, m] of Object.entries(meta)) if (m?.parent === from) meta[name] = { ...m, parent: name === to ? null : to };
+  write(ctx, nextCreated, meta);
+}
+
 // ---- Подредба, родител, корица и архив на категория (метаданни в _categories.json → meta). Имената и адресите не се променят. ----
 import { slugs as allSlugs, listPhotoFiles } from './recipes.mjs';
 

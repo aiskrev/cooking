@@ -112,6 +112,15 @@ export function saveTranslation(ctx, slug, bgRec, { payload, status, reviewed },
   return { ok: true, rev, state: translationState(bgRec.data, bgRec.body, data), errors: incomplete, mtime: readTranslation(ctx, slug).mtime };
 }
 
+/** Вярно, ако записаният превод вече е точно този (повторно изпратен запис) – сравнява се без датата на промяна. */
+export function sameTranslation(ctx, slug, bgRec, { payload, status, reviewed }) {
+  const cur = readTranslation(ctx, slug);
+  if (!cur || cur.error || !TRANSLATION_STATUSES.includes(status)) return false;
+  const built = buildEnglish(bgRec.data, payload ?? {}, taxonomy(ctx), { status, reviewed: !!reviewed, translator: cur.data?.translation?.translator || 'Редактор', bgBody: bgRec.body });
+  const bare = (d) => serialize({ ...d, translation: { ...(d.translation ?? {}), updated: null } }, '');
+  return bare(built.data) === bare(cur.data);
+}
+
 /** „Преводът е актуален“: собственикът е прегледал промените в оригинала и потвърждава превода */
 export function approveCurrent(ctx, slug, bgRec, userId) {
   const tr = readTranslation(ctx, slug);

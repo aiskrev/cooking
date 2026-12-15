@@ -83,9 +83,9 @@ ${table(['~Снимка', 'Рецепта', 'Категория', 'Състоя�
     `<div class="btn-row"><a class="btn small" href="/admin/recipes/${esc(r.slug)}/edit">Редактирай</a><a class="btn small ghost" href="/admin/recipes/${esc(r.slug)}/preview" target="_blank" rel="noopener">Преглед</a></div>`,
   ]), 'Още няма рецепти.')}
 </section>
-<section class="card" aria-labelledby="h-com"><h2 id="h-com">Последни коментари</h2>
+${permissionsOf(c.get('user')).has('community.moderate') ? `<section class="card" aria-labelledby="h-com"><h2 id="h-com">Последни коментари</h2>
 ${recentComments.length ? recentComments.map((m) => commentCard(m, true)).join('') : '<div class="empty">Още няма коментари. Когато посетители пишат под рецептите, ще ги видите тук.</div>'}
-<p><a href="/admin/comments">Всички коментари →</a></p></section>`;
+<p><a href="/admin/comments">Всички коментари →</a></p></section>` : ''}`;
     return render(c, { title: 'Табло', active: 'dashboard', body, scripts: ['/admin/assets/admin.js'] });
   });
 
@@ -117,6 +117,7 @@ ${recentComments.length ? recentComments.map((m) => commentCard(m, true)).join('
     prepTime: 20, cookTime: 30, restTime: 0, servings: 4, ingredients: [{ title: '', items: [{ name: '', amount: '', unit: '', note: '', scale: true }] }],
     steps: [{ title: '', text: '' }], photos: {}, mise: [], tips: [], mistakes: [], substitutions: [], allergens: [], publication: 'draft',
   });
+  const editorRights = (c) => { const p = permissionsOf(c.get('user')); return { write: p.has('recipes.write'), publish: p.has('recipes.publish'), del: p.has('recipes.delete'), translate: p.has('translations.write') }; };
   function editorPage(c, slug, r) {
     const isNew = !r;
     const files = r ? listPhotoFiles(ctx, slug) : [];
@@ -128,7 +129,7 @@ ${recentComments.length ? recentComments.map((m) => commentCard(m, true)).join('
       isNew, slug: slug ?? null, model, files, vocab: vocabulary(ctx), revisions: r ? listRevisions(ctx, slug) : [],
       enums: { collections: COLLECTIONS, difficulties: DIFFICULTIES, statuses: STATUSES, publications: PUBLICATIONS, placeholder: PLACEHOLDER_ALT },
       limits: { maxFileMB: Math.round(ctx.config.upload.maxFileBytes / 1048576), maxFiles: ctx.config.upload.maxFiles },
-      siteState: state, building: !!runningJob(ctx),
+      siteState: state, building: !!runningJob(ctx), can: editorRights(c),
       rot: r ? Object.fromEntries(ctx.db.all('SELECT file, rotation FROM media_assets WHERE recipe_slug = ? AND rotation != 0', slug).map((x) => [x.file, x.rotation])) : {},
       crops: r ? Object.fromEntries(ctx.db.all('SELECT file, crop FROM media_assets WHERE recipe_slug = ? AND crop IS NOT NULL', slug).map((x) => [x.file, JSON.parse(x.crop)])) : {},
     };
@@ -179,10 +180,10 @@ ${notice('', 'Снимките са подредени като поредица
     if (r.error) return render(c, { title: 'Грешка във файла', active: 'recipes', body: `<h1>Грешка във файла на рецептата</h1>${notice('bad', `Файлът „${esc(slug)}/index.md“ не може да се прочете: ${esc(r.error)}.`)}` });
     const body = `
 <div class="page-head"><h1>${esc(r.data.title ?? slug)} <span class="muted small">– превод на английски</span></h1>
-  <div class="btn-row"><a class="btn ghost" href="/admin/recipes/${esc(slug)}/preview?lang=en" target="_blank" rel="noopener">Преглед на английската версия</a><a class="btn ghost" href="/admin/recipes">← Всички рецепти</a></div></div>
+  <div class="btn-row">${readTranslation(ctx, slug) ? `<a class="btn ghost" href="/admin/recipes/${esc(slug)}/preview?lang=en" target="_blank" rel="noopener">Преглед на английската версия</a>` : ''}<a class="btn ghost" href="/admin/recipes">← Всички рецепти</a></div></div>
 ${langTabs(slug, 'en')}
 <div id="translation-root"><div class="empty">Зареждане на редактора на превода… (нужен е JavaScript)</div></div>`;
-    return render(c, { title: `Превод: ${r.data.title ?? slug}`, active: 'recipes', body, data: { slug, building: !!runningJob(ctx) }, scripts: ['/admin/assets/admin.js', '/admin/assets/translation.js'] });
+    return render(c, { title: `Превод: ${r.data.title ?? slug}`, active: 'recipes', body, data: { slug, building: !!runningJob(ctx), can: editorRights(c) }, scripts: ['/admin/assets/admin.js', '/admin/assets/translation.js'] });
   });
 
   // ---------- Снимки: умалени копия за списъци и преглед ----------
@@ -245,13 +246,13 @@ ${langTabs(slug, 'en')}
   app.get('/admin/categories', (c) => {
     const v = vocabulary(ctx);
     const block = (kind, title, list) => `<section class="card"><h2>${title}</h2>${table(['Име', 'Рецепти', '~Действия'], list.map((x) => [
-      esc(x.name), x.count, `<button type="button" class="btn small ghost" data-rename="${kind}" data-from="${esc(x.name)}">Преименувай / обедини</button>`,
+      esc(x.name), x.count, permissionsOf(c.get('user')).has('taxonomy.write') ? `<button type="button" class="btn small ghost" data-rename="${kind}" data-from="${esc(x.name)}">Преименувай / обедини</button>` : '—',
     ]), 'Няма записи.')}</section>`;
     const body = `<div class="page-head"><h1>Категории и етикети</h1></div>
 ${notice('', 'Преименуването се прилага във всички рецепти. Ако новото име вече съществува, двете се обединяват. Промяната се вижда на сайта след публикуване.')}
 ${categoryBlock(permissionsOf(c.get('user')).has('taxonomy.write'))}
 ${permissionsOf(c.get('user')).has('taxonomy.write') ? `<section class="card"><h2>Нова категория</h2><form data-json-form action="/admin/api/categories" data-success="Категорията е добавена." data-reload style="max-width:460px"><div class="field"><label for="nc-bg">Име на български</label><input id="nc-bg" name="bg" required maxlength="60"></div><div class="field"><label for="nc-en">Name in English</label><input id="nc-en" name="en" required maxlength="60"></div><button class="btn" type="submit">Добави категорията</button></form><p class="muted small">Публичната страница на категория се появява, когато към нея има публикувани рецепти. Празна категория може да се изтрива; с рецепти – само чрез сливане.</p></section>` : ''}${block('method', 'Начини на готвене', v.methods)}${block('tag', 'Етикети', v.tags)}`;
-    return render(c, { title: 'Категории', active: 'categories', body, scripts: ['/admin/assets/admin.js'] });
+    return render(c, { title: 'Категории', active: 'categories', body, scripts: ['/admin/assets/admin.js', '/admin/assets/ops.js'] }); // ops.js: „Запази“ в реда на категорията
   });
 
   // ---------- Коментари ----------
@@ -319,9 +320,9 @@ ${u.totp_enabled ? `<p>${badge('Включена', 'ok')} При вход се �
   <div class="field"><label for="dc">Текущ код или код за възстановяване</label><input id="dc" name="code" type="text" required autocomplete="one-time-code"></div>
   <button class="btn danger" type="submit">Изключи</button></form>`
         : `<p>${badge('Изключена')} Препоръчва се за всеки достъп извън този компютър.</p><div id="mfa-box"><button type="button" class="btn secondary" data-mfa-start>Настрой двустепенна защита</button></div>`}</section>
-<section class="card"><h2>Резервно копие на базата</h2><p class="muted small">Копие на оценките, коментарите, потребителите и ревизиите (SQLite). Пълното резервно копие (с оригиналите и ключа) се прави с командата <code>cms:cli backup</code> – вижте docs/LOCAL_RUNBOOK.md.</p>
+${permissionsOf(c.get('user')).has('backup.create') ? `<section class="card"><h2>Резервно копие на базата</h2><p class="muted small">Копие на оценките, коментарите, потребителите и ревизиите (SQLite). Пълното резервно копие (с оригиналите и ключа) се прави с командата <code>cms:cli backup</code> – вижте docs/LOCAL_RUNBOOK.md.</p>
 <button type="button" class="btn secondary" data-api="/admin/api/backup">Направи копие сега</button>
-${backups.length ? `<ul>${backups.map((b) => `<li><code>${esc(b)}</code></li>`).join('')}</ul>` : '<p class="muted">Още няма копия.</p>'}</section>
+${backups.length ? `<ul>${backups.map((b) => `<li><code>${esc(b)}</code></li>`).join('')}</ul>` : '<p class="muted">Още няма копия.</p>'}</section>` : ''}
 <section class="card"><h2>Система</h2><dl class="kv"><dt>Адрес на сайта</dt><dd>${esc(ctx.config.siteUrl)}</dd><dt>Индексиране от търсачки</dt><dd>${ctx.config.indexable ? 'разрешено' : 'забранено (локален режим)'}</dd>
 <dt>Проверка срещу ботове (Turnstile)</dt><dd>${ctx.config.turnstileSecret ? 'включена' : 'изключена (локално)'}</dd><dt>Бисквитки „Secure“</dt><dd>${esc(ctx.config.cookieSecure)}</dd>
 <dt>База данни</dt><dd>${Math.round(dbSize / 1024)} KB · миграции: ${ctx.db.all('SELECT name FROM schema_migrations ORDER BY version').map((m) => esc(m.name)).join(', ')}</dd><dt>Node.js</dt><dd>${esc(process.version)}</dd></dl></section>
