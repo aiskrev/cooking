@@ -90,8 +90,8 @@
 .dcard-nophoto { background: linear-gradient(135deg, var(--d-bg2), var(--d-card)); color: var(--d-text); }
 .dcard-nophoto::after { display: none; }
 .dcard-fallback { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-head); font-size: clamp(3rem, 2rem + 6vw, 7rem); color: var(--d-line-strong); opacity: 0.6; }
-.dcard-body { position: absolute; inset: auto 0 0 0; display: grid; gap: 0.25rem; padding: clamp(1rem, 0.8rem + 1vw, 1.75rem); padding-right: 3.5rem; }
-.dcard-title { font-family: var(--font-head); font-size: clamp(1.15rem, 1rem + 0.7vw, 1.65rem); line-height: 1.15; text-wrap: balance; }
+.dcard-body { position: absolute; inset: auto 0 0 0; display: grid; gap: 0.25rem; padding: clamp(1rem, 0.8rem + 1vw, 1.75rem); padding-right: 4.25rem; }
+.dcard-title { font-family: var(--font-head); font-size: clamp(1.15rem, 1rem + 0.7vw, 1.65rem); line-height: 1.15; text-wrap: balance; overflow-wrap: break-word; hyphens: auto; }
 .dcard-xl .dcard-title { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.5rem); }
 .dcard-sm .dcard-title { font-size: clamp(1rem, 0.95rem + 0.3vw, 1.2rem); }
 .dcard-text { font-size: 0.97rem; line-height: 1.45; color: var(--d-onimg-muted); max-width: 30rem; }
@@ -100,6 +100,15 @@
 .dcard-arrow { position: absolute; right: clamp(1rem, 0.8rem + 1vw, 1.5rem); bottom: clamp(1rem, 0.8rem + 1vw, 1.6rem); display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; border: 1px solid rgb(244 239 230 / 0.55); color: var(--d-onimg); font-size: 1.1rem; transition: transform var(--d-dur) var(--d-ease), background-color var(--d-dur-fast) var(--d-ease), border-color var(--d-dur-fast) var(--d-ease); }
 .dcard:hover .dcard-arrow, .dcard:focus-visible .dcard-arrow { transform: translateX(5px); background: #c5a059; border-color: #c5a059; color: #0c0d0e; }
 .dcard-nophoto .dcard-arrow { border-color: var(--d-line-strong); color: var(--d-text); }
+/* Тясна карта (кухни, продукти, видове ястия на таблет и телефон): стрелката е в горния ъгъл, а заглавието заема цялата ширина –
+   дългите имена („Индонезийска“) не излизат от картата и не опират в стрелката */
+.dcard { container-type: inline-size; }
+@container (max-width: 15rem) {
+  .dcard .dcard-body { padding: 1rem; }
+  .dcard .dcard-title { font-size: clamp(0.95rem, 10cqi, 1.2rem); }
+  .dcard .dcard-arrow { top: 0.75rem; right: 0.75rem; bottom: auto; width: 2rem; height: 2rem; }
+  .dcard:where(:not(.dcard-nophoto)) .dcard-arrow { background: rgb(12 13 14 / 0.55); }
+}
 
 /* ---------- Колекции и мрежи ---------- */
 .dsig { display: grid; gap: var(--d-gap-lg); grid-template-columns: minmax(0, 1fr); }
