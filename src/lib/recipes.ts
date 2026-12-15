@@ -131,6 +131,26 @@ export async function getPhotos(recipe: Recipe): Promise<Map<string, Photo>> {
   return result;
 }
 
+/**
+ * Само една снимка на рецептата (без да се обработват останалите): за списъка със заглавни рецепти на началната страница,
+ * където за стотици рецепти трябва по един кадър. undefined, ако файлът липсва. Описанието е на езика на рецептата.
+ */
+export async function getPhoto(recipe: Recipe, file: string): Promise<Photo | undefined> {
+  const k = `/src/content/recipes/${recipe.id}/photos/${file}`;
+  if (!modules[k]) return undefined;
+  const mod = await modules[k]();
+  const meta = recipe.data.photos[file];
+  return {
+    file,
+    key: `${recipe.id}/${file}`,
+    image: mod.default,
+    lqip: await makeLqip(k),
+    alt: meta?.alt ?? recipe.data.title,
+    caption: meta?.caption,
+    wm: recipe.bg.photos[file]?.wm as Record<string, unknown> | undefined,
+  };
+}
+
 export async function getCoverPhoto(recipe: Recipe): Promise<Photo | undefined> {
   const photos = await getPhotos(recipe);
   return recipe.data.cover ? photos.get(recipe.data.cover) : [...photos.values()][0];

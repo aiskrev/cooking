@@ -1,0 +1,133 @@
+#!/usr/bin/env node
+// Проверка на сглобената версия: списъкът със заглавни рецепти (/hero-recipes.json) срещу рецептите и файловете.
+// Употреба: node scripts/check-hero-rotation.mjs [dist] [--content src/content/recipes] [--report файл.json]
+// Пада (изход 1), когато: списъкът липсва или е невалиден; има повтарящ се идентификатор; има чернова/архивирана рецепта
+// или рецепта без публикуван превод; липсва страница или оптимизирана снимка; сочи към оригинал; някоя рецепта, която
+// отговаря на условията, липсва (или е два пъти); BG и EN страниците показват различни рецепти.
+import fs from 'node:fs';
+import path from 'node:path';
+import YAML from 'yaml';
+import { validateManifest, orderIds, isSafePhotoName, HERO_ROTATION_ENABLED, HERO_MANIFEST_SCHEMA } from '../src/lib/hero-rotation.ts';
+
+const args = process.argv.slice(2);
+const opt = (name, def) => { const i = args.indexOf(name); return i >= 0 ? args[i + 1] : def; };
+const dist = path.resolve(args.find((a, i) => !a.startsWith('--') && !(i > 0 && args[i - 1].startsWith('--'))) ?? process.env.ASTRO_OUT_DIR ?? 'dist');
+const contentDir = path.resolve(opt('--content', 'src/content/recipes'));
+const reportFile = opt('--report');
+const errors = [];
+const fail = (m) => errors.push(m);
+
+const fm = (file) => {
+  if (!fs.existsSync(file)) return null;
+  const t = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
+  const m = t.match(/^---\n([\s\S]*?)\n---/);
+  return m ? YAML.parse(m[1]) : null;
+};
+
+// 1) Независимо преброяване на рецептите, които трябва да участват (същите правила като src/lib/hero-manifest.ts)
+const audit = { total: 0, publishedBg: 0, publishedEn: 0, eligible: 0, excluded: 0, missingTranslation: 0, missingFinishedDishPhoto: 0, missingImageFile: 0, unsafeFileName: 0, missingTitle: 0, invalidUrl: 0, duplicateIds: 0, missingAssets: 0 };
+const exclusions = [];
+const expected = [];
+const status = new Map();
+for (const id of fs.readdirSync(contentDir).sort()) {
+  const dir = path.join(contentDir, id);
+  const bg = fm(path.join(dir, 'index.md'));
+  if (!bg) continue;
+  audit.total++;
+  const pub = (bg.publication ?? 'published') === 'published';
+  const en = fm(path.join(dir, 'index.en.md'));
+  const enPub = pub && en?.translation?.status === 'published';
+  status.set(id, { pub, enPub });
+  if (!pub) continue;
+  audit.publishedBg++;
+  if (enPub) audit.publishedEn++;
+  const file = bg.hero ?? bg.cover;
+  let reason = null;
+  if (!enPub) { reason = 'missing-translation'; audit.missingTranslation++; }
+  else if (!String(bg.title ?? '').trim() || !String(en.title ?? '').trim()) { reason = 'missing-title'; audit.missingTitle++; }
+  else if (!file) { reason = 'no-finished-dish-photo'; audit.missingFinishedDishPhoto++; }
+  else if (!isSafePhotoName(file)) { reason = 'unsafe-file-name'; audit.unsafeFileName++; }
+  else if (!fs.existsSync(path.join(dir, 'photos', file))) { reason = 'missing-image-file'; audit.missingImageFile++; }
+  if (reason) exclusions.push({ id, reason });
+  else expected.push(id);
+}
+audit.eligible = expected.length;
+audit.excluded = exclusions.length;
+
+// 2) Списъкът в сглобената версия
+const manifestFile = path.join(dist, 'hero-recipes.json');
+let manifest = null;
+if (!fs.existsSync(manifestFile)) fail(`липсва ${manifestFile}`);
+else {
+  let raw;
+  try { raw = JSON.parse(fs.readFileSync(manifestFile, 'utf8')); } catch (e) { fail(`hero-recipes.json не е валиден JSON: ${e.message}`); }
+  if (raw) {
+    const ids = (raw.recipes ?? []).map((r) => r?.id);
+    const dup = ids.filter((x, i) => ids.indexOf(x) !== i);
+    audit.duplicateIds = dup.length;
+    if (dup.length) fail(`повтарящи се идентификатори: ${[...new Set(dup)].join(', ')}`);
+    const res = validateManifest(raw);
+    if (!res.ok) fail(`списъкът е отхвърлен: ${res.reason}`);
+    else {
+      manifest = res.manifest;
+      if (res.dropped) fail(`${res.dropped} записа не минават проверката (адрес/снимка/текст)`);
+      if (raw.schemaVersion !== HERO_MANIFEST_SCHEMA) fail('непозната версия на формата');
+      if (raw.count !== manifest.recipes.length) fail(`count=${raw.count}, а записите са ${manifest.recipes.length}`);
+    }
+  }
+}
+
+if (manifest && HERO_ROTATION_ENABLED) {
+  const got = manifest.recipes.map((r) => r.id);
+  const gotSet = new Set(got);
+  const want = new Set(expected);
+  for (const id of got) {
+    const st = status.get(id);
+    if (!st) fail(`${id}: няма такава рецепта`);
+    else if (!st.pub) fail(`${id}: чернова/архивирана рецепта е в списъка`);
+    else if (!st.enPub) fail(`${id}: преводът не е публикуван, а рецептата е в списъка`);
+  }
+  for (const id of want) if (!gotSet.has(id)) fail(`${id}: отговаря на условията, но липсва в списъка`);
+  // Подредбата е постоянна (не зависи от реда на файловете)
+  if (JSON.stringify(orderIds(got)) !== JSON.stringify(got)) fail('подредбата не съвпада с постоянната (orderIds)');
+  // Страници и снимки – наистина в сглобената версия
+  for (const r of manifest.recipes) {
+    for (const loc of ['bg', 'en']) {
+      const page = path.join(dist, r[loc].href, 'index.html');
+      if (!fs.existsSync(page)) { audit.invalidUrl++; fail(`${r.id}: няма страница ${r[loc].href}`); }
+    }
+    for (const u of [...r.image.avif, ...r.image.webp]) {
+      if (!fs.existsSync(path.join(dist, u))) { audit.missingAssets++; fail(`${r.id}: липсва снимката ${u}`); }
+    }
+  }
+} else if (manifest && !HERO_ROTATION_ENABLED && manifest.recipes.length) fail('смяната е изключена, но списъкът не е празен');
+
+// 3) Началните страници: BG и EN показват една и съща рецепта и сочат към нея
+const heroOf = (file) => {
+  if (!fs.existsSync(file)) { fail(`липсва ${file}`); return null; }
+  const html = fs.readFileSync(file, 'utf8');
+  const tag = html.match(/<a\b[^>]*data-hero-card[^>]*>/);
+  if (!tag) return null;
+  const attr = (n) => tag[0].match(new RegExp(`${n}="([^"]*)"`))?.[1];
+  return { id: attr('data-recipe-id'), href: attr('href'), rotating: /data-hero-rotation/.test(tag[0]) };
+};
+const hb = heroOf(path.join(dist, 'bg', 'index.html'));
+const he = heroOf(path.join(dist, 'en', 'index.html'));
+if (expected.length && (!hb || !he)) fail('началната страница няма заглавна рецепта');
+if (hb && he) {
+  if (hb.id !== he.id) fail(`BG (${hb.id}) и EN (${he.id}) показват различни рецепти`);
+  if (hb.href !== `/bg/recepti/${hb.id}/`) fail(`BG: връзката ${hb.href} не е към ${hb.id}`);
+  if (he.href !== `/en/recipes/${he.id}/`) fail(`EN: връзката ${he.href} не е към ${he.id}`);
+  if (manifest && HERO_ROTATION_ENABLED && !manifest.recipes.some((r) => r.id === hb.id)) fail(`статичната рецепта ${hb.id} не е в списъка`);
+}
+
+const bytes = fs.existsSync(manifestFile) ? fs.statSync(manifestFile).size : 0;
+const summary = { ...audit, manifestBytes: bytes, manifestCount: manifest?.recipes.length ?? 0, exclusions };
+if (reportFile) fs.writeFileSync(reportFile, JSON.stringify(summary, null, 2));
+console.log(`Заглавни рецепти: ${summary.manifestCount} в списъка (${(bytes / 1024).toFixed(1)} KB), подходящи ${audit.eligible} от ${audit.publishedBg} публикувани; изключени ${audit.excluded}` +
+  (exclusions.length ? ` (${exclusions.map((x) => `${x.id}: ${x.reason}`).join('; ')})` : ''));
+if (errors.length) {
+  console.error(`Грешки (${errors.length}):\n- ` + errors.slice(0, 50).join('\n- '));
+  process.exit(1);
+}
+console.log('Заглавни рецепти: OK');

@@ -1,0 +1,41 @@
+---
+// Заглавната рецепта на началната страница. Статичният HTML показва рецептата за момента на сглобяването
+// (работи и без JavaScript); src/scripts/hero-rotation.ts я сменя на всеки 30 минути по общ за всички часовник.
+// Цялата карта (снимка, заглавие, бележка, връзка) е един слой [data-hero-layer] – сменя се наведнъж.
+import Photo from './Photo.astro';
+import { getHeroBuild, getStaticHero } from '../lib/hero-manifest';
+import { HERO_ROTATION_ENABLED, HERO_MANIFEST_PATH, HERO_SIZES, HERO_WIDTHS } from '../lib/hero-rotation';
+import { t, type Locale } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const hero = await getStaticHero();
+const { manifest } = await getHeroBuild();
+const entry = hero?.entry;
+const text = entry?.[locale];
+const note = t(locale, 'home.heroNote');
+---
+{hero && entry && text && (
+  <a
+    class="hero-media"
+    href={text.href}
+    data-hero-card
+    data-hero-rotation={HERO_ROTATION_ENABLED && manifest.count > 1 ? '' : undefined}
+    data-locale={locale}
+    data-recipe-id={entry.id}
+    data-manifest={HERO_MANIFEST_PATH}
+    data-catalog={manifest.catalogVersion}
+    data-note={note}
+  >
+    <span class="hero-frame">
+      <span class="hero-layer" data-hero-layer>
+        <Photo role="hero" photo={{ ...hero.photo, alt: text.alt }} locale={locale} eager sizes={HERO_SIZES} widths={HERO_WIDTHS} />
+        <span class="hero-caption"><span data-hero-title>{text.title}</span>{entry.illustrative && <small>{note}</small>}</span>
+      </span>
+    </span>
+  </a>
+)}
+<script>
+  import { startHeroRotation } from '../scripts/hero-rotation';
+  startHeroRotation();
+</script>
