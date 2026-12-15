@@ -227,3 +227,5 @@ export function pickPhoto(d: Discovery, candidates: Recipe[], used: Set<string>,
   return {};
 }
 export const pinnedIds = map.pinned as { hero: string | null; traditional: string | null; fine: string | null };
+/** Рецепти, чиято заглавна снимка не се избира за лентата и картите в „Категории“ (самите рецепти остават навсякъде) */
+export const skippedPhotoIds = map.notOnCategories as string[];

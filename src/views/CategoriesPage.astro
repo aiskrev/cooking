@@ -8,14 +8,14 @@ import DiscoverySearch from '../components/discovery/DiscoverySearch.astro';
 import DCard from '../components/discovery/DCard.astro';
 import FilterPanel from '../components/discovery/FilterPanel.astro';
 import TagDirectory from '../components/discovery/TagDirectory.astro';
-import { getDiscovery, discoveryUrl, pickPhoto, pinnedIds, recipesIn, type FacetKey } from '../lib/discovery';
+import { getDiscovery, discoveryUrl, pickPhoto, pinnedIds, recipesIn, skippedPhotoIds, type FacetKey } from '../lib/discovery';
 import { christmasOrder, CHRISTMAS_VISIBLE, featuredWindow } from '../lib/featured-rotation';
 import { href, t, tn, type Locale, type UiKey } from '../i18n';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const d = await getDiscovery(locale);
-const used = new Set<string>();
+const used = new Set<string>(skippedPhotoIds);
 const count = (n: number) => tn(locale, 'category.count', n);
 const opt = (k: FacetKey, id: string) => d.facets[k].find((o) => o.id === id);
 
