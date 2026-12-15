@@ -40,7 +40,7 @@ services:
       - ./src/assets/site:/app/src/assets/site:ro
     expose: ["3000"]
     restart: unless-stopped
-    mem_limit: 2g  # сглобяването на сайта (Astro) надхвърля 1 GB при ~314 рецепти
+    mem_limit: 2500m  # сглобяването на сайта (Astro) стига ~2,1 GB при 417 рецепти (измерено 15.12.2026)
     healthcheck:
       test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
       interval: 15s
