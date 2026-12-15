@@ -219,13 +219,16 @@ export const collator = (locale: Locale) => new Intl.Collator(localeInfo[locale]
 export const recipesIn = (d: Discovery, facet: FacetKey, id: string) => d.recipes.filter((r) => d.facetsOf.get(r.id)![facet].includes(id));
 
 /** Избира заглавна снимка на ястие за колекция: първата рецепта със снимка, която още не е използвана на страницата (разнообразие без измислица) */
-export function pickPhoto(d: Discovery, candidates: Recipe[], used: Set<string>, pinned?: string | null): { photo?: Photo; recipe?: Recipe } {
+export function pickPhoto(d: Discovery, candidates: Recipe[], used: Set<string>, pinned?: string | null, avoid: ReadonlySet<string> = skippedPhotos): { photo?: Photo; recipe?: Recipe } {
   const pin = pinned ? candidates.find((r) => r.id === pinned) ?? d.recipes.find((r) => r.id === pinned) : undefined;
   const order = pin ? [pin, ...candidates] : candidates;
   for (const r of order) { const p = d.photos.get(r.id); if (p && !used.has(r.id)) { used.add(r.id); return { photo: p, recipe: r }; } }
+  // Всички вече са използвани: повтаря се снимка, но по възможност не изключена и не от avoid (напр. горната лента)
+  for (const r of order) { const p = d.photos.get(r.id); if (p && !avoid.has(r.id)) return { photo: p, recipe: r }; }
   for (const r of order) { const p = d.photos.get(r.id); if (p) return { photo: p, recipe: r }; }
   return {};
 }
 export const pinnedIds = map.pinned as { hero: string | null; traditional: string | null; fine: string | null };
 /** Рецепти, чиято заглавна снимка не се избира за лентата и картите в „Категории“ (самите рецепти остават навсякъде) */
 export const skippedPhotoIds = map.notOnCategories as string[];
+const skippedPhotos: ReadonlySet<string> = new Set(skippedPhotoIds);

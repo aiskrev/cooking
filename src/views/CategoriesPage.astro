@@ -27,6 +27,8 @@ const trad = opt('style', 'traditional');
 const fine = opt('style', 'fine');
 const tradPick = trad ? pickPhoto(d, recipesIn(d, 'style', 'traditional'), used, pinnedIds.traditional) : {};
 const finePick = fine ? pickPhoto(d, recipesIn(d, 'style', 'fine'), used, pinnedIds.fine) : {};
+// Снимките от горната лента и двете водещи карти не се повтарят в редакционните колекции, когато всички останали вече са използвани
+const leadPhotos = new Set([...skippedPhotoIds, heroPick.recipe?.id, tradPick.recipe?.id, finePick.recipe?.id].filter((id): id is string => !!id));
 // Коледна трапеза: всеки час друга рецепта с етикет „Коледа“ (src/lib/featured-rotation.ts). Новите рецепти влизат сами;
 // без такива рецепти секцията не се показва. Видима е тази за часа на сглобяването, скриптът показва тази за текущия час.
 const xmas = opt('occasion', 'christmas');
@@ -55,7 +57,7 @@ const editorial = [
   { key: 'seafood', list: d.recipes.filter((r) => has(r.id, 'style', 'fine') && (has(r.id, 'ingredient', 'fish') || has(r.id, 'ingredient', 'seafood'))), url: discoveryUrl(locale, { style: ['fine'], ingredient: ['fish', 'seafood'] }) },
   { key: 'festive', list: recipesIn(d, 'occasion', 'festive'), url: discoveryUrl(locale, { occasion: ['festive'] }) },
   { key: 'recent', list: d.recipes.slice(0, 12), url: href(locale, 'recipes') },
-].filter((c) => c.list.length > 0).map((c) => ({ ...c, pick: pickPhoto(d, c.list, used) }));
+].filter((c) => c.list.length > 0).map((c) => ({ ...c, pick: pickPhoto(d, c.list, used, null, leadPhotos) }));
 
 const heroRecipe = heroPick.recipe;
 const hrefOf = (id: string) => href(locale, 'recipes', id);
