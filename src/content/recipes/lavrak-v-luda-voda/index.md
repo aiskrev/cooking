@@ -35,15 +35,15 @@ photos:
     alt: "Лаврак в „луда вода“ (аква пацца): Приготвяне: acqua pazza"
     caption: "Приготвяне: acqua pazza"
   03-lavrak-stapka-3.webp:
-    order: 8
+    order: 9
     alt: "Лаврак в „луда вода“ (аква пацца): Готвене на branzino"
     caption: Готвене на branzino
   04-lavrak-stapka-4.webp:
-    order: 10
+    order: 11
     alt: "Лаврак в „луда вода“ (аква пацца): Финален бульон"
     caption: Финален бульон
   05-lavrak-stapka-5.webp:
-    order: 12
+    order: 13
     alt: "Лаврак в „луда вода“ (аква пацца): Сервиране"
     caption: Сервиране
   06-dopalnitelen-1.webp:
@@ -62,17 +62,17 @@ photos:
     caption: Кадър от приготвянето
     session: Допълнителна сесия
   09-dopalnitelen-4.webp:
-    order: 7
+    order: 8
     alt: "Лаврак в „луда вода“ (аква пацца): Кадър от приготвянето"
     caption: Кадър от приготвянето
     session: Допълнителна сесия
   10-dopalnitelen-5.webp:
-    order: 9
+    order: 10
     alt: "Лаврак в „луда вода“ (аква пацца): Кадър от приготвянето"
     caption: Кадър от приготвянето
     session: Допълнителна сесия
   11-dopalnitelen-6.webp:
-    order: 11
+    order: 12
     alt: "Лаврак в „луда вода“ (аква пацца): Кадър от приготвянето"
     caption: Кадър от приготвянето
     session: Допълнителна сесия
@@ -80,6 +80,11 @@ photos:
     order: 1
     alt: "Лаврак в „луда вода“ (аква пацца): Готовото ястие"
     caption: Готовото ястие
+  13-dopalnitelen-7.webp:
+    order: 7
+    alt: "Лаврак в „луда вода“ (аква пацца): Почистване и нарязване на лаврака стъпка по стъпка"
+    caption: Почистване и нарязване на лаврака
+    session: Допълнителна сесия
 mise: []
 ingredients:
   - items:
