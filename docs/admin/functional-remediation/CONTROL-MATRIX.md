@@ -3,21 +3,35 @@
 Генерирано от `tools/qa/zd-matrix.py` върху обхода по роли (`zd-crawl.mjs`) за ролите: admin, editor, editorpub, moderator, owner, translator, viewer. Единица = уникална двойка контрола × роля × страница/състояние (страницата носи състоянието: рецепта със снимки, без снимки, публикувана, чернова, превод и т.н.).
 
 * Общо (знаменател): **4061**
-* NOT VERIFIED: 2567
-* PASS: 1494
-* Покритие = проверени / всички = **1494/4061 = 36.8 %**; FAIL, BLOCKED и NOT VERIFIED не се броят за PASS.
+* NOT VERIFIED: 1520
+* PASS: 2541
+* Покритие = проверени / всички = **2541/4061 = 62.6 %**; FAIL, BLOCKED и NOT VERIFIED не се броят за PASS.
 
 ## По роли
 
 | Роля | Всички | PASS | NOT VERIFIED | FAIL |
 |---|---|---|---|---|
-| admin | 803 | 176 | 627 | 0 |
-| editor | 661 | 155 | 506 | 0 |
-| editorpub | 673 | 154 | 519 | 0 |
-| moderator | 48 | 18 | 30 | 0 |
+| admin | 803 | 441 | 362 | 0 |
+| editor | 661 | 359 | 302 | 0 |
+| editorpub | 673 | 358 | 315 | 0 |
+| moderator | 48 | 26 | 22 | 0 |
 | owner | 820 | 724 | 96 | 0 |
-| translator | 506 | 133 | 373 | 0 |
-| viewer | 550 | 134 | 416 | 0 |
+| translator | 506 | 298 | 208 | 0 |
+| viewer | 550 | 335 | 215 | 0 |
+
+## Полета по роли (вид на доказателството)
+
+Полетата се броят по (роля, страница, етикет): поле за роля, която не го е изпълнила в `zd-fields-e2e.mjs`, не е PASS. „Запис“ = попълнено, записано, страницата презаредена, стойността сравнена; „само за четене“ = ролята няма право за запис, полето е неактивно и сървърът отказва записа с 403; „преглед“ = поле, което не записва (смяната му е проверена върху прегледа).
+
+| Роля | Полета | PASS запис | PASS само за четене | PASS преглед | NOT VERIFIED |
+|---|---|---|---|---|---|
+| admin | 279 | 264 | 0 | 1 | 14 |
+| editor | 217 | 203 | 0 | 1 | 13 |
+| editorpub | 217 | 203 | 0 | 1 | 13 |
+| moderator | 8 | 8 | 0 | 0 | 0 |
+| owner | 290 | 288 | 0 | 1 | 1 |
+| translator | 171 | 22 | 142 | 1 | 6 |
+| viewer | 207 | 18 | 182 | 1 | 6 |
 
 ## Непотвърдени и неуспешни (всички)
 
@@ -29,9 +43,6 @@
 | admin | `/admin` | action | Скрий | `data-api data-body` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/audit` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/audit` | field | Действие (започва с) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/audit` | field | Кой | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/audit` | field | Обект | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/audit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/audit` | link | Напред → | `?page=2` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/backups` | action | Направи копие | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -45,24 +56,9 @@
 | admin | `/admin/categories` | action | Добави категорията | `` | NOT VERIFIED | обход: no-effect |
 | admin | `/admin/categories` | action | Запази | `data-cat-save` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/categories` | action | Преименувай / обедини | `data-from data-rename` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/categories` | field | Name in English | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Име на български | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Корица на Десерти | `data-cat-cover` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Корица на Мезета и закуски | `data-cat-cover` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Корица на Основни ястия | `data-cat-cover` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Корица на Супи | `data-cat-cover` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Ред на Десерти | `data-cat-order` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Ред на Мезета и закуски | `data-cat-order` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Ред на Основни ястия | `data-cat-order` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Ред на Супи | `data-cat-order` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Родител на Десерти | `data-cat-parent` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Родител на Мезета и закуски | `data-cat-parent` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Родител на Основни ястия | `data-cat-parent` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/categories` | field | Родител на Супи | `data-cat-parent` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| admin | `/admin/categories` | field | Name in English | `` | NOT VERIFIED | английското име не се показва никъде в администрацията, записът му не може да се прочете обратно през интерфейса (въвеждането е проверено само за българското) |
 | admin | `/admin/categories` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/comments` | action | Търси | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/comments` | field | Рецепта (адрес) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/comments` | field | Търсене в текста или автора | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/comments` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/comments?status=approved` | action | Блокирай автора | `data-api data-body data-confirm` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/comments?status=approved` | action | Игнорирай жалбите | `data-api` | NOT VERIFIED | обход: vanished |
@@ -71,60 +67,22 @@
 | admin | `/admin/comments?status=approved` | action | Публикувай отговора | `` | NOT VERIFIED | обход: hidden |
 | admin | `/admin/comments?status=approved` | action | Скрий | `data-api data-body` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/comments?status=approved` | action | Търси | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/comments?status=approved` | field | Отговор от редакцията | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/comments?status=approved` | field | Рецепта (адрес) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/comments?status=approved` | field | Търсене в текста или автора | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/comments?status=approved` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/cuisines` | action | Архивирай | `data-cu-status data-to` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/cuisines` | action | Добави кухнята | `` | NOT VERIFIED | обход: no-effect |
 | admin | `/admin/cuisines` | action | Редактирай | `data-cu-edit` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/cuisines` | action | Слей в… | `data-cu-merge data-name` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/cuisines` | field | Description (EN) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/cuisines` | field | Name in English | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/cuisines` | field | Идентификатор (латиница, напр. greek) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/cuisines` | field | Име на български | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/cuisines` | field | Описание (BG) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/cuisines` | field | Регион | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/cuisines` | field | Родителска кухня (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/cuisines` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/duplicates` | action | Сканирай снимките | `data-dup-scan` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/duplicates` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/import` | action | Внеси като чернови | `data-mode` | NOT VERIFIED | обход: disabled |
 | admin | `/admin/import` | action | Сух преглед | `data-mode` | NOT VERIFIED | обход: http-error |
-| admin | `/admin/import` | field | ZIP файл | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/import` | field | Файл | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/import` | field | Формат | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/import` | field | …или поставете текста | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/import` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/media` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/media-protection` | action | Включен (само при вариант C) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/media-protection` | action | Запази | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/media-protection` | action | Нанасяне на знак върху всички публични снимки | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/media-protection` | action | Светъл/тъмен знак според яркостта на мястото | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/media-protection` | field | brandText | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | copyrightHolder | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | copyrightYearMode | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | copyrightYearStart | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | domainLabel | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | insetPct | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | mode | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | monogramText | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | position | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | primaryOpacity | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | printOpacityFactor | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | roleMax.card | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | roleMax.gallery | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | roleMax.hero | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | roleMax.lightbox | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | roleMax.print | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | roleMax.schema | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | roleMax.social | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | roleMax.step | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | roleMax.thumb | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | scale | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | secondaryOpacity | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | socialOpacityBoost | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media-protection` | field | variant | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/media-protection` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/media/library` | action | Избери umxo57lxj-0c5bf95f.webp от Тест архивирана | `data-file data-slug` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/media/library` | action | Избери umxo57m22-b76d792f.webp от Тест архивирана | `data-file data-slug` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -179,14 +137,6 @@
 | admin | `/admin/media/library` | action | Премести | `` | NOT VERIFIED | обход: disabled |
 | admin | `/admin/media/library` | action | Технически данни | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/media/library` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/media/library` | field | В рецепта: | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media/library` | field | КатегорияВсичкиДесертиМезета и закускиОсновни ястияСупи | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media/library` | field | Качена/промененаПо всяко времеПоследните 7 дниПоследните 30 дниПоследн | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media/library` | field | КухняВсичкиАзиатска (всички)БританскаБългарскаВиетнамскаИндийскаИндоне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media/library` | field | ПодредбаПо рецептаПо име на файлаНай-новиНай-стариНай-големи | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media/library` | field | Роля / състояниеВсичкиЗаглавниКъм стъпкаСамо в галериятаБез описание в | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media/library` | field | Търсене | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/media/library` | field | ФорматВсичкиwebp | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/media/library` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/media/trash` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/media?recipe=qa-recipe-a` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -214,12 +164,6 @@
 | admin | `/admin/recipes` | action | Премести | `data-act` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/recipes` | action | Премести | `data-bulk` | NOT VERIFIED | обход: hidden |
 | admin | `/admin/recipes` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/recipes` | field | Категория | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes` | field | Липсва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes` | field | Национална кухня | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes` | field | Подредба | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes` | field | Състояние | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes` | field | Търсене | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/recipes` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/recipes` | link | Плочки | `?view=grid` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/recipes` | link | Списък | `?view=list` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -239,47 +183,7 @@
 | admin | `/admin/recipes/new` | action | Препоръчана (показва се на началната страница) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/recipes/new` | action | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/recipes/new` | action | Създай чернова | `` | NOT VERIFIED | обход: http-error |
-| admin | `/admin/recipes/new` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Адрес (slug) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/new` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| admin | `/admin/recipes/new` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено (полето е неактивно на тази страница по замисъл и неактивното състояние не е проверено поведенчески) |
 | admin | `/admin/recipes/new` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/recipes/qa-no-photo/edit` | action | + Нова група съставки | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/recipes/qa-no-photo/edit` | action | + Нова стъпка | `data-add-step` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -328,49 +232,10 @@
 | admin | `/admin/recipes/qa-no-photo/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | admin | `/admin/recipes/qa-no-photo/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | admin | `/admin/recipes/qa-no-photo/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-no-photo/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| admin | `/admin/recipes/qa-no-photo/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| admin | `/admin/recipes/qa-no-photo/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| admin | `/admin/recipes/qa-no-photo/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
+| admin | `/admin/recipes/qa-no-photo/edit` | field | Размер на снимките | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
 | admin | `/admin/recipes/qa-no-photo/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/recipes/qa-recipe-a/edit` | action | + Нова група съставки | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/recipes/qa-recipe-a/edit` | action | + Нова стъпка | `data-add-step` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -430,83 +295,21 @@
 | admin | `/admin/recipes/qa-recipe-a/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | admin | `/admin/recipes/qa-recipe-a/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | admin | `/admin/recipes/qa-recipe-a/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Към стъпка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Описание на снимката (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Подпис на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Произход на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| admin | `/admin/recipes/qa-recipe-a/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| admin | `/admin/recipes/qa-recipe-a/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| admin | `/admin/recipes/qa-recipe-a/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
+| admin | `/admin/recipes/qa-recipe-a/edit` | field | Размер на снимките | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
 | admin | `/admin/recipes/qa-recipe-a/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/recipes/qa-recipe-a/story` | action | Запази разказа | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/recipes/qa-recipe-a/story` | field | Заглавие на етапа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/story` | field | Описание (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/story` | field | Подпис (английски) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/story` | field | Подпис (български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/story` | field | Стъпка от приготвянето | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/recipes/qa-recipe-a/story` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/recipes/qa-recipe-a/translation` | action | Запази превода | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/recipes/qa-recipe-a/translation` | action | Преводът е актуален | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/recipes/qa-recipe-a/translation` | action | Преводът е прегледан от автора (скрива бележката „преведено с помощта  | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/recipes/qa-recipe-a/translation` | field | Заглавие (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/translation` | field | Описание (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/translation` | field | Описание (alt) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/translation` | field | Статус на превода | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/translation` | field | Съставка (1 л) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/translation` | field | Съставка (5 г) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/translation` | field | Текст (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/recipes/qa-recipe-a/translation` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/recipes/qa-recipe-a/watermark` | action | Вторичен знак (вариант C) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/recipes/qa-recipe-a/watermark` | action | Върни към глобалните | `data-reset` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/recipes/qa-recipe-a/watermark` | action | Запази | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/recipes/qa-recipe-a/watermark` | action | Собствена настройка за тази снимка (иначе – глобалните настройки) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | dx | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | dy | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | mode | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | opacity | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | position | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | role | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | scale | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/recipes/qa-recipe-a/watermark` | link | umxo57k2s-0c5bf95f.webp | `?file=umxo57k2s-0c5bf95f.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/recipes/qa-recipe-a/watermark` | link | umxo57k7y-b76d792f.webp | `?file=umxo57k7y-b76d792f.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/recipes/qa-recipe-a/watermark` | link | umxo57kc1-9ddda238.webp | `?file=umxo57kc1-9ddda238.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -575,53 +378,10 @@
 | admin | `/admin/recipes/qa-recipe-c/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | admin | `/admin/recipes/qa-recipe-c/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | admin | `/admin/recipes/qa-recipe-c/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Към стъпка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Описание на снимката (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Подпис на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Произход на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/recipes/qa-recipe-c/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| admin | `/admin/recipes/qa-recipe-c/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| admin | `/admin/recipes/qa-recipe-c/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| admin | `/admin/recipes/qa-recipe-c/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
+| admin | `/admin/recipes/qa-recipe-c/edit` | field | Размер на снимките | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
 | admin | `/admin/recipes/qa-recipe-c/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/recipes/qa-recipe-c/translation` | action | Създай чернова на превода | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/recipes/qa-recipe-c/translation` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -632,19 +392,8 @@
 | admin | `/admin/settings` | action | Настрой двустепенна защита | `data-mfa-start` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/settings` | action | Прекрати всички други сесии | `data-sessions-others` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | admin | `/admin/settings` | action | Смени паролата | `` | NOT VERIFIED | обход: no-effect |
-| admin | `/admin/settings` | field | Нова парола (поне 12 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/settings` | field | Текуща парола | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/settings` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/site-settings` | action | Запази | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| admin | `/admin/site-settings` | field | Copyright holder (English) (до 80 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/site-settings` | field | Site description (English) (до 300 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/site-settings` | field | Site name (English) (до 80 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/site-settings` | field | Tagline (English) (до 120 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/site-settings` | field | Автор в структурираните данни (до 80 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/site-settings` | field | Име на сайта (български) (до 80 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/site-settings` | field | Носител на авторските права (български) (до 80 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/site-settings` | field | Описание на сайта (български) (до 300 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| admin | `/admin/site-settings` | field | Подзаглавие (български) (до 120 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | admin | `/admin/site-settings` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/translations` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | admin | `/admin/workflow` | action | За преглед | `data-api` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -657,10 +406,6 @@
 | editor | `/admin/duplicates` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/import` | action | Внеси като чернови | `data-mode` | NOT VERIFIED | обход: disabled |
 | editor | `/admin/import` | action | Сух преглед | `data-mode` | NOT VERIFIED | обход: http-error |
-| editor | `/admin/import` | field | ZIP файл | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/import` | field | Файл | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/import` | field | Формат | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/import` | field | …или поставете текста | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editor | `/admin/import` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/media` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/media/library` | action | Избери umxo57lz1-0c5bf95f.webp от Тест архивирана | `data-file data-slug` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -716,14 +461,6 @@
 | editor | `/admin/media/library` | action | Премести | `` | NOT VERIFIED | обход: disabled |
 | editor | `/admin/media/library` | action | Технически данни | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/media/library` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| editor | `/admin/media/library` | field | В рецепта: | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/media/library` | field | КатегорияВсичкиДесертиМезета и закускиОсновни ястияСупи | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/media/library` | field | Качена/промененаПо всяко времеПоследните 7 дниПоследните 30 дниПоследн | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/media/library` | field | КухняВсичкиАзиатска (всички)БританскаБългарскаВиетнамскаИндийскаИндоне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/media/library` | field | ПодредбаПо рецептаПо име на файлаНай-новиНай-стариНай-големи | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/media/library` | field | Роля / състояниеВсичкиЗаглавниКъм стъпкаСамо в галериятаБез описание в | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/media/library` | field | Търсене | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/media/library` | field | ФорматВсичкиwebp | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editor | `/admin/media/library` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/media/trash` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/media?recipe=qa-recipe-a` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -742,12 +479,6 @@
 | editor | `/admin/recipes` | action | Премести | `data-act` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/recipes` | action | Премести | `data-bulk` | NOT VERIFIED | обход: hidden |
 | editor | `/admin/recipes` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| editor | `/admin/recipes` | field | Категория | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes` | field | Липсва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes` | field | Национална кухня | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes` | field | Подредба | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes` | field | Състояние | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes` | field | Търсене | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editor | `/admin/recipes` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/recipes` | link | Плочки | `?view=grid` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/recipes` | link | Списък | `?view=list` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -767,47 +498,7 @@
 | editor | `/admin/recipes/new` | action | Препоръчана (показва се на началната страница) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/recipes/new` | action | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/recipes/new` | action | Създай чернова | `` | NOT VERIFIED | обход: http-error |
-| editor | `/admin/recipes/new` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Адрес (slug) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/new` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| editor | `/admin/recipes/new` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено (полето е неактивно на тази страница по замисъл и неактивното състояние не е проверено поведенчески) |
 | editor | `/admin/recipes/new` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/recipes/qa-no-photo/edit` | action | + Нова група съставки | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/recipes/qa-no-photo/edit` | action | + Нова стъпка | `data-add-step` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -853,49 +544,10 @@
 | editor | `/admin/recipes/qa-no-photo/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | editor | `/admin/recipes/qa-no-photo/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | editor | `/admin/recipes/qa-no-photo/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-no-photo/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| editor | `/admin/recipes/qa-no-photo/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editor | `/admin/recipes/qa-no-photo/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editor | `/admin/recipes/qa-no-photo/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
+| editor | `/admin/recipes/qa-no-photo/edit` | field | Размер на снимките | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
 | editor | `/admin/recipes/qa-no-photo/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/recipes/qa-recipe-a/edit` | action | + Нова група съставки | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/recipes/qa-recipe-a/edit` | action | + Нова стъпка | `data-add-step` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -952,83 +604,21 @@
 | editor | `/admin/recipes/qa-recipe-a/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | editor | `/admin/recipes/qa-recipe-a/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | editor | `/admin/recipes/qa-recipe-a/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Към стъпка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Описание на снимката (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Подпис на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Произход на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| editor | `/admin/recipes/qa-recipe-a/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editor | `/admin/recipes/qa-recipe-a/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editor | `/admin/recipes/qa-recipe-a/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
+| editor | `/admin/recipes/qa-recipe-a/edit` | field | Размер на снимките | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
 | editor | `/admin/recipes/qa-recipe-a/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/recipes/qa-recipe-a/story` | action | Запази разказа | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| editor | `/admin/recipes/qa-recipe-a/story` | field | Заглавие на етапа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/story` | field | Описание (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/story` | field | Подпис (английски) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/story` | field | Подпис (български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/story` | field | Стъпка от приготвянето | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editor | `/admin/recipes/qa-recipe-a/story` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/recipes/qa-recipe-a/translation` | action | Запази превода | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/recipes/qa-recipe-a/translation` | action | Преводът е актуален | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/recipes/qa-recipe-a/translation` | action | Преводът е прегледан от автора (скрива бележката „преведено с помощта  | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| editor | `/admin/recipes/qa-recipe-a/translation` | field | Заглавие (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/translation` | field | Описание (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/translation` | field | Описание (alt) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/translation` | field | Статус на превода | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/translation` | field | Съставка (1 л) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/translation` | field | Съставка (5 г) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/translation` | field | Текст (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editor | `/admin/recipes/qa-recipe-a/translation` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/recipes/qa-recipe-a/watermark` | action | Вторичен знак (вариант C) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/recipes/qa-recipe-a/watermark` | action | Върни към глобалните | `data-reset` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/recipes/qa-recipe-a/watermark` | action | Запази | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/recipes/qa-recipe-a/watermark` | action | Собствена настройка за тази снимка (иначе – глобалните настройки) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | dx | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | dy | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | mode | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | opacity | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | position | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | role | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | scale | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editor | `/admin/recipes/qa-recipe-a/watermark` | link | umxo57k4z-0c5bf95f.webp | `?file=umxo57k4z-0c5bf95f.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/recipes/qa-recipe-a/watermark` | link | umxo57k9r-b76d792f.webp | `?file=umxo57k9r-b76d792f.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/recipes/qa-recipe-a/watermark` | link | umxo57kdu-9ddda238.webp | `?file=umxo57kdu-9ddda238.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -1094,53 +684,10 @@
 | editor | `/admin/recipes/qa-recipe-c/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | editor | `/admin/recipes/qa-recipe-c/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | editor | `/admin/recipes/qa-recipe-c/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Към стъпка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Описание на снимката (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Подпис на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Произход на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/recipes/qa-recipe-c/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| editor | `/admin/recipes/qa-recipe-c/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editor | `/admin/recipes/qa-recipe-c/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editor | `/admin/recipes/qa-recipe-c/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
+| editor | `/admin/recipes/qa-recipe-c/edit` | field | Размер на снимките | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
 | editor | `/admin/recipes/qa-recipe-c/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/recipes/qa-recipe-c/translation` | action | Създай чернова на превода | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/recipes/qa-recipe-c/translation` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -1150,8 +697,6 @@
 | editor | `/admin/settings` | action | Настрой двустепенна защита | `data-mfa-start` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/settings` | action | Прекрати всички други сесии | `data-sessions-others` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editor | `/admin/settings` | action | Смени паролата | `` | NOT VERIFIED | обход: no-effect |
-| editor | `/admin/settings` | field | Нова парола (поне 12 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editor | `/admin/settings` | field | Текуща парола | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editor | `/admin/settings` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/translations` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editor | `/admin/workflow` | action | За преглед | `data-api` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -1163,10 +708,6 @@
 | editorpub | `/admin/duplicates` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/import` | action | Внеси като чернови | `data-mode` | NOT VERIFIED | обход: disabled |
 | editorpub | `/admin/import` | action | Сух преглед | `data-mode` | NOT VERIFIED | обход: http-error |
-| editorpub | `/admin/import` | field | ZIP файл | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/import` | field | Файл | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/import` | field | Формат | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/import` | field | …или поставете текста | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editorpub | `/admin/import` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/media` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/media/library` | action | Избери umxo5h2yu-0c5bf95f.webp от Тест архивирана | `data-file data-slug` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -1222,14 +763,6 @@
 | editorpub | `/admin/media/library` | action | Премести | `` | NOT VERIFIED | обход: disabled |
 | editorpub | `/admin/media/library` | action | Технически данни | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/media/library` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| editorpub | `/admin/media/library` | field | В рецепта: | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/media/library` | field | КатегорияВсичкиДесертиМезета и закускиОсновни ястияСупи | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/media/library` | field | Качена/промененаПо всяко времеПоследните 7 дниПоследните 30 дниПоследн | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/media/library` | field | КухняВсичкиАзиатска (всички)БританскаБългарскаВиетнамскаИндийскаИндоне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/media/library` | field | ПодредбаПо рецептаПо име на файлаНай-новиНай-стариНай-големи | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/media/library` | field | Роля / състояниеВсичкиЗаглавниКъм стъпкаСамо в галериятаБез описание в | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/media/library` | field | Търсене | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/media/library` | field | ФорматВсичкиwebp | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editorpub | `/admin/media/library` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/media/trash` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/media?recipe=qa-recipe-a` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -1254,12 +787,6 @@
 | editorpub | `/admin/recipes` | action | Премести | `data-act` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/recipes` | action | Премести | `data-bulk` | NOT VERIFIED | обход: hidden |
 | editorpub | `/admin/recipes` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| editorpub | `/admin/recipes` | field | Категория | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes` | field | Липсва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes` | field | Национална кухня | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes` | field | Подредба | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes` | field | Състояние | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes` | field | Търсене | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editorpub | `/admin/recipes` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/recipes` | link | Плочки | `?view=grid` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/recipes` | link | Списък | `?view=list` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -1279,47 +806,7 @@
 | editorpub | `/admin/recipes/new` | action | Препоръчана (показва се на началната страница) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/recipes/new` | action | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/recipes/new` | action | Създай чернова | `` | NOT VERIFIED | обход: http-error |
-| editorpub | `/admin/recipes/new` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Адрес (slug) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/new` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| editorpub | `/admin/recipes/new` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено (полето е неактивно на тази страница по замисъл и неактивното състояние не е проверено поведенчески) |
 | editorpub | `/admin/recipes/new` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/recipes/qa-no-photo/edit` | action | + Нова група съставки | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/recipes/qa-no-photo/edit` | action | + Нова стъпка | `data-add-step` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -1367,49 +854,10 @@
 | editorpub | `/admin/recipes/qa-no-photo/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | editorpub | `/admin/recipes/qa-no-photo/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | editorpub | `/admin/recipes/qa-no-photo/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
+| editorpub | `/admin/recipes/qa-no-photo/edit` | field | Размер на снимките | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
 | editorpub | `/admin/recipes/qa-no-photo/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | action | + Нова група съставки | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | action | + Нова стъпка | `data-add-step` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -1468,83 +916,21 @@
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Към стъпка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Описание на снимката (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Подпис на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Произход на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
+| editorpub | `/admin/recipes/qa-recipe-a/edit` | field | Размер на снимките | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/recipes/qa-recipe-a/story` | action | Запази разказа | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| editorpub | `/admin/recipes/qa-recipe-a/story` | field | Заглавие на етапа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/story` | field | Описание (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/story` | field | Подпис (английски) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/story` | field | Подпис (български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/story` | field | Стъпка от приготвянето | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editorpub | `/admin/recipes/qa-recipe-a/story` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/recipes/qa-recipe-a/translation` | action | Запази превода | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/recipes/qa-recipe-a/translation` | action | Преводът е актуален | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/recipes/qa-recipe-a/translation` | action | Преводът е прегледан от автора (скрива бележката „преведено с помощта  | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| editorpub | `/admin/recipes/qa-recipe-a/translation` | field | Заглавие (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/translation` | field | Описание (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/translation` | field | Описание (alt) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/translation` | field | Статус на превода | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/translation` | field | Съставка (1 л) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/translation` | field | Съставка (5 г) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/translation` | field | Текст (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editorpub | `/admin/recipes/qa-recipe-a/translation` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/recipes/qa-recipe-a/watermark` | action | Вторичен знак (вариант C) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/recipes/qa-recipe-a/watermark` | action | Върни към глобалните | `data-reset` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/recipes/qa-recipe-a/watermark` | action | Запази | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/recipes/qa-recipe-a/watermark` | action | Собствена настройка за тази снимка (иначе – глобалните настройки) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | dx | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | dy | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | mode | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | opacity | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | position | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | role | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | scale | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editorpub | `/admin/recipes/qa-recipe-a/watermark` | link | umxo5h15v-0c5bf95f.webp | `?file=umxo5h15v-0c5bf95f.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/recipes/qa-recipe-a/watermark` | link | umxo5h19x-b76d792f.webp | `?file=umxo5h19x-b76d792f.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/recipes/qa-recipe-a/watermark` | link | umxo5h1di-9ddda238.webp | `?file=umxo5h1di-9ddda238.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -1612,53 +998,10 @@
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Към стъпка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Описание на снимката (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Подпис на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Произход на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
+| editorpub | `/admin/recipes/qa-recipe-c/edit` | field | Размер на снимките | `` | NOT VERIFIED | настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/recipes/qa-recipe-c/translation` | action | Създай чернова на превода | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/recipes/qa-recipe-c/translation` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -1668,8 +1011,6 @@
 | editorpub | `/admin/settings` | action | Настрой двустепенна защита | `data-mfa-start` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/settings` | action | Прекрати всички други сесии | `data-sessions-others` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | editorpub | `/admin/settings` | action | Смени паролата | `` | NOT VERIFIED | обход: no-effect |
-| editorpub | `/admin/settings` | field | Нова парола (поне 12 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| editorpub | `/admin/settings` | field | Текуща парола | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | editorpub | `/admin/settings` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/translations` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | editorpub | `/admin/workflow` | action | За преглед | `data-api` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -1682,9 +1023,6 @@
 | moderator | `/admin/comments` | action | Отхвърли | `data-api data-body` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | moderator | `/admin/comments` | action | Публикувай отговора | `` | NOT VERIFIED | обход: hidden |
 | moderator | `/admin/comments` | action | Търси | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| moderator | `/admin/comments` | field | Отговор от редакцията | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| moderator | `/admin/comments` | field | Рецепта (адрес) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| moderator | `/admin/comments` | field | Търсене в текста или автора | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | moderator | `/admin/comments` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | moderator | `/admin/comments?status=approved` | action | Блокирай автора | `data-api data-body data-confirm` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | moderator | `/admin/comments?status=approved` | action | Игнорирай жалбите | `data-api` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -1693,17 +1031,12 @@
 | moderator | `/admin/comments?status=approved` | action | Публикувай отговора | `` | NOT VERIFIED | обход: hidden |
 | moderator | `/admin/comments?status=approved` | action | Скрий | `data-api data-body` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | moderator | `/admin/comments?status=approved` | action | Търси | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| moderator | `/admin/comments?status=approved` | field | Отговор от редакцията | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| moderator | `/admin/comments?status=approved` | field | Рецепта (адрес) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| moderator | `/admin/comments?status=approved` | field | Търсене в текста или автора | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | moderator | `/admin/comments?status=approved` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | moderator | `/admin/publish` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | moderator | `/admin/ratings` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | moderator | `/admin/settings` | action | Настрой двустепенна защита | `data-mfa-start` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | moderator | `/admin/settings` | action | Прекрати всички други сесии | `data-sessions-others` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | moderator | `/admin/settings` | action | Смени паролата | `` | NOT VERIFIED | обход: no-effect |
-| moderator | `/admin/settings` | field | Нова парола (поне 12 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| moderator | `/admin/settings` | field | Текуща парола | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | moderator | `/admin/settings` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | owner | `/admin` | action | Изтрий | `data-api data-body data-confirm` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | owner | `/admin` | action | Отхвърли | `data-api data-body` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -1750,7 +1083,7 @@
 | owner | `/admin/recipes/new` | action | Преоразм. | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | owner | `/admin/recipes/new` | action | Препоръчана (показва се на началната страница) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | owner | `/admin/recipes/new` | action | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| owner | `/admin/recipes/new` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| owner | `/admin/recipes/new` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено (полето е неактивно на тази страница по замисъл и неактивното състояние не е проверено поведенчески) |
 | owner | `/admin/recipes/new` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | owner | `/admin/recipes/qa-no-photo/edit` | action | Архивирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | owner | `/admin/recipes/qa-no-photo/edit` | action | Описания, подписи, произход и стъпки на всяка снимка | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
@@ -1808,13 +1141,6 @@
 | translator | `/admin/media` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/media/library` | action | Технически данни | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | translator | `/admin/media/library` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| translator | `/admin/media/library` | field | КатегорияВсичкиДесертиМезета и закускиОсновни ястияСупи | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/media/library` | field | Качена/промененаПо всяко времеПоследните 7 дниПоследните 30 дниПоследн | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/media/library` | field | КухняВсичкиБългарскаИталианскаЯпонска | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/media/library` | field | ПодредбаПо рецептаПо име на файлаНай-новиНай-стариНай-големи | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/media/library` | field | Роля / състояниеВсичкиЗаглавниКъм стъпкаСамо в галериятаБез описание в | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/media/library` | field | Търсене | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/media/library` | field | ФорматВсичкиwebp | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | translator | `/admin/media/library` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/media/trash` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/media?recipe=qa-recipe-a` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -1830,12 +1156,6 @@
 | translator | `/admin/recipes` | action | Избери „Тест чернова В“ | `data-slug` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | translator | `/admin/recipes` | action | Изчисти избора | `data-bulk` | NOT VERIFIED | обход: hidden |
 | translator | `/admin/recipes` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| translator | `/admin/recipes` | field | Категория | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes` | field | Липсва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes` | field | Национална кухня | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes` | field | Подредба | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes` | field | Състояние | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes` | field | Търсене | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | translator | `/admin/recipes` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/recipes` | link | Плочки | `?view=grid` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/recipes` | link | Списък | `?view=list` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -1881,49 +1201,8 @@
 | translator | `/admin/recipes/qa-no-photo/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | translator | `/admin/recipes/qa-no-photo/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | translator | `/admin/recipes/qa-no-photo/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-no-photo/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| translator | `/admin/recipes/qa-no-photo/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| translator | `/admin/recipes/qa-no-photo/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
 | translator | `/admin/recipes/qa-no-photo/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/recipes/qa-recipe-a/edit` | action | + Нова група съставки | `` | NOT VERIFIED | обход: hidden |
 | translator | `/admin/recipes/qa-recipe-a/edit` | action | + Нова стъпка | `data-add-step` | NOT VERIFIED | обход: hidden |
@@ -1977,79 +1256,15 @@
 | translator | `/admin/recipes/qa-recipe-a/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | translator | `/admin/recipes/qa-recipe-a/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | translator | `/admin/recipes/qa-recipe-a/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Към стъпка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Описание на снимката (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Подпис на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Произход на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| translator | `/admin/recipes/qa-recipe-a/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| translator | `/admin/recipes/qa-recipe-a/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
 | translator | `/admin/recipes/qa-recipe-a/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
-| translator | `/admin/recipes/qa-recipe-a/story` | field | Заглавие на етапа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/story` | field | Описание (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/story` | field | Подпис (английски) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/story` | field | Подпис (български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/story` | field | Стъпка от приготвянето | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | translator | `/admin/recipes/qa-recipe-a/story` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/recipes/qa-recipe-a/translation` | action | Запази превода | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | translator | `/admin/recipes/qa-recipe-a/translation` | action | Преводът е прегледан от автора (скрива бележката „преведено с помощта  | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| translator | `/admin/recipes/qa-recipe-a/translation` | field | Заглавие (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/translation` | field | Описание (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/translation` | field | Описание (alt) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/translation` | field | Статус на превода | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/translation` | field | Съставка (1 л) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/translation` | field | Съставка (5 г) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/translation` | field | Текст (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | translator | `/admin/recipes/qa-recipe-a/translation` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/recipes/qa-recipe-a/watermark` | action | Вторичен знак (вариант C) | `` | NOT VERIFIED | обход: disabled |
 | translator | `/admin/recipes/qa-recipe-a/watermark` | action | Собствена настройка за тази снимка (иначе – глобалните настройки) | `` | NOT VERIFIED | обход: disabled |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | dx | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | dy | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | mode | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | opacity | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | position | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | role | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | scale | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | translator | `/admin/recipes/qa-recipe-a/watermark` | link | umxo5itwv-0c5bf95f.webp | `?file=umxo5itwv-0c5bf95f.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/recipes/qa-recipe-a/watermark` | link | umxo5iu0r-b76d792f.webp | `?file=umxo5iu0r-b76d792f.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/recipes/qa-recipe-a/watermark` | link | umxo5iu5n-9ddda238.webp | `?file=umxo5iu5n-9ddda238.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -2113,53 +1328,8 @@
 | translator | `/admin/recipes/qa-recipe-c/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | translator | `/admin/recipes/qa-recipe-c/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | translator | `/admin/recipes/qa-recipe-c/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Към стъпка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Описание на снимката (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Подпис на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Произход на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/recipes/qa-recipe-c/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| translator | `/admin/recipes/qa-recipe-c/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| translator | `/admin/recipes/qa-recipe-c/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
 | translator | `/admin/recipes/qa-recipe-c/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/recipes/qa-recipe-c/translation` | action | Създай чернова на превода | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | translator | `/admin/recipes/qa-recipe-c/translation` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -2169,16 +1339,11 @@
 | translator | `/admin/settings` | action | Настрой двустепенна защита | `data-mfa-start` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | translator | `/admin/settings` | action | Прекрати всички други сесии | `data-sessions-others` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | translator | `/admin/settings` | action | Смени паролата | `` | NOT VERIFIED | обход: no-effect |
-| translator | `/admin/settings` | field | Нова парола (поне 12 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| translator | `/admin/settings` | field | Текуща парола | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | translator | `/admin/settings` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/translations` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | translator | `/admin/workflow` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/audit` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| viewer | `/admin/audit` | field | Действие (започва с) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/audit` | field | Кой | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/audit` | field | Обект | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | viewer | `/admin/audit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/categories` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/cuisines` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -2187,40 +1352,9 @@
 | viewer | `/admin/media-protection` | action | Включен (само при вариант C) | `` | NOT VERIFIED | обход: disabled |
 | viewer | `/admin/media-protection` | action | Нанасяне на знак върху всички публични снимки | `` | NOT VERIFIED | обход: disabled |
 | viewer | `/admin/media-protection` | action | Светъл/тъмен знак според яркостта на мястото | `` | NOT VERIFIED | обход: disabled |
-| viewer | `/admin/media-protection` | field | brandText | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | copyrightHolder | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | copyrightYearMode | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | copyrightYearStart | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | domainLabel | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | insetPct | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | mode | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | monogramText | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | position | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | primaryOpacity | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | printOpacityFactor | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | roleMax.card | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | roleMax.gallery | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | roleMax.hero | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | roleMax.lightbox | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | roleMax.print | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | roleMax.schema | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | roleMax.social | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | roleMax.step | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | roleMax.thumb | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | scale | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | secondaryOpacity | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | socialOpacityBoost | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media-protection` | field | variant | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | viewer | `/admin/media-protection` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/media/library` | action | Технически данни | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | viewer | `/admin/media/library` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| viewer | `/admin/media/library` | field | КатегорияВсичкиДесертиМезета и закускиОсновни ястияСупи | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media/library` | field | Качена/промененаПо всяко времеПоследните 7 дниПоследните 30 дниПоследн | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media/library` | field | КухняВсичкиБългарскаИталианскаЯпонска | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media/library` | field | ПодредбаПо рецептаПо име на файлаНай-новиНай-стариНай-големи | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media/library` | field | Роля / състояниеВсичкиЗаглавниКъм стъпкаСамо в галериятаБез описание в | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media/library` | field | Търсене | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/media/library` | field | ФорматВсичкиwebp | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | viewer | `/admin/media/library` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/media/trash` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/media?recipe=qa-recipe-a` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -2236,12 +1370,6 @@
 | viewer | `/admin/recipes` | action | Избери „Тест чернова В“ | `data-slug` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | viewer | `/admin/recipes` | action | Изчисти избора | `data-bulk` | NOT VERIFIED | обход: hidden |
 | viewer | `/admin/recipes` | action | Филтрирай | `` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
-| viewer | `/admin/recipes` | field | Категория | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes` | field | Липсва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes` | field | Национална кухня | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes` | field | Подредба | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes` | field | Състояние | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes` | field | Търсене | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | viewer | `/admin/recipes` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/recipes` | link | Плочки | `?view=grid` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/recipes` | link | Списък | `?view=list` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -2287,49 +1415,8 @@
 | viewer | `/admin/recipes/qa-no-photo/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | viewer | `/admin/recipes/qa-no-photo/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | viewer | `/admin/recipes/qa-no-photo/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-no-photo/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| viewer | `/admin/recipes/qa-no-photo/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| viewer | `/admin/recipes/qa-no-photo/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
 | viewer | `/admin/recipes/qa-no-photo/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | action | + Нова група съставки | `` | NOT VERIFIED | обход: hidden |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | action | + Нова стъпка | `data-add-step` | NOT VERIFIED | обход: hidden |
@@ -2383,79 +1470,15 @@
 | viewer | `/admin/recipes/qa-recipe-a/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Към стъпка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Описание на снимката (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Подпис на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Произход на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| viewer | `/admin/recipes/qa-recipe-a/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
-| viewer | `/admin/recipes/qa-recipe-a/story` | field | Заглавие на етапа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/story` | field | Описание (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/story` | field | Подпис (английски) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/story` | field | Подпис (български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/story` | field | Стъпка от приготвянето | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | viewer | `/admin/recipes/qa-recipe-a/story` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/recipes/qa-recipe-a/translation` | action | Запази превода | `` | NOT VERIFIED | обход: hidden |
 | viewer | `/admin/recipes/qa-recipe-a/translation` | action | Преводът е прегледан от автора (скрива бележката „преведено с помощта  | `` | NOT VERIFIED | обход: not-clickable |
-| viewer | `/admin/recipes/qa-recipe-a/translation` | field | Заглавие (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/translation` | field | Описание (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/translation` | field | Описание (alt) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/translation` | field | Статус на превода | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/translation` | field | Съставка (1 л) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/translation` | field | Съставка (5 г) (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/translation` | field | Текст (English) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | viewer | `/admin/recipes/qa-recipe-a/translation` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/recipes/qa-recipe-a/watermark` | action | Вторичен знак (вариант C) | `` | NOT VERIFIED | обход: disabled |
 | viewer | `/admin/recipes/qa-recipe-a/watermark` | action | Собствена настройка за тази снимка (иначе – глобалните настройки) | `` | NOT VERIFIED | обход: disabled |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | dx | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | dy | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | mode | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | opacity | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | position | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | role | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | scale | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | viewer | `/admin/recipes/qa-recipe-a/watermark` | link | umxo5ktls-0c5bf95f.webp | `?file=umxo5ktls-0c5bf95f.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/recipes/qa-recipe-a/watermark` | link | umxo5ktpb-b76d792f.webp | `?file=umxo5ktpb-b76d792f.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/recipes/qa-recipe-a/watermark` | link | umxo5ktt2-9ddda238.webp | `?file=umxo5ktt2-9ddda238.webp` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -2519,53 +1542,8 @@
 | viewer | `/admin/recipes/qa-recipe-c/edit` | action | ↷ Върни | `` | NOT VERIFIED | обход: disabled |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | action | ⇤ В началото | `` | NOT VERIFIED | обход: hidden |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | action | 🗑 Изтрий избраните | `` | NOT VERIFIED | обход: hidden |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Mise en place (подготовка преди готвене) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Алергени (редакционна индикация – не е проверена) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Вид кухня (свободен текст) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Време (мин, за таймера) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Въведение | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Готвене (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Група 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Допълнителни бележки (Markdown, по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Етикети | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Забележка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Заглавие (на български) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Заглавие на стъпката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Заместители | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Защо (по желание) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Избор на снимки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Изрязване на миниатюрите | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Име на съставката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Как разбираш, че е готово | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Какво да се избягва | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Какво се прави | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Категория (вид ястие) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Количество | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Консистенция, текстура и баланс на вкуса | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Контекст (регионален/културен, само ако е сигурен) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Контрол на температурата | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Кратко описание (до 240 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Към стъпка | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Мерна единица | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Начин на готвене (техника) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Описание на снимката (alt) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Основна техника | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Подготовка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Поднасяне в чиния | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Подпис на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Порции | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Почивка (мин) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Произход на снимката | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Раздел | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Размер на снимките | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Редакторски статус | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Сервиране | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Снимка към стъпка 1 | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Съвети от шефа | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Съхранение и претопляне | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Трудност | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Чести грешки | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
+| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Върни подредба от историята | `` | NOT VERIFIED | връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
+| viewer | `/admin/recipes/qa-recipe-c/edit` | field | Избор на снимки | `` | NOT VERIFIED | качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/recipes/qa-recipe-c/translation` | action | Създай чернова на превода | `` | NOT VERIFIED | обход: hidden |
 | viewer | `/admin/recipes/qa-recipe-c/translation` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
@@ -2575,18 +1553,7 @@
 | viewer | `/admin/settings` | action | Настрой двустепенна защита | `data-mfa-start` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | viewer | `/admin/settings` | action | Прекрати всички други сесии | `data-sessions-others` | NOT VERIFIED | натиснат при обхода без грешка; резултатът не е проверен |
 | viewer | `/admin/settings` | action | Смени паролата | `` | NOT VERIFIED | обход: no-effect |
-| viewer | `/admin/settings` | field | Нова парола (поне 12 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/settings` | field | Текуща парола | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | viewer | `/admin/settings` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
-| viewer | `/admin/site-settings` | field | Copyright holder (English) (до 80 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/site-settings` | field | Site description (English) (до 300 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/site-settings` | field | Site name (English) (до 80 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/site-settings` | field | Tagline (English) (до 120 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/site-settings` | field | Автор в структурираните данни (до 80 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/site-settings` | field | Име на сайта (български) (до 80 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/site-settings` | field | Носител на авторските права (български) (до 80 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/site-settings` | field | Описание на сайта (български) (до 300 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
-| viewer | `/admin/site-settings` | field | Подзаглавие (български) (до 120 знака) | `` | NOT VERIFIED | попълване и запис не са проверени за тази роля/състояние |
 | viewer | `/admin/site-settings` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/translations` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
 | viewer | `/admin/workflow` | link | Към съдържанието | `#main` | NOT VERIFIED | котва или външен адрес – не се следва от обхода |
