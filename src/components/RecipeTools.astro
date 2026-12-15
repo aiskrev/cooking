@@ -123,6 +123,7 @@ const { locale, servings, canScale } = Astro.props;
       $('.ck-bar-fill').className = 'ck-bar-fill w' + Math.round(((idx + 1) / data.steps.length) * 10) * 10;
       $('.ck-title').textContent = s.title || tc('recipe.step', { n: idx + 1 });
       $('.ck-text').textContent = s.text;
+      $('.ck-main').scrollTop = 0; // дългите стъпки се превъртат; следващата започва отгоре
       const notes = $('.ck-notes'); notes.replaceChildren();
       for (const [label, v, cls] of [[tc('recipe.why').replace(/:$/, ''), s.why, ''], [tc('recipe.cue').replace(/:$/, ''), s.cue, ''], [tc('recipe.avoid').replace(/:$/, ''), s.avoid, 'avoid']] as const) {
         if (!v) continue;
