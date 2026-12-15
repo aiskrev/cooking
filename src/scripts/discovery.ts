@@ -133,7 +133,20 @@ function init(root: HTMLElement) {
   const lockScroll = (on: boolean) => document.documentElement.classList.toggle('disc-lock', on);
   function layout() {
     if (!dlg || !openBtn) return;
-    if (desktop.matches) { if (dlg.open) dlg.close(); if (!dlg.open) dlg.show(); openBtn.hidden = true; lockScroll(false); }
+    if (desktop.matches) {
+      if (dlg.open) dlg.close();
+      if (!dlg.open) {
+        // show() фокусира първото поле и браузърът превърта страницата дотам – при отваряне на „Категории“ се стигаше до средата.
+        // Плавното превъртане се изключва за миг, за да стане скокът веднага, и позицията и фокусът се връщат синхронно.
+        const html = document.documentElement, x = window.scrollX, y = window.scrollY;
+        html.style.scrollBehavior = 'auto';
+        dlg.show();
+        (document.activeElement as HTMLElement | null)?.blur?.();
+        window.scrollTo(x, y);
+        html.style.scrollBehavior = '';
+      }
+      openBtn.hidden = true; lockScroll(false);
+    }
     else { if (dlg.open && !dlg.matches(':modal')) dlg.close(); openBtn.hidden = false; }
   }
   desktop.addEventListener('change', layout);
