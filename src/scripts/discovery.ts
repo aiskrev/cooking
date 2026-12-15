@@ -153,7 +153,8 @@ function init(root: HTMLElement) {
   openBtn?.addEventListener('click', () => { dlg!.showModal(); lockScroll(true); });
   let skipRestore = false;
   dlg?.addEventListener('close', () => { lockScroll(false); if (!desktop.matches && !skipRestore) openBtn?.focus(); skipRestore = false; });
-  dlg?.addEventListener('click', (e) => { if (!dlg.matches(':modal')) return; const r = dlg.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close(); });
+  // Натискане извън листа: целта е самият dialog (фонът). Натиснатите отметки не се броят – при label/клавиатура координатите им може да са 0,0
+  dlg?.addEventListener('click', (e) => { if (e.target !== dlg || !dlg.matches(':modal')) return; const r = dlg.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close(); });
   $('[data-close]')?.addEventListener('click', () => dlg?.close());
   applyBtn?.addEventListener('click', () => { skipRestore = true; dlg?.close(); results?.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth', block: 'start' }); results?.focus({ preventScroll: true }); });
   form?.addEventListener('change', (e) => {
