@@ -3,8 +3,8 @@ import type { Recipe } from '../lib/recipes';
 import { getCoverPhoto } from '../lib/recipes';
 import { formatMinutes, href, norm, t, type Locale } from '../i18n';
 import Photo from './Photo.astro';
-interface Props { recipe: Recipe; locale: Locale; eager?: boolean; level?: 2 | 3; filterable?: boolean }
-const { recipe, locale, eager = false, level = 3, filterable = false } = Astro.props;
+interface Props { recipe: Recipe; locale: Locale; eager?: boolean; level?: 2 | 3; filterable?: boolean; sizes?: string }
+const { recipe, locale, eager = false, level = 3, filterable = false, sizes = '(min-width: 960px) 360px, (min-width: 600px) 45vw, 100vw' } = Astro.props;
 const Heading = level === 2 ? 'h2' : 'h3';
 const cover = await getCoverPhoto(recipe);
 const d = recipe.data;
@@ -30,7 +30,7 @@ const attrs = filterable
 <article class="card" {...attrs}>
   {cover && (
     <a class="card-media" href={url} tabindex="-1" aria-hidden="true">
-      <Photo role="card" photo={cover} locale={locale} sizes="(min-width: 960px) 360px, (min-width: 600px) 45vw, 100vw" widths={[480, 800]} eager={eager} class="card-photo" />
+      <Photo role="card" photo={cover} locale={locale} sizes={sizes} widths={[480, 800]} eager={eager} class="card-photo" />
     </a>
   )}
   <div class="card-body">
