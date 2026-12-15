@@ -26,6 +26,9 @@ const trad = opt('style', 'traditional');
 const fine = opt('style', 'fine');
 const tradPick = trad ? pickPhoto(d, recipesIn(d, 'style', 'traditional'), used, pinnedIds.traditional) : {};
 const finePick = fine ? pickPhoto(d, recipesIn(d, 'style', 'fine'), used, pinnedIds.fine) : {};
+// Коледна трапеза: показва се само докато има рецепти с етикет „Коледа“
+const xmas = opt('occasion', 'christmas');
+const xmasPick = xmas ? pickPhoto(d, recipesIn(d, 'occasion', 'christmas'), used) : {};
 
 // ---- Вид ястие (бенто) ----
 const dishOrder = ['mains', 'desserts', 'starters', 'pastry', 'soups', 'salads', 'breakfast', 'sides'];
@@ -70,13 +73,14 @@ const jsonLd = [
     <Hero locale={locale} photo={heroPick.photo} recipeTitle={heroRecipe?.data.title} recipeHref={heroRecipe ? hrefOf(heroRecipe.id) : undefined} total={d.total} />
     <DiscoverySearch locale={locale} />
 
-    {(trad || fine) && (
+    {(trad || fine || xmas) && (
       <section class="dsec" aria-labelledby="dc-title">
         <div class="wrap">
           <div class="dsec-head" data-reveal><h2 id="dc-title">{t(locale, 'disc.col.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.col.lead')}</p></div>
           <ul class="dsig" data-reveal-group>
             {trad && <li><DCard locale={locale} size="xl" href={discoveryUrl(locale, { style: ['traditional'] })} title={t(locale, 'disc.col.trad.title')} text={t(locale, 'disc.col.trad.text')} count={count(trad.count)} photo={tradPick.photo} sizes="(min-width: 64rem) 50vw, 100vw" widths={[800, 1120]} /></li>}
             {fine && <li><DCard locale={locale} size="xl" href={discoveryUrl(locale, { style: ['fine'] })} title={t(locale, 'disc.col.fine.title')} text={t(locale, 'disc.col.fine.text')} count={count(fine.count)} photo={finePick.photo} sizes="(min-width: 64rem) 50vw, 100vw" widths={[800, 1120]} /></li>}
+            {xmas && <li class="dsig-wide"><DCard locale={locale} size="xl" href={discoveryUrl(locale, { occasion: ['christmas'] })} title={t(locale, 'disc.col.xmas.title')} text={t(locale, 'disc.col.xmas.text')} count={count(xmas.count)} photo={xmasPick.photo} sizes="100vw" widths={[800, 1120, 1600]} /></li>}
           </ul>
         </div>
       </section>
