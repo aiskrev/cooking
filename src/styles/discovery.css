@@ -1,7 +1,7 @@
 /* =====================================================================
    Страница „Категории и етикети“ – редакционно откриване на рецепти.
    Тъмната тема е водещата; светлата е напълно реализирана (не е инверсия). Всички цветове и движение – през токени на .disc.
-   Шрифтовете са съществуващите (Lora за заглавия, Source Sans 3 за текст): и двата покриват кирилица и латиница.
+   Шрифтът е Arial за заглавия и текст (покрива кирилица и латиница); заглавията се отличават с тегло и размер.
    Движение: само transform и opacity; prefers-reduced-motion го изключва, а функциите остават.
    ===================================================================== */
 .disc {
@@ -31,7 +31,7 @@
 }
 .disc :focus-visible { outline: 3px solid var(--d-focus); outline-offset: 3px; }
 .disc a { color: inherit; }
-.disc h1, .disc h2, .disc h3, .disc h4 { font-family: var(--font-head); font-weight: 500; letter-spacing: -0.012em; color: var(--d-text); }
+.disc h1, .disc h2, .disc h3, .disc h4 { font-family: var(--font-head); font-weight: 700; letter-spacing: -0.012em; color: var(--d-text); }
 .disc ul { list-style: none; margin: 0; padding: 0; }
 
 /* ---------- Бутони ---------- */
