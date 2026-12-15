@@ -35,15 +35,15 @@ photos:
     alt: "Sea Bass all’Acqua Pazza: Acqua pazza"
     caption: Acqua pazza
   03-lavrak-stapka-3.webp:
-    order: 8
+    order: 9
     alt: "Sea Bass all’Acqua Pazza: Cook the branzino"
     caption: Cook the branzino
   04-lavrak-stapka-4.webp:
-    order: 10
+    order: 11
     alt: "Sea Bass all’Acqua Pazza: Finish the broth"
     caption: Finish the broth
   05-lavrak-stapka-5.webp:
-    order: 12
+    order: 13
     alt: "Sea Bass all’Acqua Pazza: Serve"
     caption: Serve
   06-dopalnitelen-1.webp:
@@ -62,17 +62,17 @@ photos:
     caption: From the preparation
     session: Additional session
   09-dopalnitelen-4.webp:
-    order: 7
+    order: 8
     alt: "Sea Bass all’Acqua Pazza: From the preparation"
     caption: From the preparation
     session: Additional session
   10-dopalnitelen-5.webp:
-    order: 9
+    order: 10
     alt: "Sea Bass all’Acqua Pazza: From the preparation"
     caption: From the preparation
     session: Additional session
   11-dopalnitelen-6.webp:
-    order: 11
+    order: 12
     alt: "Sea Bass all’Acqua Pazza: From the preparation"
     caption: From the preparation
     session: Additional session
@@ -80,6 +80,11 @@ photos:
     order: 1
     alt: "Sea Bass all’Acqua Pazza: The finished dish"
     caption: The finished dish
+  13-dopalnitelen-7.webp:
+    order: 7
+    alt: "Sea Bass all’Acqua Pazza: Cleaning and portioning the sea bass, step by step"
+    caption: Cleaning and portioning the sea bass
+    session: Additional session
 ingredients:
   - items:
       - name: skin-on branzino fillets, approximately 180 g each

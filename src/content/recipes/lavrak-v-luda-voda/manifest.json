@@ -120,6 +120,15 @@
       "role": "hero",
       "confidence": "HIGH",
       "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "13-dopalnitelen-7.webp": {
+      "sourceName": "Italian/Sea Bass Preparation, Step by Step-6.webp",
+      "sourceSha256": "347067c99dcb2a86d4fc2580b0a38a2a34cbd1635cd3042312a1918af99b9892",
+      "sourceBytes": 1882390,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
     }
   },
   "generatedHash": "c355ba43283508114984e20f6219038bc6c60e07bfe645711c23e2de97b858dd",
