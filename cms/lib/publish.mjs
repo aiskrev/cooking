@@ -128,6 +128,8 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
       ['проверка на снимките', 'node', ['scripts/check-images.mjs', tmp]],
       // Защита на снимките: всяка снимка в версията е със знак, няма копия на оригинали. При провал версията НЕ се включва.
       ['проверка на защитата на снимките', 'node', ['scripts/check-image-protection.mjs', tmp, '--content', ctx.config.contentDir]],
+      // Сменящата се заглавна рецепта (/hero-recipes.json): само публикувани рецепти, всички страници и снимки са в тази версия
+      ['проверка на заглавните рецепти', 'node', ['scripts/check-hero-rotation.mjs', tmp, '--content', ctx.config.contentDir]],
     ];
     // V6: всяка рецепта, която е във включената версия, но не е в новата, трябва наистина да липсва в сглобеното (стари страници, карта на сайта, емисии)
     const removed = Object.keys(prevManifest).filter((x) => !Object.prototype.hasOwnProperty.call(manifest, x));

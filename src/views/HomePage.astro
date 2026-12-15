@@ -4,8 +4,8 @@ import RecipeCard from '../components/RecipeCard.astro';
 import RecipeFeature from '../components/RecipeFeature.astro';
 import CategoryTiles from '../components/CategoryTiles.astro';
 import Photo from '../components/Photo.astro';
-import { getRecipes, getCategories, getPhotos, getCoverPhoto } from '../lib/recipes';
-import { ogImage } from '../lib/images';
+import HomeHeroRecipe from '../components/HomeHeroRecipe.astro';
+import { getRecipes, getCategories, getPhotos } from '../lib/recipes';
 import { siteText } from '../site.config';
 import { href, t, localeInfo, type Locale } from '../i18n';
 
@@ -23,10 +23,8 @@ const latest = [...recipes].filter((r) => !shownIds.has(r.id)).sort((a, b) => b.
 const tradFeatures = traditional.slice(0, 2);
 const tradRest = traditional.slice(2);
 
-// Заглавен кадър: завършено ястие от избрана рецепта (ако липсва – първата с корица)
-const heroRecipe = recipes.find((r) => r.id === 'banitsa-sas-sirene') ?? featured[0] ?? recipes[0];
-const heroPhoto = heroRecipe ? await getCoverPhoto(heroRecipe) : undefined;
-const og = heroPhoto ? await ogImage(heroPhoto, Astro.site) : undefined;
+// Заглавната рецепта се сменя на всеки 30 минути (HomeHeroRecipe + src/scripts/hero-rotation.ts, docs/homepage-hero-rotation.md).
+// Картинката за споделяне е постоянната картинка на марката (по подразбиране в Base), а не сменящата се рецепта.
 
 // Фотографско пътешествие: всички кадри на една рецепта по реда на приготвяне
 const journeyRecipe = recipes.find((r) => r.id === 'beef-wellington') ?? recipes.find((r) => r.data.steps.filter((s) => s.photo).length >= 6);
@@ -50,7 +48,7 @@ const stats = t(locale, 'home.stats', { recipes: `<strong>${recipes.length}</str
 // Заглавието се показва дума по дума (анимация при зареждане); интервалите остават истински текст
 const words = text.name.split(' ');
 ---
-<Base locale={locale} home title={text.name} description={text.description} image={og} jsonLd={jsonLd} alt={{ bg: href('bg'), en: href('en') }}>
+<Base locale={locale} home title={text.name} description={text.description} jsonLd={jsonLd} alt={{ bg: href('bg'), en: href('en') }}>
   <section class="home-hero" aria-labelledby="h-hero" data-hero>
     <div class="wrap home-hero-grid">
       <div class="hero-copy">
@@ -64,14 +62,7 @@ const words = text.name.split(' ');
         </div>
         <p class="stat-line" set:html={stats} />
       </div>
-      {heroPhoto && heroRecipe && (
-        <a class="hero-media" href={href(locale, 'recipes', heroRecipe.id)}>
-          <span class="hero-frame">
-            <Photo role="hero" photo={heroPhoto} locale={locale} eager sizes="(min-width: 1280px) 560px, (min-width: 900px) 42vw, calc(100vw - 32px)" widths={[480, 800, 1120]} />
-            <span class="hero-caption">{heroRecipe.data.title}<small>{t(locale, 'home.heroNote')}</small></span>
-          </span>
-        </a>
-      )}
+      <HomeHeroRecipe locale={locale} />
     </div>
     <span class="hero-cue" aria-hidden="true"></span>
   </section>

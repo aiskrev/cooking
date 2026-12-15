@@ -254,6 +254,11 @@ a:hover { text-decoration-thickness: 0.12em; }
 .hero-frame .photo { position: absolute; inset: 0; transform: translate3d(0, calc(var(--hp, 0) * 4%), 0) scale(calc(1.03 + var(--hp, 0) * 0.09)) rotate(calc(var(--hp, 0) * -2.5deg)); transition: transform 0.5s var(--ease-out); }
 .hero-frame .photo picture, .hero-frame .photo picture img { height: 100%; width: 100%; }
 .hero-frame .photo picture img { object-fit: cover; }
+/* Сменящата се заглавна рецепта: снимка + заглавие + бележка са един слой; новият се наслагва и прелива (~0,5 s) върху стария */
+.hero-layer { position: absolute; inset: 0; display: block; isolation: isolate; } /* isolate: заглавието на стария слой не излиза над новия */
+.hero-layer.is-entering { opacity: 0; pointer-events: none; }
+.hero-layer.is-in { opacity: 1; transition: opacity 0.5s var(--ease-out); }
+@media (prefers-reduced-motion: reduce) { .hero-layer.is-in { transition: none; } }
 .hero-caption { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; padding: 3rem 1.25rem 1.1rem; color: #fff; font-family: var(--font-head); font-size: 1.25rem; line-height: 1.25; background: linear-gradient(transparent, rgb(10 6 4 / 0.82)); border-radius: 0 0 var(--radius) var(--radius); }
 .hero-caption small { display: block; margin-top: 0.2rem; font-family: var(--font-body); font-size: var(--fs-xs); letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.85; }
 .hero-cue { display: none; }
