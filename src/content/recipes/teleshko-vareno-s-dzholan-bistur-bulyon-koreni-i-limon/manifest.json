@@ -1,0 +1,65 @@
+{
+  "slug": "teleshko-vareno-s-dzholan-bistur-bulyon-koreni-i-limon",
+  "photos": {
+    "01-kadar-1.webp": {
+      "sourceName": "Facebook: публикация 458 на страницата „Български вкус и Мишлен щрих“ (458-01.jpg)",
+      "sourceSha256": "85c3070b84b245022e7036520e70e2aab72444ad2a51eff57724173880bff384",
+      "sourceIdx": 39160,
+      "sourceBytes": 231529,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "02-kadar-2.webp": {
+      "sourceName": "Facebook: публикация 458 на страницата „Български вкус и Мишлен щрих“ (458-02.jpg)",
+      "sourceSha256": "1e4098f19a4d842ff4c97d96c8a796a247b4896c0e36103e068829e75c662c90",
+      "sourceIdx": 39161,
+      "sourceBytes": 163513,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "03-kadar-3.webp": {
+      "sourceName": "Facebook: публикация 458 на страницата „Български вкус и Мишлен щрих“ (458-03.jpg)",
+      "sourceSha256": "3f149d324eabaac9bf7bc6411b547ff3aeac8b6c2545cfb4d5f8543a6fac182d",
+      "sourceIdx": 39162,
+      "sourceBytes": 164162,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "04-kadar-4.webp": {
+      "sourceName": "Facebook: публикация 458 на страницата „Български вкус и Мишлен щрих“ (458-04.jpg)",
+      "sourceSha256": "cbdc801bb3b55efac21468b147e28e37ba9b7a79c72ff7c7a39de7e600533cd4",
+      "sourceIdx": 39163,
+      "sourceBytes": 177688,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "05-gotovo-yastie.webp": {
+      "sourceName": "Facebook: публикация 458 на страницата „Български вкус и Мишлен щрих“ (458-05.jpg)",
+      "sourceSha256": "22051d19415fc6f77ee0f9880c7ea3a97982f56f92e46600f8da5707828e6d10",
+      "sourceIdx": 39164,
+      "sourceBytes": 207539,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "06-kadar-6.webp": {
+      "sourceName": "Facebook: публикация 458 на страницата „Български вкус и Мишлен щрих“ (458-06.jpg)",
+      "sourceSha256": "f7b821e04760c0322a63a26b511e11be42676ad3a5a76f94a47bcd12ac3d9bff",
+      "sourceIdx": 39165,
+      "sourceBytes": 217922,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    }
+  }
+}

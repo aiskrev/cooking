@@ -1,0 +1,65 @@
+{
+  "slug": "byal-bob-v-garne-s-dzhodzhen-i-sladuk-cherven-piper",
+  "photos": {
+    "01-kadar-1.webp": {
+      "sourceName": "Facebook: публикация 438 на страницата „Български вкус и Мишлен щрих“ (438-01.jpg)",
+      "sourceSha256": "45477d74840b3ab8af5a03d0658d32af254d9adbc0f2a947917e97934f0fdd45",
+      "sourceIdx": 38760,
+      "sourceBytes": 250867,
+      "sourceSize": "1050x1050",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "02-kadar-2.webp": {
+      "sourceName": "Facebook: публикация 438 на страницата „Български вкус и Мишлен щрих“ (438-02.jpg)",
+      "sourceSha256": "6116789f19de470614c01af32904f491d900e1e171d5c02f5aba6b6252774b25",
+      "sourceIdx": 38761,
+      "sourceBytes": 157726,
+      "sourceSize": "1050x1050",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "03-kadar-3.webp": {
+      "sourceName": "Facebook: публикация 438 на страницата „Български вкус и Мишлен щрих“ (438-03.jpg)",
+      "sourceSha256": "31478aaaadbfcb452ad0592cb23e0508a9ba4f04d6f16283df2fbe43d7eaa75b",
+      "sourceIdx": 38762,
+      "sourceBytes": 191886,
+      "sourceSize": "1050x1050",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "04-kadar-4.webp": {
+      "sourceName": "Facebook: публикация 438 на страницата „Български вкус и Мишлен щрих“ (438-04.jpg)",
+      "sourceSha256": "6285d413c57c6d0164b3c870ad885ff0fd9b825c9fa9158c7cb9d0c2c9e096ea",
+      "sourceIdx": 38763,
+      "sourceBytes": 208933,
+      "sourceSize": "1050x1050",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "05-kadar-5.webp": {
+      "sourceName": "Facebook: публикация 438 на страницата „Български вкус и Мишлен щрих“ (438-05.jpg)",
+      "sourceSha256": "43cefaa164c6c6f736616e95b7ec4230f62d15d1d062b8554f8f9d02d2b4a500",
+      "sourceIdx": 38764,
+      "sourceBytes": 153540,
+      "sourceSize": "1050x1050",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "06-gotovo-yastie.webp": {
+      "sourceName": "Facebook: публикация 438 на страницата „Български вкус и Мишлен щрих“ (438-06.jpg)",
+      "sourceSha256": "59ec12f2ddda946cd1073efe172134348e785687e599a296fe116eb89752542e",
+      "sourceIdx": 38765,
+      "sourceBytes": 194385,
+      "sourceSize": "1050x1050",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    }
+  }
+}

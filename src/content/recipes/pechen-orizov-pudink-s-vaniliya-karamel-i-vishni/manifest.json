@@ -1,0 +1,65 @@
+{
+  "slug": "pechen-orizov-pudink-s-vaniliya-karamel-i-vishni",
+  "photos": {
+    "01-kadar-1.webp": {
+      "sourceName": "Facebook: публикация 456 на страницата „Български вкус и Мишлен щрих“ (456-01.jpg)",
+      "sourceSha256": "ef41f5d50c4f25be95c81159ed515986eb1a5c5033552291f38265073b601570",
+      "sourceIdx": 39120,
+      "sourceBytes": 161984,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "02-kadar-2.webp": {
+      "sourceName": "Facebook: публикация 456 на страницата „Български вкус и Мишлен щрих“ (456-02.jpg)",
+      "sourceSha256": "d1928f27f9c591266d7ade4e0d0428cd821ae56168ef0054b70eb988f9ea1793",
+      "sourceIdx": 39121,
+      "sourceBytes": 164146,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "03-kadar-3.webp": {
+      "sourceName": "Facebook: публикация 456 на страницата „Български вкус и Мишлен щрих“ (456-03.jpg)",
+      "sourceSha256": "4ba5b20046228c307b51e9562b07ea98d52c6e67e4d78a3d9a24a8426b69a5a8",
+      "sourceIdx": 39122,
+      "sourceBytes": 151493,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "04-kadar-4.webp": {
+      "sourceName": "Facebook: публикация 456 на страницата „Български вкус и Мишлен щрих“ (456-04.jpg)",
+      "sourceSha256": "322ccd34ce52e6434267ee3ce3bfab2253ce650124720cbeadb953a9b56ee19a",
+      "sourceIdx": 39123,
+      "sourceBytes": 179613,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "05-kadar-5.webp": {
+      "sourceName": "Facebook: публикация 456 на страницата „Български вкус и Мишлен щрих“ (456-05.jpg)",
+      "sourceSha256": "130a5cfe722ea205433d309a0183117c19349e434c26b640b8e9174588509496",
+      "sourceIdx": 39124,
+      "sourceBytes": 192043,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "06-gotovo-yastie.webp": {
+      "sourceName": "Facebook: публикация 456 на страницата „Български вкус и Мишлен щрих“ (456-06.jpg)",
+      "sourceSha256": "e3396f05c5244639b2060b939181288916bca228c855921340d6467b9bab635c",
+      "sourceIdx": 39125,
+      "sourceBytes": 198036,
+      "sourceSize": "1254x1254",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    }
+  }
+}
