@@ -1,9 +1,10 @@
 ---
 title: Bistecca alla Fiorentina with Salt, Black Pepper and Tuscan Olive Oil
-description: Bistecca alla Fiorentina is a demonstration of excellent beef and control of fire, not a platform for sauces and garnishes.
-intro: Bistecca alla Fiorentina is a demonstration of excellent beef and control of fire, not a platform for sauces and garnishes. A thick T-bone or porterhouse is cooked over very strong dry heat so the outside forms a distinct crust while the inside stays pink and juicy. Salt, black pepper and quality Tuscan olive oil are the only additions.
+description: Bistecca alla Fiorentina is a demonstration of exceptional beef and control of heat rather than a platform for sauces and garnishes.
+intro: Bistecca alla Fiorentina is a demonstration of exceptional beef and control of heat rather than a platform for sauces and garnishes. The thick T-bone or porterhouse is cooked over intense dry heat to develop a pronounced exterior crust before the interior is finished safely and evenly. Salt, black pepper and high-quality Tuscan extra-virgin olive oil are the only additions. There is no rosemary, garlic, butter, sauce or vegetables.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -76,48 +77,44 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 thick T-bone steak
+      - name: thick T-bone or porterhouse steak, 1.4–1.6 kg and approximately 5–6 cm thick
         amount: 1
-        note: 1.4–1.6 kg, about 5 cm thick
         scale: true
-      - name: 10 g coarse sea salt
+      - name: coarse sea salt
         amount: 10
         unit: g
         scale: true
-      - name: 4 g coarsely ground black pepper
+      - name: coarsely ground black pepper
         amount: 4
         unit: g
         scale: true
-      - name: 30 ml Tuscan extra virgin olive oil
+      - name: high-quality Tuscan extra-virgin olive oil
         amount: 30
         unit: ml
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Temper and dry
+    text: Remove the steak from refrigeration 45 minutes before cooking. Dry its entire surface exceptionally thoroughly with kitchen paper. Moisture would delay browning and encourage surface steaming. Do not oil the meat and do not use a marinade. Immediately before cooking, season evenly with 8 g of the salt across the broad faces and fat edge.
     photo: 01-bisteka-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Intense searing
+    text: Heat a cast-iron grill or heavy grill pan until extremely hot. Place the steak onto the dry surface. Do not press it down. Sear the first broad side for approximately 4–5 minutes until a deep, dark-golden crust develops. Turn with tongs and cook the second side for another 4–5 minutes. Then stand the steak on its fat edge using tongs and cook for 2–3 minutes to caramelise the fat.
     photo: 02-bisteka-stapka-2.webp
-  - title: Take the meat out
-    text: Take the meat out of the fridge 1 hour ahead so it is at room temperature.
+  - title: Controlled finishing
+    text: Transfer the steak to a rack set over a tray and place in an oven at 180 °C. For a safe home preparation, continue until the coolest measured section of the meat, away from the bone, reaches at least 63 °C. At 5–6 cm thickness this will generally require approximately 8–15 minutes following the initial sear, but the thermometer rather than the clock determines doneness. Whole beef cuts should reach at least 63 °C followed by a minimum 3-minute rest for a safe standard.
     photo: 03-bisteka-stapka-3.webp
-  - title: Grill over very strong
-    text: Grill over very strong embers for 4–5 minutes on each side without piercing it.
+  - title: Rest and carve
+    text: Transfer the steak to a warm rack and rest for 10 minutes. Do not cover tightly with foil, as trapped steam will soften the crust. Using a sharp knife, remove the strip loin and tenderloin cleanly from the bone. Slice both muscles across the grain into approximately 1.5 cm pieces. Return the sliced meat alongside the bone and add the remaining 2 g coarse salt and the black pepper.
     photo: 04-bisteka-stapka-4.webp
-  - title: Also sear it on the bone side
-    text: Also sear it on the bone side, standing it upright for about 2 minutes.
+  - title: Serve
+    text: Use one large, preheated flat serving platter. Place the T-bone in the centre. Arrange the sliced strip loin on one side and tenderloin on the other so that both the developed crust and interior remain fully visible. Drizzle with the total 30 ml Tuscan extra-virgin olive oil immediately before service. Do not add rosemary, garlic, butter, sauce or vegetables. The beef is the entire point of the plate.
     photo: 05-bisteka-stapka-5.webp
-  - title: Rest for 10 minutes
-    text: Rest for 10 minutes, carve from the bone and season with salt, pepper and oil.
-    photo: 06-bisteka-stapka-6.webp
 tips:
-  - Season mainly after grilling – that keeps the crust and the juices stay in the meat.
+  - Do not carve Fiorentina immediately after removing it from the heat. With a steak this thick, a 10-minute rest is important for more even redistribution of juices and clean portioning.
 allergens: []
 translation:
   status: published
-  sourceHash: aeadcd8a03a49960
+  sourceHash: 5aabe6aae771cdfe
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

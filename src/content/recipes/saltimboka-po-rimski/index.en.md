@@ -1,9 +1,10 @@
 ---
 title: Saltimbocca alla Romana
-description: Thin veal escalopes are topped with prosciutto and a sage leaf and fried quickly in butter. The pan is deglazed with white wine and a little butter for a glossy sauce.
-intro: Thin veal escalopes are topped with prosciutto and a sage leaf and fried quickly in butter. The pan is deglazed with white wine and a little butter for a glossy sauce. The name means “jumps in the mouth”, and the dish takes less than half an hour.
+description: Saltimbocca alla Romana depends on thin veal, Prosciutto di Parma and sage cooking as one integrated component rather than as separate garnishes.
+intro: Saltimbocca alla Romana depends on thin veal, Prosciutto di Parma and sage cooking as one integrated component rather than as separate garnishes. The Prosciutto and sage leaf remain attached to the meat, while brief sautéing develops caramelisation without drying the veal. White wine releases the fond and combines with butter to create a light pan jus, concentrated enough to season the veal without submerging it.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -78,61 +79,69 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 8 thin veal escalopes
+      - name: veal escalopes, approximately 70 g each
         amount: 8
         scale: true
-      - name: 8 slices of prosciutto
+      - name: thin slices Prosciutto di Parma, approximately 120 g total
         amount: 8
         scale: true
-      - name: 8 sage leaves
+      - name: large sage leaves
         amount: 8
-        unit: leaf
         scale: true
-      - name: 60 g butter
-        amount: 60
-        unit: g
+      - name: dry white wine
+        amount: 120
+        unit: ml
         scale: true
-      - name: 100 ml white wine
+      - name: veal stock
         amount: 100
         unit: ml
         scale: true
-      - name: 2 tbsp flour
-        amount: 2
-        unit: tbsp
+      - name: unsalted butter
+        amount: 50
+        unit: g
         scale: true
-      - name: 1 pinch of salt
+      - name: neutral oil
+        amount: 20
+        unit: ml
+        scale: true
+      - name: plain flour
+        amount: 20
+        unit: g
+        scale: true
+      - name: fine sea salt
+        amount: 3
+        unit: g
+        scale: true
+      - name: black pepper
         amount: 1
-        unit: pinch
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Assemble
+    text: Place each veal escalope between two sheets of baking paper. Pound evenly to approximately 4–5 mm thickness without tearing the fibres. Season only the exposed veal side with a total of 3 g salt and the black pepper, as the Prosciutto di Parma already contributes substantial salinity. Place one Prosciutto slice over each escalope and one sage leaf in the centre. Secure vertically with a small cocktail stick passing through the sage, Prosciutto and veal.
     photo: 01-saltimboka-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Sauté
+    text: Dust only the exposed meat side very lightly with flour and remove all excess. Heat a wide frying pan over medium-high heat. Add the oil and 20 g butter. Place the saltimbocca veal-side down first. Cook for 1½–2 minutes until lightly golden. Carefully turn onto the Prosciutto side and cook for only 45–60 seconds, enough to set and lightly colour it without making it tough.
     photo: 02-saltimboka-stapka-2.webp
-  - title: Pound the escalopes thinner
-    text: Pound the escalopes thinner and season them.
+  - title: Rest and pan jus
+    text: Transfer the saltimbocca to a warmed tray and cover very loosely. Pour excess fat from the pan while retaining the fond. Add the white wine and deglaze over moderate heat. Reduce for 3–4 minutes to approximately 40 ml. Add the 100 ml veal stock and reduce for another 3–5 minutes to approximately 90 ml.
     photo: 03-saltimboka-stapka-3.webp
-  - title: Top each
-    text: Top each with a slice of prosciutto and a sage leaf and secure with a toothpick.
+  - title: Finish
+    text: Reduce the heat to low and return the saltimbocca to the pan for approximately 1 minute with the Prosciutto facing upwards. The objective is to warm the meat in the jus without allowing the sauce to soak and boil the Prosciutto on top. Remove the meat again. Take the pan off the heat and mount the jus with the remaining 30 g cold butter. Remove the cocktail sticks immediately before serving while holding the Prosciutto and sage in place.
     photo: 04-saltimboka-stapka-4.webp
-  - title: Fry in butter for 2 minutes
-    text: Fry in butter for 2 minutes on each side, ham side down first.
+  - title: Serve
+    text: Use warmed flat plates. Place two escalopes in the centre of each plate with a slight overlap, always keeping the Prosciutto-sage side facing upwards. Spoon approximately 20–25 ml white-wine pan jus around and just beneath the veal. Do not pour it across all of the Prosciutto, preserving its lightly firm texture. Serve immediately while the veal remains tender and the sage and Prosciutto are clearly attached.
     photo: 05-saltimboka-stapka-5.webp
-  - title: Deglaze the pan
-    text: Deglaze the pan with wine and butter and spoon over the sauce.
-    photo: 06-saltimboka-stapka-6.webp
 tips:
-  - Fry the ham side first – the sage stays green and does not curl.
+  - Saltimbocca is extremely thin and does not tolerate prolonged cooking. Make the sauce after removing the meat, then return it only for seconds rather than reducing the wine with the veal still in the pan.
 allergens:
   - Gluten
   - Milk and dairy
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 8ab96bba076104de
+  sourceHash: 7e802fa98c4b0889
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

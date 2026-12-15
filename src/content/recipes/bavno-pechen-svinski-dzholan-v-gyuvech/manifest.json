@@ -1,0 +1,65 @@
+{
+  "slug": "bavno-pechen-svinski-dzholan-v-gyuvech",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Facebook: публикация 490 на страницата „Български вкус и Мишлен щрих“ (490-01.jpg)",
+      "sourceSha256": "2fa45e14d5de2ed1c67fb534720d4532fa351a94eb161c252b5ec85da2c4cfa0",
+      "sourceIdx": 39800,
+      "sourceBytes": 253026,
+      "sourceSize": "1254x1254",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "02-kadar-2.webp": {
+      "sourceName": "Facebook: публикация 490 на страницата „Български вкус и Мишлен щрих“ (490-02.jpg)",
+      "sourceSha256": "57f907b06a5e37bda6555c319f96a29b320851275f34164cb12422605c2e0779",
+      "sourceIdx": 39801,
+      "sourceBytes": 243311,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "03-kadar-3.webp": {
+      "sourceName": "Facebook: публикация 490 на страницата „Български вкус и Мишлен щрих“ (490-03.jpg)",
+      "sourceSha256": "b09118900b882c50024fa49ef101e4759a0e70dafa424e6c77a80189e6744213",
+      "sourceIdx": 39802,
+      "sourceBytes": 239979,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "04-kadar-4.webp": {
+      "sourceName": "Facebook: публикация 490 на страницата „Български вкус и Мишлен щрих“ (490-04.jpg)",
+      "sourceSha256": "ace40a413f24dcf31a299b4d2ca3698fb708d37b57dd9f6a9e22e7c14adc5fbb",
+      "sourceIdx": 39803,
+      "sourceBytes": 246311,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "05-kadar-5.webp": {
+      "sourceName": "Facebook: публикация 490 на страницата „Български вкус и Мишлен щрих“ (490-05.jpg)",
+      "sourceSha256": "ee71be91db20e1372a8bea3e3059d979985c2e5fc709ebe34a6a3fdbdbf4c76a",
+      "sourceIdx": 39804,
+      "sourceBytes": 260470,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    },
+    "06-kadar-6.webp": {
+      "sourceName": "Facebook: публикация 490 на страницата „Български вкус и Мишлен щрих“ (490-06.jpg)",
+      "sourceSha256": "4b3cf7b2866d02e0c7e775fef8b1339e942198bbb873a7db181dd2ba6267f1a6",
+      "sourceIdx": 39805,
+      "sourceBytes": 277848,
+      "sourceSize": "1254x1254",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "Facebook (публикация на страницата; изображение на собственика)"
+    }
+  }
+}

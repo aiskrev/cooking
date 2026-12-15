@@ -1,9 +1,10 @@
 ---
 title: Cassoulet
-description: The cassoulet of southern France is a slow-baked stew of white beans, duck confit, sausage and pork. The beans are pre-cooked and layered with the meat, and a golden breadcrumb crust forms on top.
-intro: The cassoulet of southern France is a slow-baked stew of white beans, duck confit, sausage and pork. The beans are pre-cooked and layered with the meat, and a golden breadcrumb crust forms on top. The longer it cooks, the better it tastes.
+description: Cassoulet is a slowly constructed dish rather than simply a mixture of beans and meat.
+intro: Cassoulet is a slowly constructed dish rather than simply a mixture of beans and meat. White beans absorb gelatinous stock and richness from duck confit, Toulouse sausage and pork belly, while prolonged baking concentrates the flavours and creates the characteristic crust. The interior should remain succulent and creamy while the surface develops deep browning.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -23,7 +24,7 @@ tags:
 prepTime: 40
 cookTime: 180
 restTime: 720
-servings: 6
+servings: 4
 difficulty: Advanced
 cover: 10-gotovo-yastie.webp
 photos:
@@ -79,69 +80,85 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 500 g white beans
-        amount: 500
+      - name: dried white beans
+        amount: 350
         unit: g
         scale: true
-      - name: 4 duck legs
-        amount: 4
-        scale: true
-      - name: 300 g sausage
-        amount: 300
-        unit: g
-        scale: true
-      - name: 300 g pork belly
-        amount: 300
-        unit: g
-        scale: true
-      - name: 2 tomatoes
+      - name: duck confit legs, approximately 600 g total
         amount: 2
         scale: true
-      - name: 1 onion
-        amount: 1
-        unit: head
-        scale: true
-      - name: 1 carrot
-        amount: 1
-        scale: true
-      - name: 4 garlic cloves
+      - name: Toulouse sausages, approximately 400 g total
         amount: 4
-        unit: clove
         scale: true
-      - name: 1 tbsp breadcrumbs
-        amount: 1
-        unit: tbsp
+      - name: skinless pork belly
+        amount: 350
+        unit: g
         scale: true
-      - name: 1 sprig of thyme
-        amount: 1
+      - name: chicken or veal stock
+        amount: 1.2
+        unit: L
+        scale: true
+      - name: yellow onion
+        amount: 150
+        unit: g
+        scale: true
+      - name: carrot
+        amount: 120
+        unit: g
+        scale: true
+      - name: garlic cloves
+        amount: 4
+        scale: true
+      - name: canned tomatoes
+        amount: 150
+        unit: g
+        scale: true
+      - name: bay leaves
+        amount: 2
+        scale: true
+      - name: thyme sprigs
+        amount: 5
+        scale: true
+      - name: duck fat
+        amount: 30
+        unit: g
+        scale: true
+      - name: fine breadcrumbs
+        amount: 80
+        unit: g
+        scale: true
+      - name: salt
+        amount: 8
+        unit: g
+        scale: true
+      - name: black pepper
+        amount: 2
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Beans
+    text: Soak the beans in at least 1.5 l cold water for 10–12 hours. Drain and rinse. Cover with fresh water and simmer for 25–30 minutes. The beans should begin softening while remaining slightly firm at the centre. Drain. Cut the onion and carrot into approximately 8 mm dice and crush the garlic.
     photo: 01-kasule-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Meats and base
+    text: Cut the pork belly into approximately 4 cm pieces. Heat a wide casserole with the duck fat and brown the pork for 6–8 minutes on all sides. Remove it. Brown the Toulouse sausages for 5–6 minutes until evenly coloured; they do not need to be completely cooked at this stage. Reduce the heat and cook the onion and carrot for 6 minutes. Add the garlic for 30 seconds and tomatoes for 3 minutes.
     photo: 02-kasule-stapka-2.webp
-  - title: Soak the beans overnight
-    text: Soak the beans overnight and cook them with the vegetables.
+  - title: Assemble
+    text: Combine the beans with the vegetable base, pork belly, 6 g salt, black pepper, bay leaves and thyme. Spread half the beans in a deep ceramic baking dish. Add the Toulouse sausages and duck confit legs, then partially cover them with the remaining beans. Pour in approximately 1 l stock. The liquid should come almost level with the beans without allowing the ingredients to float freely.
     photo: 03-kasule-stapka-3.webp
-  - title: Sear the sausage
-    text: Sear the sausage, pork belly and duck legs.
+  - title: Slow bake
+    text: Bake uncovered at 160 °C for 2 hours 30 minutes to 3 hours. Check approximately every 45 minutes. When a deep-golden crust develops, gently break it with a spoon and push it partially into the beans. Add from the remaining 200 ml hot stock only if the cassoulet begins drying before the beans become completely creamy. During the final 20 minutes, sprinkle with the breadcrumbs. The finished cassoulet should have a thick, succulent interior and a distinct browned crust. The pork and sausages must be completely cooked through.
     photo: 04-kasule-stapka-4.webp
-  - title: Layer the beans
-    text: Layer the beans and meat in a clay pot with the tomato sauce.
+  - title: Serve
+    text: "Rest the cassoulet for 15 minutes after removing it from the oven. Use warm shallow bowls. Give each portion approximately equal quantities of beans, duck confit, Toulouse sausage and pork belly. Include a section of the upper crust and place it over the beans rather than completely mixing it in. Do not add a separate sauce: the creamy liquid bound by bean starch, collagen and meat juices is the sauce of the cassoulet itself."
     photo: 05-kasule-stapka-5.webp
-  - title: Sprinkle with breadcrumbs
-    text: Sprinkle with breadcrumbs and bake at 160 °C for 2 hours until golden.
-    photo: 06-kasule-stapka-6.webp
 tips:
-  - Break the crust two or three times and press it down – a new one forms.
+  - Do not drown the cassoulet in stock. Add liquid in a controlled way because the objective is for the beans to absorb it progressively and become creamy while the surface roasts and browns.
 allergens:
   - Gluten
 translation:
   status: published
-  sourceHash: f0dc9e63ec8adaaf
+  sourceHash: 1f08a8ef3c4a3aa9
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

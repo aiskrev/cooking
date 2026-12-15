@@ -1,9 +1,10 @@
 ---
 title: Paris-Brest
-description: A ring of choux pastry sprinkled with sliced almonds is cut in half and filled with hazelnut cream. The dessert was created in honour of the Paris–Brest cycle race and looks like a wheel. Crisp pastry contrasts with the tender cream.
-intro: A ring of choux pastry sprinkled with sliced almonds is cut in half and filled with hazelnut cream. The dessert was created in honour of the Paris–Brest cycle race and looks like a wheel. Crisp pastry contrasts with the tender cream.
+description: "Paris-Brest is built around three precisely controlled textures: a dry, hollow choux ring, intensely nutty praliné and silken crème mousseline."
+intro: "Paris-Brest is built around three precisely controlled textures: a dry, hollow choux ring, intensely nutty praliné and silken crème mousseline. The praliné concentrates hazelnut and almond flavour through dry caramel, while the mousseline combines crème pâtissière and butter into a stable cream light enough for precise piping. The finished pastry should remain structured, with the choux retaining crispness around the rich filling."
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -78,65 +79,103 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 125 ml water
+      - name: "For the choux:"
+        scale: false
+      - name: water
         amount: 125
         unit: ml
         scale: true
-      - name: 100 g butter
+      - name: whole milk
+        amount: 125
+        unit: ml
+        scale: true
+      - name: unsalted butter
         amount: 100
         unit: g
         scale: true
-      - name: 150 g flour
+      - name: plain flour
         amount: 150
         unit: g
         scale: true
-      - name: 4 eggs
+      - name: eggs, approximately 200 g without shells
         amount: 4
         scale: true
-      - name: 50 g sliced almonds
-        amount: 50
+      - name: fine sea salt
+        amount: 2
         unit: g
         scale: true
-      - name: 200 g hazelnut paste
-        amount: 200
+      - name: fine granulated sugar
+        amount: 5
         unit: g
         scale: true
-      - name: 250 ml milk
-        amount: 250
+      - name: flaked almonds
+        amount: 40
+        unit: g
+        scale: true
+      - name: "For the praliné:"
+        scale: false
+      - name: hazelnuts
+        amount: 100
+        unit: g
+        scale: true
+      - name: almonds
+        amount: 100
+        unit: g
+        scale: true
+      - name: fine granulated sugar
+        amount: 160
+        unit: g
+        scale: true
+      - name: fine sea salt
+        amount: 2
+        unit: g
+        scale: true
+      - name: "For the crème mousseline:"
+        scale: false
+      - name: whole milk
+        amount: 500
         unit: ml
         scale: true
-      - name: 4 egg yolks
-        amount: 4
+      - name: vanilla pod
+        amount: 1
         scale: true
-      - name: 80 g sugar
-        amount: 80
+      - name: egg yolks, approximately 100 g
+        amount: 5
+        scale: true
+      - name: fine granulated sugar
+        amount: 100
         unit: g
         scale: true
-      - name: 1 tbsp icing sugar
-        amount: 1
-        unit: tbsp
+      - name: cornflour
+        amount: 45
+        unit: g
+        scale: true
+      - name: unsalted butter
+        amount: 300
+        unit: g
+        scale: true
+      - name: hazelnut-almond praliné from the recipe above
+        amount: 180
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Praliné
+    text: Roast the hazelnuts and almonds at 170 °C for 10–12 minutes. Cool slightly. Melt the 160 g sugar in a clean saucepan to form a medium-amber dry caramel. Pour onto a silicone mat and allow to set completely. Break the caramel into pieces. Process it with the nuts and 2 g salt in a food processor. The mixture will first become a powder, then a thick paste and finally a fluid, glossy praliné as the nuts release their oils. Measure 180 g for the mousseline.
     photo: 01-pari-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Choux ring
+    text: Preheat the oven to 200 °C. Bring the water, 125 ml milk, 100 g butter, 2 g salt and 5 g sugar to the boil. Add the 150 g flour all at once and stir over moderate heat for 2–3 minutes to produce a smooth, dry panade. Cool by stirring for 2 minutes. Gradually incorporate the beaten 4 eggs until the pastry becomes smooth and falls from the spatula in a heavy V-shaped ribbon. Draw a 22 cm circle on baking paper. Pipe two thick concentric rings of choux, then pipe a third ring over the junction between them. Sprinkle with the flaked almonds. Bake for 15 minutes at 200 °C, then 25–30 minutes at 180 °C. Do not open the oven during the first 25 minutes. Pierce the finished ring in several places and leave for another 5 minutes in the switched-off oven with the door slightly ajar.
     photo: 02-pari-stapka-2.webp
-  - title: Boil the water
-    text: Boil the water with the butter and flour and beat in the eggs.
+  - title: Crème pâtissière
+    text: Split the vanilla pod and scrape out the seeds. Heat the 500 ml milk with the vanilla until almost boiling. Whisk the yolks with the 100 g sugar and cornflour. Gradually whisk in the hot milk. Return to the saucepan. Cook over moderate heat while whisking continuously and vigorously. Once a full boil is reached, continue for 1 minute. Remove from the heat and incorporate 100 g of the butter. Spread the cream into a shallow layer, cover directly on the surface and cool to approximately 20–22 °C.
     photo: 03-pari-stapka-3.webp
-  - title: Pipe a ring onto
-    text: Pipe a ring onto paper, sprinkle with almonds and bake at 190 °C for 40 minutes.
+  - title: Crème mousseline and assembly
+    text: Allow the remaining 200 g butter to reach approximately 20–22 °C. Whip for 3–4 minutes until pale and aerated. Whisk the cooled crème pâtissière until smooth. Gradually beat it into the butter. Once fully incorporated, add the 180 g praliné and beat for another 1–2 minutes until smooth and aerated. Split the completely cooled choux ring horizontally using a serrated knife. Transfer the mousseline to a piping bag fitted with a large star nozzle.
     photo: 04-pari-stapka-4.webp
-  - title: Make a custard
-    text: Make a custard from yolks, milk and sugar and mix it with the hazelnut paste.
+  - title: Serve
+    text: Place the lower choux ring on a flat, chilled serving plate. Pipe the crème mousseline evenly in large connected rosettes around the entire ring. Set the upper half gently onto the cream without pressing down. Refrigerate the assembled Paris-Brest for 30 minutes, then leave at room temperature for 10 minutes before serving. Cut into 8 portions with a serrated knife using a gentle sawing action so that neither choux nor cream is compressed.
     photo: 05-pari-stapka-5.webp
-  - title: Cut the ring
-    text: Cut the ring, fill with the cream and dust with icing sugar.
-    photo: 06-pari-stapka-6.webp
 tips:
-  - Pipe the cream only just before serving so the pastry does not soften.
+  - The butter and crème pâtissière should be at approximately the same temperature when making the mousseline. A substantial temperature difference is one of the main reasons the cream splits or becomes grainy.
 allergens:
   - Gluten
   - Eggs
@@ -144,8 +183,8 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 7184a5f80bb091c2
+  sourceHash: 3bfc1a7ba5c10d6c
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

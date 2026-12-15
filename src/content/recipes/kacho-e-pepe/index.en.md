@@ -1,9 +1,10 @@
 ---
 title: Cacio e Pepe
-description: "A Roman classic of just three ingredients: pasta, pecorino and black pepper. The pepper is toasted in a dry pan and the pasta is tossed with a little of its starchy water and the cheese until it forms a smooth creamy sauce."
-intro: "A Roman classic of just three ingredients: pasta, pecorino and black pepper. The pepper is toasted in a dry pan and the pasta is tossed with a little of its starchy water and the cheese until it forms a smooth creamy sauce. A mistake in timing or temperature ruins it, so serve it immediately."
+description: Cacio e Pepe is a Roman pasta built solely from spaghetti, Pecorino Romano, black pepper, pasta water and the salt used in that water.
+intro: "Cacio e Pepe is a Roman pasta built solely from spaghetti, Pecorino Romano, black pepper, pasta water and the salt used in that water. Its creaminess comes not from cream, butter or oil, but from a controlled emulsion between the cheese and starchy cooking water. Black pepper is heated sufficiently to release its aroma without burning. Temperature control is decisive: an excessively hot pan turns Pecorino into elastic clumps instead of a smooth sauce."
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -21,7 +22,7 @@ tags:
 prepTime: 5
 cookTime: 12
 restTime: 0
-servings: 2
+servings: 4
 difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
@@ -77,50 +78,51 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 200 g spaghetti
-        amount: 200
+      - name: dried spaghetti
+        amount: 360
         unit: g
         scale: true
-      - name: 100 g grated pecorino romano
-        amount: 100
+      - name: Pecorino Romano, grated exceptionally fine
+        amount: 180
         unit: g
         scale: true
-      - name: 2 tsp coarsely ground black pepper
-        amount: 2
-        unit: tsp
+      - name: whole black peppercorns
+        amount: 8
+        unit: g
         scale: true
-      - name: 1 pinch of salt
-        amount: 1
-        unit: pinch
+      - name: water
+        amount: 4
+        unit: L
+        scale: true
+      - name: fine sea salt
+        amount: 16
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Pecorino and pepper
+    text: Grate the Pecorino Romano as finely as possible, almost to a powder. Leave it out of the refrigerator for 20 minutes so that it is not ice-cold during emulsification. Coarsely crush the 8 g black peppercorns in a mortar. Place approximately two thirds of the pepper in a wide, dry frying pan and warm over low to moderate heat for 1–2 minutes until distinctly aromatic. Do not allow it to blacken.
     photo: 01-kacho-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
-    photo: 02-kacho-stapka-2.webp
-  - title: Toast the pepper
-    text: Toast the pepper in a dry pan until fragrant.
-    photo: 03-kacho-stapka-3.webp
   - title: Cook the spaghetti
-    text: Cook the spaghetti and save a cup of the pasta water.
+    text: Bring the 4 l water to the boil and add the 16 g salt. This concentration is deliberately restrained because Pecorino Romano is highly saline. Add the 360 g spaghetti and stir thoroughly during the first 30 seconds. Cook for approximately 2 minutes less than the manufacturer's stated al dente time. Different brands and diameters of spaghetti require different cooking times, so begin testing early rather than following the minutes mechanically. Before draining, reserve at least 500 ml starchy pasta water.
+    photo: 02-kacho-stapka-2.webp
+  - title: Finish in the pan
+    text: Add approximately 180 ml pasta water to the pan containing the toasted pepper and simmer for 30 seconds. Transfer the spaghetti directly into the pan 2 minutes before it reaches full al dente. Cook for 60–90 seconds, turning continuously and adding another 50–100 ml pasta water as required. The pasta should release additional starch, and visible liquid should remain at the base of the pan before the cheese is introduced.
+    photo: 03-kacho-stapka-3.webp
+  - title: Pecorino emulsion
+    text: Remove the pan completely from direct heat. Wait for 30–45 seconds. In a separate bowl, combine the 180 g Pecorino Romano with approximately 100 ml warm but not boiling pasta water. Stir into a thick, smooth crema. Add the crema to the spaghetti in 2–3 additions while continuously tossing the pasta and shaking the pan. If the sauce becomes too tight, add pasta water in 15–20 ml increments. Do not return the pan to aggressive heat. The finish should be creamy and glossy with no free water and no cheese clumps.
     photo: 04-kacho-stapka-4.webp
-  - title: Add the pasta
-    text: Add the pasta to the pepper with a little water and stir.
+  - title: Serve
+    text: Use warmed, wide shallow bowls. Twirl the spaghetti into a loose, low nest in the centre of each bowl. Distribute the remaining emulsion from the pan over and immediately around the pasta. Finish with the remaining one third of freshly crushed black pepper. Do not add butter, oil, cream, garlic or parsley. Serve immediately, as the Pecorino emulsion tightens rapidly as it cools.
     photo: 05-kacho-stapka-5.webp
-  - title: Take off the heat
-    text: Take off the heat, add the cheese and toss to a smooth sauce.
-    photo: 06-kacho-stapka-6.webp
 tips:
-  - Add the cheese off the heat and in small amounts – that way it does not clump.
+  - If the Pecorino forms strings or clumps, the problem is almost always temperature rather than insufficient fat. Keep the pan off the heat and use warm, not boiling, pasta water to make the crema.
 allergens:
   - Gluten
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 1d91b8bf41e9c39c
+  sourceHash: 5c7b6020ec1e9464
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

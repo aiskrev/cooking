@@ -1,9 +1,10 @@
 ---
 title: Steak au Poivre
-description: A thick fillet is coated in crushed black pepper and seared in butter. In the same pan a sauce is made with cognac, veal stock and cream, picking up everything stuck to the bottom.
-intro: A thick fillet is coated in crushed black pepper and seared in butter. In the same pan a sauce is made with cognac, veal stock and cream, picking up everything stuck to the bottom. The dish is quick, and the pepper gives it its sharp, aromatic character.
+description: Steak au Poivre builds its contrast between tender beef fillet and a pungent crust of coarsely crushed black pepper. Cognac deglazes the caramelised fond, while veal jus and cream transform that foundation into a concentrated, smooth sauce.
+intro: Steak au Poivre builds its contrast between tender beef fillet and a pungent crust of coarsely crushed black pepper. Cognac deglazes the caramelised fond, while veal jus and cream transform that foundation into a concentrated, smooth sauce. The pepper should remain aromatic and distinct, but never so finely ground that it burns and makes the sauce bitter.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -22,7 +23,7 @@ tags:
 prepTime: 10
 cookTime: 15
 restTime: 0
-servings: 2
+servings: 4
 difficulty: Intermediate
 cover: 10-gotovo-yastie.webp
 photos:
@@ -78,63 +79,65 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 2 beef fillets of 200 g
-        amount: 2
+      - name: beef fillets, 180 g each
+        amount: 4
         scale: true
-      - name: 2 tbsp coarsely crushed black pepper
-        amount: 2
-        unit: tbsp
+      - name: whole black peppercorns
+        amount: 18
+        unit: g
         scale: true
-      - name: 40 g butter
+      - name: Cognac
+        amount: 80
+        unit: ml
+        scale: true
+      - name: veal jus
+        amount: 200
+        unit: ml
+        scale: true
+      - name: double cream, 30–35% fat
+        amount: 180
+        unit: ml
+        scale: true
+      - name: shallot
+        amount: 60
+        unit: g
+        scale: true
+      - name: unsalted butter
         amount: 40
         unit: g
         scale: true
-      - name: 1 shallot
-        amount: 1
-        scale: true
-      - name: 50 ml cognac
-        amount: 50
+      - name: neutral oil
+        amount: 20
         unit: ml
         scale: true
-      - name: 100 ml veal stock
-        amount: 100
-        unit: ml
-        scale: true
-      - name: 100 ml cream
-        amount: 100
-        unit: ml
-        scale: true
-      - name: 1 pinch of salt
-        amount: 1
-        unit: pinch
+      - name: salt
+        amount: 7
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Pepper crust
+    text: Coarsely crush the black peppercorns in a mortar. Do not grind them into powder. Dry the fillets thoroughly. Season with 6 g salt and press the crushed pepper onto both broad surfaces. Leave the meat in a cool place for 10 minutes so that the pepper adheres while preparing the remaining components.
     photo: 01-stek-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Sear
+    text: Heat a heavy frying pan over medium-high rather than maximum heat. Add the oil. Sear the fillets for approximately 2 minutes per side. Reduce the heat slightly, add 25 g butter and baste the meat with the foaming butter for approximately 1 minute. Finish in an oven at 190 °C until the internal temperature reaches 63 °C for safe home service and rest for at least 3 minutes.
     photo: 02-stek-stapka-2.webp
-  - title: Season the meat
-    text: Season the meat and coat it in crushed pepper.
+  - title: Cognac and fond
+    text: Pour almost all the fat from the frying pan while retaining the caramelised fond. Add the finely chopped shallot and cook for approximately 2 minutes. Remove the pan from any direct flame. Add the Cognac and return the pan to moderate heat. Do not flambé. Reduce for 2–3 minutes until the harsh alcoholic aroma has substantially diminished.
     photo: 03-stek-stapka-3.webp
-  - title: Sear in butter for 3–4 minutes
-    text: Sear in butter for 3–4 minutes on each side and rest.
+  - title: Cream sauce
+    text: Add the veal jus and reduce for 4–5 minutes by approximately one third. Pour in the cream and simmer for 4–6 minutes until the sauce reaches a consistency that coats the back of a spoon. Remove from the heat and mount with the remaining 15 g cold butter. Add the remaining 1 g salt. Incorporate any juices released by the resting beef.
     photo: 04-stek-stapka-4.webp
-  - title: In the same pan
-    text: In the same pan fry the shallot and add the cognac.
+  - title: Serve
+    text: Use very warm flat plates. Position the fillet in the centre or slightly off-centre, keeping the pepper crust visible. Spoon 50–60 ml Cognac cream sauce around the beef and only partially against its lower half. Do not cover the entire peppered surface. Serve immediately while the sauce is glossy and the rested beef is still hot.
     photo: 05-stek-stapka-5.webp
-  - title: Pour in the stock
-    text: Pour in the stock and cream and reduce to a smooth sauce.
-    photo: 06-stek-stapka-6.webp
 tips:
-  - Crush the pepper coarsely so its aroma stays.
+  - Coarsely crushed pepper is critical. Finely ground pepper burns much more readily during searing and can make both the fond and the resulting Cognac sauce unpleasantly bitter.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 814a609c022c1b71
+  sourceHash: 05105c7e728ef46e
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---
