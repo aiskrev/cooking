@@ -1,7 +1,7 @@
 // Модулни тестове на смяната на „Подбрани рецепти“. Пускане: node --test tests/featured-rotation.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, nextFeaturedChange } from '../src/lib/featured-rotation.ts';
+import { CHRISTMAS_VISIBLE, christmasOrder, FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, nextFeaturedChange } from '../src/lib/featured-rotation.ts';
 
 const at = (iso) => Date.parse(iso);
 const H = 3_600_000;
@@ -37,4 +37,16 @@ test('до шест рецепти – без смяна; без рецепти 
 test('редът не зависи от подредбата на файловете', () => {
   const ids = ['musaka', 'tarator', 'kapama', 'beef-wellington'];
   assert.deepEqual(featuredOrder(ids), featuredOrder([...ids].reverse()));
+});
+
+test('„Коледна трапеза“: една рецепта на час, всички идват наред и съседните часове са различни', () => {
+  const start = at('2026-12-15T00:00:00Z');
+  for (const n of [2, 4, 5, 45]) {
+    const order = Array.from({ length: n }, (_, h) => featuredWindow(start + h * H, n, CHRISTMAS_VISIBLE));
+    assert.ok(order.every((w) => w.length === 1));
+    assert.equal(new Set(order.flat()).size, n);
+    assert.deepEqual(featuredWindow(start + n * H, n, CHRISTMAS_VISIBLE), order[0]);
+  }
+  assert.deepEqual(featuredWindow(start, 1, CHRISTMAS_VISIBLE), [0]);
+  assert.deepEqual(christmasOrder(['b', 'a', 'c']), christmasOrder(['c', 'b', 'a']));
 });

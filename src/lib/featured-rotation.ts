@@ -12,10 +12,14 @@ export const FEATURED_VISIBLE = 6;
 export const FEATURED_SIZES_LARGE = '(min-width: 960px) 780px, (min-width: 600px) 45vw, 100vw';
 export const FEATURED_SIZES = '(min-width: 960px) 360px, (min-width: 600px) 45vw, 100vw';
 
+/** „Коледна трапеза“ в „Категории“: една рецепта на час, по реда от christmasOrder. */
+export const CHRISTMAS_VISIBLE = 1;
+export const christmasOrder = (ids: readonly string[]): string[] => orderIds(ids, 'christmas-v1');
+
 export const featuredOrder = (ids: readonly string[]): string[] => orderIds(ids, 'featured-v1');
 export const nextFeaturedChange = (nowMs: number): number => nextBoundary(nowMs, FEATURED_INTERVAL_MS);
 
-/** Позициите в постоянния ред, които се виждат сега. Всеки час прозорецът се мести с шест; в края продължава от началото. */
+/** Позициите в постоянния ред, които се виждат сега. Всеки час прозорецът се мести с толкова, колкото се виждат; в края продължава от началото. */
 export function featuredWindow(nowMs: number, count: number, visible: number = FEATURED_VISIBLE): number[] {
   if (!(count > 0)) return [];
   const size = Math.min(visible, count);

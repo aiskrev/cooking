@@ -9,6 +9,7 @@ import DCard from '../components/discovery/DCard.astro';
 import FilterPanel from '../components/discovery/FilterPanel.astro';
 import TagDirectory from '../components/discovery/TagDirectory.astro';
 import { getDiscovery, discoveryUrl, pickPhoto, pinnedIds, recipesIn, type FacetKey } from '../lib/discovery';
+import { christmasOrder, CHRISTMAS_VISIBLE, featuredWindow } from '../lib/featured-rotation';
 import { href, t, tn, type Locale, type UiKey } from '../i18n';
 
 interface Props { locale: Locale }
@@ -26,9 +27,13 @@ const trad = opt('style', 'traditional');
 const fine = opt('style', 'fine');
 const tradPick = trad ? pickPhoto(d, recipesIn(d, 'style', 'traditional'), used, pinnedIds.traditional) : {};
 const finePick = fine ? pickPhoto(d, recipesIn(d, 'style', 'fine'), used, pinnedIds.fine) : {};
-// Коледна трапеза: показва се само докато има рецепти с етикет „Коледа“
+// Коледна трапеза: всеки час друга рецепта с етикет „Коледа“ (src/lib/featured-rotation.ts). Новите рецепти влизат сами;
+// без такива рецепти секцията не се показва. Видима е тази за часа на сглобяването, скриптът показва тази за текущия час.
 const xmas = opt('occasion', 'christmas');
-const xmasPick = xmas ? pickPhoto(d, recipesIn(d, 'occasion', 'christmas'), used) : {};
+const xmasById = new Map(recipesIn(d, 'occasion', 'christmas').filter((r) => d.photos.get(r.id)).map((r) => [r.id, r]));
+const xmasIds = christmasOrder([...xmasById.keys()]);
+const xmasNow = featuredWindow(Date.now(), xmasIds.length, CHRISTMAS_VISIBLE);
+const xmasCards = xmasIds.map((id, pos) => ({ recipe: xmasById.get(id)!, photo: d.photos.get(id), pos, visible: xmasNow.includes(pos) }));
 
 // ---- Вид ястие (бенто) ----
 const dishOrder = ['mains', 'desserts', 'starters', 'pastry', 'soups', 'salads', 'breakfast', 'sides'];
@@ -73,15 +78,30 @@ const jsonLd = [
     <Hero locale={locale} photo={heroPick.photo} recipeTitle={heroRecipe?.data.title} recipeHref={heroRecipe ? hrefOf(heroRecipe.id) : undefined} total={d.total} />
     <DiscoverySearch locale={locale} />
 
-    {(trad || fine || xmas) && (
+    {(trad || fine) && (
       <section class="dsec" aria-labelledby="dc-title">
         <div class="wrap">
           <div class="dsec-head" data-reveal><h2 id="dc-title">{t(locale, 'disc.col.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.col.lead')}</p></div>
           <ul class="dsig" data-reveal-group>
             {trad && <li><DCard locale={locale} size="xl" href={discoveryUrl(locale, { style: ['traditional'] })} title={t(locale, 'disc.col.trad.title')} text={t(locale, 'disc.col.trad.text')} count={count(trad.count)} photo={tradPick.photo} sizes="(min-width: 64rem) 50vw, 100vw" widths={[800, 1120]} /></li>}
             {fine && <li><DCard locale={locale} size="xl" href={discoveryUrl(locale, { style: ['fine'] })} title={t(locale, 'disc.col.fine.title')} text={t(locale, 'disc.col.fine.text')} count={count(fine.count)} photo={finePick.photo} sizes="(min-width: 64rem) 50vw, 100vw" widths={[800, 1120]} /></li>}
-            {xmas && <li class="dsig-wide"><DCard locale={locale} size="xl" href={discoveryUrl(locale, { occasion: ['christmas'] })} title={t(locale, 'disc.col.xmas.title')} text={t(locale, 'disc.col.xmas.text')} count={count(xmas.count)} photo={xmasPick.photo} sizes="100vw" widths={[800, 1120, 1600]} /></li>}
           </ul>
+        </div>
+      </section>
+    )}
+
+    {xmas && xmasCards.length > 0 && (
+      <section class="dsec" aria-labelledby="dx-title">
+        <div class="wrap">
+          <div class="dsec-head" data-reveal>
+            <div><h2 id="dx-title">{t(locale, 'disc.col.xmas.title')}</h2><p class="dsec-lead">{t(locale, 'disc.col.xmas.text')}</p></div>
+            <a class="dlink" href={discoveryUrl(locale, { occasion: ['christmas'] })}>{t(locale, 'disc.col.xmas.all')} ({xmas.count})<span class="btn-arrow" aria-hidden="true">→</span></a>
+          </div>
+          <div data-reveal>
+            <ul class="dhour" data-christmas-rotation>
+              {xmasCards.map((c) => <li data-pos={c.pos} hidden={!c.visible}><DCard locale={locale} size="xl" href={hrefOf(c.recipe.id)} title={c.recipe.data.title} text={c.recipe.data.description} photo={c.photo} sizes="(min-width: 75rem) 1170px, 94vw" widths={[480, 800, 1120]} /></li>)}
+            </ul>
+          </div>
         </div>
       </section>
     )}
@@ -161,4 +181,6 @@ const jsonLd = [
 
 <script>
   import '../scripts/discovery';
+  import { startChristmasRotation } from '../scripts/featured-rotation';
+  startChristmasRotation();
 </script>

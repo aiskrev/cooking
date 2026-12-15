@@ -113,6 +113,11 @@
 /* ---------- Колекции и мрежи ---------- */
 .dsig { display: grid; gap: var(--d-gap-lg); grid-template-columns: minmax(0, 1fr); }
 .dsig .dcard { min-height: clamp(18rem, 12rem + 24vw, 34rem); }
+/* „Коледна трапеза“: една рецепта, която се сменя всеки час */
+.dhour { transition: opacity 300ms var(--d-ease); }
+.dhour.is-swapping { opacity: 0; }
+.dhour .dcard { min-height: clamp(22rem, 14rem + 24vw, 34rem); }
+.dhour .dcard-text { max-width: 44rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; }
 .dbento { display: grid; gap: var(--d-gap); grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: clamp(10rem, 7rem + 12vw, 13rem); }
 .dbento > li:first-child { grid-column: 1 / -1; grid-row: span 2; }
 .dcuis { display: grid; gap: var(--d-gap); grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -134,7 +139,6 @@
   .dcuis { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ding { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ded { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dbento { grid-template-columns: repeat(4, minmax(0, 1fr)); } .dbento > li:first-child { grid-column: span 4; }
   .dsig { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .dsig-wide { grid-column: 1 / -1; }
 }
 @media (min-width: 64rem) {
   .dbento { grid-template-columns: repeat(12, minmax(0, 1fr)); }
