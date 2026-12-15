@@ -138,6 +138,48 @@ photos:
     alt: "Banitsa with Sirene — Bulgarian Cheese Pastry: An additional frame from the preparation"
     caption: An additional frame from the preparation
     session: Additional session
+  01-banitsa-stapka-1.webp:
+    alt: "Cheese banitsa: The ingredients: filo sheets, white brine cheese, eggs, yogurt and butter"
+  06-banitsa-stapka-6.webp:
+    alt: "Cheese banitsa: Butter melted in a copper pan"
+  07-banitsa-stapka-7.webp:
+    alt: "Cheese banitsa: Spiral banitsa baked golden in the oven"
+  10-dopalnitelen-1.webp:
+    alt: "Cheese banitsa: Ingredients for the homemade dough and filling: flour, eggs, butter and cheese"
+  15-dopalnitelen-6.webp:
+    alt: "Cheese banitsa: Sliced spiral banitsa with yogurt and honey"
+  17-dopalnitelen-7.webp:
+    alt: "Cheese banitsa: Torn-open banitsa with yogurt, honey and preserves"
+  18-dopalnitelen-8.webp:
+    alt: "Cheese banitsa: Torn-open banitsa with yogurt and honey"
+  19-dopalnitelen-9.webp:
+    alt: "Cheese banitsa: Filo sheets, white cheese, eggs and butter"
+  21-dopalnitelen-11.webp:
+    alt: "Cheese banitsa: Whisking the cheese with the eggs for the filling"
+  24-dopalnitelen-14.webp:
+    alt: "Cheese banitsa: Baked banitsa in the tin"
+  28-dopalnitelen-18.webp:
+    alt: "Cheese banitsa: Mixing the cheese and egg filling"
+  29-dopalnitelen-19.webp:
+    alt: "Cheese banitsa: A piece of cheese banitsa"
+  30-dopalnitelen-20.webp:
+    alt: "Cheese banitsa: Brushing the sheets in the tin with butter"
+  33-dopalnitelen-23.webp:
+    alt: "Cheese banitsa: Sliced banitsa with crisp layers"
+  35-dopalnitelen-25.webp:
+    alt: "Cheese banitsa: A thin sheet and the ingredients for the filling"
+  36-dopalnitelen-26.webp:
+    alt: "Cheese banitsa: A sheet spread on the board with the filling ingredients"
+  39-dopalnitelen-29.webp:
+    alt: "Cheese banitsa: Covering the filling with a sheet in the tin"
+  41-dopalnitelen-31.webp:
+    alt: "Cheese banitsa: Close-up of the banitsa layers"
+  42-dopalnitelen-32.webp:
+    alt: "Cheese banitsa: Cutting the baked banitsa"
+  43-dopalnitelen-33.webp:
+    alt: "Cheese banitsa: A piece of banitsa on a clay plate"
+  44-dopalnitelen-34.webp:
+    alt: "Cheese banitsa: Baked banitsa with a piece cut out"
 mise:
   - Take the filo out of the refrigerator 30 minutes ahead – cold sheets break when unfolded.
   - Melt half of the butter and let it cool slightly; you will need the other half at the end.
