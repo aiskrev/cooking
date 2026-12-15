@@ -189,7 +189,24 @@
 .dpanel-body { padding: 1rem 1.25rem; display: grid; gap: 1.25rem; }
 .dfs { margin: 0; padding: 0; border: 0; min-width: 0; }
 .dfs legend { padding: 0; margin: 0 0 0.6rem; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--d-muted); }
-.dopts { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+/* Отметки една под друга: квадратче – име – брой. Целият ред се натиска (label); на допир редът е 44px. */
+.dopts { display: grid; gap: 0; margin-inline: -0.5rem; }
+.dfs:not(:last-child) { padding-bottom: 1rem; border-bottom: 1px solid var(--d-line); }
+.dcheck { display: flex; align-items: center; gap: 0.7rem; min-height: 36px; padding: 0.3rem 0.5rem; border-radius: 6px; color: var(--d-text); font-size: 0.97rem; line-height: 1.3; cursor: pointer; transition: background-color var(--d-dur-fast) var(--d-ease); }
+.dcheck input { appearance: none; -webkit-appearance: none; flex: none; display: grid; place-items: center; width: 1.2rem; height: 1.2rem; margin: 0; border: 1.5px solid var(--d-muted); border-radius: 4px; background: transparent; cursor: pointer; transition: background-color var(--d-dur-fast) var(--d-ease), border-color var(--d-dur-fast) var(--d-ease); }
+.dcheck input::before { content: ''; width: 0.72rem; height: 0.72rem; background: var(--d-on-accent); clip-path: polygon(14% 44%, 0 60%, 40% 98%, 100% 18%, 84% 4%, 38% 68%); transform: scale(0); transition: transform var(--d-dur-fast) var(--d-ease); }
+.dcheck input:checked { background: var(--d-accent); border-color: var(--d-accent); }
+.dcheck input:checked::before { transform: none; }
+.dcheck input:focus-visible { outline: none; }
+.dcheck:has(input:focus-visible) { outline: 3px solid var(--d-focus); outline-offset: -1px; }
+.dcheck:has(input:checked) .dcheck-l { font-weight: 650; }
+.dcheck-l { flex: 1; min-width: 0; }
+.dcheck-l::first-letter { text-transform: uppercase; }
+.dcheck-c { color: var(--d-muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+@media (hover: hover) { .dcheck:hover { background: var(--d-bg2); } .dcheck:hover input { border-color: var(--d-accent); } }
+@media (pointer: coarse), (max-width: 63.99rem) { .dcheck { min-height: 44px; } .dcheck input { width: 1.35rem; height: 1.35rem; } }
+@media (forced-colors: active) { .dcheck input { appearance: auto; -webkit-appearance: auto; } .dcheck input::before { content: none; } }
+/* Балончета „едно от няколко“ (видът на етикетите) */
 .dopt { position: relative; display: inline-flex; }
 .dopt input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
 .dopt-l, .dopt-c { pointer-events: none; }
@@ -263,7 +280,7 @@
 
 /* ---------- Намалено движение, печат, контрастен режим ---------- */
 @media (prefers-reduced-motion: reduce) {
-  .dhero *, .dcard *, .dchip, .dpanel, .dpanel::backdrop { animation: none !important; transition: none !important; }
+  .dhero *, .dcard *, .dchip, .dcheck, .dcheck *, .dcheck input::before, .dpanel, .dpanel::backdrop { animation: none !important; transition: none !important; }
   .dcard:hover .dcard-media .photo picture img, .dcard:focus-visible .dcard-media .photo picture img { transform: none; }
 }
 @media (forced-colors: active) { .dcard::after { display: none; } .dcard-body { background: Canvas; color: CanvasText; } }
