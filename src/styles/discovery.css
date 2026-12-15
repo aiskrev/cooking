@@ -31,11 +31,11 @@
 }
 .disc :focus-visible { outline: 3px solid var(--d-focus); outline-offset: 3px; }
 .disc a { color: inherit; }
-.disc h1, .disc h2, .disc h3, .disc h4 { font-family: var(--font-head); font-weight: 700; letter-spacing: -0.012em; color: var(--d-text); }
+.disc h1, .disc h2, .disc h3, .disc h4 { font-family: var(--font-head); font-weight: 400; letter-spacing: -0.012em; color: var(--d-text); }
 .disc ul { list-style: none; margin: 0; padding: 0; }
 
 /* ---------- Бутони ---------- */
-.dbtn { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 48px; padding: 0 1.4rem; border-radius: 999px; font: inherit; font-weight: 650; letter-spacing: 0.01em; text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: background-color var(--d-dur-fast) var(--d-ease), border-color var(--d-dur-fast) var(--d-ease), color var(--d-dur-fast) var(--d-ease), transform var(--d-dur-fast) var(--d-ease); }
+.dbtn { display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 48px; padding: 0 1.4rem; border-radius: 999px; font: inherit; font-weight: 400; letter-spacing: 0.01em; text-decoration: none; cursor: pointer; border: 1px solid transparent; transition: background-color var(--d-dur-fast) var(--d-ease), border-color var(--d-dur-fast) var(--d-ease), color var(--d-dur-fast) var(--d-ease), transform var(--d-dur-fast) var(--d-ease); }
 .dbtn:active { transform: translateY(1px); }
 .dbtn-primary { background: var(--d-accent); border-color: var(--d-accent); color: var(--d-on-accent); }
 .dbtn-primary:hover { background: var(--d-accent-hover); border-color: var(--d-accent-hover); text-decoration: none; }
@@ -47,7 +47,7 @@
 .dhero .dbtn-primary:hover { background: #d8b773; border-color: #d8b773; }
 .dbtn .btn-arrow { transition: transform var(--d-dur-fast) var(--d-ease); }
 .dbtn:hover .btn-arrow, .dlink:hover .btn-arrow { transform: translateX(5px); }
-.dlink { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; color: var(--d-accent); font-weight: 650; text-decoration: none; }
+.dlink { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; color: var(--d-accent); font-weight: 400; text-decoration: none; }
 .dlink:hover { text-decoration: underline; text-underline-offset: 0.25em; }
 
 /* ---------- Герой ---------- */
@@ -58,13 +58,13 @@
 .dhero-media picture img { object-fit: cover; object-position: 50% 45%; }
 .dhero-media .photo { animation: dh-zoom 1.4s var(--d-ease) both; }
 .dhero-inner { position: relative; padding-block: clamp(2.5rem, 2rem + 4vw, 5.5rem); }
-.dhero-eyebrow { display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 0 1rem; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #d8b773; animation: rise-in 0.9s var(--d-ease) both; }
+.dhero-eyebrow { display: inline-flex; align-items: center; gap: 0.75rem; margin: 0 0 1rem; font-size: 0.8rem; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: #d8b773; animation: rise-in 0.9s var(--d-ease) both; }
 .dhero-eyebrow::before { content: ''; width: 2.25rem; height: 1px; background: currentColor; }
 .dhero-title { margin: 0 0 0.4em; max-width: 14ch; font-size: clamp(2.25rem, 1.35rem + 3.9vw, 5.25rem); line-height: 1.04; color: var(--d-onimg); text-wrap: balance; animation: rise-in 1s var(--d-ease) 120ms both; }
 .dhero-lead { max-width: 34rem; margin: 0 0 1.5rem; font-size: clamp(1.05rem, 1rem + 0.3vw, 1.25rem); line-height: 1.55; color: var(--d-onimg-muted); animation: rise-in 1s var(--d-ease) 260ms both; }
 .dhero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 1.5rem; animation: rise-in 1s var(--d-ease) 400ms both; }
 .dhero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin: 0; font-size: 0.9rem; color: var(--d-onimg-muted); animation: fade-in 1s var(--d-ease) 600ms both; }
-.dhero-count { font-weight: 650; color: var(--d-onimg); }
+.dhero-count { font-weight: 400; color: var(--d-onimg); }
 .dhero-credit { color: var(--d-onimg-muted); text-underline-offset: 0.2em; }
 @keyframes dh-zoom { from { transform: scale(1.06); opacity: 0.4; } to { transform: scale(1); opacity: 1; } }
 
@@ -74,7 +74,7 @@
 .dsec-head h2, .dsearch-title { margin: 0 0 0.25em; font-size: clamp(2rem, 1.55rem + 1.5vw, 3rem); line-height: 1.1; }
 .dsec-lead { margin: 0; max-width: 40rem; color: var(--d-muted); font-size: clamp(1rem, 0.95rem + 0.25vw, 1.15rem); }
 .dsec-note { flex-basis: 100%; margin: 0.5rem 0 0; max-width: 46rem; color: var(--d-muted); font-size: 0.95rem; }
-.dsub { margin: 0 0 0.9rem; font-size: 1.15rem; color: var(--d-muted); font-family: var(--font-body); font-weight: 650; letter-spacing: 0.01em; }
+.dsub { margin: 0 0 0.9rem; font-size: 1.15rem; color: var(--d-muted); font-family: var(--font-body); font-weight: 400; letter-spacing: 0.01em; }
 .dsearch + .dsec { padding-top: var(--d-sec); }
 .disc > :last-child, .dtags { padding-bottom: var(--d-sec); }
 
@@ -95,7 +95,7 @@
 .dcard-xl .dcard-title { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.5rem); }
 .dcard-sm .dcard-title { font-size: clamp(1rem, 0.95rem + 0.3vw, 1.2rem); }
 .dcard-text { font-size: 0.97rem; line-height: 1.45; color: var(--d-onimg-muted); max-width: 30rem; }
-.dcard-count { font-size: 0.85rem; font-weight: 650; letter-spacing: 0.04em; color: #d8b773; }
+.dcard-count { font-size: 0.85rem; font-weight: 400; letter-spacing: 0.04em; color: #d8b773; }
 .dcard-nophoto .dcard-count { color: var(--d-accent); }
 .dcard-arrow { position: absolute; right: clamp(1rem, 0.8rem + 1vw, 1.5rem); bottom: clamp(1rem, 0.8rem + 1vw, 1.6rem); display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; border: 1px solid rgb(244 239 230 / 0.55); color: var(--d-onimg); font-size: 1.1rem; transition: transform var(--d-dur) var(--d-ease), background-color var(--d-dur-fast) var(--d-ease), border-color var(--d-dur-fast) var(--d-ease); }
 .dcard:hover .dcard-arrow, .dcard:focus-visible .dcard-arrow { transform: translateX(5px); background: #c5a059; border-color: #c5a059; color: #0c0d0e; }
@@ -163,7 +163,7 @@
 .dsearch-clear:hover { color: var(--d-text); background: var(--d-bg2); }
 .dsearch-submit { min-height: 44px; }
 .dsearch-list { position: absolute; z-index: 10; left: 0; right: 0; top: calc(100% + 0.5rem); max-height: min(70vh, 30rem); overflow: auto; padding: 0.5rem; background: var(--d-card); border: 1px solid var(--d-line-strong); border-radius: 16px; box-shadow: var(--d-shadow); }
-.dsg-title { margin: 0.5rem 0.75rem 0.25rem; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--d-muted); }
+.dsg-title { margin: 0.5rem 0.75rem 0.25rem; font-size: 0.75rem; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--d-muted); }
 .dsg-opt { display: flex; align-items: center; gap: 0.75rem; min-height: 44px; padding: 0.35rem 0.75rem; border-radius: 10px; color: var(--d-text); text-decoration: none; cursor: pointer; }
 .dsg-opt[aria-selected='true'], .dsg-opt:hover { background: var(--d-bg2); }
 .dsg-opt[aria-selected='true'] { outline: 2px solid var(--d-accent); outline-offset: -2px; }
@@ -188,7 +188,7 @@
 .dpanel-close { display: none; width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: var(--d-text); font-size: 1.8rem; cursor: pointer; }
 .dpanel-body { padding: 1rem 1.25rem; display: grid; gap: 1.25rem; }
 .dfs { margin: 0; padding: 0; border: 0; min-width: 0; }
-.dfs legend { padding: 0; margin: 0 0 0.6rem; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--d-muted); }
+.dfs legend { padding: 0; margin: 0 0 0.6rem; font-size: 0.78rem; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--d-muted); }
 /* Отметки една под друга: квадратче – име – брой. Целият ред се натиска (label); на допир редът е 44px. */
 .dopts { display: grid; gap: 0; margin-inline: -0.5rem; }
 .dfs:not(:last-child) { padding-bottom: 1rem; border-bottom: 1px solid var(--d-line); }
@@ -199,7 +199,6 @@
 .dcheck input:checked::before { transform: none; }
 .dcheck input:focus-visible { outline: none; }
 .dcheck:has(input:focus-visible) { outline: 3px solid var(--d-focus); outline-offset: -1px; }
-.dcheck:has(input:checked) .dcheck-l { font-weight: 650; }
 .dcheck-l { flex: 1; min-width: 0; }
 .dcheck-l::first-letter { text-transform: uppercase; }
 .dcheck-c { color: var(--d-muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
@@ -222,7 +221,7 @@
 .dchip { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 40px; padding: 0 0.5rem 0 0.9rem; border: 1px solid var(--d-accent); border-radius: 999px; background: transparent; color: var(--d-text); font: inherit; font-size: 0.93rem; cursor: pointer; animation: fade-in 220ms var(--d-ease) both; }
 .dchip:hover { background: var(--d-bg2); }
 .dchip-x { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--d-bg2); line-height: 1; }
-.dcount { margin: 0 0 1rem; font-weight: 650; color: var(--d-text); }
+.dcount { margin: 0 0 1rem; font-weight: 400; color: var(--d-text); }
 .dstate { padding: 1.5rem; border: 1px dashed var(--d-line-strong); border-radius: var(--d-radius); color: var(--d-muted); }
 .dgrid { display: grid; gap: var(--d-gap); grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .dres { position: relative; display: grid; grid-template-rows: auto 1fr; overflow: hidden; border: 1px solid var(--d-line); border-radius: var(--d-radius); background: var(--d-card); transition: border-color var(--d-dur) var(--d-ease), transform var(--d-dur) var(--d-ease); text-decoration: none; color: var(--d-text); }
@@ -261,17 +260,17 @@
 .dchip-list a:hover, .dtg li a:hover { border-color: var(--d-accent); background: var(--d-bg2); }
 .dchip-c { color: var(--d-muted); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
 .dtags-all { margin-top: 0.5rem; border-top: 1px solid var(--d-line); }
-.dtags-all > summary { display: flex; align-items: center; justify-content: space-between; min-height: 56px; cursor: pointer; font-weight: 650; list-style: none; }
+.dtags-all > summary { display: flex; align-items: center; justify-content: space-between; min-height: 56px; cursor: pointer; font-weight: 400; list-style: none; }
 .dtags-all > summary::-webkit-details-marker { display: none; }
 .dsum-i { width: 0.7rem; height: 0.7rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); transition: transform var(--d-dur-fast) var(--d-ease); }
 .dtags-all[open] .dsum-i { transform: rotate(-135deg); }
 .dtags-tools { display: grid; gap: 1rem; margin: 0.5rem 0 1.5rem; }
-.dtags-search label, .dtags-types legend { display: block; margin-bottom: 0.4rem; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--d-muted); }
+.dtags-search label, .dtags-types legend { display: block; margin-bottom: 0.4rem; font-size: 0.78rem; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--d-muted); }
 .dtags-search input { width: 100%; max-width: 28rem; min-height: 48px; padding: 0 1rem; border: 1px solid var(--d-line-strong); border-radius: 999px; background: var(--d-card); color: var(--d-text); font: inherit; }
 .dtags-types { margin: 0; padding: 0; border: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .dtags-types legend { flex-basis: 100%; }
 .dtags-letters { display: flex; flex-wrap: wrap; gap: 0.25rem; }
-.dtags-letters a { display: grid; place-items: center; min-width: 44px; min-height: 44px; border-radius: 8px; color: var(--d-text); text-decoration: none; font-weight: 650; }
+.dtags-letters a { display: grid; place-items: center; min-width: 44px; min-height: 44px; border-radius: 8px; color: var(--d-text); text-decoration: none; font-weight: 400; }
 .dtags-letters a:hover { background: var(--d-bg2); color: var(--d-accent); }
 .dtags-az { columns: 16rem; column-gap: 2rem; }
 .dtg { break-inside: avoid; margin-bottom: 1.5rem; scroll-margin-top: calc(var(--header-h, 4rem) + 1rem); }
