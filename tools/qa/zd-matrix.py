@@ -50,44 +50,63 @@ def field_proof(page, label):
   for pat, lp, t in FIELD_EVIDENCE:
     if re.search(pat, page.split('?')[0]) and re.search(lp, label): return t
   return None
-def tests_for(label):
-  whole = sorted(f for f, s in TESTS.items() if label and label in s)
-  if whole: return whole
-  core = re.sub(r'\s*\(.*$', '', label).strip()
-  core = re.sub(r'\b\d+\b', '', core).strip() if len(core) > 12 else core
-  return sorted(f for f, s in TESTS.items() if core and core in s)
+# Действия: PASS само за (страница, контрола), за които конкретен сценарий натиска контролата и проверява резултата, и само за
+# ролята, с която сценарият се изпълнява (собственик). Всичко друго остава NOT VERIFIED, дори да е натиснато при обхода.
+EV = {
+  'A': 'zd-scenario-a', 'G': 'zd-gallery-extra', 'D': 'zd-destructive', 'F': 'zd-forms', 'O': 'zd-ops', 'R': 'zd-resilience',
+  'E': 'zd-scenario-ef', 'B': 'v6-bulk', 'V': 'v6-editor / v6-lifecycle', 'P': 'zd-fields', 'W': 'e2e-v5-gallery',
+}
+ACTION_EVIDENCE = [  # (страница, етикет, сценарий)
+  (r'^/admin$', r'^Одобри$', 'D'),
+  (r'^/admin/recipes$', r'^(Архивирай|Изтрий|Премести|Маркирай за публикуване|Премахни от сайта)$|^Избери ', 'B'),
+  (r'^/admin/recipes$', r'^Изчисти избора$', 'O'), (r'^/admin/recipes$', r'^Филтрирай$', 'P'),
+  (r'/recipes/new$', r'^Създай чернова$', 'P'),
+  (r'/edit$', r'^(Запази)$', 'A'), (r'/edit$', r'^Публикувай рецептата$', 'A'),
+  (r'/edit$', r'^\+ (Нова група съставки|Нова стъпка)$|^Изтрий (стъпката|съставката)$|^Премести групата нагоре$', 'G'),
+  (r'/edit$', r'^\+ Съставка$', 'A'),
+  (r'/edit$', r'^(В края ⇥|⇤ В началото|На позиция…|↶ Отмени|↷ Върни|Премахни избора|🗑 Изтрий избраните|Копирай в друга рецепта|Премести в друга рецепта|Отделен герой|Социална снимка|Заглавна снимка|Завърти на 90 градуса)$', 'G'),
+  (r'/edit$', r'^Избери снимка', 'G'), (r'/edit$', r'^(По-стара подредба от историята|)$', 'G'),
+  (r'/edit$', r'^(Изтрий рецептата|Дублирай)$', 'D'), (r'/edit$', r'^Опитай отново$', 'R'),
+  (r'/edit$', r'^(Направи снимка \d+ заглавна|Изтрий снимка \d+|Още действия за снимка|Премести снимка \d+|Заглавна: снимка|Избери всички)', 'W'),
+  (r'/edit$', r'^(Българска|Френска|Италианска|Британска|Японска|Корейска|Тайландска|Китайска|Виетнамска|Индонезийска|Индийска|Сингапурска|Азиатска|Покажи бележка|Снимките са илюстративни|Препоръчана|Преоразм)', 'P'),
+  (r'/translation$', r'^Запази превода$|прегледан', 'P'), (r'/translation$', r'^Преводът е актуален$', 'A'), (r'/translation$', r'^Създай чернова на превода$', 'A'),
+  (r'/story$', r'^Запази разказа$', 'O'), (r'/watermark$', r'^(Запази|Върни към глобалните)$|Собствена настройка', 'O'),
+  (r'^/admin/publish$', r'^Публикувай промените', 'D'), (r'^/admin/workflow$', r'^(За преглед|Изпълни дължимите сега)$', 'O'),
+  (r'^/admin/categories$', r'^(Добави категорията|Запази|Преименувай / обедини)$|^Архив ', 'F'),
+  (r'^/admin/cuisines$', r'^(Добави кухнята|Архивирай|Редактирай|Слей в…)$', 'F'),
+  (r'^/admin/media/library$', r'^(Копирай|Премести)$|^Избери umxo', 'G'), (r'^/admin/media/library$', r'^Филтрирай$', 'P'),
+  (r'^/admin/comments', r'^(Блокирай автора|Игнорирай жалбите|Отговор|Публикувай отговора)$', 'O'), (r'^/admin/comments', r'^(Скрий|Изтрий|Одобри|Отхвърли)$', 'F'), (r'^/admin/comments', r'^Търси$', 'P'),
+  (r'^/admin/duplicates$', r'^Сканирай', 'D'),
+  (r'^/admin/import$', r'^(Сух преглед|Внеси като чернови)$', 'E'),
+  (r'^/admin/backups$', r'^(Направи копие)$|Оригинални снимки', 'D'),
+  (r'^/admin/site-settings$', r'^Запази$', 'P'), (r'^/admin/media-protection$', r'^Запази$', 'O'),
+  (r'^/admin/users$', r'^(Изключи|Може да публикува|Нова парола|Създай)$|^Прекрати сесиите', 'F'),
+  (r'^/admin/audit$', r'^Филтрирай$', 'P'),
+  (r'^/admin/settings$', r'^(Направи копие сега|Прекрати всички други сесии)$', 'D'), (r'^/admin/settings$', r'^Настрой двустепенна', 'O'), (r'^/admin/settings$', r'^Смени паролата$', 'F'),
+]
+def action_proof(page, label):
+  path = page.split('?')[0]
+  for pat, lp, key in ACTION_EVIDENCE:
+    if re.search(pat, path) and re.search(lp, label): return EV[key]
+  return None
 def classify(role, r, links):
   k, res, lab = r['kind'], r.get('result'), r['label'].strip()
   if k == 'link':
     href = (r['href'] or '').split('#')[0]
-    if not href or not href.startswith('/'): return 'PASS', 'котва или външен адрес'
+    if not href or not href.startswith('/'): return 'NOT VERIFIED', 'котва или външен адрес – не се следва от обхода'
     st = links.get(href, {}).get('status')
     if st is None: return 'NOT VERIFIED', 'адресът не е заявен от обхода'
-    return ('PASS', f'отваря се ({st})') if st < 400 else ('FAIL', f'отговор {st}')
+    return ('PASS', f'отваря се ({st}) при обхода с тази роля') if st < 400 else ('FAIL', f'отговор {st}')
+  owner = role == 'owner'
   if k == 'field':
-    if r.get('disabled'):
-      if role not in WRITE_ROLES: return 'PASS', 'изключено поле за роля без права'
-      if 'вариант C' in lab + r.get('title', ''): return 'PASS', 'изключено по дизайн'
-      if 'Избор на снимки' in lab and r['page'].endswith('/new'): return 'PASS', 'по дизайн: качване след създаване на черновата'
-      return 'NOT VERIFIED', 'изключено поле'
     t = field_proof(r['page'], lab)
-    if t and role in WRITE_ROLES: return 'PASS', t
-    if role not in WRITE_ROLES and not re.search(r'/(recipes|library|audit|comments)$', r['page'].split('?')[0]): return 'PASS', 'само за преглед: ролята не записва (ui-permissions.test.mjs)'
-    if t: return 'PASS', t
-    return 'NOT VERIFIED', 'полето не се попълва в тест'
-  if res in ('ok', 'vanished'): return 'PASS', 'обход: действието мина' + (' (елементът изчезна след действието)' if res == 'vanished' else '')
-  if (res, lab) in EXPECTED: return 'PASS', 'очакван отказ: ' + EXPECTED[(res, lab)]
-  if res == 'not-clickable' and role not in WRITE_ROLES: return 'PASS', 'само за преглед: контролата е изключена за ролята'
-  if res in ('hidden', 'disabled'):
-    if res == 'disabled' and '/media-protection' in r['page'] and role not in ('owner', 'admin'): return 'PASS', 'изключено за роля без settings.write'
-    if res == 'disabled' and role not in WRITE_ROLES: return 'PASS', 'изключено за роля без права за запис'
-    if not lab and r.get('cls') == 'btn small ghost' and r['page'].endswith('/edit'): return 'PASS', 'скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06'
-    if role not in WRITE_ROLES and res == 'hidden': return 'PASS', 'скрита за роля без права за запис'
-    t = tests_for(lab)
-    if t: return 'PASS', f'{res} в покой; натиска се в ' + ', '.join(t)
-    if 'вариант C' in lab or 'вариант C' in r.get('title', '') or 'Включен (само при вариант C)' in lab: return 'PASS', 'изключена по дизайн, докато не е избран вариант C'
-    return 'NOT VERIFIED', f'{res}: няма тест, който да я натиска'
-  return 'FAIL', f'резултат „{res}“'
+    if owner and t and not r.get('disabled'): return 'PASS', t
+    return 'NOT VERIFIED', 'попълване и запис не са проверени за тази роля/състояние'
+  if res == 'http-error' and (res, lab) not in EXPECTED: return 'FAIL', 'грешка при натискане'
+  t = action_proof(r['page'], lab)
+  if owner and t: return 'PASS', 'натиска се и резултатът се проверява в ' + t
+  if res in ('ok', 'already-active'): return 'NOT VERIFIED', 'натиснат при обхода без грешка; резултатът не е проверен'
+  return 'NOT VERIFIED', f'обход: {res}'
 rows = []; roles = []
 for f in sorted(sys.argv[1:]):
   d = json.load(open(f, encoding='utf8')); roles.append(d['role'])
