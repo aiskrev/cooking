@@ -179,11 +179,13 @@ await section('05 разказ в снимки и знак по снимка', a
   await row.getByLabel('Заглавие на етапа').fill(`Етап ${RUN}`);
   await row.getByLabel('Подпис (български)').fill(`Подпис на разказа ${RUN}`);
   await row.getByLabel('Описание (alt)').fill(`Описание на разказа ${RUN}`);
+  await row.getByLabel('Подпис (английски)').fill(`Story caption ${RUN}`);
   await row.getByLabel('Стъпка от приготвянето').selectOption({ index: 1 });
   await page.click('#story-save');
   expect(await toastOn(page, /Разказът е запазен/), '„Запази разказа“ потвърждава');
   const st = await page.evaluate(async (u) => (await (await fetch(u)).json()), `/admin/api/recipes/${slug}/photos/story`);
   const it = st.items.find((x) => x.file === file);
+  expect(it.captionEn === `Story caption ${RUN}`, 'английският подпис е записан');
   expect(it.stage === `Етап ${RUN}` && it.caption === `Подпис на разказа ${RUN}` && it.alt === `Описание на разказа ${RUN}` && String(it.step) === '1', 'етап, подпис, описание и стъпка са записани');
   await go(page, `/admin/recipes/${slug}/watermark?file=${encodeURIComponent(file)}`);
   const f = page.locator('form[data-wm-image]');
@@ -191,13 +193,21 @@ await section('05 разказ в снимки и знак по снимка', a
   await f.locator('[name=opacity]').fill('0.33'); await f.locator('[name=scale]').fill('1.25');
   await f.locator('[name=dx]').fill('5'); await f.locator('[name=dy]').fill('-4');
   await f.locator('[name=position]').selectOption({ index: 0 });
+  await f.locator('[name=mode]').selectOption('dark');
+  const preview = page.locator('#wm-public');
+  const before = await preview.getAttribute('src');
+  const otherRole = await f.locator('[name=role] option').evaluateAll((o) => o.map((x) => x.value).find((v) => v !== 'hero'));
+  await f.locator('[name=role]').selectOption(otherRole);
+  await sleep(1000);
+  const after = await preview.getAttribute('src');
+  expect(after !== before && after.includes(`role=${otherRole}`) && after.includes('mode=dark') && await preview.evaluate((i) => i.decode().then(() => i.naturalWidth > 0, () => false)), 'прегледът се обновява по роля и режим и картинката се зарежда');
   const pos = await f.locator('[name=position]').inputValue();
   await f.locator('[type=submit]').click();
   expect(await toastOn(page, /./), 'знакът по снимка се записва (видимо съобщение)');
   await sleep(800); await go(page, `/admin/recipes/${slug}/watermark?file=${encodeURIComponent(file)}`);
   const g = page.locator('form[data-wm-image]');
   expect(await g.locator('[name=custom]').isChecked() && await g.locator('[name=opacity]').inputValue() === '0.33' && await g.locator('[name=scale]').inputValue() === '1.25'
-    && await g.locator('[name=dx]').inputValue() === '5' && await g.locator('[name=dy]').inputValue() === '-4' && await g.locator('[name=position]').inputValue() === pos, 'собствените настройки на знака остават след презареждане');
+    && await g.locator('[name=dx]').inputValue() === '5' && await g.locator('[name=dy]').inputValue() === '-4' && await g.locator('[name=position]').inputValue() === pos && await g.locator('[name=mode]').inputValue() === 'dark', 'собствените настройки на знака остават след презареждане');
   await g.locator('[data-reset]').click();
   expect(await toastOn(page, /глоб/), '„Върни към глобалните“ потвърждава');
   await sleep(800); await go(page, `/admin/recipes/${slug}/watermark?file=${encodeURIComponent(file)}`);

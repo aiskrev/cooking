@@ -50,7 +50,7 @@ async function fill(f, override) {
 }
 
 /** Попълва всичко в обхвата, записва, презарежда и сравнява поле по поле. */
-async function roundTrip(name, url, scope, { save, toastRe = /Запазен|запазен|Готово/, overrides = {}, skip = [], reopen } = {}) {
+async function roundTrip(name, url, scope, { save, toastRe = /Запазен|запазен|Готово/, overrides = {}, skip = [], reopen, done } = {}) {
   console.log(`— ${name}`);
   try {
     await go(url);
@@ -68,7 +68,7 @@ async function roundTrip(name, url, scope, { save, toastRe = /Запазен|з�
     const wanted = new Map((await read(scope)).map((f) => [f.key, f]));
     refused = [];
     await save();
-    const ok = await toast(toastRe);
+    const ok = done ? await done() : await toast(toastRe);
     expect(ok, `${name}: записът потвърждава`);
     if (!ok) { await shot(name.slice(0, 8)); console.log('    ' + (refused.join(' | ') || (await page.locator('.errors, .toast, [role=alert]').allTextContents()).join(' | ')).slice(0, 400)); return; }
     await sleep(1200);
@@ -78,7 +78,9 @@ async function roundTrip(name, url, scope, { save, toastRe = /Запазен|з�
     for (const k of touched) {
       const a = wanted.get(k), b = after.get(k);
       const same = a && b && (a.type === 'checkbox' ? a.checked === b.checked : a.value.trim() === b.value.trim());
-      if (same) covered.push({ page: url, label: a.label }); else lost.push(`${k}: „${a?.type === 'checkbox' ? a.checked : a?.value}“ → „${b ? (b.type === 'checkbox' ? b.checked : b.value) : 'липсва'}“`);
+      // адресът не е поле на редактора след създаването – доказва се от самия URL на новата рецепта
+      const isSlug = !b && /slug/i.test(a?.label ?? '') && page.url().includes(`/recipes/${a.value}/`);
+      if (same || isSlug) covered.push({ page: url, label: a.label }); else lost.push(`${k}: „${a?.type === 'checkbox' ? a.checked : a?.value}“ → „${b ? (b.type === 'checkbox' ? b.checked : b.value) : 'липсва'}“`);
     }
     expect(lost.length === 0, `${name}: ${touched.length} полета остават след презареждане${lost.length ? ' – изгубени/променени: ' + lost.slice(0, 8).join('; ') : ''}`);
   } catch (e) { expect(false, `${name}: неочаквана грешка: ${String(e.message || e).split('\n')[0]}`); await shot('error-' + name.slice(0, 8)); }
@@ -109,6 +111,10 @@ async function filters(name, url, scope, submit, overrides = {}) {
 await login(page);
 const api = (u) => page.evaluate(async (x) => (await (await fetch(x)).json()), u);
 
+await roundTrip('нова рецепта', '/admin/recipes/new', 'main', {
+  save: () => page.click('#save-btn'), done: () => page.waitForURL(/qa-novo-.*\/edit/, { timeout: 10000 }).then(() => true, () => false), overrides: { slug: `qa-novo-${RUN}` }, reopen: `/admin/recipes/qa-novo-${RUN}/edit`,
+  skip: [/Позволи и вече качени/, /Избор на снимки/],
+});
 await roundTrip('редактор', '/admin/recipes/qa-recipe-a/edit', 'main form, main #editor, main', {
   save: () => page.click('#save-btn'),
   // избор на снимки, качване и лента са отделни действия (zd-gallery-extra); slug не се сменя
