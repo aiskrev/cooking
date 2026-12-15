@@ -194,7 +194,7 @@ await section('06 настройки на сайта', async () => {
 
 const bad = page.problems.filter((p) => !/404|woff2|favicon|Cross-Origin-Opener-Policy|Failed to load resource/i.test(p));
 expect(bad.length === 0, 'няма неочаквани грешки в конзолата' + (bad.length ? ': ' + bad.slice(0, 3).join(' | ') : ''));
-expectApiErrors([]);
+expectApiErrors([/^422 POST \/admin\/api\/password$/]);
 const failed = summary(`Форми и редове, изпълнение ${RUN}`);
 fs.writeFileSync(`${OUT}/forms-run${RUN}.json`, JSON.stringify({ failed }, null, 1));
 await browser.close();

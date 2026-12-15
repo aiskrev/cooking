@@ -230,7 +230,7 @@ await section('H1 прекратена сесия по време на реда�
 
 const bad = page.problems.filter((p) => !/404|woff2|favicon|Cross-Origin-Opener-Policy|ERR_INTERNET_DISCONNECTED|ERR_CONNECTION_RESET|ERR_NETWORK|401|409|Failed to load resource/i.test(p));
 expect(bad.length === 0, 'няма неочаквани грешки в конзолата' + (bad.length ? ': ' + bad.slice(0, 3).join(' | ') : ''));
-expectApiErrors([]);
+expectApiErrors([/^409 POST \/admin\/api\/recipes$/, /^401 PUT \/admin\/api\/recipes\/qa-recipe-b$/]);
 const failed = summary(`Прекъсвания и сесия, изпълнение ${RUN}`);
 fs.writeFileSync(`${OUT}/resilience-run${RUN}.json`, JSON.stringify({ failed }, null, 1));
 await browser.close();

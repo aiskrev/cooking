@@ -164,6 +164,48 @@ await section('06 публикуване два пъти и връщане на 
   expect(await current() === target && target !== now, `връщането включва версия ${target}`);
 });
 
+await section('07 дублиране, модерация от таблото, копия, прекратяване на сесии', async () => {
+  await go('/admin/recipes/qa-recipe-b/edit');
+  await page.getByRole('button', { name: 'Дублирай', exact: true }).click();
+  if (await dlg().waitFor({ timeout: 1500 }).then(() => true, () => false)) await yes();
+  await page.waitForURL(/qa-recipe-b-[a-z0-9-]+\/edit/, { timeout: 15000 });
+  const copy = page.url().match(/recipes\/([^/]+)\/edit/)[1];
+  const d = (await api(`/admin/api/recipes/${copy}`)).data.data;
+  expect(d.publication !== 'published' && d.title.includes('Тест'), `„Дублирай“ създава чернова (${copy})`);
+  await go('/admin');
+  const pending = page.locator('[data-api*="/comments/"][data-body*="approve"]');
+  const n = await pending.count();
+  expect(n >= 1, `таблото показва чакащи коментари (${n})`);
+  await pending.first().click();
+  if (await dlg().waitFor({ timeout: 1500 }).then(() => true, () => false)) await yes();
+  await sleep(2000); await go('/admin');
+  expect(await pending.count() === n - 1, `„Одобри“ от таблото намалява чакащите (${n} → ${await pending.count()})`);
+  const backups = async () => { await go('/admin/backups'); return page.locator('main table tbody tr').count(); };
+  const n0 = await backups();
+  await go('/admin/settings');
+  await page.getByRole('button', { name: 'Направи копие сега' }).click();
+  await sleep(6000);
+  const n1 = await backups();
+  expect(n1 === n0 + 1, `„Направи копие сега“ създава ново копие (${n0} → ${n1})`);
+  await go('/admin/backups');
+  await page.getByLabel(/Оригинални снимки/).check();
+  await page.getByRole('button', { name: 'Направи копие', exact: true }).click();
+  await sleep(8000);
+  const n2 = await backups();
+  expect(n2 === n1 + 1, `копие с оригиналните снимки се създава (${n1} → ${n2})`);
+  const other = await newPage(browser);
+  await login(other.page);
+  await go('/admin/settings');
+  await page.getByRole('button', { name: 'Прекрати всички други сесии' }).click();
+  if (await dlg().waitFor({ timeout: 1500 }).then(() => true, () => false)) await yes();
+  await sleep(2000);
+  await other.page.goto(BASE + '/admin/recipes', { waitUntil: 'load' });
+  expect(other.page.url().includes('/admin/login'), 'другата сесия е прекратена');
+  await go('/admin/recipes');
+  expect(!page.url().includes('/admin/login'), 'текущата сесия остава');
+  await other.ctx.close();
+});
+
 expectApiErrors([/^422 POST \/admin\/api\/recipe-trash\/purge$/, /^400 POST \/admin\/api\/recipe-trash\/purge$/, /^404 GET \/admin\/api\/recipes\/qa-one-photo$/]);
 const bad = page.problems.filter((p) => !/404|woff2|favicon|Cross-Origin-Opener-Policy|Failed to load resource/i.test(p));
 expect(bad.length === 0, 'няма неочаквани грешки в конзолата' + (bad.length ? ': ' + bad.slice(0, 3).join(' | ') : ''));

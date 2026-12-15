@@ -236,7 +236,7 @@ await section('06 избор в списъка, отговор на комент
 
 const bad = [...page.problems, ...editor.page.problems].filter((p) => !/404|woff2|favicon|Cross-Origin-Opener-Policy|Failed to load resource/i.test(p));
 expect(bad.length === 0, 'няма неочаквани грешки в конзолата' + (bad.length ? ': ' + bad.slice(0, 3).join(' | ') : ''));
-expectApiErrors([]);
+expectApiErrors([/^422 POST \/admin\/api\/mfa\/(enable|disable)$/]);
 const failed = summary(`Процес, общност, защита, изпълнение ${RUN}`);
 fs.writeFileSync(`${OUT}/ops-run${RUN}.json`, JSON.stringify({ failed }, null, 1));
 await browser.close();
