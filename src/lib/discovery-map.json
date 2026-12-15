@@ -160,10 +160,13 @@
     ]
   },
   "pinned": {
-    "hero": null,
+    "hero": "shopska-salata-s-pechena-chushka",
     "traditional": null,
     "fine": null
   },
+  "notOnCategories": [
+    "aguachile-verde-ot-skaridi"
+  ],
   "aliases": [
     [
       "пиле",
