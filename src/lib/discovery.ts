@@ -89,7 +89,10 @@ const SEASON: Rule[] = [
   { id: 'autumn', label: L('disc.season.autumn'), test: (r) => hasTag(r, 'есен') },
   { id: 'winter', label: L('disc.season.winter'), test: (r) => hasTag(r, 'зима') },
 ];
-const OCCASION: Rule[] = [{ id: 'festive', label: L('disc.occ.festive'), test: (r) => hasTag(r, 'празнично', 'Великден', 'Гергьовден') }];
+const OCCASION: Rule[] = [
+  { id: 'festive', label: L('disc.occ.festive'), test: (r) => hasTag(r, 'празнично', 'Великден', 'Гергьовден', 'Коледа') },
+  { id: 'christmas', label: L('disc.occ.christmas'), test: (r) => hasTag(r, 'Коледа') },
+];
 const DIFF: Record<string, string> = { лесна: 'easy', средна: 'medium', сложна: 'hard' };
 const DIFFICULTY: Rule[] = Object.entries(DIFF).map(([bgv, id]): Rule => ({ id, label: (l) => termLabel(l, 'difficulty', bgv) ?? bgv, test: (r) => r.difficulty === bgv }));
 const TIMEB = ['search.time.1', 'search.time.2', 'search.time.3', 'search.time.4'] as const;

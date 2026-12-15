@@ -134,6 +134,7 @@
   .dcuis { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ding { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ded { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .dbento { grid-template-columns: repeat(4, minmax(0, 1fr)); } .dbento > li:first-child { grid-column: span 4; }
   .dsig { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dsig-wide { grid-column: 1 / -1; }
 }
 @media (min-width: 64rem) {
   .dbento { grid-template-columns: repeat(12, minmax(0, 1fr)); }
