@@ -139,6 +139,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
 
   /** Изтриване (в кошчето). Обикновена снимка – без въпрос, с „Отмени“; заглавна, свързана със стъпка или група – с ясно потвърждение. */
   async function trash(files) {
+    if (S.readonly) return;
     files = current().filter((f) => files.includes(f));
     if (!files.length) return;
     const roles = files.map(roleOf);
@@ -499,6 +500,11 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
   // маркерът е тънка лента в абсолютна позиция – не заема клетка в мрежата, затова картите не се разместват под показалеца
   const marker = el('li', { class: 'vmarker', 'aria-hidden': 'true' });
   let ghost = null;
+  // само за преглед: без влачене и промени, но снимката се отваря на цял екран
+  grid.addEventListener('click', (e) => {
+    const li = S.readonly && e.target.closest('.vimg') && e.target.closest('.vcard');
+    if (li) viewer(li.dataset.file);
+  });
   grid.addEventListener('pointerdown', (e) => {
     const li = e.target.closest('.vcard'); if (!li) return;
     if (S.readonly) return;

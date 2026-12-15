@@ -47,9 +47,12 @@ export function applyLayout(ctx, slug, { order, cover, expectedMtime, action = '
   const r = readRecipe(ctx, slug);
   if (!r || r.error) return fail(404, 'Рецептата не е намерена.');
   if (typeof expectedMtime === 'number' && Math.abs(expectedMtime - r.mtime) > 1) {
-    // повторно изпратена подредба, която вече е записана (изгубен отговор): не е чужда промяна и не създава нова ревизия
+    // повторно изпратена подредба, която вече е записана (изгубен отговор): не е чужда промяна и не създава нова ревизия.
+    // Важи само ако последният запис е точно такава подредба от същия потребител – иначе новото mtime би скрило чужда редакция на текста.
+    const last = ctx.db.get('SELECT action, author_id FROM recipe_revisions WHERE slug = ? ORDER BY rev DESC LIMIT 1', slug);
+    const own = last?.action === action && (last.author_id ?? null) === (userId ?? null);
     const now = orderedFiles(ctx, slug, r.data);
-    if (Array.isArray(order) && order.length === now.length && order.every((f, i) => f === now[i]) && (cover === undefined || cover === (r.data.cover ?? ''))) {
+    if (own && Array.isArray(order) && order.length === now.length && order.every((f, i) => f === now[i]) && (cover === undefined || cover === (r.data.cover ?? ''))) {
       return { ok: true, unchanged: true, mtime: r.mtime, order: now, cover: r.data.cover ?? null };
     }
     return fail(409, 'Рецептата е променена от друго място, откакто сте я отворили. Презаредете, за да не загубите чужда промяна.', { conflict: true, mtime: r.mtime, current: orderedFiles(ctx, slug, r.data) });

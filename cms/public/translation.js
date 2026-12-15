@@ -17,7 +17,7 @@ const STATUS_OPTIONS = [
   ['published', 'Публикуван (английската страница се показва при следващото публикуване на сайта)'],
 ];
 
-window.addEventListener('beforeunload', (e) => { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
+window.addEventListener('beforeunload', (e) => { if (dirty || terms.size) { e.preventDefault(); e.returnValue = ''; } });
 let edits = 0, busy = false;
 const mark = () => { edits++; dirty = true; };
 // въведени, но още незаписани английски етикети за речника – не бива да се губят при прерисуване или при „Запази превода“
@@ -122,7 +122,7 @@ function render(keep) {
       const key = termKey(u);
       const inp = el('input', { type: 'text', maxlength: 120, 'aria-label': `Английски етикет за „${u.value}“` });
       inp.value = terms.get(key) ?? '';
-      inp.addEventListener('input', () => { if (inp.value.trim()) terms.set(key, inp.value); else terms.delete(key); mark(); });
+      inp.addEventListener('input', () => { if (inp.value.trim()) terms.set(key, inp.value); else terms.delete(key); }); // пазят се отделно от текста на превода
       status.append(el('div', { class: 'tr-term' }, el('span', { lang: 'bg' }, `${u.group}: „${u.value}“ →`), inp,
         el('button', { class: 'btn small secondary', type: 'button', onclick: async () => {
           if (!terms.has(key)) { toast('Въведете английски етикет.', true); inp.focus(); return; }

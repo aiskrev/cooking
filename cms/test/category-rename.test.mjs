@@ -38,3 +38,14 @@ test('сливане в съществуваща категория: рецеп�
   assert.equal(m.get('Питиета проба').count, 1);
   assert.equal(m.get('Питиета проба').order, 5);
 });
+
+test('сливане в собствена подкатегория не прави затворен кръг от родители', async () => {
+  const fs = await import('node:fs'); const { renameCategory, readMeta } = await import('../lib/categories.mjs');
+  const dir = fs.mkdtempSync((await import('node:os')).tmpdir() + '/cat-');
+  const ctx = { config: { contentDir: dir, appDir: dir } };
+  fs.writeFileSync(`${dir}/_categories.json`, JSON.stringify({ meta: { A: { parent: 'Корен' }, B: { parent: 'A' }, C: { parent: 'B' } } }));
+  renameCategory(ctx, 'A', 'C', { merging: true });
+  const m = readMeta(ctx);
+  assert.equal(m.C.parent, 'Корен');
+  assert.equal(m.B.parent, 'C');
+});

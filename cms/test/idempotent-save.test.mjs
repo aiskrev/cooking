@@ -58,4 +58,10 @@ test('подредба на снимки: повторение е безвред
   assert.equal(revs(), n);
   const other = await b.req('PUT', `${url}/photos/layout`, { order: files, expectedMtime: m.mtime });
   assert.equal(other.status, 409);
+  // чужда редакция на текста след подредбата: повторението вече не минава и не дава новото време на файла
+  await pause();
+  const rec = (await b.req('GET', url)).data;
+  assert.equal((await b.req('PUT', url, { data: { ...rec.data, summary: 'чужда редакция' }, body: rec.body, expectedMtime: rec.mtime })).status, 200);
+  const late = await b.req('PUT', `${url}/photos/layout`, body);
+  assert.equal(late.status, 409, JSON.stringify(late.data));
 });

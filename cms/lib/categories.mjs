@@ -47,6 +47,12 @@ export function renameCategory(ctx, from, to, { merging }) {
   if (from === to) return;
   const created = readCreated(ctx), meta = { ...readMeta(ctx) };
   const nextCreated = merging ? created.filter((c) => c.bg !== from) : created.map((c) => (c.bg === from ? { ...c, bg: to } : c));
+  // сливане в собствена подкатегория: целта заема мястото на изходната, иначе се получава затворен кръг от родители
+  if (merging) {
+    let p = meta[to]?.parent; const seen = new Set();
+    while (p && p !== from && !seen.has(p)) { seen.add(p); p = meta[p]?.parent; }
+    if (p === from) meta[to] = { ...meta[to], parent: meta[from]?.parent ?? null };
+  }
   if (!merging && meta[from]) meta[to] = meta[from];
   delete meta[from];
   for (const [name, m] of Object.entries(meta)) if (m?.parent === from) meta[name] = { ...m, parent: name === to ? null : to };
