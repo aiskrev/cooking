@@ -1,9 +1,10 @@
 ---
 title: Scallops with Leeks and Champagne Sauce
-description: Scallops are dried, seasoned and seared for minutes until golden outside and juicy inside. Finely sliced leeks are sweated in butter and set underneath, and the sauce is made from Champagne, stock and butter.
-intro: Scallops are dried, seasoned and seared for minutes until golden outside and juicy inside. Finely sliced leeks are sweated in butter and set underneath, and the sauce is made from Champagne, stock and butter. The dish is light but very elegant.
+description: The delicate sweetness of scallops is balanced by buttery leek and a bright Champagne beurre blanc.
+intro: The delicate sweetness of scallops is balanced by buttery leek and a bright Champagne beurre blanc. The scallops are seared immediately before service to develop a caramelised surface, while the sauce is mounted with cold butter and never boiled afterwards. The creamy texture of the leek and sauce contrasts with the properly seared exterior of the scallops.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -22,7 +23,7 @@ tags:
 prepTime: 20
 cookTime: 15
 restTime: 0
-servings: 2
+servings: 4
 difficulty: Intermediate
 cover: 14-gotovo-yastie.webp
 photos:
@@ -98,68 +99,75 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 8 scallops
-        amount: 8
+      - name: large scallops without roe, approximately 480 g
+        amount: 12
         scale: true
-      - name: 2 leeks
-        amount: 2
-        unit: sprig
-        scale: true
-      - name: 1 shallot
-        amount: 1
-        scale: true
-      - name: 100 ml Champagne
-        amount: 100
-        unit: ml
-        scale: true
-      - name: 100 ml fish stock
-        amount: 100
-        unit: ml
-        scale: true
-      - name: 80 ml cream
-        amount: 80
-        unit: ml
-        scale: true
-      - name: 50 g butter
-        amount: 50
+      - name: leek, white and pale-green part only
+        amount: 300
         unit: g
         scale: true
-      - name: 1 lemon
-        amount: 1
+      - name: Champagne Brut
+        amount: 250
+        unit: ml
         scale: true
-      - name: 1 sprig of chives
+      - name: white wine vinegar
+        amount: 40
+        unit: ml
+        scale: true
+      - name: shallot
+        amount: 80
+        unit: g
+        scale: true
+      - name: cold unsalted butter
+        amount: 220
+        unit: g
+        scale: true
+      - name: double cream, 30–35% fat
+        amount: 50
+        unit: ml
+        scale: true
+      - name: neutral oil
+        amount: 20
+        unit: ml
+        scale: true
+      - name: salt
+        amount: 6
+        unit: g
+        scale: true
+      - name: white pepper
         amount: 1
-        unit: sprig
+        unit: g
+        scale: true
+      - name: chives
+        amount: 10
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Leek
+    text: Split the leek lengthways and wash thoroughly between the layers. Slice crosswise into fine strips approximately 3 mm thick. Melt 30 g of the butter in a wide sauté pan over low to moderate heat. Add the leek and 2 g salt. Cover and cook for 10–12 minutes, stirring periodically. The leek should become completely tender and sweet without developing brown colour. Add 20 ml Champagne and cook uncovered for another 2 minutes until almost all the liquid evaporates. Keep warm.
     photo: 01-midi-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Beurre blanc reduction
+    text: Finely chop the shallot. Combine it in a small saucepan with the remaining 230 ml Champagne and 40 ml white wine vinegar. Boil over moderate heat for 10–15 minutes until approximately 50 ml liquid remains. Do not allow the shallot to fry. Add 50 ml cream and simmer gently for 1 minute. The cream helps stabilise the emulsion without turning the preparation into a cream sauce.
     photo: 02-midi-stapka-2.webp
-  - title: Dry the scallops
-    text: Dry the scallops and season with salt and pepper.
+  - title: Beurre blanc
+    text: Cut 190 g very cold butter into approximately 1.5 cm cubes. Reduce the heat to its lowest setting. Whisk the butter gradually into the reduction, adding 2–3 cubes at a time. Add the next addition only when the previous butter is almost completely emulsified. Once the sauce is smooth and glossy, pass it through a fine sieve. Season with 1 g salt and the white pepper. Hold at approximately 50–55 °C and never allow it to boil.
     photo: 03-midi-stapka-3.webp
-  - title: Sweat the leeks
-    text: Sweat the leeks and shallot in butter until soft.
+  - title: Sear the scallops
+    text: Remove the side muscle if still attached. Dry each scallop thoroughly and season immediately before cooking with the remaining 3 g salt. Heat a heavy frying pan over medium-high heat, add the oil and arrange the scallops with space between them. Cook for approximately 2 minutes on the first side until a deep-golden crust develops. Turn and cook for approximately another 2 minutes, ensuring the flesh becomes pearly and opaque for safe home service. Transfer immediately to a clean warm plate.
     photo: 04-midi-stapka-4.webp
-  - title: Sear the scallops for 90 seconds
-    text: Sear the scallops for 90 seconds on each side.
+  - title: Serve
+    text: Use warmed, wide flat plates. Place approximately one quarter of the leek in a compact bed slightly off-centre. Set 3 scallops onto the leek, browned side facing upwards. Spoon approximately 45–50 ml beurre blanc around the leek and between the scallops without covering their caramelised surfaces. Finish with precisely cut chives.
     photo: 05-midi-stapka-5.webp
-  - title: Reduce the Champagne
-    text: Reduce the Champagne with the stock and cream and spoon over the dish.
-    photo: 06-midi-stapka-6.webp
 tips:
-  - The scallops must be well dried – otherwise they boil rather than sear.
+  - Beurre blanc most commonly splits because of excessive heat. Once the cold butter begins being incorporated, the sauce must remain hot but should never reach a boil.
 allergens:
   - Milk and dairy
   - Crustaceans
   - Molluscs
 translation:
   status: published
-  sourceHash: b065fd1f35d4bcb8
+  sourceHash: 284b10ad0a5cb53d
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

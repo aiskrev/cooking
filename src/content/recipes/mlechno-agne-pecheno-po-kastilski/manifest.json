@@ -1,0 +1,128 @@
+{
+  "slug": "mlechno-agne-pecheno-po-kastilski",
+  "photos": {
+    "01-mlechno-stapka-1.webp": {
+      "sourceName": "Spain/Rustic Salted Lamb Leg Preparation-3.png",
+      "sourceSha256": "15583d71ef429aec210d897e727715266f8400a21b5070067728fb0f92b4048b",
+      "sourceIdx": 46903,
+      "sourceBytes": 2955567,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-mlechno-stapka-2.webp": {
+      "sourceName": "Spain/Rustic Clay Dish Roast by the Fire-5.png",
+      "sourceSha256": "ff5ca215147798e045d48c33272441906ac4bf026612d7b19876835fbf6d4b52",
+      "sourceIdx": 46905,
+      "sourceBytes": 3062251,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-mlechno-stapka-3.webp": {
+      "sourceName": "Spain/Rustic Terracotta Roast in the Oven-7.png",
+      "sourceSha256": "656cf7ab8f38fc6c4fcc752879d8d3126db7ec6a5bc8e69b088aee3684cff620",
+      "sourceIdx": 46907,
+      "sourceBytes": 2515111,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-mlechno-stapka-4.webp": {
+      "sourceName": "Spain/Wood-Fired Roast Lamb Feast-9.png",
+      "sourceSha256": "77fd3b00bc77c130d3f45be9f227609ca9a937eeb30584b865202701d099af64",
+      "sourceIdx": 46909,
+      "sourceBytes": 2986519,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-mlechno-stapka-5.webp": {
+      "sourceName": "Spain/Golden Crispy Lamb Roast in Clay Dish-11.png",
+      "sourceSha256": "66ee31e3b8aea705776c8099e13dad92ce82e0736d21fdd87cb546e2cf6c5c66",
+      "sourceIdx": 46911,
+      "sourceBytes": 3127081,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Spain/Rustic Lamb Cut with Salt and Water-1.png",
+      "sourceSha256": "129a3da9535d07ec0059ac0e280ecfe17af12ef290b91fd757b2a690e48b8a20",
+      "sourceIdx": 46901,
+      "sourceBytes": 2868748,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Spain/Rustic Lamb Roast Preparation-2.png",
+      "sourceSha256": "12ee76ed8696874e4ee8bc295a89004f386986035984c92fce1877e162d6b0a2",
+      "sourceIdx": 46902,
+      "sourceBytes": 2805596,
+      "sourceSize": "1535x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Spain/Rustic Lamb Roast Preparation-4.png",
+      "sourceSha256": "47f15e6958f56ab34751eb6074903bf797484aad1938f75c4d3672337a96626c",
+      "sourceIdx": 46904,
+      "sourceBytes": 2592138,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-4.webp": {
+      "sourceName": "Spain/Rustic Salt-Crusted Lamb in Terracotta Pan-6.png",
+      "sourceSha256": "ac36e2d8c806e464f31319501b52ecce98c5f26359bab740394ffa9b03240cd6",
+      "sourceIdx": 46906,
+      "sourceBytes": 2606645,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-5.webp": {
+      "sourceName": "Spain/Rustic Clay-Roasted Lamb Shoulder-8.png",
+      "sourceSha256": "f7f36ec393c4c8fc9ca2606071f50e06ae82f5586f18397a5d3cb52a7e7f94f8",
+      "sourceIdx": 46908,
+      "sourceBytes": 2825823,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-6.webp": {
+      "sourceName": "Spain/Rustic Hearth-Roasted Meat Basting-10.png",
+      "sourceSha256": "4b357b1610e41458d32c45fa8db0245e92e0013ec52bd8bb9201981c4af097d9",
+      "sourceIdx": 46910,
+      "sourceBytes": 2510956,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-gotovo-yastie.webp": {
+      "sourceName": "Spain/Golden Crackling Roast in Terracotta Dish-12.png",
+      "sourceSha256": "6f172981695f78c0ac3328e48175c4defbf68a249027967d678952df9f6a724c",
+      "sourceIdx": 46912,
+      "sourceBytes": 3109075,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "a5cd650951b9dcfcf9dd330ebe91875409e31f8ba37baae89d9b0e75a480ea17",
+  "excludedSources": [],
+  "importedAt": "2026-12-15T00:34:23.985Z"
+}

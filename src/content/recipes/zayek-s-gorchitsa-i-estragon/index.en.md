@@ -1,9 +1,10 @@
 ---
 title: Rabbit with Mustard and Tarragon
-description: Rabbit pieces are seared and braised in a sauce of mustard, white wine, stock and cream. Tarragon adds a light aniseed note and the sauce thickens by itself. This is how rabbit is cooked in Burgundy – with plenty of mustard.
-intro: Rabbit pieces are seared and braised in a sauce of mustard, white wine, stock and cream. Tarragon adds a light aniseed note and the sauce thickens by itself. This is how rabbit is cooked in Burgundy – with plenty of mustard.
+description: Lapin à la Moutarde combines delicate rabbit with pronounced but balanced mustard acidity.
+intro: Lapin à la Moutarde combines delicate rabbit with pronounced but balanced mustard acidity. The rabbit is moderately browned before being braised in white wine and stock, while the sauce is finished with cream, Dijon mustard and fresh tarragon. Reduction concentrates the meat juices while the mustard remains fresh and aromatic rather than being aggressively boiled.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -79,69 +80,78 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 rabbit in pieces
+      - name: rabbit, approximately 1.5 kg, divided into 8 portions
         amount: 1
         scale: true
-      - name: 3 tbsp mustard
-        amount: 3
-        unit: tbsp
+      - name: Dijon mustard
+        amount: 70
+        unit: g
         scale: true
-      - name: 100 ml white wine
-        amount: 100
+      - name: dry white wine
+        amount: 300
         unit: ml
         scale: true
-      - name: 200 ml stock
-        amount: 200
+      - name: chicken stock
+        amount: 350
         unit: ml
         scale: true
-      - name: 150 ml cream
+      - name: double cream, 30–35% fat
         amount: 150
         unit: ml
         scale: true
-      - name: 1 shallot
-        amount: 1
-        scale: true
-      - name: 1 bunch of tarragon
-        amount: 1
-        unit: bunch
-        scale: true
-      - name: 40 g butter
-        amount: 40
+      - name: shallot
+        amount: 100
         unit: g
         scale: true
-      - name: 1 pinch of salt
-        amount: 1
-        unit: pinch
+      - name: garlic cloves
+        amount: 2
+        scale: true
+      - name: fresh tarragon
+        amount: 25
+        unit: g
+        scale: true
+      - name: unsalted butter
+        amount: 50
+        unit: g
+        scale: true
+      - name: neutral oil
+        amount: 20
+        unit: ml
+        scale: true
+      - name: fine sea salt
+        amount: 8
+        unit: g
+        scale: true
+      - name: black pepper
+        amount: 2
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Prepare and brown
+    text: Dry the rabbit pieces thoroughly. Season with 6 g salt and the black pepper. Heat a heavy, wide casserole over medium-high heat. Add the oil and 20 g butter. Brown the rabbit in 2–3 batches for a total of 5–7 minutes per batch, aiming for an even golden colour without developing an excessively dark crust. Remove each finished batch.
     photo: 01-zayek-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: White wine
+    text: Reduce the heat to moderate. Add the finely chopped shallot and cook for 3–4 minutes without significant browning. Add the chopped garlic for 30 seconds. Pour in the white wine and release the fond from the base of the casserole. Simmer for 6–8 minutes until the wine has reduced by approximately half and the raw alcoholic aroma has disappeared.
     photo: 02-zayek-stapka-2.webp
-  - title: Coat the rabbit
-    text: Coat the rabbit with mustard and sear it in butter.
+  - title: Braise
+    text: Add the chicken stock and return the rabbit. The liquid should reach approximately halfway up the meat. Cover and transfer to an oven at 170 °C for 40–50 minutes. Turn the pieces once halfway through cooking. For safe home preparation, the rabbit should reach an internal temperature of 71 °C. Remove the cooked pieces and keep them covered and warm.
     photo: 03-zayek-stapka-3.webp
-  - title: Add the shallot
-    text: Add the shallot and wine and reduce by half.
+  - title: Mustard sauce
+    text: Strain the braising liquid and return it to a clean saucepan. Reduce for 8–12 minutes to approximately 300 ml. Add the cream and cook gently for another 4–5 minutes. Reduce the heat further. Whisk the 70 g Dijon mustard into the sauce. Add 20 g finely chopped tarragon, the remaining 2 g salt and any juices released by the resting meat. Remove from the heat and mount with the remaining 30 g cold butter. Do not allow vigorous boiling once the mustard has been added.
     photo: 04-zayek-stapka-4.webp
-  - title: Pour in the stock
-    text: Pour in the stock and cook covered for 40 minutes.
+  - title: Serve
+    text: Use well-warmed, wide shallow bowls. Arrange two different rabbit pieces per portion, keeping their meatier surfaces clearly visible. Spoon approximately 70–80 ml mustard sauce around and partially over the meat. Do not submerge it completely. Distribute the remaining 5 g finely chopped tarragon immediately before serving. The final composition should clearly display the rabbit, pale creamy sauce and green flecks of tarragon without additional decorative components.
     photo: 05-zayek-stapka-5.webp
-  - title: Add the cream
-    text: Add the cream and tarragon and thicken the sauce.
-    photo: 06-zayek-stapka-6.webp
 tips:
-  - Rabbit is lean – do not overcook it so it does not dry out.
+  - Dijon mustard enters the sauce late. Prolonged vigorous boiling after its addition dulls the fresh mustard sharpness and can also make the cream emulsion coarser.
 allergens:
   - Milk and dairy
   - Mustard
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 1fa19e040a288baf
+  sourceHash: 25f933d3c58e7492
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

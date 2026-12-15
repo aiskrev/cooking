@@ -1,9 +1,10 @@
 ---
 title: Ratatouille
-description: Aubergine, courgettes, peppers and tomatoes are diced and cooked separately, then combined in a pot with a sauce of onion and garlic. Basil and olive oil make the dish fragrant. It can be eaten warm, cold or as a side dish.
-intro: Aubergine, courgettes, peppers and tomatoes are diced and cooked separately, then combined in a pot with a sauce of onion and garlic. Basil and olive oil make the dish fragrant. It can be eaten warm, cold or as a side dish.
+description: Ratatouille Provençale preserves the individual identity of its vegetables by cooking them separately before combining them in a tomato base.
+intro: Ratatouille Provençale preserves the individual identity of its vegetables by cooking them separately before combining them in a tomato base. The aubergine should become silken, the courgette should retain its shape, and the peppers contribute sweetness without the entire dish collapsing into a uniform vegetable stew. Garlic, thyme and basil establish a distinctly Provençal aroma supported by good olive oil.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -79,67 +80,78 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 aubergine
-        amount: 1
+      - name: aubergine
+        amount: 450
+        unit: g
         scale: true
-      - name: 2 courgettes
-        amount: 2
+      - name: courgettes
+        amount: 400
+        unit: g
         scale: true
-      - name: 2 peppers
-        amount: 2
+      - name: red peppers
+        amount: 300
+        unit: g
         scale: true
-      - name: 4 tomatoes
+      - name: yellow peppers
+        amount: 300
+        unit: g
+        scale: true
+      - name: ripe tomatoes
+        amount: 600
+        unit: g
+        scale: true
+      - name: yellow onion
+        amount: 250
+        unit: g
+        scale: true
+      - name: garlic cloves
         amount: 4
         scale: true
-      - name: 1 onion
-        amount: 1
-        unit: head
+      - name: extra-virgin olive oil
+        amount: 100
+        unit: ml
         scale: true
-      - name: 3 garlic cloves
-        amount: 3
-        unit: clove
+      - name: thyme sprigs
+        amount: 6
         scale: true
-      - name: 5 tbsp olive oil
-        amount: 5
-        unit: tbsp
-        scale: true
-      - name: 1 bunch of basil
-        amount: 1
-        unit: bunch
-        scale: true
-      - name: 1 sprig of thyme
+      - name: bay leaf
         amount: 1
         scale: true
-      - name: 1 pinch of salt
-        amount: 1
-        unit: pinch
+      - name: fresh basil
+        amount: 20
+        unit: g
+        scale: true
+      - name: fine sea salt
+        amount: 10
+        unit: g
+        scale: true
+      - name: black pepper
+        amount: 2
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Prepare
+    text: Cut the aubergine into approximately 2.5 cm cubes. Season with 4 g salt and leave in a colander for 20 minutes. Dry thoroughly. Cut the courgettes into similarly sized pieces. Trim the peppers and cut into approximately 2.5 cm squares. Score a shallow cross into the tomatoes, blanch for 30 seconds, cool in iced water and peel. Remove the firm cores and roughly chop the flesh.
     photo: 01-ratatuy-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Aubergine and courgette
+    text: Heat 30 ml olive oil in a wide frying pan over medium-high heat. Cook the aubergine in 2 batches for 8–10 minutes in total until golden and nearly tender. Remove. Add another 20 ml olive oil and sauté the courgette for 4–5 minutes. Its surface should become lightly golden while the centre still retains a degree of resistance. Remove the courgette separately.
     photo: 02-ratatuy-stapka-2.webp
-  - title: Dice the vegetables
-    text: Dice the vegetables.
+  - title: Peppers and tomato base
+    text: Add 20 ml olive oil and cook the peppers for 7–8 minutes until softened with lightly caramelised edges. Remove. Add the remaining 30 ml olive oil and the sliced onion. Cook over moderate heat for 7–8 minutes. Add the finely chopped garlic for 30 seconds, followed by the tomatoes, thyme, bay leaf, remaining 6 g salt and black pepper. Cook uncovered for 12–15 minutes until the tomatoes form a concentrated but still fresh base.
     photo: 03-ratatuy-stapka-3.webp
-  - title: Fry them separately
-    text: Fry them separately in olive oil until golden.
+  - title: Combine
+    text: Return the aubergine and peppers to the tomato base. Cook over low heat for 8 minutes. Add the courgette and cook for another 5–7 minutes. Fold carefully with a broad spoon to avoid breaking the vegetables. Remove the thyme and bay leaf. Add 15 g torn basil and allow the ratatouille to rest for 10 minutes so that the flavours integrate.
     photo: 04-ratatuy-stapka-4.webp
-  - title: Sweat the onion
-    text: Sweat the onion and garlic and add the tomatoes.
+  - title: Serve
+    text: "Serve warm rather than boiling hot in wide, lightly warmed plates. Divide approximately 300 g per portion. Build a low compact mound in which the individual pieces of aubergine, courgette, pepper and tomato remain recognisable. Distribute the remaining 5 g basil over the top immediately before serving. Do not add another sauce: the naturally concentrated vegetable juices should lightly coat the components without forming a pool."
     photo: 05-ratatuy-stapka-5.webp
-  - title: Combine everything
-    text: Combine everything, cook for 20 minutes and add the basil.
-    photo: 06-ratatuy-stapka-6.webp
 tips:
-  - Cook the vegetables separately – each keeps its shape and flavour.
+  - The essential distinction between precise ratatouille and generic vegetable stew is moisture control. Cook the vegetables separately and avoid overcrowding the pan, otherwise they steam in their own liquid instead of developing flavour.
 allergens: []
 translation:
   status: published
-  sourceHash: 14acf8ea97ac9e05
+  sourceHash: 4e74472ec57e3b13
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

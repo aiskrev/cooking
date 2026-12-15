@@ -1,9 +1,10 @@
 ---
 title: Pollo alla Cacciatora with Tomato, Red Wine, Black Olives and Rosemary
-description: Chicken legs are seared golden and braised in a sauce of tomato, red wine, black olives and rosemary. This is how hunter’s chicken is cooked in Tuscany – simple, but with deep flavour.
-intro: Chicken legs are seared golden and braised in a sauce of tomato, red wine, black olives and rosemary. This is how hunter’s chicken is cooked in Tuscany – simple, but with deep flavour. The sauce is reduced to a thick glaze that is spooned over the meat.
+description: Pollo alla Cacciatora combines properly caramelised chicken with a concentrated rustic sauce of red wine, tomato, black olives and rosemary.
+intro: Pollo alla Cacciatora combines properly caramelised chicken with a concentrated rustic sauce of red wine, tomato, black olives and rosemary. The chicken first develops a genuine crust before controlled braising allows the meat to remain succulent while the sauce absorbs the fond from the pan. The olives enter relatively late so that their own texture and salinity remain distinct. The skin stays partially above the sauce rather than being completely boiled in it.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -77,71 +78,79 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 8 skin-on chicken legs
-        amount: 8
-        scale: true
-      - name: 400 g peeled tomatoes
-        amount: 400
-        unit: g
-        scale: true
-      - name: 150 ml red wine
-        amount: 150
-        unit: ml
-        scale: true
-      - name: 100 g black olives
-        amount: 100
-        unit: g
-        scale: true
-      - name: 1 onion
-        amount: 1
-        unit: head
-        scale: true
-      - name: 3 garlic cloves
-        amount: 3
-        unit: clove
-        scale: true
-      - name: 2 sprigs of rosemary
-        amount: 2
-        scale: true
-      - name: 4 tbsp olive oil
+      - name: whole bone-in, skin-on chicken legs, approximately 1.4 kg total
         amount: 4
-        unit: tbsp
         scale: true
-      - name: 200 ml chicken stock
+      - name: whole peeled tomatoes
+        amount: 500
+        unit: g
+        scale: true
+      - name: dry red wine
         amount: 200
         unit: ml
         scale: true
-      - name: 1 pinch of salt
-        amount: 1
-        unit: pinch
+      - name: chicken stock
+        amount: 250
+        unit: ml
+        scale: true
+      - name: yellow onion
+        amount: 120
+        unit: g
+        scale: true
+      - name: carrot
+        amount: 80
+        unit: g
+        scale: true
+      - name: celery
+        amount: 60
+        unit: g
+        scale: true
+      - name: garlic cloves
+        amount: 2
+        scale: true
+      - name: pitted black olives
+        amount: 120
+        unit: g
+        scale: true
+      - name: rosemary sprigs
+        amount: 3
+        scale: true
+      - name: extra-virgin olive oil
+        amount: 30
+        unit: ml
+        scale: true
+      - name: fine sea salt
+        amount: 7
+        unit: g
+        scale: true
+      - name: black pepper
+        amount: 2
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Caramelise the chicken
+    text: Dry the chicken legs thoroughly. Season with 6 g salt and the black pepper. Heat a wide, heavy casserole over medium-high heat and add the olive oil. Place the chicken skin-side down. Cook for 7–9 minutes without continually moving it, until the skin becomes evenly deep golden. Turn and brown the flesh side for another 3 minutes. Remove the chicken.
     photo: 01-pile-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Soffritto and wine
+    text: Cut the onion, carrot and celery into approximately 6 mm dice. Leave approximately 25 ml fat in the casserole. Add the soffritto and cook over moderate heat for 6–8 minutes. Add the crushed garlic and 2 rosemary sprigs for 30 seconds. Pour in the red wine and release the caramelised fond. Reduce for 5–7 minutes by approximately half and until the raw alcoholic aroma has disappeared.
     photo: 02-pile-stapka-2.webp
-  - title: Sear the legs
-    text: Sear the legs in olive oil until golden and remove them.
+  - title: Tomato and braising
+    text: Crush the tomatoes and add them together with the 250 ml chicken stock. Simmer for 5 minutes, then return the chicken skin-side up. The liquid should cover approximately the lower half of the chicken, leaving most of the skin above the surface. Transfer the uncovered casserole to an oven at 180 °C for 30 minutes. Add the black olives and continue for another 10–15 minutes until the thickest part of the chicken reaches at least 74 °C.
     photo: 03-pile-stapka-3.webp
-  - title: Fry the onion
-    text: Fry the onion and garlic, add the wine and let it reduce by half.
+  - title: Concentrate the sauce
+    text: Transfer the cooked chicken to a warm tray with the skin facing upwards. Remove the used rosemary sprigs. If the sauce is excessively loose, reduce it uncovered over moderate heat for 5–10 minutes. It should be concentrated enough to coat a spoon lightly while retaining visible pieces of tomato and vegetables. Add the remaining 1 g salt only after tasting, as the olives can contribute substantial salinity.
     photo: 04-pile-stapka-4.webp
-  - title: Return the meat
-    text: Return the meat, add the tomatoes, olives and rosemary and cook covered for 40 minutes.
+  - title: Serve
+    text: Use preheated, wide shallow bowls. Spread approximately 100–120 ml tomato sauce and olives as a low foundation in each bowl. Position one chicken leg on top, skin-side up and predominantly clear of the sauce. Distribute a small quantity of leaves from the remaining rosemary sprig directly around the sauce rather than placing a large raw pile over the chicken. Do not pour additional sauce over the browned skin. Serve immediately while the interior remains succulent and thoroughly hot.
     photo: 05-pile-stapka-5.webp
-  - title: Reduce the sauce
-    text: Reduce the sauce to a thick consistency and spoon over the dish.
-    photo: 06-pile-stapka-6.webp
 tips:
-  - Sear the skin very well – it gives the sauce colour and depth.
+  - Crisp texture is lost if the chicken is completely submerged in tomato sauce. Keep the skin above the braising liquid and reduce the sauce separately after removing the meat.
 allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 9ac9549f5e772b03
+  sourceHash: 43257194d3b28108
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

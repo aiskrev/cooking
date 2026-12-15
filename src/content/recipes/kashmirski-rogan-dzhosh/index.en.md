@@ -1,9 +1,10 @@
 ---
 title: Kashmiri Rogan Josh
-description: The lamb is braised in a rich red sauce of Kashmiri chillies, yogurt, ginger and whole spices. Cinnamon, cardamom and clove give a warm aroma, and the oil separates on the surface like a ruby veil.
-intro: The lamb is braised in a rich red sauce of Kashmiri chillies, yogurt, ginger and whole spices. Cinnamon, cardamom and clove give a warm aroma, and the oil separates on the surface like a ruby veil. A dish from Kashmir, served with rice or bread.
+description: Rogan Josh develops its deep red colour from Kashmiri chili rather than tomato. Lamb braises gradually with fennel, ginger, cardamom, clove and cinnamon until surrounded by a rich aromatic sauce.
+intro: Rogan Josh develops its deep red colour from Kashmiri chili rather than tomato. Lamb braises gradually with fennel, ginger, cardamom, clove and cinnamon until surrounded by a rich aromatic sauce.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -23,7 +24,7 @@ tags:
 prepTime: 30
 cookTime: 90
 restTime: 0
-servings: 4
+servings: 6
 difficulty: Intermediate
 cover: 14-gotovo-yastie.webp
 photos:
@@ -99,65 +100,65 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 800 g lamb
-        amount: 800
-        unit: g
+      - name: lamb shoulder
+        amount: 1
         scale: true
-      - name: 200 g yogurt
-        amount: 200
-        unit: g
+      - name: Kashmiri chili powder
+        amount: 30
         scale: true
-      - name: 2 tbsp Kashmiri chilli powder
+      - name: fennel powder
         amount: 2
-        unit: tbsp
-        scale: true
-      - name: 1 ginger root
-        amount: 1
-        scale: true
-      - name: 4 cardamom pods
-        amount: 4
-        scale: true
-      - name: 1 cinnamon stick
-        amount: 1
-        scale: true
-      - name: 4 cloves
-        amount: 4
-        scale: true
-      - name: 3 tbsp oil
-        amount: 3
-        unit: tbsp
-        scale: true
-      - name: 1 tsp salt
-        amount: 1
         unit: tsp
         scale: true
+      - name: ginger
+        amount: 30
+        scale: true
+      - name: green cardamom pods
+        amount: 6
+        scale: true
+      - name: cloves
+        amount: 4
+        scale: true
+      - name: cinnamon stick
+        amount: 1
+        scale: true
+      - name: ¼ tsp asafoetida
+        scale: false
+      - name: natural yogurt
+        amount: 300
+        scale: true
+      - name: ghee
+        amount: 70
+        scale: true
+      - name: water
+        amount: 500
+        scale: true
+      - name: salt
+        scale: false
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Step 1
+    text: Cut lamb into large pieces and dry thoroughly.
     photo: 01-kashmirski-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Step 2
+    text: Heat ghee and add cardamom, cloves, cinnamon and asafoetida. Bloom without burning.
     photo: 02-kashmirski-stapka-2.webp
-  - title: Marinate the lamb
-    text: Marinate the lamb in the yogurt and chilli.
+  - title: Step 3
+    text: Add lamb and brown deeply. Whisk the yogurt and introduce gradually in several additions.
     photo: 03-kashmirski-stapka-3.webp
-  - title: Fry the whole spices
-    text: Fry the whole spices in oil and add the meat.
+  - title: Step 4
+    text: Add Kashmiri chili, fennel, ginger and water. Partially cover and simmer until extremely tender. Whole lamb cuts have a minimum endpoint of 63 °C plus 3 minutes' rest, though this braise will naturally finish substantially beyond that temperature.
     photo: 04-kashmirski-stapka-4.webp
-  - title: Braise covered for 80
-    text: Braise covered for 80 minutes over low heat.
+  - title: Step 5
+    text: Uncover and reduce into a thick red sauce that coats the meat. Remove whole spices before serving.
     photo: 05-kashmirski-stapka-5.webp
-  - title: Let the sauce thicken
-    text: Let the sauce thicken and serve with rice.
-    photo: 06-kashmirski-stapka-6.webp
 tips:
-  - If the sauce separates, leave it – oil on the surface is the sign of a well-cooked rogan josh.
+  - Rogan Josh gets its colour from Kashmiri chili. Reach for tomato concentrate and you have started cooking a different interpretation.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: be199f5b83f54b91
+  sourceHash: c0c3d0775cae49dd
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

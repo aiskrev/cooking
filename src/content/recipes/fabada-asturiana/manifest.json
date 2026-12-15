@@ -1,0 +1,128 @@
+{
+  "slug": "fabada-asturiana",
+  "photos": {
+    "01-fabada-stapka-1.webp": {
+      "sourceName": "Spain/Rustic Spanish Bean Stew Ingredients-3.png",
+      "sourceSha256": "626a5d0f1afa3596bf0e65f61c1389357349b4fbe77fb49472ff0594c3872f25",
+      "sourceIdx": 47103,
+      "sourceBytes": 2996167,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-fabada-stapka-2.webp": {
+      "sourceName": "Spain/Rustic Clay Pot with White Beans and Onion-5.png",
+      "sourceSha256": "1c22bba693908975fe617e996759bdf23874ee9eef3e54cb7f9b675419ceafe4",
+      "sourceIdx": 47105,
+      "sourceBytes": 2236649,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-fabada-stapka-3.webp": {
+      "sourceName": "Spain/Rustic Fabes with Cured Meats-7.png",
+      "sourceSha256": "3989a9b326390b83e5b4c5328399169753dfeafebd8528f3ac18879479769075",
+      "sourceIdx": 47107,
+      "sourceBytes": 2608690,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-fabada-stapka-4.webp": {
+      "sourceName": "Spain/Simmering White Bean and Chorizo Stew-9.png",
+      "sourceSha256": "bf5e02bf130bdf946359a0e434a0ddea3a6b142ef2fcaabd4c7b5755774a1348",
+      "sourceIdx": 47109,
+      "sourceBytes": 2490374,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-fabada-stapka-5.webp": {
+      "sourceName": "Spain/Hearty Spanish Bean Stew in Rustic Pot-11.png",
+      "sourceSha256": "0cf5640c36111cfcd6694d563f055613d2694588a28ad0e9b0760a866cb9d3b7",
+      "sourceIdx": 47111,
+      "sourceBytes": 2680000,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-dopalnitelen-1.webp": {
+      "sourceName": "Spain/Rustic Spanish Bean Stew Ingredients-1.png",
+      "sourceSha256": "e296264a9b38c8f2e806fb21066768fded20550eac3f39ce15c33583cf9caeda",
+      "sourceIdx": 47101,
+      "sourceBytes": 3051519,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-dopalnitelen-2.webp": {
+      "sourceName": "Spain/Traditional Fabada Asturiana Ingredients Flatlay-2.png",
+      "sourceSha256": "2cc87baa93af4014c42674a5b481cbc5cc744979ef1f29bee408ad7c3975df33",
+      "sourceIdx": 47102,
+      "sourceBytes": 3211310,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-dopalnitelen-3.webp": {
+      "sourceName": "Spain/Rustic Asturian Fabada Ingredients Display-4.png",
+      "sourceSha256": "46ad7182fca92947a2e6065a0d3314e637d1ca144ca0b0bf88a85aebfacde6e2",
+      "sourceIdx": 47104,
+      "sourceBytes": 2889539,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-dopalnitelen-4.webp": {
+      "sourceName": "Spain/Fabada Asturiana_ A Rustic Simmer-6.png",
+      "sourceSha256": "056c9b5f4f9fb674672b2dc256eeac4472a682f2d718ab5d72999886b37b445f",
+      "sourceIdx": 47106,
+      "sourceBytes": 2518510,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-dopalnitelen-5.webp": {
+      "sourceName": "Spain/Asturian Fabada in Rustic Clay Pot-8.png",
+      "sourceSha256": "783d4c76c87920f0dc503e4040a83a3690a0267aaade77a8c60c21451565a3c7",
+      "sourceIdx": 47108,
+      "sourceBytes": 2731193,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "11-dopalnitelen-6.webp": {
+      "sourceName": "Spain/Fabada Asturiana en olla de barro-10.png",
+      "sourceSha256": "eb719d93e7e89086144693ca1caeed6ce5dcf3d204650007eb831862af7866b8",
+      "sourceIdx": 47110,
+      "sourceBytes": 2418793,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "12-gotovo-yastie.webp": {
+      "sourceName": "Spain/Rustic Fabada Asturiana Feast-12.png",
+      "sourceSha256": "2ffab15b91c347c7df1cdfb235680a29b0270f1bdd04f7d7dbf50fba7e1afe95",
+      "sourceIdx": 47112,
+      "sourceBytes": 2489030,
+      "sourceSize": "1536x1024",
+      "role": "hero",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  },
+  "generatedHash": "60a8ee9540043267d211515e38decc1b9c25156dd373162b8a83cadc1478832d",
+  "excludedSources": [],
+  "importedAt": "2026-12-15T00:34:29.440Z"
+}

@@ -1,9 +1,10 @@
 ---
 title: Pigeon with Peas and Pearl Onions
-description: The pigeon is divided, seared in butter and finished in the oven so it stays pink. Young peas and pearl onions are braised separately with butter and stock.
-intro: The pigeon is divided, seared in butter and finished in the oven so it stays pink. Young peas and pearl onions are braised separately with butter and stock. The sauce is made from the bones, thyme and a little stock and thickened with butter.
+description: Pigeon Rôti combines the concentrated flavour of pigeon with the clean sweetness of young peas and glazed baby onions.
+intro: Pigeon Rôti combines the concentrated flavour of pigeon with the clean sweetness of young peas and glazed baby onions. The bird is carefully browned and roasted, while the jus is developed from roasted bones, aromatic vegetables and natural cooking juices. The peas remain bright and succulent, the onions are gently glazed, and the pigeon is served fully cooked to a safe internal temperature.
 context: This recipe was written editorially from the photographs. Quantities, timings and temperatures are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-08
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -22,7 +23,7 @@ tags:
 prepTime: 30
 cookTime: 40
 restTime: 0
-servings: 2
+servings: 4
 difficulty: Advanced
 cover: 14-gotovo-yastie.webp
 photos:
@@ -98,65 +99,78 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 2 pigeons
-        amount: 2
+      - name: cleaned pigeons, approximately 450 g each
+        amount: 4
         scale: true
-      - name: 300 g fresh peas
-        amount: 300
+      - name: fresh or frozen green peas
+        amount: 400
         unit: g
         scale: true
-      - name: 12 pearl onions
-        amount: 12
-        scale: true
-      - name: 2 shallots
-        amount: 2
-        scale: true
-      - name: 40 g butter
-        amount: 40
+      - name: baby onions, peeled
+        amount: 200
         unit: g
         scale: true
-      - name: 150 ml stock
-        amount: 150
+      - name: light chicken stock
+        amount: 500
         unit: ml
         scale: true
-      - name: 1 sprig of thyme
-        amount: 1
+      - name: carrot
+        amount: 120
+        unit: g
         scale: true
-      - name: 2 garlic cloves
+      - name: shallot
+        amount: 100
+        unit: g
+        scale: true
+      - name: garlic cloves
         amount: 2
-        unit: clove
         scale: true
-      - name: 1 pinch of salt
+      - name: thyme sprigs
+        amount: 4
+        scale: true
+      - name: bay leaf
         amount: 1
-        unit: pinch
+        scale: true
+      - name: unsalted butter
+        amount: 80
+        unit: g
+        scale: true
+      - name: neutral oil
+        amount: 20
+        unit: ml
+        scale: true
+      - name: fine sea salt
+        amount: 8
+        unit: g
+        scale: true
+      - name: black pepper
+        amount: 2
+        unit: g
         scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the ingredients for the recipe.
+  - title: Prepare the birds and bones
+    text: Reserve the necks and any available trimmings from the pigeons for the jus. Dry the birds thoroughly inside and out. Season the cavities and exterior with a total of 6 g salt and the black pepper. Cut the carrot and 60 g shallot into approximately 1 cm dice. Heat a small casserole with 10 ml oil and brown the necks and trimmings for 8–10 minutes until deeply coloured. Add the carrot and shallot and cook for another 5 minutes. Add 1 crushed garlic clove, 2 thyme sprigs and the bay leaf. Pour in 500 ml stock and simmer for 35–40 minutes.
     photo: 01-galub-stapka-1.webp
-  - title: Prepare the mise en place
-    text: Measure the ingredients and prepare the equipment.
+  - title: Pigeon jus
+    text: Pass the stock through a fine sieve into a clean saucepan without forcing the solids through. Reduce over moderate heat for 15–20 minutes to approximately 220 ml. Skim excess fat from the surface. The sauce should be concentrated and naturally glossy without becoming syrupy. Keep it warm while the pigeons roast.
     photo: 02-galub-stapka-2.webp
-  - title: Divide the pigeons
-    text: Divide the pigeons, season and sear them in butter.
+  - title: Roast the pigeons
+    text: Preheat the oven to 200 °C. Heat a heavy frying pan with the remaining 10 ml oil. Brown the pigeons over medium-high heat, beginning breast-side down for approximately 2 minutes, then rotate the birds and colour the legs and sides for another 3–4 minutes in total. Add 30 g butter, the remaining garlic and 2 thyme sprigs. Baste the birds with the foaming butter for approximately 1 minute. Transfer to the oven and roast until a minimum internal temperature of 74 °C is reached in the appropriate thickest section of the bird. Remove and rest for 8 minutes.
     photo: 03-galub-stapka-3.webp
-  - title: Finish in the oven
-    text: Finish in the oven for 8 minutes and rest.
+  - title: Peas, onions and final jus
+    text: Place the baby onions in a small saucepan with 20 g butter, 100 ml water and the remaining 2 g salt. Cover and cook for 10–12 minutes. Remove the lid and glaze for another 3–5 minutes. Blanch the peas in boiling water for 2–3 minutes, drain, then immediately transfer to a pan with 15 g butter and the finely chopped remaining 40 g shallot. Cook for 2 minutes. Lightly crush approximately 80 g of the peas with a fork and fold them back through the whole peas to create a naturally bound but textural garnish. Add the resting juices from the birds to the jus. Remove the sauce from the heat and mount with the remaining 15 g cold butter.
     photo: 04-galub-stapka-4.webp
-  - title: Braise the peas
-    text: Braise the peas and onions with butter and a little stock.
+  - title: Serve
+    text: Remove the breasts and legs from each rested pigeon. Use preheated flat plates. Place approximately 100 g of the pea garnish slightly off-centre. Position the breast skin-side up with the leg alongside it. Arrange 4–5 glazed baby onions around the peas. Spoon approximately 45–50 ml hot pigeon jus around the meat and at the base of the garnish. Do not pour sauce over the browned skin, preserving its dry, distinct surface.
     photo: 05-galub-stapka-5.webp
-  - title: Make a sauce
-    text: Make a sauce from the bones, garlic, thyme and stock and serve.
-    photo: 06-galub-stapka-6.webp
 tips:
-  - Pigeon is best pink – do not cook it above 60 °C inside.
+  - With a small bird, the transition from succulent to dry happens quickly. Use a thermometer rather than visual judgement and always allow the meat to rest before carving.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 12a5a8f8785782fb
+  sourceHash: a6ebe195a7f4e607
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-12-08
+  updated: 2026-12-15
 ---

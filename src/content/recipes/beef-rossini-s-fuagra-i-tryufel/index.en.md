@@ -1,9 +1,10 @@
 ---
 title: Beef Fillet Rossini with Foie Gras, Truffle and Brioche
-description: "The classic Tournedos Rossini: a medallion of beef fillet on crisp brioche, topped with seared foie gras and truffle, with a sauce of Madeira and beef jus."
-intro: "Rossini is a story of extravagance: the most tender meat, the richest liver and the most aromatic fungus on one plate. That is exactly why everything must be strictly ordered – the meat is seared briefly, the foie gras even more briefly, and the brioche is a crisp base that soaks up the juices. The Madeira sauce ties the three together."
+description: Tournedos Rossini builds its richness through the quality and precise handling of beef tenderloin, foie gras, Madeira jus and buttery brioche, with no truffle added to this version.
+intro: Tournedos Rossini builds its richness through the quality and precise handling of beef tenderloin, foie gras, Madeira jus and buttery brioche, with no truffle added to this version. The beef develops a deep sear, the foie gras is cooked briefly, and the Madeira jus provides acidity and concentration to balance the richness. Toasted brioche supplies both crisp contrast and structure to the plate.
 context: The foie gras is seared for only a few seconds – eat it immediately and do not serve it to pregnant women or to people with weakened immunity.
 date: 2026-11-21
+updated: 2026-12-15
 status: reconstruction
 review: true
 illustrative: true
@@ -112,102 +113,62 @@ technique: Searing the meat with butter and thyme, a very brief sear of the foie
 temperature: "The meat is seared for 2–3 minutes on each side over high heat and then rested; the core at removal is 50 °C, and 54–56 °C after the rest (medium rare). The foie gras goes in a dry pan over very high heat: 30–40 seconds per side."
 balance: Foie gras is sweet and rich, truffle is earthy, and the wine and Madeira are acidic and aromatic. Do not add more fat than necessary.
 ingredients:
-  - title: For the meat
-    items:
-      - name: medallions of beef fillet, 160 g each
+  - items:
+      - name: beef tenderloin tournedos, 180 g each
         amount: 4
-        note: about 4 cm thick
         scale: true
-      - name: sunflower oil
-        amount: 2
-        unit: tbsp
-        scale: true
-      - name: butter
-        amount: 20
-        unit: g
-        scale: true
-      - name: thyme
-        amount: 2
-        unit: sprig
-        scale: true
-      - name: salt and black pepper, to taste
-        scale: false
-  - title: For the foie gras and brioche
-    items:
-      - name: slices of raw foie gras, 50 g each
+      - name: slices fresh foie gras, 60 g each
         amount: 4
-        note: about 1.5 cm thick
         scale: true
-      - name: round pieces of brioche
+      - name: thick brioche rounds, 45 g each
         amount: 4
-        note: 1 cm thick, the same diameter as the medallion
         scale: true
-      - name: butter for the brioche
-        amount: 20
-        unit: g
-        scale: true
-  - title: For the sauce
-    items:
-      - name: shallots
-        amount: 2
+      - name: veal jus
+        amount: 250
+        unit: ml
         scale: true
       - name: Madeira
-        amount: 80
+        amount: 150
         unit: ml
         scale: true
-      - name: red wine
-        amount: 100
-        unit: ml
-        scale: true
-      - name: beef stock reduction
-        amount: 300
-        unit: ml
-        note: jus
-        scale: true
-      - name: cold butter
-        amount: 20
+      - name: shallot
+        amount: 50
         unit: g
         scale: true
-  - title: To finish
-    items:
-      - name: fresh black truffle
-        amount: 20
+      - name: unsalted butter
+        amount: 50
         unit: g
         scale: true
-      - name: flaky salt
-        scale: false
+      - name: neutral oil
+        amount: 20
+        unit: ml
+        scale: true
+      - name: salt
+        amount: 7
+        unit: g
+        scale: true
+      - name: black pepper
+        amount: 2
+        unit: g
+        scale: true
 steps:
-  - title: Lay out the ingredients
-    text: Lay out the meat, foie gras, brioche, truffle, wine and butter.
+  - title: Madeira jus
+    text: Finely chop the shallot and sweat it with 10 g butter over moderate heat for 3 minutes without significant colouring. Add the Madeira and simmer for 6–8 minutes until reduced to approximately 50 ml and the harsh alcoholic aroma has disappeared. Add the veal jus and reduce for another 8–10 minutes until approximately 220 ml total sauce remains. Strain and keep warm.
     photo: 01-beef-stapka-1.webp
-  - title: Prepare the counter
-    text: Trim and pat the meat dry, trim the brioche and slice the truffle.
+  - title: Brioche
+    text: Cut the brioche into rounds slightly wider than the tournedos. Melt 20 g butter in a wide frying pan over moderate heat. Toast the brioche for 1–2 minutes per side until evenly golden. Transfer to a rack rather than an enclosed plate so that the underside does not soften from trapped steam.
     photo: 02-beef-stapka-2.webp
-  - title: Season the meat
-    text: Season the fillet with salt and sprinkle it with black pepper just before searing.
+  - title: Beef tenderloin
+    text: Dry the tournedos thoroughly. Season with 6 g salt and the black pepper immediately before cooking. Heat a heavy frying pan over medium-high heat, add the oil and sear the beef for approximately 2 minutes on each broad surface and 30–45 seconds around the edges. Add 20 g butter and baste the beef with the foaming butter for approximately 1 minute. Finish in an oven at 190 °C until the internal temperature reaches 63 °C for safe home service, then rest for at least 3 minutes.
     photo: 03-beef-stapka-3.webp
-  - title: Sear the fillet
-    text: In a pan with the oil, sear the medallions for 2–3 minutes on each side until a dark crust forms. Add the butter and thyme and baste them.
-    cue: The crust is dark and even, and the internal temperature is about 50 °C.
-    time: 6
+  - title: Foie gras and final jus
+    text: The foie gras should be very cold. Season the slices with the remaining 1 g salt. Heat a dry frying pan over medium-high heat. Sear the foie gras for approximately 45–60 seconds on the first side and 30–45 seconds on the second, developing a caramelised crust while keeping the centre soft and hot. Drain on absorbent paper for only 20–30 seconds. Meanwhile, remove the Madeira jus from the heat and mount it with the remaining 10 g cold butter.
     photo: 04-beef-stapka-4.webp
-  - title: Sear the foie gras
-    text: Heat a dry pan until very hot. Sear the foie gras for 30–40 seconds on each side without adding any fat.
-    why: Foie gras melts quickly – a short sear gives a golden crust and a creamy centre.
-    cue: The crust is golden, and the centre stays creamy and pink.
-    time: 2
+  - title: Serve
+    text: "Place one warm toasted brioche round in the centre of each warmed flat plate. Position a tournedos on top, then centre one slice of foie gras over the beef. Spoon 45–50 ml Madeira jus around the brioche and lightly against the base of the beef. Do not pour sauce over the foie gras or soak the upper surface of the brioche. The visible layers should remain clearly defined: crisp brioche, beef and caramelised foie gras."
     photo: 05-beef-stapka-5.webp
-  - title: Make the sauce
-    text: In the pan used for the meat, sweat the shallots, pour in the Madeira and the wine and reduce by half. Add the jus and thicken. Strain and whisk in the cold butter.
-    time: 12
-    photo: 06-beef-stapka-6.webp
-  - title: Assemble
-    text: Put the brioche in the centre of the plate, the medallion on it, then the foie gras and thin shavings of truffle. Spoon over the sauce.
-    photo: 07-beef-stapka-7.webp
 tips:
-  - The brioche must be crisp; if it softens, the juices make it soggy.
-  - Do not unpack the foie gras until the very moment of searing.
-  - The sauce can be made ahead and warmed gently.
+  - Cook the foie gras last. Once seared, it loses fat and structure with every passing minute, so the beef should already be rested and the sauce and brioche completely ready.
 mistakes:
   - A pan that is not hot enough – the foie gras melts instead of searing.
   - Overheated foie gras – only fat is left.
@@ -224,8 +185,8 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "cee52521fa8aba26"
+  sourceHash: becf8debfd9e6991
   reviewed: false
   translator: AI-assisted translation
-  updated: 2026-11-21
+  updated: 2026-12-15
 ---
