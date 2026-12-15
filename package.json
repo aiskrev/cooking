@@ -16,7 +16,7 @@
     "check:language": "node scripts/check-language-style.mjs",
     "translations:report": "node scripts/translations.mjs report",
     "translations:check": "node scripts/translations.mjs check",
-    "test:hero": "node --test tests/hero-rotation.test.mjs",
+    "test:hero": "node --test tests/hero-rotation.test.mjs tests/featured-rotation.test.mjs",
     "translations:export": "node scripts/translations.mjs export",
     "translations:generate": "node scripts/translations.mjs generate",
     "cms": "node --disable-warning=ExperimentalWarning cms/server.mjs",

@@ -53,11 +53,11 @@ jobs:
         env:
           CMS_TEST_IMAGE: recipes-cms:ci
         run: bash tools/run-cms-tests.sh
-      - name: Тестове на сменящата се заглавна рецепта
+      - name: Тестове на сменящите се рецепти на началната страница
         run: |
           docker run --rm \
             -v "$PWD/src/lib:/app/src/lib:ro" -v "$PWD/tests:/app/tests:ro" \
-            -w /app recipes-cms:ci node --test tests/hero-rotation.test.mjs
+            -w /app recipes-cms:ci node --test tests/hero-rotation.test.mjs tests/featured-rotation.test.mjs
       - name: Валидиране на рецептите
         run: |
           docker run --rm \
