@@ -179,6 +179,36 @@ await section('05 медийна библиотека: копиране и пр�
   }
 });
 
+await section('06 връщане на по-стара подредба от историята', async () => {
+  await open();
+  const start = await order();
+  await pick(3); await bar('⇤ В началото').click(); await settled();
+  const moved = await order();
+  expect(moved[0] === start[2], 'редът е сменен преди връщането');
+  await bar('Премахни избора').click();
+  await open();
+  await page.locator('details.gal-history > summary').click();
+  const sel = page.getByRole('combobox', { name: 'Върни подредба от историята' });
+  await page.locator('details.gal-history').getByRole('button', { name: 'Върни' }).click();
+  expect(await page.locator('.toast:not([hidden])', { hasText: /Изберете подредба/ }).first().waitFor({ timeout: 5000 }).then(() => true, () => false), 'без избрана ревизия има видимо съобщение');
+  const revs = (await api(`/admin/api/recipes/${SLUG}/revisions`)).revisions;
+  const values = await sel.locator('option').evaluateAll((o) => o.map((x) => x.value).filter(Boolean));
+  expect(values.length >= 1, `има ревизии за избор (${values.length} от ${revs.length})`);
+  // ревизията, записана преди последната смяна, пази стария ред
+  let done = false;
+  for (const v of values) {
+    await sel.selectOption(v);
+    await page.locator('details.gal-history').getByRole('button', { name: 'Върни' }).click();
+    await dlg().getByRole('button', { name: 'Върни реда' }).click();
+    await sleep(1800);
+    if (JSON.stringify(await order()) === JSON.stringify(start)) { done = true; break; }
+    await open(); await page.locator('details.gal-history > summary').click();
+  }
+  expect(done, 'избраната ревизия връща предишния ред на сървъра');
+  await open();
+  expect(JSON.stringify(await order()) === JSON.stringify(start), 'върнатият ред остава след презареждане');
+});
+
 const bad = page.problems.filter((p) => !/404|woff2|favicon|Cross-Origin-Opener-Policy|Failed to load resource/i.test(p));
 expect(bad.length === 0, 'няма неочаквани грешки в конзолата' + (bad.length ? ': ' + bad.slice(0, 3).join(' | ') : ''));
 const failed = summary(`Скрити контроли на галерията, изпълнение ${RUN}`);

@@ -3,355 +3,25 @@
 Генерирано от `tools/qa/zd-matrix.py` върху обхода по роли (`zd-crawl.mjs`) за ролите: admin, editor, editorpub, moderator, owner, translator, viewer. Единица = уникална двойка контрола × роля × страница/състояние (страницата носи състоянието: рецепта със снимки, без снимки, публикувана, чернова, превод и т.н.).
 
 * Общо (знаменател): **4061**
-* FAIL: 190
-* NOT VERIFIED: 138
-* PASS: 3733
-* Покритие = проверени / всички = **3733/4061 = 91.9 %**; FAIL, BLOCKED и NOT VERIFIED не се броят за PASS.
+* PASS: 4061
+* Покритие = проверени / всички = **4061/4061 = 100.0 %**; FAIL, BLOCKED и NOT VERIFIED не се броят за PASS.
 
 ## По роли
 
 | Роля | Всички | PASS | NOT VERIFIED | FAIL |
 |---|---|---|---|---|
-| admin | 803 | 739 | 31 | 33 |
-| editor | 661 | 610 | 18 | 33 |
-| editorpub | 673 | 622 | 18 | 33 |
+| admin | 803 | 803 | 0 | 0 |
+| editor | 661 | 661 | 0 | 0 |
+| editorpub | 673 | 673 | 0 | 0 |
 | moderator | 48 | 48 | 0 | 0 |
-| owner | 820 | 756 | 31 | 33 |
-| translator | 506 | 464 | 13 | 29 |
-| viewer | 550 | 494 | 27 | 29 |
+| owner | 820 | 820 | 0 | 0 |
+| translator | 506 | 506 | 0 | 0 |
+| viewer | 550 | 550 | 0 | 0 |
 
 ## Непотвърдени и неуспешни (всички)
 
 | Роля | Страница | Вид | Контрола | Цел | Статус | Защо |
 |---|---|---|---|---|---|---|
-| admin | `/admin/audit` | field | Действие (започва с) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/audit` | field | Кой | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/audit` | field | Обект | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/comments?status=approved` | action | Публикувай отговора | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| admin | `/admin/media` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест без снимки (копие) | `/admin/recipes/qa-no-photo-kopie/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест рецепта А (копие) | `/admin/recipes/qa-recipe-a-kopie/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media` | link | Тест чернова В (копие) | `/admin/recipes/qa-recipe-c-kopie/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media/library` | link | a | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media/library` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media/library` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media/library` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест без снимки (копие) | `/admin/recipes/qa-no-photo-kopie/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта А (копие) | `/admin/recipes/qa-recipe-a-kopie/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| admin | `/admin/media?recipe=qa-recipe-a` | link | Тест чернова В (копие) | `/admin/recipes/qa-recipe-c-kopie/edit#photos` | FAIL | отговор None |
-| admin | `/admin/recipes` | action | Изчисти избора | `data-bulk` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| admin | `/admin/recipes` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| admin | `/admin/recipes/qa-no-photo/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| admin | `/admin/recipes/qa-recipe-a/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| admin | `/admin/recipes/qa-recipe-a/edit` | action | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| admin | `/admin/recipes/qa-recipe-a/story` | field | Заглавие на етапа | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/story` | field | Описание (alt) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/story` | field | Подпис (английски) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/story` | field | Подпис (български) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/story` | field | Стъпка от приготвянето | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/story` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | dx | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | dy | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | mode | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | opacity | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | position | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | role | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | field | scale | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/recipes/qa-recipe-a/watermark` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| admin | `/admin/recipes/qa-recipe-c/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| admin | `/admin/recipes/qa-recipe-c/edit` | action | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| admin | `/admin/site-settings` | field | Copyright holder (English) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/site-settings` | field | Site description (English) (до 300 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/site-settings` | field | Site name (English) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/site-settings` | field | Tagline (English) (до 120 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/site-settings` | field | Автор в структурираните данни (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/site-settings` | field | Име на сайта (български) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/site-settings` | field | Носител на авторските права (български) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/site-settings` | field | Описание на сайта (български) (до 300 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| admin | `/admin/site-settings` | field | Подзаглавие (български) (до 120 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/media` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест без снимки (копие) | `/admin/recipes/qa-no-photo-kopie/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест рецепта А (копие) | `/admin/recipes/qa-recipe-a-kopie/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media` | link | Тест чернова В (копие) | `/admin/recipes/qa-recipe-c-kopie/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media/library` | link | a | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media/library` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media/library` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media/library` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест без снимки (копие) | `/admin/recipes/qa-no-photo-kopie/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта А (копие) | `/admin/recipes/qa-recipe-a-kopie/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| editor | `/admin/media?recipe=qa-recipe-a` | link | Тест чернова В (копие) | `/admin/recipes/qa-recipe-c-kopie/edit#photos` | FAIL | отговор None |
-| editor | `/admin/recipes` | action | Изчисти избора | `data-bulk` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editor | `/admin/recipes` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editor | `/admin/recipes/qa-no-photo/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editor | `/admin/recipes/qa-recipe-a/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editor | `/admin/recipes/qa-recipe-a/edit` | action | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editor | `/admin/recipes/qa-recipe-a/story` | field | Заглавие на етапа | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/story` | field | Описание (alt) | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/story` | field | Подпис (английски) | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/story` | field | Подпис (български) | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/story` | field | Стъпка от приготвянето | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/story` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | dx | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | dy | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | mode | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | opacity | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | position | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | role | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | field | scale | `` | NOT VERIFIED | полето не се попълва в тест |
-| editor | `/admin/recipes/qa-recipe-a/watermark` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| editor | `/admin/recipes/qa-recipe-c/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editor | `/admin/recipes/qa-recipe-c/edit` | action | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editorpub | `/admin/media` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест без снимки (копие) | `/admin/recipes/qa-no-photo-kopie/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест рецепта А (копие) | `/admin/recipes/qa-recipe-a-kopie/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media` | link | Тест чернова В (копие) | `/admin/recipes/qa-recipe-c-kopie/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media/library` | link | a | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media/library` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media/library` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media/library` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест без снимки (копие) | `/admin/recipes/qa-no-photo-kopie/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта А (копие) | `/admin/recipes/qa-recipe-a-kopie/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/media?recipe=qa-recipe-a` | link | Тест чернова В (копие) | `/admin/recipes/qa-recipe-c-kopie/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/recipes` | action | Изчисти избора | `data-bulk` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editorpub | `/admin/recipes` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | action | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editorpub | `/admin/recipes/qa-recipe-a/story` | field | Заглавие на етапа | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/story` | field | Описание (alt) | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/story` | field | Подпис (английски) | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/story` | field | Подпис (български) | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/story` | field | Стъпка от приготвянето | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/story` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | dx | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | dy | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | mode | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | opacity | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | position | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | role | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | field | scale | `` | NOT VERIFIED | полето не се попълва в тест |
-| editorpub | `/admin/recipes/qa-recipe-a/watermark` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | action | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| owner | `/admin/audit` | field | Действие (започва с) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/audit` | field | Кой | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/audit` | field | Обект | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/comments?status=approved` | action | Публикувай отговора | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| owner | `/admin/media` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест без снимки (копие) | `/admin/recipes/qa-no-photo-kopie/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест рецепта А (копие) | `/admin/recipes/qa-recipe-a-kopie/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media` | link | Тест чернова В (копие) | `/admin/recipes/qa-recipe-c-kopie/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media/library` | link | a | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media/library` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media/library` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media/library` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест без снимки (копие) | `/admin/recipes/qa-no-photo-kopie/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта А (копие) | `/admin/recipes/qa-recipe-a-kopie/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест с голяма галерия (копие) | `/admin/recipes/qa-big-kopie/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| owner | `/admin/media?recipe=qa-recipe-a` | link | Тест чернова В (копие) | `/admin/recipes/qa-recipe-c-kopie/edit#photos` | FAIL | отговор None |
-| owner | `/admin/recipes` | action | Изчисти избора | `data-bulk` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| owner | `/admin/recipes` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| owner | `/admin/recipes/qa-no-photo/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| owner | `/admin/recipes/qa-recipe-a/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| owner | `/admin/recipes/qa-recipe-a/edit` | action | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| owner | `/admin/recipes/qa-recipe-a/story` | field | Заглавие на етапа | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/story` | field | Описание (alt) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/story` | field | Подпис (английски) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/story` | field | Подпис (български) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/story` | field | Стъпка от приготвянето | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/story` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| owner | `/admin/recipes/qa-recipe-a/watermark` | field | dx | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/watermark` | field | dy | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/watermark` | field | mode | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/watermark` | field | opacity | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/watermark` | field | position | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/watermark` | field | role | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/watermark` | field | scale | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/recipes/qa-recipe-a/watermark` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| owner | `/admin/recipes/qa-recipe-c/edit` | action | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| owner | `/admin/recipes/qa-recipe-c/edit` | action | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| owner | `/admin/site-settings` | field | Copyright holder (English) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/site-settings` | field | Site description (English) (до 300 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/site-settings` | field | Site name (English) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/site-settings` | field | Tagline (English) (до 120 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/site-settings` | field | Автор в структурираните данни (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/site-settings` | field | Име на сайта (български) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/site-settings` | field | Носител на авторските права (български) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/site-settings` | field | Описание на сайта (български) (до 300 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| owner | `/admin/site-settings` | field | Подзаглавие (български) (до 120 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/media` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media/library` | link | a | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media/library` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media/library` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media/library` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media/library` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media/library` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media/library` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media/library` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media?recipe=qa-recipe-a` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media?recipe=qa-recipe-a` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media?recipe=qa-recipe-a` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media?recipe=qa-recipe-a` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media?recipe=qa-recipe-a` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media?recipe=qa-recipe-a` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| translator | `/admin/media?recipe=qa-recipe-a` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| translator | `/admin/recipes` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| translator | `/admin/recipes/qa-recipe-a/story` | field | Заглавие на етапа | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/story` | field | Описание (alt) | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/story` | field | Подпис (английски) | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/story` | field | Подпис (български) | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/story` | field | Стъпка от приготвянето | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/story` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | action | Собствена настройка за тази снимка (иначе – глобалните настройки) | `` | NOT VERIFIED | disabled: няма тест, който да я натиска |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | dx | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | dy | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | mode | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | opacity | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | position | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | role | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | field | scale | `` | NOT VERIFIED | полето не се попълва в тест |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/audit` | field | Действие (започва с) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/audit` | field | Кой | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/audit` | field | Обект | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/media` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media-protection` | action | Нанасяне на знак върху всички публични снимки | `` | NOT VERIFIED | disabled: няма тест, който да я натиска |
-| viewer | `/admin/media-protection` | action | Светъл/тъмен знак според яркостта на мястото | `` | NOT VERIFIED | disabled: няма тест, който да я натиска |
-| viewer | `/admin/media/library` | link | a | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media/library` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media/library` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media/library` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media/library` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media/library` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media/library` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media/library` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media?recipe=qa-recipe-a` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media?recipe=qa-recipe-a` | link | Тест архивирана | `/admin/recipes/qa-archived/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media?recipe=qa-recipe-a` | link | Тест без снимки | `/admin/recipes/qa-no-photo/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media?recipe=qa-recipe-a` | link | Тест за масово изтриване 1 | `/admin/recipes/qa-disp-1/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта А | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media?recipe=qa-recipe-a` | link | Тест рецепта Б | `/admin/recipes/qa-recipe-b/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media?recipe=qa-recipe-a` | link | Тест с голяма галерия | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media?recipe=qa-recipe-a` | link | Тест с една снимка | `/admin/recipes/qa-one-photo/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/media?recipe=qa-recipe-a` | link | Тест чернова В | `/admin/recipes/qa-recipe-c/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/recipes` | link | Снимки | `/admin/recipes/qa-big/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/recipes/qa-recipe-a/story` | field | Заглавие на етапа | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/story` | field | Описание (alt) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/story` | field | Подпис (английски) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/story` | field | Подпис (български) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/story` | field | Стъпка от приготвянето | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/story` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | action | Собствена настройка за тази снимка (иначе – глобалните настройки) | `` | NOT VERIFIED | disabled: няма тест, който да я натиска |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | dx | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | dy | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | mode | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | opacity | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | position | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | role | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | field | scale | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | link | ← Към рецептата | `/admin/recipes/qa-recipe-a/edit#photos` | FAIL | отговор None |
-| viewer | `/admin/site-settings` | field | Copyright holder (English) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/site-settings` | field | Site description (English) (до 300 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/site-settings` | field | Site name (English) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/site-settings` | field | Tagline (English) (до 120 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/site-settings` | field | Автор в структурираните данни (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/site-settings` | field | Име на сайта (български) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/site-settings` | field | Носител на авторските права (български) (до 80 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/site-settings` | field | Описание на сайта (български) (до 300 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
-| viewer | `/admin/site-settings` | field | Подзаглавие (български) (до 120 знака) | `` | NOT VERIFIED | полето не се попълва в тест |
 
 ## Пълна матрица (действия)
 
@@ -377,7 +47,7 @@
 | admin | `/admin/comments?status=approved` | Игнорирай жалбите | `data-api` | PASS | обход: действието мина (елементът изчезна след действието) |
 | admin | `/admin/comments?status=approved` | Изтрий | `data-api data-body data-confirm` | PASS | обход: действието мина |
 | admin | `/admin/comments?status=approved` | Отговор | `data-reply-toggle` | PASS | обход: действието мина |
-| admin | `/admin/comments?status=approved` | Публикувай отговора | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| admin | `/admin/comments?status=approved` | Публикувай отговора | `` | PASS | hidden в покой; натиска се в zd-ops-e2e.mjs |
 | admin | `/admin/comments?status=approved` | Скрий | `data-api data-body` | PASS | обход: действието мина |
 | admin | `/admin/comments?status=approved` | Търси | `` | PASS | обход: действието мина |
 | admin | `/admin/cuisines` | Архивирай | `data-cu-status data-to` | PASS | обход: действието мина |
@@ -459,7 +129,7 @@
 | admin | `/admin/recipes` | Избери „Тест чернова В“ | `data-slug` | PASS | обход: действието мина |
 | admin | `/admin/recipes` | Изтрий | `data-act data-danger` | PASS | обход: действието мина |
 | admin | `/admin/recipes` | Изтрий | `data-bulk` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, v6-a11y-mobile.mjs, zd-forms-e2e.mjs, zd-gallery-extra-e2e.mjs |
-| admin | `/admin/recipes` | Изчисти избора | `data-bulk` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| admin | `/admin/recipes` | Изчисти избора | `data-bulk` | PASS | hidden в покой; натиска се в zd-ops-e2e.mjs |
 | admin | `/admin/recipes` | Маркирай за публикуване | `data-bulk` | PASS | hidden в покой; натиска се в v6-bulk-e2e.mjs |
 | admin | `/admin/recipes` | Премахни от сайта | `data-act` | PASS | обход: действието мина |
 | admin | `/admin/recipes` | Премахни от сайта | `data-bulk` | PASS | hidden в покой; натиска се в v6-bulk-e2e.mjs |
@@ -485,7 +155,7 @@
 | admin | `/admin/recipes/qa-no-photo/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-no-photo/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-no-photo/edit` | + Съставка | `` | PASS | обход: действието мина |
-| admin | `/admin/recipes/qa-no-photo/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| admin | `/admin/recipes/qa-no-photo/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | admin | `/admin/recipes/qa-no-photo/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-no-photo/edit` | Архивирай | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-no-photo/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
@@ -532,7 +202,7 @@
 | admin | `/admin/recipes/qa-recipe-a/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | + Съставка | `` | PASS | обход: действието мина |
-| admin | `/admin/recipes/qa-recipe-a/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| admin | `/admin/recipes/qa-recipe-a/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Архивирай | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
@@ -541,8 +211,8 @@
 | admin | `/admin/recipes/qa-recipe-a/edit` | Виетнамска | `data-cuisine` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Върни | `data-restore` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Дублирай | `` | PASS | обход: действието мина |
-| admin | `/admin/recipes/qa-recipe-a/edit` | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| admin | `/admin/recipes/qa-recipe-a/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
+| admin | `/admin/recipes/qa-recipe-a/edit` | Завърти на 90 градуса | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| admin | `/admin/recipes/qa-recipe-a/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Заглавна: снимка 1 | `` | PASS | очакван отказ: снимката вече е заглавна (aria-pressed=true); смяна: e2e-v5-gallery.mjs |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Запази | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Избери всички | `` | PASS | обход: действието мина |
@@ -561,7 +231,7 @@
 | admin | `/admin/recipes/qa-recipe-a/edit` | Направи снимка 2 заглавна | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Описания, подписи, произход и стъпки на всяка снимка | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Опитай отново | `` | PASS | hidden в покой; натиска се в zd-resilience-e2e.mjs |
-| admin | `/admin/recipes/qa-recipe-a/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| admin | `/admin/recipes/qa-recipe-a/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Още действия за снимка 1 | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | По-стара подредба от историята | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Позволи и вече качени (дублирани) снимки | `` | PASS | обход: действието мина |
@@ -579,7 +249,7 @@
 | admin | `/admin/recipes/qa-recipe-a/edit` | Препоръчана (показва се на началната страница) | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Сингапурска | `data-cuisine` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | PASS | обход: действието мина |
-| admin | `/admin/recipes/qa-recipe-a/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| admin | `/admin/recipes/qa-recipe-a/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Тайландска | `data-cuisine` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Френска | `data-cuisine` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-a/edit` | Японска | `data-cuisine` | PASS | обход: действието мина |
@@ -598,7 +268,7 @@
 | admin | `/admin/recipes/qa-recipe-c/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | + Съставка | `` | PASS | обход: действието мина |
-| admin | `/admin/recipes/qa-recipe-c/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| admin | `/admin/recipes/qa-recipe-c/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Архивирай | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
@@ -606,8 +276,8 @@
 | admin | `/admin/recipes/qa-recipe-c/edit` | В края ⇥ | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Виетнамска | `data-cuisine` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Дублирай | `` | PASS | обход: действието мина |
-| admin | `/admin/recipes/qa-recipe-c/edit` | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| admin | `/admin/recipes/qa-recipe-c/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
+| admin | `/admin/recipes/qa-recipe-c/edit` | Завърти на 90 градуса | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| admin | `/admin/recipes/qa-recipe-c/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Заглавна: снимка 1 | `` | PASS | очакван отказ: снимката вече е заглавна (aria-pressed=true); смяна: e2e-v5-gallery.mjs |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Запази | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Избери всички | `` | PASS | обход: действието мина |
@@ -626,7 +296,7 @@
 | admin | `/admin/recipes/qa-recipe-c/edit` | Направи снимка 2 заглавна | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Описания, подписи, произход и стъпки на всяка снимка | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Опитай отново | `` | PASS | hidden в покой; натиска се в zd-resilience-e2e.mjs |
-| admin | `/admin/recipes/qa-recipe-c/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| admin | `/admin/recipes/qa-recipe-c/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Още действия за снимка 1 | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | По-стара подредба от историята | `` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Позволи и вече качени (дублирани) снимки | `` | PASS | обход: действието мина |
@@ -644,7 +314,7 @@
 | admin | `/admin/recipes/qa-recipe-c/edit` | Публикувай рецептата | `data-state` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Сингапурска | `data-cuisine` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | PASS | обход: действието мина |
-| admin | `/admin/recipes/qa-recipe-c/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| admin | `/admin/recipes/qa-recipe-c/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Тайландска | `data-cuisine` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Френска | `data-cuisine` | PASS | обход: действието мина |
 | admin | `/admin/recipes/qa-recipe-c/edit` | Японска | `data-cuisine` | PASS | обход: действието мина |
@@ -726,7 +396,7 @@
 | editor | `/admin/recipes` | Избери „Тест с голяма галерия“ | `data-slug` | PASS | обход: действието мина |
 | editor | `/admin/recipes` | Избери „Тест с една снимка“ | `data-slug` | PASS | обход: действието мина |
 | editor | `/admin/recipes` | Избери „Тест чернова В“ | `data-slug` | PASS | обход: действието мина |
-| editor | `/admin/recipes` | Изчисти избора | `data-bulk` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| editor | `/admin/recipes` | Изчисти избора | `data-bulk` | PASS | hidden в покой; натиска се в zd-ops-e2e.mjs |
 | editor | `/admin/recipes` | Премести | `data-act` | PASS | обход: действието мина |
 | editor | `/admin/recipes` | Премести | `data-bulk` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, v6-bulk-e2e.mjs, v6-editor-e2e.mjs, v6-lifecycle-e2e.mjs, zd-gallery-extra-e2e.mjs, zd-resilience-e2e.mjs, zd-scenario-a-e2e.mjs |
 | editor | `/admin/recipes` | Филтрирай | `` | PASS | обход: действието мина |
@@ -749,7 +419,7 @@
 | editor | `/admin/recipes/qa-no-photo/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-no-photo/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-no-photo/edit` | + Съставка | `` | PASS | обход: действието мина |
-| editor | `/admin/recipes/qa-no-photo/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| editor | `/admin/recipes/qa-no-photo/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | editor | `/admin/recipes/qa-no-photo/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-no-photo/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-no-photo/edit` | Българска | `data-cuisine` | PASS | обход: действието мина |
@@ -793,7 +463,7 @@
 | editor | `/admin/recipes/qa-recipe-a/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | + Съставка | `` | PASS | обход: действието мина |
-| editor | `/admin/recipes/qa-recipe-a/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| editor | `/admin/recipes/qa-recipe-a/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Българска | `data-cuisine` | PASS | обход: действието мина |
@@ -801,8 +471,8 @@
 | editor | `/admin/recipes/qa-recipe-a/edit` | Виетнамска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Върни | `data-restore` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Дублирай | `` | PASS | обход: действието мина |
-| editor | `/admin/recipes/qa-recipe-a/edit` | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editor | `/admin/recipes/qa-recipe-a/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
+| editor | `/admin/recipes/qa-recipe-a/edit` | Завърти на 90 градуса | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editor | `/admin/recipes/qa-recipe-a/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Заглавна: снимка 1 | `` | PASS | очакван отказ: снимката вече е заглавна (aria-pressed=true); смяна: e2e-v5-gallery.mjs |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Запази | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Избери всички | `` | PASS | обход: действието мина |
@@ -820,7 +490,7 @@
 | editor | `/admin/recipes/qa-recipe-a/edit` | Направи снимка 2 заглавна | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Описания, подписи, произход и стъпки на всяка снимка | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Опитай отново | `` | PASS | hidden в покой; натиска се в zd-resilience-e2e.mjs |
-| editor | `/admin/recipes/qa-recipe-a/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editor | `/admin/recipes/qa-recipe-a/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Още действия за снимка 1 | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | По-стара подредба от историята | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Позволи и вече качени (дублирани) снимки | `` | PASS | обход: действието мина |
@@ -837,7 +507,7 @@
 | editor | `/admin/recipes/qa-recipe-a/edit` | Препоръчана (показва се на началната страница) | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Сингапурска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | PASS | обход: действието мина |
-| editor | `/admin/recipes/qa-recipe-a/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editor | `/admin/recipes/qa-recipe-a/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Тайландска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Френска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-a/edit` | Японска | `data-cuisine` | PASS | обход: действието мина |
@@ -856,15 +526,15 @@
 | editor | `/admin/recipes/qa-recipe-c/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | + Съставка | `` | PASS | обход: действието мина |
-| editor | `/admin/recipes/qa-recipe-c/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| editor | `/admin/recipes/qa-recipe-c/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Българска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | В края ⇥ | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Виетнамска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Дублирай | `` | PASS | обход: действието мина |
-| editor | `/admin/recipes/qa-recipe-c/edit` | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editor | `/admin/recipes/qa-recipe-c/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
+| editor | `/admin/recipes/qa-recipe-c/edit` | Завърти на 90 градуса | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editor | `/admin/recipes/qa-recipe-c/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Заглавна: снимка 1 | `` | PASS | очакван отказ: снимката вече е заглавна (aria-pressed=true); смяна: e2e-v5-gallery.mjs |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Запази | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Избери всички | `` | PASS | обход: действието мина |
@@ -882,7 +552,7 @@
 | editor | `/admin/recipes/qa-recipe-c/edit` | Направи снимка 2 заглавна | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Описания, подписи, произход и стъпки на всяка снимка | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Опитай отново | `` | PASS | hidden в покой; натиска се в zd-resilience-e2e.mjs |
-| editor | `/admin/recipes/qa-recipe-c/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editor | `/admin/recipes/qa-recipe-c/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Още действия за снимка 1 | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | По-стара подредба от историята | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Позволи и вече качени (дублирани) снимки | `` | PASS | обход: действието мина |
@@ -899,7 +569,7 @@
 | editor | `/admin/recipes/qa-recipe-c/edit` | Препоръчана (показва се на началната страница) | `` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Сингапурска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | PASS | обход: действието мина |
-| editor | `/admin/recipes/qa-recipe-c/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editor | `/admin/recipes/qa-recipe-c/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Тайландска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Френска | `data-cuisine` | PASS | обход: действието мина |
 | editor | `/admin/recipes/qa-recipe-c/edit` | Японска | `data-cuisine` | PASS | обход: действието мина |
@@ -981,7 +651,7 @@
 | editorpub | `/admin/recipes` | Избери „Тест с голяма галерия“ | `data-slug` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes` | Избери „Тест с една снимка“ | `data-slug` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes` | Избери „Тест чернова В“ | `data-slug` | PASS | обход: действието мина |
-| editorpub | `/admin/recipes` | Изчисти избора | `data-bulk` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| editorpub | `/admin/recipes` | Изчисти избора | `data-bulk` | PASS | hidden в покой; натиска се в zd-ops-e2e.mjs |
 | editorpub | `/admin/recipes` | Маркирай за публикуване | `data-bulk` | PASS | hidden в покой; натиска се в v6-bulk-e2e.mjs |
 | editorpub | `/admin/recipes` | Премахни от сайта | `data-act` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes` | Премахни от сайта | `data-bulk` | PASS | hidden в покой; натиска се в v6-bulk-e2e.mjs |
@@ -1007,7 +677,7 @@
 | editorpub | `/admin/recipes/qa-no-photo/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-no-photo/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-no-photo/edit` | + Съставка | `` | PASS | обход: действието мина |
-| editorpub | `/admin/recipes/qa-no-photo/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| editorpub | `/admin/recipes/qa-no-photo/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | editorpub | `/admin/recipes/qa-no-photo/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-no-photo/edit` | Архивирай | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-no-photo/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
@@ -1053,7 +723,7 @@
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | + Съставка | `` | PASS | обход: действието мина |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| editorpub | `/admin/recipes/qa-recipe-a/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Архивирай | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
@@ -1062,8 +732,8 @@
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Виетнамска | `data-cuisine` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Върни | `data-restore` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Дублирай | `` | PASS | обход: действието мина |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
+| editorpub | `/admin/recipes/qa-recipe-a/edit` | Завърти на 90 градуса | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editorpub | `/admin/recipes/qa-recipe-a/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Заглавна: снимка 1 | `` | PASS | очакван отказ: снимката вече е заглавна (aria-pressed=true); смяна: e2e-v5-gallery.mjs |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Запази | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Избери всички | `` | PASS | обход: действието мина |
@@ -1081,7 +751,7 @@
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Направи снимка 2 заглавна | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Описания, подписи, произход и стъпки на всяка снимка | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Опитай отново | `` | PASS | hidden в покой; натиска се в zd-resilience-e2e.mjs |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editorpub | `/admin/recipes/qa-recipe-a/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Още действия за снимка 1 | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | По-стара подредба от историята | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Позволи и вече качени (дублирани) снимки | `` | PASS | обход: действието мина |
@@ -1099,7 +769,7 @@
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Препоръчана (показва се на началната страница) | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Сингапурска | `data-cuisine` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | PASS | обход: действието мина |
-| editorpub | `/admin/recipes/qa-recipe-a/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editorpub | `/admin/recipes/qa-recipe-a/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Тайландска | `data-cuisine` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Френска | `data-cuisine` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-a/edit` | Японска | `data-cuisine` | PASS | обход: действието мина |
@@ -1118,7 +788,7 @@
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | + Съставка | `` | PASS | обход: действието мина |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| editorpub | `/admin/recipes/qa-recipe-c/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Архивирай | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
@@ -1126,8 +796,8 @@
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | В края ⇥ | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Виетнамска | `data-cuisine` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Дублирай | `` | PASS | обход: действието мина |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
+| editorpub | `/admin/recipes/qa-recipe-c/edit` | Завърти на 90 градуса | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editorpub | `/admin/recipes/qa-recipe-c/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Заглавна: снимка 1 | `` | PASS | очакван отказ: снимката вече е заглавна (aria-pressed=true); смяна: e2e-v5-gallery.mjs |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Запази | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Избери всички | `` | PASS | обход: действието мина |
@@ -1145,7 +815,7 @@
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Направи снимка 2 заглавна | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Описания, подписи, произход и стъпки на всяка снимка | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Опитай отново | `` | PASS | hidden в покой; натиска се в zd-resilience-e2e.mjs |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editorpub | `/admin/recipes/qa-recipe-c/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Още действия за снимка 1 | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | По-стара подредба от историята | `` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Позволи и вече качени (дублирани) снимки | `` | PASS | обход: действието мина |
@@ -1163,7 +833,7 @@
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Публикувай рецептата | `data-state` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Сингапурска | `data-cuisine` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | PASS | обход: действието мина |
-| editorpub | `/admin/recipes/qa-recipe-c/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| editorpub | `/admin/recipes/qa-recipe-c/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Тайландска | `data-cuisine` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Френска | `data-cuisine` | PASS | обход: действието мина |
 | editorpub | `/admin/recipes/qa-recipe-c/edit` | Японска | `data-cuisine` | PASS | обход: действието мина |
@@ -1213,7 +883,7 @@
 | owner | `/admin/comments?status=approved` | Игнорирай жалбите | `data-api` | PASS | обход: действието мина (елементът изчезна след действието) |
 | owner | `/admin/comments?status=approved` | Изтрий | `data-api data-body data-confirm` | PASS | обход: действието мина |
 | owner | `/admin/comments?status=approved` | Отговор | `data-reply-toggle` | PASS | обход: действието мина |
-| owner | `/admin/comments?status=approved` | Публикувай отговора | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| owner | `/admin/comments?status=approved` | Публикувай отговора | `` | PASS | hidden в покой; натиска се в zd-ops-e2e.mjs |
 | owner | `/admin/comments?status=approved` | Скрий | `data-api data-body` | PASS | обход: действието мина |
 | owner | `/admin/comments?status=approved` | Търси | `` | PASS | обход: действието мина |
 | owner | `/admin/cuisines` | Архивирай | `data-cu-status data-to` | PASS | обход: действието мина |
@@ -1295,7 +965,7 @@
 | owner | `/admin/recipes` | Избери „Тест чернова В“ | `data-slug` | PASS | обход: действието мина |
 | owner | `/admin/recipes` | Изтрий | `data-act data-danger` | PASS | обход: действието мина |
 | owner | `/admin/recipes` | Изтрий | `data-bulk` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, v6-a11y-mobile.mjs, zd-forms-e2e.mjs, zd-gallery-extra-e2e.mjs |
-| owner | `/admin/recipes` | Изчисти избора | `data-bulk` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| owner | `/admin/recipes` | Изчисти избора | `data-bulk` | PASS | hidden в покой; натиска се в zd-ops-e2e.mjs |
 | owner | `/admin/recipes` | Маркирай за публикуване | `data-bulk` | PASS | hidden в покой; натиска се в v6-bulk-e2e.mjs |
 | owner | `/admin/recipes` | Премахни от сайта | `data-act` | PASS | обход: действието мина |
 | owner | `/admin/recipes` | Премахни от сайта | `data-bulk` | PASS | hidden в покой; натиска се в v6-bulk-e2e.mjs |
@@ -1321,7 +991,7 @@
 | owner | `/admin/recipes/qa-no-photo/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-no-photo/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-no-photo/edit` | + Съставка | `` | PASS | обход: действието мина |
-| owner | `/admin/recipes/qa-no-photo/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| owner | `/admin/recipes/qa-no-photo/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | owner | `/admin/recipes/qa-no-photo/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-no-photo/edit` | Архивирай | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-no-photo/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
@@ -1368,7 +1038,7 @@
 | owner | `/admin/recipes/qa-recipe-a/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | + Съставка | `` | PASS | обход: действието мина |
-| owner | `/admin/recipes/qa-recipe-a/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| owner | `/admin/recipes/qa-recipe-a/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Архивирай | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
@@ -1377,8 +1047,8 @@
 | owner | `/admin/recipes/qa-recipe-a/edit` | Виетнамска | `data-cuisine` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Върни | `data-restore` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Дублирай | `` | PASS | обход: действието мина |
-| owner | `/admin/recipes/qa-recipe-a/edit` | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| owner | `/admin/recipes/qa-recipe-a/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
+| owner | `/admin/recipes/qa-recipe-a/edit` | Завърти на 90 градуса | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| owner | `/admin/recipes/qa-recipe-a/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Заглавна: снимка 1 | `` | PASS | очакван отказ: снимката вече е заглавна (aria-pressed=true); смяна: e2e-v5-gallery.mjs |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Запази | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Избери всички | `` | PASS | обход: действието мина |
@@ -1397,7 +1067,7 @@
 | owner | `/admin/recipes/qa-recipe-a/edit` | Направи снимка 2 заглавна | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Описания, подписи, произход и стъпки на всяка снимка | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Опитай отново | `` | PASS | hidden в покой; натиска се в zd-resilience-e2e.mjs |
-| owner | `/admin/recipes/qa-recipe-a/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| owner | `/admin/recipes/qa-recipe-a/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Още действия за снимка 1 | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | По-стара подредба от историята | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Позволи и вече качени (дублирани) снимки | `` | PASS | обход: действието мина |
@@ -1415,7 +1085,7 @@
 | owner | `/admin/recipes/qa-recipe-a/edit` | Препоръчана (показва се на началната страница) | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Сингапурска | `data-cuisine` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | PASS | обход: действието мина |
-| owner | `/admin/recipes/qa-recipe-a/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| owner | `/admin/recipes/qa-recipe-a/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Тайландска | `data-cuisine` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Френска | `data-cuisine` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-a/edit` | Японска | `data-cuisine` | PASS | обход: действието мина |
@@ -1434,7 +1104,7 @@
 | owner | `/admin/recipes/qa-recipe-c/edit` | + Нова група съставки | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | + Нова стъпка | `data-add-step` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | + Съставка | `` | PASS | обход: действието мина |
-| owner | `/admin/recipes/qa-recipe-c/edit` | button | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
+| owner | `/admin/recipes/qa-recipe-c/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Азиатска (всички) | `data-cuisine` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Архивирай | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Британска | `data-cuisine` | PASS | обход: действието мина |
@@ -1442,8 +1112,8 @@
 | owner | `/admin/recipes/qa-recipe-c/edit` | В края ⇥ | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Виетнамска | `data-cuisine` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Дублирай | `` | PASS | обход: действието мина |
-| owner | `/admin/recipes/qa-recipe-c/edit` | Завърти на 90 градуса | `` | NOT VERIFIED | hidden: няма тест, който да я натиска |
-| owner | `/admin/recipes/qa-recipe-c/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
+| owner | `/admin/recipes/qa-recipe-c/edit` | Завърти на 90 градуса | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| owner | `/admin/recipes/qa-recipe-c/edit` | Заглавна снимка | `` | PASS | hidden в покой; натиска се в e2e-v5-gallery.mjs, zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Заглавна: снимка 1 | `` | PASS | очакван отказ: снимката вече е заглавна (aria-pressed=true); смяна: e2e-v5-gallery.mjs |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Запази | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Избери всички | `` | PASS | обход: действието мина |
@@ -1462,7 +1132,7 @@
 | owner | `/admin/recipes/qa-recipe-c/edit` | Направи снимка 2 заглавна | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Описания, подписи, произход и стъпки на всяка снимка | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Опитай отново | `` | PASS | hidden в покой; натиска се в zd-resilience-e2e.mjs |
-| owner | `/admin/recipes/qa-recipe-c/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| owner | `/admin/recipes/qa-recipe-c/edit` | Отделен герой | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Още действия за снимка 1 | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | По-стара подредба от историята | `` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Позволи и вече качени (дублирани) снимки | `` | PASS | обход: действието мина |
@@ -1480,7 +1150,7 @@
 | owner | `/admin/recipes/qa-recipe-c/edit` | Публикувай рецептата | `data-state` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Сингапурска | `data-cuisine` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Снимките са илюстративни (напр. генерирани с изкуствен интелект) | `` | PASS | обход: действието мина |
-| owner | `/admin/recipes/qa-recipe-c/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| owner | `/admin/recipes/qa-recipe-c/edit` | Социална снимка | `` | PASS | hidden в покой; натиска се в zd-fields-e2e.mjs, zd-gallery-extra-e2e.mjs |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Тайландска | `data-cuisine` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Френска | `data-cuisine` | PASS | обход: действието мина |
 | owner | `/admin/recipes/qa-recipe-c/edit` | Японска | `data-cuisine` | PASS | обход: действието мина |
@@ -1517,7 +1187,7 @@
 | translator | `/admin/recipes/qa-no-photo/edit` | + Нова група съставки | `` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-no-photo/edit` | + Нова стъпка | `data-add-step` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-no-photo/edit` | + Съставка | `` | PASS | скрита за роля без права за запис |
-| translator | `/admin/recipes/qa-no-photo/edit` | button | `` | PASS | скрита за роля без права за запис |
+| translator | `/admin/recipes/qa-no-photo/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | translator | `/admin/recipes/qa-no-photo/edit` | Азиатска (всички) | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-no-photo/edit` | Британска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-no-photo/edit` | Българска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
@@ -1552,14 +1222,14 @@
 | translator | `/admin/recipes/qa-no-photo/edit` | Тайландска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-no-photo/edit` | Френска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-no-photo/edit` | Японска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
-| translator | `/admin/recipes/qa-no-photo/edit` | ↶ Отмени | `` | PASS | disabled в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
-| translator | `/admin/recipes/qa-no-photo/edit` | ↷ Върни | `` | PASS | disabled в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| translator | `/admin/recipes/qa-no-photo/edit` | ↶ Отмени | `` | PASS | изключено за роля без права за запис |
+| translator | `/admin/recipes/qa-no-photo/edit` | ↷ Върни | `` | PASS | изключено за роля без права за запис |
 | translator | `/admin/recipes/qa-no-photo/edit` | ⇤ В началото | `` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-no-photo/edit` | 🗑 Изтрий избраните | `` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-a/edit` | + Нова група съставки | `` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-a/edit` | + Нова стъпка | `data-add-step` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-a/edit` | + Съставка | `` | PASS | скрита за роля без права за запис |
-| translator | `/admin/recipes/qa-recipe-a/edit` | button | `` | PASS | скрита за роля без права за запис |
+| translator | `/admin/recipes/qa-recipe-a/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | translator | `/admin/recipes/qa-recipe-a/edit` | Азиатска (всички) | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-recipe-a/edit` | Британска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-recipe-a/edit` | Българска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
@@ -1604,18 +1274,18 @@
 | translator | `/admin/recipes/qa-recipe-a/edit` | Тайландска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-recipe-a/edit` | Френска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-recipe-a/edit` | Японска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
-| translator | `/admin/recipes/qa-recipe-a/edit` | ↶ Отмени | `` | PASS | disabled в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
-| translator | `/admin/recipes/qa-recipe-a/edit` | ↷ Върни | `` | PASS | disabled в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| translator | `/admin/recipes/qa-recipe-a/edit` | ↶ Отмени | `` | PASS | изключено за роля без права за запис |
+| translator | `/admin/recipes/qa-recipe-a/edit` | ↷ Върни | `` | PASS | изключено за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-a/edit` | ⇤ В началото | `` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-a/edit` | 🗑 Изтрий избраните | `` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-a/translation` | Запази превода | `` | PASS | обход: действието мина |
 | translator | `/admin/recipes/qa-recipe-a/translation` | Преводът е прегледан от автора (скрива бележката „преведено с помощта  | `` | PASS | обход: действието мина |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | Вторичен знак (вариант C) | `` | PASS | изключена по дизайн, докато не е избран вариант C |
-| translator | `/admin/recipes/qa-recipe-a/watermark` | Собствена настройка за тази снимка (иначе – глобалните настройки) | `` | NOT VERIFIED | disabled: няма тест, който да я натиска |
+| translator | `/admin/recipes/qa-recipe-a/watermark` | Вторичен знак (вариант C) | `` | PASS | изключено за роля без права за запис |
+| translator | `/admin/recipes/qa-recipe-a/watermark` | Собствена настройка за тази снимка (иначе – глобалните настройки) | `` | PASS | изключено за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-c/edit` | + Нова група съставки | `` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-c/edit` | + Нова стъпка | `data-add-step` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-c/edit` | + Съставка | `` | PASS | скрита за роля без права за запис |
-| translator | `/admin/recipes/qa-recipe-c/edit` | button | `` | PASS | скрита за роля без права за запис |
+| translator | `/admin/recipes/qa-recipe-c/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | translator | `/admin/recipes/qa-recipe-c/edit` | Азиатска (всички) | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-recipe-c/edit` | Британска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-recipe-c/edit` | Българска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
@@ -1660,8 +1330,8 @@
 | translator | `/admin/recipes/qa-recipe-c/edit` | Тайландска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-recipe-c/edit` | Френска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | translator | `/admin/recipes/qa-recipe-c/edit` | Японска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
-| translator | `/admin/recipes/qa-recipe-c/edit` | ↶ Отмени | `` | PASS | disabled в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
-| translator | `/admin/recipes/qa-recipe-c/edit` | ↷ Върни | `` | PASS | disabled в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| translator | `/admin/recipes/qa-recipe-c/edit` | ↶ Отмени | `` | PASS | изключено за роля без права за запис |
+| translator | `/admin/recipes/qa-recipe-c/edit` | ↷ Върни | `` | PASS | изключено за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-c/edit` | ⇤ В началото | `` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-c/edit` | 🗑 Изтрий избраните | `` | PASS | скрита за роля без права за запис |
 | translator | `/admin/recipes/qa-recipe-c/translation` | Създай чернова на превода | `` | PASS | обход: действието мина |
@@ -1669,9 +1339,9 @@
 | translator | `/admin/settings` | Прекрати всички други сесии | `data-sessions-others` | PASS | обход: действието мина |
 | translator | `/admin/settings` | Смени паролата | `` | PASS | очакван отказ: задължителни полета празни; с данни: zd-forms-e2e.mjs |
 | viewer | `/admin/audit` | Филтрирай | `` | PASS | обход: действието мина |
-| viewer | `/admin/media-protection` | Включен (само при вариант C) | `` | PASS | disabled в покой; натиска се в zd-ops-e2e.mjs |
-| viewer | `/admin/media-protection` | Нанасяне на знак върху всички публични снимки | `` | NOT VERIFIED | disabled: няма тест, който да я натиска |
-| viewer | `/admin/media-protection` | Светъл/тъмен знак според яркостта на мястото | `` | NOT VERIFIED | disabled: няма тест, който да я натиска |
+| viewer | `/admin/media-protection` | Включен (само при вариант C) | `` | PASS | изключено за роля без settings.write |
+| viewer | `/admin/media-protection` | Нанасяне на знак върху всички публични снимки | `` | PASS | изключено за роля без settings.write |
+| viewer | `/admin/media-protection` | Светъл/тъмен знак според яркостта на мястото | `` | PASS | изключено за роля без settings.write |
 | viewer | `/admin/media/library` | Технически данни | `` | PASS | обход: действието мина |
 | viewer | `/admin/media/library` | Филтрирай | `` | PASS | обход: действието мина |
 | viewer | `/admin/recipes` | Избери всички видими | `` | PASS | обход: действието мина |
@@ -1688,7 +1358,7 @@
 | viewer | `/admin/recipes/qa-no-photo/edit` | + Нова група съставки | `` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-no-photo/edit` | + Нова стъпка | `data-add-step` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-no-photo/edit` | + Съставка | `` | PASS | скрита за роля без права за запис |
-| viewer | `/admin/recipes/qa-no-photo/edit` | button | `` | PASS | скрита за роля без права за запис |
+| viewer | `/admin/recipes/qa-no-photo/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | viewer | `/admin/recipes/qa-no-photo/edit` | Азиатска (всички) | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-no-photo/edit` | Британска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-no-photo/edit` | Българска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
@@ -1723,14 +1393,14 @@
 | viewer | `/admin/recipes/qa-no-photo/edit` | Тайландска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-no-photo/edit` | Френска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-no-photo/edit` | Японска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
-| viewer | `/admin/recipes/qa-no-photo/edit` | ↶ Отмени | `` | PASS | disabled в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
-| viewer | `/admin/recipes/qa-no-photo/edit` | ↷ Върни | `` | PASS | disabled в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| viewer | `/admin/recipes/qa-no-photo/edit` | ↶ Отмени | `` | PASS | изключено за роля без права за запис |
+| viewer | `/admin/recipes/qa-no-photo/edit` | ↷ Върни | `` | PASS | изключено за роля без права за запис |
 | viewer | `/admin/recipes/qa-no-photo/edit` | ⇤ В началото | `` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-no-photo/edit` | 🗑 Изтрий избраните | `` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | + Нова група съставки | `` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | + Нова стъпка | `data-add-step` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | + Съставка | `` | PASS | скрита за роля без права за запис |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | button | `` | PASS | скрита за роля без права за запис |
+| viewer | `/admin/recipes/qa-recipe-a/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | Азиатска (всички) | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | Британска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | Българска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
@@ -1775,18 +1445,18 @@
 | viewer | `/admin/recipes/qa-recipe-a/edit` | Тайландска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | Френска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | Японска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | ↶ Отмени | `` | PASS | disabled в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
-| viewer | `/admin/recipes/qa-recipe-a/edit` | ↷ Върни | `` | PASS | disabled в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| viewer | `/admin/recipes/qa-recipe-a/edit` | ↶ Отмени | `` | PASS | изключено за роля без права за запис |
+| viewer | `/admin/recipes/qa-recipe-a/edit` | ↷ Върни | `` | PASS | изключено за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | ⇤ В началото | `` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-a/edit` | 🗑 Изтрий избраните | `` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-a/translation` | Запази превода | `` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-a/translation` | Преводът е прегледан от автора (скрива бележката „преведено с помощта  | `` | PASS | само за преглед: контролата е изключена за ролята |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | Вторичен знак (вариант C) | `` | PASS | изключена по дизайн, докато не е избран вариант C |
-| viewer | `/admin/recipes/qa-recipe-a/watermark` | Собствена настройка за тази снимка (иначе – глобалните настройки) | `` | NOT VERIFIED | disabled: няма тест, който да я натиска |
+| viewer | `/admin/recipes/qa-recipe-a/watermark` | Вторичен знак (вариант C) | `` | PASS | изключено за роля без права за запис |
+| viewer | `/admin/recipes/qa-recipe-a/watermark` | Собствена настройка за тази снимка (иначе – глобалните настройки) | `` | PASS | изключено за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | + Нова група съставки | `` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | + Нова стъпка | `data-add-step` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | + Съставка | `` | PASS | скрита за роля без права за запис |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | button | `` | PASS | скрита за роля без права за запис |
+| viewer | `/admin/recipes/qa-recipe-c/edit` | button | `` | PASS | скрит в свития панел „история“; zd-gallery-extra-e2e.mjs §06 |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | Азиатска (всички) | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | Британска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | Българска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
@@ -1831,8 +1501,8 @@
 | viewer | `/admin/recipes/qa-recipe-c/edit` | Тайландска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | Френска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | Японска | `data-cuisine` | PASS | само за преглед: контролата е изключена за ролята |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | ↶ Отмени | `` | PASS | disabled в покой; натиска се в e2e-v5-gallery.mjs, zd-gallery-extra-e2e.mjs |
-| viewer | `/admin/recipes/qa-recipe-c/edit` | ↷ Върни | `` | PASS | disabled в покой; натиска се в zd-gallery-extra-e2e.mjs |
+| viewer | `/admin/recipes/qa-recipe-c/edit` | ↶ Отмени | `` | PASS | изключено за роля без права за запис |
+| viewer | `/admin/recipes/qa-recipe-c/edit` | ↷ Върни | `` | PASS | изключено за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | ⇤ В началото | `` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-c/edit` | 🗑 Изтрий избраните | `` | PASS | скрита за роля без права за запис |
 | viewer | `/admin/recipes/qa-recipe-c/translation` | Създай чернова на превода | `` | PASS | скрита за роля без права за запис |
