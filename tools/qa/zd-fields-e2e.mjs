@@ -222,7 +222,7 @@ await filters('филтри на коментарите', '/admin/comments', 'ma
 console.log('— филтрите връщат само съвпадащи записи');
 {
   const apply = async (url, field, value, submit) => { await go(url); await page.locator(field).first().fill(value); await Promise.all([page.waitForLoadState('load'), page.locator(submit).first().click()]); await sleep(500); };
-  await apply('/admin/recipes', 'main form[method=get] input[type=search], main form[method=get] input[name=q]', 'чернова В', 'main form[method=get] [type=submit]');
+  await apply('/admin/recipes?q=', /* списъкът помни последните филтри – започва се от чисти */ 'main form[method=get] input[type=search], main form[method=get] input[name=q]', 'чернова В', 'main form[method=get] [type=submit]');
   let hrefs = await page.locator('main a[href$="/edit"]').evaluateAll((a) => [...new Set(a.map((x) => x.getAttribute('href')))]);
   expect(hrefs.length >= 1 && hrefs.every((h) => h.includes('qa-recipe-c')), `търсенето в рецептите връща само съвпадащи (${hrefs.length})`);
   await apply('/admin/media/library?view=list', 'form.lib-filters input[name=q]', 'qa-recipe-a', 'form.lib-filters [type=submit]');
