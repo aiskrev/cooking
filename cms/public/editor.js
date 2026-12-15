@@ -9,6 +9,8 @@ const S = {
   crops: P.crops || {}, rot: P.rot || {}, revisions: P.revisions || [], siteState: P.siteState, dirty: false, v: Date.now(),
 };
 const ENUM = P.enums;
+const CAN = P.can ?? { write: true, publish: true, del: true };
+S.readonly = !CAN.write;
 
 // ---- Привеждане на данните към очаквания от редактора вид ----
 const arr = (k) => { if (!Array.isArray(S.d[k])) S.d[k] = []; return S.d[k]; };
@@ -40,7 +42,8 @@ async function autoSave() {
   } catch { autoState.textContent = 'Автозаписът не успя – запишете ръчно (Ctrl+S).'; autoState.hidden = false; } finally { autoBusy = false; }
 }
 const clearAuto = () => { clearTimeout(autoTimer); autoState.hidden = true; if (!S.isNew) api(autoUrl(), { method: 'DELETE' }).catch(() => {}); };
-const markDirty = () => { S.dirty = true; clearTimeout(draftTimer); draftTimer = setTimeout(stashDraft, 1500); clearTimeout(autoTimer); autoTimer = setTimeout(autoSave, 20000); };
+let edits = 0, saving = null;
+const markDirty = () => { edits++; S.dirty = true; clearTimeout(draftTimer); draftTimer = setTimeout(stashDraft, 1500); clearTimeout(autoTimer); autoTimer = setTimeout(autoSave, 20000); };
 try { // върнат чернови-запас (след потвърждение и презареждане)
   const pend = sessionStorage.getItem('acs-restore:' + DRAFT_KEY);
   if (pend) { sessionStorage.removeItem('acs-restore:' + DRAFT_KEY); const dr = JSON.parse(pend); S.d = dr.d; S.body = dr.body ?? ''; S.dirty = true; }
@@ -504,29 +507,39 @@ function sidePanel() {
   side.append(el('div', { class: 'card', id: 'pubpanel' }, el('h2', {}, 'Публикуване'),
     el('p', {}, el('span', { class: 'badge ' + (pub === 'published' ? 'ok' : pub === 'draft' ? 'warn' : '') }, ENUM.publications[pub])), stateText ? el('p', { class: 'muted small' }, stateText) : null,
     S.isNew ? el('p', { class: 'muted small' }, 'Новата рецепта се създава като чернова.') : el('div', { class: 'btn-row' },
-      pub !== 'published' ? el('button', { type: 'button', class: 'btn', 'data-state': 'published', onclick: () => setState('published') }, 'Публикувай рецептата') : el('button', { type: 'button', class: 'btn secondary', onclick: () => setState('draft') }, 'Премахни от сайта'),
-      pub !== 'archived' ? el('button', { type: 'button', class: 'btn ghost', onclick: () => setState('archived') }, 'Архивирай') : null),
+      !CAN.publish ? null : pub !== 'published' ? el('button', { type: 'button', class: 'btn', 'data-state': 'published', onclick: () => setState('published') }, 'Публикувай рецептата') : el('button', { type: 'button', class: 'btn secondary', onclick: () => setState('draft') }, 'Премахни от сайта'),
+      CAN.publish && pub !== 'archived' ? el('button', { type: 'button', class: 'btn ghost', onclick: () => setState('archived') }, 'Архивирай') : null),
     S.blockers?.length ? el('div', { class: 'notice warn' }, el('strong', {}, 'Преди публикуване:'), el('ul', { class: 'errlist' }, S.blockers.map((b) => el('li', {}, b)))) : null,
     el('p', { class: 'muted small' }, 'Публикуването на рецептата я включва за сайта, а самият сайт се обновява от страница „Публикуване“.'),
-    !S.isNew ? el('div', { class: 'btn-row' }, el('button', { type: 'button', class: 'btn small ghost', onclick: duplicate }, 'Дублирай'),
-      el('button', { type: 'button', class: 'btn small danger', onclick: remove }, 'Изтрий рецептата')) : null));
+    !S.isNew ? el('div', { class: 'btn-row' }, CAN.write ? el('button', { type: 'button', class: 'btn small ghost', onclick: duplicate }, 'Дублирай') : null,
+      CAN.del ? el('button', { type: 'button', class: 'btn small danger', onclick: remove }, 'Изтрий рецептата') : null) : null));
   if (!S.isNew) {
     side.append(el('div', { class: 'card', id: 'revpanel' }, el('h2', {}, 'Ревизии'),
       S.revisions.length ? el('ul', { class: 'rep-list' }, S.revisions.slice(0, 12).map((r, i) => el('li', { class: 'rep-item', style: 'grid-template-columns:1fr auto' },
         el('div', {}, el('strong', {}, `№ ${r.rev}`), ' ', el('span', { class: 'muted small' }, `${new Date(r.created_at).toLocaleString('bg-BG')} · ${r.action}${r.author ? ' · ' + r.author : ''}`)),
-        i === 0 ? el('span', { class: 'badge' }, 'текуща') : el('button', { type: 'button', class: 'btn small ghost', 'data-restore': String(r.rev), onclick: () => restore(r.rev) }, 'Върни')))) : el('p', { class: 'muted small' }, 'Няма ревизии.')));
+        i === 0 ? el('span', { class: 'badge' }, 'текуща') : !CAN.write ? null : el('button', { type: 'button', class: 'btn small ghost', 'data-restore': String(r.rev), onclick: () => restore(r.rev) }, 'Върни')))) : el('p', { class: 'muted small' }, 'Няма ревизии.')));
   }
 }
 
-async function save({ quiet = false } = {}) {
+// Един запис наведнъж: второ щракване изчаква първия и не праща нищо, ако той вече е записал всичко.
+async function save(opts) {
+  if (!CAN.write) return true;
+  while (saving) { if (await saving && !S.dirty) return true; }
+  saving = saveNow(opts);
+  try { return await saving; } finally { saving = null; }
+}
+async function saveNow({ quiet = false } = {}) {
   showErrors(null);
+  const at = edits;
   try {
     if (S.isNew) {
       const r = await api('/admin/api/recipes', { json: { data: S.d, body: S.body, slug: S.slugInput } });
       S.dirty = false; clearDraft(); toast('Чернова е създадена. Можете да качвате снимки.'); location.href = r.url + '#photos'; return true;
     }
     const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}`, { method: 'PUT', json: { data: S.d, body: S.body, expectedMtime: S.mtime } });
-    S.mtime = r.mtime; S.dirty = false; clearDraft(); clearAuto(); S.blockers = r.publishBlockers; if (S.d.publication === 'published' || S.siteState === 'live') S.siteState = 'pending';
+    S.mtime = r.mtime;
+    if (edits === at) { S.dirty = false; clearDraft(); clearAuto(); } else stashDraft(); // писано по време на записа – остава незаписано
+    S.blockers = r.publishBlockers; if (S.d.publication === 'published' || S.siteState === 'live') S.siteState = 'pending';
     S.revisions = (await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/revisions`, { method: 'GET' })).revisions; sidePanel();
     if (!quiet) toast(r.warnings?.length ? 'Запазено. ' + r.warnings.map((w) => w.msg).join(' ') : 'Запазено.');
     return true;
@@ -579,9 +592,11 @@ async function restore(rev) {
 // ---------- Сглобяване на страницата ----------
 const main = el('div', { id: 'ed-main' }, errBox);
 if (P.building) main.append(el('div', { class: 'notice warn', role: 'status' }, 'В момента тече публикуване на сайта – записът е временно заключен.'));
-main.append(basics(), ingredients(), steps(), photos(), advice());
+const sections = [basics(), ingredients(), steps(), photos(), advice()];
+if (CAN.write) main.append(...sections);
+else main.append(el('div', { class: 'notice', role: 'status' }, 'Само за преглед: ролята ви не позволява редакция на рецептата.'), el('fieldset', { class: 'ro', disabled: true }, ...sections));
 const bar = el('div', { class: 'sticky-bar' },
-  el('button', { type: 'button', class: 'btn', id: 'save-btn', onclick: () => save() }, S.isNew ? 'Създай чернова' : 'Запази'),
+  CAN.write ? el('button', { type: 'button', class: 'btn', id: 'save-btn', onclick: () => save() }, S.isNew ? 'Създай чернова' : 'Запази') : null,
   S.isNew ? null : el('a', { class: 'btn ghost', href: `/admin/recipes/${S.slug}/preview`, target: '_blank', rel: 'noopener' }, 'Преглед'),
   el('span', { class: 'muted small' }, 'Преглед показва последно запазената версия.'));
 root.replaceChildren(el('div', { class: 'editor-grid' }, el('div', {}, main, bar), side));
@@ -591,6 +606,7 @@ if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoVi
 
 // Предложение за връщане на незаписани промени от предишна сесия (само ако са върху същата запазена версия)
 (async () => {
+  if (!CAN.write) return;
   let dr;
   try { dr = JSON.parse(localStorage.getItem(DRAFT_KEY) || 'null'); } catch { dr = null; }
   if (!dr || dr.base !== S.mtime || JSON.stringify(dr.d) === JSON.stringify(S.d)) {
@@ -610,7 +626,7 @@ if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoVi
     }
     return;
   }
-  if (await confirmDialog('Намерени са незаписани промени от ' + new Date(dr.at).toLocaleString('bg-BG') + '. Да се върнат ли?', { ok: 'Върни промените' })) {
+  if (await confirmDialog('Има незаписани промени (' + new Date(dr.at).toLocaleString('bg-BG') + '). Да се върнат ли?', { ok: 'Върни промените' })) {
     try { sessionStorage.setItem('acs-restore:' + DRAFT_KEY, JSON.stringify(dr)); } catch { return; }
     location.reload();
   } else clearDraft();

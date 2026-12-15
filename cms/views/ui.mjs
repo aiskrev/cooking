@@ -1,5 +1,6 @@
 // Общо оформление на страниците на администрацията (сървърно изобразяване, без вграден JavaScript – CSP позволява само 'self').
 import { esc, jsonForHtml } from '../lib/util.mjs';
+import { permissionsOf, requiredPermission } from '../lib/rbac.mjs';
 
 // [адрес, текст, ключ, необходимо право (null = за всички)] – по групи (v5: по-кратко и по-лесно за намиране меню)
 const NAV_GROUPS = [
@@ -42,12 +43,31 @@ const NAV_GROUPS = [
 const NAV = NAV_GROUPS.flatMap(([, items]) => items);
 export { NAV };
 
+/**
+ * Един централен филтър: от готовата страница се махат действията, които сървърът ще откаже на тази роля. Изчислява се от СЪЩАТА таблица
+ * на правата, по която се проверяват заявките, затова не може да се разминат. Сървърната проверка остава – това е само за интерфейса.
+ */
+export function gateByPermission(html, perms) {
+  const may = (method, url) => {
+    const need = requiredPermission(method, url.split(/[?#]/)[0]);
+    return need === null || (need !== undefined && perms.has(need));
+  };
+  return String(html)
+    .replace(/<button\b[^>]*?\sdata-api="(\/admin\/api\/[^"]*)"[^>]*>[\s\S]*?<\/button>/g, (m, url) => (may(/\sdata-method="DELETE"/.test(m) ? 'DELETE' : 'POST', url) ? m : ''))
+    .replace(/<form\b[^>]*?\saction="(\/admin\/api\/[^"]*)"[^>]*>[\s\S]*?<\/form>/g, (m, url) => (may('POST', url) ? m : ''))
+    .replace(/<a\b([^>]*?)\shref="(\/admin[^"]*)"([^>]*)>([\s\S]*?)<\/a>/g, (m, pre, url, post, inner) => {
+      if (/^\/admin\/assets\//.test(url) || may('GET', url.replace(/&amp;/g, '&'))) return m;
+      return /class="[^"]*\bbtn\b/.test(pre + post) ? '' : inner; // бутон-връзка изчезва; връзка в текст остава само като текст
+    });
+}
+
 export function layout({ title, body, user, csrf, active, scripts = [], badges = {}, data = null, wide = false, perms = null }) {
   const item = ([href, label, key]) => {
     const n = badges[key];
     return `<li><a href="${href}"${active === key ? ' aria-current="page"' : ''}><span>${esc(label)}</span>${n ? `<span class="count" aria-label="${n} чакащи">${n}</span>` : ''}</a></li>`;
   };
-  const allowed = ([, , , need]) => !need || !perms || perms.has(need);
+  perms ??= permissionsOf(user);
+  const allowed = ([, , , need]) => !need || perms.has(need);
   const nav = NAV_GROUPS.map(([group, items]) => {
     const vis = items.filter(allowed);
     return vis.length ? `<li class="nav-group"><span class="nav-h">${esc(group)}</span><ul class="nav">${vis.map(item).join('')}</ul></li>` : '';
@@ -77,7 +97,7 @@ export function layout({ title, body, user, csrf, active, scripts = [], badges =
     </div>
   </aside>
   <main id="main" class="content" tabindex="-1">
-${body}
+${gateByPermission(body, perms)}
   </main>
 </div>
 ${data ? `<script type="application/json" id="page-data">${jsonForHtml(data)}</script>` : ''}

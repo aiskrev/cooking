@@ -43,7 +43,7 @@ export function registerLifecycle(app, ctx) {
     const thumb = (r, cls = 'thumb') => (r.cover ? `<img class="${cls}" loading="lazy" src="/admin/media/thumb/${esc(r.slug)}/${esc(r.cover)}" alt="">` : `<span class="${cls}" aria-hidden="true"></span>`);
     const btn = (act, label, extra = '') => `<button type="button" class="btn small ghost" data-act="${act}"${extra}>${esc(label)}</button>`;
     const actions = (r) => `<div class="btn-row rc-actions" data-slug="${esc(r.slug)}" data-title="${esc(r.title)}">
-<a class="btn small" href="/admin/recipes/${esc(r.slug)}/edit">Редактирай</a>
+<a class="btn small" href="/admin/recipes/${esc(r.slug)}/edit">${perms.has('recipes.write') ? 'Редактирай' : 'Отвори'}</a>
 <a class="btn small ghost" href="/admin/recipes/${esc(r.slug)}/edit#photos">Снимки</a>
 <a class="btn small ghost" href="/admin/recipes/${esc(r.slug)}/preview" target="_blank" rel="noopener">Преглед</a>
 ${perms.has('recipes.write') ? btn('move', 'Премести') + btn('dup', 'Дублирай') : ''}

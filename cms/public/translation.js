@@ -17,8 +17,17 @@ const STATUS_OPTIONS = [
   ['published', 'Публикуван (английската страница се показва при следващото публикуване на сайта)'],
 ];
 
-window.addEventListener('beforeunload', (e) => { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
-const mark = () => { dirty = true; };
+window.addEventListener('beforeunload', (e) => { if (dirty || terms.size) { e.preventDefault(); e.returnValue = ''; } });
+let edits = 0, busy = false;
+const mark = () => { edits++; dirty = true; };
+// въведени, но още незаписани английски етикети за речника – не бива да се губят при прерисуване или при „Запази превода“
+const terms = new Map();
+const termKey = (u) => JSON.stringify([u.group, u.value]);
+async function saveTerm(key) {
+  const [group, value] = JSON.parse(key);
+  await api('/admin/api/taxonomy/translate', { json: { group, value, label: terms.get(key) ?? '' } });
+  terms.delete(key);
+}
 
 // ---- Подготовка на текста за редактиране (всички полета от оригинала да имат място) ----
 function initPayload() {
@@ -70,8 +79,17 @@ async function load() {
 }
 
 function applyModel(m) { M = m; render(); }
+// обновява състоянието и проверките, без да изхвърля незаписания превод (и без да приема чуждо време на файла – конфликтът остава видим)
+async function refresh() {
+  if (!dirty) return load();
+  const mtime = M.translation?.mtime;
+  const keep = { status: document.getElementById('tr-status')?.value, reviewed: !!document.getElementById('tr-reviewed')?.checked };
+  try { M = await api(`/admin/api/recipes/${P.slug}/translation`, { method: 'GET' }); } catch (e) { toast(e.message, true); return; }
+  if (M.translation && mtime !== undefined) M.translation.mtime = mtime;
+  render(keep);
+}
 
-function render() {
+function render(keep) {
   root.replaceChildren();
   const info = M.info;
   if (!M.translation) {
@@ -79,10 +97,10 @@ function render() {
       el('h2', {}, 'Още няма превод на английски'),
       el('p', {}, 'Чернова на превода ще копира структурата на рецептата (съставки, стъпки, снимки, числа и категории). Текстовете остават празни, докато ги въведете. Преводът не се публикува, докато не го маркирате като „Публикуван“ и не публикувате сайта.'),
       el('button', { class: 'btn', type: 'button', onclick: createSkeleton }, 'Създай чернова на превода')));
+    lockIfReadOnly();
     return;
   }
-  initPayload();
-  dirty = false;
+  if (!keep) { initPayload(); dirty = false; }
 
   // --- състояние и проверка ---
   const status = el('div', { class: 'card', 'aria-labelledby': 'tr-h-status' }, el('h2', { id: 'tr-h-status' }, 'Състояние на превода'),
@@ -101,10 +119,14 @@ function render() {
   if (info.unmapped.length) {
     status.append(el('div', { class: 'notice warn' }, el('strong', {}, 'Липсват английски етикети в речника: '), 'добавете ги, за да може преводът да се публикува.'));
     for (const u of info.unmapped) {
+      const key = termKey(u);
       const inp = el('input', { type: 'text', maxlength: 120, 'aria-label': `Английски етикет за „${u.value}“` });
+      inp.value = terms.get(key) ?? '';
+      inp.addEventListener('input', () => { if (inp.value.trim()) terms.set(key, inp.value); else terms.delete(key); }); // пазят се отделно от текста на превода
       status.append(el('div', { class: 'tr-term' }, el('span', { lang: 'bg' }, `${u.group}: „${u.value}“ →`), inp,
         el('button', { class: 'btn small secondary', type: 'button', onclick: async () => {
-          try { await api('/admin/api/taxonomy/translate', { json: { group: u.group, value: u.value, label: inp.value } }); toast('Етикетът е записан.'); await load(); } catch (e) { toast(e.message, true); }
+          if (!terms.has(key)) { toast('Въведете английски етикет.', true); inp.focus(); return; }
+          try { await saveTerm(key); toast('Етикетът е записан.'); await refresh(); } catch (e) { toast(e.message, true); }
         } }, 'Запази етикета')));
     }
   }
@@ -189,8 +211,10 @@ function render() {
   // --- запис ---
   const meta = M.translation.meta;
   const sel = el('select', { id: 'tr-status' }, STATUS_OPTIONS.map(([v, l]) => el('option', { value: v }, l)));
-  sel.value = meta.status ?? 'draft';
-  const rev = el('input', { type: 'checkbox', id: 'tr-reviewed' }); rev.checked = !!meta.reviewed;
+  sel.value = keep?.status ?? meta.status ?? 'draft';
+  sel.addEventListener('change', mark);
+  const rev = el('input', { type: 'checkbox', id: 'tr-reviewed' }); rev.checked = keep?.reviewed ?? !!meta.reviewed;
+  rev.addEventListener('change', mark);
   const saveBtn = el('button', { class: 'btn', type: 'button', onclick: () => save(sel.value, rev.checked) }, 'Запази превода');
   if (P.building) { saveBtn.disabled = true; }
   root.append(el('div', { class: 'card tr-save' },
@@ -199,6 +223,13 @@ function render() {
     el('label', { class: 'check' }, rev, 'Преводът е прегледан от автора (скрива бележката „преведено с помощта на ИИ“ на английската страница)'),
     el('div', { class: 'btn-row' }, saveBtn, el('a', { class: 'btn ghost', href: `/admin/recipes/${encodeURIComponent(P.slug)}/preview?lang=en`, target: '_blank', rel: 'noopener' }, 'Преглед на английската версия')),
     P.building ? el('p', { class: 'notice warn' }, 'Тече публикуване на сайта – записът е временно заключен.') : null));
+  lockIfReadOnly();
+}
+// роля без право за превод: всичко се вижда, нищо не се редактира
+function lockIfReadOnly() {
+  if (P.can?.translate !== false) return;
+  const fs = el('fieldset', { class: 'ro', disabled: true }, ...root.childNodes);
+  root.append(el('div', { class: 'notice', role: 'status' }, 'Само за преглед: ролята ви не позволява редакция на превода.'), fs);
 }
 
 // ---- Действия ----
@@ -208,16 +239,22 @@ async function createSkeleton() {
 }
 
 async function approve() {
+  if (dirty) { toast('Първо запазете промените в превода – потвърждаването презарежда текста.', true); return; }
   if (!(await confirmDialog('Преводът остава верен, въпреки промените в оригинала?', { ok: 'Да, актуален е' }))) return;
   try { applyModel(await api(`/admin/api/recipes/${P.slug}/translation/approve`, { json: {} })); toast('Преводът е отбелязан като актуален.'); }
   catch (e) { toast(e.message, true); }
 }
 
 async function save(status, reviewed) {
+  if (busy) return;
+  busy = true;
+  const at = edits;
   try {
+    for (const key of [...terms.keys()]) await saveTerm(key); // първо етикетите – преводът се сглобява с тях
     const m = await api(`/admin/api/recipes/${P.slug}/translation`, { method: 'PUT', json: { payload: pay, status, reviewed, expectedMtime: M.translation?.mtime } });
     dirty = false; toast(status === 'published' ? 'Преводът е запазен като публикуван. Публикувайте сайта, за да се покаже.' : 'Преводът е запазен.');
-    applyModel(m);
+    // писаното по време на записа не се презаписва с отговора: формата остава, взема се само новото време на файла
+    if (edits === at) applyModel(m); else { M = m; dirty = true; toast('Запазено. След записа има нови промени – запазете отново.'); }
   } catch (e) {
     if (e instanceof ApiError && e.data?.conflict) {
       if (await confirmDialog('Преводът е променен от друго място. Да презапиша ли с вашата версия?', { ok: 'Презапиши', danger: true })) {
@@ -227,7 +264,7 @@ async function save(status, reviewed) {
     }
     const list = e.data?.errors?.length ? ` (${e.data.errors.slice(0, 3).join('; ')}${e.data.errors.length > 3 ? ' …' : ''})` : '';
     toast(e.message + list, true);
-  }
+  } finally { busy = false; }
 }
 
 load();

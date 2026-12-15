@@ -106,6 +106,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
 
   // ---------- Действия (всяко – с отмяна) ----------
   function setOrder(order, { record = true, msg = '' } = {}) {
+    if (S.readonly) return; // само за преглед (клавиатура и влачене не променят реда)
     const before = current();
     if (same(order, before)) return;
     if (record) { past.push({ type: 'order', before, after: order }); future.length = 0; }
@@ -138,6 +139,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
 
   /** Изтриване (в кошчето). Обикновена снимка – без въпрос, с „Отмени“; заглавна, свързана със стъпка или група – с ясно потвърждение. */
   async function trash(files) {
+    if (S.readonly) return;
     files = current().filter((f) => files.includes(f));
     if (!files.length) return;
     const roles = files.map(roleOf);
@@ -290,7 +292,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     d.append(
       el('div', { class: 'vw-top' }, pos, el('div', { class: 'btn-row' }, B('−', () => z(1 / 1.5), { 'aria-label': 'Намали' }), B('По екрана', () => z(0)), B('+', () => z(1.5), { 'aria-label': 'Увеличи' }), B('✕ Затвори', close, { 'aria-label': 'Затвори (Esc)' }))),
       el('div', { class: 'vw-body' }, B('‹', () => { i--; show(); }, { class: 'vw-nav', 'aria-label': 'Предишна снимка' }), stage, B('›', () => { i++; show(); }, { class: 'vw-nav', 'aria-label': 'Следваща снимка' })),
-      el('div', { class: 'vw-bottom' }, cap, el('div', { class: 'btn-row' }, bCover,
+      el('div', { class: 'vw-bottom' }, cap, S.readonly ? null : el('div', { class: 'btn-row' }, bCover,
         B('Премести…', async () => { const p = await promptDialog(`Нова позиция (1–${current().length}):`, String(i + 1), { ok: 'Премести', label: 'Позиция', type: 'number' }); const n = parseInt(p, 10); if (n >= 1) { const f = current()[i]; moveGroup([f], n - 1); i = current().indexOf(f); show(); } }),
         onRotate ? B('⟲', async () => { await onRotate(current()[i], -90); S.v = Date.now(); show(); }, { 'aria-label': 'Завърти наляво', title: 'Завърти наляво' }) : null,
         onRotate ? B('⟳ Завърти', async () => { await onRotate(current()[i], 90); S.v = Date.now(); show(); }, { 'aria-label': 'Завърти надясно', title: 'Завърти надясно' }) : null,
@@ -498,8 +500,14 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
   // маркерът е тънка лента в абсолютна позиция – не заема клетка в мрежата, затова картите не се разместват под показалеца
   const marker = el('li', { class: 'vmarker', 'aria-hidden': 'true' });
   let ghost = null;
+  // само за преглед: без влачене и промени, но снимката се отваря на цял екран
+  grid.addEventListener('click', (e) => {
+    const li = S.readonly && e.target.closest('.vimg') && e.target.closest('.vcard');
+    if (li) viewer(li.dataset.file);
+  });
   grid.addEventListener('pointerdown', (e) => {
     const li = e.target.closest('.vcard'); if (!li) return;
+    if (S.readonly) return;
     if (e.target.closest('button:not(.vhandle), input, a, select, textarea, label')) return; // бутоните и отметката не започват влачене
     if (e.pointerType === 'mouse' && e.button !== 0) return;
     const onHandle = !!e.target.closest('.vhandle'); const onImg = !!e.target.closest('.vimg');

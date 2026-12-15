@@ -3,16 +3,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { bodyLimit } from 'hono/body-limit';
 import {
-  slugs, readRecipe, normalize, validate, writeRecipe, recordRevision, listRevisions, getRevision, listPhotoFiles, photoDir, contentHash, vocabulary, PUBLICATIONS, PLACEHOLDER_ALT, SLUG_RE,
+  slugs, readRecipe, normalize, validate, writeRecipe, recordRevision, listRevisions, getRevision, listPhotoFiles, photoDir, contentHash, vocabulary, PUBLICATIONS, PLACEHOLDER_ALT, SLUG_RE, sameOnDisk,
 } from '../lib/recipes.mjs';
 import { processUpload, trashPhoto, restoreFromTrash, applyCrop, applyRotation } from '../lib/media.mjs';
 import { startBuild, activateRelease, runningJob, readLogTail } from '../lib/publish.mjs';
 import { moderate, adminReply, blockActorOf, unblockActor, dismissReports, setRatingStatus } from '../lib/community.mjs';
 import { startTotpSetup, enableTotp, disableTotp, changePassword, verifyPassword, destroyOtherSessions, checkSecondFactor } from '../lib/auth.mjs';
 import { slugify, moveSync } from '../lib/util.mjs';
-import { forgetCategory } from '../lib/categories.mjs';
+import { renameCategory } from '../lib/categories.mjs';
 import { photoModel, applyLayout, layoutFromRevision, layoutRevisions } from '../lib/photos.mjs';
-import { translationInfo, createSkeleton, saveTranslation, approveCurrent, setTranslationStatus, afterSourceSaved, saveTaxonomyTerm, readTranslation, writeTranslation, taxonomy } from '../lib/translations.mjs';
+import { translationInfo, createSkeleton, saveTranslation, approveCurrent, setTranslationStatus, afterSourceSaved, saveTaxonomyTerm, readTranslation, writeTranslation, taxonomy, sameTranslation } from '../lib/translations.mjs';
 import { extractSource, extractEnglishPayload } from '../../scripts/lib/translation.mjs';
 import { clearWorkflow } from '../lib/workflow.mjs';
 import { qrSvg } from '../lib/qr.mjs';
@@ -66,11 +66,17 @@ export function registerApi(app, ctx) {
     const bz = busy(c); if (bz) return bz;
     const [r, e] = loadOr404(c); if (e) return e;
     const input = await json(c); if (!input?.data) return err(c, 400, 'Липсват данни.');
-    if (typeof input.expectedMtime === 'number' && Math.abs(input.expectedMtime - r.mtime) > 1 && !input.force) {
-      return err(c, 409, 'Рецептата е променена от друго място, откакто сте я отворили. Презаредете, за да не загубите чужда промяна.', { conflict: true, mtime: r.mtime });
-    }
+    const stale = typeof input.expectedMtime === 'number' && Math.abs(input.expectedMtime - r.mtime) > 1 && !input.force;
     const d = normalize({ ...input.data, publication: r.data.publication ?? 'published', date: input.data.date || r.data.date }, r.data);
     d.date = String(r.data.date ?? d.date).slice(0, 10);
+    if (stale) {
+      // същото съдържание вече е записано (повторен опит): това не е чужда промяна – не се пише втори път и не се създава ревизия
+      if (!sameOnDisk(ctx, r.slug, d, input.body === undefined ? r.body : String(input.body))) {
+        return err(c, 409, 'Рецептата е променена от друго място, откакто сте я отворили. Презаредете, за да не загубите чужда промяна.', { conflict: true, mtime: r.mtime });
+      }
+      const cur = validate(ctx, r.slug, d);
+      return c.json({ ok: true, unchanged: true, rev: listRevisions(ctx, r.slug)[0]?.rev ?? null, mtime: r.mtime, warnings: cur.warnings, publishBlockers: cur.publishBlockers, hash: contentHash(ctx, r.slug) });
+    }
     const v = validate(ctx, r.slug, d);
     if (v.errors.length) return err(c, 422, 'Рецептата има грешки.', { errors: v.errors });
     const body = input.body === undefined ? r.body : String(input.body);
@@ -163,6 +169,7 @@ export function registerApi(app, ctx) {
     const input = await json(c); if (!input?.payload || typeof input.payload !== 'object') return err(c, 400, 'Липсва текст на превода.');
     const cur = readTranslation(ctx, r.slug);
     if (cur && typeof input.expectedMtime === 'number' && Math.abs(input.expectedMtime - cur.mtime) > 1 && !input.force) {
+      if (sameTranslation(ctx, r.slug, r, { payload: input.payload, status: String(input.status ?? 'draft'), reviewed: !!input.reviewed })) return c.json({ ok: true, unchanged: true, ...trModel(r) });
       return err(c, 409, 'Преводът е променен от друго място, откакто сте го отворили. Презаредете, за да не загубите чужда промяна.', { conflict: true, mtime: cur.mtime });
     }
     const x = saveTranslation(ctx, r.slug, r, { payload: input.payload, status: String(input.status ?? 'draft'), reviewed: !!input.reviewed }, who(c).id);
@@ -361,6 +368,7 @@ export function registerApi(app, ctx) {
     const t = String(to ?? '').trim();
     if (!['category', 'tag', 'method'].includes(kind) || !from || !t) return err(c, 400, 'Невалидна заявка.');
     let changed = 0;
+    const merging = kind === 'category' && vocabulary(ctx).categories.some((c) => c.name === t); // преди преместването на рецептите
     // новото българско име наследява английския етикет на старото (иначе преводите губят категорията/етикета)
     { const group = kind === 'category' ? 'category' : kind === 'tag' ? 'tag' : 'method'; const lbl = taxonomy(ctx)[group]?.[from]; if (lbl && !(t in taxonomy(ctx)[group])) saveTaxonomyTerm(ctx, group, t, lbl); }
     for (const s of slugs(ctx)) {
@@ -377,7 +385,7 @@ export function registerApi(app, ctx) {
       afterSourceSaved(ctx, s, d, r.body, who(c).id);
       changed++;
     }
-    if (kind === 'category') forgetCategory(ctx, from); // слятата празна категория не се връща като „нова“
+    if (kind === 'category') renameCategory(ctx, from, t, { merging }); // празна категория не изчезва при преименуване; слятата не се връща като „нова“
     ctx.audit(who(c).email, 'taxonomy.rename', kind, { from, to: t, changed }, c.get('ip'));
     return c.json({ ok: true, changed, vocabulary: vocabulary(ctx) });
   });

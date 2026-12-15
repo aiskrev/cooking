@@ -224,6 +224,11 @@ export function writeRecipe(ctx, slug, d, body = '') {
   fs.renameSync(tmp, target);
 }
 
+/** Вярно, ако на диска вече е точно това съдържание (повторно изпратен запис – напр. след изгубен отговор или двойно щракване). */
+export function sameOnDisk(ctx, slug, d, body = '') {
+  try { return fs.readFileSync(path.join(dirOf(ctx, slug), 'index.md'), 'utf8') === serialize(d, body); } catch { return false; }
+}
+
 // ---------- Ревизии ----------
 export function recordRevision(ctx, slug, action, data, body, userId) {
   return ctx.db.tx(() => {

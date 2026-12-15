@@ -91,7 +91,7 @@ ${table(['Кухня (BG)', 'English', 'Регион', 'Родител', 'Рец
     ]), 'Няма кухни.')}</section>
 ${canWrite ? `<section class="card"><h2>Нова кухня</h2>
 <form data-json-form action="/admin/api/cuisines" data-success="Кухнята е добавена. Задайте я на рецепти от редактора." data-reload style="max-width:520px">
-  <div class="field"><label for="cu-id">Идентификатор (латиница, напр. greek)</label><input id="cu-id" name="id" required pattern="[a-z][a-z0-9-]*" maxlength="40"></div>
+  <div class="field"><label for="cu-id">Идентификатор (латиница, напр. greek)</label><input id="cu-id" name="id" required pattern="[a-z][a-z0-9\\-]*" maxlength="40"></div>
   <div class="field"><label for="cu-bg">Име на български</label><input id="cu-bg" name="bg" required maxlength="60"></div>
   <div class="field"><label for="cu-en">Name in English</label><input id="cu-en" name="en" required maxlength="60"></div>
   <div class="field"><label for="cu-region">Регион</label><select id="cu-region" name="region">${Object.entries(regions).map(([k, v]) => opt(k, v[0], 'europe')).join('')}</select></div>
