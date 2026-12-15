@@ -1,15 +1,11 @@
-/* Администрация – същата палитра като сайта (слонова кост, въглен, бордо, мед); шрифтовете идват от /fonts/ на сайта. */
-@font-face { font-family: 'Lora'; src: url('/fonts/lora-cyrillic-wght-normal.woff2') format('woff2'); font-weight: 400 700; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-@font-face { font-family: 'Lora'; src: url('/fonts/lora-latin-wght-normal.woff2') format('woff2'); font-weight: 400 700; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+20AC; }
-@font-face { font-family: 'Source Sans 3'; src: url('/fonts/source-sans-3-cyrillic-wght-normal.woff2') format('woff2'); font-weight: 200 900; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-@font-face { font-family: 'Source Sans 3'; src: url('/fonts/source-sans-3-latin-wght-normal.woff2') format('woff2'); font-weight: 200 900; font-display: swap; unicode-range: U+0000-00FF, U+2000-206F, U+20AC; }
+/* Администрация – същата палитра като сайта (слонова кост, въглен, бордо, мед); шрифтът е Arial, както на сайта. */
 
 :root {
   --bg: #faf6ef; --surface: #fffdf9; --surface-2: #f3ede2; --ink: #26221f; --muted: #6b625a; --line: #e2d9ca;
   --accent: #7b1e2d; --accent-ink: #fff; --copper: #b0703a; --olive: #566033;
   --ok: #2f6b3a; --ok-bg: #e5f1e3; --warn: #8a5a00; --warn-bg: #fbf0d3; --bad: #a3262f; --bad-bg: #fae3e3; --info-bg: #e8eef5;
   --radius: 10px; --shadow: 0 1px 2px rgba(38,34,31,.08), 0 6px 18px rgba(38,34,31,.06);
-  --font: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif; --serif: 'Lora', Georgia, serif;
+  --font: Arial, Helvetica, sans-serif; --font-head: Arial, Helvetica, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
@@ -22,7 +18,7 @@
 * { box-sizing: border-box; }
 html { font-size: 16px; }
 body.admin { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.55 var(--font); font-feature-settings: 'locl' 0; }
-h1, h2, h3 { font-family: var(--serif); line-height: 1.2; margin: 0 0 .5em; }
+h1, h2, h3 { font-family: var(--font-head); line-height: 1.2; margin: 0 0 .5em; }
 h1 { font-size: 1.75rem; } h2 { font-size: 1.25rem; } h3 { font-size: 1.05rem; }
 a { color: var(--accent); } a:hover { text-decoration-thickness: 2px; }
 :focus-visible { outline: 3px solid var(--copper); outline-offset: 2px; border-radius: 4px; }
@@ -35,7 +31,7 @@ a { color: var(--accent); } a:hover { text-decoration-thickness: 2px; }
 /* Рамка */
 .shell { display: grid; grid-template-columns: 248px 1fr; min-height: 100vh; }
 .side { background: var(--surface); border-right: 1px solid var(--line); padding: 1.25rem 1rem; position: sticky; top: 0; height: 100vh; overflow: auto; display: flex; flex-direction: column; gap: 1rem; }
-.brand { font-family: var(--serif); font-weight: 600; font-size: 1.05rem; text-decoration: none; color: var(--ink); display: block; line-height: 1.25; }
+.brand { font-family: var(--font-head); font-weight: 600; font-size: 1.05rem; text-decoration: none; color: var(--ink); display: block; line-height: 1.25; }
 .brand small { display: block; font: 400 .8rem var(--font); color: var(--muted); }
 .nav { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
 .nav a { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .55rem .75rem; border-radius: 8px; color: var(--ink); text-decoration: none; min-height: 44px; }
@@ -208,7 +204,7 @@ body.gal-dragging .gcard { cursor: grabbing; }
 
 /* ---------- v5: визуална галерия ---------- */
 .gal-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1rem; margin: .5rem 0 .75rem; }
-.gal-count { font-family: var(--serif); font-size: 1.05rem; }
+.gal-count { font-family: var(--font-head); font-size: 1.05rem; }
 .gal-save { display: inline-flex; align-items: center; gap: .35rem; font-size: .875rem; padding: .2rem .65rem; border-radius: 999px; background: var(--ok-bg); color: var(--ok); }
 .gal-save::before { content: '✓'; font-weight: 700; }
 .gal-save[data-state='saving'] { background: var(--info-bg); color: var(--ink); } .gal-save[data-state='saving']::before { content: '…'; }
