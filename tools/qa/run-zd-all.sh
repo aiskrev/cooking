@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # §37 Gate 9: едно пълно изпълнение на всички проверки на администрацията върху чисти изолирани среди (три паралелни ленти,
-# всеки сценарий започва от нови томове). Употреба: bash tools/qa/run-zd-all.sh <номер на изпълнението>
+# всеки сценарий започва от нови томове). Полетата (zd-fields-e2e) се изпълняват поотделно за всяка роля: собственик, администратор,
+# редактор, редактор с право за публикуване, преводач, модератор, наблюдател (по една чиста среда за всяка). Употреба: bash tools/qa/run-zd-all.sh <номер на изпълнението>
 set -uo pipefail
 cd "$(dirname "$0")/../.."
 export MSYS_NO_PATHCONV=1 CMS_TEST_IMAGE="${CMS_TEST_IMAGE:-recipes-cms:v6qa}"
@@ -16,7 +17,9 @@ lane1() { export QA_OUT=$D/l1 QA_PREFIX=acs-qa2 QA_PORT=3110 QA_SITE_PORT=3111; 
   step 1 forms bash tools/qa/run-zd-e2e.sh zd-forms-e2e.mjs
   step 1 ops bash tools/qa/run-zd-e2e.sh zd-ops-e2e.mjs
   step 1 a11y-mobile bash tools/qa/run-zd-e2e.sh v6-a11y-mobile.mjs
-  step 1 fields bash tools/qa/run-zd-e2e.sh zd-fields-e2e.mjs
+  step 1 fields env ROLE=owner bash tools/qa/run-zd-e2e.sh zd-fields-e2e.mjs
+  step 1 fields-viewer env ROLE=viewer bash tools/qa/run-zd-e2e.sh zd-fields-e2e.mjs
+  step 1 fields-moderator env ROLE=moderator bash tools/qa/run-zd-e2e.sh zd-fields-e2e.mjs
   bash tools/qa/v6-env.sh down >/dev/null 2>&1; }
 lane2() { export QA_OUT=$D/l2 QA_PREFIX=acs-qa5 QA_PORT=3140 QA_SITE_PORT=3141; mkdir -p $QA_OUT
   step 2 scenario-a bash tools/qa/run-zd-e2e.sh zd-scenario-a-e2e.mjs
@@ -29,6 +32,10 @@ lane3() { export QA_OUT=$D/l3 QA_PREFIX=acs-qa6 QA_PORT=3150 QA_SITE_PORT=3151; 
   step 3 v6-bulk bash tools/qa/run-zd-e2e.sh v6-bulk-e2e.mjs
   step 3 scenario-ef-restart env RESTART_PHASE=zd-scenario-ef-e2e.mjs bash tools/qa/run-zd-e2e.sh zd-scenario-ef-e2e.mjs
   step 3 gallery-v5 bash tools/qa/run-v5-gallery.sh 1
+  step 3 fields-admin env ROLE=admin bash tools/qa/run-zd-e2e.sh zd-fields-e2e.mjs
+  step 3 fields-editor env ROLE=editor bash tools/qa/run-zd-e2e.sh zd-fields-e2e.mjs
+  step 3 fields-editorpub env ROLE=editorpub bash tools/qa/run-zd-e2e.sh zd-fields-e2e.mjs
+  step 3 fields-translator env ROLE=translator bash tools/qa/run-zd-e2e.sh zd-fields-e2e.mjs
   bash tools/qa/v6-env.sh down >/dev/null 2>&1; }
 git rev-parse HEAD > "$D/sha.txt"; git status --short >> "$D/sha.txt"; date -u +%FT%TZ > "$D/started.txt"
 lane1 & lane2 & lane3 & wait
@@ -38,5 +45,5 @@ mkdir -p "$D/v5"; mv docs/admin/v5/evidence/v5-run1-*.png "$D/v5/" 2>/dev/null; 
 git checkout -q -- docs/admin/v5/evidence
 sort "$D/summary.tsv" -o "$D/summary.tsv"; cat "$D/summary.tsv"
 grep -q "	FAIL	" "$D/summary.tsv" && { echo "ИЗПЪЛНЕНИЕ $N: ИМА НЕУСПЕХИ"; exit 1; }
-[ "$(wc -l < "$D/summary.tsv")" -eq 13 ] || { echo "ИЗПЪЛНЕНИЕ $N: липсват стъпки"; exit 1; }
-echo "ИЗПЪЛНЕНИЕ $N: ЧИСТО (13/13)"
+[ "$(wc -l < "$D/summary.tsv")" -eq 19 ] || { echo "ИЗПЪЛНЕНИЕ $N: липсват стъпки"; exit 1; }
+echo "ИЗПЪЛНЕНИЕ $N: ЧИСТО (19/19)"

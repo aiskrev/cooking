@@ -40,16 +40,35 @@ def nlabel(s):
   s = re.sub(r'Съставка \([^)]*\)', 'Съставка', s)                                # количеството в етикета идва от данните
   s = re.sub(r'^(Ред на|Родител на|Корица на) .*', r'\1 *', s)                      # един и същ контрол на всеки ред категория
   return re.sub(r'\s+', ' ', re.sub(r'\d+', '#', re.sub(r'qa-[a-z0-9-]+', 'qa-*', s))).strip()[:60]
-COVERED = []
-for f in glob.glob(os.path.join(ROOT, os.environ.get('FIELDS_JSON', 'qa-output/zd-clean/run3/*/fields-run*.json'))):
-  COVERED += [(npage(x['page']), nlabel(x['label'])) for x in json.load(open(f, encoding='utf8'))['covered']]
-def field_proof(page, label):
+# Покритие на полетата по (роля, страница, етикет): доказателствата са файловете fields-run*.json от zd-fields-e2e.mjs (ROLE=…), всеки
+# записан със своята роля. Поле за роля, която не го е изпълнила, не се брои. Файл без роля (стар формат) е от собственика.
+# Вид: ''/rw – попълнено, записано, презаредено, сравнено; readonly – неактивно за ролята и записът е отказан (403); view – поле за преглед.
+COVERED = collections.defaultdict(list)   # (роля, страница) -> [(етикет, вид)]
+def latest_fields():   # без FIELDS_JSON: най-новото изпълнение на run-zd-all.sh, което има доказателства за полетата
+  runs = sorted({os.path.dirname(os.path.dirname(f)) for f in glob.glob(os.path.join(ROOT, 'qa-output', 'zd-clean', 'run*', '*', 'fields-run*.json'))},
+                key=lambda d: int(re.sub(r'\D', '', os.path.basename(d)) or 0))
+  return os.path.join(os.path.relpath(runs[-1], ROOT), '*', 'fields-run*.json') if runs else 'qa-output/zd-clean/run3/*/fields-run*.json'
+for f in glob.glob(os.path.join(ROOT, os.environ.get('FIELDS_JSON') or latest_fields())):
+  d = json.load(open(f, encoding='utf8'))
+  for x in d['covered']:
+    COVERED[(x.get('role') or d.get('role') or 'owner', npage(x['page']))].append((nlabel(x['label']), x.get('mode') or 'rw'))
+FIELD_MODE_TEXT = {
+  'rw': 'zd-fields-e2e.mjs (роля {role}: попълване, запис, презареждане, сравнение)',
+  'readonly': 'zd-fields-e2e.mjs (роля {role}: само за четене – полето е неактивно и сървърът отказва записа с 403)',
+  'view': 'zd-fields-e2e.mjs (роля {role}: поле за преглед – смяната му обновява прегледа, не записва)',
+}
+def field_proof(role, page, label):
+  """(доказателство, вид) или (None, None). Само изпълнение със СЪЩАТА роля се брои."""
   p, l = npage(page), nlabel(label)
-  for cp, cl in COVERED:
-    if cp == p and (cl == l or (len(cl) > 8 and (l.startswith(cl) or cl.startswith(l)))): return 'zd-fields-e2e.mjs (попълване, запис, презареждане)'
-  for pat, lp, t in FIELD_EVIDENCE:
-    if re.search(pat, page.split('?')[0]) and re.search(lp, label): return t
-  return None
+  for cl, mode in COVERED.get((role, p), []):
+    if cl == l or (len(cl) > 8 and (l.startswith(cl) or cl.startswith(l))): return FIELD_MODE_TEXT[mode].format(role=role), mode
+  # нова рецепта няма снимки: изборът „Снимка към стъпка“ има само „без снимка“, смяната му е проверена на редактора със същата роля
+  if re.search(r'/recipes/new$', page) and l.startswith('Снимка към стъпка') and any(cl == l and m == 'rw' for cl, m in COVERED.get((role, '/admin/recipes/qa-*/edit'), [])):
+    return 'zd-fields-e2e.mjs (роля %s: на нова рецепта няма снимки, изборът има само „без“; смяната е проверена на редактора със същата роля)' % role, 'rw'
+  if role == 'owner':   # сценариите по-долу се изпълняват с профила на собственика
+    for pat, lp, t in FIELD_EVIDENCE:
+      if re.search(pat, page.split('?')[0]) and re.search(lp, label): return t, 'rw'
+  return None, None
 # Действия: PASS само за (страница, контрола), за които конкретен сценарий натиска контролата и проверява резултата, и само за
 # ролята, с която сценарият се изпълнява (собственик). Всичко друго остава NOT VERIFIED, дори да е натиснато при обхода.
 EV = {
@@ -89,6 +108,17 @@ def action_proof(page, label):
   for pat, lp, key in ACTION_EVIDENCE:
     if re.search(pat, path) and re.search(lp, label): return EV[key]
   return None
+FIELD_REASONS = [  # (етикет, причина) за полетата, които тестът по роли не обхваща
+  (r'^Name in English$', 'английското име не се показва никъде в администрацията, записът му не може да се прочете обратно през интерфейса (въвеждането е проверено само за българското)'),
+  (r'^Избор на снимки|^Позволи и вече качени', 'качване на файл: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено'),
+  (r'^Върни подредба от историята', 'връщане на подредба от историята: проверено само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнено'),
+  (r'^(Размер на снимките|Изрязване на миниатюрите)', 'настройка на изгледа на галерията: проверена само за собственика (e2e-v5-gallery.mjs); за тази роля не е изпълнена'),
+]
+def field_reason(role, r, mode):
+  lab = r['label'].strip()
+  for pat, why in FIELD_REASONS:
+    if re.search(pat, lab): return why + (' (полето е неактивно на тази страница по замисъл и неактивното състояние не е проверено поведенчески)' if r.get('disabled') else '')
+  return 'попълване и запис не са проверени за тази роля/състояние'
 def classify(role, r, links):
   k, res, lab = r['kind'], r.get('result'), r['label'].strip()
   if k == 'link':
@@ -99,9 +129,9 @@ def classify(role, r, links):
     return ('PASS', f'отваря се ({st}) при обхода с тази роля') if st < 400 else ('FAIL', f'отговор {st}')
   owner = role == 'owner'
   if k == 'field':
-    t = field_proof(r['page'], lab)
-    if owner and t and not r.get('disabled'): return 'PASS', t
-    return 'NOT VERIFIED', 'попълване и запис не са проверени за тази роля/състояние'
+    t, mode = field_proof(role, r['page'], lab)
+    if t and (mode == 'readonly' or not r.get('disabled')): return 'PASS', t, mode
+    return 'NOT VERIFIED', field_reason(role, r, mode), None
   if res == 'http-error' and (res, lab) not in EXPECTED: return 'FAIL', 'грешка при натискане'
   t = action_proof(r['page'], lab)
   if owner and t: return 'PASS', 'натиска се и резултатът се проверява в ' + t
@@ -112,8 +142,8 @@ for f in sorted(sys.argv[1:]):
   d = json.load(open(f, encoding='utf8')); roles.append(d['role'])
   forb = sum(p['status'] in (403, 404) for p in d['pages'])
   for r in d['controls']:
-    st, why = classify(d['role'], r, d['links'])
-    rows.append((d['role'], r['page'], r['kind'], r['label'].strip()[:70] or r.get('title', '')[:70] or r['tag'], (r.get('data') or r.get('href') or '')[:60], st, why))
+    st, why, *rest = classify(d['role'], r, d['links'])
+    rows.append((d['role'], r['page'], r['kind'], r['label'].strip()[:70] or r.get('title', '')[:70] or r['tag'], (r.get('data') or r.get('href') or '')[:60], st, why, (rest[0] if rest else None) or ''))
 uniq = sorted(set(rows))
 by = collections.Counter(r[5] for r in uniq)
 total = len(uniq); passed = by['PASS']
@@ -125,6 +155,14 @@ md = [f'# Опис на контролите и матрица UI → backend �
 for ro in sorted(roles):
   c = collections.Counter(r[5] for r in uniq if r[0] == ro)
   md.append(f'| {ro} | {sum(c.values())} | {c["PASS"]} | {c["NOT VERIFIED"]} | {c["FAIL"]} |')
+md += ['', '## Полета по роли (вид на доказателството)\n',
+  'Полетата се броят по (роля, страница, етикет): поле за роля, която не го е изпълнила в `zd-fields-e2e.mjs`, не е PASS. „Запис“ = попълнено, записано, страницата презаредена, стойността сравнена; '
+  '„само за четене“ = ролята няма право за запис, полето е неактивно и сървърът отказва записа с 403; „преглед“ = поле, което не записва (смяната му е проверена върху прегледа).\n',
+  '| Роля | Полета | PASS запис | PASS само за четене | PASS преглед | NOT VERIFIED |', '|---|---|---|---|---|---|']
+for ro in sorted(roles):
+  fs_ = [r for r in uniq if r[0] == ro and r[2] == 'field']
+  m = collections.Counter(r[7] for r in fs_ if r[5] == 'PASS')
+  md.append(f'| {ro} | {len(fs_)} | {m["rw"]} | {m["readonly"]} | {m["view"]} | {sum(1 for r in fs_ if r[5] != "PASS")} |')
 md += ['', '## Непотвърдени и неуспешни (всички)\n', '| Роля | Страница | Вид | Контрола | Цел | Статус | Защо |', '|---|---|---|---|---|---|---|']
 md += [f'| {r[0]} | `{r[1]}` | {r[2]} | {r[3].replace("|", "/")} | `{r[4].replace("|", "/")}` | {r[5]} | {r[6]} |' for r in uniq if r[5] != 'PASS']
 md += ['', '## Пълна матрица (действия)\n', '| Роля | Страница | Контрола | Цел (endpoint / data) | Статус | Доказателство |', '|---|---|---|---|---|---|']
