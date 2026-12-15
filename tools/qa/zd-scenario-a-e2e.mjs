@@ -1,7 +1,7 @@
 // Сценарий A (§29): нова рецепта на български → 10 снимки → подредба, заглавна, герой → запис и презареждане → английски превод →
 // потвърждаване на остарял превод → преглед → публикуване → проверка на публичните BG и EN страници. Само срещу ИЗОЛИРАНАТА среда.
 import fs from 'node:fs';
-import { launch, newPage, login, expect, summary, BASE, makePng, publishAndWait } from './lib.mjs';
+import { launch, newPage, login, expect, summary, BASE, makePng, publishAndWait, expectApiErrors } from './lib.mjs';
 
 const SITE = process.env.SITE || 'http://host.docker.internal:3101';
 const OUT = process.env.OUT || '/out';
@@ -146,6 +146,7 @@ try {
   const bad = page.problems.filter((p) => !/404|woff2|favicon|Cross-Origin-Opener-Policy|Failed to load resource/i.test(p));
   expect(bad.length === 0, 'няма неочаквани грешки в конзолата' + (bad.length ? ': ' + bad.slice(0, 3).join(' | ') : ''));
 } catch (e) { expect(false, 'неочаквана грешка: ' + (e.stack || e).toString().split('\n').slice(0, 4).join(' ')); await shot('error'); }
+expectApiErrors([]);
 const failed = summary(`Сценарий A, изпълнение ${RUN}`);
 fs.writeFileSync(`${OUT}/a-run${RUN}.json`, JSON.stringify({ slug: SLUG, failed }, null, 1));
 await browser.close();

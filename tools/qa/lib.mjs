@@ -11,6 +11,14 @@ export function log(ok, msg) {
   results.push({ ok, msg });
   console.log((ok ? '  ✔ ' : '  ✘ ') + msg);
 }
+// всяка грешка (4xx/5xx) от административния API, от всички страници в сценария; сценарият изброява очакваните
+export const apiErrors = [];
+export function expectApiErrors(allowed = []) {
+  const bad = apiErrors.filter((e) => /^5/.test(e) || !allowed.some((re) => re.test(e)));
+  const list = [...new Set(apiErrors.map((e) => e.replace(/\?.*$/, '')))];
+  if (list.length) console.log('  грешки от API (всички): ' + list.join(' ; '));
+  expect(bad.length === 0, 'няма неочаквани грешки от API' + (bad.length ? ': ' + [...new Set(bad)].slice(0, 6).join(' ; ') : ''));
+}
 export function summary(title) {
   const failed = results.filter((r) => !r.ok);
   console.log(`\n${title}: ${results.length - failed.length}/${results.length} проверки са успешни`);
@@ -33,6 +41,7 @@ export async function newPage(browser, opts = {}) {
   page.problems = [];
   page.on('console', (m) => { if (['error', 'warning'].includes(m.type())) page.problems.push(`${m.type()}: ${m.text()}`); });
   page.on('pageerror', (e) => page.problems.push('pageerror: ' + e.message));
+  page.on('response', (r) => { if (r.status() >= 400 && r.url().includes('/admin/api/')) apiErrors.push(`${r.status()} ${r.request().method()} ${new URL(r.url()).pathname}`); });
   page.on('requestfailed', (r) => { if (!/ERR_ABORTED/.test(r.failure()?.errorText || '')) page.problems.push(`requestfailed: ${r.url()} ${r.failure()?.errorText}`); });
   page.on('response', (r) => { if (r.status() >= 400 && !r.url().includes('/api/') && r.status() !== 401 && r.status() !== 403 && r.status() !== 429) page.problems.push(`HTTP ${r.status()}: ${r.url()}`); });
   return { ctx, page };

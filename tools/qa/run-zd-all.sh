@@ -21,6 +21,7 @@ lane1() { export QA_OUT=$D/l1 QA_PREFIX=acs-qa2 QA_PORT=3110 QA_SITE_PORT=3111; 
 lane2() { export QA_OUT=$D/l2 QA_PREFIX=acs-qa5 QA_PORT=3140 QA_SITE_PORT=3141; mkdir -p $QA_OUT
   step 2 scenario-a bash tools/qa/run-zd-e2e.sh zd-scenario-a-e2e.mjs
   step 2 gallery-extra bash tools/qa/run-zd-e2e.sh zd-gallery-extra-e2e.mjs
+  step 2 destructive bash tools/qa/run-zd-e2e.sh zd-destructive-e2e.mjs
   step 2 v6-editor-lifecycle bash tools/qa/run-zd-e2e.sh "v6-editor-e2e.mjs v6-lifecycle-e2e.mjs"
   bash tools/qa/v6-env.sh down >/dev/null 2>&1; }
 lane3() { export QA_OUT=$D/l3 QA_PREFIX=acs-qa6 QA_PORT=3150 QA_SITE_PORT=3151; mkdir -p $QA_OUT
@@ -37,5 +38,5 @@ mkdir -p "$D/v5"; mv docs/admin/v5/evidence/v5-run1-*.png "$D/v5/" 2>/dev/null; 
 git checkout -q -- docs/admin/v5/evidence
 sort "$D/summary.tsv" -o "$D/summary.tsv"; cat "$D/summary.tsv"
 grep -q "	FAIL	" "$D/summary.tsv" && { echo "ИЗПЪЛНЕНИЕ $N: ИМА НЕУСПЕХИ"; exit 1; }
-[ "$(wc -l < "$D/summary.tsv")" -eq 12 ] || { echo "ИЗПЪЛНЕНИЕ $N: липсват стъпки"; exit 1; }
-echo "ИЗПЪЛНЕНИЕ $N: ЧИСТО (12/12)"
+[ "$(wc -l < "$D/summary.tsv")" -eq 13 ] || { echo "ИЗПЪЛНЕНИЕ $N: липсват стъпки"; exit 1; }
+echo "ИЗПЪЛНЕНИЕ $N: ЧИСТО (13/13)"

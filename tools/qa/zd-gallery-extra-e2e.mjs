@@ -1,7 +1,7 @@
 // Контролите, които обходът не достига (лентата след избор на снимки и свитият панел с описания): всяка се натиска и се проверява на сървъра.
 // Само срещу ИЗОЛИРАНАТА среда (v6-env.sh + zd-seed).
 import fs from 'node:fs';
-import { launch, newPage, login, expect, summary, BASE, makePng } from './lib.mjs';
+import { launch, newPage, login, expect, summary, BASE, makePng, expectApiErrors } from './lib.mjs';
 
 const OUT = process.env.OUT || '/out';
 const RUN = process.env.RUN || '1';
@@ -211,6 +211,7 @@ await section('06 връщане на по-стара подредба от ис
 
 const bad = page.problems.filter((p) => !/404|woff2|favicon|Cross-Origin-Opener-Policy|Failed to load resource/i.test(p));
 expect(bad.length === 0, 'няма неочаквани грешки в конзолата' + (bad.length ? ': ' + bad.slice(0, 3).join(' | ') : ''));
+expectApiErrors([]);
 const failed = summary(`Скрити контроли на галерията, изпълнение ${RUN}`);
 fs.writeFileSync(`${OUT}/gx-run${RUN}.json`, JSON.stringify({ failed }, null, 1));
 await browser.close();

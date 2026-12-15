@@ -1,7 +1,7 @@
 // §26/§31: всяко поле на формите се попълва през интерфейса, записва се, страницата се презарежда и стойностите се сравняват.
 // Филтрите се проверяват чрез адреса и запазената стойност. Само срещу ИЗОЛИРАНАТА среда (v6-env.sh + zd-seed).
 import fs from 'node:fs';
-import { launch, newPage, login, expect, summary, BASE } from './lib.mjs';
+import { launch, newPage, login, expect, summary, BASE, expectApiErrors } from './lib.mjs';
 
 const OUT = process.env.OUT || '/out';
 const RUN = process.env.RUN || '1';
@@ -219,8 +219,26 @@ await filters('филтри на библиотеката', '/admin/media/librar
 await filters('филтри на одита', '/admin/audit', 'main form[method=get]', 'main form[method=get] button', { '.': 'qa' });
 await filters('филтри на коментарите', '/admin/comments', 'main form[method=get]', 'main form[method=get] button', { '.': 'qa' });
 
+console.log('— филтрите връщат само съвпадащи записи');
+{
+  const apply = async (url, field, value, submit) => { await go(url); await page.locator(field).first().fill(value); await Promise.all([page.waitForLoadState('load'), page.locator(submit).first().click()]); await sleep(500); };
+  await apply('/admin/recipes', 'main form[method=get] input[type=search], main form[method=get] input[name=q]', 'qa-recipe-c', 'main form[method=get] [type=submit]');
+  let hrefs = await page.locator('main a[href$="/edit"]').evaluateAll((a) => [...new Set(a.map((x) => x.getAttribute('href')))]);
+  expect(hrefs.length >= 1 && hrefs.every((h) => h.includes('qa-recipe-c')), `търсенето в рецептите връща само съвпадащи (${hrefs.length})`);
+  await apply('/admin/media/library?view=list', 'form.lib-filters input[name=q]', 'qa-recipe-a', 'form.lib-filters [type=submit]');
+  const slugs = await page.locator('.lib-chk').evaluateAll((a) => a.map((x) => x.dataset.slug));
+  expect(slugs.length >= 1 && slugs.every((s) => s.startsWith('qa-recipe-a')), `търсенето в библиотеката връща само нейните снимки (${slugs.length})`);
+  await apply('/admin/audit', 'main input[name=action]', 'login', 'main form[method=get] button');
+  const rows = await page.locator('main table tbody tr').allInnerTexts();
+  expect(rows.length >= 1 && rows.every((t) => t.includes('login')), `филтърът „Действие“ в одита връща само такива записи (${rows.length})`);
+  await apply('/admin/comments', 'main form[method=get] input[name=q]', 'номер 2', 'main form[method=get] button');
+  const cards = await page.locator('article.comment').allInnerTexts();
+  expect(cards.length >= 1 && cards.every((t) => t.includes('номер 2')), `търсенето в коментарите връща само съвпадащи (${cards.length})`);
+}
+
 const bad = page.problems.filter((p) => !/404|woff2|favicon|Cross-Origin-Opener-Policy|Failed to load resource/i.test(p));
 expect(bad.length === 0, 'няма неочаквани грешки в конзолата' + (bad.length ? ': ' + bad.slice(0, 3).join(' | ') : ''));
+expectApiErrors([]);
 const failed = summary(`Всички полета, изпълнение ${RUN}`);
 fs.writeFileSync(`${OUT}/fields-run${RUN}.json`, JSON.stringify({ failed, covered }, null, 1));
 await browser.close();

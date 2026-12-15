@@ -3,7 +3,7 @@
 // Само срещу ИЗОЛИРАНАТА среда (v6-env.sh + zd-seed).
 import fs from 'node:fs';
 import zlib from 'node:zlib';
-import { launch, newPage, login, expect, summary, BASE, makePng } from './lib.mjs';
+import { launch, newPage, login, expect, summary, BASE, makePng, expectApiErrors } from './lib.mjs';
 
 const OUT = process.env.OUT || '/out';
 const RUN = process.env.RUN || '1';
@@ -154,6 +154,7 @@ if (PHASE === '1') {
 
 const bad = page.problems.filter((p) => !/404|woff2|favicon|Cross-Origin-Opener-Policy|Failed to load resource/i.test(p));
 expect(bad.length === 0, 'няма неочаквани грешки в конзолата' + (bad.length ? ': ' + bad.slice(0, 3).join(' | ') : ''));
+expectApiErrors([]);
 const failed = summary(`Сценарии E и F (фаза ${PHASE}), изпълнение ${RUN}`);
 fs.writeFileSync(`${OUT}/ef-run${RUN}-p${PHASE}.json`, JSON.stringify({ failed }, null, 1));
 await browser.close();

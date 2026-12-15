@@ -1,7 +1,7 @@
 // Сценарии G (прекъснати операции) и H (сесия) в истински браузър. Само срещу ИЗОЛИРАНАТА среда (v6-env.sh + zd-seed).
 // Мрежата се прекъсва от самия браузър (offline / изгубен отговор); операцията под проверка не се подменя.
 import fs from 'node:fs';
-import { launch, newPage, login, expect, summary, BASE, makePng } from './lib.mjs';
+import { launch, newPage, login, expect, summary, BASE, makePng, expectApiErrors } from './lib.mjs';
 
 const OUT = process.env.OUT || '/out';
 const RUN = process.env.RUN || '1';
@@ -105,10 +105,11 @@ await section('G4 нова рецепта с изгубен отговор', asy
   await sleep(2000);
   await page.unroute('**/admin/api/recipes');
   const msg = (await toasts()) + ' ' + (await errorsBox());
-  const list = await (await second.ctx.request.get(`${BASE}/admin/api/recipes-list?q=${slug}`)).json().catch(() => null);
   expect((await server(slug)).data?.title === 'Рецепта с изгубен отговор', 'рецептата е създадена веднъж и е достъпна');
   expect(/вече|зает/i.test(msg) || page.url().includes(slug), `вторият опит казва, че рецептата вече е създадена, или я отваря („${msg.slice(0, 140)}“)`);
-  if (list?.items) expect(list.items.filter((i) => i.slug.startsWith('qa-izguben-' + RUN)).length === 1, 'няма дубликат в списъка');
+  await second.page.goto(`${BASE}/admin/recipes?q=${encodeURIComponent('Рецепта с изгубен отговор')}`, { waitUntil: 'load' });
+  const links = await second.page.locator('main a[href$="/edit"]').evaluateAll((a) => [...new Set(a.map((x) => x.getAttribute('href')))]);
+  expect(links.length === 1 && links[0].includes(`/${slug}/`), `в списъка има точно една такава рецепта (${links.join(', ')})`);
 });
 
 for (const [name, delivered] of [['G5 качване, заявката не стига до сървъра', false], ['G6 качване, губи се отговорът', true]]) {
@@ -229,6 +230,7 @@ await section('H1 прекратена сесия по време на реда�
 
 const bad = page.problems.filter((p) => !/404|woff2|favicon|Cross-Origin-Opener-Policy|ERR_INTERNET_DISCONNECTED|ERR_CONNECTION_RESET|ERR_NETWORK|401|409|Failed to load resource/i.test(p));
 expect(bad.length === 0, 'няма неочаквани грешки в конзолата' + (bad.length ? ': ' + bad.slice(0, 3).join(' | ') : ''));
+expectApiErrors([]);
 const failed = summary(`Прекъсвания и сесия, изпълнение ${RUN}`);
 fs.writeFileSync(`${OUT}/resilience-run${RUN}.json`, JSON.stringify({ failed }, null, 1));
 await browser.close();
