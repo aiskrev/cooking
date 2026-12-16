@@ -78,7 +78,7 @@ const jsonLd = [
 ---
 <Base locale={locale} title={t(locale, 'disc.meta.title')} description={t(locale, 'disc.meta.description')} alt={{ bg: href('bg', 'categories'), en: href('en', 'categories') }} jsonLd={jsonLd}>
   <div class="disc" data-disc data-index={`${href(locale)}discovery.json`} data-locale={locale}>
-    <Hero locale={locale} total={d.total} />
+    <Hero locale={locale} />
     <DiscoverySearch locale={locale} />
 
     {lines.length > 0 && (
