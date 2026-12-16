@@ -1,7 +1,7 @@
 ---
 title: Snezhanka Salad with Walnut, Dill and Garlic
 description: Drained full-fat yogurt with finely diced cucumber, garlic, dill and lightly toasted walnuts, served cold as a thick salad.
-intro: Thick Bulgarian yogurt coats crisp cucumber while walnuts provide toasted texture. Garlic remains restrained, dill fresh and cold service keeps the salad clean and refreshing.
+intro: Thick Bulgarian yogurt coats the crisp cucumber, and the toasted walnuts add crunch. The garlic stays subtle, the dill fresh, and serving it cold keeps the salad clean and refreshing.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -139,7 +139,7 @@ steps:
     text: Chill for at least 30 minutes. Shape into one generous quenelle or soft round and finish with walnut, dill and a few drops of sunflower oil.
     photo: 07-salata-stapka-7.webp
 tips:
-  - Snezhanka should sit confidently on a spoon. If it flows like tarator, the cucumber retained too much water.
+  - Snezhanka should hold its shape on a spoon. If it runs like tarator, the cucumber was not drained well enough.
   - Do not throw away the drained whey – use it for dough or a cold soup.
 mistakes:
   - Undrained yogurt – the salad is runny.
@@ -152,7 +152,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 933a78f13342c1bd
+  sourceHash: b55c839472a7f10f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

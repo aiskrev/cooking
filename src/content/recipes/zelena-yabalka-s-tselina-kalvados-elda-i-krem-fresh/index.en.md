@@ -1,7 +1,7 @@
 ---
 title: Green Apple with Celery, Calvados, Buckwheat and Crème Fraîche
 description: Fresh lemon-dressed and roasted caramelised green apple, celery granita, a Calvados caramel, toasted buckwheat and crème fraîche.
-intro: Crisp tart apple appears both fresh and roasted. Celery provides cooling freshness, Calvados depth and toasted buckwheat an earthy crunch.
+intro: The crisp, tart apple comes both fresh and roasted. Celery brings a cool freshness, Calvados depth and toasted buckwheat an earthy crunch.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -123,7 +123,7 @@ steps:
   - title: Prepare the mise en place
     text: Wash the apples and celery and measure the sugar, butter and Calvados.
   - title: Apple
-    text: Cut part into clean discs and season with lemon.
+    text: Cut some of the apples into thin discs and dress them with lemon.
     photo: 03-zelena-stapka-3.webp
   - title: Roasted apple
     text: Roast the remainder with butter until lightly caramelised.
@@ -134,7 +134,7 @@ steps:
     cue: The granita is in fine, dry crystals with no icy lumps.
     photo: 05-zelena-stapka-5.webp
   - title: Calvados and buckwheat
-    text: Prepare a light caramel, remove from open flame before carefully adding Calvados, then reduce. Toast the buckwheat until aromatic.
+    text: Prepare a light caramel, take it off the heat, carefully add the Calvados, then reduce. Toast the buckwheat until aromatic.
     avoid: Never pour alcohol into a pan over an open flame – it can ignite.
     time: 15
     photo: 06-zelena-stapka-6.webp
@@ -142,7 +142,7 @@ steps:
     text: Arrange crème fraîche, apples, a small amount of celery granita, toasted buckwheat and Calvados caramel.
     photo: 07-zelena-stapka-7.webp
 tips:
-  - Celery should register as a cool green note, not as vegetable purée accidentally placed in dessert.
+  - The celery should come through as a cool green note, not taste like vegetable purée in a dessert.
   - Add the granita at the last moment – it melts quickly on the warm apple.
 mistakes:
   - Granita left to freeze without stirring – it becomes a sheet of ice.
@@ -155,7 +155,7 @@ allergens:
   - Celery
 translation:
   status: published
-  sourceHash: "a622cfc6ccf379f5"
+  sourceHash: "6e86bd9db74150c1"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

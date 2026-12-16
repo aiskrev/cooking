@@ -53,7 +53,7 @@ mise:
   - Switch the oven grill on to 230 °C and spread the coarse salt in a tray.
 technique: The oyster is opened at the hinge between the two shells with a special knife and cut free from the shell. The spinach is sweated and squeezed dry so that it does not release water onto it.
 temperature: Grill at 230 °C, on the top shelf, 5–7 minutes – until the crust is golden and the juice around the edge bubbles.
-balance: The oyster is salty and mineral, the spinach and the butter soften it, and the Parmesan adds density. A few drops of lemon at the end are essential.
+balance: The oyster is salty and mineral, the spinach and the butter soften it, and the Parmesan adds richness. A few drops of lemon at the end are a must.
 ingredients:
   - items:
       - name: live oysters

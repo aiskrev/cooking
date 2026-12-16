@@ -1,7 +1,7 @@
 ---
 title: Vinen Kebap – Pork Braised in Red Wine over Buttered Rice
 description: Pork braised in red wine with onion and carrot to a thick, glossy sauce, served over buttered rice.
-intro: Vinen kebap (wine kebap) is a patient dish. The meat is seared, the wine is reduced, and then everything simmers quietly until the sauce darkens and begins to gleam. The rice underneath is there so that not a drop of it is left on the plate.
+intro: Vinen kebap (wine kebap) is a patient dish. The meat is seared, the wine is reduced, and then everything simmers quietly until the sauce darkens and begins to gleam. The rice underneath is there so that not a drop of sauce is left on the plate.
 date: 2026-11-18
 status: reconstruction
 review: true
@@ -244,7 +244,7 @@ mistakes:
 substitutions:
   - Beef shoulder instead of pork – cook for 30–40 minutes longer.
   - The rice can be replaced with mashed potatoes.
-plating: Rice shaped into a small bowl in the middle of the plate, the meat around it and sauce on top; a pinch of parsley.
+plating: Rice shaped in a small bowl in the middle of the plate, the meat around it and sauce on top; a pinch of parsley.
 serving: With a glass of the same red wine and a roasted pepper salad.
 storage: Up to 3 days in the refrigerator. When reheated the sauce thickens – thin it with a few spoonfuls of water.
 allergens:
@@ -252,7 +252,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 24fde0d6696cf6a3
+  sourceHash: 9ee90ba90db90896
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

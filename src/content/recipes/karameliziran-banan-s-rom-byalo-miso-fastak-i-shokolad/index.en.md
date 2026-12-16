@@ -161,7 +161,7 @@ steps:
     text: Arrange caramelised banana, miso caramel, peanut praline and chocolate crisp. If desired, add homemade vanilla ice cream made from a pasteurised base.
     photo: 07-karameliziran-stapka-7.webp
 tips:
-  - The miso should not announce itself. Its purpose is to make the caramel deeper and less obviously sweet.
+  - The miso should not be obvious; its purpose is to make the caramel deeper and less obviously sweet.
   - Use bananas that are ripe but firm – otherwise they fall apart in the pan.
 mistakes:
   - A banana that is too soft – it collapses while caramelising.
@@ -176,7 +176,7 @@ allergens:
   - Peanuts
 translation:
   status: published
-  sourceHash: "68e9c19562721cb0"
+  sourceHash: "71a10307a58e6bc2"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

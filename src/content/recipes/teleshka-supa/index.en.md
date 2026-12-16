@@ -222,12 +222,12 @@ substitutions:
   - A handful of vermicelli instead of potatoes, added in the last 5 minutes.
 plating: "In a deep bowl: meat, vegetables and broth, with parsley and a slice of lemon on the rim."
 serving: With fresh bread, lemon and freshly ground black pepper.
-storage: Up to 3 days in the refrigerator. The fat skimmed off the cold broth makes it lighter.
+storage: Up to 3 days in the refrigerator. Skimming the fat off the cold broth makes it lighter.
 allergens:
   - Celery
 translation:
   status: published
-  sourceHash: 8a0a1635c25cd1c2
+  sourceHash: 28e9fd9b22801b4d
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

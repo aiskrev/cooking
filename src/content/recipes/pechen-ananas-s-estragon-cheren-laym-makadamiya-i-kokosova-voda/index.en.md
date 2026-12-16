@@ -156,15 +156,15 @@ steps:
     text: Toast the nuts and process some into praline. Prepare a light tarragon syrup and chill.
     photo: 05-pechen-stapka-5.webp
   - title: Serve
-    text: Arrange warm pineapple, macadamia praline and coconut granita. Finish with a microscopic amount of finely grated black lime.
+    text: Arrange warm pineapple, macadamia praline and coconut granita. Finish with a very little finely grated black lime.
     photo: 06-pechen-stapka-6.webp
 tips:
-  - Black lime is seasoning. If the dessert becomes bitter, the grater became too enthusiastic.
+  - Black lime is a seasoning – if the dessert turns bitter, you have grated too much.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 01a59f2cfcc35b9a
+  sourceHash: f7c1e2b6a257891a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

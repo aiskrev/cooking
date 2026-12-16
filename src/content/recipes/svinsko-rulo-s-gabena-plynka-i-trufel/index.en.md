@@ -1,7 +1,7 @@
 ---
 title: Pork Roulade with Mushroom and Truffle Stuffing
 description: Pork rolled around a dense stuffing of mushrooms and truffle, roasted to pink and served on celeriac purée with a dark wine sauce.
-intro: "The roulade is a dish of orderliness: the meat is opened into a sheet, spread with a mushroom paste, rolled up tightly and roasted slowly. At the end it is cut into thick pieces that show the dense dark stuffing."
+intro: "The roulade is a dish that needs method: the meat is opened into a sheet, spread with a mushroom paste, rolled up tightly and roasted slowly. At the end it is cut into thick pieces that show the dense dark stuffing."
 context: The dish was identified from the photographs (pale meat, a dense dark mushroom stuffing, truffle) – the choice of meat has lower certainty and awaits editorial verification. The photographs in this recipe show only the finished dish – the steps have no photographs.
 date: 2026-11-19
 status: review
@@ -181,7 +181,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: d04f6858b1cbade0
+  sourceHash: 2fbb84aeeb1c4e34
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

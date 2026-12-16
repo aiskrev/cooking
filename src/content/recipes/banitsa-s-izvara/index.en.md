@@ -84,7 +84,7 @@ steps:
   - title: Make the filling
     text: Whisk the eggs with the yogurt and the bicarbonate of soda, add the izvara and the cheese and stir to a uniform, thick mixture.
     cue: The filling is thick but can be spread with a spoon.
-  - title: Roll the rolls
+  - title: Make the rolls
     text: Spread out a filo sheet, brush it with butter and spread a strip of filling along the long side. Roll it loosely and gently gather the roll like an accordion.
     why: Rolling loosely leaves room for the filling to swell and the filo to rise.
     avoid: A tight roll cracks while baking.
@@ -116,7 +116,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 24496b71aa788023
+  sourceHash: 79630c57f0679c67
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

@@ -221,10 +221,10 @@ steps:
     text: Scrape the granita with a fork every 30 minutes into fluffy crystals.
     photo: 07-kokos-stapka-8.webp
   - title: Serve
-    text: Arrange crémeux and pandan custard, add granita and cashew. Grate an extremely small amount of makrut-lime zest immediately before serving.
+    text: Arrange crémeux and pandan custard, add granita and cashew. Grate a very little makrut-lime zest over immediately before serving.
     photo: 08-kokos-stapka-9.webp
 tips:
-  - Makrut lime is exceptionally powerful. A few passes of the grater are enough.
+  - Makrut lime is very strong – a few passes of the grater are enough.
   - Keep the praline in an airtight container – it absorbs moisture.
 mistakes:
   - A boiled coconut mixture – the chocolate splits.
@@ -237,7 +237,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "c4cfab1e4645fae5"
+  sourceHash: "5d9347e775eb751d"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

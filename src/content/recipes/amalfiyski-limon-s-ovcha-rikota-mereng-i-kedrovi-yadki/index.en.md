@@ -1,7 +1,7 @@
 ---
 title: Amalfi Lemon with Sheep’s-Milk Ricotta, Meringue, Pine Nut and Fennel Pollen
 description: A sharp lemon cream, sheep’s-milk ricotta mousse, crisp little meringues and pine-nut praline, finished with a pinch of fennel pollen.
-intro: Sharp lemon crémeux cuts through rich ricotta, while meringue provides both crisp and soft textures. Pine nut and fennel pollen add warm Mediterranean aroma.
+intro: Sharp lemon crémeux cuts through rich ricotta, while meringue provides both crisp and soft textures. Pine nuts and fennel pollen add a warm Mediterranean aroma.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -138,7 +138,7 @@ steps:
   - title: Ricotta mousse
     text: Whip the ricotta with a little cream until smooth.
     photo: 05-amalfiyski-stapka-5.webp
-  - title: Meringue and pine nut
+  - title: Meringue and pine nuts
     text: Whip the whites with the remaining sugar and dry small meringues at low temperature. Toast the pine nuts and process some into praline.
     time: 90
     photo: 06-amalfiyski-stapka-6.webp
@@ -146,7 +146,7 @@ steps:
     text: Arrange the lemon crémeux, ricotta mousse, crisp meringue and pine-nut praline. Finish with only a tiny pinch of fennel pollen.
     photo: 07-amalfiyski-stapka-7.webp
 tips:
-  - Fennel pollen is aromatic punctuation, not the main word in the sentence.
+  - Fennel pollen is only an aromatic accent – it must not dominate.
   - Keep the meringues in an airtight container – they absorb moisture and soften.
 mistakes:
   - Lemon cream over a high heat – the yolks scramble.
@@ -159,7 +159,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "358b8d8aba037fb4"
+  sourceHash: "49e4152c6cd28ed5"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

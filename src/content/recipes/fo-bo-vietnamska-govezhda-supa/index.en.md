@@ -79,42 +79,42 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 kg beef bones
+      - name: beef bones
         amount: 1
         unit: kg
         scale: true
-      - name: 400 g beef
+      - name: beef
         amount: 400
         unit: g
         scale: true
-      - name: 1 onion
+      - name: onion
         amount: 1
         unit: head
         scale: true
-      - name: 1 ginger root
+      - name: ginger root
         amount: 1
         scale: true
-      - name: 1 cinnamon stick
+      - name: cinnamon stick
         amount: 1
         scale: true
-      - name: 2 star anise
+      - name: star anise
         amount: 2
         scale: true
-      - name: 3 cloves
+      - name: cloves
         amount: 3
         scale: true
-      - name: 300 g rice noodles
+      - name: rice noodles
         amount: 300
         unit: g
         scale: true
-      - name: 2 tbsp fish sauce
+      - name: fish sauce
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 lime
+      - name: lime
         amount: 1
         scale: true
-      - name: 1 bunch of basil
+      - name: basil
         amount: 1
         unit: bunch
         scale: true
@@ -128,13 +128,13 @@ steps:
   - title: Char the bones
     text: Char the bones, onion and ginger.
     photo: 03-fo-stapka-3.webp
-  - title: Simmer them for 4
+  - title: Simmer the broth
     text: Simmer them for 4 hours with the spices and fish sauce.
     photo: 04-fo-stapka-4.webp
-  - title: Strain the broth
+  - title: Strain the broth and cook the noodles
     text: Strain the broth and cook the noodles.
     photo: 05-fo-stapka-5.webp
-  - title: Top with thinly sliced
+  - title: Serve
     text: Top with thinly sliced beef, pour over hot broth and serve with lime.
     photo: 06-fo-stapka-6.webp
 tips:
@@ -142,7 +142,7 @@ tips:
 allergens: []
 translation:
   status: published
-  sourceHash: 705815b106280408
+  sourceHash: bcbf791d91b51e56
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

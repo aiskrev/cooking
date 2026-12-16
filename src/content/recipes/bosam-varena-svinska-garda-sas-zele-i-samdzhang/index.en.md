@@ -67,37 +67,37 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 800 g pork belly
+      - name: pork belly
         amount: 800
         unit: g
         scale: true
-      - name: 1 napa cabbage
+      - name: napa cabbage
         amount: 1
         scale: true
-      - name: 6 garlic cloves
+      - name: garlic
         amount: 6
         unit: clove
         scale: true
-      - name: 1 piece of ginger
+      - name: piece of ginger
         amount: 1
         scale: true
-      - name: 4 spring onions
+      - name: spring onions
         amount: 4
         unit: sprig
         scale: true
-      - name: 2 tbsp doenjang paste
+      - name: doenjang paste
         amount: 2
         unit: tbsp
         scale: true
-      - name: 2 tbsp gochujang paste
+      - name: gochujang paste
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 tbsp sesame oil
+      - name: sesame oil
         amount: 1
         unit: tbsp
         scale: true
-      - name: 1 tbsp sesame seeds
+      - name: sesame seeds
         amount: 1
         unit: tbsp
         scale: true
@@ -126,7 +126,7 @@ allergens:
   - Gluten
 translation:
   status: published
-  sourceHash: f03fbd05ffbebbc1
+  sourceHash: c950bd6e11241811
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

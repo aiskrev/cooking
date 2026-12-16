@@ -84,7 +84,7 @@ ingredients:
         amount: 3
         unit: tbsp
         scale: true
-      - name: garlic clove
+      - name: garlic
         amount: 1
         unit: clove
         scale: true
@@ -112,7 +112,7 @@ allergens:
   - Sesame
 translation:
   status: published
-  sourceHash: 68a5d7935c580d75
+  sourceHash: e31ca97f66d90972
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

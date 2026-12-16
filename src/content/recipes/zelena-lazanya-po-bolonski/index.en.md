@@ -78,34 +78,34 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 300 g 00 flour
+      - name: 00 flour
         amount: 300
         unit: g
         scale: true
-      - name: 3 eggs
+      - name: eggs
         amount: 3
         scale: true
-      - name: 100 g spinach
+      - name: spinach
         amount: 100
         unit: g
         scale: true
-      - name: 400 g meat ragù
+      - name: meat ragù
         amount: 400
         unit: g
         scale: true
-      - name: 500 ml béchamel
+      - name: béchamel
         amount: 500
         unit: ml
         scale: true
-      - name: 100 g Parmesan
+      - name: Parmesan
         amount: 100
         unit: g
         scale: true
-      - name: 40 g butter
+      - name: butter
         amount: 40
         unit: g
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -116,16 +116,16 @@ steps:
   - title: Prepare the mise en place
     text: Measure the ingredients and prepare the equipment.
     photo: 02-zelena-stapka-2.webp
-  - title: Knead the flour
+  - title: Make the dough
     text: Knead the flour with the eggs and puréed spinach and roll thin sheets.
     photo: 03-zelena-stapka-3.webp
-  - title: Blanch the sheets for 30 seconds
+  - title: Blanch the sheets
     text: Blanch the sheets for 30 seconds and cool them.
     photo: 04-zelena-stapka-4.webp
-  - title: Layer sheets
+  - title: Layer the lasagne
     text: Layer sheets, ragù, béchamel and Parmesan.
     photo: 05-zelena-stapka-5.webp
-  - title: Bake at 190 °C
+  - title: Bake the lasagne
     text: Bake at 190 °C for 40 minutes until golden.
     photo: 06-zelena-stapka-6.webp
 tips:
@@ -136,7 +136,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 0f0c1fae93901e44
+  sourceHash: 5fa12800a55d5705
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

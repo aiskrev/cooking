@@ -78,38 +78,38 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 1 duck breast, about 300 g
+      - name: duck breast, about 300 g
         amount: 1
         scale: true
-      - name: 160 g buckwheat flour
+      - name: buckwheat flour
         amount: 160
         unit: g
         scale: true
-      - name: 40 g wheat flour
+      - name: wheat flour
         amount: 40
         unit: g
         scale: true
-      - name: 100 ml water
+      - name: water
         amount: 100
         unit: ml
         scale: true
-      - name: 600 ml dashi
+      - name: dashi
         amount: 600
         unit: ml
         scale: true
-      - name: 3 tbsp soy sauce
+      - name: soy sauce
         amount: 3
         unit: tbsp
         scale: true
-      - name: 2 tbsp mirin
+      - name: mirin
         amount: 2
         unit: tbsp
         scale: true
-      - name: 2 tbsp sake
+      - name: sake
         amount: 2
         unit: tbsp
         scale: true
-      - name: 3 Japanese leeks
+      - name: Japanese leeks
         amount: 3
         unit: sprig
         scale: true
@@ -139,7 +139,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: 88c278d4180a5744
+  sourceHash: 1c2e8dbed7800ea5
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

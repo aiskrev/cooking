@@ -79,25 +79,25 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 200 g spaghetti
+      - name: spaghetti
         amount: 200
         unit: g
         scale: true
-      - name: 120 g guanciale or pancetta
+      - name: guanciale or bacon
         amount: 120
         unit: g
         scale: true
-      - name: 3 egg yolks
+      - name: egg yolks
         amount: 3
         scale: true
-      - name: 1 egg
+      - name: egg
         amount: 1
         scale: true
-      - name: 60 g pecorino romano
+      - name: pecorino romano
         amount: 60
         unit: g
         scale: true
-      - name: 1 tsp coarsely ground black pepper
+      - name: coarsely ground black pepper
         amount: 1
         unit: tsp
         scale: true
@@ -128,7 +128,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: ded60b07d839c106
+  sourceHash: 1ca1d0b0748cd96b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

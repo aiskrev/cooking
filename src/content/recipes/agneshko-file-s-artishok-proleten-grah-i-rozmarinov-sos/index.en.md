@@ -146,7 +146,7 @@ steps:
     text: Pat completely dry and season immediately before cooking.
     photo: 03-agneshko-stapka-3.webp
   - title: Sear the lamb
-    text: Sear in a very hot pan with olive oil. Add garlic, rosemary and 20 g butter and baste. For a conservative safety endpoint, cook whole-cut lamb to 63 °C and rest for at least 3 minutes.
+    text: Sear in a very hot pan with olive oil. Add garlic, rosemary and 20 g butter and baste. For a conservative safety margin, cook the lamb to 63 °C at the centre and rest it for at least 3 minutes.
     cue: The crust is deep golden and a thermometer at the centre reads 63 °C.
     time: 10
     photo: 04-agneshko-stapka-4.webp
@@ -176,7 +176,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "950372e2b9c8f9c9"
+  sourceHash: "2006c80d256c1ae8"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

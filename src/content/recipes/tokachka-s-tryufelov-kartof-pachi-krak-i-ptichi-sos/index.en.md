@@ -1,7 +1,7 @@
 ---
 title: Guinea Fowl with Truffled Potato, Chanterelle and Poultry Jus
 description: Crisp-skinned guinea-fowl breasts finished to 74 °C, fondant potato with grated black truffle, sautéed chanterelles and a reduced poultry jus finished with butter.
-intro: Crisp guinea-fowl skin protects succulent meat while fondant potato contributes buttery richness. Chanterelles bring woodland aroma and black truffle is used sparingly in the potato element.
+intro: Crisp guinea-fowl skin covers juicy meat, and the fondant potato adds buttery richness. Chanterelles bring a woodland aroma, and the black truffle is used sparingly – only on the potato.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -143,10 +143,10 @@ steps:
     time: 15
     photo: 06-tokachka-stapka-6.webp
   - title: Serve
-    text: Grate a restrained amount of truffle over the hot fondant potato. Arrange sliced guinea fowl alongside, add chanterelles and spoon jus around the meat.
+    text: Grate a little truffle over the hot fondant potato. Arrange sliced guinea fowl alongside, add chanterelles and spoon jus around the meat.
     photo: 07-tokachka-stapka-7.webp
 tips:
-  - Truffle performs best over something hot rather than boiling, preserving a cleaner aroma.
+  - Truffle smells strongest over food that is hot but not boiling – that keeps the aroma clean.
   - Rest the meat for 5 minutes before slicing – the juices stay inside.
 mistakes:
   - Skin that was not dried – it will not crisp.
@@ -158,7 +158,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "4a3e4fbb80b54f6a"
+  sourceHash: "e28ca6b295fbf694"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

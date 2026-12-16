@@ -95,7 +95,7 @@ ingredients:
         amount: 250
         unit: g
         scale: true
-      - name: butter for brushing
+      - name: 30 g butter for brushing
         scale: false
 steps:
   - title: Make the dough
@@ -114,7 +114,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: d55b3c7a4ee78738
+  sourceHash: 7f1fb1ce550e9d49
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

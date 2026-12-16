@@ -74,28 +74,28 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 1 young chicken, about 800 g
+      - name: young chicken, about 800 g
         amount: 1
         scale: true
-      - name: 80 g glutinous rice
+      - name: glutinous rice
         amount: 80
         unit: g
         scale: true
-      - name: 1 ginseng root
+      - name: ginseng root
         amount: 1
         scale: true
-      - name: 4 dried jujubes
+      - name: dried jujubes
         amount: 4
         scale: true
-      - name: 8 garlic cloves
+      - name: garlic
         amount: 8
         unit: clove
         scale: true
-      - name: 3 spring onions
+      - name: spring onions
         amount: 3
         unit: sprig
         scale: true
-      - name: 1.5 l water
+      - name: water
         amount: 1.5
         unit: L
         scale: true
@@ -125,7 +125,7 @@ tips:
 allergens: []
 translation:
   status: published
-  sourceHash: 6763a4397dd5ab57
+  sourceHash: 5a4d43ac9614a7b0
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

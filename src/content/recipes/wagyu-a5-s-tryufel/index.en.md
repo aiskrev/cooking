@@ -139,7 +139,7 @@ mise:
   - Soak the bone marrow for 30 minutes in cold salted water to clear it; then blanch it and cut into small dice (see step 6).
   - Warm the plates. Prepare a matt dark ceramic plate of about 28 cm for each portion.
 technique: Searing very marbled meat in a pan with no added fat, butter-basting, slowly cooking celeriac in milk, glazing leeks, reducing wine and jus into a sauce and emulsifying it with cold butter.
-temperature: The meat is seared in a pan over high heat for 60–90 seconds on each broad side. The core at removal is about 48–50 °C and reaches 50–53 °C during the rest. Wagyu is never overheated – at high temperature the fat melts out and the meat turns dry. The bordelaise simmers at 85–90 °C for blanching the marrow; the sauce is finished over low heat at 65–70 °C.
+temperature: The meat is seared in a pan over high heat for 60–90 seconds on each broad side. The core at removal is about 48–50 °C and reaches 50–53 °C during the rest. Wagyu is never overheated – at high temperature the fat melts out and the meat turns dry. The marrow is blanched in water at 85–90 °C; the sauce is finished over low heat at 65–70 °C.
 balance: Wagyu is sweet and rich, so the wine, vinegar and black garlic give it acidity and depth. The celeriac softens the salt, and the truffle – just a few shavings – adds aroma.
 ingredients:
   - title: For the meat
@@ -196,7 +196,7 @@ ingredients:
         amount: 1
         unit: g
         scale: true
-  - title: For the black-garlic component
+  - title: For the black-garlic cream
     items:
       - name: black garlic
         amount: 24
@@ -284,7 +284,7 @@ steps:
     time: 4
     photo: 08-wagyu-stapka-8.webp
   - title: Plate and serve
-    text: On each plate spoon 75–85 g of purée into an oval, slightly left of centre. Fan 4 slices of wagyu over the purée and place 2 charred leeks on the right. Add three precise dots of black-garlic purée and spoon 30–40 ml of bordelaise in an arc around the meat, without covering the crust. Finish with about 2 g of thinly shaved truffle and a few flakes of salt.
+    text: On each plate spoon 75–85 g of purée into an oval, slightly left of centre. Fan 4 slices of wagyu over the purée and place 2 charred leeks on the right. Add three dots of black-garlic purée and spoon 30–40 ml of bordelaise in an arc around the meat, without covering the crust. Finish with about 2 g of thinly shaved truffle and a few flakes of salt.
     photo: 09-wagyu-stapka-9.webp
 tips:
   - Everything except the searing and the butter step of the sauce can be prepared ahead; the purée and the leeks are gently rewarmed over a water bath.
@@ -307,7 +307,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "f2830a88b88eef6e"
+  sourceHash: "1d4c6b0f7e7a29bf"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

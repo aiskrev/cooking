@@ -1,7 +1,7 @@
 ---
 title: Char-Grilled Octopus with Romesco, Saffron Potatoes and Black Olive Tapenade
 description: Octopus tentacles simmered until tender and grilled over embers, on a romesco of roasted peppers and almonds, with potatoes cooked in saffron and a black-olive tapenade.
-intro: "A Mediterranean classic with a clear logic: the octopus is first simmered slowly to tenderise it, then grilled briefly over very hot embers for a smoky, crisp crust. Romesco – a sauce of roasted peppers, tomatoes, almonds and hazelnuts – is thick and sweet-smoky, the saffron potatoes soft and fragrant, and the tapenade adds salinity."
+intro: "A Mediterranean classic with a clear logic: the octopus is first simmered slowly to tenderise it, then grilled briefly over very hot embers for a smoky, crisp crust. Romesco – a sauce of roasted peppers, tomatoes, almonds and hazelnuts – is thick and sweet-smoky, the saffron potatoes soft and fragrant, and the tapenade adds saltiness."
 date: 2026-11-21
 status: reconstruction
 review: true
@@ -318,7 +318,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "d210a46358b380d0"
+  sourceHash: "3cf268353d5d5668"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

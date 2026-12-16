@@ -1,7 +1,7 @@
 ---
 title: Ostrich Fillet with Sour Cherry, Chicory & Port Jus
-description: Lean ostrich is quickly seared while caramelised chicory introduces elegant bitterness against the acidity of sour cherry. Reduced Port provides depth, with cocoa nib used only as a subtle bitter aromatic accent.
-intro: Lean ostrich is quickly seared while caramelised chicory introduces elegant bitterness against the acidity of sour cherry. Reduced Port provides depth, with cocoa nib used only as a subtle bitter aromatic accent.
+description: Very lean ostrich is seared quickly, and the bitterness of caramelised chicory balances the fruity acidity of the sour cherries. The Port makes a rich sauce, and the cocoa nibs add only a subtle bitter note.
+intro: Very lean ostrich is seared quickly, and the bitterness of caramelised chicory balances the fruity acidity of the sour cherries. The Port makes a rich sauce, and the cocoa nibs add only a subtle bitter note.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
 status: reconstruction
@@ -128,22 +128,22 @@ steps:
     text: Halve lengthwise and caramelise in 10 g butter. Add a small amount of stock, cover and cook gently until tender.
     photo: 03-shtrausovo-stapka-3.webp
   - title: Cook the ostrich
-    text: Pat completely dry, season and sear quickly in a very hot pan. Add butter and thyme and finish carefully using a thermometer. Ostrich is exceptionally lean and dries quickly; one professional source specifies a 70 °C core temperature for medium.
+    text: Pat completely dry, season and sear quickly in a very hot pan. Add butter and thyme and finish carefully using a thermometer. Ostrich is very lean and dries out quickly; for medium it should reach 70 °C in the centre.
     photo: 04-shtrausovo-stapka-4.webp
   - title: Make the Port jus
-    text: Sweat the shallot, add Port and reduce substantially. Add stock and reduce until glossy. Finish with cold butter.
+    text: Sweat the shallot, add the Port and reduce it to about a third. Add stock and reduce until glossy. Finish with cold butter.
     photo: 05-shtrausovo-stapka-5.webp
   - title: Plate
     text: Warm the cherries briefly in a little jus. Slice the ostrich and arrange with chicory and cherries. Spoon over the Port jus and finish with only a few crushed cocoa nibs.
     photo: 06-shtrausovo-stapka-6.webp
 tips:
-  - Cocoa should introduce bitterness and aroma, never make the dish taste like chocolate sauce.
+  - The cocoa should add bitterness and aroma, not turn the sauce into a chocolate sauce.
 allergens:
   - Gluten
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 9614c2fd61dae794
+  sourceHash: 548a17eef1b8ba26
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

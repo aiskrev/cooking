@@ -50,7 +50,7 @@ ingredients:
         scale: true
       - name: "целина"
         amount: 2
-        unit: "стрък"
+        unit: "стръка"
         scale: true
       - name: "чесън"
         amount: 3

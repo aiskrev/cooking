@@ -1,7 +1,7 @@
 ---
 title: Glazed Lamb Neck with Apricot, Chickpea and Ras el Hanout
 description: Lamb neck braised for about 3 hours at 150 °C and glazed with its own jus, on silky chickpea, with apricot, crisp chickpeas and preserved lemon.
-intro: Long braising turns lamb neck into rich succulent meat before a dark glossy glaze is applied. Silky chickpea balances the spices, apricot contributes fruit acidity and ras el hanout remains an aromatic background note.
+intro: Long braising turns lamb neck into rich, succulent meat, which is then glazed to a dark shine. Silky chickpea balances the spices, apricot contributes fruit acidity and ras el hanout remains an aromatic background note.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -148,7 +148,7 @@ steps:
     time: 180
     photo: 04-glazirano-stapka-4.webp
   - title: Chickpea
-    text: Blend 180 g chickpeas with olive oil and a little lamb stock until exceptionally smooth. Dry and roast the remainder until crisp.
+    text: Blend 180 g chickpeas with olive oil and a little lamb stock until very smooth. Dry and roast the remainder until crisp.
     time: 10
     photo: 05-glazirano-stapka-5.webp
   - title: Apricot and jus
@@ -159,7 +159,7 @@ steps:
     text: Shape the lamb into a compact portion and glaze with jus. Serve over chickpea purée with apricot, crisp chickpeas and finely cut preserved lemon.
     photo: 07-glazirano-stapka-7.webp
 tips:
-  - Ras el hanout is an aromatic frame rather than the subject. Treat it more like perfume for the jus than bulk seasoning.
+  - Ras el hanout is an aromatic background, not the main flavour – use it sparingly, like a perfume for the jus.
   - Braise the neck the day before – chilled, it shapes into cleaner portions.
 mistakes:
   - A jus reduced too far – it turns sticky and salty.
@@ -171,7 +171,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "7dcca85a3056985f"
+  sourceHash: "874ece01ad5c500c"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

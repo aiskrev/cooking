@@ -122,7 +122,7 @@ ingredients:
       - name: shallots
         amount: 2
         scale: true
-      - name: garlic cloves
+      - name: garlic
         amount: 2
         unit: clove
         scale: true
@@ -203,7 +203,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "d76d8895b157c9bc"
+  sourceHash: "7336d7c2955dcad7"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

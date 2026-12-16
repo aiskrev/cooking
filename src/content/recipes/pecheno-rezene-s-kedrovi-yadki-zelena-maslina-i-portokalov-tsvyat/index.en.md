@@ -1,7 +1,7 @@
 ---
 title: Roasted Fennel with Pine Nut, Green Olive and Orange Blossom
 description: Thick fennel wedges roasted to deep caramelisation, with silky fennel purée, pine-nut cream, green olive and a jus with drops of orange-blossom water.
-intro: Slow roasting concentrates fennel’s natural sweetness. Pine-nut cream introduces richness, green olive brings salinity and orange blossom remains only a barely perceptible aroma.
+intro: Slow roasting concentrates fennel’s natural sweetness. Pine-nut cream adds richness, green olive saltiness and orange blossom remains only a barely perceptible aroma.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -147,7 +147,7 @@ steps:
     time: 10
     photo: 06-pecheno-stapka-6.webp
   - title: Serve
-    text: Anchor the plate with a roasted fennel wedge, adding fennel purée, pine-nut cream and finely chopped green olive. Finish with the fennel jus.
+    text: Place a roasted fennel wedge on the plate and add fennel purée, pine-nut cream and finely chopped green olive. Finish with the fennel jus.
 tips:
   - Orange-blossom water is measured in drops, not spoonfuls.
   - Cut the wedges through the core – they will not fall apart.
@@ -161,7 +161,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "881e5ff731452c2c"
+  sourceHash: "2289670871fcb2d7"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

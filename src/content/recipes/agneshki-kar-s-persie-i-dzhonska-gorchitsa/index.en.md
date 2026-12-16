@@ -78,38 +78,38 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 rack of lamb
+      - name: rack of lamb
         amount: 1
         note: 8 ribs
         scale: true
-      - name: 2 tbsp mustard
+      - name: mustard
         amount: 2
         unit: tbsp
         scale: true
-      - name: 60 g breadcrumbs
+      - name: breadcrumbs
         amount: 60
         unit: g
         scale: true
-      - name: 1 bunch of parsley
+      - name: parsley
         amount: 1
         unit: bunch
         scale: true
-      - name: 2 garlic cloves
+      - name: garlic
         amount: 2
         unit: clove
         scale: true
-      - name: 40 g butter
+      - name: butter
         amount: 40
         unit: g
         scale: true
-      - name: 1 shallot
+      - name: shallot
         amount: 1
         scale: true
-      - name: 150 ml lamb stock
+      - name: lamb stock
         amount: 150
         unit: ml
         scale: true
-      - name: 1 sprig of thyme
+      - name: sprig of thyme
         amount: 1
         scale: true
 steps:

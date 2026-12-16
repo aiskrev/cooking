@@ -1,7 +1,7 @@
 ---
 title: Chushki Byurek – Breaded Peppers Stuffed with Cheese
 description: Roasted red peppers stuffed with white brined cheese, egg and parsley, breaded and fried until golden.
-intro: "Chushki byurek are three pleasures in one: a crisp breadcrumb coating, a sweet roasted pepper and a soft, salty cheese filling. It is important that the peppers are well dried – the coating will not stay on a wetter pepper."
+intro: "Chushki byurek are three pleasures in one: a crisp breadcrumb coating, a sweet roasted pepper and a soft, salty cheese filling. It is important that the peppers are well dried – the coating will not stay on a wet pepper."
 date: 2026-11-18
 status: reconstruction
 review: true
