@@ -113,6 +113,13 @@
 /* ---------- Колекции и мрежи ---------- */
 .dsig { display: grid; gap: var(--d-gap-lg); grid-template-columns: minmax(0, 1fr); }
 .dsig .dcard { min-height: clamp(18rem, 12rem + 24vw, 34rem); }
+/* Двете водещи линии: име на линията и връзка към всички, под тях рецепта, която се сменя всеки час */
+.dline { display: grid; grid-template-rows: auto 1fr; gap: 1rem; min-width: 0; }
+.dline-head h3 { margin: 0 0 0.25rem; font-size: clamp(1.5rem, 1.3rem + 0.8vw, 2rem); font-weight: 400; line-height: 1.15; }
+.dline-head p { margin: 0; color: var(--d-muted); line-height: 1.5; }
+.dline .dhour, .dline .dhour > li { min-width: 0; }
+.dline .dhour > li { height: 100%; }
+.dline .dhour > li[hidden] { display: none; }
 /* „Коледна трапеза“: една рецепта, която се сменя всеки час */
 .dhour { transition: opacity 300ms var(--d-ease); }
 .dhour.is-swapping { opacity: 0; }

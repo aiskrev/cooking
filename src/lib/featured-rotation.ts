@@ -16,6 +16,9 @@ export const FEATURED_SIZES = '(min-width: 960px) 360px, (min-width: 600px) 45vw
 export const CHRISTMAS_VISIBLE = 1;
 export const christmasOrder = (ids: readonly string[]): string[] => orderIds(ids, 'christmas-v1');
 
+/** Двете водещи карти в „Категории“: по една рецепта на час, по реда от discovery-map.json. */
+export const LEAD_VISIBLE = 1;
+
 export const featuredOrder = (ids: readonly string[]): string[] => orderIds(ids, 'featured-v1');
 export const nextFeaturedChange = (nowMs: number): number => nextBoundary(nowMs, FEATURED_INTERVAL_MS);
 

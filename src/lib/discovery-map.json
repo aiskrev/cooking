@@ -160,9 +160,47 @@
     ]
   },
   "pinned": {
-    "hero": "shopska-salata-s-pechena-chushka",
-    "traditional": null,
-    "fine": "agneshko-kare-s-bilkova-korichka-morkovi-i-nar"
+    "hero": "shopska-salata-s-pechena-chushka"
+  },
+  "hourly": {
+    "traditional": [
+      "banska-kapama",
+      "banitsa-s-izvara",
+      "sarmi-s-lozovi-listsa",
+      "meshana-skara-s-kyufte-kebapche-parzhola-i-nadenitsa",
+      "sirene-po-shopski",
+      "musaka",
+      "svinsko-s-kiselo-zele-i-cherven-piper",
+      "chushki-byurek",
+      "balgarski-gyuvech-s-meso-i-gradinski-zelenchutsi",
+      "yaytsa-po-panagyurski",
+      "kebapcheta",
+      "kachamak-sas-sirene-i-cherven-piper",
+      "dzholan-v-glinen-sad-s-mashterka",
+      "banitsa-sas-sirene",
+      "manastirski-gyuvech-s-meso",
+      "smilyanski-bob-s-chushka-domat-i-dzhodzhen",
+      "teleshki-gyuvech-s-kartofi-i-morkovi"
+    ],
+    "fine": [
+      "agneshko-kare-s-bilkova-korichka-morkovi-i-nar",
+      "lavrak-s-artishok-rezene-i-skaridi",
+      "govezhdo-file-s-tryufel-i-pyure-ot-tselina",
+      "yagoda-s-domat-balsamov-otset-maskarpone-i-bosilek",
+      "pateshki-gardi-s-kapini-i-vinen-sos",
+      "midi-sen-zhak-s-karfiol-i-kafyavo-maslo",
+      "tsyal-pechen-karfiol-s-bademov-krem-i-grozde",
+      "svinsko-bonfile-s-tselina-krusha-sinapeno-seme-i-sos-ot-sayder",
+      "cherna-treska-s-miso-i-daykon",
+      "domati-s-yagodi-i-domatena-voda",
+      "govezhdi-rebra-s-kafe-glazura-i-pyure-ot-pashtarnak",
+      "omar-sas-shafran-i-kopar",
+      "shokoladov-desert-s-karamel-i-tuil",
+      "arkticheska-pastarva-s-krastavitsa-kopar-surovatka-i-hayver",
+      "teleshka-buza-s-topinambur-madeyra-i-leshnik",
+      "barbunya-s-buyabes-sos-ruy-i-hrupkavi-kartofi",
+      "treska-s-midi-rezene-kumkuat-i-shafranov-sos"
+    ]
   },
   "notOnCategories": [
     "aguachile-verde-ot-skaridi",

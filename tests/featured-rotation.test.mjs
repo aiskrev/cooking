@@ -1,10 +1,12 @@
 // Модулни тестове на смяната на „Подбрани рецепти“. Пускане: node --test tests/featured-rotation.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { CHRISTMAS_VISIBLE, christmasOrder, FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, nextFeaturedChange } from '../src/lib/featured-rotation.ts';
+import { existsSync, readFileSync } from 'node:fs';
+import { CHRISTMAS_VISIBLE, christmasOrder, FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, LEAD_VISIBLE, nextFeaturedChange } from '../src/lib/featured-rotation.ts';
 
 const at = (iso) => Date.parse(iso);
 const H = 3_600_000;
+const map = JSON.parse(readFileSync(new URL('../src/lib/discovery-map.json', import.meta.url), 'utf8'));
 
 test('сменят се на 1 час, точно в началото на часа', () => {
   assert.equal(FEATURED_INTERVAL_MINUTES, 60);
@@ -49,4 +51,22 @@ test('„Коледна трапеза“: една рецепта на час, 
   }
   assert.deepEqual(featuredWindow(start, 1, CHRISTMAS_VISIBLE), [0]);
   assert.deepEqual(christmasOrder(['b', 'a', 'c']), christmasOrder(['c', 'b', 'a']));
+});
+
+test('двете водещи карти в „Категории“: подбраните рецепти съществуват, без повторения и без изключени снимки', () => {
+  const { traditional, fine } = map.hourly;
+  assert.equal(new Set([...traditional, ...fine, map.pinned.hero]).size, traditional.length + fine.length + 1);
+  for (const id of [...traditional, ...fine]) {
+    assert.ok(existsSync(new URL(`../src/content/recipes/${id}/index.md`, import.meta.url)), id);
+    assert.ok(!map.notOnCategories.includes(id), id);
+  }
+});
+
+test('двете водещи карти: всеки час друга снимка, всички идват наред', () => {
+  const start = at('2026-12-16T00:00:00Z');
+  for (const { length: n } of [map.hourly.traditional, map.hourly.fine]) {
+    const order = Array.from({ length: n }, (_, h) => featuredWindow(start + h * H, n, LEAD_VISIBLE));
+    assert.ok(order.every((w) => w.length === 1));
+    assert.equal(new Set(order.flat()).size, n);
+  }
 });

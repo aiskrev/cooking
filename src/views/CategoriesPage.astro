@@ -8,8 +8,8 @@ import DiscoverySearch from '../components/discovery/DiscoverySearch.astro';
 import DCard from '../components/discovery/DCard.astro';
 import FilterPanel from '../components/discovery/FilterPanel.astro';
 import TagDirectory from '../components/discovery/TagDirectory.astro';
-import { getDiscovery, discoveryUrl, pickPhoto, pinnedIds, recipesIn, skippedPhotoIds, type FacetKey } from '../lib/discovery';
-import { christmasOrder, CHRISTMAS_VISIBLE, featuredWindow } from '../lib/featured-rotation';
+import { getDiscovery, discoveryUrl, hourlyIds, hourlyRecipes, pickPhoto, pinnedIds, recipesIn, skippedPhotoIds, type FacetKey } from '../lib/discovery';
+import { christmasOrder, CHRISTMAS_VISIBLE, featuredWindow, LEAD_VISIBLE } from '../lib/featured-rotation';
 import { href, t, tn, type Locale, type UiKey } from '../i18n';
 
 interface Props { locale: Locale }
@@ -22,13 +22,18 @@ const opt = (k: FacetKey, id: string) => d.facets[k].find((o) => o.id === id);
 // ---- Герой: снимка на готово ястие ----
 const heroPick = pickPhoto(d, recipesIn(d, 'style', 'fine'), used, pinnedIds.hero);
 
-// ---- Две водещи колекции ----
-const trad = opt('style', 'traditional');
-const fine = opt('style', 'fine');
-const tradPick = trad ? pickPhoto(d, recipesIn(d, 'style', 'traditional'), used, pinnedIds.traditional) : {};
-const finePick = fine ? pickPhoto(d, recipesIn(d, 'style', 'fine'), used, pinnedIds.fine) : {};
+// ---- Две водещи колекции: всеки час друга рецепта (подбраните са в discovery-map.json); без тях – най-новата, чиято снимка още не е използвана ----
+const lines = ([['traditional', 'trad'], ['fine', 'fine']] as const).flatMap(([id, key]) => {
+  const o = opt('style', id);
+  if (!o) return [];
+  const all = recipesIn(d, 'style', id);
+  const picked = hourlyRecipes(d, all, hourlyIds[id], used);
+  const list = picked.length ? picked : [pickPhoto(d, all, used).recipe].filter((r) => !!r);
+  const now = featuredWindow(Date.now(), list.length, LEAD_VISIBLE);
+  return [{ id, key, n: o.count, cards: list.map((recipe, pos) => ({ recipe, photo: d.photos.get(recipe.id), pos, visible: now.includes(pos) })) }];
+});
 // Снимките от горната лента и двете водещи карти не се повтарят в редакционните колекции, когато всички останали вече са използвани
-const leadPhotos = new Set([...skippedPhotoIds, heroPick.recipe?.id, tradPick.recipe?.id, finePick.recipe?.id].filter((id): id is string => !!id));
+const leadPhotos = new Set([...skippedPhotoIds, heroPick.recipe?.id, ...lines.flatMap((l) => l.cards.map((c) => c.recipe.id))].filter((id): id is string => !!id));
 // Коледна трапеза: всеки час друга рецепта с етикет „Коледа“ (src/lib/featured-rotation.ts). Новите рецепти влизат сами;
 // без такива рецепти секцията не се показва. Видима е тази за часа на сглобяването, скриптът показва тази за текущия час.
 const xmas = opt('occasion', 'christmas');
@@ -80,13 +85,26 @@ const jsonLd = [
     <Hero locale={locale} photo={heroPick.photo} recipeTitle={heroRecipe?.data.title} recipeHref={heroRecipe ? hrefOf(heroRecipe.id) : undefined} total={d.total} />
     <DiscoverySearch locale={locale} />
 
-    {(trad || fine) && (
+    {lines.length > 0 && (
       <section class="dsec" aria-labelledby="dc-title">
         <div class="wrap">
           <div class="dsec-head" data-reveal><h2 id="dc-title">{t(locale, 'disc.col.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.col.lead')}</p></div>
           <ul class="dsig" data-reveal-group>
-            {trad && <li><DCard locale={locale} size="xl" href={discoveryUrl(locale, { style: ['traditional'] })} title={t(locale, 'disc.col.trad.title')} text={t(locale, 'disc.col.trad.text')} count={count(trad.count)} photo={tradPick.photo} sizes="(min-width: 64rem) 50vw, 100vw" widths={[800, 1120]} /></li>}
-            {fine && <li><DCard locale={locale} size="xl" href={discoveryUrl(locale, { style: ['fine'] })} title={t(locale, 'disc.col.fine.title')} text={t(locale, 'disc.col.fine.text')} count={count(fine.count)} photo={finePick.photo} sizes="(min-width: 64rem) 50vw, 100vw" widths={[800, 1120]} /></li>}
+            {lines.map((l) => {
+              const title = t(locale, `disc.col.${l.key}.title` as UiKey), all = `${t(locale, 'disc.col.all')} (${l.n})`;
+              return (
+                <li class="dline">
+                  <div class="dline-head">
+                    <h3>{title}</h3>
+                    <p>{t(locale, `disc.col.${l.key}.text` as UiKey)}</p>
+                    <a class="dlink" href={discoveryUrl(locale, { style: [l.id] })} aria-label={`${title}: ${all}`}>{all}<span class="btn-arrow" aria-hidden="true">→</span></a>
+                  </div>
+                  <ul class="dhour" data-lead-rotation>
+                    {l.cards.map((c) => <li data-pos={c.pos} hidden={!c.visible}><DCard locale={locale} size="xl" href={hrefOf(c.recipe.id)} title={c.recipe.data.title} text={c.recipe.data.description} photo={c.photo} sizes="(min-width: 64rem) 50vw, 100vw" widths={[800, 1120]} /></li>)}
+                  </ul>
+                </li>
+              );
+            })}
           </ul>
         </div>
       </section>
@@ -183,6 +201,7 @@ const jsonLd = [
 
 <script>
   import '../scripts/discovery';
-  import { startChristmasRotation } from '../scripts/featured-rotation';
+  import { startChristmasRotation, startLeadRotation } from '../scripts/featured-rotation';
   startChristmasRotation();
+  startLeadRotation();
 </script>
