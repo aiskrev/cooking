@@ -23,7 +23,7 @@ const day = (d: string) => formatDate(locale, new Date(d));
     <div class="page-head"><h1>{t(locale, 'cookies.pageTitle')}</h1></div>
     {bg ? (
       <>
-        <p class="muted">Версия {POLICY.version}, в сила от {day(POLICY.effective)}. Последна промяна: {day(POLICY.updated)}.</p>
+        <p class="muted">Версия {POLICY.version}, в сила от {day(POLICY.effective)} Последна промяна: {day(POLICY.updated)}</p>
         {consent
           ? <p>Сайтът използва строго необходими бисквитки и записи в браузъра. Допълнителни технологии се включват само ако ги разрешите.</p>
           : <p>Сайтът използва само строго необходими бисквитки и записи в браузъра. Няма реклама, статистика за посещенията, бутони на социални мрежи или друго проследяване. Не зареждаме скриптове, шрифтове, видео или карти от чужди сайтове.</p>}
