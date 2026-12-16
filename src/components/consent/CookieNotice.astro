@@ -1,0 +1,15 @@
+---
+// Режим А: сайтът ползва само необходими бисквитки, затова посетителят се информира и няма какво да приема или отказва.
+// Показва се със скрипт (src/scripts/cookie-notice.ts); без JavaScript сайтът не записва нищо и известие не е нужно.
+import { href, t, type Locale } from '../../i18n';
+import { NOTICE_DAYS } from '../../lib/consent/registry';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const link = { cookies: ['cookies', 'cookies.policy'], privacy: ['privacy', 'cookies.privacy'] } as const;
+const parts = t(locale, 'cookies.text').split(/(\{cookies\}|\{privacy\})/);
+---
+<section class="cookie-card" data-cookie-notice data-days={NOTICE_DAYS} hidden aria-labelledby="cookie-title">
+  <h2 id="cookie-title" class="cookie-title">{t(locale, 'cookies.title')}</h2>
+  <p class="cookie-text">{parts.map((p) => { const l = p === '{cookies}' ? link.cookies : p === '{privacy}' ? link.privacy : null; return l ? <a href={href(locale, l[0])}>{t(locale, l[1])}</a> : p; })}</p>
+  <div class="cookie-actions"><button type="button" class="btn small" data-cookie-ok>{t(locale, 'cookies.ok')}</button></div>
+</section>

@@ -28,6 +28,7 @@ const alt = { bg: href('bg', mode), en: href('en', mode) };
           <div class="field"><label for="a-email">{t(locale, 'auth.email')}</label><input id="a-email" name="email" type="email" autocomplete="username" required maxlength="120" /></div>
           <div class="field"><label for="a-pw">{t(locale, 'auth.password')}</label><input id="a-pw" name="password" type="password" autocomplete="current-password" required maxlength="200" /></div>
           <label class="check"><input type="checkbox" data-show-pw /> {t(locale, 'auth.showPassword')}</label>
+          <label class="check"><input type="checkbox" name="remember" /> {t(locale, 'auth.remember')}</label>
           <button class="btn" type="submit">{t(locale, 'auth.login.submit')}</button>
           <p class="small"><a href={href(locale, 'forgot')}>{t(locale, 'auth.login.forgot')}</a></p>
           <p class="small">{t(locale, 'auth.login.noAccount')} <a href={href(locale, 'register')} data-keep-next>{t(locale, 'auth.login.toRegister')}</a></p>
@@ -124,7 +125,7 @@ const alt = { bg: href('bg', mode), en: href('en', mode) };
     btn.disabled = true; const label = btn.textContent; btn.textContent = tc('auth.working');
     try {
       if (mode === 'login') {
-        await afterLogin(await api('/api/account/login', 'POST', { email: v('email'), password: String(fd.get('password') ?? '') }));
+        await afterLogin(await api('/api/account/login', 'POST', { email: v('email'), password: String(fd.get('password') ?? ''), remember: fd.get('remember') === 'on' }));
         return;
       }
       if (mode === 'register') {

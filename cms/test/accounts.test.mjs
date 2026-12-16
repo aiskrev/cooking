@@ -501,3 +501,34 @@ test('журналът не съдържа пароли и кодове от п�
   assert.ok(!dump.includes(PW));
   for (const m of memoryOutbox) { const t = tokenIn(m); if (t) assert.ok(!dump.includes(t)); }
 });
+
+// ================= БИСКВИТКИ =================
+const setCookies = (r) => Object.fromEntries(r.res.headers.getSetCookie().map((x) => [x.split('=')[0], x]));
+test('вход без „Запомни ме“: бисквитките са до затваряне на браузъра; с отметка – до 30 дни', async () => {
+  const b = await signup('zapomni@example.com');
+  for (const remember of [undefined, false, 'true', 1]) {
+    const c = setCookies(await browser().req('POST', '/api/account/login', { email: 'zapomni@example.com', password: PW, remember }));
+    for (const n of ['msid', 'mstate']) assert.ok(c[n] && !/max-age|expires/i.test(c[n]), `${remember}: ${c[n]}`);
+    assert.match(c.mstate, /^mstate=1;/); assert.match(c.msid, /HttpOnly/); assert.match(c.msid, /SameSite=Lax/);
+  }
+  const k = browser();
+  const long = setCookies(await k.req('POST', '/api/account/login', { email: 'zapomni@example.com', password: PW, remember: true }));
+  for (const n of ['msid', 'mstate']) assert.match(long[n], /Max-Age=2592000/);
+  assert.match(long.mstate, /^mstate=2;/);
+  // смяната на паролата пази избора на това устройство
+  const NEW = PW + '-2';
+  assert.match(setCookies(await k.req('POST', '/api/account/password', { current: PW, next: NEW })).msid, /Max-Age=2592000/);
+  await b.req('POST', '/api/account/login', { email: 'zapomni@example.com', password: NEW });
+  assert.doesNotMatch(setCookies(await b.req('POST', '/api/account/password', { current: NEW, next: PW })).msid, /Max-Age/);
+});
+test('старата гост-бисквитка се изтрива и не дава достъп до нищо; гост не получава нови бисквитки', async () => {
+  const g = browser();
+  const clean = await g.req('GET', `/api/public/recipes/${slug}/community`);
+  assert.deepEqual(clean.res.headers.getSetCookie(), []);
+  g.jar.set('rguest', 'A'.repeat(32));
+  const r = await g.req('GET', `/api/public/recipes/${slug}/community`);
+  assert.equal(r.status, 200); assert.match(setCookies(r).rguest, /Max-Age=0/); assert.ok(!g.jar.has('rguest'));
+  // и при отговор на английски (той се сглобява наново)
+  g.jar.set('rguest', 'A'.repeat(32));
+  assert.match(setCookies(await g.req('GET', '/api/account/me', undefined, { 'x-site-language': 'en' })).rguest, /Max-Age=0/);
+});

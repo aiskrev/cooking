@@ -27,7 +27,7 @@ async function open(loc, { w = 1440, h = 900, theme = 'dark', reduced = false, q
   page.on('console', (m) => { if (m.type() === 'error' && !/favicon|Failed to load resource.*(404|net::ERR_ABORTED)/.test(m.text())) page.errs.push(m.text()); });
   await page.goto(BASE + (route ?? PAGES[loc]) + query, { waitUntil: 'domcontentloaded' });
   await page.waitForSelector('[data-disc][data-ready]', { timeout: 60000 });
-  const cookie = page.locator('.cookie-notice button').first();
+  const cookie = page.locator('[data-cookie-ok]').first();
   if (await cookie.count()) await cookie.click().catch(() => {});
   return page;
 }

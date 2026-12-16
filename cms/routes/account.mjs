@@ -2,7 +2,7 @@
 // Защита: същият произход (Origin/Sec-Fetch-Site), задължителен JSON (чужд сайт не може да го изпрати без CORS проверка, която не разрешаваме),
 // CSRF токен от сесията (заглавка x-csrf-token) за всяко действие на влязъл потребител, ограничаване на честотата и проверки на сървъра.
 import { bodyLimit } from 'hono/body-limit';
-import { clientIp, originOk, readMemberToken, setMemberCookie, clearMemberCookie, safeEq } from '../lib/http.mjs';
+import { clientIp, originOk, readMemberToken, setMemberCookie, clearMemberCookie, remembered, safeEq } from '../lib/http.mjs';
 import { mailEnabled } from '../lib/mailer.mjs';
 import {
   register, verifyEmail, resendVerification, login, createUserSession, getUserSession, destroyUserSession, destroyUserSessions, sessionCount,
@@ -81,7 +81,7 @@ export function registerAccount(app, ctx) {
     if (!r.ok) return fail(c, r);
     destroyUserSession(ctx, readMemberToken(c)); // нова сесия при всеки вход (без фиксиране на сесия)
     const token = createUserSession(ctx, r.user, { ip, ua: c.req.header('user-agent') });
-    setMemberCookie(ctx, c, token);
+    setMemberCookie(ctx, c, token, b.remember === true);
     return c.json(me(getUserSession(ctx, token)));
   });
 
@@ -124,7 +124,7 @@ export function registerAccount(app, ctx) {
     if (!r.ok) return fail(c, r);
     // всички сесии са прекратени; текущото устройство получава нова сесия
     const token = createUserSession(ctx, r.user, { ip: clientIp(c), ua: c.req.header('user-agent') });
-    setMemberCookie(ctx, c, token);
+    setMemberCookie(ctx, c, token, remembered(c));
     return c.json({ ok: true, message: 'Паролата е сменена. Излязохте от другите устройства.', ...me(getUserSession(ctx, token)) });
   });
 

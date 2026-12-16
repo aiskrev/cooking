@@ -123,7 +123,7 @@ const sections = [
 
 <script>
   import { tc, tnc, intl, hrefc } from '../i18n/client';
-  import { api, getMe, setSession, ApiError, type Me } from '../scripts/account';
+  import { api, forgetAccount, getMe, setSession, ApiError, type Me } from '../scripts/account';
 
   const index: Record<string, { t: string; u: string }> = JSON.parse(document.getElementById('recipe-index')?.textContent || '{}');
   const $ = <T extends HTMLElement>(s: string, root: ParentNode = document) => root.querySelector<T>(s)!;
@@ -321,7 +321,7 @@ const sections = [
     df.addEventListener('submit', async (e) => {
       e.preventDefault(); const out = $('[data-out]', df);
       if (!confirm(tc('profile.deleteAsk'))) return;
-      try { await api('/api/account/delete', 'POST', { password: new FormData(df).get('password') }); try { sessionStorage.setItem('flash', tc('profile.deleted')); } catch { /* */ } location.href = hrefc(); }
+      try { await api('/api/account/delete', 'POST', { password: new FormData(df).get('password') }); forgetAccount(me.id); try { sessionStorage.setItem('flash', tc('profile.deleted')); } catch { /* */ } location.href = hrefc(); }
       catch (er) { out.textContent = msg(er); }
     });
     $<HTMLButtonElement>('[data-resend]').addEventListener('click', async (e) => {

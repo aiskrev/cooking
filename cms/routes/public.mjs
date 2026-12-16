@@ -2,7 +2,7 @@
 // Четенето е за всички. От въвеждането на профилите оценки, коментари, сигнали и „Сготвих“ се записват само от влезли потребители
 // (/api/account/*); заявките на гости за запис получават 401 с обяснение. Старите оценки и коментари от гости остават видими.
 import { readMemberToken } from '../lib/http.mjs';
-import { guestRead, isPublished, ratingStats, allSummaries } from '../lib/community.mjs';
+import { isPublished, ratingStats, allSummaries } from '../lib/community.mjs';
 import { getUserSession, actorOfUser } from '../lib/members.mjs';
 import { listCommentsFor, recipeCookStats } from '../lib/social.mjs';
 
@@ -13,8 +13,8 @@ export function registerPublic(app, ctx) {
     const slug = c.req.param('slug');
     if (!isPublished(ctx, slug)) return c.json({ error: 'Рецептата не е намерена.' }, 404);
     const s = getUserSession(ctx, readMemberToken(c));
-    // влязъл потребител вижда своята оценка и своите чакащи коментари; гост – тези от старата гост-бисквитка (ако има)
-    const actor = s ? actorOfUser(s.id) : guestRead(ctx, c);
+    // влязъл потребител вижда своята оценка и своите чакащи коментари; гост – само публичното
+    const actor = s ? actorOfUser(s.id) : null;
     return c.json({
       slug,
       rating: ratingStats(ctx, slug, actor),

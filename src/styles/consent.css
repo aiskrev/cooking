@@ -1,0 +1,25 @@
+/* Режим Б („Настройки на бисквитките“). Отделен файл: зарежда се само когато има незадължителни услуги (виж ConsentManager.astro). */
+.cookie-choices .btn { flex: 1 1 8.5rem; }
+.footer-btn { min-height: 36px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.footer-btn:hover { text-decoration: underline; }
+.consent-dialog { width: min(40rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 2rem); padding: 0; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); color: var(--text); box-shadow: var(--shadow-lift); }
+.consent-dialog[open] { display: flex; flex-direction: column; }
+.consent-dialog::backdrop { background: var(--overlay); }
+.consent-head, .consent-foot { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; justify-content: space-between; padding: 1rem 1.35rem; }
+.consent-head { border-bottom: 1px solid var(--line); }
+.consent-head h2 { margin: 0; font-size: var(--fs-xl); outline: none; }
+.consent-foot { border-top: 1px solid var(--line); }
+.consent-foot .btn { flex: 1 1 8.5rem; }
+.consent-head .btn, .consent-foot .btn { min-height: 44px; }
+.consent-body { overflow: auto; padding: 1.1rem 1.35rem; font-size: var(--fs-sm); }
+.consent-cat { padding-block: 0.6rem 0.9rem; border-top: 1px solid var(--line); }
+.consent-cat .check { font-size: var(--fs-base); }
+.consent-cat p { margin: 0 0 0.35rem; }
+.consent-cat summary { min-height: 32px; cursor: pointer; color: var(--accent); }
+.consent-facts { margin: 0.5rem 0 0; }
+.consent-facts div { display: grid; grid-template-columns: 10rem 1fr; gap: 0.25rem 1rem; padding-block: 0.3rem; }
+.consent-facts dt { color: var(--muted); }
+.consent-facts dd { margin: 0; overflow-wrap: anywhere; }
+.consent-name { display: block; }
+@media (max-width: 480px) { .consent-facts div { grid-template-columns: 1fr; } }
+@media print { .consent-dialog { display: none !important; } }

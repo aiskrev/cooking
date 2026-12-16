@@ -1,0 +1,118 @@
+// Пълен списък на това, което сайтът записва в браузъра. Единствен източник за страницата „Политика за бисквитките“, за
+// docs/COOKIE-INVENTORY.md и за теста, който сравнява списъка с кода (tests/consent-inventory.test.mjs).
+// Нов запис в браузъра = нов ред тук; без него тестът не минава.
+import type { StorageItem } from './types.ts';
+
+const own = { bg: 'Този сайт', en: 'This website' };
+const cf = { bg: 'Cloudflare, Inc. (САЩ)', en: 'Cloudflare, Inc. (USA)' };
+const untilCleared = { bg: 'Докато го изтриете от сайта или от браузъра', en: 'Until you delete it on the website or in your browser' };
+const tab = { bg: 'До затваряне на раздела в браузъра', en: 'Until you close the browser tab' };
+const n = 'necessary' as const;
+
+export const inventory: StorageItem[] = [
+  // ---- Всички посетители ----
+  {
+    name: 'cookie-notice-v2', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Помни, че сте затворили известието за бисквитките (само датата).', en: 'Remembers that you have closed the cookie notice (the date only).' },
+    duration: { bg: 'Важи 365 дни; след това известието се показва отново', en: 'Valid for 365 days; the notice is then shown again' },
+    when: { bg: 'Когато натиснете „Разбрах“', en: 'When you select “Understood”' },
+  },
+  {
+    name: 'cookie-consent-v1', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Помни избора ви за незадължителните технологии: категории, версия на политиката, дата и срок.', en: 'Remembers your choice about optional technologies: categories, policy version, date and expiry.' },
+    duration: { bg: '180 дни', en: '180 days' },
+    when: { bg: 'Когато направите избор в настройките на бисквитките', en: 'When you make a choice in the cookie settings' },
+  },
+  {
+    name: 'theme', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Помни избраната от вас светла или тъмна тема.', en: 'Remembers the light or dark theme you have chosen.' },
+    duration: untilCleared,
+    when: { bg: 'Когато натиснете бутона за тема', en: 'When you select the theme button' },
+  },
+  {
+    name: 'favorites', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Списъкът с любимите ви рецепти, когато не сте влезли в профил. При вход рецептите се добавят в профила ви.', en: 'Your list of favourite recipes when you are not signed in. When you sign in, the recipes are added to your account.' },
+    duration: untilCleared,
+    when: { bg: 'Когато запазите рецепта в любими', en: 'When you save a recipe to favourites' },
+  },
+  {
+    name: 'shopping-list', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Вашият списък за пазаруване.', en: 'Your shopping list.' },
+    duration: untilCleared,
+    when: { bg: 'Когато добавите продукти в списъка', en: 'When you add ingredients to the list' },
+  },
+  {
+    name: 'shopping-checked', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Кои продукти от списъка сте отметнали.', en: 'Which items on the list you have ticked.' },
+    duration: untilCleared,
+    when: { bg: 'Когато отметнете продукт', en: 'When you tick an item' },
+  },
+  // ---- Само с профил ----
+  {
+    name: '__Host-msid', kind: 'cookie', category: n, scope: 'account', provider: own, sent: true,
+    purpose: { bg: 'Поддържа входа в профила ви. Съдържа случаен код; недостъпна е за скриптове (HttpOnly), изпраща се само по HTTPS и само към този сайт.', en: 'Keeps you signed in to your account. It holds a random code, is not readable by scripts (HttpOnly) and is sent over HTTPS to this website only.' },
+    duration: { bg: 'До затваряне на браузъра; с отметка „Запомни ме“ – до 30 дни. Входът спира да важи и след 14 дни без активност.', en: 'Until you close the browser; with “Remember me” ticked – up to 30 days. Signing in also expires after 14 days without activity.' },
+    when: { bg: 'Когато влезете в профила си', en: 'When you sign in' },
+  },
+  {
+    name: 'mstate', kind: 'cookie', category: n, scope: 'account', provider: own, sent: true,
+    purpose: { bg: 'Подсказва на страниците, че има вход, и дали е избрано „Запомни ме“. Стойността е само „1“ или „2“.', en: 'Tells the pages that you are signed in and whether “Remember me” was chosen. The value is only “1” or “2”.' },
+    duration: { bg: 'Колкото бисквитката за вход', en: 'Same as the sign-in cookie' },
+    when: { bg: 'Когато влезете в профила си', en: 'When you sign in' },
+  },
+  {
+    name: 'favorites-synced:*', kind: 'localStorage', category: n, scope: 'account', provider: own, sent: false,
+    purpose: { bg: 'Помни кои любими от браузъра вече са добавени в профила, за да не се връщат премахнатите. Името завършва с номера на профила.', en: 'Remembers which favourites from the browser are already in your account, so that removed ones do not come back. The name ends with the account number.' },
+    duration: { bg: 'До изтриване на профила от този браузър или на данните в браузъра', en: 'Until you delete the account in this browser or clear the browser data' },
+    when: { bg: 'При вход, ако имате любими в браузъра', en: 'When you sign in with favourites saved in the browser' },
+  },
+  {
+    name: 'flash', kind: 'sessionStorage', category: n, scope: 'account', provider: own, sent: false,
+    purpose: { bg: 'Пренася кратко съобщение към следващата страница (например „Профилът е изтрит“).', en: 'Carries a short message to the next page (for example “Account deleted”).' },
+    duration: { bg: 'До показване на съобщението или затваряне на раздела', en: 'Until the message is shown or you close the tab' },
+    when: { bg: 'След вход или изтриване на профил', en: 'After signing in or deleting an account' },
+  },
+  // ---- Само за администраторите на сайта ----
+  {
+    name: '__Host-rsid', kind: 'cookie', category: n, scope: 'admin', provider: own, sent: true,
+    purpose: { bg: 'Вход на администраторите на сайта.', en: 'Signs in the website administrators.' },
+    duration: { bg: 'До изхода или изтичане на сесията', en: 'Until sign-out or session expiry' },
+    when: { bg: 'При вход в администрацията', en: 'When an administrator signs in' },
+  },
+  {
+    name: 'rlc', kind: 'cookie', category: n, scope: 'admin', provider: own, sent: true,
+    purpose: { bg: 'Защитава формата за вход в администрацията от подправени заявки.', en: 'Protects the administration sign-in form from forged requests.' },
+    duration: { bg: '1 час', en: '1 hour' },
+    when: { bg: 'При отваряне на страницата /admin', en: 'When the /admin page is opened' },
+  },
+  ...(['acs-draft:*', 'acs-recipes-prefs', 'acs-gal-size', 'acs-gal-fit'].map((name): StorageItem => ({
+    name, kind: 'localStorage', category: n, scope: 'admin', provider: own, sent: false,
+    purpose: name === 'acs-draft:*' ? { bg: 'Незаписана чернова на рецепта в администрацията.', en: 'An unsaved recipe draft in the administration.' } : { bg: 'Изглед на списъците в администрацията.', en: 'How lists are shown in the administration.' },
+    duration: untilCleared, when: { bg: 'При работа в администрацията', en: 'When working in the administration' },
+  }))),
+  ...(['acs-restore:*', 'acs-flash', 'publishWatching'].map((name): StorageItem => ({
+    name, kind: 'sessionStorage', category: n, scope: 'admin', provider: own, sent: false,
+    purpose: { bg: 'Пренася състояние между страниците на администрацията.', en: 'Carries state between administration pages.' },
+    duration: tab, when: { bg: 'При работа в администрацията', en: 'When working in the administration' },
+  }))),
+  // ---- Възможни от мрежата пред сайта; при проверката на 16.12.2026 не са наблюдавани ----
+  {
+    name: '__cf_bm', kind: 'cookie', category: n, scope: 'infra', provider: cf, sent: true,
+    purpose: { bg: 'Разпознава автоматизирани заявки и пази сайта от атаки.', en: 'Detects automated requests and protects the website from attacks.' },
+    duration: { bg: 'До 30 минути', en: 'Up to 30 minutes' },
+    when: { bg: 'Само ако защитата на Cloudflare се задейства', en: 'Only if Cloudflare’s protection is triggered' },
+  },
+  {
+    name: 'cf_clearance', kind: 'cookie', category: n, scope: 'infra', provider: cf, sent: true,
+    purpose: { bg: 'Помни, че проверката за сигурност на Cloudflare е премината.', en: 'Remembers that Cloudflare’s security check has been passed.' },
+    duration: { bg: 'Според настройката за защита в Cloudflare', en: 'As set in the Cloudflare protection settings' },
+    when: { bg: 'Само ако Cloudflare ви покаже проверка', en: 'Only if Cloudflare shows you a check' },
+  },
+];
+
+/** Записи от предишни версии: вече не се създават и се изтриват автоматично. */
+export const retired: { name: string; kind: StorageItem['kind'] }[] = [
+  { name: 'rguest', kind: 'cookie' },
+  { name: 'cookie-notice-v1', kind: 'localStorage' },
+  { name: 'lang', kind: 'localStorage' },
+];

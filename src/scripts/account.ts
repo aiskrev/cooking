@@ -10,7 +10,7 @@ interface MeResponse { user: Me | null; csrf?: string; mail?: boolean; sessions?
 let csrf = '';
 let mePromise: Promise<MeResponse> | null = null;
 
-export const hasSessionHint = () => { try { return /(?:^|;\s*)mstate=1/.test(document.cookie); } catch { return false; } };
+export const hasSessionHint = () => { try { return /(?:^|;\s*)mstate=[12](?:;|$)/.test(document.cookie); } catch { return false; } };
 
 export class ApiError extends Error {
   constructor(message: string, public status: number, public code?: string) { super(message); }
@@ -72,6 +72,9 @@ export async function mergeLocalFavorites(userId: number): Promise<number> {
   try { localStorage.setItem(key, JSON.stringify([...sent, ...pending])); } catch { /* */ }
   return r.added;
 }
+
+/** При изтриване на профила: следата кои любими са били прехвърлени в него вече не е нужна. */
+export const forgetAccount = (userId: number) => { try { localStorage.removeItem(`${SYNCED}:${userId}`); } catch { /* */ } };
 
 /** Безопасна цел след вход: само относителен адрес на този сайт (/bg/… или /en/…), никога външен (без „отворено пренасочване“). */
 export function safeNext(raw: string | null, fallback: string): string {

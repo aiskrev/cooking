@@ -11,7 +11,7 @@ const settle = async (p) => {
     document.querySelectorAll('img[loading=lazy]').forEach((i) => { i.loading = 'eager'; }); const h = document.body.scrollHeight; for (let y = 0; y < h; y += 700) { window.scrollTo(0, y); await new Promise((r) => setTimeout(r, 80)); } window.scrollTo(0, 0); });
   await p.waitForTimeout(1200);
 };
-const open = async (loc, w, theme, extra = {}) => { const c = await b.newContext({ viewport: { width: w, height: extra.h || 900 }, colorScheme: theme, locale: loc === 'bg' ? 'bg-BG' : 'en-GB', reducedMotion: 'reduce' }); const p = await c.newPage(); await p.goto(BASE + PATH[loc] + (extra.query || ''), { waitUntil: 'networkidle', timeout: 120000 }).catch(() => {}); const ck = p.locator('.cookie-notice button').first(); if (await ck.count()) await ck.click().catch(() => {}); return p; };
+const open = async (loc, w, theme, extra = {}) => { const c = await b.newContext({ viewport: { width: w, height: extra.h || 900 }, colorScheme: theme, locale: loc === 'bg' ? 'bg-BG' : 'en-GB', reducedMotion: 'reduce' }); const p = await c.newPage(); await p.goto(BASE + PATH[loc] + (extra.query || ''), { waitUntil: 'networkidle', timeout: 120000 }).catch(() => {}); const ck = p.locator('[data-cookie-ok]').first(); if (await ck.count()) await ck.click().catch(() => {}); return p; };
 for (const loc of ['bg', 'en']) for (const theme of ['dark', 'light']) for (const w of WIDTHS) {
   const p = await open(loc, w, theme); if (TAG === 'after') { await p.waitForSelector('[data-ready]', { timeout: 60000 }); }
   await settle(p); await p.screenshot({ path: `${OUT}/${loc}-${theme}-${w}.png`, fullPage: true }); await p.context().close(); console.log('shot', loc, theme, w);

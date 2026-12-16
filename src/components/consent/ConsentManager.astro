@@ -1,0 +1,60 @@
+---
+// Режим Б: избор за незадължителните услуги. Показва се само когато в src/lib/consent/registry.ts има поне една услуга.
+// Трите бутона на първия екран са еднакви по вид и размер; всичко незадължително е изключено, докато посетителят не го включи сам.
+import { href, t, type Locale } from '../../i18n';
+import { categories, setup } from '../../lib/consent/registry';
+import css from '../../styles/consent.css?url';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const own = categories.necessary;
+---
+<link rel="stylesheet" href={css} />
+<section class="cookie-card" data-consent-banner hidden aria-labelledby="consent-title">
+  <h2 id="consent-title" class="cookie-title">{t(locale, 'consent.title')}</h2>
+  <p class="cookie-text">{t(locale, 'consent.text')} <a href={href(locale, 'cookies')}>{t(locale, 'cookies.policy')}</a></p>
+  <div class="cookie-actions cookie-choices">
+    <button type="button" class="btn secondary small" data-consent="accept-all">{t(locale, 'consent.accept')}</button>
+    <button type="button" class="btn secondary small" data-consent="reject-all">{t(locale, 'consent.reject')}</button>
+    <button type="button" class="btn secondary small" data-consent-open aria-haspopup="dialog">{t(locale, 'consent.settings')}</button>
+  </div>
+</section>
+
+<dialog class="consent-dialog" data-consent-dialog aria-labelledby="consent-dialog-title" data-config={JSON.stringify(setup.client)}>
+  <div class="consent-head">
+    <h2 id="consent-dialog-title" tabindex="-1">{t(locale, 'consent.prefs')}</h2>
+    <button type="button" class="btn secondary small" data-consent-close>{t(locale, 'consent.close')}</button>
+  </div>
+  <div class="consent-body">
+    <p>{t(locale, 'consent.lead')} <a href={href(locale, 'cookies')}>{t(locale, 'cookies.policy')}</a></p>
+    <p class="muted" data-consent-current data-on={t(locale, 'consent.on')} data-off={t(locale, 'consent.off')} data-label={t(locale, 'consent.current')} data-none={t(locale, 'consent.none')}></p>
+    <div class="consent-cat">
+      <label class="check"><input type="checkbox" checked disabled /> <span>{own.name[locale]} – {t(locale, 'consent.always')}</span></label>
+      <p class="muted">{own.text[locale]}</p>
+    </div>
+    {setup.categories.map((c) => (
+      <div class="consent-cat">
+        <label class="check"><input type="checkbox" data-consent-category={c} aria-describedby={`consent-${c}`} /> <span>{categories[c].name[locale]}</span></label>
+        <p class="muted" id={`consent-${c}`}>{categories[c].text[locale]}</p>
+        <details>
+          <summary>{t(locale, 'consent.details')}</summary>
+          {setup.services.filter((s) => s.category === c).map((s) => (
+            <dl class="consent-facts">
+              <div><dt>{t(locale, 'consent.f.service')}</dt><dd>{s.name[locale]}</dd></div>
+              <div><dt>{t(locale, 'consent.f.provider')}</dt><dd>{s.privacyUrl ? <a href={s.privacyUrl} rel="noopener">{s.provider[locale]}</a> : s.provider[locale]}</dd></div>
+              <div><dt>{t(locale, 'consent.f.purpose')}</dt><dd>{s.purpose[locale]}</dd></div>
+              <div><dt>{t(locale, 'consent.f.third')}</dt><dd>{s.thirdParty[locale]}</dd></div>
+              <div><dt>{t(locale, 'consent.f.storage')}</dt><dd>{s.storage.length ? s.storage.map((i) => <span class="consent-name"><code>{i.name}</code> – {i.duration[locale]}</span>) : t(locale, 'consent.f.nothing')}</dd></div>
+            </dl>
+          ))}
+        </details>
+      </div>
+    ))}
+  </div>
+  <div class="consent-foot">
+    <button type="button" class="btn secondary small" data-consent="custom">{t(locale, 'consent.save')}</button>
+    <button type="button" class="btn secondary small" data-consent="accept-all">{t(locale, 'consent.accept')}</button>
+    <button type="button" class="btn secondary small" data-consent="reject-all">{t(locale, 'consent.reject')}</button>
+    <button type="button" class="btn secondary small" data-consent="withdrawn" hidden>{t(locale, 'consent.withdraw')}</button>
+  </div>
+</dialog>
+<p class="sr-only" role="status" aria-live="polite" data-consent-status data-saved={t(locale, 'consent.saved')}></p>
