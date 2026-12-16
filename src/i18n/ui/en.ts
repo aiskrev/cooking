@@ -653,6 +653,7 @@ export const en: Record<UiKey, string> = {
   'privacy.title': 'Privacy and rules',
   'privacy.description': 'What data we keep, why and for how long; rules for comments.',
   // ---- Redesign: footer, rails, filters, tags ----
+  'footer.cuisine': '{name} cuisine',
   'footer.navLabel': 'Footer navigation',
   'footer.explore': 'Explore',
   'footer.info': 'Information',
