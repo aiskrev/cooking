@@ -15,7 +15,6 @@ method:
 cuisine: Contemporary Cuisine
 tags:
   - lamb
-  - rack of lamb
   - aubergine
   - rosemary
   - herb crust
