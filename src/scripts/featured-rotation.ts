@@ -2,9 +2,9 @@
 // „Коледна трапеза“ в „Категории“ – една, „Българска традиционна кухня“ и „Авторска кухня“ там – по една. Всички карти са в HTML-а, но се виждат само тези за текущия час; скритите не зареждат снимките си (loading="lazy").
 // Без JavaScript остават тези от момента на сглобяването.
 import { CHRISTMAS_VISIBLE, FEATURED_SIZES, FEATURED_SIZES_LARGE, FEATURED_VISIBLE, LEAD_VISIBLE, featuredWindow, nextFeaturedChange } from '../lib/featured-rotation';
+import { BUSY_RETRY_MS, inUse, watchUse } from './in-use';
 
 const FADE_MS = 300;
-const BUSY_RETRY_MS = 30_000;
 
 export function startFeaturedRotation(): void {
   rotateHourly('[data-featured-rotation]', FEATURED_VISIBLE, (li, i) => {
@@ -29,6 +29,7 @@ function rotateHourly(selector: string, visible: number, place?: Place): void {
 function rotateList(list: HTMLElement, visible: number, place?: Place): void {
   if (list.dataset.ready) return;
   list.dataset.ready = '1';
+  watchUse(list);
   const items = [...list.querySelectorAll<HTMLElement>(':scope > li')].sort((a, b) => Number(a.dataset.pos) - Number(b.dataset.pos));
   let timer = 0;
 
@@ -47,8 +48,8 @@ function rotateList(list: HTMLElement, visible: number, place?: Place): void {
     const next = featuredWindow(now, items.length, visible).map((i) => items[i]);
     const current = shown();
     if (next.length !== current.length || next.some((li, i) => li !== current[i])) {
-      // Посетителят е върху карта (мишка или клавиатура): не се сменя под ръката му
-      if (animate && list.matches(':hover, :focus-within')) { schedule(BUSY_RETRY_MS); return; }
+      // Посетителят тъкмо ползва картите: не се сменят под ръката му, а щом спре за малко
+      if (animate && inUse(list)) { schedule(BUSY_RETRY_MS); return; }
       const still = !animate || document.hidden || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       if (still) show(next);
       else {
