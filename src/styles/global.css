@@ -173,10 +173,10 @@ a:hover { text-decoration-thickness: 0.12em; }
 .site-footer { margin-top: var(--section-gap); background: var(--band-bg, #13100e); color: #efe6da; font-size: 0.95rem; }
 .site-footer a { color: #f3d9d2; }
 .site-footer a:hover { color: #fff; }
-.footer-marquee { overflow: hidden; border-bottom: 1px solid rgb(255 255 255 / 0.1); padding-block: 1.1rem; white-space: nowrap; }
-.marquee-track { display: inline-flex; width: max-content; animation: marquee 60s linear infinite; }
-.marquee-track span { font-family: var(--font-head); font-size: clamp(1.4rem, 1rem + 1.8vw, 2.4rem); color: rgb(255 255 255 / 0.82); padding-right: 2.5rem; }
-.marquee-track span::after { content: '✦'; color: #d9a07a; font-size: 0.5em; vertical-align: middle; margin-left: 2.5rem; }
+.footer-marquee { overflow: hidden; border-bottom: 1px solid rgb(255 255 255 / 0.1); white-space: nowrap; }
+.marquee-track { display: inline-flex; width: max-content; animation: marquee 110s linear infinite; }
+.marquee-track a { display: inline-flex; align-items: center; min-height: 44px; font-size: clamp(0.9rem, 0.86rem + 0.2vw, 1.05rem); color: rgb(255 255 255 / 0.78); text-decoration: none; }
+.marquee-track a::after { content: '✦'; color: #d9a07a; font-size: 0.6em; margin-inline: 1.4rem; }
 .footer-marquee:hover .marquee-track { animation-play-state: paused; }
 .footer-grid { display: grid; gap: 2rem; padding-block: 3rem 2rem; }
 @media (min-width: 800px) { .footer-grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr) minmax(0, 1fr); gap: 3rem; } }
