@@ -13,6 +13,7 @@ export const requestLocale = (c) => {
 
 const EXACT = {
   'Заявката е твърде голяма.': 'The request is too large.',
+  'Невалидна заявка.': 'Invalid request.',
   'Заявката е от друг произход.': 'The request comes from a different origin.',
   'Очаква се JSON.': 'JSON is expected.',
   'Невалиден JSON.': 'Invalid JSON.',
@@ -89,6 +90,18 @@ const EXACT = {
   'Не можете да променяте собствената си роля или статус.': 'You cannot change your own role or status.',
   'Невалидна роля.': 'Invalid role.',
   'Невалиден статус.': 'Invalid status.',
+  'Връзката с eBag вече не важи. Свържете профила си отново.': 'The eBag connection is no longer valid. Please connect your account again.',
+  'eBag получи твърде много заявки. Изчакайте минута и опитайте отново.': 'eBag has received too many requests. Wait a minute and try again.',
+  'eBag не отговаря в момента. Опитайте по-късно.': 'eBag is not responding at the moment. Please try again later.',
+  'eBag отговори по непознат начин. Нищо не е променено; можете да копирате списъка и да поръчате в ebag.bg.': 'eBag replied in an unexpected way. Nothing has been changed; you can copy the list and order at ebag.bg.',
+  'eBag не изпълни заявката. Опитайте отново.': 'eBag did not complete the request. Please try again.',
+  'Връзката с eBag е прекратена.': 'Your eBag account has been disconnected.',
+  'Връзката е изтрита от сайта, но eBag не потвърди прекратяването. Проверете „Свързани агенти“ в профила си в eBag.': 'The connection has been deleted from this website, but eBag did not confirm it. Check “Connected agents” in your eBag account.',
+  'Количката вече се обновява. Изчакайте малко и проверете отново.': 'The cart is already being updated. Wait a moment and check again.',
+  'Изберете поне един продукт.': 'Choose at least one product.',
+  'Количката в eBag се е променила. Прегледайте я отново и потвърдете.': 'Your eBag cart has changed. Please review it and confirm again.',
+  'Списъкът е твърде голям.': 'The list is too large.',
+  'Списъкът е променен от друго устройство.': 'The list was changed on another device.',
 };
 
 // Съобщения с числа

@@ -8,13 +8,14 @@ import { formatDate, href, t, type Locale } from '../i18n';
 import { categories, CONSENT_DAYS, POLICY, setup } from '../lib/consent/registry';
 import { CONSENT_KEY, NOTICE_KEY } from '../lib/consent/state';
 import { inventory } from '../lib/consent/inventory';
+import { ebagEnabled } from '../lib/features';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const bg = locale === 'bg';
 const consent = setup.mode === 'consent';
 // в сила е само единият от двата записа: за известието или за избора
-const items = inventory.filter((i) => i.name !== (consent ? NOTICE_KEY : CONSENT_KEY));
+const items = inventory.filter((i) => i.name !== (consent ? NOTICE_KEY : CONSENT_KEY) && (i.feature !== 'ebag' || ebagEnabled));
 const of = (scope: string) => items.filter((i) => i.scope === scope);
 const day = (d: string) => formatDate(locale, new Date(d));
 ---
@@ -38,7 +39,7 @@ const day = (d: string) => formatDate(locale, new Date(d));
         <h2>Какво записва сайтът</h2>
         <p>Когато само разглеждате рецепти, сайтът не записва нищо. Всеки от записите е свързан с нещо, което сами сте натиснали.</p>
         <StorageTable locale={locale} caption="За всички посетители" items={of('public')} />
-        <p>Тези записи остават във вашия браузър и не се изпращат на сървъра. Изключение са любимите: при вход в профила те се добавят в него.</p>
+        <p>Тези записи остават във вашия браузър и не се изпращат на сървъра. Изключение са любимите: при вход в профила те се добавят в него.{ebagEnabled && ' Същото важи и за списъка за пазаруване.'}</p>
         <StorageTable locale={locale} caption="Само ако влезете в профил" items={of('account')} />
         <p>Отметката „Запомни ме“ не е включена по подразбиране. Без нея входът е до затваряне на браузъра.</p>
         <details>
@@ -112,7 +113,7 @@ const day = (d: string) => formatDate(locale, new Date(d));
         <h2>What the website stores</h2>
         <p>If you only browse recipes, the website stores nothing. Each entry is linked to something you selected yourself.</p>
         <StorageTable locale={locale} caption="For all visitors" items={of('public')} />
-        <p>These entries stay in your browser and are not sent to the server. Favourites are the exception: when you sign in, they are added to your account.</p>
+        <p>These entries stay in your browser and are not sent to the server. Favourites are the exception: when you sign in, they are added to your account.{ebagEnabled && ' The same applies to the shopping list.'}</p>
         <StorageTable locale={locale} caption="Only if you sign in to an account" items={of('account')} />
         <p>“Remember me” is not ticked by default. Without it, you stay signed in until you close the browser.</p>
         <details>

@@ -154,6 +154,8 @@ export const sessionCount = (ctx, userId) => ctx.db.get('SELECT COUNT(*) AS n FR
 
 export function purgeMembers(ctx) {
   const t = Date.now();
+  ctx.db.run('DELETE FROM ebag_oauth_states WHERE expires_at < ?', t);
+  ctx.db.run('DELETE FROM ebag_applies WHERE created_at < ?', t - 86400e3);
   ctx.db.run('DELETE FROM user_sessions WHERE expires_at < ? OR last_seen_at < ?', t, t - ctx.config.members.idleMs);
   ctx.db.run('DELETE FROM user_tokens WHERE (used_at IS NOT NULL OR expires_at < ?) AND created_at < ?', t, t - ctx.config.members.tokenRetentionMs);
   // журнал на сигурността и модерацията – до 12 месеца (виж страницата „Поверителност“)
@@ -227,9 +229,11 @@ export function updateProfile(ctx, user, { displayName, locale }) {
 /** Етикет за автора на одобрените коментари на изтрит профил */
 export const DELETED_AUTHOR = 'Изтрит профил';
 
-export async function deleteAccount(ctx, user, { password, ip }) {
+/** beforeDelete – външни връзки на профила (eBag), които се прекратяват, докато кодовете им още съществуват */
+export async function deleteAccount(ctx, user, { password, ip, beforeDelete }) {
   const u = ctx.db.get('SELECT * FROM users WHERE id = ?', user.id);
   if (!u || !(await verifyPassword(u.password_hash, String(password ?? '')))) return { status: 400, error: 'Паролата не е вярна.' };
+  try { await beforeDelete?.(u.id); } catch { /* профилът се изтрива и когато външната услуга не отговаря */ }
   const t = Date.now();
   ctx.db.tx(() => {
     // Одобрените коментари остават без връзка с човека (анонимизирани); всички останали се изтриват по съдържание.
@@ -253,6 +257,12 @@ export function exportData(ctx, user) {
     ratings: ctx.db.all("SELECT recipe_slug AS recipe, score, created_at AS createdAt, updated_at AS updatedAt FROM ratings WHERE user_id = ?", u.id),
     comments: ctx.db.all("SELECT recipe_slug AS recipe, body, status, created_at AS createdAt, edited_at AS editedAt FROM comments WHERE user_id = ? AND status != 'deleted' ORDER BY created_at", u.id),
     reports: ctx.db.all('SELECT comment_id AS commentId, category, reason, created_at AS createdAt FROM comment_reports WHERE reporter_user_id = ?', u.id),
+    shoppingList: JSON.parse(ctx.db.get('SELECT data FROM shopping_lists WHERE user_id = ?', u.id)?.data ?? '[]'),
+    // кодовете за достъп не се изнасят: те са ключ към чужда услуга, а не данни за вас
+    ebag: {
+      connectedAt: ctx.db.get('SELECT connected_at AS t FROM ebag_links WHERE user_id = ?', u.id)?.t ?? null,
+      choices: ctx.db.all('SELECT need_key AS ingredient, product_id AS product, updated_at AS updatedAt FROM ebag_choices WHERE user_id = ? ORDER BY need_key', u.id),
+    },
     sessions: ctx.db.all('SELECT created_at AS createdAt, last_seen_at AS lastSeenAt, expires_at AS expiresAt, user_agent AS userAgent FROM user_sessions WHERE user_id = ?', u.id),
   };
 }

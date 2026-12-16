@@ -1,0 +1,82 @@
+---
+// Количка в eBag (noindex): свързване на профила, избор на продукти, преглед на промените и изрично потвърждение.
+// Страницата съществува само при ENABLE_EBAG_SYNC=1. Логиката е в src/scripts/ebag.ts; документация: docs/EBAG-INTEGRATION.md
+import Base from '../layouts/Base.astro';
+import '../styles/ebag.css';
+import { href, type Locale } from '../i18n';
+import { te } from '../i18n/ebag';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const x = (k: Parameters<typeof te>[1]) => te(locale, k);
+const here = href(locale, 'ebag');
+---
+<Base locale={locale} title={x('title')} description={x('description')} noindex alt={{ bg: href('bg', 'ebag'), en: href('en', 'ebag') }}>
+  <div class="wrap ebag" data-ebag>
+    <div class="page-head"><h1>{x('title')}</h1><p>{x('lead')}</p></div>
+    <noscript><p class="notice">{x('noscript')}</p></noscript>
+    <p class="notice" role="status" aria-live="polite" data-message hidden></p>
+    <div class="notice bad" role="alert" data-problem hidden><p data-problem-text></p><p><button type="button" class="btn small secondary" data-retry>{x('retry')}</button></p></div>
+
+    <p class="muted" data-view="loading">{x('loading')}</p>
+
+    <section data-view="guest" hidden>
+      <p>{x('guest')}</p>
+      <p><a class="btn small" href={`${href(locale, 'login')}?next=${encodeURIComponent(here)}`}>{x('signIn')}</a></p>
+    </section>
+
+    <section data-view="connect" aria-labelledby="eb-connect" hidden>
+      <h2 id="eb-connect" tabindex="-1">{x('connectTitle')}</h2>
+      <p>{x('connectIntro')}</p>
+      <p>{x('connectScope')}</p>
+      <p>{x('connectKeep')}</p>
+      <p class="ebag-actions"><button type="button" class="btn" data-connect>{x('connect')}</button> <a href={`${href(locale, 'privacy')}#ebag`}>{x('privacy')}</a></p>
+    </section>
+
+    <section data-view="empty" hidden><p class="empty" data-empty-text>{x('empty')}</p></section>
+
+    <section data-view="review" aria-labelledby="eb-review" hidden>
+      <h2 id="eb-review" tabindex="-1">{x('reviewTitle')}</h2>
+      <p class="muted" role="status" aria-live="polite" data-progress></p>
+      <p class="muted" data-ticked hidden>{x('ticked')}</p>
+      <form novalidate data-form>
+        <ul class="ebag-list" data-needs></ul>
+        <div data-pantry hidden><h3>{x('pantryTitle')}</h3><p class="muted">{x('pantryLead')}</p><ul class="ebag-list" data-pantry-list></ul></div>
+        <div class="ebag-sum" data-sum hidden>
+          <p data-total></p>
+          <p class="muted small">{x('priceNote')} {x('allergens')}</p>
+          <p class="error" role="alert" data-form-error hidden></p>
+          <button type="submit" class="btn">{x('toConfirm')}</button>
+        </div>
+      </form>
+    </section>
+
+    <section data-view="confirm" aria-labelledby="eb-confirm" hidden>
+      <h2 id="eb-confirm" tabindex="-1">{x('confirmTitle')}</h2>
+      <p>{x('confirmLead')}</p>
+      <ul class="ebag-rows" data-changes></ul>
+      <p class="muted" data-others hidden></p>
+      <p class="muted small">{x('payNote')}</p>
+      <p class="ebag-actions"><button type="button" class="btn" data-apply>{x('add')}</button> <button type="button" class="btn secondary" data-back>{x('back')}</button></p>
+    </section>
+
+    <section data-view="result" aria-labelledby="eb-result" hidden>
+      <h2 id="eb-result" tabindex="-1" data-result-title></h2>
+      <ul class="ebag-rows" data-outcomes></ul>
+      <p>{x('payNote')}</p>
+      <p class="ebag-actions"><a class="btn" rel="noopener" data-cart-link>{x('openCart')}</a> <button type="button" class="btn secondary" data-again>{x('again')}</button></p>
+    </section>
+
+    <div class="ebag-foot">
+      <p class="muted small">{x('fallback')}</p>
+      <p class="ebag-actions">
+        <button type="button" class="btn small secondary" data-copy>{x('copy')}</button>
+        <a class="btn small secondary" href={href(locale, 'shopping')}>{x('toList')}</a>
+        <button type="button" class="btn small secondary" data-disconnect hidden>{x('disconnect')}</button>
+      </p>
+      <p class="muted small" role="status" aria-live="polite" data-foot-status></p>
+    </div>
+  </div>
+</Base>
+
+<script>import '../scripts/ebag';</script>

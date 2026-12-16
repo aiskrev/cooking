@@ -25,6 +25,8 @@ services:
       TURNSTILE_SITE_KEY: ${TURNSTILE_SITE_KEY:-}
       # Писма за профилите (потвърждаване на имейл, нова парола). Докато не се зададат, регистрацията връща „временно не е налична“.
       # Стойностите (с паролата за SMTP) се пазят в /opt/recipes/.env на сървъра – никога в Git.
+      # Количка в eBag и списък за пазаруване в профила: "1" включва. Иска рестарт и ново сглобяване. Виж docs/EBAG-INTEGRATION.md
+      ENABLE_EBAG_SYNC: ${ENABLE_EBAG_SYNC:-}
       MAIL_TRANSPORT: ${MAIL_TRANSPORT:-disabled}
       MAIL_FROM: ${MAIL_FROM:-}
       MAIL_SMTP_HOST: ${MAIL_SMTP_HOST:-}

@@ -4,6 +4,8 @@
 import Base from '../layouts/Base.astro';
 import { getRecipes } from '../lib/recipes';
 import { href, t, type Locale } from '../i18n';
+import { te } from '../i18n/ebag';
+import { ebagEnabled } from '../lib/features';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -75,7 +77,7 @@ const sections = [
 
       <section id="spisak" class="profile-sec" data-sec aria-labelledby="h-spisak" hidden>
         <h2 id="h-spisak">{t(locale, 'profile.shopping')}</h2>
-        <p>{t(locale, 'profile.shoppingLead')}</p>
+        <p>{ebagEnabled ? te(locale, 'listLead') : t(locale, 'profile.shoppingLead')}</p>
         <p data-shop-count></p>
         <p><a class="btn small secondary" href={href(locale, 'shopping')}>{t(locale, 'profile.openShopping')}</a></p>
       </section>
@@ -102,6 +104,15 @@ const sections = [
           <p data-devices></p>
           <button type="button" class="btn small secondary" data-revoke>{t(locale, 'profile.revokeOthers')}</button> <span class="small" role="status" aria-live="polite" data-out></span>
         </div>
+
+        {ebagEnabled && (
+          <div class="settings-form" data-ebag data-connected={te(locale, 'connectedSince')} data-off={te(locale, 'notConnected')} data-ask={te(locale, 'disconnectAsk')}>
+            <h3>eBag</h3>
+            <p role="status" aria-live="polite" data-ebag-status></p>
+            <p><a class="btn small secondary" href={href(locale, 'ebag')} data-ebag-connect hidden>{te(locale, 'connect')}</a>
+              <button type="button" class="btn small secondary" data-ebag-disconnect hidden>{te(locale, 'disconnect')}</button></p>
+          </div>
+        )}
 
         <div class="settings-form">
           <h3>{t(locale, 'profile.dataSection')}</h3>
@@ -157,7 +168,7 @@ const sections = [
     otsenki: once('otsenki', loadRatings),
     komentari: once('komentari', () => loadComments(1)),
     spisak: () => { let n = 0; try { n = JSON.parse(localStorage.getItem('shopping-list') || '[]').length; } catch { /* */ } $('[data-shop-count]').textContent = tnc('profile.shoppingCount', n); },
-    nastroyki: () => { ($('#s-name') as HTMLInputElement).value = me.displayName; ($('#s-lang') as HTMLSelectElement).value = me.locale; },
+    nastroyki: () => { ($('#s-name') as HTMLInputElement).value = me.displayName; ($('#s-lang') as HTMLSelectElement).value = me.locale; loadEbag(); },
   };
 
   // ---------- любими ----------
@@ -328,6 +339,15 @@ const sections = [
       const b = e.currentTarget as HTMLButtonElement;
       try { const r = await api('/api/account/verify/resend', 'POST', {}); b.textContent = r.message; b.disabled = true; } catch (er) { b.textContent = msg(er); }
     });
+  }
+  // ---------- eBag (само когато функцията е включена) ----------
+  async function loadEbag() {
+    const box = document.querySelector<HTMLElement>('[data-ebag]');
+    if (!box) return;
+    const out = $('[data-ebag-status]', box), on = $('[data-ebag-connect]', box), off = $<HTMLButtonElement>('[data-ebag-disconnect]', box);
+    const show = (since: number | null, text?: string) => { on.hidden = !!since; off.hidden = !since; out.textContent = text ?? (since ? box.dataset.connected!.replace('{date}', fmt.format(new Date(since))) : box.dataset.off!); };
+    off.onclick = async () => { if (!confirm(box.dataset.ask)) return; try { show(null, (await api('/api/ebag/disconnect', 'POST', {})).message); } catch (e) { out.textContent = msg(e); } };
+    try { show((await api<{ connectedAt: number | null }>('/api/ebag/status')).connectedAt); } catch (e) { out.textContent = msg(e); }
   }
   const devices = (n: number) => { $('[data-devices]').textContent = tnc('profile.devices', n); };
   function hello() {

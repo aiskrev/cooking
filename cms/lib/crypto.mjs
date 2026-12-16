@@ -25,16 +25,17 @@ export function safeEq(a, b) {
 
 const subkey = (secret, label) => Buffer.from(crypto.hkdfSync('sha256', secret, Buffer.alloc(0), label, 32));
 
-export function encrypt(secret, text) {
+/** label – предназначение: за всяко има отделен ключ */
+export function encrypt(secret, text, label = 'totp-secret') {
   const iv = crypto.randomBytes(12);
-  const c = crypto.createCipheriv('aes-256-gcm', subkey(secret, 'totp-secret'), iv);
+  const c = crypto.createCipheriv('aes-256-gcm', subkey(secret, label), iv);
   const ct = Buffer.concat([c.update(text, 'utf8'), c.final()]);
   return Buffer.concat([iv, c.getAuthTag(), ct]).toString('base64url');
 }
 
-export function decrypt(secret, blob) {
+export function decrypt(secret, blob, label = 'totp-secret') {
   const buf = Buffer.from(blob, 'base64url');
-  const d = crypto.createDecipheriv('aes-256-gcm', subkey(secret, 'totp-secret'), buf.subarray(0, 12));
+  const d = crypto.createDecipheriv('aes-256-gcm', subkey(secret, label), buf.subarray(0, 12));
   d.setAuthTag(buf.subarray(12, 28));
   return Buffer.concat([d.update(buf.subarray(28)), d.final()]).toString('utf8');
 }

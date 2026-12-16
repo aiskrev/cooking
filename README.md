@@ -31,7 +31,7 @@ docker compose up -d --build cms web
 docker compose exec -it cms node --disable-warning=ExperimentalWarning cms/cli.mjs create-owner --email=вие@пример.bg
 ```
 
-Документация: `docs/ADMIN_ARCHITECTURE.md` (как работи), `docs/RECIPE_EDITOR_GUIDE_BG.md` (ръководство за редактора), `docs/RATINGS_COMMENTS_DESIGN.md`, `docs/DATABASE_MIGRATIONS.md`, `docs/LOCAL_RUNBOOK.md` (пускане, резервни копия, преди публично пускане), `docs/SECURITY_VALIDATION.md`, `docs/QA_RESULTS.md`.
+Документация: `docs/ADMIN_ARCHITECTURE.md` (как работи), `docs/RECIPE_EDITOR_GUIDE_BG.md` (ръководство за редактора), `docs/RATINGS_COMMENTS_DESIGN.md`, `docs/DATABASE_MIGRATIONS.md`, `docs/LOCAL_RUNBOOK.md` (пускане, резервни копия, преди публично пускане), `docs/SECURITY_VALIDATION.md`, `docs/QA_RESULTS.md`. Количка в eBag (изключена по подразбиране, `ENABLE_EBAG_SYNC=1`): `docs/EBAG-INTEGRATION.md`.
 
 ## 0. Внасяне на рецепти и снимки от `D:\Cooking`
 
