@@ -3,9 +3,9 @@
 import { typeEntry, TYPE_SIZES } from '../lib/featured-rotation';
 import type { HeroEntry, HeroLocale } from '../lib/hero-rotation';
 import { buildPicture, loadImage, onHeroList } from './hero-rotation';
+import { BUSY_RETRY_MS, inUse, watchUse } from './in-use';
 
 const FADE_MS = 300;
-const BUSY_RETRY_MS = 30_000;
 const NEAR_PX = 600;
 
 export function startTypeRotation(): void {
@@ -13,6 +13,7 @@ export function startTypeRotation(): void {
   if (!list || list.dataset.ready) return;
   list.dataset.ready = '1';
   const locale: HeroLocale = list.dataset.locale === 'en' ? 'en' : 'bg';
+  list.querySelectorAll<HTMLElement>('.cat-tile').forEach(watchUse);
   onHeroList((recipes, nowMs) => {
     list.querySelectorAll<HTMLElement>('.cat-tile').forEach((tile) => {
       const entry = typeEntry(recipes, tile.dataset.type ?? '', nowMs);
@@ -47,8 +48,8 @@ async function show(tile: HTMLElement, entry: HeroEntry, locale: HeroLocale): Pr
   try { await loadImage(next.querySelector('img')!); } catch { return; }
   const swap = () => {
     if (waiting.get(tile) !== turn) return; // междувременно е дошла по-нова смяна
-    // Посетителят е върху плочката (мишка или клавиатура): не се сменя под ръката му
-    if (tile.matches(':hover, :focus-within')) { turn.timer = window.setTimeout(swap, BUSY_RETRY_MS); return; }
+    // Посетителят тъкмо ползва плочката: не се сменя под ръката му, а щом спре за малко
+    if (inUse(tile)) { turn.timer = window.setTimeout(swap, BUSY_RETRY_MS); return; }
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { commit(); return; }
     tile.classList.add('is-swapping');
     window.setTimeout(() => { if (waiting.get(tile) === turn) commit(); tile.classList.remove('is-swapping'); }, FADE_MS);
