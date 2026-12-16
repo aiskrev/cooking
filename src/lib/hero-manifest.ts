@@ -4,11 +4,15 @@
 import { getImage } from 'astro:assets';
 import { getRecipes, getPhoto, type Recipe, type Photo } from './recipes';
 import { capWidth, fitWidths, wmProps } from './images';
+import { slugify } from './text';
 import { href } from '../i18n';
 import {
   HERO_MANIFEST_SCHEMA, HERO_ROTATION_INTERVAL_MS, HERO_SIZES, HERO_WIDTHS, HERO_ROTATION_ENABLED,
   orderIds, catalogVersionOf, pickForTime, validateEntry, heroAlt, isSafePhotoName, type HeroEntry, type HeroManifest,
 } from './hero-rotation';
+
+/** Кодът на вида ястие – от българското име, общ за двата езика. */
+export const recipeType = (category: string): string => slugify(category);
 
 export type ExclusionReason = 'missing-translation' | 'missing-title' | 'no-finished-dish-photo' | 'missing-image-file' | 'unsafe-file-name' | 'invalid-entry';
 export interface HeroCandidate { entry: HeroEntry; photo: Photo }
@@ -60,6 +64,7 @@ async function build(): Promise<HeroBuild> {
     const { bg, en, photo, file } = eligible.get(id)!;
     const raw = {
       id,
+      type: recipeType(bg.bg.category),
       illustrative: bg.bg.illustrative === true,
       bg: { title: bg.data.title, href: href('bg', 'recipes', id), alt: heroAlt(photo.alt, bg.data.title) },
       en: { title: en.data.title, href: href('en', 'recipes', id), alt: heroAlt(en.data.photos[file]?.alt, en.data.title) },
@@ -88,7 +93,7 @@ async function build(): Promise<HeroBuild> {
 }
 
 // Един момент за цялото сглобяване: BG и EN показват една и съща статична рецепта, дори сглобяването да мине през граница.
-const BUILD_NOW = Date.now();
+export const BUILD_NOW = Date.now();
 let cached: Promise<HeroBuild> | undefined;
 /** Изчислява се веднъж за сглобяване (споделя се от началните страници и от /hero-recipes.json). */
 export function getHeroBuild(): Promise<HeroBuild> {

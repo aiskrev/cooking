@@ -4,7 +4,7 @@
 // Документация: docs/homepage-hero-rotation.md
 import {
   slotAt, nextBoundary, pickForTime, validateManifest, srcsetOf,
-  type HeroEntry, type HeroManifest, type HeroLocale,
+  type HeroEntry, type HeroImage, type HeroManifest, type HeroLocale,
 } from '../lib/hero-rotation';
 
 const FETCH_TIMEOUT_MS = 10_000;
@@ -47,6 +47,20 @@ function report(code: string, detail?: unknown) {
 
 const now = (s: State) => Date.now() + s.offset;
 
+// Други части на страницата, които ползват същия списък (src/scripts/type-rotation.ts)
+type ListListener = (recipes: readonly HeroEntry[], nowMs: number) => void;
+const listeners: ListListener[] = [];
+let active: State | undefined;
+/** Извиква се при всяко изтегляне на списъка и при всяка проверка на часа; веднага – ако списъкът вече е тук. */
+export function onHeroList(fn: ListListener): void {
+  listeners.push(fn);
+  if (active?.manifest) fn(active.manifest.recipes, now(active));
+}
+function notify(s: State) {
+  if (!s.manifest) return;
+  for (const fn of listeners) { try { fn(s.manifest.recipes, now(s)); } catch (err) { report('listener-failed', (err as Error)?.message); } }
+}
+
 /** Стартира веднъж на страница. Без [data-hero-rotation] (изключена смяна, 0–1 рецепти) не прави нищо. */
 export function startHeroRotation(): void {
   const card = document.querySelector<HTMLAnchorElement>('a[data-hero-card][data-hero-rotation]');
@@ -61,6 +75,7 @@ export function startHeroRotation(): void {
     generation: 0, retries: 0, retrySlot: Number.NaN,
     failed: new Map(), offset: 0, stopped: false,
   };
+  active = s;
   void refresh(s, 'start');
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') void check(s, 'visible'); });
   window.addEventListener('pageshow', (e) => { if ((e as PageTransitionEvent).persisted) { s.stopped = false; void check(s, 'pageshow'); } });
@@ -81,7 +96,7 @@ async function check(s: State, why: string) {
   if (s.stopped) return;
   const slot = slotAt(now(s), s.manifest?.intervalMs);
   if (!s.manifest || slot !== s.fetchedSlot) await refresh(s, why);
-  else { void apply(s); schedule(s); }
+  else { void apply(s); notify(s); schedule(s); }
 }
 
 /** Изтегля списъка (условна заявка: 304, ако не е сменен), после показва рецептата за текущия интервал. */
@@ -119,7 +134,7 @@ async function refresh(s: State, why: string) {
     clearTimeout(timeout);
     if (s.fetching === ctrl) s.fetching = undefined;
   }
-  if (s.manifest) { void apply(s, why); schedule(s); }
+  if (s.manifest) { void apply(s, why); notify(s); schedule(s); }
 }
 
 /** Ограничен брой опити за интервал; после следващият опит е на следващата граница или при връзка с мрежата. */
@@ -235,7 +250,7 @@ function commit(s: State, entry: HeroEntry, slot: number, old: HTMLElement, laye
   s.card.querySelectorAll('.hero-frame > .is-leaving').forEach((el) => { if (el !== old) el.remove(); });
 }
 
-function loadImage(img: HTMLImageElement): Promise<void> {
+export function loadImage(img: HTMLImageElement): Promise<void> {
   return new Promise<void>((resolve, reject) => {
     const timer = window.setTimeout(() => reject(new Error('timeout')), IMAGE_TIMEOUT_MS);
     const done = (ok: boolean) => {
@@ -251,6 +266,26 @@ function loadImage(img: HTMLImageElement): Promise<void> {
   });
 }
 
+/** Снимка от списъка – само с безопасни DOM операции. */
+export function buildPicture(image: HeroImage, sizes: string, alt: string, loading: 'eager' | 'lazy'): HTMLPictureElement {
+  const picture = document.createElement('picture');
+  const source = document.createElement('source');
+  source.type = 'image/avif';
+  source.setAttribute('sizes', sizes);
+  source.setAttribute('srcset', srcsetOf(image.avif, image.widths));
+  const img = document.createElement('img');
+  img.loading = loading; // преди адреса: иначе браузърът може да започне да тегли веднага
+  img.decoding = 'async';
+  img.alt = alt;
+  img.width = image.width;
+  img.height = image.height;
+  img.setAttribute('sizes', sizes);
+  picture.append(source, img);
+  img.setAttribute('srcset', srcsetOf(image.webp, image.widths));
+  img.src = image.webp[image.webp.length - 1];
+  return picture;
+}
+
 /** Нов слой само с безопасни DOM операции (textContent, setAttribute); адресите вече са проверени от validateManifest. */
 function buildLayer(s: State, entry: HeroEntry): HTMLElement {
   const text = entry[s.locale];
@@ -262,21 +297,7 @@ function buildLayer(s: State, entry: HeroEntry): HTMLElement {
   layer.setAttribute('aria-hidden', 'true');
   const photo = document.createElement('span');
   photo.className = 'photo';
-  const picture = document.createElement('picture');
-  const source = document.createElement('source');
-  source.type = 'image/avif';
-  source.setAttribute('srcset', srcsetOf(image.avif, image.widths));
-  source.setAttribute('sizes', sizes);
-  const img = document.createElement('img');
-  img.setAttribute('srcset', srcsetOf(image.webp, image.widths));
-  img.setAttribute('sizes', sizes);
-  img.src = image.webp[image.webp.length - 1];
-  img.alt = text.alt;
-  img.width = image.width;
-  img.height = image.height;
-  img.loading = 'eager';
-  img.decoding = 'async';
-  picture.append(source, img);
+  const picture = buildPicture(image, sizes, text.alt, 'eager');
   photo.append(picture);
   const caption = document.createElement('span');
   caption.className = 'hero-caption';
