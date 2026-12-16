@@ -179,7 +179,7 @@ ingredients:
         amount: 0.5
         note: juice
         scale: true
-      - name: lemon
+      - name: ½ lemon
         note: for serving
         scale: false
 steps:

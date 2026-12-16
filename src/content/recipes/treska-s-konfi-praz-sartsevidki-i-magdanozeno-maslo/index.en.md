@@ -1,7 +1,7 @@
 ---
 title: Roasted Cod with Confit Leek, Cockles and Parsley Butter Sauce
 description: A thick cod portion finished to 63 °C on slowly braised leek, with cockle meat and a butter sauce of their liquor and fish stock, with parsley oil.
-intro: Pearlescent cod flakes meet sweet slow-cooked leek and the clean salinity of small cockles. A butter sauce built from their cooking liquor unifies the plate without heavy cream.
+intro: Pearly cod flakes meet sweet, slowly cooked leek and the clean saltiness of small cockles. A butter sauce made from their own cooking liquor brings it all together without heavy cream.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -84,7 +84,7 @@ mise:
   - Soak the cockles in cold salted water for 30 minutes so they release their sand.
   - Dice 40 g of the butter and chill it.
   - Blend the parsley with a little butter or oil and strain for parsley oil.
-technique: Slowly braised (confit) leek in butter and stock; cockles steamed open in wine; lightly coloured cod finished to 63 °C; a butter sauce mounted with cold butter.
+technique: Slowly braised (confit) leek in butter and stock; cockles steamed open in wine; lightly coloured cod finished to 63 °C; a butter sauce thickened with cold butter.
 temperature: The leek cooks very gently for about 20–25 minutes. The cockles steam open under a lid in about 3–4 minutes. The cod is lightly coloured and finished in the pan or in an oven at 180 °C to 63 °C at the centre.
 balance: The sweetness of the leek, the salinity of the cockles and the buttery richness of the sauce are balanced by lemon and the freshness of parsley.
 ingredients:
@@ -142,14 +142,14 @@ steps:
     time: 12
     photo: 05-treska-stapka-5.webp
   - title: Cockles and sauce
-    text: Steam the cockles with wine until opened. Discard unopened shells. Strain the liquor. Reduce cockle liquor with fish stock and mount with cold butter.
+    text: Steam the cockles with wine until opened. Discard unopened shells. Strain the liquor. Reduce cockle liquor with the fish stock and whisk in the cold butter.
     time: 15
     photo: 06-treska-stapka-6.webp
   - title: Serve
     text: Arrange leek, cod and cockle meat. Spoon the sauce around the fish and finish with parsley oil.
     photo: 07-treska-stapka-7.webp
 tips:
-  - Cockle liquor is naturally saline, so taste the sauce before adding additional salt.
+  - Cockle liquor is naturally saline, so taste the sauce before adding more salt.
   - Strain the cockle liquor through muslin – sand settles at the bottom.
 mistakes:
   - Unopened cockles left in the dish – discard them.
@@ -164,7 +164,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "211b2406c5c67b3a"
+  sourceHash: "2faed9bd73f0b65c"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

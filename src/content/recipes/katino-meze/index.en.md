@@ -76,7 +76,7 @@ ingredients:
       - name: pickled gherkins
         amount: 3
         scale: true
-      - name: garlic cloves
+      - name: garlic
         amount: 2
         unit: clove
         scale: true

@@ -158,7 +158,7 @@ ingredients:
         amount: 200
         unit: g
         scale: true
-      - name: frying oil
+      - name: 500 ml oil for frying
         scale: false
 steps:
   - title: Activate the yeast

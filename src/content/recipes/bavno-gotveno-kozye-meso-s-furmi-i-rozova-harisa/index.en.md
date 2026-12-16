@@ -1,5 +1,5 @@
 ---
-title: Slow-Cooked Goat with Date, Rose Harissa, Carrot and Spiced Goat Jus
+title: Slow-Cooked Goat with Dates, Rose Harissa, Carrots and Spiced Goat Jus
 description: Goat shoulder cooked slowly with spices until it falls apart, with glazed carrots, dates, rose harissa and a concentrated goat jus.
 intro: "A dish with North African spices: the goat is cooked for hours until tender and the jus is reduced to a glossy glaze. The dates bring sweetness, the rose harissa a gentle heat with a floral aroma, and the carrots colour and freshness."
 context: "Draft: the recipe was developed editorially; the new photographs contain no shots of this dish, so it is not published until suitable photos are added."
@@ -56,7 +56,7 @@ ingredients:
         amount: 2
         unit: sprig
         scale: true
-      - name: garlic cloves
+      - name: garlic
         amount: 3
         unit: clove
         scale: true

@@ -104,7 +104,7 @@ ingredients:
       - name: carrots
         amount: 2
         scale: true
-      - name: garlic bulb
+      - name: garlic
         amount: 1
         unit: head
         scale: true
@@ -163,7 +163,7 @@ steps:
     text: Serve tender beef with one whole potato and onion, finishing with concentrated sauce.
     photo: 07-banski-stapka-7.webp
 tips:
-  - Chomlek benefits from time rather than aggressive temperature. Slow cooking is the technique.
+  - Chomlek benefits from time rather than high temperature. Slow cooking is the technique.
   - Keep the small onions whole – they will not fall apart during the long cooking.
 mistakes:
   - A clay pot put into a hot oven – it may crack.
@@ -176,7 +176,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 1700521f0eeddd5f
+  sourceHash: 499cea341a78e2b3
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

@@ -138,7 +138,7 @@ steps:
     text: Combine buttermilk with a minimal amount of elderflower, lemon and salt.
     photo: 06-alabash-stapka-6.webp
   - title: Serve
-    text: Use roasted kohlrabi as the anchor, layering raw and seasoned slices around it. Add a controlled amount of buttermilk dressing and finish with apple, seeds and dill oil.
+    text: Arrange the roasted kohlrabi as the base and add the raw and seasoned slices. Spoon over a little buttermilk dressing and finish with apple, seeds and dill oil.
     photo: 10-gotovo-yastie.webp
 tips:
   - Elderflower should not turn the dish into perfume. A few millilitres are enough.

@@ -1,7 +1,7 @@
 ---
 title: Green Asparagus with Pistachio, Preserved Lemon and Wild Garlic
 description: Green asparagus, poached and hard-seared, with toasted pistachio cream, preserved lemon, an asparagus jus with butter and wild-garlic oil.
-intro: Asparagus is prepared two ways, gently poached and strongly seared, creating contrast between succulence and caramelisation. Pistachio cream adds richness, wild garlic freshness and preserved lemon controlled acidity.
+intro: The asparagus is cooked two ways – gently poached and hard-seared – for a contrast between juiciness and caramelisation. Pistachio cream adds richness, wild garlic freshness and preserved lemon a measured acidity.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -87,7 +87,7 @@ mise:
   - Bring salted water to the boil for poaching.
   - Finely chop the preserved lemon.
   - Heat a pan or griddle for searing.
-technique: Asparagus two ways – briefly poached and hard-seared; a cream of toasted pistachio with stock and olive oil; a jus of the peelings and trimmings mounted with butter; wild-garlic oil.
+technique: Asparagus two ways – briefly poached and hard-seared; a cream of toasted pistachio with stock and olive oil; a jus of the peelings and trimmings finished with butter; wild-garlic oil.
 temperature: The asparagus poaches for about 2–3 minutes in salted water and sears over a high heat for about 3–4 minutes. The pistachios toast over a medium heat for about 4–5 minutes. The jus reduces for about 15 minutes.
 balance: The sweetness of asparagus, the richness of pistachio, the sharp freshness of wild garlic and the salty-sour preserved lemon – each flavour in small amounts.
 ingredients:
@@ -148,7 +148,7 @@ steps:
     text: Arrange the asparagus in parallel lines, adding small amounts of pistachio cream and preserved lemon. Finish with asparagus jus and wild-garlic oil.
     photo: 10-gotovo-yastie.webp
 tips:
-  - The asparagus must retain obvious structure. Fine dining does not require turning every vegetable into purée.
+  - The asparagus should keep a clear bite – fine dining does not mean turning every vegetable into purée.
   - Strain the wild-garlic oil through muslin – it stays vivid and clear.
 mistakes:
   - Overcooked asparagus – it loses its colour and crunch.
@@ -161,7 +161,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "5d37f9c8cb2ad108"
+  sourceHash: "cf79a163e1d0e823"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

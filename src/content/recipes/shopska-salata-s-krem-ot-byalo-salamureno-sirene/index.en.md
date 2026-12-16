@@ -1,7 +1,7 @@
 ---
 title: Shopska Salad with Bulgarian White-Brined Cheese Cream
 description: Peeled tomatoes, cucumber, roasted red pepper, green pepper and red onion arranged with precision, with a cream of white brined cheese and grated cheese.
-intro: Juicy tomato, crisp cucumber and smoky roasted pepper preserve the familiar character of classic Shopska salad while precision plating gives the dish a restaurant finish. A smooth Bulgarian white-cheese cream replaces part of the traditionally grated cheese without changing its identity.
+intro: Juicy tomato, crisp cucumber and smoky roasted pepper keep the familiar taste of a classic shopska salad, but they are arranged with restaurant precision. A cream of Bulgarian white cheese replaces part of the usual grated cheese without changing the character of the dish.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -126,7 +126,7 @@ steps:
     text: Briefly blanch and peel the tomatoes, then cut into clean segments.
     time: 5
     photo: 02-shopska-stapka-2.webp
-  - title: Cut the vegetables
+  - title: Dice the cucumber
     text: Dice the cucumber evenly.
     photo: 03-shopska-stapka-3.webp
   - title: Roast the pepper
@@ -156,7 +156,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 30e63759a5d5ce2e
+  sourceHash: 35f17bbd311a8d04
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

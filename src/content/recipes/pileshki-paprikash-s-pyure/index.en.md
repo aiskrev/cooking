@@ -1,7 +1,7 @@
 ---
 title: Chicken Paprikash with Peppers on Mashed Potatoes
 description: Seared chicken drumsticks in a sauce of paprika, peppers and cream, served on velvety mashed potatoes.
-intro: "Paprikash is a dish that wins from attention to detail: the paprika goes in off the heat, the onion is sweated to sweetness and the cream comes in at the end. On a bed of mash it becomes a dish for an elegant supper."
+intro: "Paprikash rewards attention to detail: the paprika goes in off the heat, the onion is sweated to sweetness and the cream comes in at the end. On a bed of mash it becomes a dish for an elegant supper."
 context: The photographs in this recipe show only the finished dish – the steps have no photographs.
 date: 2026-11-19
 status: reconstruction
@@ -145,7 +145,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 7b9ffb142e1cb0fb
+  sourceHash: 5ac3ef572d175f80
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-20

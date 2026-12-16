@@ -1,7 +1,7 @@
 ---
 title: Confit Duck Leg with Puy Lentil, Black Garlic and Redcurrant
 description: A duck leg confited for 2½–3 hours in duck fat and crisped to a crackling skin, on Puy lentils, with black-garlic purée, redcurrants and jus.
-intro: Paper-crisp duck skin conceals meltingly tender meat while earthy Puy lentils balance its richness. Black garlic provides sweet umami and redcurrant introduces essential acidity.
+intro: Crisp duck skin hides meltingly tender meat, and the earthy Puy lentils balance its richness. Black garlic adds sweet umami and redcurrant the acidity the dish needs.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -144,12 +144,12 @@ steps:
     text: Salt the duck legs and refrigerate for 6–8 hours. Wipe away excess salt.
     photo: 03-konfi-stapka-3.webp
   - title: Confit
-    text: Cover with duck fat and cook for roughly 2½–3 hours at 130–140 °C until extremely tender.
+    text: Cover with duck fat and cook for roughly 2½–3 hours at 130–140 °C until very tender.
     cue: The meat comes away from the bone under light pressure.
     time: 165
     photo: 04-konfi-stapka-4.webp
   - title: Lentils
-    text: Cook the lentils with carrot and part of the shallot until tender but still individually defined. Drain and glaze with several spoonfuls of duck stock.
+    text: Cook the lentils with carrot and part of the shallot until tender but still holding their shape. Drain and glaze with several spoonfuls of duck stock.
     time: 25
     photo: 05-konfi-stapka-5.webp
   - title: Black garlic and jus
@@ -161,7 +161,7 @@ steps:
     time: 5
     photo: 07-konfi-stapka-7.webp
 tips:
-  - After confit, the meat is already tender. The final pan stage exists to crisp the skin, not to cook the leg again.
+  - After confit, the meat is already tender. The final pan stage is only to crisp the skin, not to cook the leg again.
   - Strain the duck fat and keep it in the refrigerator – it is excellent for potatoes.
 mistakes:
   - Too high a confit temperature – the meat fries and dries out.

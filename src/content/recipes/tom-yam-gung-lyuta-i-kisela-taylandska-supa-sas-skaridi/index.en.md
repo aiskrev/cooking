@@ -74,41 +74,41 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 300 g large prawns
+      - name: large prawns
         amount: 300
         unit: g
         scale: true
-      - name: 800 ml stock
+      - name: stock
         amount: 800
         unit: ml
         scale: true
-      - name: 2 stalks lemongrass
+      - name: stalks lemongrass
         amount: 2
         unit: sprig
         scale: true
-      - name: 1 galangal root
+      - name: galangal root
         amount: 1
         scale: true
-      - name: 4 lime leaves
+      - name: lime leaves
         amount: 4
         unit: leaf
         scale: true
-      - name: 150 g mushrooms
+      - name: mushrooms
         amount: 150
         unit: g
         scale: true
-      - name: 2 tbsp chilli paste
+      - name: chilli paste
         amount: 2
         unit: tbsp
         scale: true
-      - name: 2 tbsp fish sauce
+      - name: fish sauce
         amount: 2
         unit: tbsp
         scale: true
-      - name: 2 limes
+      - name: limes
         amount: 2
         scale: true
-      - name: 2 red chillies
+      - name: red chillies
         amount: 2
         scale: true
 steps:

@@ -1,7 +1,7 @@
 ---
-title: Pheasant with Parsnip, Muscat Grape & Cognac Game Jus
-description: Delicate pheasant develops a golden exterior, silky parsnip contributes sweetness and Muscat grape gives a fresh fruit counterpoint to concentrated Cognac game jus.
-intro: Delicate pheasant develops a golden exterior, silky parsnip contributes sweetness and Muscat grape gives a fresh fruit counterpoint to concentrated Cognac game jus.
+title: Pheasant with Parsnip, Muscat Grapes and Cognac Game Jus
+description: Delicate pheasant gets a golden crust, silky parsnip brings sweetness and Muscat grapes give a fresh, fruity counterpoint to the concentrated Cognac game jus.
+intro: Delicate pheasant gets a golden crust, silky parsnip brings sweetness and Muscat grapes give a fresh, fruity counterpoint to the concentrated Cognac game jus.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
 status: reconstruction
@@ -121,23 +121,23 @@ steps:
     text: Measure the ingredients and prepare the equipment.
     photo: 02-fazan-stapka-2.webp
   - title: Legs
-    text: Braise the legs in some of the stock until extremely tender. Remove the bones, shape the meat into small croquettes and chill.
+    text: Braise the legs in some of the stock until very tender. Remove the bones, shape the meat into small croquettes and chill.
     photo: 03-fazan-stapka-3.webp
   - title: Parsnip
     text: Cook the parsnips until tender and blend with 25 g butter until silky. Reserve a small amount in dice and caramelise separately.
   - title: Breast and jus
-    text: Brown the pheasant breasts and finish to a safe fully cooked poultry/game-bird endpoint of 74 °C. Sweat the shallot in the same pan, remove from open flame, add Cognac, then stock and reduce.
+    text: Brown the pheasant breasts and finish to 74 °C at the core. Sweat the shallot in the same pan, take the pan off the heat, add Cognac, then stock and reduce.
     photo: 04-fazan-stapka-5.webp
   - title: Serve
     text: Spoon parsnip purée onto the plate and add sliced breast and one crisp leg croquette. Add peeled Muscat grapes and finish with Cognac jus.
     photo: 05-fazan-stapka-6.webp
 tips:
-  - Lean pheasant has little tolerance for prolonged hot holding. Serve immediately after its short rest.
+  - Lean pheasant does not take kindly to being kept warm for long – serve it straight after resting.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 87674da90997a651
+  sourceHash: 63c3f29694be295e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

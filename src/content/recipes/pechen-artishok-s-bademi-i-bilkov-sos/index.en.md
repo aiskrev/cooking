@@ -138,7 +138,7 @@ ingredients:
         amount: 50
         unit: ml
         scale: true
-      - name: garlic clove
+      - name: garlic
         amount: 1
         unit: clove
         scale: true

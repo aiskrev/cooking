@@ -1,7 +1,7 @@
 ---
 title: Bulgarian Pork with Sauerkraut & Sweet Paprika
-description: Pork fat gradually perfumes the sauerkraut while long roasting concentrates its lactic acidity. Sweet paprika and black pepper remain the principal seasonings.
-intro: Pork fat gradually perfumes the sauerkraut while long roasting concentrates its lactic acidity. Sweet paprika and black pepper remain the principal seasonings.
+description: Pork fat slowly flavours the sauerkraut, while the long roasting concentrates its lactic sourness. Paprika and black pepper are the only strong spices.
+intro: Pork fat slowly flavours the sauerkraut, while the long roasting concentrates its lactic sourness. Paprika and black pepper are the only strong spices.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated). The photographs show pork belly, while the recipe uses shoulder.
 date: 2026-12-02
 status: reconstruction
@@ -123,14 +123,14 @@ steps:
     text: Layer pork and cabbage and add cabbage brine and water.
     photo: 05-svinsko-stapka-5.webp
   - title: Bake
-    text: Bake covered for about 2 hours at 170 °C, then uncover to caramelise. Whole pork cuts require at least 63 °C followed by a 3-minute rest; this long-braised dish will naturally finish beyond that endpoint.
+    text: Bake covered for about 2 hours at 170 °C, then uncover to caramelise. Pork is safe at 63 °C at the core after a 3-minute rest; with this long, slow cooking it will be well above that.
     photo: 06-svinsko-stapka-6.webp
 tips:
-  - Taste the cabbage and brine before adding salt. Oversalting is the easiest mistake with this dish.
+  - Taste the cabbage and brine before adding salt. Too much salt is the most common mistake here.
 allergens: []
 translation:
   status: published
-  sourceHash: 9a20677691f0eb22
+  sourceHash: c5e5dd80fecbfd48
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

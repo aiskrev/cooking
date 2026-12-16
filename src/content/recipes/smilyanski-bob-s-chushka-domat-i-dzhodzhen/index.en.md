@@ -1,7 +1,7 @@
 ---
 title: Smilyan Beans with Pepper, Tomato and Mint
 description: Large Smilyan beans simmered slowly until velvety, with sweated onion, carrot and red pepper, tomatoes, paprika and mint.
-intro: The large bean itself is the hero. Slow cooking preserves its shape while the centre becomes almost velvety, with tomato, pepper and mint building the familiar Rhodope profile. Bulgaria’s official tourism material specifically associates celebrated bean dishes from Smilyan with the Rhodope region.
+intro: The large bean is at the centre of the dish. Slow cooking keeps its shape while the inside turns almost velvety, and the tomato, pepper and mint give the familiar Rhodope flavour. Smilyan beans are among the best-known specialities of the Rhodopes.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -199,7 +199,7 @@ steps:
     time: 20
     photo: 06-smilyanski-stapka-6.webp
   - title: Finish with mint
-    text: Finish with mint and serve with clearly visible whole beans as the principal visual element.
+    text: Finish with mint and serve so that the whole beans are clearly visible.
     photo: 07-smilyanski-stapka-7.webp
 tips:
   - A beautiful whole bean is part of the presentation. Do not cook Smilyan beans into purée.
@@ -213,7 +213,7 @@ storage: Keeps in the refrigerator for up to 3 days. Reheat gently with a spoonf
 allergens: []
 translation:
   status: published
-  sourceHash: c5d0608b9db57fb1
+  sourceHash: 80e989b20db228db
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

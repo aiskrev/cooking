@@ -91,7 +91,7 @@ ingredients:
       - name: artichoke hearts, jarred
         amount: 8
         scale: true
-      - name: garlic cloves
+      - name: garlic
         amount: 2
         unit: clove
         scale: true

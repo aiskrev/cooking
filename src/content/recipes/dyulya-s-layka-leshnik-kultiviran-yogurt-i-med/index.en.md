@@ -167,7 +167,7 @@ steps:
     text: Arrange quince, yogurt and hazelnut and finish with several drops of chamomile syrup.
     photo: 08-dyulya-stapka-8.webp
 tips:
-  - Do not over-infuse chamomile. Pleasant floral aroma can quickly become bitter herbal tea.
+  - Do not over-infuse chamomile. A pleasant floral aroma can quickly become bitter herbal tea.
   - Quince browns quickly – keep the peeled segments in lemon water.
 mistakes:
   - Syrup boiling hard – the quince falls apart.
@@ -180,7 +180,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: "a7276f027e7f95f2"
+  sourceHash: "99a6afa18cf46ba0"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

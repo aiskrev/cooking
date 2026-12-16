@@ -81,7 +81,7 @@ ingredients:
         amount: 2
         unit: kg
         scale: true
-      - name: garlic cloves
+      - name: garlic
         amount: 8
         unit: clove
         scale: true

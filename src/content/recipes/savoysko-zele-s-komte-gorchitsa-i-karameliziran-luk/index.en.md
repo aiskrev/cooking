@@ -1,7 +1,7 @@
 ---
 title: Savoy Cabbage with Aged Comté, Mustard, Caramelised Onion and Vegetable Jus
 description: Pressed layers of Savoy cabbage with aged Comté, seared to a crisp crust, on a caramelised onion cream with pickled mustard seeds and vegetable jus.
-intro: Layers of Savoy cabbage are pressed into a compact form and browned until crisp. Comté melts between selected layers, mustard brings sharpness and onion and vegetable jus provide sweet depth.
+intro: Layers of Savoy cabbage are pressed into a compact form and browned until crisp. Comté melts between some of the layers, the mustard seeds add sharpness, and the onion and the vegetable jus bring a sweet depth.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -125,7 +125,7 @@ steps:
     text: Separate the cabbage leaves, grate the cheese and slice the onion.
     photo: 02-savoysko-stapka-2.webp
   - title: Cabbage layers
-    text: Blanch the leaves, remove heavy ribs and dry. Layer in a small mould with finely grated Comté between selected layers.
+    text: Blanch the leaves, remove heavy ribs and dry. Layer in a small mould with finely grated Comté between some of the layers.
     time: 10
     photo: 03-savoysko-stapka-3.webp
   - title: Press
@@ -159,7 +159,7 @@ allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: "8ed18de24e62ad09"
+  sourceHash: "5a615ce8e352f57e"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

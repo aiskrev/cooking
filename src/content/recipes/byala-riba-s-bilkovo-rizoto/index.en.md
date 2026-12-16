@@ -99,7 +99,7 @@ steps:
   - title: Finish the risotto
     text: Take the rice off the heat and stir in the remaining 30 g butter, 50 g Parmesan and the herb purée.
   - title: Serve
-    text: Spoon the risotto into deep plates and set the fish on top.
+    text: Spoon the risotto into deep plates and set the fish on top, skin-side up.
 tips:
   - Stir the herb purée in at the very end, off the heat – that keeps the colour bright green.
 allergens:
@@ -108,7 +108,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 0d8381e3b9b80bc7
+  sourceHash: 57463f8aac3baf98
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

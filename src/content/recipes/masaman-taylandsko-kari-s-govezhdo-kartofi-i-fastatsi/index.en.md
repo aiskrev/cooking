@@ -78,46 +78,46 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 600 g beef shoulder
+      - name: beef shoulder
         amount: 600
         unit: g
         scale: true
-      - name: 400 ml coconut milk
+      - name: coconut milk
         amount: 400
         unit: ml
         scale: true
-      - name: 3 tbsp massaman paste
+      - name: massaman paste
         amount: 3
         unit: tbsp
         scale: true
-      - name: 3 potatoes
+      - name: potatoes
         amount: 3
         scale: true
-      - name: 6 shallots
+      - name: shallots
         amount: 6
         scale: true
-      - name: 50 g roasted peanuts
+      - name: roasted peanuts
         amount: 50
         unit: g
         scale: true
-      - name: 1 cinnamon stick
+      - name: cinnamon stick
         amount: 1
         scale: true
-      - name: 3 cardamom pods
+      - name: cardamom pods
         amount: 3
         scale: true
-      - name: 2 bay leaves
+      - name: bay leaves
         amount: 2
         scale: true
-      - name: 2 tbsp fish sauce
+      - name: fish sauce
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 tbsp palm sugar
+      - name: palm sugar
         amount: 1
         unit: tbsp
         scale: true
-      - name: 1 tbsp tamarind
+      - name: tamarind
         amount: 1
         unit: tbsp
         scale: true
@@ -147,7 +147,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 66b74a95725d3fbf
+  sourceHash: 2cdd90de9cb85dbd
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

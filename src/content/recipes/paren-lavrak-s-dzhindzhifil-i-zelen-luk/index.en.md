@@ -78,34 +78,34 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 whole sea bass
+      - name: whole sea bass
         amount: 1
         note: 600 g
         scale: true
-      - name: 3 tbsp soy sauce
+      - name: soy sauce
         amount: 3
         unit: tbsp
         scale: true
-      - name: 2 tbsp rice wine
+      - name: rice wine
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 ginger root
+      - name: ginger root
         amount: 1
         scale: true
-      - name: 4 spring onions
+      - name: spring onions
         amount: 4
         unit: sprig
         scale: true
-      - name: 3 tbsp oil
+      - name: oil
         amount: 3
         unit: tbsp
         scale: true
-      - name: 1 tsp sugar
+      - name: sugar
         amount: 1
         unit: tsp
         scale: true
-      - name: 1 pinch of salt
+      - name: salt
         amount: 1
         unit: pinch
         scale: true
@@ -119,10 +119,10 @@ steps:
   - title: Clean the fish
     text: Clean the fish, score it and season.
     photo: 03-paren-stapka-3.webp
-  - title: Steam over boiling water
+  - title: Steam the fish
     text: Steam over boiling water for 10–12 minutes.
     photo: 04-paren-stapka-4.webp
-  - title: Arrange the ginger
+  - title: Add the ginger and spring onion
     text: Arrange the ginger and spring onion on top.
     photo: 05-paren-stapka-5.webp
   - title: Pour over hot oil
@@ -136,7 +136,7 @@ allergens:
   - Soy
 translation:
   status: published
-  sourceHash: b860088b59d69001
+  sourceHash: 569bf0365bba3956
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

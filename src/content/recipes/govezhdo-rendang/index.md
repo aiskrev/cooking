@@ -80,7 +80,7 @@ photos:
 mise: []
 ingredients:
   - items:
-      - name: "говеждо плешка"
+      - name: "говежда плешка"
         amount: 1
         unit: "кг"
         scale: true
@@ -109,7 +109,7 @@ ingredients:
         amount: 2
         unit: "с. л."
         scale: true
-      - name: "канела"
+      - name: "канелена пръчка"
         amount: 1
         scale: true
       - name: "лаймови листа"
@@ -128,10 +128,10 @@ steps:
   - title: "Запържете пастата с подправките"
     text: "Запържете пастата с подправките до аромат."
     photo: "04-govezhdo-stapka-4.webp"
-  - title: "Добавете месото и кокосовото"
+  - title: "Добавете месото и кокосовото мляко"
     text: "Добавете месото и кокосовото мляко и гответе 2 часа на слаб огън."
     photo: "05-govezhdo-stapka-5.webp"
-  - title: "Продължете"
+  - title: "Изварете течността"
     text: "Продължете, докато течността изври и месото потъмнее."
     photo: "06-govezhdo-stapka-6.webp"
 tips:

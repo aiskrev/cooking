@@ -78,45 +78,45 @@ photos:
     session: Photo session 8 (December 2026)
 ingredients:
   - items:
-      - name: 500 g chicken thighs
+      - name: chicken thighs
         amount: 500
         unit: g
         scale: true
-      - name: 400 ml coconut milk
+      - name: coconut milk
         amount: 400
         unit: ml
         scale: true
-      - name: 3 tbsp red curry paste
+      - name: red curry paste
         amount: 3
         unit: tbsp
         scale: true
-      - name: 400 ml stock
+      - name: stock
         amount: 400
         unit: ml
         scale: true
-      - name: 200 g egg noodles
+      - name: egg noodles
         amount: 200
         unit: g
         scale: true
-      - name: 1 tbsp curry powder
+      - name: curry powder
         amount: 1
         unit: tbsp
         scale: true
-      - name: 2 tbsp fish sauce
+      - name: fish sauce
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 shallot
+      - name: shallot
         amount: 1
         scale: true
-      - name: 2 tbsp pickled mustard greens
+      - name: pickled mustard greens
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 lime
+      - name: lime
         amount: 1
         scale: true
-      - name: 1 tbsp chilli oil
+      - name: chilli oil
         amount: 1
         unit: tbsp
         scale: true
@@ -133,7 +133,7 @@ steps:
   - title: Fry the paste
     text: Fry the paste with the curry powder in part of the coconut milk until the oil separates.
     photo: 04-kao-stapka-4.webp
-  - title: Prepare the noodles
+  - title: Simmer the curry
     text: Add the chicken, the stock and the remaining milk and cook gently for 30 minutes. Season with the fish sauce.
     photo: 05-kao-stapka-5.webp
   - title: Assemble the bowls
@@ -147,7 +147,7 @@ allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: c0eb281b57170ea2
+  sourceHash: 54f6898f8e1bdcd1
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

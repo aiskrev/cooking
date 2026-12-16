@@ -1,7 +1,7 @@
 ---
 title: Bulgarian Gyuvech with Meat & Garden Vegetables
-description: Gyuvech gathers the flavour of a summer garden around tender meat. The fine-dining discipline lies in preserving the identity of individual vegetables rather than cooking everything into one uniform texture.
-intro: Gyuvech gathers the flavour of a summer garden around tender meat. The fine-dining discipline lies in preserving the identity of individual vegetables rather than cooking everything into one uniform texture.
+description: Gyuvech gathers the flavour of a summer garden around tender meat. The restaurant approach is to let each vegetable keep its own texture instead of cooking everything to the same softness.
+intro: Gyuvech gathers the flavour of a summer garden around tender meat. The restaurant approach is to let each vegetable keep its own texture instead of cooking everything to the same softness.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
 status: reconstruction
@@ -134,7 +134,7 @@ steps:
     text: Brown the meat in generous pieces.
     photo: 03-balgarski-stapka-3.webp
   - title: Roast the vegetables
-    text: Briefly roast aubergine, courgette and pepper separately to establish their textures.
+    text: Briefly roast aubergine, courgette and pepper separately so that they keep their texture.
   - title: Layer the clay pot
     text: Arrange everything in a clay casserole, beginning with meat and firmer vegetables. Add tomato, paprika and a little water.
     photo: 04-balgarski-stapka-5.webp
@@ -142,11 +142,11 @@ steps:
     text: Bake covered at 170 °C until tender, introducing delicate vegetables later where appropriate. Finish with parsley.
     photo: 05-balgarski-stapka-6.webp
 tips:
-  - Gyuvech does not mean throwing everything into the pot simultaneously. Respecting each vegetable's cooking time produces a dramatically better dish.
+  - Gyuvech does not mean throwing everything into the pot simultaneously. Giving each vegetable its own cooking time gives a much better result.
 allergens: []
 translation:
   status: published
-  sourceHash: 57b0b00ee2a8e48f
+  sourceHash: 760d9e1f8e41f386
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02

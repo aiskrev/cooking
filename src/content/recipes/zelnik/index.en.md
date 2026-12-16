@@ -173,7 +173,7 @@ mistakes:
   - A wet filling – the zelnik stays soggy underneath.
   - A short rest for the dough – it springs back and tears.
 substitutions:
-  - The spinach can be replaced with sorrel, nettle or wood sorrel, or with a mixture of them.
+  - The spinach can be replaced with dock, nettle or sorrel, or with a mixture of them.
   - Spring onions instead of leek, in spring.
 plating: A piece from the spiral, so that the green filling shows.
 serving: Warm, with yogurt or ayran.

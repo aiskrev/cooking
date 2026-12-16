@@ -114,7 +114,7 @@ ingredients:
         amount: 150
         unit: g
         scale: true
-      - name: basil leaves
+      - name: packet of basil leaves
         amount: 1
         scale: true
       - name: olive oil
@@ -149,7 +149,7 @@ steps:
     photo: 07-domati-stapka-7.webp
 tips:
   - Use the ripest tomatoes.
-  - Serve in a chilled plate.
+  - Serve on a chilled plate.
 mistakes:
   - Unripe tomatoes.
   - Ice in the plate.
@@ -163,7 +163,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "d98a3c07f6275642"
+  sourceHash: "1b3623d4902998db"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-11-21

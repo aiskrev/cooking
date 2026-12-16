@@ -1,7 +1,7 @@
 ---
 title: Spring Pea with Smoked Ricotta, Preserved Lemon and Pea Consommé
 description: Young peas in several textures – a silky purée and whole peas, with smoked ricotta, preserved lemon and a hot clear broth infused with pods and mint.
-intro: Sweet young peas remain the focus through several textures. Smoked ricotta contributes dairy richness, preserved lemon sharpness and clear pea broth unifies the composition.
+intro: Sweet young peas stay at the centre of the dish, in several textures. Smoked ricotta adds a creamy richness, preserved lemon sharpness, and the clear broth brings everything together.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -131,7 +131,7 @@ steps:
     time: 2
     photo: 03-proleten-stapka-3.webp
   - title: Purée
-    text: Blend half the blanched peas with butter and a minimal amount of stock until silky.
+    text: Blend half the blanched peas with butter and a very little stock until silky.
     cue: The purée is smooth and bright green, with no visible skins.
     photo: 04-proleten-stapka-4.webp
   - title: Ricotta
@@ -142,7 +142,7 @@ steps:
     time: 15
     photo: 06-proleten-stapka-6.webp
   - title: Serve
-    text: Arrange pea purée, whole peas and small pieces of ricotta. Add finely cut preserved lemon and pour the hot clear broth around the components.
+    text: Arrange pea purée, whole peas and small pieces of ricotta. Add finely cut preserved lemon and pour the hot clear broth around them.
     photo: 07-proleten-stapka-7.webp
 tips:
   - The immediate ice bath after blanching protects the peas’ naturally vibrant green colour.
@@ -157,7 +157,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: "80773f9726461d6f"
+  sourceHash: "5ba0680a597ae860"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

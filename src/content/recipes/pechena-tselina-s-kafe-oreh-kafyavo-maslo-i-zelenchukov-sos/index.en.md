@@ -1,7 +1,7 @@
 ---
 title: Roasted Celeriac with Coffee, Walnut, Brown Butter & Vegetable Jus
-description: A thick celeriac “steak” roasts until deeply caramelised outside and creamy at the centre. Coffee adds barely perceptible bitterness, walnut an earthy note and brown butter ties the components together.
-intro: A thick celeriac “steak” roasts until deeply caramelised outside and creamy at the centre. Coffee adds barely perceptible bitterness, walnut an earthy note and brown butter ties the components together.
+description: A thick celeriac “steak” roasts until deeply caramelised outside and creamy at the centre. Coffee adds barely perceptible bitterness, walnut an earthy note and brown butter ties the flavours together.
+intro: A thick celeriac “steak” roasts until deeply caramelised outside and creamy at the centre. Coffee adds barely perceptible bitterness, walnut an earthy note and brown butter ties the flavours together.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-02
 status: reconstruction
@@ -115,7 +115,7 @@ steps:
     text: Measure the ingredients and prepare the equipment.
     photo: 02-pechena-stapka-2.webp
   - title: Celeriac
-    text: Peel and cut two thick discs. Brown in butter and finish in a 180 °C oven until the centres are extremely tender.
+    text: Peel and cut two thick discs. Brown in butter and finish in a 180 °C oven until the centres are very tender.
     photo: 03-pechena-stapka-3.webp
   - title: Purée
     text: Cook the trimmings and blend with butter into a smooth cream.
@@ -124,9 +124,9 @@ steps:
     text: Roast shallot and celeriac trimmings, add stock and thyme and reduce. Strain. Add only a very small amount of coffee and avoid prolonged boiling.
     photo: 05-pechena-stapka-5.webp
   - title: Serve
-    text: Spoon the purée onto the plate and position the roasted celeriac over it. Add toasted walnuts, brown butter and vegetable jus.
+    text: Spoon the purée onto the plate and place the roasted celeriac over it. Add toasted walnuts, brown butter and vegetable jus.
 tips:
-  - Coffee should register as roasted bitterness rather than an espresso sauce.
+  - The coffee should come through as a roasted bitterness, not as an espresso sauce.
 allergens:
   - Milk and dairy
   - Tree nuts

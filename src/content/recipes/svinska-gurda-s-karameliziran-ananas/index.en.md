@@ -376,7 +376,7 @@ steps:
     text: Place the belly in the centre of a dark plate and spoon the glaze beside it without wetting the skin. Add the pineapple, coriander, chilli rings and a few drops of lime.
     photo: 09-svinska-stapka-9.webp
 tips:
-  - Chilled belly cuts cleanly – that is why pressing is essential.
+  - Chilled belly cuts cleanly – that is why it must be pressed.
   - Keep the fat skimmed from the liquid and use it to fry potatoes.
   - If the skin will not crackle, put it under the oven grill for 2–3 minutes, watching closely.
 mistakes:

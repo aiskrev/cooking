@@ -1,7 +1,7 @@
 ---
 title: Rabbit Saddle with Carrot, Tarragon and Mustard Jus
 description: A rolled and tied rabbit saddle, seared and finished to 71 °C, with a velvety carrot purée, glazed carrots and a tarragon and Dijon mustard jus.
-intro: A neatly rolled rabbit saddle retains its delicate structure while carrot appears as both silky purée and glazed garnish. Tarragon and Dijon provide classical French sharpness.
+intro: The tightly rolled rabbit saddle stays tender, and the carrot comes both as a velvety purée and as a glazed garnish. Tarragon and Dijon mustard add a classic French sharpness.
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
 date: 2026-12-01
 status: reconstruction
@@ -145,13 +145,13 @@ steps:
     time: 25
     photo: 05-zaeshko-stapka-5.webp
   - title: Mustard jus
-    text: Sweat the shallot, add wine and reduce. Add stock and some tarragon and reduce to sauce consistency. Strain and incorporate Dijon.
+    text: Sweat the shallot, add wine and reduce. Add stock and some tarragon and reduce to sauce consistency. Strain and stir in the mustard.
     time: 15
     photo: 06-zaeshko-stapka-6.webp
   - title: Serve
-    text: Slice the rested saddle into medallions. Serve with carrot purée, glazed carrot and jus. Finish with a restrained amount of fresh tarragon.
+    text: Slice the rested saddle into medallions. Serve with carrot purée, glazed carrot and jus. Finish with a little fresh tarragon.
 tips:
-  - Rabbit is exceptionally lean. Once the safe endpoint is reached, do not leave it sitting in a hot pan.
+  - Rabbit is very lean. Once it reaches the safe temperature, do not leave it in the hot pan.
   - Slice the medallions with a sharp knife after resting – the roll stays intact.
 mistakes:
   - An overcooked saddle – the meat turns dry and stringy.
@@ -165,7 +165,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: "d903ec36586fa606"
+  sourceHash: "259e22500c150d2f"
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-01

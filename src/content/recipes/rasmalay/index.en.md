@@ -79,34 +79,34 @@ photos:
     session: Photo session 9 (December 2026)
 ingredients:
   - items:
-      - name: 1 l milk for the cheese
+      - name: milk for the cheese
         amount: 1
         unit: L
         scale: true
-      - name: 2 tbsp lemon juice
+      - name: lemon juice
         amount: 2
         unit: tbsp
         scale: true
-      - name: 1 l milk for the sauce
+      - name: milk for the sauce
         amount: 1
         unit: L
         scale: true
-      - name: 120 g sugar
+      - name: sugar
         amount: 120
         unit: g
         scale: true
-      - name: 1 g saffron
+      - name: saffron
         amount: 1
         unit: g
         scale: true
-      - name: 4 cardamom pods
+      - name: cardamom pods
         amount: 4
         scale: true
-      - name: 30 g pistachios
+      - name: pistachios
         amount: 30
         unit: g
         scale: true
-      - name: 1 tbsp semolina
+      - name: semolina
         amount: 1
         unit: tbsp
         scale: true
@@ -137,7 +137,7 @@ allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: a62a32f90bf58f3e
+  sourceHash: 287207675e8e494c
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-08

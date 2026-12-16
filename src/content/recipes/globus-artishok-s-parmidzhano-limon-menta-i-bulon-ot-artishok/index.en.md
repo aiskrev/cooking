@@ -1,5 +1,5 @@
 ---
-title: Globe Artichoke with Parmigiano Reggiano, Lemon, Mint & Artichoke Brodo
+title: Globe Artichoke with Parmigiano Reggiano, Lemon, Mint and Artichoke Brodo
 description: "Artichoke remains the absolute protagonist: its heart stays meaty and sweet, crisp leaves add texture and Parmesan, lemon and mint provide only contrast and aroma."
 intro: "Artichoke remains the absolute protagonist: its heart stays meaty and sweet, crisp leaves add texture and Parmesan, lemon and mint provide only contrast and aroma."
 context: The ingredients, quantities and main steps come from the recipe as published on the “Bulgarian Taste and a Michelin Touch” Facebook page. Timings, mise en place, readiness cues and tips were added editorially and are approximate – the recipe has not been tested in a kitchen. The photographs are illustrative (generated).
@@ -135,14 +135,14 @@ steps:
     text: Simmer artichoke trimmings in vegetable stock and strain very finely. Prepare a light Parmesan cream using some warm broth.
     photo: 05-globus-stapka-5.webp
   - title: Serve
-    text: Use the heart as the central element. Add Parmesan cream, restrained lemon, mint and the crisp leaf. Pour the brodo around the artichoke.
+    text: Use the heart as the central element. Add Parmesan cream, lemon gel or finely chopped lemon, mint and the crisp leaf. Pour the brodo around the artichoke.
 tips:
-  - The artichoke should taste principally of artichoke. Parmesan is support, not a blanket.
+  - The artichoke should taste of artichoke; the Parmesan only supports it and must not smother it.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 50ca6b2f852a046a
+  sourceHash: a021c593b1f80da0
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-02
