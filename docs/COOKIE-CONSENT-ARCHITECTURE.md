@@ -28,6 +28,7 @@
 | `src/components/consent/CookieNotice.astro`, `src/scripts/cookie-notice.ts` | известието в режим А |
 | `src/components/consent/ConsentManager.astro`, `src/scripts/cookie-consent.ts` | картата и прозорецът в режим Б |
 | `src/scripts/bottom-card.ts` | мястото под картата, за да не закрива съдържание |
+| `src/scripts/cookies.ts` | общият вход: почистване, известие и – само в режим Б – зареждане на центъра |
 | `src/scripts/storage-cleanup.ts` | изтрива ключове от стари версии |
 | `src/views/CookiePolicyPage.astro` | `/bg/biskvitki/` и `/en/cookies/`; таблиците идват от `inventory.ts` |
 | `src/lib/controller.ts` | данните на администратора, на едно място |

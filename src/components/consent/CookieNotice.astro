@@ -13,4 +13,3 @@ const parts = t(locale, 'cookies.text').split(/(\{cookies\}|\{privacy\})/);
   <p class="cookie-text">{parts.map((p) => { const l = p === '{cookies}' ? link.cookies : p === '{privacy}' ? link.privacy : null; return l ? <a href={href(locale, l[0])}>{t(locale, l[1])}</a> : p; })}</p>
   <div class="cookie-actions"><button type="button" class="btn small" data-cookie-ok>{t(locale, 'cookies.ok')}</button></div>
 </section>
-<script>import '../../scripts/cookie-notice';</script>
