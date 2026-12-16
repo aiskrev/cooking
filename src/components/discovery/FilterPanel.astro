@@ -40,14 +40,14 @@ const dimLabel = (k: FacetKey) => t(locale, `disc.d.${k}` as any);
           </form>
           <div class="dpanel-foot">
             <button type="button" class="dbtn dbtn-ghost" data-clear-all>{t(locale, 'disc.f.clear')}</button>
-            <button type="button" class="dbtn dbtn-primary" data-apply data-one={t(locale, 'disc.f.apply.one')} data-other={t(locale, 'disc.f.apply.other', { n: '{n}' })}>{tn(locale, 'disc.f.apply', d.total)}</button>
+            <button type="button" class="dbtn dbtn-primary" data-apply data-one={t(locale, 'disc.f.apply.one')} data-other={t(locale, 'disc.f.apply.other', { n: '{n}' })}>{t(locale, 'disc.f.apply.all')}</button>
           </div>
         </dialog>
       </div>
       <div class="dresults" id="rezultati" tabindex="-1" aria-labelledby="dr-title">
         <h3 id="dr-title" class="sr-only">{t(locale, 'disc.f.results')}</h3>
         <ul class="dchips" aria-label={t(locale, 'disc.f.selected')} data-chips hidden></ul>
-        <p class="dcount" role="status" aria-live="polite" data-count>{tn(locale, 'disc.f.found', d.total)}</p>
+        <p class="dcount" role="status" aria-live="polite" data-count></p>
         <div class="dstate" data-loading hidden>{t(locale, 'disc.f.loading')}</div>
         <div class="dstate dstate-error" data-error hidden><p>{t(locale, 'disc.f.error')}</p><button type="button" class="dbtn dbtn-ghost" data-retry>{t(locale, 'disc.search.retry')}</button></div>
         <div class="dstate" data-empty hidden><p><strong>{t(locale, 'disc.f.none')}</strong></p><p>{t(locale, 'disc.f.none.hint')}</p><button type="button" class="dbtn dbtn-ghost" data-clear-all>{t(locale, 'disc.f.clear')}</button></div>

@@ -50,7 +50,6 @@ const jsonLd = {
     'query-input': 'required name=search_term_string',
   },
 };
-const stats = t(locale, 'home.stats', { recipes: `<strong>${recipes.length}</strong>`, categories: `<strong>${categories.length}</strong>` });
 // Заглавието се показва дума по дума (анимация при зареждане); интервалите остават истински текст
 const words = text.name.split(' ');
 ---
@@ -66,11 +65,9 @@ const words = text.name.split(' ');
           <a class="btn" href={href(locale, 'recipes')}>{t(locale, 'home.allRecipes')} <span class="btn-arrow" aria-hidden="true">→</span></a>
           <a class="btn secondary" href={href(locale, 'search')}>{t(locale, 'home.search')}</a>
         </div>
-        <p class="stat-line" set:html={stats} />
       </div>
       <HomeHeroRecipe locale={locale} />
     </div>
-    <span class="hero-cue" aria-hidden="true"></span>
   </section>
 
   {featured.length > 0 && (
@@ -149,7 +146,7 @@ const words = text.name.split(' ');
   <section class="section wrap" aria-labelledby="h-new">
     <div class="section-head" data-reveal><h2 id="h-new" class="h-display">{t(locale, 'home.more')}</h2></div>
     <ul class="grid" data-reveal-group>{latest.map((r) => <li><RecipeCard recipe={r} locale={locale} /></li>)}</ul>
-    <p class="center-cta"><a class="btn" href={href(locale, 'recipes')}>{t(locale, 'home.allN', { n: recipes.length })} <span class="btn-arrow" aria-hidden="true">→</span></a></p>
+    <p class="center-cta"><a class="btn" href={href(locale, 'recipes')}>{t(locale, 'home.allN')} <span class="btn-arrow" aria-hidden="true">→</span></a></p>
   </section>
   <script>
     import { startFeaturedRotation } from '../scripts/featured-rotation';

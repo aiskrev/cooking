@@ -124,7 +124,6 @@ a:hover { text-decoration-thickness: 0.12em; }
 @keyframes clip-in { from { clip-path: inset(7% 7% 7% 7% round var(--radius)); } to { clip-path: inset(0 0 0 0 round var(--radius)); } }
 @keyframes pop { 0% { transform: scale(1); } 40% { transform: scale(1.06); } 100% { transform: scale(1); } }
 @keyframes marquee { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
-@keyframes cue { 0% { transform: scaleY(0); transform-origin: top; } 45% { transform: scaleY(1); transform-origin: top; } 55% { transform: scaleY(1); transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
 /* Поява при превъртане (src/scripts/motion.ts): скрити са само елементите, които скриптът е маркирал като „под видимата част“ –
    без JavaScript, при печат и при намалено движение съдържанието винаги е видимо. */
 [data-reveal], [data-reveal-group] > * { transition: opacity var(--dur-slow) var(--ease-out), transform var(--dur-slow) var(--ease-out); transition-delay: calc(var(--rv-i, 0) * 80ms); }
@@ -247,8 +246,6 @@ a:hover { text-decoration-thickness: 0.12em; }
 .home-hero .lead { font-size: var(--fs-lg); color: var(--muted); max-width: 36rem; animation: rise-in var(--dur-reveal) var(--ease-out) 460ms both; }
 .home-hero .eyebrow { animation: fade-in var(--dur-slow) var(--ease-out) both; }
 .home-hero .actions { margin-top: 1.5rem; animation: rise-in var(--dur-reveal) var(--ease-out) 540ms both; }
-.stat-line { color: var(--subtle); font-size: var(--fs-sm); max-width: 34rem; animation: fade-in var(--dur-reveal) var(--ease-out) 600ms both; }
-.stat-line strong { font-family: var(--font-head); font-size: 1.35rem; font-weight: 400; color: var(--text); }
 .hero-media { position: relative; display: block; color: #fff; text-decoration: none; isolation: isolate; }
 /* Тънка рамка, равномерно обграждаща снимката (подравнена от всички страни) */
 .hero-media::before { content: ''; position: absolute; inset: -0.75rem; border: 1px solid var(--line-strong); border-radius: calc(var(--radius) + 0.5rem); z-index: -1; }
@@ -263,11 +260,6 @@ a:hover { text-decoration-thickness: 0.12em; }
 @media (prefers-reduced-motion: reduce) { .hero-layer.is-in { transition: none; } }
 .hero-caption { position: absolute; z-index: 1; left: 0; right: 0; bottom: 0; padding: 3rem 1.25rem 1.1rem; color: #fff; font-family: var(--font-head); font-size: 1.25rem; line-height: 1.25; background: linear-gradient(transparent, rgb(10 6 4 / 0.82)); border-radius: 0 0 var(--radius) var(--radius); }
 .hero-caption small { display: block; margin-top: 0.2rem; font-family: var(--font-body); font-size: var(--fs-xs); letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.85; }
-.hero-cue { display: none; }
-@media (min-width: 900px) {
-  .hero-cue { display: block; position: absolute; left: 50%; bottom: 1.25rem; width: 1px; height: 3rem; background: var(--line); overflow: hidden; }
-  .hero-cue::after { content: ''; position: absolute; inset: 0; background: var(--text); animation: cue 2.4s var(--ease-in-out) infinite; }
-}
 
 /* ---------- Карти на рецепти ---------- */
 .grid { display: grid; gap: clamp(1.75rem, 1.2rem + 1.5vw, 2.75rem) clamp(1rem, 0.6rem + 1.5vw, 2rem); grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); list-style: none; padding: 0; margin: 0; }

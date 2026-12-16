@@ -232,6 +232,7 @@
 .dchip:hover { background: var(--d-bg2); }
 .dchip-x { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--d-bg2); line-height: 1; }
 .dcount { margin: 0 0 1rem; font-weight: 400; color: var(--d-text); }
+.dcount:empty { margin: 0; }
 .dstate { padding: 1.5rem; border: 1px dashed var(--d-line-strong); border-radius: var(--d-radius); color: var(--d-muted); }
 .dgrid { display: grid; gap: var(--d-gap); grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .dres { position: relative; display: grid; grid-template-rows: auto 1fr; overflow: hidden; border: 1px solid var(--d-line); border-radius: var(--d-radius); background: var(--d-card); transition: border-color var(--d-dur) var(--d-ease), transform var(--d-dur) var(--d-ease); text-decoration: none; color: var(--d-text); }
