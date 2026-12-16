@@ -1,0 +1,31 @@
+---
+// Таблица с бисквитки и записи в браузъра – редовете идват от src/lib/consent/inventory.ts и registry.ts
+import type { StorageItem } from '../../lib/consent/types';
+import type { Locale } from '../../i18n';
+interface Props { locale: Locale; caption: string; items: StorageItem[] }
+const { locale, caption, items } = Astro.props;
+const bg = locale === 'bg';
+const kind = { cookie: bg ? 'бисквитка' : 'cookie', localStorage: 'localStorage', sessionStorage: 'sessionStorage' };
+const id = `t-${items[0].name.replace(/[^a-z0-9]/gi, '')}`;
+---
+<div class="tablewrap" role="region" tabindex="0" aria-labelledby={id}>
+  <table class="data-table storage-table">
+    <caption id={id}>{caption}</caption>
+    <thead><tr>
+      <th scope="col">{bg ? 'Име и вид' : 'Name and type'}</th>
+      <th scope="col">{bg ? 'За какво е и кога се записва' : 'Purpose and when it is stored'}</th>
+      <th scope="col">{bg ? 'Срок' : 'Duration'}</th>
+      <th scope="col">{bg ? 'Доставчик' : 'Provider'}</th>
+    </tr></thead>
+    <tbody>
+      {items.map((i) => (
+        <tr>
+          <th scope="row"><code>{i.name}</code><br /><span class="muted">{kind[i.kind]}</span></th>
+          <td>{i.purpose[locale]}<br /><span class="muted">{i.when[locale]}.</span></td>
+          <td>{i.duration[locale]}</td>
+          <td>{i.provider[locale]}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

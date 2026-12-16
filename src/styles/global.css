@@ -798,24 +798,52 @@ ul.plist { list-style: none; padding: 0; }
   .theme-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 }
 
-/* ---- Известие за бисквитките (долу, над съдържанието; не блокира страницата) ---- */
-.cookie-notice { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -10px 30px -12px rgb(0 0 0 / 0.25); animation: rise-in var(--dur-slow) var(--ease-out) both; padding-bottom: env(safe-area-inset-bottom); }
-.cookie-inner { display: flex; gap: 0.75rem 1.5rem; align-items: center; padding-block: 0.9rem; }
-.cookie-text { flex: 1; min-width: 0; font-size: 0.92rem; }
-.cookie-text p { margin: 0.2rem 0 0; color: var(--muted); }
-.cookie-title { font-family: var(--font-body); font-size: 1rem; font-weight: 400; margin: 0; }
-.cookie-notice .btn { flex: none; }
-html.has-cookie-notice body { padding-bottom: var(--cookie-pad, 12rem); }
-@media (min-width: 900px) { html.has-cookie-notice body { --cookie-pad: 8rem; } }
-@media (max-width: 640px) { .cookie-inner { flex-direction: column; align-items: stretch; } .cookie-notice .btn { width: 100%; } }
-@media print { .cookie-notice { display: none !important; } }
+/* ---- Карта за бисквитките: долу на екрана, не блокира страницата (скриптът оставя място колкото нея) ---- */
+.cookie-card { position: fixed; right: max(var(--pad), env(safe-area-inset-right)); bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 40; width: min(30rem, calc(100vw - 2 * var(--pad))); max-height: calc(100dvh - 2rem); overflow: auto; padding: 1.15rem 1.35rem 1.25rem; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius); box-shadow: var(--shadow-lift); animation: rise-in var(--dur-slow) var(--ease-out) both; }
+.cookie-title { margin: 0 0 0.35rem; font-size: 1.15rem; letter-spacing: 0; }
+.cookie-text { margin: 0; color: var(--muted); font-size: var(--fs-sm); line-height: 1.5; }
+.cookie-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.9rem; }
+.cookie-actions .btn { min-height: 44px; }
+.cookie-choices .btn { flex: 1 1 8.5rem; }
+html.has-cookie-card { scroll-padding-bottom: var(--cookie-pad, 0px); }
+html.has-cookie-card body { padding-bottom: var(--cookie-pad, 0px); }
+@media (max-width: 640px) { .cookie-card { right: 0.75rem; left: 0.75rem; bottom: calc(0.75rem + env(safe-area-inset-bottom)); width: auto; padding: 0.95rem 1.1rem 1.1rem; } .cookie-actions .btn { width: 100%; } }
+/* Нисък екран (телефон настрани, голямо увеличение): картата е в началото на страницата, за да не я закрива */
+@media (max-height: 30rem) { .cookie-card { position: relative; right: auto; left: auto; bottom: auto; width: auto; max-height: none; margin: 0.75rem var(--pad); } }
+@media print { .cookie-card, .consent-dialog { display: none !important; } html.has-cookie-card body { padding-bottom: 0; } }
+.footer-btn { min-height: 36px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.footer-btn:hover { text-decoration: underline; }
+
+/* ---- Прозорец „Настройки на бисквитките“ (само когато има незадължителни услуги) ---- */
+.consent-dialog { width: min(40rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 2rem); padding: 0; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); color: var(--text); box-shadow: var(--shadow-lift); }
+.consent-dialog[open] { display: flex; flex-direction: column; }
+.consent-dialog::backdrop { background: var(--overlay); }
+.consent-head, .consent-foot { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; justify-content: space-between; padding: 1rem 1.35rem; }
+.consent-head { border-bottom: 1px solid var(--line); }
+.consent-head h2 { margin: 0; font-size: var(--fs-xl); outline: none; }
+.consent-foot { border-top: 1px solid var(--line); }
+.consent-foot .btn { flex: 1 1 8.5rem; }
+.consent-head .btn, .consent-foot .btn { min-height: 44px; }
+.consent-body { overflow: auto; padding: 1.1rem 1.35rem; font-size: var(--fs-sm); }
+.consent-cat { padding-block: 0.6rem 0.9rem; border-top: 1px solid var(--line); }
+.consent-cat .check { font-size: var(--fs-base); }
+.consent-cat p { margin: 0 0 0.35rem; }
+.consent-cat summary { min-height: 32px; cursor: pointer; color: var(--accent); }
+.consent-facts { margin: 0.5rem 0 0; }
+.consent-facts div { display: grid; grid-template-columns: 10rem 1fr; gap: 0.25rem 1rem; padding-block: 0.3rem; }
+.consent-facts dt { color: var(--muted); }
+.consent-facts dd { margin: 0; overflow-wrap: anywhere; }
+.consent-name { display: block; }
+@media (max-width: 480px) { .consent-facts div { grid-template-columns: 1fr; } }
 .tablewrap { overflow-x: auto; margin: 1rem 0; }
 .data-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
 .data-table th, .data-table td { text-align: left; vertical-align: top; padding: 0.55rem 0.7rem; border-bottom: 1px solid var(--line); }
 .data-table th { background: var(--surface-2); font-weight: 400; }
 .data-table code { white-space: nowrap; }
-.cookie-short { display: none; }
-@media (max-width: 640px) { .cookie-long { display: none; } .cookie-short { display: block; } .cookie-inner { padding-block: 0.75rem; } html.has-cookie-notice body { --cookie-pad: 11rem; } }
+.data-table caption { text-align: left; color: var(--copper); padding: 0.35rem 0; }
+.storage-table { min-width: 36rem; font-size: 0.88rem; }
+.storage-table tbody th { background: none; }
+.prose-page summary { min-height: 32px; cursor: pointer; color: var(--accent); }
 
 /* ---- Начало на телефон: по-нисък заглавен кадър и по-малко изместена рамка (кадърът не бива да заема целия екран) ---- */
 @media (max-width: 899px) {

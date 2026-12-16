@@ -77,7 +77,7 @@ const browser = await launch();
   expect(page.url().endsWith('/en/recipes/tarator/'), 'Enter превключва към същата рецепта на английски');
   expect(((await page.locator('h1').textContent()) || '').includes('Tarator'), 'английската страница има английско заглавие');
   expect((await page.evaluate(() => document.documentElement.lang)) === 'en', 'html lang=en');
-  expect(await page.evaluate(() => localStorage.getItem('lang')) === 'en', 'изборът на език се помни (без автоматично пренасочване)');
+  expect(await page.evaluate(() => localStorage.getItem('lang')) === null, 'смяната на езика не записва нищо в браузъра (адресът решава езика)');
   await Promise.all([page.waitForURL('**/bg/recepti/tarator/'), page.click('[data-lang-switch] a[data-lang="bg"]')]);
   expect(page.url().endsWith('/bg/recepti/tarator/'), 'обратно към българската рецепта');
   // страница с филтри: заявката се запазва при смяна на езика

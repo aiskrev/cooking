@@ -1,0 +1,174 @@
+---
+// Политика за бисквитките. Таблиците се правят от същия списък, който ползват центърът за съгласие и тестът (src/lib/consent/).
+// При съществена промяна: нова версия и дата в POLICY (src/lib/consent/registry.ts).
+import Base from '../layouts/Base.astro';
+import ControllerInfo from '../components/consent/ControllerInfo.astro';
+import StorageTable from '../components/consent/StorageTable.astro';
+import { formatDate, href, t, type Locale } from '../i18n';
+import { categories, CONSENT_DAYS, POLICY, setup } from '../lib/consent/registry';
+import { CONSENT_KEY, NOTICE_KEY } from '../lib/consent/state';
+import { inventory } from '../lib/consent/inventory';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const bg = locale === 'bg';
+const consent = setup.mode === 'consent';
+// в сила е само единият от двата записа: за известието или за избора
+const items = inventory.filter((i) => i.name !== (consent ? NOTICE_KEY : CONSENT_KEY));
+const of = (scope: string) => items.filter((i) => i.scope === scope);
+const day = (d: string) => formatDate(locale, new Date(d));
+---
+<Base locale={locale} title={t(locale, 'cookies.pageTitle')} description={t(locale, 'cookies.pageDescription')} alt={{ bg: href('bg', 'cookies'), en: href('en', 'cookies') }}>
+  <article class="wrap narrow prose-page">
+    <div class="page-head"><h1>{t(locale, 'cookies.pageTitle')}</h1></div>
+    {bg ? (
+      <>
+        <p class="muted">Версия {POLICY.version}, в сила от {day(POLICY.effective)}. Последна промяна: {day(POLICY.updated)}.</p>
+        {consent
+          ? <p>Сайтът използва строго необходими бисквитки и записи в браузъра. Допълнителни технологии се включват само ако ги разрешите.</p>
+          : <p>Сайтът използва само строго необходими бисквитки и записи в браузъра. Няма реклама, статистика за посещенията, бутони на социални мрежи или друго проследяване. Не зареждаме скриптове, шрифтове, видео или карти от чужди сайтове.</p>}
+
+        <h2>Кой отговаря за данните</h2>
+        <ControllerInfo locale={locale} />
+
+        <h2>Какво са бисквитките и локалното съхранение</h2>
+        <p>Бисквитката е малък текст, който сайтът записва в браузъра и който браузърът връща при следващо посещение. Бисквитките за сесия се изтриват при затваряне на браузъра, а постоянните остават до определен срок.</p>
+        <p>Локалното съхранение (localStorage) също е запис в браузъра, но не се изпраща автоматично на сървъра и няма собствен срок. Записите в sessionStorage изчезват, когато затворите раздела.</p>
+
+        <h2>Какво записва сайтът</h2>
+        <p>Когато само разглеждате рецепти, сайтът не записва нищо. Всеки от записите е свързан с нещо, което сами сте натиснали.</p>
+        <StorageTable locale={locale} caption="За всички посетители" items={of('public')} />
+        <p>Тези записи остават във вашия браузър и не се изпращат на сървъра. Изключение са любимите: при вход в профила те се добавят в него.</p>
+        <StorageTable locale={locale} caption="Само ако влезете в профил" items={of('account')} />
+        <p>Отметката „Запомни ме“ не е включена по подразбиране. Без нея входът е до затваряне на браузъра.</p>
+        <details>
+          <summary>Само за администраторите на сайта</summary>
+          <StorageTable locale={locale} caption="В администрацията (/admin)" items={of('admin')} />
+        </details>
+
+        <h2>Трети лица</h2>
+        <p>Страниците минават през мрежата на Cloudflare, Inc., която пази сайта от атаки. При обикновено разглеждане тя не записва бисквитки. Ако защитата ѝ се задейства, може да запише следните:</p>
+        <StorageTable locale={locale} caption="Възможни бисквитки на Cloudflare" items={of('infra')} />
+        <p>Cloudflare може да поиска от браузъра да ѝ докладва, ако страница не се зареди заради мрежова грешка (технологията се нарича Network Error Logging). Указанието важи до 7 дни и не се използва за проследяване. Други лица нямат достъп до записите в браузъра ви.</p>
+
+        {consent && setup.categories.map((c) => (
+          <>
+            <h2>{categories[c].name.bg}</h2>
+            <p>{categories[c].text.bg} Включват се само с ваше съгласие.</p>
+            {setup.services.filter((s) => s.category === c).map((s) => (
+              <>
+                <p>{s.name.bg} – {s.purpose.bg}. Доставчик: {s.provider.bg}. Достъп на трети лица: {s.thirdParty.bg}.</p>
+                {s.storage.length > 0 && <StorageTable locale={locale} caption={s.name.bg} items={s.storage} />}
+              </>
+            ))}
+          </>
+        ))}
+
+        <h2>На какво основание</h2>
+        <p>Чл. 4а от Закона за електронната търговия, с който е въведен чл. 5, пар. 3 от Директива 2002/58/ЕО, изисква информация и възможност за отказ, преди сайт да запише нещо в устройството ви. По ал. 4 това изискване не се прилага, когато записът е необходим за предоставяне на услуга, която изрично сте поискали. Описаните по-горе записи са такива и затова не искаме съгласие за тях, а ви информираме.</p>
+        <p>Когато записите съдържат лични данни, ги обработваме, за да ви предоставим профила (чл. 6, пар. 1, буква „б“ от Регламент (ЕС) 2016/679 – GDPR), и заради законния ни интерес сайтът да е защитен (буква „е“). Незадължителни технологии бихме използвали само със съгласие (буква „а“).</p>
+
+        {consent ? (
+          <>
+            <h2>Вашият избор и как да го промените</h2>
+            <p>Изборът ви се пази {CONSENT_DAYS} дни в този браузър. Можете да го промените или да оттеглите съгласието си по всяко време от „{t(locale, 'consent.settings')}“ в долната част на всяка страница. Оттеглянето не засяга законността на обработването преди него.</p>
+            <p><button type="button" class="btn secondary" data-consent-open aria-haspopup="dialog" hidden>{t(locale, 'consent.settings')}</button></p>
+          </>
+        ) : (
+          <>
+            <h2>Съгласие и избор</h2>
+            <p>Днес няма незадължителни технологии, затова няма какво да приемате или отказвате. С „Разбрах“ само затваряте известието – това не е съгласие. Ако решим да добавим незадължителна технология, тя ще е изключена, докато не я разрешите, ще можете да откажете също толкова лесно, колкото и да приемете, и да оттеглите съгласието си по всяко време.</p>
+          </>
+        )}
+
+        <h2>Как да изтриете записите</h2>
+        <ul>
+          <li>Любимите и списъка за пазаруване изтривате от техните страници.</li>
+          <li>Бисквитките за вход се изтриват, когато излезете от профила си.</li>
+          <li>Всичко останало изтривате от настройките на браузъра: потърсете „Бисквитки и данни за сайтове“ или „Изчистване на данните за сърфирането“. Така ще загубите и любимите, и списъка за пазаруване, ако не са в профил.</li>
+        </ul>
+        <p>Можете и да забраните бисквитките в браузъра. Рецептите ще се отварят, но няма да можете да влезете в профил.</p>
+
+        <h2>Предаване извън Европейския съюз</h2>
+        <p>Сайтът е на сървър в Германия. Cloudflare, Inc. е дружество от САЩ и заявките могат да минат и през сървъри извън Европейското икономическо пространство. Как е защитено това предаване, е описано в „<a href={`${href(locale, 'privacy')}#poluchateli`}>{t(locale, 'cookies.privacy')}</a>“.</p>
+
+        <h2>Промени и връзка с нас</h2>
+        <p>При съществена промяна сменяме версията и датата в началото и показваме известието отново. Правата ви за личните данни и как да подадете жалба са описани в „<a href={`${href(locale, 'privacy')}#prava`}>{t(locale, 'cookies.privacy')}</a>“.</p>
+      </>
+    ) : (
+      <>
+        <p class="muted">Version {POLICY.version}, effective from {day(POLICY.effective)}. Last updated: {day(POLICY.updated)}.</p>
+        {consent
+          ? <p>The website uses strictly necessary cookies and browser storage. Additional technologies are switched on only if you allow them.</p>
+          : <p>The website uses only strictly necessary cookies and browser storage. There is no advertising, visitor analytics, social media buttons or other tracking. We do not load scripts, fonts, videos or maps from other websites.</p>}
+
+        <h2>Who is responsible for the data</h2>
+        <ControllerInfo locale={locale} />
+
+        <h2>What cookies and local storage are</h2>
+        <p>A cookie is a small piece of text that a website stores in your browser and that the browser returns on the next visit. Session cookies are deleted when you close the browser; persistent cookies stay until a set date.</p>
+        <p>Local storage (localStorage) is also kept in the browser, but it is not sent to the server automatically and has no expiry of its own. Entries in sessionStorage disappear when you close the tab.</p>
+
+        <h2>What the website stores</h2>
+        <p>If you only browse recipes, the website stores nothing. Each entry is linked to something you selected yourself.</p>
+        <StorageTable locale={locale} caption="For all visitors" items={of('public')} />
+        <p>These entries stay in your browser and are not sent to the server. Favourites are the exception: when you sign in, they are added to your account.</p>
+        <StorageTable locale={locale} caption="Only if you sign in to an account" items={of('account')} />
+        <p>“Remember me” is not ticked by default. Without it, you stay signed in until you close the browser.</p>
+        <details>
+          <summary>For website administrators only</summary>
+          <StorageTable locale={locale} caption="In the administration (/admin)" items={of('admin')} />
+        </details>
+
+        <h2>Third parties</h2>
+        <p>Pages are delivered through the network of Cloudflare, Inc., which protects the website from attacks. It sets no cookies during normal browsing. If its protection is triggered, it may set the following:</p>
+        <StorageTable locale={locale} caption="Possible Cloudflare cookies" items={of('infra')} />
+        <p>Cloudflare may ask the browser to report to it when a page fails to load because of a network error (a technology called Network Error Logging). The instruction is valid for up to 7 days and is not used for tracking. Nobody else has access to what is stored in your browser.</p>
+
+        {consent && setup.categories.map((c) => (
+          <>
+            <h2>{categories[c].name.en}</h2>
+            <p>{categories[c].text.en} Switched on only with your consent.</p>
+            {setup.services.filter((s) => s.category === c).map((s) => (
+              <>
+                <p>{s.name.en} – {s.purpose.en}. Provider: {s.provider.en}. Third-party access: {s.thirdParty.en}.</p>
+                {s.storage.length > 0 && <StorageTable locale={locale} caption={s.name.en} items={s.storage} />}
+              </>
+            ))}
+          </>
+        ))}
+
+        <h2>Legal basis</h2>
+        <p>Article 4a of the Bulgarian Electronic Commerce Act, which implements Article 5(3) of Directive 2002/58/EC, requires information and a way to refuse before a website stores anything on your device. Under paragraph 4, this does not apply when the storage is necessary to provide a service you have explicitly requested. The entries described above are of that kind, so we do not ask for consent to them; we inform you instead.</p>
+        <p>Where the entries contain personal data, we process them to provide your account (Article 6(1)(b) of Regulation (EU) 2016/679 – GDPR) and because of our legitimate interest in keeping the website secure (Article 6(1)(f)). We would use optional technologies only with consent (Article 6(1)(a)).</p>
+
+        {consent ? (
+          <>
+            <h2>Your choice and how to change it</h2>
+            <p>Your choice is kept for {CONSENT_DAYS} days in this browser. You can change it or withdraw your consent at any time from “{t(locale, 'consent.settings')}” at the bottom of every page. Withdrawal does not affect the lawfulness of processing before it.</p>
+            <p><button type="button" class="btn secondary" data-consent-open aria-haspopup="dialog" hidden>{t(locale, 'consent.settings')}</button></p>
+          </>
+        ) : (
+          <>
+            <h2>Consent and choice</h2>
+            <p>There are no optional technologies today, so there is nothing to accept or reject. “Understood” only closes the notice – it is not consent. If we decide to add an optional technology, it will be off until you allow it, refusing will be as easy as accepting, and you will be able to withdraw your consent at any time.</p>
+          </>
+        )}
+
+        <h2>How to delete what is stored</h2>
+        <ul>
+          <li>You can delete favourites and the shopping list on their own pages.</li>
+          <li>Sign-in cookies are deleted when you sign out of your account.</li>
+          <li>Everything else can be deleted in your browser settings: look for “Cookies and site data” or “Clear browsing data”. This also removes your favourites and shopping list if they are not in an account.</li>
+        </ul>
+        <p>You can also block cookies in your browser. Recipes will still open, but you will not be able to sign in to an account.</p>
+
+        <h2>Transfers outside the European Union</h2>
+        <p>The website runs on a server in Germany. Cloudflare, Inc. is a company from the USA, and requests may also pass through servers outside the European Economic Area. How this transfer is protected is described in the <a href={`${href(locale, 'privacy')}#poluchateli`}>{t(locale, 'cookies.privacy')}</a>.</p>
+
+        <h2>Changes and contact</h2>
+        <p>When there is a significant change, we change the version and date at the top and show the notice again. Your rights over your personal data and how to lodge a complaint are described in the <a href={`${href(locale, 'privacy')}#prava`}>{t(locale, 'cookies.privacy')}</a>.</p>
+      </>
+    )}
+  </article>
+</Base>

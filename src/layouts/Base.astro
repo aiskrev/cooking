@@ -2,6 +2,9 @@
 import '../styles/global.css';
 import { site, siteText, copyrightHolder } from '../site.config';
 import { exploreItems } from '../lib/discovery';
+import { setup } from '../lib/consent/registry';
+import CookieNotice from '../components/consent/CookieNotice.astro';
+import ConsentManager from '../components/consent/ConsentManager.astro';
 import { locales, localeInfo, otherLocale, href, t, type Locale } from '../i18n';
 
 interface Props {
@@ -94,6 +97,9 @@ switchTo[other] = switchHref;
   </head>
   <body>
     <a class="skip-link" href="#main">{t(locale, 'skip.main')}</a>
+    {/* Бисквитки: само известие, докато всичко е необходимо; избор, когато има незадължителна услуга (src/lib/consent/registry.ts).
+        Картата стои долу на екрана, но е рано в кода, за да се стига до нея с клавиатура и екранен четец преди съдържанието. */}
+    {setup.mode === 'consent' ? <ConsentManager locale={locale} /> : <CookieNotice locale={locale} />}
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href={href(locale)} aria-label={t(locale, 'brand.home', { name: text.name })}>
@@ -162,6 +168,8 @@ switchTo[other] = switchHref;
             <li><a href={`/${locale}/rss.xml`}>{t(locale, 'footer.rss')}</a></li>
             <li><a href="/sitemap-index.xml">{t(locale, 'footer.sitemap')}</a></li>
             <li><a href={href(locale, 'privacy')}>{t(locale, 'footer.privacyLink')}</a></li>
+            <li><a href={href(locale, 'cookies')}>{t(locale, 'cookies.policy')}</a></li>
+            {setup.mode === 'consent' && <li><button type="button" class="footer-btn" data-consent-open aria-haspopup="dialog" hidden>{t(locale, 'consent.settings')}</button></li>}
           </ul>
           <p class="footer-note">{t(locale, 'footer.privacy')}</p>
         </div>
@@ -170,24 +178,10 @@ switchTo[other] = switchHref;
         <p>{t(locale, 'footer.copyright', { year: new Date().getFullYear(), holder: copyrightHolder[locale] })}</p>
       </div>
     </footer>
-    {/* Известие за бисквитките и личните данни (GDPR). Сайтът ползва само необходими бисквитки, затова няма нужда от избор „приемам/отказвам“ –
-        известието информира и се затваря с „Разбрах“ (запомня се в браузъра). Без JavaScript не се показва: тогава не се записва и нищо. */}
-    <section class="cookie-notice" data-cookie-notice hidden aria-labelledby="cookie-notice-title">
-      <div class="wrap cookie-inner">
-        <div class="cookie-text">
-          <h2 id="cookie-notice-title" class="cookie-title">{t(locale, 'cookies.title')}</h2>
-          <p class="cookie-long">{t(locale, 'cookies.text')}</p>
-          <p class="cookie-long">{t(locale, 'cookies.gdpr')}</p>
-          <p class="cookie-short">{t(locale, 'cookies.short')}</p>
-          <p><a href={`${href(locale, 'privacy')}#biskvitki`}>{t(locale, 'cookies.more')}</a></p>
-        </div>
-        <button type="button" class="btn small" data-cookie-ok>{t(locale, 'cookies.ok')}</button>
-      </div>
-    </section>
     <script>
       import '../scripts/summary';
       import '../scripts/header-account';
-      import '../scripts/cookie-notice';
+      import '../scripts/storage-cleanup';
       import '../scripts/motion';
     </script>
     <script>
@@ -207,14 +201,13 @@ switchTo[other] = switchHref;
       });
       sync();
 
-      // Превключвател на езика: запазва филтрите (?…) и котвата (#…) на страницата и помни явния избор на посетителя.
+      // Превключвател на езика: запазва филтрите (?…) и котвата (#…) на страницата.
       // Няма автоматично пренасочване по език на браузъра – адресът винаги решава езика.
       document.querySelectorAll<HTMLAnchorElement>('[data-lang-switch] a').forEach((a) => {
         const base = a.getAttribute('href') ?? '';
         const keep = () => { if (a.getAttribute('aria-current') !== 'true' && !base.includes('?')) a.href = base + location.search + location.hash; };
         keep();
         window.addEventListener('hashchange', keep);
-        a.addEventListener('click', () => { try { localStorage.setItem('lang', a.dataset.lang ?? ''); } catch {} });
       });
     </script>
   </body>

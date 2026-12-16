@@ -1,0 +1,12 @@
+---
+// Кой е администраторът на данните и как да се свържете с него (чл. 13, пар. 1, буква „а“ от GDPR)
+import { controller } from '../../lib/controller';
+import type { Locale } from '../../i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const bg = locale === 'bg';
+---
+<p>
+  {bg ? 'Администратор на личните данни е' : 'The data controller is'} {controller.name[locale]}, {bg ? 'ЕИК' : 'company number (UIC)'} {controller.uic}, {bg ? 'адрес:' : 'address:'} {controller.address[locale]}.
+  {bg ? 'За въпроси и искания за личните ви данни пишете на' : 'For questions and requests about your personal data, write to'} <a href={`mailto:${controller.email}`}>{controller.email}</a>.
+</p>

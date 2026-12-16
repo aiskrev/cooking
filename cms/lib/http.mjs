@@ -35,14 +35,17 @@ export function clearSessionCookie(ctx, c) {
 
 // ---- Сесия на посетител с профил (отделна от администраторската) ----
 // msid – HttpOnly сесия (SameSite=Lax: работи и при отваряне от връзка в писмо; заявките, променящи състояние, изискват CSRF токен);
-// mstate=1 – само подсказка за статичните страници, че има вход (без тайна стойност), за да не питат сървъра при всяко отваряне.
+// mstate – само подсказка за статичните страници, че има вход (без тайна стойност), за да не питат сървъра при всяко отваряне.
+// Без „Запомни ме“ двете бисквитки са до затваряне на браузъра (mstate=1); с изричната отметка – до 30 дни (mstate=2).
+// Вход, който остава след затваряне на браузъра, трябва да е избран от посетителя (Становище 04/2012 на РГ по чл. 29, т. 3.2).
 export const MEMBER_COOKIE = (secure) => (secure ? '__Host-msid' : 'msid');
 export const readMemberToken = (c) => getCookie(c, '__Host-msid') || getCookie(c, 'msid') || null;
-export function setMemberCookie(ctx, c, token) {
+export const remembered = (c) => getCookie(c, 'mstate') === '2';
+export function setMemberCookie(ctx, c, token, remember = false) {
   const secure = isHttps(ctx, c);
-  const maxAge = Math.floor(ctx.config.members.absoluteMs / 1000);
-  setCookie(c, MEMBER_COOKIE(secure), token, { httpOnly: true, sameSite: 'Lax', secure, path: '/', maxAge });
-  setCookie(c, 'mstate', '1', { httpOnly: false, sameSite: 'Lax', secure, path: '/', maxAge });
+  const life = remember ? { maxAge: Math.floor(ctx.config.members.absoluteMs / 1000) } : {};
+  setCookie(c, MEMBER_COOKIE(secure), token, { httpOnly: true, sameSite: 'Lax', secure, path: '/', ...life });
+  setCookie(c, 'mstate', remember ? '2' : '1', { httpOnly: false, sameSite: 'Lax', secure, path: '/', ...life });
 }
 export function clearMemberCookie(ctx, c) {
   const secure = isHttps(ctx, c);

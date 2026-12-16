@@ -1,29 +1,7 @@
 // Оценки и коментари на посетителите + модерация.
-// Идентичността на госта е само „гост-бисквитка“: не доказва, че един човек е един глас (виж docs/RATINGS_COMMENTS_DESIGN.md).
-import { getCookie, setCookie } from 'hono/cookie';
-import { hmac, randomToken, safeEq, sha256 } from './crypto.mjs';
-import { clientIp, isHttps } from './http.mjs';
+// Записват само влезли потребители; старата „гост-бисквитка“ (rguest) вече не се чете и не се създава – изтрива се (cms/app.mjs).
+import { sha256 } from './crypto.mjs';
 import { readRecipe } from './recipes.mjs';
-
-const GUEST_RE = /^[A-Za-z0-9_-]{20,64}$/;
-
-const actorOf = (ctx, g) => hmac(ctx.secret, 'actor:' + g).slice(0, 32);
-
-/** Само четене: идентификатор на госта, ако вече има бисквитка (при разглеждане не се записва нищо в браузъра). */
-export function guestRead(ctx, c) {
-  const g = getCookie(c, 'rguest');
-  return g && GUEST_RE.test(g) ? actorOf(ctx, g) : null;
-}
-
-/** При първо действие (оценка, коментар, отметка) се създава гост-бисквитка: 1 година, HttpOnly. В базата се пази HMAC. */
-export function guestEnsure(ctx, c) {
-  let g = getCookie(c, 'rguest');
-  if (!g || !GUEST_RE.test(g)) {
-    g = randomToken(24);
-    setCookie(c, 'rguest', g, { httpOnly: true, sameSite: 'Lax', secure: isHttps(ctx, c), path: '/', maxAge: 365 * 86400 });
-  }
-  return actorOf(ctx, g);
-}
 
 export function allow(ctx, bucket, max, windowMs) {
   const t = Date.now();

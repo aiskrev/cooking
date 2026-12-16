@@ -1,49 +1,49 @@
 ---
 // Поверителност и правила за коментарите. Текстът описва само това, което услугата действително пази (виж docs/ACCOUNTS_COMMUNITY.md).
-// Данните за контакт на администратора на данните се добавят от собственика на сайта, преди профилите да се пуснат публично.
+// Бисквитките и записите в браузъра са описани на едно място – „Политика за бисквитките“ (CookiePolicyPage.astro).
 import Base from '../layouts/Base.astro';
-import { href, t, type Locale } from '../i18n';
+import ControllerInfo from '../components/consent/ControllerInfo.astro';
+import { formatDate, href, t, type Locale } from '../i18n';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const bg = locale === 'bg';
+const updated = formatDate(locale, new Date('2026-12-16'));
 ---
 <Base locale={locale} title={t(locale, 'privacy.title')} description={t(locale, 'privacy.description')} alt={{ bg: href('bg', 'privacy'), en: href('en', 'privacy') }}>
   <article class="wrap narrow prose-page">
     <div class="page-head"><h1>{t(locale, 'privacy.title')}</h1></div>
     {bg ? (
       <>
+        <p class="muted">Последна промяна: {updated}.</p>
+
+        <h2>Кой обработва данните ви</h2>
+        <ControllerInfo locale={locale} />
+
         <h2>Без профил</h2>
-        <p>Можете да четете, търсите и филтрирате рецепти, да ползвате режим „готвене“, любими и списък за пазаруване без регистрация. Тогава любимите, списъкът за пазаруване, темата и езикът се пазят само в браузъра ви (localStorage) и не се изпращат на сървъра. Сайтът не използва бисквитки за проследяване, рекламни мрежи или външни услуги за статистика.</p>
+        <p>Можете да четете, търсите и филтрирате рецепти, да ползвате режим „готвене“, любими и списък за пазаруване без регистрация. Тогава любимите, списъкът за пазаруване и темата се пазят само в браузъра ви (localStorage) и не се изпращат на сървъра. Сайтът не използва бисквитки за проследяване, рекламни мрежи или външни услуги за статистика.</p>
+
+        <h2>Журнал на сървъра</h2>
+        <p>При всяко посещение сървърът записва в технически журнал IP адреса, държавата според адреса, вида на браузъра (User-Agent), отворената страница, страницата, от която идвате, датата и часа. Съдържанието на бисквитките не се записва. Журналът ни трябва, за да откриваме грешки и атаки, и не се свързва с профила ви. Файловете се сменят, когато се напълнят, и се изтриват до 30 дни след това.</p>
 
         <h2 id="biskvitki">Бисквитки и съхранение в браузъра</h2>
-        <p>Сайтът използва <strong>само необходими бисквитки</strong> – без тях входът в профила не може да работи. Затова не искаме съгласие за тях (чл. 4а от Закона за електронните съобщения, който въвежда директивата за електронна поверителност), а ви информираме. Не използваме бисквитки за проследяване, реклама, статистика или социални мрежи и не зареждаме външни услуги.</p>
-        <div class="tablewrap">
-          <table class="data-table">
-            <caption class="sr-only">Бисквитки</caption>
-            <thead><tr><th scope="col">Бисквитка</th><th scope="col">За какво е</th><th scope="col">Колко време</th></tr></thead>
-            <tbody>
-              <tr><td><code>__Host-msid</code></td><td>Вход в профила (сесия). Само за този сайт, недостъпна за скриптове (HttpOnly), само през HTTPS.</td><td>До изхода; най-много 30 дни (14 дни без активност)</td></tr>
-              <tr><td><code>mstate</code></td><td>Подсказка за страниците, че има вход (стойност „1“, без лични данни).</td><td>Колкото и сесията</td></tr>
-              <tr><td><code>rguest</code></td><td>Стара гост-бисквитка от оценките преди профилите. Вече не се създава; ако я имате, ще изтече сама.</td><td>До 1 година от създаването</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>В браузъра ви (localStorage) – без да се изпращат на сървъра – се пазят: темата (<code>theme</code>), езикът (<code>lang</code>), любимите (<code>favorites</code>), списъкът за пазаруване (<code>shopping-list</code>, <code>shopping-checked</code>), че сте видели това известие (<code>cookie-notice-v1</code>) и, след вход, кои любими от браузъра вече са добавени в профила (<code>favorites-synced:…</code>). Можете да ги изтриете по всяко време от настройките на браузъра („Изчистване на данните за сайта“).</p>
+        <p>Сайтът използва само строго необходими бисквитки и записи в браузъра – за вход в профила и за функциите, които сами заявявате. За тях чл. 4а, ал. 4 от Закона за електронната търговия не изисква съгласие. Пълният списък с имената, целите и сроковете е в „<a href={href(locale, 'cookies')}>{t(locale, 'cookies.policy')}</a>“.</p>
 
         <h2>С профил – какво пазим</h2>
         <ul>
           <li><strong>Профил:</strong> имейл, име за показване, хеш на паролата (Argon2id – самата парола не се пази), роля, статус, език на писмата, дати на създаване и последен вход, дата на потвърждаване на имейла.</li>
-          <li><strong>Сесии:</strong> бисквитка „msid“ (HttpOnly, само за този сайт) и бисквитка-подсказка „mstate“ без съдържание. На сървъра се пази хеш на сесията, хеш на IP адреса (с таен ключ – самият адрес не се пази) и браузърът (User-Agent). Сесията изтича след 14 дни без активност и най-късно след 30 дни.</li>
+          <li><strong>Сесии:</strong> бисквитка за вход <code>__Host-msid</code> (недостъпна за скриптове, само за този сайт) и бисквитка-подсказка <code>mstate</code> без лични данни. На сървъра се пази хеш на сесията, хеш на IP адреса (с таен ключ – самият адрес не се пази) и браузърът (User-Agent). Сесията изтича след 14 дни без активност и най-късно след 30 дни.</li>
           <li><strong>Любими, история „Сготвих“ (дата, по желание порции и бележка), оценки и коментари</strong>, които сами добавите.</li>
           <li><strong>Сигнали</strong> за коментари, които сте изпратили.</li>
           <li><strong>Писма:</strong> изпращаме само писма за потвърждаване на имейла и за нова парола. Връзките в тях са еднократни; на сървъра се пази само хешът им, който се изтрива 7 дни след използване или изтичане.</li>
         </ul>
         <p>Не искаме и не пазим телефон, адрес, дата на раждане или други данни, които не са нужни за профила.</p>
+        <p>Данните получаваме от вас. Не сте длъжни да ги давате, но без имейл, име и парола не можем да създадем профил.</p>
 
         <h2>Защо и колко дълго</h2>
         <ul>
           <li>Данните на профила – докато профилът съществува.</li>
+          <li>Журналът на сървъра – до 30 дни след смяната на файла.</li>
           <li>Записи за ограничаване на честотата на заявките (с хеширан IP адрес или номер на профил) – до 48 часа.</li>
           <li>Журнал на действията по сигурността и модерацията (без пароли и без кодове от писмата) – до 12 месеца.</li>
           <li>Резервните копия на базата се пазят на сървъра на сайта; изтритите данни изчезват от тях, когато старите копия бъдат премахнати.</li>
@@ -53,12 +53,23 @@ const bg = locale === 'bg';
         <p>Обработваме личните данни според Общия регламент за защита на данните (Регламент (ЕС) 2016/679, GDPR):</p>
         <ul>
           <li><strong>Профил, вход, любими, история, оценки, коментари и писмата за потвърждаване и нова парола</strong> – за да ви предоставим услугата, която сте заявили със създаването на профил (чл. 6, пар. 1, буква „б“).</li>
-          <li><strong>Защита от злоупотреби, журнал на сигурността и модерация</strong> – законен интерес да пазим сайта и потребителите му (чл. 6, пар. 1, буква „е“).</li>
+          <li><strong>Защита от злоупотреби, журнал на сървъра, журнал на сигурността и модерация</strong> – законен интерес да пазим сайта и потребителите му (чл. 6, пар. 1, буква „е“).</li>
         </ul>
         <p>Не продаваме данни и не ги предоставяме на трети лица за реклама. Не правим профилиране и автоматизирани решения.</p>
+        <p>Днес не обработваме нищо въз основа на съгласие. Ако това се промени, ще можете да оттеглите съгласието си по всяко време, без това да засяга обработването преди оттеглянето.</p>
 
-        <h2>Вашите права</h2>
-        <p>Имате право на достъп до данните си, на поправка, на изтриване, на преносимост, на ограничаване на обработването и на възражение. Повечето от тях можете да упражните сами: в „Моят профил → Настройки“ можете да промените името и езика, да смените паролата, да излезете от другите устройства, да изтеглите всичките си данни (JSON файл) и да изтриете профила.</p>
+        <h2 id="poluchateli">Кой друг има достъп</h2>
+        <ul>
+          <li>Hetzner Online GmbH (Германия) – сървърът, на който работи сайтът.</li>
+          <li>Cloudflare, Inc. (САЩ) – мрежата, през която се отварят страниците и която пази сайта от атаки. Вижда IP адреса и заявката ви.</li>
+          <li>Модераторите на сайта виждат коментарите, които чакат одобрение, и сигналите за тях.</li>
+          <li>Държавни органи – само когато законът ни задължава.</li>
+        </ul>
+        <p>Преди да включим изпращането на писма, ще добавим тук и доставчика, който ги изпраща.</p>
+        <p>Заявките през Cloudflare могат да се обработват и извън Европейското икономическо пространство, включително в САЩ. Такова предаване е допустимо само при гаранциите по глава V от GDPR – решение за адекватност или стандартни договорни клаузи. За копие от приложимите гаранции пишете на адреса в началото на страницата.</p>
+
+        <h2 id="prava">Вашите права</h2>
+        <p>Имате право на достъп до данните си, на поправка, на изтриване, на преносимост, на ограничаване на обработването и на възражение. Повечето от тях можете да упражните сами: в „Моят профил → Настройки“ можете да промените името и езика, да смените паролата, да излезете от другите устройства, да изтеглите всичките си данни (JSON файл) и да изтриете профила. За останалото пишете на адреса в началото на страницата; отговаряме до един месец.</p>
         <p>Имате право и на жалба до Комисията за защита на личните данни (<a href="https://www.cpdp.bg/" rel="noopener">www.cpdp.bg</a>).</p>
         <p>При изтриване на профила се изтриват профилът, любимите, историята на сготвеното, оценките, сесиите и кодовете от писмата. Одобрените ви коментари остават, но без връзка с вас – авторът се показва като „Изтрит профил“. Всички други ваши коментари се изтриват по съдържание.</p>
 
@@ -73,37 +84,35 @@ const bg = locale === 'bg';
       </>
     ) : (
       <>
+        <p class="muted">Last updated: {updated}.</p>
+
+        <h2>Who processes your data</h2>
+        <ControllerInfo locale={locale} />
+
         <h2>Without an account</h2>
-        <p>You can read, search and filter recipes, use cooking mode, favourites and the shopping list without signing up. Your favourites, shopping list, theme and language are then kept only in your browser (localStorage) and are not sent to the server. The site does not use tracking cookies, advertising networks or third-party analytics.</p>
+        <p>You can read, search and filter recipes, use cooking mode, favourites and the shopping list without signing up. Your favourites, shopping list and theme are then kept only in your browser (localStorage) and are not sent to the server. The site does not use tracking cookies, advertising networks or third-party analytics.</p>
+
+        <h2>Server log</h2>
+        <p>On every visit the server writes to a technical log your IP address, the country it belongs to, the type of browser (User-Agent), the page you opened, the page you came from, and the date and time. The content of cookies is not recorded. We need the log to find errors and attacks, and it is not linked to your account. Log files are replaced when they fill up and deleted within 30 days after that.</p>
 
         <h2 id="biskvitki">Cookies and browser storage</h2>
-        <p>The site uses <strong>only necessary cookies</strong> – without them signing in to an account cannot work. For this reason we do not ask for consent to them (the ePrivacy exception for strictly necessary cookies, Art. 4a of the Bulgarian Electronic Communications Act); we inform you instead. We do not use cookies for tracking, advertising, analytics or social networks, and we do not load third-party services.</p>
-        <div class="tablewrap">
-          <table class="data-table">
-            <caption class="sr-only">Cookies</caption>
-            <thead><tr><th scope="col">Cookie</th><th scope="col">Purpose</th><th scope="col">Duration</th></tr></thead>
-            <tbody>
-              <tr><td><code>__Host-msid</code></td><td>Keeps you signed in (session). For this site only, not readable by scripts (HttpOnly), HTTPS only.</td><td>Until you sign out; at most 30 days (14 days without activity)</td></tr>
-              <tr><td><code>mstate</code></td><td>Tells the pages that you are signed in (value “1”, no personal data).</td><td>Same as the session</td></tr>
-              <tr><td><code>rguest</code></td><td>An old guest cookie from ratings before accounts existed. It is no longer created; if you have it, it expires on its own.</td><td>Up to 1 year from creation</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p>Your browser (localStorage) keeps – without sending them to the server – your theme (<code>theme</code>), language (<code>lang</code>), favourites (<code>favorites</code>), shopping list (<code>shopping-list</code>, <code>shopping-checked</code>), that you have seen the cookie notice (<code>cookie-notice-v1</code>) and, after signing in, which favourites from the browser have already been added to your account (<code>favorites-synced:…</code>). You can delete them at any time in your browser settings (“Clear site data”).</p>
+        <p>The website uses only strictly necessary cookies and browser storage – for signing in and for the features you request yourself. Article 4a(4) of the Bulgarian Electronic Commerce Act does not require consent for these. The full list of names, purposes and durations is in the <a href={href(locale, 'cookies')}>{t(locale, 'cookies.policy')}</a>.</p>
 
         <h2>With an account – what we keep</h2>
         <ul>
           <li><strong>Account:</strong> email address, display name, a password hash (Argon2id – the password itself is not stored), role, status, email language, creation and last sign-in dates, and the date your email was confirmed.</li>
-          <li><strong>Sessions:</strong> a cookie “msid” (HttpOnly, for this site only) and an empty hint cookie “mstate”. The server keeps a hash of the session, a keyed hash of your IP address (the address itself is not stored) and your browser’s User-Agent. A session expires after 14 days without activity and after 30 days at the latest.</li>
+          <li><strong>Sessions:</strong> a sign-in cookie <code>__Host-msid</code> (not readable by scripts, for this site only) and a hint cookie <code>mstate</code> with no personal data. The server keeps a hash of the session, a keyed hash of your IP address (the address itself is not stored) and your browser’s User-Agent. A session expires after 14 days without activity and after 30 days at the latest.</li>
           <li><strong>Favourites, cooking history (date, optional servings and note), ratings and comments</strong> that you add yourself.</li>
           <li><strong>Reports</strong> about comments that you have sent.</li>
           <li><strong>Emails:</strong> we only send emails to confirm your address and to set a new password. Their links are single-use; the server keeps only a hash, deleted 7 days after use or expiry.</li>
         </ul>
         <p>We do not ask for or keep your phone number, address, date of birth or any other data that the account does not need.</p>
+        <p>We receive the data from you. You are not obliged to provide it, but without an email address, a name and a password we cannot create an account.</p>
 
         <h2>Why and for how long</h2>
         <ul>
           <li>Account data – for as long as the account exists.</li>
+          <li>The server log – up to 30 days after the file is replaced.</li>
           <li>Rate-limiting records (with a hashed IP address or account number) – up to 48 hours.</li>
           <li>The security and moderation log (no passwords and no email codes) – up to 12 months.</li>
           <li>Database backups are kept on the site’s server; deleted data disappears from them when the old backups are removed.</li>
@@ -113,12 +122,23 @@ const bg = locale === 'bg';
         <p>We process personal data under the General Data Protection Regulation (Regulation (EU) 2016/679, GDPR):</p>
         <ul>
           <li><strong>Account, sign-in, favourites, cooking history, ratings, comments and the confirmation and new-password emails</strong> – to provide the service you asked for by creating an account (Art. 6(1)(b)).</li>
-          <li><strong>Abuse protection, the security log and moderation</strong> – our legitimate interest in protecting the site and its users (Art. 6(1)(f)).</li>
+          <li><strong>Abuse protection, the server log, the security log and moderation</strong> – our legitimate interest in protecting the site and its users (Art. 6(1)(f)).</li>
         </ul>
         <p>We do not sell data or share it with third parties for advertising. We do no profiling and no automated decision-making.</p>
+        <p>Today we process nothing on the basis of consent. If that changes, you will be able to withdraw your consent at any time, without affecting processing before the withdrawal.</p>
 
-        <h2>Your rights</h2>
-        <p>You have the right of access, rectification, erasure, data portability, restriction of processing and objection. You can exercise most of them yourself: in “My account → Settings” you can change your name and language, change your password, sign out on other devices, download all your data (a JSON file) and delete your account.</p>
+        <h2 id="poluchateli">Who else has access</h2>
+        <ul>
+          <li>Hetzner Online GmbH (Germany) – the server the website runs on.</li>
+          <li>Cloudflare, Inc. (USA) – the network that delivers the pages and protects the website from attacks. It sees your IP address and your request.</li>
+          <li>The website’s moderators see comments waiting for approval and reports about them.</li>
+          <li>Public authorities – only when the law requires it.</li>
+        </ul>
+        <p>Before we switch on sending emails, we will add the provider that sends them here.</p>
+        <p>Requests through Cloudflare may also be processed outside the European Economic Area, including in the USA. Such a transfer is allowed only with the safeguards of Chapter V of the GDPR – an adequacy decision or standard contractual clauses. For a copy of the safeguards that apply, write to the address at the top of this page.</p>
+
+        <h2 id="prava">Your rights</h2>
+        <p>You have the right of access, rectification, erasure, data portability, restriction of processing and objection. You can exercise most of them yourself: in “My account → Settings” you can change your name and language, change your password, sign out on other devices, download all your data (a JSON file) and delete your account. For anything else, write to the address at the top of this page; we reply within one month.</p>
         <p>You also have the right to lodge a complaint with the Bulgarian Commission for Personal Data Protection (<a href="https://www.cpdp.bg/en/" rel="noopener">www.cpdp.bg</a>).</p>
         <p>Deleting your account deletes the account, favourites, cooking history, ratings, sessions and email codes. Your approved comments stay, but are no longer linked to you – the author is shown as “Deleted account”. All your other comments are deleted.</p>
 

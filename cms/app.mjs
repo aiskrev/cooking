@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { Hono } from 'hono';
 import { serveStatic } from '@hono/node-server/serve-static';
-import { clientIp, originOk, securityHeaders, readSessionToken, UNSAFE } from './lib/http.mjs';
+import { clientIp, deleteCookie, getCookie, isHttps, originOk, securityHeaders, readSessionToken, UNSAFE } from './lib/http.mjs';
 import { getSession, csrfOk } from './lib/auth.mjs';
 import { requestLocale, translateBody } from './lib/i18n.mjs';
 import { cfAccessSettings, verifyCfJwt } from './lib/cfaccess.mjs';
@@ -29,6 +29,8 @@ export function createApp(ctx) {
     const p = c.req.path;
     securityHeaders(c, { admin: p.startsWith('/admin') });
     if (p.startsWith('/api/')) c.header('Cache-Control', 'no-store');
+    // бисквитка от времето преди профилите – вече не е нужна и се изтрива от браузъра
+    if (getCookie(c, 'rguest')) deleteCookie(c, 'rguest', { path: '/', secure: isHttps(ctx, c) });
     await next();
   });
 
