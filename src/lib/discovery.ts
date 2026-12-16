@@ -228,7 +228,16 @@ export function pickPhoto(d: Discovery, candidates: Recipe[], used: Set<string>,
   for (const r of order) { const p = d.photos.get(r.id); if (p) return { photo: p, recipe: r }; }
   return {};
 }
-export const pinnedIds = map.pinned as { hero: string | null; traditional: string | null; fine: string | null };
+export const pinnedIds = map.pinned as { hero: string | null };
+/** Рецептите в двете водещи карти („Българска традиционна кухня“ и „Авторска кухня“): ръчно подбрани, сменят се всеки час по този ред */
+export const hourlyIds = map.hourly as { traditional: string[]; fine: string[] };
+/** Подбраните рецепти от колекцията, които са публикувани и имат снимка; отбелязват се като използвани, за да не се повтарят снимките им в другите карти */
+export function hourlyRecipes(d: Discovery, candidates: Recipe[], ids: readonly string[], used: Set<string>): Recipe[] {
+  const byId = new Map(candidates.filter((r) => d.photos.get(r.id)).map((r) => [r.id, r]));
+  const found = ids.filter((id) => byId.has(id));
+  for (const id of found) used.add(id);
+  return found.map((id) => byId.get(id)!);
+}
 /** Рецепти, чиято заглавна снимка не се избира за лентата и картите в „Категории“ (самите рецепти остават навсякъде) */
 export const skippedPhotoIds = map.notOnCategories as string[];
 const skippedPhotos: ReadonlySet<string> = new Set(skippedPhotoIds);

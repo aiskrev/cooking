@@ -135,6 +135,7 @@ export const bg = {
   'disc.col.xmas.text': 'Всеки час – различна рецепта за празничния обяд и вечеря.',
   'disc.col.xmas.all': 'Всички коледни рецепти',
   'disc.col.open': 'Към рецептите',
+  'disc.col.all': 'Всички рецепти',
   'disc.dish.heading': 'Вид ястие',
   'disc.dish.lead': 'От салати и супи до основни ястия, десерти и тестени.',
   'disc.dish.salads': 'Салати',

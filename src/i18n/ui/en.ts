@@ -136,6 +136,7 @@ export const en: Record<UiKey, string> = {
   'disc.col.xmas.text': 'A new recipe for the festive table every hour.',
   'disc.col.xmas.all': 'All Christmas recipes',
   'disc.col.open': 'View recipes',
+  'disc.col.all': 'All recipes',
   'disc.dish.heading': 'Dish type',
   'disc.dish.lead': 'From salads and soups to main courses, desserts and baked dishes.',
   'disc.dish.salads': 'Salads',

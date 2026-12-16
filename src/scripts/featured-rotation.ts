@@ -1,7 +1,7 @@
 // Смяна на рецепти всеки час (логиката е в src/lib/featured-rotation.ts): „Подбрани рецепти“ на началната – шест карти,
-// „Коледна трапеза“ в „Категории“ – една. Всички карти са в HTML-а, но се виждат само тези за текущия час; скритите не зареждат снимките си (loading="lazy").
+// „Коледна трапеза“ в „Категории“ – една, „Българска традиционна кухня“ и „Авторска кухня“ там – по една. Всички карти са в HTML-а, но се виждат само тези за текущия час; скритите не зареждат снимките си (loading="lazy").
 // Без JavaScript остават тези от момента на сглобяването.
-import { CHRISTMAS_VISIBLE, FEATURED_SIZES, FEATURED_SIZES_LARGE, FEATURED_VISIBLE, featuredWindow, nextFeaturedChange } from '../lib/featured-rotation';
+import { CHRISTMAS_VISIBLE, FEATURED_SIZES, FEATURED_SIZES_LARGE, FEATURED_VISIBLE, LEAD_VISIBLE, featuredWindow, nextFeaturedChange } from '../lib/featured-rotation';
 
 const FADE_MS = 300;
 const BUSY_RETRY_MS = 30_000;
@@ -16,9 +16,18 @@ export function startChristmasRotation(): void {
   rotateHourly('[data-christmas-rotation]', CHRISTMAS_VISIBLE);
 }
 
-function rotateHourly(selector: string, visible: number, place?: (li: HTMLElement, i: number) => void): void {
-  const list = document.querySelector<HTMLElement>(selector);
-  if (!list || list.dataset.ready) return;
+export function startLeadRotation(): void {
+  rotateHourly('[data-lead-rotation]', LEAD_VISIBLE);
+}
+
+type Place = (li: HTMLElement, i: number) => void;
+
+function rotateHourly(selector: string, visible: number, place?: Place): void {
+  document.querySelectorAll<HTMLElement>(selector).forEach((list) => rotateList(list, visible, place));
+}
+
+function rotateList(list: HTMLElement, visible: number, place?: Place): void {
+  if (list.dataset.ready) return;
   list.dataset.ready = '1';
   const items = [...list.querySelectorAll<HTMLElement>(':scope > li')].sort((a, b) => Number(a.dataset.pos) - Number(b.dataset.pos));
   let timer = 0;
