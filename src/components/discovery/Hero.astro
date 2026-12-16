@@ -1,15 +1,15 @@
 ---
-// Кинематографичен редакционен герой: снимка на готово ястие (не на подготовка), мек градиент, надпис, заглавие, описание и две връзки.
+// Кинематографичен редакционен герой: постоянна снимка с ястия от различни кухни (избрана от собственика), мек градиент, надпис, заглавие, описание и две връзки.
 // Работи без JavaScript; движението е само CSS (поява) и спира при prefers-reduced-motion.
-import Photo from '../Photo.astro';
-import type { Photo as PhotoT } from '../../lib/recipes';
+import { Picture } from 'astro:assets';
+import dishes from './hero-dishes.webp';
 import { href as url, t, tn, type Locale } from '../../i18n';
-interface Props { locale: Locale; photo?: PhotoT; recipeTitle?: string; recipeHref?: string; total: number }
-const { locale, photo, recipeTitle, recipeHref, total } = Astro.props;
+interface Props { locale: Locale; total: number }
+const { locale, total } = Astro.props;
 ---
 <section class="dhero" aria-labelledby="dh-title">
-  <div class="dhero-media" aria-hidden={photo ? undefined : 'true'}>
-    {photo && <Photo role="hero" photo={{ ...photo, alt: '' }} locale={locale} eager sizes="100vw" widths={[800, 1120, 1600]} />}
+  <div class="dhero-media" aria-hidden="true">
+    <span class="photo"><Picture src={dishes} alt="" widths={[800, 1120, 1600]} width={1600} sizes="(max-width: 48rem) 250vw, 100vw" formats={['avif']} fallbackFormat="webp" loading="eager" decoding="sync" fetchpriority="high" wmRole="hero" /></span>
   </div>
   <div class="dhero-shade" aria-hidden="true"></div>
   <div class="wrap dhero-inner">
@@ -22,7 +22,6 @@ const { locale, photo, recipeTitle, recipeHref, total } = Astro.props;
     </p>
     <p class="dhero-meta">
       <span class="dhero-count">{tn(locale, 'category.count', total)}</span>
-      {recipeTitle && recipeHref && <a class="dhero-credit" href={recipeHref}>{t(locale, 'disc.hero.credit', { title: recipeTitle })}</a>}
     </p>
   </div>
 </section>

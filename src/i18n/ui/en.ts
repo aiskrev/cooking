@@ -104,7 +104,6 @@ export const en: Record<UiKey, string> = {
   'disc.hero.lead': 'From Bulgarian culinary traditions to the refinement of contemporary cuisine.',
   'disc.hero.cta1': 'Explore Recipes',
   'disc.hero.cta2': 'Browse Categories',
-  'disc.hero.credit': 'Pictured: {title}',
   'disc.search.heading': 'Find your dish',
   'disc.search.label': 'Search for a dish, ingredient or cuisine',
   'disc.search.placeholder': 'Search for a dish, ingredient or cuisine…',

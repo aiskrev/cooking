@@ -53,7 +53,8 @@
 /* ---------- Герой ---------- */
 .dhero { position: relative; isolation: isolate; display: flex; align-items: flex-end; min-height: clamp(21rem, 15rem + 24vw, 40rem); color: var(--d-onimg); background: #0c0d0e; overflow: hidden; }
 .dhero-media, .dhero-shade { position: absolute; inset: 0; z-index: -2; }
-.dhero-shade { z-index: -1; background: linear-gradient(180deg, rgb(12 13 14 / 0.25) 0%, rgb(12 13 14 / 0.35) 38%, rgb(12 13 14 / 0.88) 100%), linear-gradient(90deg, rgb(12 13 14 / 0.7) 0%, rgb(12 13 14 / 0) 62%); }
+.dhero-shade { z-index: -1; background: linear-gradient(180deg, rgb(12 13 14 / 0.25) 0%, rgb(12 13 14 / 0.35) 38%, rgb(12 13 14 / 0.88) 100%), linear-gradient(90deg, rgb(12 13 14 / 0.74) 0%, rgb(12 13 14 / 0.52) 42%, rgb(12 13 14 / 0) 70%); }
+@media (max-width: 48rem) { .dhero-shade { background: linear-gradient(180deg, rgb(12 13 14 / 0.45) 0%, rgb(12 13 14 / 0.58) 45%, rgb(12 13 14 / 0.9) 100%); } }
 .disc .dhero-media .photo, .disc .dhero-media .photo picture, .disc .dhero-media .photo picture img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .dhero-media picture img { object-fit: cover; object-position: 50% 45%; }
 .dhero-media .photo { animation: dh-zoom 1.4s var(--d-ease) both; }
@@ -65,7 +66,6 @@
 .dhero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 1.5rem; animation: rise-in 1s var(--d-ease) 400ms both; }
 .dhero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin: 0; font-size: 0.9rem; color: var(--d-onimg-muted); animation: fade-in 1s var(--d-ease) 600ms both; }
 .dhero-count { font-weight: 400; color: var(--d-onimg); }
-.dhero-credit { color: var(--d-onimg-muted); text-underline-offset: 0.2em; }
 @keyframes dh-zoom { from { transform: scale(1.06); opacity: 0.4; } to { transform: scale(1); opacity: 1; } }
 
 /* ---------- Общи редове ---------- */
@@ -311,7 +311,7 @@
 .disc .dbtn-primary, .disc .dbtn-ghost, .disc .dlink { color: inherit; }
 .disc .dbtn-primary { color: var(--d-on-accent); }
 .disc .dlink { color: var(--d-accent); }
-.disc .dhero .dbtn-ghost, .disc .dhero .dhero-credit { color: var(--d-onimg); }
+.disc .dhero .dbtn-ghost { color: var(--d-onimg); }
 .disc .dhero .dbtn-primary { color: #0c0d0e; }
 .disc .dhero-title { color: var(--d-onimg); } /* светла тема: заглавието е върху тъмна снимка – светъл текст */
 @media (max-width: 30rem) { .dsearch-icon { display: none; } .dsearch-field { padding-left: 1.1rem; } .dsearch-submit { padding: 0 1.1rem; } }
