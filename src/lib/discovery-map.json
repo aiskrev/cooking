@@ -159,9 +159,6 @@
       "kashmirski-rogan-dzhosh"
     ]
   },
-  "pinned": {
-    "hero": "shopska-salata-s-pechena-chushka"
-  },
   "hourly": {
     "traditional": [
       "banska-kapama",
@@ -204,7 +201,8 @@
   },
   "notOnCategories": [
     "aguachile-verde-ot-skaridi",
-    "aguachile-verde-s-hrupkava-tostada"
+    "aguachile-verde-s-hrupkava-tostada",
+    "shopska-salata-s-pechena-chushka"
   ],
   "aliases": [
     [

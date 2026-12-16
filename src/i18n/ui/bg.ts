@@ -103,7 +103,6 @@ export const bg = {
   'disc.hero.lead': 'От българските традиции до съвършенството на съвременната кухня.',
   'disc.hero.cta1': 'Разгледайте рецептите',
   'disc.hero.cta2': 'Изберете категория',
-  'disc.hero.credit': 'На снимката: {title}',
   'disc.search.heading': 'Намерете своето ястие',
   'disc.search.label': 'Търсене на ястие, продукт или кухня',
   'disc.search.placeholder': 'Потърсете ястие, продукт или кухня…',

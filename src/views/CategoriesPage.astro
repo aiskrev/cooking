@@ -8,7 +8,7 @@ import DiscoverySearch from '../components/discovery/DiscoverySearch.astro';
 import DCard from '../components/discovery/DCard.astro';
 import FilterPanel from '../components/discovery/FilterPanel.astro';
 import TagDirectory from '../components/discovery/TagDirectory.astro';
-import { getDiscovery, discoveryUrl, hourlyIds, hourlyRecipes, pickPhoto, pinnedIds, recipesIn, skippedPhotoIds, type FacetKey } from '../lib/discovery';
+import { getDiscovery, discoveryUrl, hourlyIds, hourlyRecipes, pickPhoto, recipesIn, skippedPhotoIds, type FacetKey } from '../lib/discovery';
 import { christmasOrder, CHRISTMAS_VISIBLE, featuredWindow, LEAD_VISIBLE } from '../lib/featured-rotation';
 import { href, t, tn, type Locale, type UiKey } from '../i18n';
 
@@ -18,9 +18,6 @@ const d = await getDiscovery(locale);
 const used = new Set<string>(skippedPhotoIds);
 const count = (n: number) => tn(locale, 'category.count', n);
 const opt = (k: FacetKey, id: string) => d.facets[k].find((o) => o.id === id);
-
-// ---- Герой: снимка на готово ястие ----
-const heroPick = pickPhoto(d, recipesIn(d, 'style', 'fine'), used, pinnedIds.hero);
 
 // ---- Две водещи колекции: всеки час друга рецепта (подбраните са в discovery-map.json); без тях – най-новата, чиято снимка още не е използвана ----
 const lines = ([['traditional', 'trad'], ['fine', 'fine']] as const).flatMap(([id, key]) => {
@@ -32,8 +29,8 @@ const lines = ([['traditional', 'trad'], ['fine', 'fine']] as const).flatMap(([i
   const now = featuredWindow(Date.now(), list.length, LEAD_VISIBLE);
   return [{ id, key, n: o.count, cards: list.map((recipe, pos) => ({ recipe, photo: d.photos.get(recipe.id), pos, visible: now.includes(pos) })) }];
 });
-// Снимките от горната лента и двете водещи карти не се повтарят в редакционните колекции, когато всички останали вече са използвани
-const leadPhotos = new Set([...skippedPhotoIds, heroPick.recipe?.id, ...lines.flatMap((l) => l.cards.map((c) => c.recipe.id))].filter((id): id is string => !!id));
+// Снимките от двете водещи карти не се повтарят в редакционните колекции, когато всички останали вече са използвани
+const leadPhotos = new Set([...skippedPhotoIds, ...lines.flatMap((l) => l.cards.map((c) => c.recipe.id))]);
 // Коледна трапеза: всеки час друга рецепта с етикет „Коледа“ (src/lib/featured-rotation.ts). Новите рецепти влизат сами;
 // без такива рецепти секцията не се показва. Видима е тази за часа на сглобяването, скриптът показва тази за текущия час.
 const xmas = opt('occasion', 'christmas');
@@ -62,9 +59,8 @@ const editorial = [
   { key: 'seafood', list: d.recipes.filter((r) => has(r.id, 'style', 'fine') && (has(r.id, 'ingredient', 'fish') || has(r.id, 'ingredient', 'seafood'))), url: discoveryUrl(locale, { style: ['fine'], ingredient: ['fish', 'seafood'] }) },
   { key: 'festive', list: recipesIn(d, 'occasion', 'festive'), url: discoveryUrl(locale, { occasion: ['festive'] }) },
   { key: 'recent', list: d.recipes.slice(0, 12), url: href(locale, 'recipes') },
-].filter((c) => c.list.length > 0).map((c) => ({ ...c, pick: pickPhoto(d, c.list, used, null, leadPhotos) }));
+].filter((c) => c.list.length > 0).map((c) => ({ ...c, pick: pickPhoto(d, c.list, used, leadPhotos) }));
 
-const heroRecipe = heroPick.recipe;
 const hrefOf = (id: string) => href(locale, 'recipes', id);
 const strings: Record<string, string> = {};
 const need = ['disc.search.loading', 'disc.search.error', 'disc.search.retry', 'disc.search.none', 'disc.search.count.one', 'disc.search.count.other', 'disc.search.all', 'disc.g.recipes', 'disc.g.ingredients', 'disc.g.categories', 'disc.g.dishes', 'disc.g.cuisines', 'disc.g.styles', 'disc.g.techniques', 'disc.g.tags', 'disc.f.found.one', 'disc.f.found.other', 'disc.f.remove', 'disc.f.apply.one', 'disc.f.apply.other', 'disc.f.open', 'disc.f.clear', 'disc.f.loading', 'disc.f.error', 'category.count.one', 'category.count.other', 'disc.d.dish', 'disc.d.cuisine', 'disc.d.ingredient', 'disc.d.style', 'disc.d.technique', 'disc.d.diet', 'disc.d.season', 'disc.d.occasion', 'disc.d.difficulty', 'disc.d.time'] as UiKey[];
@@ -82,7 +78,7 @@ const jsonLd = [
 ---
 <Base locale={locale} title={t(locale, 'disc.meta.title')} description={t(locale, 'disc.meta.description')} alt={{ bg: href('bg', 'categories'), en: href('en', 'categories') }} jsonLd={jsonLd}>
   <div class="disc" data-disc data-index={`${href(locale)}discovery.json`} data-locale={locale}>
-    <Hero locale={locale} photo={heroPick.photo} recipeTitle={heroRecipe?.data.title} recipeHref={heroRecipe ? hrefOf(heroRecipe.id) : undefined} total={d.total} />
+    <Hero locale={locale} total={d.total} />
     <DiscoverySearch locale={locale} />
 
     {lines.length > 0 && (

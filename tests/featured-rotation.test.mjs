@@ -55,7 +55,7 @@ test('„Коледна трапеза“: една рецепта на час, 
 
 test('двете водещи карти в „Категории“: подбраните рецепти съществуват, без повторения и без изключени снимки', () => {
   const { traditional, fine } = map.hourly;
-  assert.equal(new Set([...traditional, ...fine, map.pinned.hero]).size, traditional.length + fine.length + 1);
+  assert.equal(new Set([...traditional, ...fine]).size, traditional.length + fine.length);
   for (const id of [...traditional, ...fine]) {
     assert.ok(existsSync(new URL(`../src/content/recipes/${id}/index.md`, import.meta.url)), id);
     assert.ok(!map.notOnCategories.includes(id), id);
