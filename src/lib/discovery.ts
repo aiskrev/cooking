@@ -8,6 +8,7 @@ import { getRecipes, getCoverPhoto, getCategories, getTags, type Recipe, type Ph
 import { href, t, termLabel, localeInfo, type Locale, type UiKey } from '../i18n';
 import { slugify } from './text';
 import map from './discovery-map.json';
+import { isChristmas } from './christmas';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -90,8 +91,8 @@ const SEASON: Rule[] = [
   { id: 'winter', label: L('disc.season.winter'), test: (r) => hasTag(r, 'зима') },
 ];
 const OCCASION: Rule[] = [
-  { id: 'festive', label: L('disc.occ.festive'), test: (r) => hasTag(r, 'празнично', 'Великден', 'Гергьовден', 'Коледа') },
-  { id: 'christmas', label: L('disc.occ.christmas'), test: (r) => hasTag(r, 'Коледа') },
+  { id: 'festive', label: L('disc.occ.festive'), test: (r) => hasTag(r, 'празнично', 'Великден', 'Гергьовден') || isChristmas(r) },
+  { id: 'christmas', label: L('disc.occ.christmas'), test: isChristmas },
 ];
 const DIFF: Record<string, string> = { лесна: 'easy', средна: 'medium', сложна: 'hard' };
 const DIFFICULTY: Rule[] = Object.entries(DIFF).map(([bgv, id]): Rule => ({ id, label: (l) => termLabel(l, 'difficulty', bgv) ?? bgv, test: (r) => r.difficulty === bgv }));
