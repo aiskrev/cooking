@@ -95,7 +95,8 @@ function init(root: HTMLElement) {
     const toks = tokensOf(state.q);
     current = index.recipes.filter((r) => passes(r, toks));
     const n = current.length;
-    count!.textContent = plural('disc.f.found', n);
+    const all = n === index.recipes.length; // общият брой рецепти не се показва, само броят при избран филтър
+    count!.textContent = all ? '' : plural('disc.f.found', n);
     stEmpty!.hidden = n > 0;
     const slice = current.slice(0, state.shown);
     grid.innerHTML = slice.map((r) => `<li><a class="dres" href="${esc(r.u)}"><span class="dres-media">${r.im ? `<img class="dres-img" src="${esc(r.im[0])}" width="${r.im[1]}" height="${r.im[2]}" alt="" loading="lazy" decoding="async">` : '<span class="dres-img"></span>'}</span><span class="dres-body"><span class="dres-title">${esc(r.n)}</span><span class="dres-meta">${esc(r.c)}</span></span></a></li>`).join('');
@@ -120,7 +121,7 @@ function init(root: HTMLElement) {
     }
     if (items.length) { const li = document.createElement("li"); li.innerHTML = `<button type="button" class="dchip dchip-clear" data-clear-all>${esc(S["disc.f.clear"])}</button>`; li.firstElementChild!.addEventListener("click", () => { state.sel = empty(); state.q = ""; syncInput(); changed(true); }); chips!.appendChild(li); }
     if (badge) { badge.hidden = items.length === 0; badge.textContent = String(items.length); }
-    if (applyBtn) applyBtn.textContent = plural('disc.f.apply', n);
+    if (applyBtn) applyBtn.textContent = all ? S['disc.f.apply.all'] : plural('disc.f.apply', n);
   }
   function syncBoxes() {
     form?.querySelectorAll<HTMLInputElement>('input[type=checkbox]').forEach((c) => { c.checked = state.sel[c.name as Facet]?.has(c.value) ?? false; });

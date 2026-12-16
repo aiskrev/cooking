@@ -63,7 +63,7 @@ const editorial = [
 
 const hrefOf = (id: string) => href(locale, 'recipes', id);
 const strings: Record<string, string> = {};
-const need = ['disc.search.loading', 'disc.search.error', 'disc.search.retry', 'disc.search.none', 'disc.search.count.one', 'disc.search.count.other', 'disc.search.all', 'disc.g.recipes', 'disc.g.ingredients', 'disc.g.categories', 'disc.g.dishes', 'disc.g.cuisines', 'disc.g.styles', 'disc.g.techniques', 'disc.g.tags', 'disc.f.found.one', 'disc.f.found.other', 'disc.f.remove', 'disc.f.apply.one', 'disc.f.apply.other', 'disc.f.open', 'disc.f.clear', 'disc.f.loading', 'disc.f.error', 'category.count.one', 'category.count.other', 'disc.d.dish', 'disc.d.cuisine', 'disc.d.ingredient', 'disc.d.style', 'disc.d.technique', 'disc.d.diet', 'disc.d.season', 'disc.d.occasion', 'disc.d.difficulty', 'disc.d.time'] as UiKey[];
+const need = ['disc.search.loading', 'disc.search.error', 'disc.search.retry', 'disc.search.none', 'disc.search.count.one', 'disc.search.count.other', 'disc.search.all', 'disc.g.recipes', 'disc.g.ingredients', 'disc.g.categories', 'disc.g.dishes', 'disc.g.cuisines', 'disc.g.styles', 'disc.g.techniques', 'disc.g.tags', 'disc.f.found.one', 'disc.f.found.other', 'disc.f.remove', 'disc.f.apply.all', 'disc.f.apply.one', 'disc.f.apply.other', 'disc.f.open', 'disc.f.clear', 'disc.f.loading', 'disc.f.error', 'category.count.one', 'category.count.other', 'disc.d.dish', 'disc.d.cuisine', 'disc.d.ingredient', 'disc.d.style', 'disc.d.technique', 'disc.d.diet', 'disc.d.season', 'disc.d.occasion', 'disc.d.difficulty', 'disc.d.time'] as UiKey[];
 for (const k of need) strings[k] = t(locale, k);
 const dims = Object.fromEntries((['dish', 'cuisine', 'ingredient', 'style', 'technique', 'diet', 'season', 'occasion', 'difficulty', 'time'] as FacetKey[]).map((k) => [k, t(locale, `disc.d.${k}` as UiKey)]));
 const routes = { recipes: href(locale, 'recipes'), tags: href(locale, 'tags'), categories: href(locale, 'categories'), search: href(locale, 'search') };
@@ -78,7 +78,7 @@ const jsonLd = [
 ---
 <Base locale={locale} title={t(locale, 'disc.meta.title')} description={t(locale, 'disc.meta.description')} alt={{ bg: href('bg', 'categories'), en: href('en', 'categories') }} jsonLd={jsonLd}>
   <div class="disc" data-disc data-index={`${href(locale)}discovery.json`} data-locale={locale}>
-    <Hero locale={locale} total={d.total} />
+    <Hero locale={locale} />
     <DiscoverySearch locale={locale} />
 
     {lines.length > 0 && (

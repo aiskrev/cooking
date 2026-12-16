@@ -166,7 +166,7 @@ await run('drawer.mobile', async () => {
   await trig.scrollIntoViewIfNeeded(); await trig.click(); await p.waitForTimeout(450);
   ok(await p.evaluate(() => document.querySelector('[data-dialog]').matches(':modal')), 'модален'); ok(await p.evaluate(() => document.documentElement.classList.contains('disc-lock')), 'заключено превъртане');
   await p.locator('input[name=dish][value=soups]').check(); await p.waitForTimeout(300);
-  ok(/\d+/.test(await p.locator('[data-apply]').innerText()), 'бутон „Покажи N рецепти“');
+  ok(/^(Покажи|Show)/.test(await p.locator('[data-apply]').innerText()), 'бутон „Покажи …“');
   await p.locator('[data-apply]').click(); await p.waitForTimeout(500);
   ok(!(await p.evaluate(() => document.querySelector('[data-dialog]').open)), 'затворен след прилагане'); ok(!(await p.evaluate(() => document.documentElement.classList.contains('disc-lock'))), 'превъртането е свободно');
   eq(await p.evaluate(() => document.activeElement?.id), 'rezultati', 'фокус към резултатите:'); ok(/dish=soups/.test(p.url()), 'контекстът е запазен');

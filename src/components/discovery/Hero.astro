@@ -3,9 +3,9 @@
 // Работи без JavaScript; движението е само CSS (поява) и спира при prefers-reduced-motion.
 import { Picture } from 'astro:assets';
 import dishes from './hero-dishes.webp';
-import { href as url, t, tn, type Locale } from '../../i18n';
-interface Props { locale: Locale; total: number }
-const { locale, total } = Astro.props;
+import { href as url, t, type Locale } from '../../i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
 ---
 <section class="dhero" aria-labelledby="dh-title">
   <div class="dhero-media" aria-hidden="true">
@@ -19,9 +19,6 @@ const { locale, total } = Astro.props;
     <p class="dhero-actions">
       <a class="dbtn dbtn-primary" href={url(locale, 'recipes')}>{t(locale, 'disc.hero.cta1')}<span class="btn-arrow" aria-hidden="true">→</span></a>
       <a class="dbtn dbtn-ghost" href="#vid-yastie">{t(locale, 'disc.hero.cta2')}</a>
-    </p>
-    <p class="dhero-meta">
-      <span class="dhero-count">{tn(locale, 'category.count', total)}</span>
     </p>
   </div>
 </section>

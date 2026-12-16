@@ -35,7 +35,6 @@ export const en: Record<UiKey, string> = {
 
   // ---- Home ----
   'home.eyebrow': 'Recipes with a photo of every step',
-  'home.stats': '{recipes} recipes · {categories} categories · detailed technique, temperature control and chef’s tips',
   'home.allRecipes': 'All recipes',
   'home.search': 'Search',
   'home.heroNote': 'Illustrative photo',
@@ -48,7 +47,7 @@ export const en: Record<UiKey, string> = {
   'home.toRecipe': 'Go to the recipe →',
   'home.stepAria': 'Step {n}: {title}',
   'home.more': 'More recipes',
-  'home.allN': 'See all {n} recipes',
+  'home.allN': 'See all recipes',
   'home.allLink': 'All recipes →',
 
   // ---- Collections ----
@@ -62,7 +61,7 @@ export const en: Record<UiKey, string> = {
   // ---- Catalogue and filters ----
   'catalog.title': 'All recipes',
   'catalog.description': 'All recipes with photos of every step: search and filter by type of dish, cooking method, difficulty and time.',
-  'catalog.countSuffix': 'of {total} recipes',
+  'catalog.countLabel': 'Recipes found:',
   'catalog.filters': 'Recipe filters',
   'catalog.q': 'Search by name, ingredient or tag',
   'catalog.qPlaceholder': 'e.g. sarmi, duck, banitsa',
@@ -188,6 +187,7 @@ export const en: Record<UiKey, string> = {
   'disc.f.lead': 'Combine dish type, cuisine, ingredient and technique. Results update instantly.',
   'disc.f.open': 'Filters',
   'disc.f.close': 'Close filters',
+  'disc.f.apply.all': 'Show recipes',
   'disc.f.apply.one': 'Show 1 recipe',
   'disc.f.apply.other': 'Show {n} recipes',
   'disc.f.clear': 'Clear all',

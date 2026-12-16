@@ -20,7 +20,7 @@ const difficulties = ['лесна', 'средна', 'сложна'].map((key) =>
   <div class="wrap">
     <div class="page-head">
       <h1>{t(locale, 'catalog.title')}</h1>
-      <p><span data-count>{recipes.length}</span> {t(locale, 'catalog.countSuffix', { total: recipes.length })}</p>
+      <p data-count-line hidden>{t(locale, 'catalog.countLabel')} <span data-count>{recipes.length}</span></p>
     </div>
 
     <form class="filters" id="catalog-filters" data-filters role="search" aria-label={t(locale, 'catalog.filters')}>
@@ -217,6 +217,7 @@ const difficulties = ['лесна', 'средна', 'сложна'].map((key) =>
     firstRun = false;
     renderActive();
     countEl.textContent = String(matched.length);
+    countEl.parentElement!.hidden = matched.length === cards.length; // общият брой рецепти не се показва
     status.textContent = matched.length === cards.length ? '' : tc('catalog.found', { n: matched.length });
     empty.hidden = matched.length > 0;
     more.hidden = matched.length <= shown;

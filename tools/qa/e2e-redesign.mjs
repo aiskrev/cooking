@@ -110,7 +110,7 @@ const WIDTHS = [320, 375, 430, 768, 1024, 1280, 1440];
   expect(await page.locator('[data-active-filters] button').count() === 1, 'активният филтър е показан като чип');
   await page.click('[data-active-filters] button');
   const all = await page.evaluate(() => document.querySelectorAll('[data-card]').length);
-  expect(await page.locator('[data-count]').innerText() === String(all) && !page.url().includes('collection'), 'премахването на чипа изчиства филтъра и адреса');
+  expect(await page.locator('[data-count]').textContent() === String(all) && !(await page.locator('[data-count]').isVisible()) && !page.url().includes('collection'), 'премахването на чипа изчиства филтъра и адреса');
   await page.selectOption('#f-sort', 'time');
   const times = await page.$$eval('[data-grid] > li:not([hidden]) [data-card]', (cs) => cs.slice(0, 10).map((c) => Number(c.dataset.time)));
   expect(times.every((t, i) => i === 0 || t >= times[i - 1]), 'подредбата „най-бързи“ работи');

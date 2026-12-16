@@ -63,9 +63,7 @@
 .dhero-eyebrow::before { content: ''; width: 2.25rem; height: 1px; background: currentColor; }
 .dhero-title { margin: 0 0 0.4em; max-width: 14ch; font-size: clamp(2.25rem, 1.35rem + 3.9vw, 5.25rem); line-height: 1.04; color: var(--d-onimg); text-wrap: balance; animation: rise-in 1s var(--d-ease) 120ms both; }
 .dhero-lead { max-width: 34rem; margin: 0 0 1.5rem; font-size: clamp(1.05rem, 1rem + 0.3vw, 1.25rem); line-height: 1.55; color: var(--d-onimg-muted); animation: rise-in 1s var(--d-ease) 260ms both; }
-.dhero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0 0 1.5rem; animation: rise-in 1s var(--d-ease) 400ms both; }
-.dhero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin: 0; font-size: 0.9rem; color: var(--d-onimg-muted); animation: fade-in 1s var(--d-ease) 600ms both; }
-.dhero-count { font-weight: 400; color: var(--d-onimg); }
+.dhero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0; animation: rise-in 1s var(--d-ease) 400ms both; }
 @keyframes dh-zoom { from { transform: scale(1.06); opacity: 0.4; } to { transform: scale(1); opacity: 1; } }
 
 /* ---------- Общи редове ---------- */
@@ -234,6 +232,7 @@
 .dchip:hover { background: var(--d-bg2); }
 .dchip-x { display: grid; place-items: center; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--d-bg2); line-height: 1; }
 .dcount { margin: 0 0 1rem; font-weight: 400; color: var(--d-text); }
+.dcount:empty { margin: 0; }
 .dstate { padding: 1.5rem; border: 1px dashed var(--d-line-strong); border-radius: var(--d-radius); color: var(--d-muted); }
 .dgrid { display: grid; gap: var(--d-gap); grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .dres { position: relative; display: grid; grid-template-rows: auto 1fr; overflow: hidden; border: 1px solid var(--d-line); border-radius: var(--d-radius); background: var(--d-card); transition: border-color var(--d-dur) var(--d-ease), transform var(--d-dur) var(--d-ease); text-decoration: none; color: var(--d-text); }
