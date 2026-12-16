@@ -155,7 +155,6 @@ export const en: Record<UiKey, string> = {
   'disc.col.fine.title': 'Signature cuisine',
   'disc.col.fine.text': 'Signature recipes with precise technique and refined plating, inspired by restaurant cooking.',
   'disc.col.xmas.title': 'Christmas table',
-  'disc.col.xmas.text': 'A new recipe for the festive table every hour.',
   'disc.col.xmas.all': 'All Christmas recipes',
   'disc.col.open': 'View recipes',
   'disc.col.all': 'All recipes',
