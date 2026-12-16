@@ -306,8 +306,8 @@ for (const [lang, ok, title] of [['bg', 'Разбрах', 'Вашата пове
   const cookies = await cn.ctx.cookies();
   check('GDPR-05', cookies.length === 0, `${lang}: гост без вход – нито една бисквитка (${cookies.map((c) => c.name).join(', ') || 'няма'})`);
   await cn.page.goto(`${BASE}${lang === 'bg' ? '/bg/biskvitki/' : '/en/cookies/'}`); await settle(cn.page, 500);
-  const sec = await cn.page.evaluate(() => ({ cookies: !!document.getElementById('biskvitki'), gdpr: !!document.getElementById('gdpr'), rows: document.querySelectorAll('.data-table tbody tr').length, ov: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
-  check('GDPR-06', sec.cookies && sec.gdpr && sec.rows === 3 && sec.ov <= 1, `${lang}: „Поверителност“ – раздели за бисквитките и GDPR, таблица с 3 бисквитки (${JSON.stringify(sec)})`);
+  const sec = await cn.page.evaluate(() => ({ names: [...document.querySelectorAll('.storage-table tbody th code')].map((x) => x.textContent), ov: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
+  check('GDPR-06', ['cookie-notice-v2', 'theme', 'favorites', 'shopping-list', '__Host-msid', 'mstate'].every((n) => sec.names.includes(n)) && !sec.names.includes('rguest') && sec.ov <= 1, `${lang}: страницата за бисквитките описва действителните записи (${sec.names.length})`);
   await cn.ctx.close();
 }
 

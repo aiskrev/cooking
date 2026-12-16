@@ -1,8 +1,9 @@
 // Браузърната част на режим Б: спира незадължителните услуги, пуска ги след съгласие и ги спира при оттегляне.
 // Не показва нищо – прозорците са в src/scripts/cookie-consent.ts. Не знае за конкретни доставчици.
 //   скриптове – от настройката (registry.ts); добавят се в страницата едва след съгласие за категорията;
-//   вградено съдържание – <template data-consent-service="код">…</template>; съдържанието на template не се зарежда от браузъра,
-//   докато не бъде вмъкнато след съгласие. Непознат код никога не се вмъква.
+//   вградено съдържание – <script type="text/plain" data-consent-service="код">…</script>; за браузъра това е обикновен текст, докато не
+//   бъде вмъкнато след съгласие. Не се ползва <template>: Firefox предварително зарежда снимките в него, още преди съгласието.
+//   Непознат код никога не се вмъква.
 import type { ClientConfig, ClientService } from './types.ts';
 import { CONSENT_KEY, makeRecord, nameMatches, readConsent, type Choices, type ConsentState, type DecisionMethod } from './state.ts';
 
@@ -31,14 +32,14 @@ export function createManager(config: ClientConfig): ConsentManager {
       document.head.append(el);
     }
   };
-  const embeds = () => document.querySelectorAll<HTMLTemplateElement>('template[data-consent-service]').forEach((tpl) => {
-    const s = byId.get(tpl.dataset.consentService ?? '');
-    const shown = tpl.nextElementSibling?.matches('[data-consent-embed]') ? tpl.nextElementSibling : null;
+  const embeds = () => document.querySelectorAll<HTMLScriptElement>('script[type="text/plain"][data-consent-service]').forEach((src) => {
+    const s = byId.get(src.dataset.consentService ?? '');
+    const shown = src.nextElementSibling?.matches('[data-consent-embed]') ? src.nextElementSibling : null;
     if (s && allowed(s) && !shown) {
       const box = document.createElement('div');
       box.dataset.consentEmbed = s.id;
-      box.append(tpl.content.cloneNode(true));
-      tpl.after(box);
+      box.innerHTML = src.textContent ?? ''; // само разметка от самия сайт; коментарите на посетителите се показват като текст
+      src.after(box);
       running.add(s.id);
     } else if (shown && !(s && allowed(s))) shown.remove();
   });

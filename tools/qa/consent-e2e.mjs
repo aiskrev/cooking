@@ -36,8 +36,10 @@ async function open(opts = {}, { store, embed = false, init } = {}) {
   await ctx.route('**/consent-mock/**', (r) => { const p = new URL(r.request().url()).pathname; return MOCK[p] ? r.fulfill({ contentType: 'text/javascript', body: MOCK[p] }) : r.fulfill({ status: 204, body: '' }); });
   // вградено съдържание, което чака съгласие (в самия сайт няма такова – тестът го добавя в страницата)
   if (embed) await ctx.route(/\/(bg|en)\/(recepti|recipes)\/tarator\/$/, async (r) => {
-    const res = await r.fetch(); const html = await res.text();
-    return r.fulfill({ response: res, body: html.replace('</main>', '<template data-consent-service="mock-video"><img data-video src="/consent-mock/video.gif" alt=""></template><template data-consent-service="nepoznata"><img data-unknown src="/consent-mock/unknown.gif" alt=""></template></main>') });
+    // без компресия: Firefox приема zstd, а Playwright не може да го разкодира
+    const res = await r.fetch({ headers: { ...r.request().headers(), 'accept-encoding': 'identity' } }); const html = await res.text();
+    const headers = res.headers(); delete headers['content-encoding']; delete headers['content-length']; delete headers['transfer-encoding'];
+    return r.fulfill({ status: res.status(), headers, body: html.replace('</main>', '<script type="text/plain" data-consent-service="mock-video"><img data-video src="/consent-mock/video.gif" alt=""></script><script type="text/plain" data-consent-service="nepoznata"><img data-unknown src="/consent-mock/unknown.gif" alt=""></script></main>') });
   });
   if (store) await ctx.addInitScript((s) => { if (!sessionStorage.getItem('__seed')) { sessionStorage.setItem('__seed', '1'); for (const [k, v] of Object.entries(s)) localStorage.setItem(k, v); } }, store);
   if (init) await ctx.addInitScript(init);
@@ -188,6 +190,28 @@ if (MODE === 'notice') {
     await s.page.locator('[data-form] [type=submit]').click(); await s.page.waitForTimeout(300); await cb.check(); await s.page.locator('[data-form] [type=submit]').click(); await s.page.waitForTimeout(300);
     ok('TC-035', bodies.length === 2 && bodies[0].remember === false && bodies[1].remember === true, `${lang}: изборът стига до сървъра`);
     await axeRun(s.page, 'TC-056', `${lang} вход`); await s.ctx.close();
+  }
+  // истински вход и изход (само когато е монтиран томът с локалните писма: -v <cms-data>:/cmsdata:ro)
+  if (fs.existsSync('/cmsdata/outbox')) {
+    const { waitMail, tokenIn } = await import('./lib.mjs');
+    const email = `biskvitki-${Date.now().toString(36)}@example.invalid`, password = crypto.randomUUID() + crypto.randomUUID();
+    const s = await open(); const since = Date.now() - 1000; const post = (p, data) => s.ctx.request.post(BASE + '/api/account/' + p, { data });
+    ok('TC-037', (await post('register', { email, password, displayName: 'Проба Бисквитки', locale: 'bg', acceptTerms: true })).status() === 202 && (await post('verify', { token: tokenIn(await waitMail(email, since)) })).ok(), 'регистрацията и потвърждаването работят');
+    ok('TC-037', (await s.ctx.cookies()).length === 0, 'регистрацията не записва бисквитки');
+    for (const remember of [false, true]) {
+      await go(s.page, L.bg.login); if (await s.page.locator('[data-cookie-ok]').isVisible()) await s.page.locator('[data-cookie-ok]').click();
+      await s.page.fill('#a-email', email); await s.page.fill('#a-pw', password); if (remember) await s.page.locator('input[name=remember]').check();
+      await Promise.all([s.page.waitForURL('**/bg/profil/'), s.page.locator('[data-form] [type=submit]').click()]); await s.page.waitForTimeout(800);
+      const c = (await s.ctx.cookies()).filter((x) => /msid|mstate/.test(x.name)), left = c.map((x) => Math.round((x.expires - Date.now() / 1000) / 86400));
+      ok('TC-035', c.length === 2 && (remember ? left.every((d) => d === 30) : c.every((x) => x.expires === -1)), `вход ${remember ? 'с „Запомни ме“: бисквитките са за 30 дни' : 'без отметка: бисквитките са до затваряне на браузъра'}`);
+      audit[`след вход (${remember ? 'запомнен' : 'без отметка'})`] = await snap(s);
+      if (remember) { await s.page.reload(); await s.page.waitForTimeout(600); ok('TC-053', s.page.url().endsWith('/bg/profil/') && (await s.ctx.request.get(BASE + '/api/account/me')).ok(), 'входът остава след презареждане'); }
+      await s.page.locator('.account-btn').click(); await s.page.locator('#account-menu button').last().click(); await s.page.waitForTimeout(1000);
+      const st = await snap(s); audit[`след изход (${remember ? 'запомнен' : 'без отметка'})`] = st;
+      ok('TC-036', st.cookies.length === 0 && st.local.includes(NOTICE), 'изходът изтрива бисквитките за вход; изборът за известието остава');
+    }
+    const l = await (await post('login', { email, password })).json(); // почистване: изтриване на пробния профил
+    ok('TC-037', (await s.ctx.request.post(BASE + '/api/account/delete', { data: { password }, headers: { 'x-csrf-token': l.csrf } })).ok(), 'пробният профил е изтрит'); await s.ctx.close();
   }
 }
 

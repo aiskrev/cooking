@@ -3,10 +3,12 @@
 // Трите бутона на първия екран са еднакви по вид и размер; всичко незадължително е изключено, докато посетителят не го включи сам.
 import { href, t, type Locale } from '../../i18n';
 import { categories, setup } from '../../lib/consent/registry';
+import css from '../../styles/consent.css?url';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const own = categories.necessary;
 ---
+<link rel="stylesheet" href={css} />
 <section class="cookie-card" data-consent-banner hidden aria-labelledby="consent-title">
   <h2 id="consent-title" class="cookie-title">{t(locale, 'consent.title')}</h2>
   <p class="cookie-text">{t(locale, 'consent.text')} <a href={href(locale, 'cookies')}>{t(locale, 'cookies.policy')}</a></p>
