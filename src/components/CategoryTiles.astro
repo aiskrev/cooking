@@ -1,27 +1,40 @@
 ---
-// Плочки с категориите: снимка на ястие от категорията, име и брой рецепти.
-// На телефон – хоризонтална лента (плъзгане), на компютър – мрежа. Връзките и броят са същите като в списъка с категории.
+// „Разгледайте по вид ястие“: за всеки вид – една истинска рецепта (заглавна снимка, име и връзка към нея), която се сменя всеки час.
+// Статичният HTML показва рецептата за момента на сглобяването; src/scripts/type-rotation.ts я сменя по списъка на голямата снимка
+// горе (/hero-recipes.json) – без допълнителни заявки. Етикетът горе води към всички рецепти от вида.
+// На телефон – хоризонтална лента (плъзгане), на компютър – мрежа.
 import Photo from './Photo.astro';
+import { BUILD_NOW, getHeroBuild, recipeType } from '../lib/hero-manifest';
+import { HERO_WIDTHS } from '../lib/hero-rotation';
+import { TYPE_SIZES, typeEntry } from '../lib/featured-rotation';
 import { getCoverPhoto, type Recipe } from '../lib/recipes';
-import { href, tn, type Locale } from '../i18n';
-interface Props { locale: Locale; categories: Array<{ slug: string; name: string; recipes: Recipe[] }>; reveal?: boolean }
+import { href, type Locale } from '../i18n';
+interface Props { locale: Locale; categories: Array<{ key: string; slug: string; name: string; recipes: Recipe[] }>; reveal?: boolean }
 const { locale, categories, reveal = true } = Astro.props;
-const tiles = await Promise.all(
-  categories.map(async (c) => {
-    // Първата рецепта с корица в категорията (най-новата е първа в списъка)
-    let photo;
-    for (const r of c.recipes) { photo = await getCoverPhoto(r); if (photo) break; }
-    return { ...c, photo };
-  }),
-);
+const { manifest, candidates } = await getHeroBuild();
+const tiles = (await Promise.all(categories.map(async (c) => {
+  const type = recipeType(c.key);
+  const entry = typeEntry(manifest.recipes, type, BUILD_NOW);
+  if (entry) return { ...c, type, id: entry.id, title: entry[locale].title, link: entry[locale].href, photo: candidates.get(entry.id)!.photo };
+  // Видът го няма в списъка (напр. в режим за разработка): постоянна рецепта, за да не остане секцията празна
+  for (const r of c.recipes) {
+    const photo = r.data.cover ? await getCoverPhoto(r) : undefined;
+    if (photo) return { ...c, type, id: r.id, title: r.data.title, link: href(locale, 'recipes', r.id), photo };
+  }
+}))).filter((c) => c !== undefined);
 ---
-<ul class="cat-rail" data-reveal={reveal ? '' : undefined}>
+<ul class="cat-rail" data-type-rotation data-locale={locale} data-reveal={reveal ? '' : undefined}>
   {tiles.map((c) => (
-    <li class={`cat-tile${c.photo ? '' : ' no-photo'}`}>
-      <a href={href(locale, 'categories', c.slug)}>
-        {c.photo && <Photo role="card" photo={{ ...c.photo, alt: '' }} locale={locale} sizes="(min-width: 900px) 220px, 45vw" widths={[480]} />}
-        <span class="cat-name">{c.name}<span class="cat-count">{tn(locale, 'category.count', c.recipes.length)}</span></span>
+    <li class="cat-tile" data-type={c.type} data-recipe-id={c.id}>
+      <a class="cat-recipe" href={c.link}>
+        <Photo role="hero" photo={{ ...c.photo, alt: '' }} locale={locale} sizes={TYPE_SIZES} widths={HERO_WIDTHS} />
+        <span class="cat-name"><span data-type-title>{c.title}</span></span>
       </a>
+      <a class="cat-kind" href={href(locale, 'categories', c.slug)}>{c.name}</a>
     </li>
   ))}
 </ul>
+<script>
+  import { startTypeRotation } from '../scripts/type-rotation';
+  startTypeRotation();
+</script>

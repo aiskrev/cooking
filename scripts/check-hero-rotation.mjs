@@ -121,6 +121,23 @@ if (hb && he) {
   if (manifest && HERO_ROTATION_ENABLED && !manifest.recipes.some((r) => r.id === hb.id)) fail(`статичната рецепта ${hb.id} не е в списъка`);
 }
 
+// 4) Плочките „Разгледайте по вид ястие“: BG и EN показват едни и същи рецепти, всяка е от вида си и връзката е към нея
+const tilesOf = (loc, prefix) => {
+  const file = path.join(dist, loc, 'index.html');
+  if (!fs.existsSync(file)) return [];
+  return [...fs.readFileSync(file, 'utf8').matchAll(/<li class="cat-tile"[^>]*data-type="([^"]*)"[^>]*data-recipe-id="([^"]*)"[^>]*>\s*<a class="cat-recipe"[^>]*href="([^"]*)"/g)].map(([, type, id, link]) => {
+    if (link !== `${prefix}${id}/`) fail(`${loc}: плочката „${type}“ сочи към ${link}, а не към ${id}`);
+    if (manifest.recipes.some((r) => r.type === type) && manifest.recipes.find((r) => r.id === id)?.type !== type) fail(`${loc}: ${id} не е от вида „${type}“`);
+    return `${type}:${id}`;
+  }).sort();
+};
+if (manifest && HERO_ROTATION_ENABLED) {
+  const tb = tilesOf('bg', '/bg/recepti/'), te = tilesOf('en', '/en/recipes/'), types = new Set(manifest.recipes.map((r) => r.type));
+  if (tb.join() !== te.join()) fail(`плочките по вид ястие се различават на двата езика: ${tb.join(' ')} | ${te.join(' ')}`);
+  if (types.has(undefined)) fail('има рецепти без вид ястие в списъка');
+  for (const type of types) if (!tb.some((x) => x.startsWith(`${type}:`))) fail(`няма плочка за вида „${type}“`);
+}
+
 const bytes = fs.existsSync(manifestFile) ? fs.statSync(manifestFile).size : 0;
 const summary = { ...audit, manifestBytes: bytes, manifestCount: manifest?.recipes.length ?? 0, exclusions };
 if (reportFile) fs.writeFileSync(reportFile, JSON.stringify(summary, null, 2));

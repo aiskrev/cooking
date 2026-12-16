@@ -22,7 +22,8 @@ export const HERO_SIZES = '(min-width: 1280px) 560px, (min-width: 900px) 42vw, c
 export type HeroLocale = 'bg' | 'en';
 export interface HeroText { title: string; href: string; alt: string }
 export interface HeroImage { width: number; height: number; widths: number[]; avif: string[]; webp: string[] }
-export interface HeroEntry { id: string; illustrative: boolean; bg: HeroText; en: HeroText; image: HeroImage }
+/** type – видът ястие (за плочките „Разгледайте по вид ястие“); може да липсва в списък от по-стара версия */
+export interface HeroEntry { id: string; type?: string; illustrative: boolean; bg: HeroText; en: HeroText; image: HeroImage }
 export interface HeroManifest {
   schemaVersion: number;
   catalogVersion: string;
@@ -129,7 +130,7 @@ export function validateEntry(v: any): HeroEntry | null {
   const en = validText(v.en, 'en', v.id);
   const image = validImage(v.image);
   if (!bg || !en || !image || typeof v.illustrative !== 'boolean') return null;
-  return { id: v.id, illustrative: v.illustrative, bg, en, image };
+  return { id: v.id, ...(typeof v.type === 'string' && ID.test(v.type) ? { type: v.type } : {}), illustrative: v.illustrative, bg, en, image };
 }
 
 export type ManifestResult =

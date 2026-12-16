@@ -307,21 +307,26 @@ a:hover { text-decoration-thickness: 0.12em; }
 .rail .card-media .photo { aspect-ratio: 4 / 5; }
 
 /* ---------- Плочки на категориите ---------- */
-.cat-rail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(9.5rem, 44%); gap: 0.75rem; list-style: none; margin: 0; padding: 0 0 0.75rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.cat-rail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(10.5rem, 46%); gap: 0.75rem; list-style: none; margin: 0; padding: 0 0 0.75rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; }
 @media (min-width: 640px) { .cat-rail { grid-auto-columns: minmax(11rem, 30%); } }
 @media (min-width: 900px) { .cat-rail { grid-auto-flow: row; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); overflow: visible; padding: 0; gap: 1rem; } }
-.cat-tile { scroll-snap-align: start; }
-.cat-tile a { position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: var(--radius); color: #fff; text-decoration: none; background: var(--surface-2); isolation: isolate; }
-.cat-tile .photo { position: absolute; inset: 0; z-index: -2; }
-.cat-tile .photo picture, .cat-tile .photo picture img { height: 100%; width: 100%; }
-.cat-tile .photo picture img { object-fit: cover; transition: transform 1.1s var(--ease-out); }
-.cat-tile a::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 40%, rgb(10 6 4 / 0.78)); transition: background-color var(--dur-base) var(--ease-out); }
-.cat-tile a:hover .photo picture img { transform: scale(1.07); }
-.cat-tile a:hover::after { background-color: rgb(10 6 4 / 0.12); }
-.cat-name { position: absolute; left: 0.95rem; right: 0.95rem; bottom: 0.85rem; font-family: var(--font-head); font-size: clamp(1.1rem, 1rem + 0.4vw, 1.3rem); line-height: 1.15; }
-.cat-count { display: block; margin-top: 0.3rem; font-family: var(--font-body); font-size: var(--fs-xs); font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.85; }
-.cat-tile.no-photo a { color: var(--text); border: 1px solid var(--line); }
-.cat-tile.no-photo a::after { display: none; }
+.cat-tile { position: relative; scroll-snap-align: start; }
+.cat-recipe { position: relative; display: block; aspect-ratio: 3 / 4; overflow: hidden; border-radius: var(--radius); color: #fff; text-decoration: none; background: var(--surface-2); isolation: isolate; }
+.cat-recipe .photo { position: absolute; inset: 0; z-index: -2; }
+.cat-recipe .photo picture, .cat-recipe .photo picture img { height: 100%; width: 100%; }
+.cat-recipe .photo picture img { object-fit: cover; transition: transform 1.1s var(--ease-out); }
+.cat-recipe::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgb(10 6 4 / 0.72), transparent 36%, transparent 40%, rgb(10 6 4 / 0.86)); transition: background-color var(--dur-base) var(--ease-out); }
+.cat-recipe:hover .photo picture img { transform: scale(1.07); }
+.cat-recipe:hover::after { background-color: rgb(10 6 4 / 0.12); }
+.cat-recipe .photo, .cat-name { transition: opacity 300ms var(--ease-out); }
+.cat-tile.is-swapping .photo, .cat-tile.is-swapping .cat-name { opacity: 0; }
+/* Името на рецептата – най-много шест реда; целият текст остава във връзката */
+.cat-name { position: absolute; left: 0.85rem; right: 0.85rem; bottom: 0.85rem; font-family: var(--font-head); font-size: 0.95rem; line-height: 1.22; text-shadow: 0 1px 8px rgb(0 0 0 / 0.5); }
+.cat-name > span { display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+@media (min-width: 900px) { .cat-name { font-size: 1rem; } }
+/* Видът ястие – отделна връзка към всички рецепти от него */
+.cat-kind { position: absolute; top: 0; left: 0; right: 0; z-index: 1; display: block; padding: 0.75rem 0.85rem; color: #fff; font-size: var(--fs-xs); line-height: 1.35; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; text-shadow: 0 1px 6px rgb(0 0 0 / 0.65); }
+.cat-kind:hover { text-decoration: underline; text-underline-offset: 0.25em; }
 
 /* ---------- Редакционни акценти (снимка + текст, редуват се) ---------- */
 .features { display: grid; gap: clamp(2.5rem, 1.5rem + 4vw, 5rem); margin-bottom: clamp(2.5rem, 1.5rem + 4vw, 5rem); }

@@ -205,3 +205,8 @@ test('48 поредни граници: всяка смяна е в точния
     prev = next; t = b;
   }
 });
+
+test('видът ястие минава проверката; невалиден или липсващ вид не спира рецептата', () => {
+  assert.equal(validateEntry({ ...entry('a'), type: 'osnovni-yastiya' }).type, 'osnovni-yastiya');
+  for (const type of [undefined, 5, 'Основни', '../x', '"><img>']) { const e = validateEntry({ ...entry('a'), type }); assert.ok(e); assert.equal('type' in e, false); }
+});

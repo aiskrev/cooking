@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { CHRISTMAS_VISIBLE, christmasOrder, FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, LEAD_VISIBLE, nextFeaturedChange } from '../src/lib/featured-rotation.ts';
+import { CHRISTMAS_VISIBLE, christmasOrder, FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, LEAD_VISIBLE, nextFeaturedChange, typeEntry } from '../src/lib/featured-rotation.ts';
 
 const at = (iso) => Date.parse(iso);
 const H = 3_600_000;
@@ -69,4 +69,18 @@ test('двете водещи карти: всеки час друга сним�
     assert.ok(order.every((w) => w.length === 1));
     assert.equal(new Set(order.flat()).size, n);
   }
+});
+
+test('по вид ястие: на всеки час друга рецепта от същия вид, докато минат всички', () => {
+  const recipes = [...Array(7)].map((_, i) => ({ id: `g-${i}`, type: 'garnituri' })).concat([...Array(48)].map((_, i) => ({ id: `d-${i}`, type: 'deserti' })), [{ id: 'bez-vid' }]);
+  for (const [type, n] of [['garnituri', 7], ['deserti', 48]]) {
+    const seen = [...Array(n)].map((_, h) => typeEntry(recipes, type, h * H));
+    assert.ok(seen.every((r) => r.type === type));
+    assert.equal(new Set(seen.map((r) => r.id)).size, n, 'без повторение в един цикъл');
+    assert.equal(typeEntry(recipes, type, n * H).id, seen[0].id);
+  }
+  assert.equal(typeEntry(recipes, 'garnituri', at('2026-12-16T10:00:00Z')).id, typeEntry(recipes, 'garnituri', at('2026-12-16T10:59:59Z')).id);
+  // редът в списъка няма значение; непознат или липсващ вид не дава рецепта
+  assert.equal(typeEntry([...recipes].reverse(), 'deserti', 5 * H).id, typeEntry(recipes, 'deserti', 5 * H).id);
+  for (const t of ['', 'nyama-takav']) assert.equal(typeEntry(recipes, t, 0), undefined);
 });
