@@ -14,6 +14,7 @@ import {
 } from '../lib/social.mjs';
 import { ratingStats } from '../lib/community.mjs';
 import { actorOfUser } from '../lib/members.mjs';
+import { registerEbag } from './ebag.mjs';
 
 export function registerAccount(app, ctx) {
   const small = bodyLimit({ maxSize: 16 * 1024, onError: (c) => c.json({ error: 'Заявката е твърде голяма.' }, 413) });
@@ -46,6 +47,7 @@ export function registerAccount(app, ctx) {
     return b instanceof Response ? [b] : [null, s, b];
   };
   const me = (s) => ({ user: publicUser(s), csrf: s.csrf_token });
+  const ebag = registerEbag(app, ctx, { guard: { member, writeJson }, fetch: ctx.ebagFetch }); // null, когато е изключено
 
   // ---------- Сесия ----------
   app.get('/api/account/me', (c) => {
@@ -136,7 +138,7 @@ export function registerAccount(app, ctx) {
 
   app.post('/api/account/delete', small, async (c) => {
     const [e, s, b] = await writeJson(c); if (e) return e;
-    const r = await deleteAccount(ctx, s, { password: b.password, ip: clientIp(c) });
+    const r = await deleteAccount(ctx, s, { password: b.password, ip: clientIp(c), beforeDelete: ebag?.disconnect });
     if (!r.ok) return fail(c, r);
     clearMemberCookie(ctx, c);
     return c.json({ ok: true, message: 'Профилът е изтрит.' });

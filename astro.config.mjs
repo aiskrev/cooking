@@ -5,7 +5,7 @@ import sitemap from '@astrojs/sitemap';
 // Публичният адрес на сайта се задава при сборка: SITE_URL=https://recepti.вашдомейн.bg
 const site = (process.env.SITE_URL || 'http://localhost:8080').replace(/\/+$/, '');
 // Лични и служебни страници (същият списък като privateRoutes в src/i18n/index.ts)
-const PRIVATE = /^\/(bg|en)\/(lyubimi|favorites|vhod|sign-in|registratsia|register|zabravena-parola|forgot-password|nova-parola|reset-password|potvarzhdenie|verify-email|profil|account|moderatsia|moderation)\/$/;
+const PRIVATE = /^\/(bg|en)\/(lyubimi|favorites|vhod|sign-in|registratsia|register|zabravena-parola|forgot-password|nova-parola|reset-password|potvarzhdenie|verify-email|profil|account|moderatsia|moderation|ebag-kolichka|ebag-cart)\/$/;
 
 export default defineConfig({
   site,

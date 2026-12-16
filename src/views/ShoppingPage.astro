@@ -2,16 +2,18 @@
 import Base from '../layouts/Base.astro';
 import { href, t, type Locale } from '../i18n';
 import { getRecipes } from '../lib/recipes';
+import { te } from '../i18n/ebag';
+import { ebagEnabled } from '../lib/features';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 // Кои рецепти имат публикуван превод на английски – за правилните връзки в списъка
 const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) : [];
 ---
-<Base locale={locale} title={t(locale, 'shopping.title')} description={t(locale, 'shopping.description')} alt={{ bg: href('bg', 'shopping'), en: href('en', 'shopping') }}>
+<Base locale={locale} title={t(locale, 'shopping.title')} description={ebagEnabled ? te(locale, 'listDescription') : t(locale, 'shopping.description')} alt={{ bg: href('bg', 'shopping'), en: href('en', 'shopping') }}>
   <div class="wrap">
     <div class="page-head">
       <h1>{t(locale, 'shopping.title')}</h1>
-      <p>{t(locale, 'shopping.lead')}</p>
+      <p>{ebagEnabled ? te(locale, 'listLead') : t(locale, 'shopping.lead')}</p>
     </div>
     <div class="actions">
       <button type="button" class="btn small" data-copy-all>{t(locale, 'shopping.copyAll')}</button>
@@ -19,6 +21,12 @@ const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) :
       <button type="button" class="btn small secondary" data-clear>{t(locale, 'shopping.clear')}</button>
     </div>
     <p class="muted" role="status" aria-live="polite" data-status></p>
+    {ebagEnabled && (
+      <div class="actions" data-sync data-synced={te(locale, 'synced')} data-sync-fail={te(locale, 'syncFail')} hidden>
+        <p>{te(locale, 'openLead')}</p>
+        <a class="btn small" href={href(locale, 'ebag')}>{te(locale, 'openFromList')}</a>
+      </div>
+    )}
     <div data-list class="shop-list" data-translated={translated.join('|')}></div>
     <p class="empty" data-empty hidden>{t(locale, 'shopping.empty')}</p>
     <noscript><p>{t(locale, 'shopping.noscript')}</p></noscript>
@@ -29,7 +37,7 @@ const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) :
   import { tc, locale, hrefc } from '../i18n/client';
   // Запис: нов формат { slug, servings, titles:{bg,en}, items, itemsByLang:{bg:[],en:[]} };
   // стар формат (само български): { slug, title, servings, items }. Рецептата е еднозначна по slug – превключването на езика не създава дубликати.
-  type Entry = { slug: string; servings: number; title?: string; titles?: Record<string, string>; items: string[]; itemsByLang?: Record<string, string[]> };
+  type Entry = { slug: string; servings: number; title?: string; titles?: Record<string, string>; items: string[]; itemsByLang?: Record<string, string[]>; at?: number };
   const box = document.querySelector<HTMLElement>('[data-list]')!;
   const empty = document.querySelector<HTMLElement>('[data-empty]')!;
   const status = document.querySelector<HTMLElement>('[data-status]')!;
@@ -49,8 +57,23 @@ const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) :
     return { items, title, url };
   };
 
+  // Само при включена функция за eBag: списъкът се пази и в профила (src/scripts/shopping-store.ts)
+  const sync = document.querySelector<HTMLElement>('[data-sync]');
+  const store = sync && /(?:^|;\s*)mstate=[12]/.test(document.cookie) ? import('../scripts/shopping-store') : null;
+  const synced = (r: 'off' | 'failed' | { changed: boolean }) => {
+    if (r === 'off') return;
+    if (r === 'failed') { status.textContent = sync!.dataset.syncFail!; return; }
+    if (status.textContent === sync!.dataset.syncFail) status.textContent = sync!.dataset.synced!;
+    if (r.changed) { try { checked = new Set(JSON.parse(localStorage.getItem('shopping-checked') || '[]')); } catch {} render(); }
+  };
+  const changed = (slug?: string) => {
+    if (slug) save(load().map((e) => (e.slug === slug ? { ...e, at: Date.now() } : e)));
+    store?.then((m) => m.syncSoon(synced));
+  };
+
   function render() {
     const list = load();
+    if (sync) sync.hidden = !list.length;
     box.replaceChildren();
     empty.hidden = list.length > 0;
     for (const e of list) {
@@ -59,14 +82,14 @@ const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) :
       const h = document.createElement('h2'); const a = document.createElement('a'); a.href = v.url; a.textContent = v.title; h.appendChild(a);
       const sub = document.createElement('p'); sub.className = 'muted'; sub.textContent = tc('shopping.forServings', { n: e.servings });
       const rm = document.createElement('button'); rm.type = 'button'; rm.className = 'link-btn'; rm.textContent = tc('shopping.removeRecipe');
-      rm.addEventListener('click', () => { save(load().filter((x) => x.slug !== e.slug)); render(); });
+      rm.addEventListener('click', () => { save(load().filter((x) => x.slug !== e.slug)); render(); changed(); });
       const ul = document.createElement('ul'); ul.className = 'ing-list';
       v.items.forEach((text, i) => {
         // отметките са по идентификатор на рецепта и позиция – не зависят от езика
         const id = `${e.slug}::${i}`;
         const li = document.createElement('li'); const lab = document.createElement('label'); const cb = document.createElement('input'); cb.type = 'checkbox'; cb.className = 'ing-check'; cb.checked = checked.has(id) || checked.has(`${e.slug}::${text}`);
         const sp = document.createElement('span'); sp.className = 'ing-text'; sp.textContent = text;
-        cb.addEventListener('change', () => { cb.checked ? checked.add(id) : checked.delete(id); saveChecked(); });
+        cb.addEventListener('change', () => { cb.checked ? checked.add(id) : checked.delete(id); if (!cb.checked) checked.delete(`${e.slug}::${text}`); saveChecked(); changed(e.slug); });
         lab.append(cb, sp); li.appendChild(lab); ul.appendChild(li);
       });
       sec.append(h, sub, ul, rm); box.appendChild(sec);
@@ -77,6 +100,7 @@ const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) :
     try { await navigator.clipboard.writeText(text); status.textContent = tc('shopping.copied'); } catch { status.textContent = tc('shopping.copyFail'); }
   });
   document.querySelector('[data-print-list]')?.addEventListener('click', () => window.print());
-  document.querySelector('[data-clear]')?.addEventListener('click', () => { if (confirm(tc('shopping.confirmClear'))) { save([]); checked.clear(); saveChecked(); render(); } });
+  document.querySelector('[data-clear]')?.addEventListener('click', () => { if (confirm(tc('shopping.confirmClear'))) { save([]); checked.clear(); saveChecked(); render(); changed(); } });
   render();
+  store?.then((m) => m.syncShopping()).then(synced, () => synced('failed'));
 </script>

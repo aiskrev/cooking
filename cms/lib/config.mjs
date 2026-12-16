@@ -4,6 +4,16 @@ import path from 'node:path';
 const env = process.env;
 const appDir = env.APP_DIR || process.cwd();
 
+/** Адресът на eBag е постоянен; друг адрес се приема само когато самият сайт е на localhost (тестов сървър). */
+export function ebagConfig(e) {
+  const enabled = e.ENABLE_EBAG_SYNC === '1';
+  if (!e.EBAG_BASE_URL) return { enabled, base: 'https://ebag.bg' };
+  let host = '';
+  try { host = new URL(e.SITE_URL || 'http://localhost:8080').hostname; } catch { /* невалиден адрес – не е localhost */ }
+  if (!['localhost', '127.0.0.1'].includes(host)) throw new Error('EBAG_BASE_URL е само за тестове на localhost.');
+  return { enabled, base: new URL(e.EBAG_BASE_URL).origin };
+}
+
 export const config = {
   port: Number(env.PORT || 3000),
   appDir,
@@ -37,6 +47,8 @@ export const config = {
     publishQuality: 86,
   },
   comments: { maxBody: 2000, minBody: 3, maxName: 40, maxDepth: 3, memberMaxDepth: 1 },
+  // Количка в eBag от списъка за пазаруване. Изключена, докато не е зададено ENABLE_EBAG_SYNC=1; виж docs/EBAG-INTEGRATION.md
+  ebag: ebagConfig(env),
   releasesKept: Math.max(1, Number(env.RELEASES_KEPT) || 3), // колко публикувани версии се пазят (по ~1,5 GB всяка)
   // Профили на посетителите (отделни от администратора в /admin)
   members: {

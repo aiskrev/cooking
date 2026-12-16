@@ -1,10 +1,11 @@
 ---
 // Инструменти към рецептата: преоразмеряване на порциите, копиране на списък, списък за пазаруване, режим „готвене“.
 import { t, href, type Locale } from '../i18n';
+import { ebagEnabled } from '../lib/features';
 interface Props { locale: Locale; servings: number; canScale: boolean }
 const { locale, servings, canScale } = Astro.props;
 ---
-<div class="tools" data-tools>
+<div class="tools" data-tools data-sync={ebagEnabled ? '' : undefined}>
   {canScale && (
     <div class="scaler" role="group" aria-label={t(locale, 'tools.servingsGroup')}>
       <button type="button" class="round-btn" data-minus aria-label={t(locale, 'tools.less')}>−</button>
@@ -24,7 +25,7 @@ const { locale, servings, canScale } = Astro.props;
 
 <script>
   import { tc, locale } from '../i18n/client';
-  import { ingredientLine, type Ing } from '../i18n/ingredients';
+  import { ingredientLine, nice, type Ing } from '../i18n/ingredients';
 
   type IngData = { titles: Record<string, string | undefined>; lines: Record<string, Ing[] | undefined> };
   const ingData: IngData | null = (() => { try { return JSON.parse(document.getElementById('ing-data')?.textContent || 'null'); } catch { return null; } })();
@@ -91,9 +92,13 @@ const { locale, servings, canScale } = Astro.props;
         const titles: Record<string, string> = {};
         for (const l of ['bg', 'en']) { const tt = ingData?.titles[l]; if (tt) titles[l] = tt; }
         titles[locale] = titles[locale] ?? (document.querySelector('h1')?.textContent ?? slug).trim();
-        list.push({ slug, servings, titles, items: byLang[locale], itemsByLang: byLang });
+        // съставките на български с количествата за избраните порции – за търсене в магазин
+        const raw = ingData?.lines.bg && idx.filter((i) => ingData.lines.bg![i]).map((i) => ({ g: ingData.lines.bg![i], e: ingData.lines.en?.[i]?.n })).map(({ g, e }) => ({ n: g.n, ...(e ? { e } : {}), ...(g.a !== undefined ? { a: g.s && k !== 1 ? nice(g.a * k, g.u ?? '') : g.a } : {}), ...(g.u ? { u: g.u } : {}) }));
+        list.push({ slug, servings, titles, items: byLang[locale], itemsByLang: byLang, ...(raw ? { raw } : {}), at: Date.now() });
         localStorage.setItem('shopping-list', JSON.stringify(list));
         say(tc('tools.added', { n: byLang[locale].length }));
+        // с вход: и в профила; без връзка остава в браузъра до следващото отваряне на списъка
+        if (root.querySelector('[data-sync]')) import('../scripts/shopping-store').then((m) => m.syncShopping()).catch(() => {});
       } catch { say(tc('tools.addFail')); }
     });
   }

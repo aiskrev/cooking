@@ -1,0 +1,23 @@
+/* Само за страницата „Количка в eBag“ */
+.ebag > * { max-width: 48rem; }
+.ebag section { margin-bottom: 2rem; }
+.ebag h2:focus { outline: none; }
+.ebag-actions { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; }
+.ebag-list, .ebag-rows { list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.ebag-item { padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+.ebag-item .check { padding-top: 0.5rem; cursor: pointer; }
+.ebag-item .need { display: block; color: var(--muted); font-size: var(--fs-sm); }
+.ebag-pick { display: grid; grid-template-columns: minmax(0, 1fr) 8.5rem; gap: 0.5rem 0.75rem; margin-top: 0.4rem; padding-left: 1.7rem; }
+.ebag-pick > p, .ebag-pick > details { grid-column: 1 / -1; margin: 0; }
+.ebag-item select, .ebag-item input:not([type='checkbox']) { width: 100%; min-width: 0; min-height: 46px; padding: 0.5rem 0.7rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); font: inherit; text-overflow: ellipsis; }
+.ebag-qty { display: flex; align-items: center; gap: 0.5rem; }
+.ebag-item input[aria-invalid='true'] { border-color: var(--danger); border-width: 2px; }
+.ebag-item summary { display: inline-flex; align-items: center; min-height: 44px; cursor: pointer; color: var(--accent); }
+.ebag-search { display: flex; flex-wrap: wrap; gap: 0.5rem; padding-bottom: 0.5rem; }
+.ebag-search input { flex: 1 1 12rem; width: auto; }
+.ebag-rows li { padding: 0.55rem 0; border-bottom: 1px solid var(--line); }
+.ebag-sum { padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.ebag .error { color: var(--danger); }
+.ebag-foot { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+@media (max-width: 480px) { .ebag-pick { grid-template-columns: minmax(0, 1fr); padding-left: 0; } .ebag-qty { max-width: 11rem; } }
+@media print { .ebag-foot, .ebag-actions, .ebag-sum .btn { display: none; } }

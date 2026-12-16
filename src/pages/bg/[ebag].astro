@@ -1,0 +1,8 @@
+---
+// /bg/ebag-kolichka/ – само при ENABLE_EBAG_SYNC=1; иначе страницата не се създава.
+import EbagPage from '../../views/EbagPage.astro';
+import { routeSegments } from '../../i18n';
+import { ebagEnabled } from '../../lib/features';
+export const getStaticPaths = () => (ebagEnabled ? [{ params: { ebag: routeSegments.bg.ebag } }] : []);
+---
+<EbagPage locale="bg" />

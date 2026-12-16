@@ -16,6 +16,8 @@ export interface StorageItem {
   duration: Text;
   /** Кога се записва */
   when: Text;
+  /** Записва се само при включена функция (src/lib/features.ts) и тогава се показва в политиката */
+  feature?: 'ebag';
   /** Изпраща ли се към сървър */
   sent: boolean;
 }

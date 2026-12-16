@@ -67,6 +67,12 @@ export const inventory: StorageItem[] = [
     when: { bg: 'При вход, ако имате любими в браузъра', en: 'When you sign in with favourites saved in the browser' },
   },
   {
+    name: 'shopping-sync', kind: 'localStorage', category: n, scope: 'account', provider: own, sent: false, feature: 'ebag',
+    purpose: { bg: 'Помни кои рецепти от списъка за пазаруване вече са в профила ви, за да не се връщат премахнатите. Съдържа номера на профила.', en: 'Remembers which recipes on the shopping list are already in your account, so that removed ones do not come back. Contains the account number.' },
+    duration: { bg: 'До изтриване на профила от този браузър или на данните в браузъра', en: 'Until you delete the account in this browser or clear the browser data' },
+    when: { bg: 'Когато влезете и отворите списъка за пазаруване', en: 'When you are signed in and open the shopping list' },
+  },
+  {
     name: 'flash', kind: 'sessionStorage', category: n, scope: 'account', provider: own, sent: false,
     purpose: { bg: 'Пренася кратко съобщение към следващата страница (например „Профилът е изтрит“).', en: 'Carries a short message to the next page (for example “Account deleted”).' },
     duration: { bg: 'До показване на съобщението или затваряне на раздела', en: 'Until the message is shown or you close the tab' },

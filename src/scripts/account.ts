@@ -74,7 +74,7 @@ export async function mergeLocalFavorites(userId: number): Promise<number> {
 }
 
 /** При изтриване на профила: следата кои любими са били прехвърлени в него вече не е нужна. */
-export const forgetAccount = (userId: number) => { try { localStorage.removeItem(`${SYNCED}:${userId}`); } catch { /* */ } };
+export const forgetAccount = (userId: number) => { try { localStorage.removeItem(`${SYNCED}:${userId}`); localStorage.removeItem('shopping-sync'); } catch { /* */ } };
 
 /** Безопасна цел след вход: само относителен адрес на този сайт (/bg/… или /en/…), никога външен (без „отворено пренасочване“). */
 export function safeNext(raw: string | null, fallback: string): string {
