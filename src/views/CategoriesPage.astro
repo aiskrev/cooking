@@ -10,6 +10,7 @@ import FilterPanel from '../components/discovery/FilterPanel.astro';
 import TagDirectory from '../components/discovery/TagDirectory.astro';
 import { getDiscovery, discoveryUrl, hourlyIds, hourlyRecipes, pickPhoto, recipesIn, skippedPhotoIds, type FacetKey } from '../lib/discovery';
 import { christmasOrder, CHRISTMAS_VISIBLE, featuredWindow, LEAD_VISIBLE } from '../lib/featured-rotation';
+import { jsonForScript } from '../lib/text';
 import { href, t, tn, type Locale, type UiKey } from '../i18n';
 
 interface Props { locale: Locale }
@@ -191,7 +192,7 @@ const jsonLd = [
     <FilterPanel locale={locale} d={d} />
     <TagDirectory locale={locale} d={d} />
 
-    <script type="application/json" id="d-i18n" set:html={JSON.stringify({ strings, dims, routes }).replace(/</g, '\u003c')} />
+    <script type="application/json" id="d-i18n" set:html={jsonForScript({ strings, dims, routes })} />
   </div>
 </Base>
 

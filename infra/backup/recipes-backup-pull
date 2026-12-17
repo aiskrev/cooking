@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Единствената команда, която ключът на лаптопа може да изпълни. Място: /usr/local/sbin/recipes-backup-pull (0755).
+# ~acsbackup/.ssh/authorized_keys:
+#   restrict,command="/usr/local/sbin/recipes-backup-pull" ssh-ed25519 AAAA... recipes-offsite-pull
+# Може само да изброи и прочете шифрованите пакети и да отбележи, че са взети.
+set -euo pipefail
+
+OFFSITE_DIR=${OFFSITE_DIR:-/var/backups/recipes/offsite}
+STAMP=${STAMP:-/var/lib/recipes-offsite/last-pull}
+
+command=${SSH_ORIGINAL_COMMAND:-}
+if [[ $command == list ]]; then
+  find "$OFFSITE_DIR" -maxdepth 1 -type f -name 'rec-*.gpg' -printf '%f %s\n' | sort
+elif [[ $command =~ ^get\ (rec-[0-9]{8}-[0-9]{6}\.(data|files)\.gpg)$ ]]; then
+  cat "$OFFSITE_DIR/${BASH_REMATCH[1]}"
+elif [[ $command == done ]]; then
+  touch "$STAMP"
+else
+  echo "command not allowed" >&2
+  exit 126
+fi

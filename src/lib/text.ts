@@ -21,3 +21,11 @@ export function isoDuration(minutes: number): string {
   const m = minutes % 60;
   return 'PT' + (h ? `${h}H` : '') + (m || !h ? `${m}M` : '');
 }
+
+/**
+ * JSON за вграждане в <script> с set:html. „<“ става \u003c: иначе „</script>“ в текст на рецепта затваря елемента
+ * и останалото се чете като HTML. За JSON.parse и за търсачките стойността е същата.
+ */
+export function jsonForScript(value: unknown): string {
+  return JSON.stringify(value).replace(/</g, '\\u003c');
+}

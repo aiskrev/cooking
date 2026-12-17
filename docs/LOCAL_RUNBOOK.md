@@ -67,6 +67,8 @@ docker compose run --rm --no-deps cms node --disable-warning=ExperimentalWarning
 docker compose start cms
 ```
 
+Повредено копие се отказва и нищо не се променя. Предишната база и ключ остават в `/data/backups/recovery-…`. За копие от времето преди `manifest.json` добавете `--no-manifest` (проверява се само базата); за рецептите – `--with-content`.
+
 Рецептите са в Git (`src/content/recipes`); не се пазят в тома. Томовете (`cms-data`, `releases`, `astro-cache`) **не се трият** от `docker compose down`; `docker compose down -v` ги изтрива – не го ползвайте.
 
 ## Тестове

@@ -42,14 +42,129 @@ export function verifyBackup(dir) {
     if (!fs.existsSync(p)) { problems.push(`липсва: ${f}`); continue; }
     if (sha(p) !== info.sha256) problems.push(`променен/повреден: ${f}`);
   }
+  problems.push(...checkDb(path.join(dir, 'cms.sqlite')));
+  return { ok: problems.length === 0, problems, manifest: m };
+}
+
+/** Проблемите в един файл с база; празен списък значи, че е цяла и е базата на администрацията. */
+export function checkDb(file) {
+  const problems = [];
+  let db;
   try {
-    const db = new DatabaseSync(path.join(dir, 'cms.sqlite'), { readOnly: true });
+    db = new DatabaseSync(file, { readOnly: true });
     const ic = db.prepare('PRAGMA integrity_check').all();
     if (!(ic.length === 1 && Object.values(ic[0])[0] === 'ok')) problems.push('SQLite integrity_check не е „ok“');
     if (db.prepare('PRAGMA foreign_key_check').all().length) problems.push('SQLite foreign_key_check намери нарушения');
+    if (!db.prepare("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'admin_users'").get()) problems.push('файлът не е база на администрацията');
+  } catch (e) { problems.push('базата не може да се отвори: ' + String(e.message).slice(0, 80)); } finally { try { db?.close(); } catch { /* вече е затворена */ } }
+  return problems;
+}
+
+/**
+ * Връща базата и тайния ключ от копието (при спряна услуга). Нищо не се пипа, докато копието не е проверено и презаписано
+ * до сегашната база; сегашните файлове се местят в backups/recovery-…, а при грешка се връщат на място.
+ */
+export function restoreDatabase({ paths }, dir, { recoveryStamp = 'recovery-' + Date.now(), allowNoManifest = false } = {}) {
+  const src = path.join(dir, 'cms.sqlite');
+  // без манифест (стари копия и папките recovery-…) се проверява само базата, след като е копирана
+  const problems = allowNoManifest && !fs.existsSync(path.join(dir, 'manifest.json')) ? [] : verifyBackup(dir).problems;
+  if (problems.length) throw new Error('Копието не е цяло, нищо не е променено: ' + problems.join('; '));
+  const staged = paths.db + '.restoring';
+  const stagedKey = paths.secret + '.restoring';
+  const hasKey = fs.existsSync(path.join(dir, 'secret.key'));
+  const rec = path.join(paths.backups, recoveryStamp);
+  const moved = [];
+  try {
+    fs.copyFileSync(src, staged);
+    if (fs.existsSync(src + '-wal')) fs.copyFileSync(src + '-wal', staged + '-wal'); // последните промени на база, която не е била затворена
+    const db = new DatabaseSync(staged);
+    db.exec('PRAGMA journal_mode = DELETE'); // слива WAL в основния файл
     db.close();
-  } catch (e) { problems.push('базата не може да се отвори: ' + String(e.message).slice(0, 80)); }
-  return { ok: problems.length === 0, problems, manifest: m };
+    const bad = checkDb(staged);
+    if (bad.length) throw new Error(bad.join('; '));
+    if (hasKey) { fs.copyFileSync(path.join(dir, 'secret.key'), stagedKey); fs.chmodSync(stagedKey, 0o600); }
+    fs.mkdirSync(rec, { recursive: true });
+    const old = [paths.db, paths.db + '-wal', paths.db + '-shm', ...(hasKey ? [paths.secret] : [])];
+    for (const f of old) if (fs.existsSync(f)) { const to = path.join(rec, path.basename(f)); fs.renameSync(f, to); moved.push([f, to]); }
+    if (hasKey) fs.renameSync(stagedKey, paths.secret);
+    fs.renameSync(staged, paths.db);
+  } catch (e) {
+    for (const [f, to] of moved) fs.renameSync(to, f);
+    for (const f of [staged, stagedKey, staged + '-wal', staged + '-shm']) fs.rmSync(f, { force: true });
+    throw new Error('Възстановяването спря, сегашната база е на мястото си: ' + e.message);
+  }
+  return { recovery: rec, hasKey };
+}
+
+const IMAGE_RE = /\.(webp|avif|jpe?g|png|gif|heic|tiff?)$/i;
+const shaLines = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(Boolean) : []);
+
+/**
+ * Копие за изнасяне извън сървъра. Снимките почти не се менят, затова всеки файл се праща само веднъж (по SHA-256):
+ *   offsite/stage/      базата, ключът, текстовете и manifest.json за ВСИЧКИ файлове – праща се всеки път;
+ *   offsite/new-files   пътищата на снимките, които още не са изнасяни (за tar -T);
+ *   offsite/new-sha     техните SHA-256 – влизат в offsite/known-sha чак след успешно изнасяне (offsiteDone).
+ * Цялото копие се сглобява обратно с assembleOffsite().
+ */
+export function createOffsite(ctx) {
+  const root = path.join(ctx.config.dataDir, 'offsite');
+  const stage = path.join(root, 'stage');
+  fs.rmSync(stage, { recursive: true, force: true });
+  fs.mkdirSync(stage, { recursive: true, mode: 0o700 });
+  ctx.db.snapshot(path.join(stage, 'cms.sqlite'));
+  fs.copyFileSync(ctx.paths.secret, path.join(stage, 'secret.key'));
+  fs.chmodSync(path.join(stage, 'secret.key'), 0o600);
+  const known = new Set(shaLines(path.join(root, 'known-sha')));
+  const files = { 'cms.sqlite': { sha256: sha(path.join(stage, 'cms.sqlite')), bytes: fs.statSync(path.join(stage, 'cms.sqlite')).size } };
+  const fresh = new Map();
+  for (const [top, dir] of [['content', ctx.config.contentDir], ['trash', ctx.paths.trash], ['originals', ctx.paths.originals]]) {
+    if (!fs.existsSync(dir)) continue;
+    for (const f of walk(dir)) {
+      const src = path.join(dir, f);
+      const to = path.join(stage, top, f);
+      if (IMAGE_RE.test(f)) {
+        const h = sha(src);
+        files[`${top}/${f}`] = { sha256: h, bytes: fs.statSync(src).size };
+        if (!known.has(h) && !fresh.has(h)) fresh.set(h, src);
+      } else { // хешът е на копието, за да съвпада и ако файлът се промени междувременно
+        fs.mkdirSync(path.dirname(to), { recursive: true });
+        fs.copyFileSync(src, to);
+        files[`${top}/${f}`] = { sha256: sha(to), bytes: fs.statSync(to).size };
+      }
+    }
+  }
+  const recipes = Object.keys(files).filter((f) => /^content\/[^/]+\/index\.md$/.test(f)).length;
+  fs.writeFileSync(path.join(stage, 'manifest.json'), JSON.stringify({ version: 1, createdAt: new Date().toISOString(), withOriginals: fs.existsSync(ctx.paths.originals), withContent: true, recipes, files }, null, 1));
+  fs.writeFileSync(path.join(root, 'new-files'), [...fresh.values()].map((f) => f.replace(/^\//, '') + '\n').join(''));
+  fs.writeFileSync(path.join(root, 'new-sha'), [...fresh.keys()].map((h) => h + '\n').join(''));
+  return { root, recipes, files: Object.keys(files).length, fresh: fresh.size };
+}
+
+/** Изнасянето е успешно: новите снимки се водят изнесени, а работните файлове (с ключа) се изтриват. */
+export function offsiteDone(ctx) {
+  const root = path.join(ctx.config.dataDir, 'offsite');
+  if (!fs.existsSync(path.join(root, 'new-sha'))) throw new Error('Няма започнато изнасяне.');
+  fs.appendFileSync(path.join(root, 'known-sha'), fs.readFileSync(path.join(root, 'new-sha')));
+  for (const f of ['new-sha', 'new-files', 'stage']) fs.rmSync(path.join(root, f), { recursive: true, force: true });
+}
+
+/**
+ * Сглобява обикновено резервно копие от изнесените пакети: data – разпакованият дневен пакет, files – папка с разпакованите
+ * пакети със снимки. Снимките се намират по SHA-256, а накрая минава пълната проверка.
+ */
+export function assembleOffsite(data, files, out) {
+  if (fs.existsSync(out) && fs.readdirSync(out).length) throw new Error('Папката за копието трябва да е празна.');
+  fs.cpSync(data, out, { recursive: true });
+  const m = JSON.parse(fs.readFileSync(path.join(out, 'manifest.json'), 'utf8'));
+  const bySha = new Map(walk(files).map((f) => [sha(path.join(files, f)), path.join(files, f)]));
+  for (const [f, info] of Object.entries(m.files)) {
+    const to = path.join(out, f);
+    if (path.relative(out, to).startsWith('..')) throw new Error('Недопустим път в манифеста: ' + f);
+    if (fs.existsSync(to) || !bySha.has(info.sha256)) continue;
+    fs.mkdirSync(path.dirname(to), { recursive: true });
+    fs.copyFileSync(bySha.get(info.sha256), to);
+  }
+  return verifyBackup(out);
 }
 
 /** Връща рецептите/превода/таксономията от копието. Първо прави препоръчителното „възстановително копие“ на сегашното съдържание. */

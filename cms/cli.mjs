@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import readline from 'node:readline';
 import { createContext } from './lib/ctx.mjs';
+import { config, paths } from './lib/config.mjs';
 import { createOwner, hashPassword, validatePassword } from './lib/auth.mjs';
 import { runDue } from './lib/workflow.mjs';
 import { startBuild, registerExistingReleases, runningJob, currentReleaseId } from './lib/publish.mjs';
@@ -35,7 +36,8 @@ async function askPassword(label) {
   });
 }
 
-const ctx = createContext();
+// Тези команди не отварят сегашната база: възстановяването трябва да работи и когато тя е повредена.
+const ctx = ['restore', 'verify-backup', 'offsite-assemble'].includes(cmd) ? { config, paths } : createContext();
 const out = (s) => process.stdout.write(s + '\n');
 
 try {
@@ -96,14 +98,31 @@ try {
       const dir = pos[0];
       if (!dir || !fs.existsSync(path.join(dir, 'cms.sqlite'))) throw new Error('Използване: restore <папка-с-копие> (трябва да съдържа cms.sqlite).');
       if (!opts.force) throw new Error('Възстановяването заменя текущите оценки, коментари и потребители. Спрете услугата (docker compose stop cms) и добавете --force.');
-      ctx.db.close();
-      for (const ext of ['', '-wal', '-shm']) fs.rmSync(ctx.paths.db + ext, { force: true });
-      fs.copyFileSync(path.join(dir, 'cms.sqlite'), ctx.paths.db);
-      if (fs.existsSync(path.join(dir, 'secret.key'))) { fs.copyFileSync(path.join(dir, 'secret.key'), ctx.paths.secret); fs.chmodSync(ctx.paths.secret, 0o600); }
+      const { restoreContent, restoreDatabase } = await import('./lib/backup.mjs');
+      for (const d of [ctx.config.dataDir, ctx.paths.backups]) fs.mkdirSync(d, { recursive: true });
+      const recoveryStamp = 'recovery-' + Date.now();
+      // първо рецептите: ако те се откажат (повредено или непълно копие), базата остава недокосната
+      if (opts['with-content']) { const rr = restoreContent(ctx, dir, { recoveryStamp }); out('Рецептите са върнати; предишното им състояние е в ' + rr.recovery); }
+      const r = restoreDatabase(ctx, dir, { recoveryStamp, allowNoManifest: !!opts['no-manifest'] });
+      if (!r.hasKey) out('ВНИМАНИЕ: копието е без secret.key. Вторият фактор на администраторите няма да работи с друг ключ.');
       if (fs.existsSync(path.join(dir, 'originals'))) fs.cpSync(path.join(dir, 'originals'), ctx.paths.originals, { recursive: true });
-      if (opts['with-content']) { const { restoreContent } = await import('./lib/backup.mjs'); const rr = restoreContent(ctx, dir); out('Рецептите са върнати; предишното им състояние е в ' + rr.recovery); }
-      out('Възстановено. Стартирайте услугата: docker compose start cms');
+      out('Възстановено. Предишната база е в ' + r.recovery + '. Стартирайте услугата: docker compose start cms');
       process.exit(0);
+    }
+    case 'offsite': {
+      // Извиква се от infra/backup/recipes-backup на сървъра: подготовка, после изнасяне с tar и gpg, накрая --done
+      const { createOffsite, offsiteDone } = await import('./lib/backup.mjs');
+      if (opts.done) { offsiteDone(ctx); ctx.audit('system', 'backup.offsite'); out('Изнасянето е отбелязано.'); break; }
+      const r = createOffsite(ctx);
+      out(`Готово за изнасяне: ${r.recipes} рецепти, ${r.files} файла, от тях нови снимки: ${r.fresh}.`);
+      break;
+    }
+    case 'offsite-assemble': {
+      const { assembleOffsite } = await import('./lib/backup.mjs');
+      if (pos.length !== 3) throw new Error('Използване: offsite-assemble <разпакован-дневен-пакет> <папка-с-пакетите-снимки> <празна-папка-за-копието>');
+      const v = assembleOffsite(...pos);
+      out(v.ok ? `Копието е сглобено и цяло: ${v.manifest.recipes} рецепти, ${Object.keys(v.manifest.files).length} файла.` : 'ПРОБЛЕМИ:\n- ' + v.problems.slice(0, 50).join('\n- '));
+      process.exit(v.ok ? 0 : 1);
     }
     case 'build': {
       registerExistingReleases(ctx);
@@ -162,7 +181,7 @@ try {
       break;
     }
     default:
-      out('Команди: create-owner --email=… [--name=…] | reset-password --email=… | disable-mfa --email=… | backup [--with-originals] | restore <папка> --force | build | status | set-role --email=… --role=user|moderator|admin');
+      out('Команди: create-owner --email=… [--name=…] | reset-password --email=… | disable-mfa --email=… | backup [--with-originals] | verify-backup <папка> | restore <папка> --force [--with-content] [--no-manifest] | offsite [--done] | offsite-assemble <данни> <снимки> <изход> | build | status | set-role --email=… --role=user|moderator|admin');
       process.exit(cmd ? 1 : 0);
   }
   ctx.db.close();
