@@ -8,10 +8,13 @@ import { purgeMembers } from './lib/members.mjs';
 import { mailEnabled } from './lib/mailer.mjs';
 import { registerExistingReleases } from './lib/publish.mjs';
 import { runDue } from './lib/workflow.mjs';
+import { recoverRestore } from './lib/backup.mjs';
 import { createApp } from './app.mjs';
 
 const ctx = createContext();
 registerExistingReleases(ctx);
+const restored = recoverRestore(ctx);
+if (restored) console.log(`[cms] прекъснато възстановяване на рецептите: ${restored === 'finished' ? 'довършено' : 'върнато към предишното състояние'}`);
 const purge = () => { purgeExpired(ctx); purgeMembers(ctx); };
 purge();
 setInterval(purge, 10 * 60e3).unref();

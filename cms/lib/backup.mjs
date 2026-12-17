@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
+import { decrypt, hmac, safeEq } from './crypto.mjs';
 
 const sha = (f) => crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
 function walk(dir, base = dir, out = []) {
@@ -14,7 +15,11 @@ function walk(dir, base = dir, out = []) {
   return out;
 }
 
+// Отпечатък на ключа в манифеста: показва дали secret.key е този на базата, без да издава нещо за него.
+const keyCheck = (key) => hmac(key, 'backup-key-check');
+
 export function createBackup(ctx, { withOriginals = false, withContent = false, stamp = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14) } = {}) {
+  if (withContent) assertNotRestoring(ctx);
   const dir = path.join(ctx.paths.backups, stamp);
   fs.mkdirSync(dir, { recursive: true });
   ctx.db.snapshot(path.join(dir, 'cms.sqlite'));
@@ -25,14 +30,17 @@ export function createBackup(ctx, { withOriginals = false, withContent = false, 
   // Кошчето (изтрити рецепти и снимки) е част от възстановимото съдържание: без него възстановяването губи „изтритите, но възстановими“.
   if (withContent && fs.existsSync(ctx.paths.trash)) fs.cpSync(ctx.paths.trash, path.join(dir, 'trash'), { recursive: true });
   const files = walk(dir).filter((f) => f !== 'manifest.json' && f !== 'secret.key');
-  const manifest = { version: 1, createdAt: new Date().toISOString(), withOriginals, withContent, files: Object.fromEntries(files.map((f) => [f, { sha256: sha(path.join(dir, f)), bytes: fs.statSync(path.join(dir, f)).size }])) };
+  const manifest = { version: 1, createdAt: new Date().toISOString(), withOriginals, withContent, secretCheck: keyCheck(ctx.secret), files: Object.fromEntries(files.map((f) => [f, { sha256: sha(path.join(dir, f)), bytes: fs.statSync(path.join(dir, f)).size }])) };
   if (withContent) manifest.recipes = fs.readdirSync(path.join(dir, 'content'), { withFileTypes: true }).filter((e) => e.isDirectory() && fs.existsSync(path.join(dir, 'content', e.name, 'index.md'))).length;
   fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify(manifest, null, 1));
   return { dir, manifest };
 }
 
-/** Проверка на цялост: всеки файл от манифеста съществува и има същия SHA-256; SQLite минава integrity_check и foreign_key_check. */
-export function verifyBackup(dir) {
+/**
+ * Проверка на цялост: всеки файл от манифеста съществува и има същия SHA-256; SQLite минава integrity_check и foreign_key_check;
+ * secret.key е ключът на тази база. needKey = false, когато ключът не трябва (връщат се само рецептите).
+ */
+export function verifyBackup(dir, { needKey = true } = {}) {
   const problems = [];
   const mf = path.join(dir, 'manifest.json');
   if (!fs.existsSync(mf)) return { ok: false, problems: ['липсва manifest.json (копие от по-стара версия – цялостта не може да се провери по файлове)'] };
@@ -42,8 +50,27 @@ export function verifyBackup(dir) {
     if (!fs.existsSync(p)) { problems.push(`липсва: ${f}`); continue; }
     if (sha(p) !== info.sha256) problems.push(`променен/повреден: ${f}`);
   }
-  problems.push(...checkDb(path.join(dir, 'cms.sqlite')));
+  const db = checkDb(path.join(dir, 'cms.sqlite'));
+  problems.push(...db);
+  if (needKey) problems.push(...checkKey(dir, m, db.length === 0));
   return { ok: problems.length === 0, problems, manifest: m };
+}
+
+/** Без верния secret.key вторият фактор и кодовете за възстановяване в базата са неизползваеми. */
+function checkKey(dir, manifest, dbOk) {
+  const file = path.join(dir, 'secret.key');
+  if (!fs.existsSync(file)) return ['липсва secret.key (без него вторият фактор на администраторите не работи)'];
+  const key = fs.readFileSync(file);
+  const wrong = ['secret.key не е ключът на тази база'];
+  if (manifest.secretCheck) return safeEq(keyCheck(key), manifest.secretCheck) ? [] : wrong;
+  // копия отпреди отпечатъка: пробва се с шифрования втори фактор, ако някой го е включил
+  if (key.length !== 32) return wrong;
+  if (!dbOk) return [];
+  const db = new DatabaseSync(path.join(dir, 'cms.sqlite'), { readOnly: true });
+  try {
+    for (const u of db.prepare('SELECT totp_secret FROM admin_users WHERE totp_secret IS NOT NULL').all()) decrypt(key, u.totp_secret);
+    return [];
+  } catch { return wrong; } finally { db.close(); }
 }
 
 /** Проблемите в един файл с база; празен списък значи, че е цяла и е базата на администрацията. */
@@ -64,14 +91,14 @@ export function checkDb(file) {
  * Връща базата и тайния ключ от копието (при спряна услуга). Нищо не се пипа, докато копието не е проверено и презаписано
  * до сегашната база; сегашните файлове се местят в backups/recovery-…, а при грешка се връщат на място.
  */
-export function restoreDatabase({ paths }, dir, { recoveryStamp = 'recovery-' + Date.now(), allowNoManifest = false } = {}) {
+export function restoreDatabase({ paths }, dir, { recoveryStamp = 'recovery-' + Date.now(), allowNoManifest = false, allowNoKey = false } = {}) {
   const src = path.join(dir, 'cms.sqlite');
   // без манифест (стари копия и папките recovery-…) се проверява само базата, след като е копирана
-  const problems = allowNoManifest && !fs.existsSync(path.join(dir, 'manifest.json')) ? [] : verifyBackup(dir).problems;
+  const problems = allowNoManifest && !fs.existsSync(path.join(dir, 'manifest.json')) ? [] : verifyBackup(dir, { needKey: !allowNoKey }).problems;
   if (problems.length) throw new Error('Копието не е цяло, нищо не е променено: ' + problems.join('; '));
   const staged = paths.db + '.restoring';
   const stagedKey = paths.secret + '.restoring';
-  const hasKey = fs.existsSync(path.join(dir, 'secret.key'));
+  const hasKey = !allowNoKey && fs.existsSync(path.join(dir, 'secret.key')); // с allowNoKey остава сегашният ключ
   const rec = path.join(paths.backups, recoveryStamp);
   const moved = [];
   try {
@@ -107,6 +134,7 @@ const shaLines = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n
  * Цялото копие се сглобява обратно с assembleOffsite().
  */
 export function createOffsite(ctx) {
+  assertNotRestoring(ctx);
   const root = path.join(ctx.config.dataDir, 'offsite');
   const stage = path.join(root, 'stage');
   fs.rmSync(stage, { recursive: true, force: true });
@@ -134,7 +162,7 @@ export function createOffsite(ctx) {
     }
   }
   const recipes = Object.keys(files).filter((f) => /^content\/[^/]+\/index\.md$/.test(f)).length;
-  fs.writeFileSync(path.join(stage, 'manifest.json'), JSON.stringify({ version: 1, createdAt: new Date().toISOString(), withOriginals: fs.existsSync(ctx.paths.originals), withContent: true, recipes, files }, null, 1));
+  fs.writeFileSync(path.join(stage, 'manifest.json'), JSON.stringify({ version: 1, createdAt: new Date().toISOString(), withOriginals: fs.existsSync(ctx.paths.originals), withContent: true, recipes, secretCheck: keyCheck(ctx.secret), files }, null, 1));
   fs.writeFileSync(path.join(root, 'new-files'), [...fresh.values()].map((f) => f.replace(/^\//, '') + '\n').join(''));
   fs.writeFileSync(path.join(root, 'new-sha'), [...fresh.keys()].map((h) => h + '\n').join(''));
   return { root, recipes, files: Object.keys(files).length, fresh: fresh.size };
@@ -167,18 +195,76 @@ export function assembleOffsite(data, files, out) {
   return verifyBackup(out);
 }
 
-/** Връща рецептите/превода/таксономията от копието. Първо прави препоръчителното „възстановително копие“ на сегашното съдържание. */
+// Работната папка е вътре в папката с рецептите: само там преименуването е в същата файлова система (на сървъра папката е монтирана).
+//   new/ – проверените файлове от копието; old/ – сегашните рецепти; in – бележка, че всички сегашни са вече в old/.
+const WORK = '.restore';
+const dirSize = (d) => walk(d).reduce((n, f) => n + fs.statSync(path.join(d, f)).size, 0);
+const moveAll = (from, to) => { for (const e of fs.readdirSync(from)) if (e !== WORK) fs.renameSync(path.join(from, e), path.join(to, e)); };
+
+function assertNotRestoring(ctx) {
+  if (fs.existsSync(path.join(ctx.config.contentDir, WORK))) throw new Error('Възстановяването на рецептите не е приключило. Изчакайте го, а ако е прекъснато – рестартирайте услугата.');
+}
+
+/**
+ * След прекъсване (спрян контейнер, токов удар) довежда размяната докрай или я връща – никога не остава смесица от двете.
+ * Вика се при стартиране на услугата и преди ново възстановяване.
+ */
+export function recoverRestore({ config }) {
+  const work = path.join(config.contentDir, WORK);
+  if (!fs.existsSync(work)) return null;
+  const forward = fs.existsSync(path.join(work, 'in'));
+  const from = path.join(work, forward ? 'new' : 'old');
+  if (fs.existsSync(from)) moveAll(from, config.contentDir);
+  fs.rmSync(work, { recursive: true, force: true });
+  return forward ? 'finished' : 'cancelled';
+}
+
+/** Стига ли мястото за копието на сегашните рецепти и за новите файлове, преди старите да се махнат. */
+function checkSpace(needs) {
+  const byDisk = new Map();
+  for (const [dir, bytes] of needs) { const k = fs.statSync(dir).dev; const d = byDisk.get(k) ?? { dir, bytes: 64 * 1024 ** 2 }; d.bytes += bytes; byDisk.set(k, d); }
+  const mb = (n) => Math.ceil(n / 1024 ** 2);
+  for (const d of byDisk.values()) {
+    const st = fs.statfsSync(d.dir);
+    if (st.bavail * st.bsize < d.bytes) throw new Error(`няма достатъчно място (нужни са ${mb(d.bytes)} MB, свободни са ${mb(st.bavail * st.bsize)} MB)`);
+  }
+}
+
+/**
+ * Връща рецептите/превода/таксономията от копието. Първо прави „възстановително копие“ на сегашното съдържание, после подготвя
+ * новите файлове отстрани и чак накрая ги разменя; при грешка рецептите остават каквито са били.
+ */
 export function restoreContent(ctx, dir, { recoveryStamp = 'recovery-' + Date.now() } = {}) {
-  const v = verifyBackup(dir);
+  const v = verifyBackup(dir, { needKey: false });
   if (!v.ok) throw new Error('Копието не е цяло: ' + v.problems.join('; '));
   if (!v.manifest.withContent) throw new Error('Копието не съдържа рецептите (направете го с --with-content).');
+  recoverRestore(ctx);
+  const live = ctx.config.contentDir;
   const rec = path.join(ctx.paths.backups, recoveryStamp);
-  fs.mkdirSync(rec, { recursive: true });
-  fs.cpSync(ctx.config.contentDir, path.join(rec, 'content'), { recursive: true });
-  for (const e of fs.readdirSync(ctx.config.contentDir)) fs.rmSync(path.join(ctx.config.contentDir, e), { recursive: true, force: true });
-  fs.cpSync(path.join(dir, 'content'), ctx.config.contentDir, { recursive: true });
-  // Кошчето се допълва (без да трие по-нови записи); по-старите копия нямат папка trash/.
-  if (fs.existsSync(path.join(dir, 'trash'))) fs.cpSync(path.join(dir, 'trash'), ctx.paths.trash, { recursive: true });
+  const work = path.join(live, WORK), fresh = path.join(work, 'new'), old = path.join(work, 'old'), mark = path.join(work, 'in');
+  let swapping = false;
+  try {
+    fs.mkdirSync(ctx.paths.backups, { recursive: true });
+    checkSpace([[ctx.paths.backups, dirSize(live)], [live, dirSize(path.join(dir, 'content'))]]);
+    fs.mkdirSync(rec, { recursive: true });
+    fs.cpSync(live, path.join(rec, 'content'), { recursive: true });
+    fs.mkdirSync(old, { recursive: true });
+    fs.cpSync(path.join(dir, 'content'), fresh, { recursive: true });
+    for (const [f, info] of Object.entries(v.manifest.files)) if (f.startsWith('content/') && fs.statSync(path.join(fresh, f.slice(8))).size !== info.bytes) throw new Error('непълно копиран файл: ' + f);
+    // Кошчето се допълва (без да трие по-нови записи); по-старите копия нямат папка trash/.
+    if (fs.existsSync(path.join(dir, 'trash'))) fs.cpSync(path.join(dir, 'trash'), ctx.paths.trash, { recursive: true });
+    swapping = true;
+    moveAll(live, old);
+    fs.writeFileSync(mark, '');
+    moveAll(fresh, live);
+  } catch (e) {
+    if (swapping) { if (fs.existsSync(mark)) { moveAll(live, fresh); fs.rmSync(mark); } moveAll(old, live); }
+    fs.rmSync(work, { recursive: true, force: true });
+    fs.rmSync(path.join(rec, 'content'), { recursive: true, force: true }); // нищо не е сменено; непълното копие само пълни диска
+    if (fs.existsSync(rec) && !fs.readdirSync(rec).length) fs.rmdirSync(rec);
+    throw new Error('Възстановяването спря, рецептите са каквито бяха: ' + e.message);
+  }
+  fs.rmSync(work, { recursive: true, force: true });
   return { recovery: rec };
 }
 

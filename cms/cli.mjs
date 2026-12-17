@@ -91,7 +91,7 @@ try {
     case 'verify-backup': {
       const { verifyBackup } = await import('./lib/backup.mjs');
       const r = verifyBackup(pos[0] ?? '');
-      out(r.ok ? 'Копието е цяло (манифест, SHA-256, integrity_check, foreign_key_check).' : 'ПРОБЛЕМИ:\n- ' + r.problems.join('\n- '));
+      out(r.ok ? 'Копието е цяло (манифест, SHA-256, integrity_check, foreign_key_check, secret.key).' : 'ПРОБЛЕМИ:\n- ' + r.problems.join('\n- '));
       process.exit(r.ok ? 0 : 1);
     }
     case 'restore': {
@@ -103,8 +103,8 @@ try {
       const recoveryStamp = 'recovery-' + Date.now();
       // първо рецептите: ако те се откажат (повредено или непълно копие), базата остава недокосната
       if (opts['with-content']) { const rr = restoreContent(ctx, dir, { recoveryStamp }); out('Рецептите са върнати; предишното им състояние е в ' + rr.recovery); }
-      const r = restoreDatabase(ctx, dir, { recoveryStamp, allowNoManifest: !!opts['no-manifest'] });
-      if (!r.hasKey) out('ВНИМАНИЕ: копието е без secret.key. Вторият фактор на администраторите няма да работи с друг ключ.');
+      const r = restoreDatabase(ctx, dir, { recoveryStamp, allowNoManifest: !!opts['no-manifest'], allowNoKey: !!opts['no-key'] });
+      if (!r.hasKey) out('ВНИМАНИЕ: ключът не е върнат от копието. Ако вторият фактор не работи, изключете го с disable-mfa и го настройте наново.');
       if (fs.existsSync(path.join(dir, 'originals'))) fs.cpSync(path.join(dir, 'originals'), ctx.paths.originals, { recursive: true });
       out('Възстановено. Предишната база е в ' + r.recovery + '. Стартирайте услугата: docker compose start cms');
       process.exit(0);
@@ -181,7 +181,7 @@ try {
       break;
     }
     default:
-      out('Команди: create-owner --email=… [--name=…] | reset-password --email=… | disable-mfa --email=… | backup [--with-originals] | verify-backup <папка> | restore <папка> --force [--with-content] [--no-manifest] | offsite [--done] | offsite-assemble <данни> <снимки> <изход> | build | status | set-role --email=… --role=user|moderator|admin');
+      out('Команди: create-owner --email=… [--name=…] | reset-password --email=… | disable-mfa --email=… | backup [--with-originals] | verify-backup <папка> | restore <папка> --force [--with-content] [--no-manifest] [--no-key] | offsite [--done] | offsite-assemble <данни> <снимки> <изход> | build | status | set-role --email=… --role=user|moderator|admin');
       process.exit(cmd ? 1 : 0);
   }
   ctx.db.close();
