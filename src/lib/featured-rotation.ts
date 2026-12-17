@@ -28,6 +28,17 @@ export function typeEntry<T extends { id: string; type?: string }>(recipes: read
   return id === undefined ? undefined : own.get(id);
 }
 
+/** „Традиционна българска кухня“ на началната: двата големи акцента, нови на всеки час. */
+export const TRADITIONAL_SIZES = '(min-width: 900px) 640px, calc(100vw - 32px)';
+/** Първият акцент е основно ястие, вторият – от друг вид: така никога няма две капами или два гювеча един до друг. */
+export interface TraditionalPools { main: readonly string[]; other: readonly string[] }
+export function traditionalPair(pools: TraditionalPools, nowMs: number): string[] {
+  const main = orderIds(pools.main, 'traditional-v1'), other = orderIds(pools.other, 'traditional-v1');
+  // Само от един вид (малък каталог): двата акцента са две поредни рецепти от него
+  if (!main.length || !other.length) return featuredWindow(nowMs, main.length + other.length, 2).map((i) => [...main, ...other][i]);
+  return [main, other].map((ids) => pickForTime(ids, nowMs, FEATURED_INTERVAL_MS)!);
+}
+
 export const featuredOrder = (ids: readonly string[]): string[] => orderIds(ids, 'featured-v1');
 export const nextFeaturedChange = (nowMs: number): number => nextBoundary(nowMs, FEATURED_INTERVAL_MS);
 

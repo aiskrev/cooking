@@ -332,6 +332,8 @@ a:hover { text-decoration-thickness: 0.12em; }
 .features { display: grid; gap: clamp(2.5rem, 1.5rem + 4vw, 5rem); margin-bottom: clamp(2.5rem, 1.5rem + 4vw, 5rem); }
 .feature { position: relative; display: grid; gap: 1.25rem; align-items: center; }
 @media (min-width: 900px) { .feature { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(2.5rem, 5vw, 5rem); } .feature.reverse .feature-media { order: 2; } }
+.feature-media, .feature-body { transition: opacity 0.3s ease; }
+.feature.is-swapping .feature-media, .feature.is-swapping .feature-body { opacity: 0; }
 .feature-media { display: block; overflow: hidden; border-radius: var(--radius); }
 .feature-media .photo { aspect-ratio: 5 / 4; }
 .feature-media .photo picture, .feature-media .photo picture img { height: 100%; width: 100%; }
