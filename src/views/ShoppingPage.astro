@@ -75,6 +75,7 @@ const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) :
     const list = load();
     if (sync) sync.hidden = !list.length;
     box.replaceChildren();
+    box.dataset.ready = '';
     empty.hidden = list.length > 0;
     for (const e of list) {
       const v = view(e);

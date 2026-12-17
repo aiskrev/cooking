@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Липсващ файл не бива да се кешира дълго (AUD-PUB-02): истински Caddy с нашия Caddyfile, малък сайт и проверка на заглавките.
+# Липсващ файл не бива да се кешира дълго (AUD-PUB-02) и защитните заглавки важат и за 404 (AUD-SEC-06): истински Caddy с нашия Caddyfile, малък сайт и проверка на заглавките.
 # Употреба: bash tools/qa/caddy-cache.sh [deploy/Caddyfile.prod …]
 set -euo pipefail
 cd "$(dirname "$0")/../.."
@@ -15,6 +15,8 @@ for f in "${FILES[@]}"; do
   while read -r url status want; do
     out=$(docker exec $N sh -c "printf 'GET $url HTTP/1.0\\r\\nHost: localhost\\r\\n\\r\\n' | nc 127.0.0.1 8080" | tr -d '\r' | sed '/^$/q')
     got=$(head -1 <<< "$out" | cut -d' ' -f2); cc=$(sed -n 's/^[Cc]ache-[Cc]ontrol: //p' <<< "$out" | paste -sd'|' -)
+    for h in x-content-type-options x-frame-options content-security-policy referrer-policy permissions-policy cross-origin-opener-policy; do n=$(grep -ci "^$h:" <<< "$out" || true); [ "$n" = 1 ] || { echo "FAIL $f $url: $h се среща $n пъти"; bad=1; }; done
+    grep -qi '^server:' <<< "$out" && { echo "FAIL $f $url: издава Server"; bad=1; }
     if [ "$got" = "$status" ] && [[ "$cc" == $want ]]; then echo "ok   $f $url $got $cc"; else echo "FAIL $f $url: $got „$cc“, очаква се $status $want"; bad=1; fi
   done <<'E'
 /_astro/a.css 200 public,*immutable
