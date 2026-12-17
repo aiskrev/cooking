@@ -6,7 +6,11 @@ import CategoryTiles from '../components/CategoryTiles.astro';
 import Photo from '../components/Photo.astro';
 import HomeHeroRecipe from '../components/HomeHeroRecipe.astro';
 import { getRecipes, getCategories, getPhotos } from '../lib/recipes';
-import { FEATURED_SIZES, FEATURED_SIZES_LARGE, featuredOrder, featuredWindow } from '../lib/featured-rotation';
+import { recipeFacets } from '../lib/discovery';
+import { featureMeta } from '../lib/feature-meta';
+import { BUILD_NOW, getHeroBuild } from '../lib/hero-manifest';
+import { jsonForScript } from '../lib/text';
+import { FEATURED_SIZES, FEATURED_SIZES_LARGE, featuredOrder, featuredWindow, traditionalPair } from '../lib/featured-rotation';
 import { siteText } from '../site.config';
 import { href, t, localeInfo, type Locale } from '../i18n';
 
@@ -25,9 +29,17 @@ const traditional = recipes.filter((r) => r.bg.collection === 'traditional' && !
 const fine = recipes.filter((r) => r.bg.collection === 'fine-dining').slice(0, 6);
 const shownIds = new Set([...featuredById.values(), ...traditional, ...fine].map((r) => r.id));
 const latest = [...recipes].filter((r) => !shownIds.has(r.id)).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf() || a.data.title.localeCompare(b.data.title, localeInfo[locale].intl)).slice(0, 6);
-// Традиционната кухня: две рецепти като редакционни акценти (снимка/текст, редуват се), останалите – в мрежа
-const tradFeatures = traditional.slice(0, 2);
+// Традиционната кухня: два акцента (снимка/текст), които се сменят всеки час, и постоянна мрежа под тях.
+// Участват всички български рецепти, които не са вече на страницата: без подбраните горе и без мрежата.
+const { candidates } = await getHeroBuild();
 const tradRest = traditional.slice(2);
+const tradPool = recipes.filter((r) => r.bg.collection === 'traditional' && !r.bg.featured && !tradRest.includes(r) && candidates.has(r.id) && recipeFacets(r).cuisine.includes('bulgarian'));
+const isMain = (r: (typeof recipes)[number]) => r.bg.category === 'Основни ястия';
+const tradPools = { main: tradPool.filter(isMain).map((r) => r.id), other: tradPool.filter((r) => !isMain(r)).map((r) => r.id) };
+const tradNow = traditionalPair(tradPools, BUILD_NOW).map((id) => tradPool.find((r) => r.id === id)!);
+const tradFeatures = tradNow.length === 2 ? tradNow : traditional.slice(0, 2); // под две подходящи: постоянните, без смяна
+// Заглавието, връзката и снимката идват от /hero-recipes.json, който страницата и без това тегли; тук е само липсващият текст
+const tradData = { ...tradPools, text: Object.fromEntries(tradPool.map((r) => [r.id, [featureMeta(locale, r.data), r.data.description]])) };
 
 // Заглавната рецепта се сменя на всеки 30 минути (HomeHeroRecipe + src/scripts/hero-rotation.ts, docs/homepage-hero-rotation.md).
 // Картинката за споделяне е постоянната картинка на марката (по подразбиране в Base), а не сменящата се рецепта.
@@ -91,8 +103,9 @@ const words = text.name.split(' ');
           <div><p class="eyebrow">{t(locale, 'collection.traditional.short')}</p><h2 id="h-trad" class="h-display">{t(locale, 'collection.traditional.name')}</h2><p class="muted">{t(locale, 'collection.traditional.description')}</p></div>
           <a class="more-link" href={`${href(locale, 'recipes')}?collection=traditional`}>{t(locale, 'home.allTraditional')}</a>
         </div>
-        <div class="features">
-          {tradFeatures.map((r, i) => <RecipeFeature recipe={r} locale={locale} reverse={i % 2 === 1} index={i + 1} />)}
+        <div class="features" data-traditional-rotation={tradNow.length === 2 ? '' : undefined} data-locale={locale}>
+          {tradFeatures.map((r, i) => <RecipeFeature recipe={r} locale={locale} reverse={i % 2 === 1} index={i + 1} photo={candidates.get(r.id)?.photo} />)}
+          {tradNow.length === 2 && <script type="application/json" data-traditional-data set:html={jsonForScript(tradData)} />}
         </div>
         {tradRest.length > 0 && <ul class="grid" data-reveal-group>{tradRest.map((r) => <li><RecipeCard recipe={r} locale={locale} /></li>)}</ul>}
       </div>
@@ -150,6 +163,8 @@ const words = text.name.split(' ');
   </section>
   <script>
     import { startFeaturedRotation } from '../scripts/featured-rotation';
+    import { startTraditionalRotation } from '../scripts/type-rotation';
     startFeaturedRotation();
+    startTraditionalRotation();
   </script>
 </Base>
