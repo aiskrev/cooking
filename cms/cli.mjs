@@ -178,10 +178,15 @@ try {
     case 'status': {
       out(`Администратори: ${ctx.db.get('SELECT COUNT(*) n FROM admin_users').n}; профили: ${ctx.db.get('SELECT COUNT(*) n FROM users').n}; оценки: ${ctx.db.get('SELECT COUNT(*) n FROM ratings').n}; коментари: ${ctx.db.get('SELECT COUNT(*) n FROM comments').n}`);
       out(`Текуща версия на сайта: ${currentReleaseId(ctx) ?? 'няма'}`);
+      // --check: изход 1, ако последното публикуване е неуспешно или виси (за самопроверката на сървъра, infra/monitor)
+      const job = ctx.db.get('SELECT * FROM build_jobs ORDER BY id DESC LIMIT 1');
+      const stuck = job?.status === 'running' && Date.now() - job.started_at > 3600e3;
+      out(`Последно публикуване: ${!job ? 'няма' : stuck ? 'НЕ ПРИКЛЮЧВА повече от час' : { succeeded: 'успешно', failed: 'НЕУСПЕШНО', running: 'тече' }[job.status] ?? job.status}`);
+      if (opts.check) { const bad = stuck || job?.status === 'failed' || !currentReleaseId(ctx); ctx.db.close(); process.exit(bad ? 1 : 0); }
       break;
     }
     default:
-      out('Команди: create-owner --email=… [--name=…] | reset-password --email=… | disable-mfa --email=… | backup [--with-originals] | verify-backup <папка> | restore <папка> --force [--with-content] [--no-manifest] [--no-key] | offsite [--done] | offsite-assemble <данни> <снимки> <изход> | build | status | set-role --email=… --role=user|moderator|admin');
+      out('Команди: create-owner --email=… [--name=…] | reset-password --email=… | disable-mfa --email=… | backup [--with-originals] | verify-backup <папка> | restore <папка> --force [--with-content] [--no-manifest] [--no-key] | offsite [--done] | offsite-assemble <данни> <снимки> <изход> | build | status [--check] | set-role --email=… --role=user|moderator|admin');
       process.exit(cmd ? 1 : 0);
   }
   ctx.db.close();

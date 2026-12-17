@@ -1,0 +1,56 @@
+#!/usr/bin/env bash
+# Самопроверка на сайта с рецепти. Място: /usr/local/sbin/recipes-selfcheck (root:root, 0755). Върви на всеки 15 минути
+# непосредствено преди acs-selfcheck, който вижда неуспеха ѝ, а следенето на ai-commercestudio.com праща известието.
+# Причините: journalctl -u recipes-selfcheck -n 20
+#   дискът и провалената нощна задача се гледат от acs-selfcheck; тук са сайтът, услугите, публикуването и възрастта на копието
+set -uo pipefail
+
+LOCAL=${LOCAL:-http://127.0.0.1:8081}
+PUBLIC=${PUBLIC:-https://recipes.ai-commercestudio.com}
+PROJECT=${PROJECT:-recipes}
+OFFSITE_DIR=${OFFSITE_DIR:-/var/backups/recipes/offsite}
+BACKUP_MAX_AGE_HOURS=${BACKUP_MAX_AGE_HOURS:-27}
+TRIES=${TRIES:-3}
+PAUSE=${PAUSE:-10}
+
+bad=0
+fail() { echo "ПРОБЛЕМ: $*"; bad=1; }
+
+page() { # адрес, текст, който трябва да има в отговора; опитва няколко пъти, за да не вдига тревога при рестарт
+  local body code=000
+  for ((i = 1; i <= TRIES; i++)); do
+    body=$(curl -sS --max-time 15 -A recipes-selfcheck -w '\n%{http_code}' "$1" 2>/dev/null) || true
+    code=${body##*$'\n'}
+    [ "$code" = 200 ] && grep -qF -- "$2" <<< "${body%$'\n'*}" && return 0
+    [ "$i" = "$TRIES" ] || sleep "$PAUSE"
+  done
+  fail "$1 не отговаря както трябва (код ${code:-000})"
+}
+
+page "$LOCAL/bg/" '</html>'
+page "$LOCAL/en/" '</html>'
+page "$LOCAL/api/health" 'ok'
+page "$PUBLIC/bg/" '</html>'
+
+cms=
+for service in cms web; do
+  id=$(docker ps -q --filter "label=com.docker.compose.project=$PROJECT" --filter "label=com.docker.compose.service=$service" | head -n 1)
+  [ -n "$id" ] || { fail "услугата $service не работи"; continue; }
+  health=$(docker inspect --format '{{if .State.Health}}{{.State.Health.Status}}{{else}}none{{end}}' "$id")
+  case $health in healthy | none | starting) ;; *) fail "услугата $service е $health" ;; esac
+  [ "$service" != cms ] || cms=$id
+done
+
+if [ -n "$cms" ]; then
+  out=$(docker exec "$cms" node --disable-warning=ExperimentalWarning cms/cli.mjs status --check 2>&1) || fail "публикуване: $(tail -n 1 <<< "$out")"
+fi
+
+newest=$(find "$OFFSITE_DIR" -maxdepth 1 -name 'rec-*.data.gpg' -type f -printf '%T@\n' 2>/dev/null | sort -n | tail -n 1)
+if [ -z "$newest" ]; then fail "няма нощно копие в $OFFSITE_DIR"
+else
+  age=$(( ($(date +%s) - ${newest%.*}) / 3600 ))
+  [ "$age" -lt "$BACKUP_MAX_AGE_HOURS" ] || fail "последното нощно копие е от ${age} ч"
+fi
+
+[ "$bad" = 0 ] && echo "рецептите са наред"
+exit "$bad"

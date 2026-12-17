@@ -5,7 +5,7 @@
 set -uo pipefail
 cd "$(dirname "$0")/../.."
 export MSYS_NO_PATHCONV=1 CMS_TEST_IMAGE="${CMS_TEST_IMAGE:-recipes-cms:v6qa}"
-N="${1:-1}"; D="qa-output/zd-clean/run$N"; rm -rf "$D"; mkdir -p "$D"; W=$(cygpath -m "$(pwd)")
+N="${1:-1}"; D="qa-output/zd-clean/run$N"; rm -rf "$D"; mkdir -p "$D"; W=$(cygpath -m "$(pwd)" 2>/dev/null || pwd)
 step() { # лента, име, команда…
   local lane=$1 name=$2; shift 2; local t=$(date +%s)
   "$@" > "$D/$name.log" 2>&1; local rc=$?

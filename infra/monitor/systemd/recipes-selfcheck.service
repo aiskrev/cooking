@@ -1,0 +1,8 @@
+[Unit]
+Description=Recipe site self-check (pages, containers, last publish, backup age)
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/recipes-selfcheck
+TimeoutStartSec=5min

@@ -1,0 +1,53 @@
+# Проверки при всяка заявка за сливане: тестове, рецепти, превод, Caddy, самопроверка и пробно публикуване с малък набор рецепти.
+# Същите проверки минават и преди Release (workflow_call). Браузърните сценарии са в e2e.yml.
+# За да спира сливането, „Тестове и пробно публикуване“ се отбелязва като задължителна проверка в правилата за main.
+name: Checks
+
+on:
+  pull_request:
+    paths-ignore: ['docs/**']
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    name: Тестове и пробно публикуване
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      CMS_TEST_IMAGE: recipes-cms:ci
+    steps:
+      - uses: actions/checkout@v5
+      - uses: docker/setup-buildx-action@v3
+      - name: Сглоби образа за проверки
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          target: cms
+          load: true
+          tags: recipes-cms:ci
+          cache-from: type=gha,scope=cms
+          cache-to: type=gha,mode=max,scope=cms
+      - name: Тестове на администрацията
+        run: bash tools/run-cms-tests.sh
+      - name: Тестове на сайта
+        run: docker run --rm -v "$PWD/tests:/app/tests:ro" -v "$PWD/src/content/recipes:/app/src/content/recipes:ro" -w /app recipes-cms:ci sh -c 'node --test tests/*.test.mjs'
+      - name: Рецепти, превод и език
+        run: |
+          docker run --rm -v "$PWD/src/content/recipes:/app/src/content/recipes:ro" -w /app recipes-cms:ci \
+            sh -c 'node scripts/validate-recipes.mjs && node scripts/translations.mjs check && node scripts/check-language-style.mjs'
+      - name: Заглавки на Caddy
+        run: bash tools/qa/caddy-cache.sh
+      - name: Скриптове за сървъра
+        run: |
+          bash -n infra/backup/recipes-backup infra/backup/recipes-backup-pull infra/monitor/recipes-selfcheck
+          bash infra/monitor/test.sh
+      - name: Пробно публикуване
+        run: bash tools/ci/mini-publish.sh
