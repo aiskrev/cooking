@@ -20,6 +20,7 @@ MIN_FREE_MB=${MIN_FREE_MB:-3000}
 
 say() { echo "$(date -u +%FT%TZ) $*"; }
 umask 027
+install -d -m 0710 -o root -g "$GROUP" "$(dirname "$OFFSITE_DIR")"   # иначе umask затваря пътя за acsbackup
 install -d -m 0750 -o root -g "$GROUP" "$OFFSITE_DIR"
 free=$(df --output=avail -m "$OFFSITE_DIR" | tail -n 1 | tr -dc '0-9')
 [ "$free" -ge "$MIN_FREE_MB" ] || { say "СПРЯНО: само ${free} MB свободни" >&2; exit 1; }
