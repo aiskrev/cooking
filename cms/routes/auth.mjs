@@ -2,10 +2,10 @@
 import { bodyLimit } from 'hono/body-limit';
 import { esc } from '../lib/util.mjs';
 import { loginLayout } from '../views/ui.mjs';
-import { clientIp, originOk, readSessionToken, setSessionCookie, clearSessionCookie, getCookie, setCookie, isHttps, safeEq } from '../lib/http.mjs';
+import { clientIp, originOk, readSessionToken, setSessionCookie, clearSessionCookie, readDevice, setDeviceCookie, getCookie, setCookie, isHttps, safeEq } from '../lib/http.mjs';
 import { randomToken } from '../lib/crypto.mjs';
 import { cfAccessSettings } from '../lib/cfaccess.mjs';
-import { attemptLogin, createSession, getSession, destroySession, csrfOk, checkSecondFactor, lockedUntil, recordFailure, clearFailures } from '../lib/auth.mjs';
+import { attemptLogin, createSession, getSession, destroySession, csrfOk, checkSecondFactor, lockedUntil, recordFailure, clearFailures, issueDevice, sourceKey } from '../lib/auth.mjs';
 
 const safeNext = (n) => (typeof n === 'string' && n.startsWith('/admin') && !n.startsWith('//') && !/[\r\n\\]/.test(n) ? n : '/admin');
 
@@ -47,7 +47,7 @@ export function registerAuthRoutes(app, ctx) {
     if (!originOk(ctx, c)) return again(403, 'Заявката е от друг произход.');
     const cookieToken = getCookie(c, 'rlc');
     if (!cookieToken || !safeEq(cookieToken, String(form._csrf || ''))) return again(403, 'Формата е изтекла. Опитайте отново.');
-    const r = await attemptLogin(ctx, { email: form.email, password: form.password, ip });
+    const r = await attemptLogin(ctx, { email: form.email, password: form.password, ip, device: readDevice(c) });
     if (r.locked) {
       const min = Math.max(1, Math.ceil((r.until - Date.now()) / 60000));
       return again(429, `Твърде много неуспешни опити. Опитайте отново след ${min} мин.`);
@@ -66,6 +66,7 @@ export function registerAuthRoutes(app, ctx) {
       return c.redirect('/admin/login/mfa?next=' + encodeURIComponent(next));
     }
     setSessionCookie(ctx, c, createSession(ctx, user, { ip, ua: c.req.header('user-agent') }));
+    setDeviceCookie(ctx, c, issueDevice(ctx, user));
     ctx.audit(user.email, 'login.ok', null, null, ip);
     return c.redirect(next);
   });
@@ -98,7 +99,8 @@ ${error ? `<div class="notice bad" role="alert">${esc(error)}</div>` : ''}
     const form = await c.req.parseBody();
     const next = safeNext(form.next);
     if (!originOk(ctx, c) || !csrfOk(s, form._csrf)) return c.html(mfaForm(s.csrf_token, 'Заявката е невалидна. Опитайте отново.', next), 403);
-    const keys = ['mfa:' + s.user_id, 'ip:' + ctx.ipHash(ip)];
+    const user = ctx.db.get('SELECT * FROM admin_users WHERE id = ?', s.user_id);
+    const keys = ['mfa:' + s.user_id, sourceKey(ctx, { user, ip, device: readDevice(c) }).key];
     const lock = lockedUntil(ctx, keys);
     if (lock) return c.html(mfaForm(s.csrf_token, `Твърде много опити. Опитайте след ${Math.ceil((lock - Date.now()) / 60000)} мин.`, next), 429);
     if (!checkSecondFactor(ctx, s.user_id, form.code)) {
@@ -108,8 +110,8 @@ ${error ? `<div class="notice bad" role="alert">${esc(error)}</div>` : ''}
     }
     clearFailures(ctx, keys[0]);
     destroySession(ctx, token); // нова пълна сесия (ротация)
-    const user = ctx.db.get('SELECT * FROM admin_users WHERE id = ?', s.user_id);
     setSessionCookie(ctx, c, createSession(ctx, user, { ip, ua: c.req.header('user-agent') }));
+    setDeviceCookie(ctx, c, issueDevice(ctx, user));
     ctx.audit(user.email, 'login.ok', null, { mfa: true }, ip);
     return c.redirect(next);
   });

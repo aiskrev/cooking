@@ -36,7 +36,11 @@ export function lockedUntil(ctx, keys) {
 }
 
 export function recordFailure(ctx, key) {
-  const { maxFailures, windowMs, baseLockMs, maxLockMs } = ctx.config.login;
+  const { windowMs, baseLockMs, emailMaxFailures } = ctx.config.login;
+  // Имейлът е общ за всички адреси: прагът е висок и заключването не нараства, иначе чужди опити държат собственика отвън.
+  const shared = /^(m-)?email:/.test(key);
+  const maxFailures = shared ? emailMaxFailures : ctx.config.login.maxFailures;
+  const maxLockMs = shared ? baseLockMs : ctx.config.login.maxLockMs;
   const t = Date.now();
   ctx.db.tx(() => {
     const r = ctx.db.get('SELECT * FROM login_attempts WHERE key = ?', key);
@@ -53,23 +57,43 @@ export function recordFailure(ctx, key) {
 }
 export const clearFailures = (ctx, key) => ctx.db.run('DELETE FROM login_attempts WHERE key = ?', key);
 
+// ---------- Познато устройство ----------
+// След пълен вход (с втория фактор, ако има) браузърът получава подписан код. Опитите от такова устройство се броят отделно,
+// затова чужди грешни пароли не го заключват. Кодът не дава вход: паролата и вторият фактор се искат както винаги.
+const deviceMac = (ctx, user, id, until) => hmac(ctx.secret, ['device', user.id, id, until, sha256(user.password_hash)].join(':')); // нова парола = непознато устройство
+export function issueDevice(ctx, user) {
+  const id = randomToken(12);
+  const until = Date.now() + ctx.config.login.deviceMs;
+  return [id, until, deviceMac(ctx, user, id, until)].join('.');
+}
+export function deviceId(ctx, user, value) {
+  const [id, until, mac] = String(value || '').split('.');
+  return user && id && mac && Number(until) > Date.now() && safeEq(mac, deviceMac(ctx, user, id, until)) ? id : null;
+}
+/** Броячът за опитите: познатото устройство има свой, всички останали се броят по адрес. */
+export function sourceKey(ctx, { user, ip, device }) {
+  const id = deviceId(ctx, user, device);
+  return id ? { key: 'device:' + user.id + ':' + id, known: true } : { key: 'ip:' + ctx.ipHash(ip), known: false };
+}
+
 /** Проверка на имейл и парола. Не разкрива дали имейлът съществува. */
-export async function attemptLogin(ctx, { email, password, ip }) {
+export async function attemptLogin(ctx, { email, password, ip, device }) {
   const emailNorm = String(email || '').trim().toLowerCase();
-  const ipKey = 'ip:' + ctx.ipHash(ip);
-  const emailKey = 'email:' + sha256(emailNorm).slice(0, 24);
-  const lock = lockedUntil(ctx, [ipKey, emailKey]);
-  if (lock) return { ok: false, locked: true, until: lock };
   const user = emailNorm ? ctx.db.get('SELECT * FROM admin_users WHERE email = ?', emailNorm) : null;
+  const source = sourceKey(ctx, { user, ip, device });
+  const emailKey = 'email:' + sha256(emailNorm).slice(0, 24);
+  const keys = source.known ? [source.key] : [source.key, emailKey];
+  const lock = lockedUntil(ctx, keys);
+  if (lock) return { ok: false, locked: true, until: lock };
   let valid = user ? await verifyPassword(user.password_hash, String(password || '')) : (await dummyVerify(String(password || '')), false);
   if (valid && user.status !== 'active') valid = false; // изключен акаунт: същият отговор като при грешна парола
   if (!valid) {
-    recordFailure(ctx, ipKey); recordFailure(ctx, emailKey);
+    keys.forEach((k) => recordFailure(ctx, k));
     ctx.audit(emailNorm || 'неизвестен', 'login.failed', null, null, ip);
-    const again = lockedUntil(ctx, [ipKey, emailKey]);
+    const again = lockedUntil(ctx, keys);
     return again ? { ok: false, locked: true, until: again } : { ok: false };
   }
-  clearFailures(ctx, emailKey);
+  clearFailures(ctx, source.known ? source.key : emailKey);
   return { ok: true, user };
 }
 

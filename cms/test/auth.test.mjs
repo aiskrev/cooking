@@ -37,17 +37,15 @@ test('вход: грешна парола, непознат имейл и зак
   assert.equal(r.locked, true, 'след 5 неуспешни опита има заключване');
   const ok = await A.attemptLogin(ctx, { email: 'owner@example.invalid', password: 'Силна-парола-2026!', ip });
   assert.equal(ok.locked, true, 'и вярната парола е отказана по време на заключването');
-  const other5 = await A.attemptLogin(ctx, { email: 'owner@example.invalid', password: 'грешна-5', ip: '198.51.100.7' });
-  assert.equal(other5.locked, true, 'петият неуспех по имейл (от друг адрес) също заключва');
   const other = await A.attemptLogin(ctx, { email: 'owner@example.invalid', password: 'Силна-парола-2026!', ip: '198.51.100.7' });
-  assert.equal(other.locked, true, 'заключването по имейл важи и за вярна парола от друг адрес');
+  assert.equal(other.ok, true, 'грешните опити от един адрес не заключват собственика от друг');
   ctx.db.run('DELETE FROM login_attempts');
   assert.equal((await A.attemptLogin(ctx, { email: 'owner@example.invalid', password: 'Силна-парола-2026!', ip })).ok, true);
 });
 
 test('заключването нараства при повторение', async () => {
   ctx.db.run('DELETE FROM login_attempts');
-  const key = 'email:test';
+  const key = 'ip:test';
   for (let i = 0; i < 5; i++) A.recordFailure(ctx, key);
   const first = ctx.db.get('SELECT * FROM login_attempts WHERE key = ?', key);
   ctx.db.run('UPDATE login_attempts SET locked_until = 0 WHERE key = ?', key);

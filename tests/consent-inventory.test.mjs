@@ -30,7 +30,7 @@ test('всеки запис в браузъра, който кодът прав�
 test('всяка бисквитка, която кодът задава, е описана', () => {
   const consts = { 'SESSION_COOKIE(secure)': '__Host-rsid', 'MEMBER_COOKIE(secure)': '__Host-msid' };
   const found = code.flatMap(([f, s]) => [...s.matchAll(/(?<!function )\bsetCookie\(c, ([^,]+),/g)].map((m) => [f, m[1].replace(/^'|'$/g, '')]));
-  assert.deepEqual([...new Set(found.map(([, n]) => consts[n] ?? n))].sort(), ['__Host-msid', '__Host-rsid', 'mstate', 'rlc']);
+  assert.deepEqual([...new Set(found.map(([, n]) => consts[n] ?? n))].sort(), ['__Host-msid', '__Host-rsid', 'mstate', 'rdev', 'rlc']);
   for (const [f, n] of found) assert.ok(known('cookie', consts[n] ?? n), `${f}: ${n}`);
   // document.cookie се пише само при чистене на незадължителни бисквитки
   for (const [f, s] of code) if (/document\.cookie\s*=/.test(s)) assert.equal(f, 'src/lib/consent/manager.ts');
