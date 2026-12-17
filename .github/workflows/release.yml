@@ -34,38 +34,8 @@ concurrency:
 
 jobs:
   checks:
-    name: Проверки (тестове на администрацията + валидиране на рецептите)
-    runs-on: ubuntu-24.04
-    timeout-minutes: 40
-    steps:
-      - uses: actions/checkout@v5
-      - uses: docker/setup-buildx-action@v3
-      - name: Сглоби образа за проверки
-        uses: docker/build-push-action@v6
-        with:
-          context: .
-          target: cms
-          load: true
-          tags: recipes-cms:ci
-          cache-from: type=gha,scope=cms
-          cache-to: type=gha,mode=max,scope=cms
-      - name: Тестове на администрацията
-        env:
-          CMS_TEST_IMAGE: recipes-cms:ci
-        run: bash tools/run-cms-tests.sh
-      - name: Тестове на сменящите се рецепти на началната страница
-        run: |
-          docker run --rm \
-            -v "$PWD/src/lib:/app/src/lib:ro" -v "$PWD/tests:/app/tests:ro" \
-            -w /app recipes-cms:ci node --test tests/hero-rotation.test.mjs tests/featured-rotation.test.mjs
-      - name: Защита на текста в страниците
-        run: docker run --rm -v "$PWD/src:/app/src:ro" -v "$PWD/tests:/app/tests:ro" -w /app recipes-cms:ci node --test tests/json-in-script.test.mjs
-      - name: Валидиране на рецептите
-        run: |
-          docker run --rm \
-            -v "$PWD/src/content/recipes:/app/src/content/recipes:ro" \
-            -v "$PWD/src/assets/site:/app/src/assets/site:ro" \
-            -w /app recipes-cms:ci node scripts/validate-recipes.mjs
+    name: Проверки
+    uses: ./.github/workflows/checks.yml
 
   image:
     name: Образ в GHCR
