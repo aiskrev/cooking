@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { site, siteText, copyrightHolder } from '../site.config';
 import { exploreItems } from '../lib/discovery';
+import { jsonForScript } from '../lib/text';
 import { setup } from '../lib/consent/registry';
 import CookieNotice from '../components/consent/CookieNotice.astro';
 import ConsentManager from '../components/consent/ConsentManager.astro';
@@ -87,7 +88,7 @@ switchTo[other] = switchHref;
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage.url} />
 
-    {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    {jsonLd && <script is:inline type="application/ld+json" set:html={jsonForScript(jsonLd)} />}
     <script is:inline>
       try {
         var t = localStorage.getItem('theme');

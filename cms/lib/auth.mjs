@@ -131,24 +131,43 @@ export function csrfOk(session, supplied) {
 // ---------- Двустепенна защита (TOTP) и кодове за възстановяване ----------
 const recoveryHash = (ctx, code) => hmac(ctx.secret, 'recovery:' + code.replace(/[^a-z0-9]/gi, '').toLowerCase());
 
+// Новият ключ чака потвърждение само в паметта на процеса: старият втори фактор важи, докато новият не е доказан с код.
+const PENDING_TTL = 10 * 60e3;
+const pendingOf = (ctx) => (ctx.pendingTotp ??= new Map());
+
 export function startTotpSetup(ctx, user) {
   const secret = newTotpSecret();
-  ctx.db.run('UPDATE admin_users SET totp_secret = ?, totp_enabled = 0, totp_last_step = 0 WHERE id = ?', encrypt(ctx.secret, secret), user.id);
+  pendingOf(ctx).set(user.id, { secret, at: Date.now() });
   return { secret, uri: otpauthUri(user.email, secret) };
 }
 
 export function enableTotp(ctx, userId, code) {
-  const u = ctx.db.get('SELECT * FROM admin_users WHERE id = ?', userId);
-  if (!u?.totp_secret) return { ok: false };
-  const step = verifyTotp(decrypt(ctx.secret, u.totp_secret), code);
+  const pending = pendingOf(ctx).get(userId);
+  if (!pending || Date.now() - pending.at > PENDING_TTL) { pendingOf(ctx).delete(userId); return { ok: false, expired: true }; }
+  const step = verifyTotp(pending.secret, code);
   if (!step) return { ok: false };
   const codes = Array.from({ length: 8 }, () => { const r = randomToken(6).toLowerCase().replace(/[^a-z0-9]/g, 'x').slice(0, 8); return r.slice(0, 4) + '-' + r.slice(4, 8); });
   ctx.db.tx(() => {
-    ctx.db.run('UPDATE admin_users SET totp_enabled = 1, totp_last_step = ? WHERE id = ?', step, userId);
+    ctx.db.run('UPDATE admin_users SET totp_secret = ?, totp_enabled = 1, totp_last_step = ? WHERE id = ?', encrypt(ctx.secret, pending.secret), step, userId);
     ctx.db.run('DELETE FROM recovery_codes WHERE user_id = ?', userId);
     for (const c of codes) ctx.db.run('INSERT INTO recovery_codes (user_id, code_hash) VALUES (?, ?)', userId, recoveryHash(ctx, c));
   });
+  pendingOf(ctx).delete(userId);
   return { ok: true, codes };
+}
+
+/** Парола и текущ втори фактор преди смяна или изключване на защитата. Опитите се броят отделно от тези за вход. */
+export async function reauthenticate(ctx, userId, { password, code }) {
+  const key = 'reauth:' + userId;
+  const until = lockedUntil(ctx, [key]);
+  if (until) return { ok: false, status: 429, error: `Твърде много неуспешни опити. Опитайте отново след ${Math.max(1, Math.ceil((until - Date.now()) / 60000))} мин.` };
+  const u = ctx.db.get('SELECT * FROM admin_users WHERE id = ?', userId);
+  if (!u || !(await verifyPassword(u.password_hash, String(password ?? ''))) || !checkSecondFactor(ctx, userId, code)) {
+    recordFailure(ctx, key);
+    return { ok: false, status: 422, error: 'Паролата или кодът не са верни.' };
+  }
+  clearFailures(ctx, key);
+  return { ok: true };
 }
 
 /** Код от приложението или еднократен код за възстановяване. */
@@ -170,6 +189,7 @@ export function checkSecondFactor(ctx, userId, input) {
 }
 
 export function disableTotp(ctx, userId) {
+  pendingOf(ctx).delete(userId);
   ctx.db.tx(() => {
     ctx.db.run('UPDATE admin_users SET totp_secret = NULL, totp_enabled = 0, totp_last_step = 0 WHERE id = ?', userId);
     ctx.db.run('DELETE FROM recovery_codes WHERE user_id = ?', userId);

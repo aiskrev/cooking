@@ -1,0 +1,11 @@
+[Unit]
+Description=Recipe site backup (encrypted, for the owner's laptop)
+Requires=docker.service
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/recipes-backup
+Nice=10
+IOSchedulingClass=idle
+TimeoutStartSec=1h

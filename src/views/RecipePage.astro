@@ -9,7 +9,7 @@ import RecipeTools from '../components/RecipeTools.astro';
 import Community from '../components/Community.astro';
 import { getRecipes, getPhotos, getRelated, categoryName, type Photo as PhotoT, type Recipe } from '../lib/recipes';
 import { ogImage, schemaImages, stepImageUrl, thumbUrl } from '../lib/images';
-import { isoDuration, slugify } from '../lib/text';
+import { isoDuration, jsonForScript, slugify } from '../lib/text';
 import { siteText, authorName } from '../site.config';
 import { href, t, tn, formatMinutes, formatDate, portionsLabel, localeInfo, termLabel, type Locale } from '../i18n';
 import { ingredientLine, type Ing } from '../i18n/ingredients';
@@ -326,7 +326,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
 
   <Community locale={locale} slug={recipe.id} title={d.title} />
 
-  <script type="application/json" id="cook-data" set:html={JSON.stringify({ title: d.title, steps: cookData })} />
-  <script type="application/json" id="ing-data" set:html={JSON.stringify(ingData)} />
+  <script type="application/json" id="cook-data" set:html={jsonForScript({ title: d.title, steps: cookData })} />
+  <script type="application/json" id="ing-data" set:html={jsonForScript(ingData)} />
   <Lightbox />
 </Base>

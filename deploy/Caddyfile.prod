@@ -38,6 +38,14 @@
 	# Администрация и API (/admin е недостъпен отвън – блокира се в Caddy на хоста; отваря се само през SSH тунел)
 	@cms path /admin /admin/* /api/*
 	handle @cms {
+		# голямо тяло се спира още тук; качването на снимки и ZIP е до 150 MB (cms/lib/config.mjs)
+		@login path /admin/login /admin/login/* /admin/logout
+		request_body @login {
+			max_size 16KB
+		}
+		request_body {
+			max_size 160MB
+		}
 		reverse_proxy cms:3000
 	}
 

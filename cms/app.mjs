@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { Hono } from 'hono';
+import { bodyLimit } from 'hono/body-limit';
 import { serveStatic } from '@hono/node-server/serve-static';
 import { clientIp, deleteCookie, getCookie, isHttps, originOk, securityHeaders, readSessionToken, UNSAFE } from './lib/http.mjs';
 import { getSession, csrfOk } from './lib/auth.mjs';
@@ -24,6 +25,11 @@ import { registerPhotoOps } from './routes/photos.mjs';
 
 export function createApp(ctx) {
   const app = new Hono();
+  // Обща горна граница на тялото; отделните маршрути имат и по-малки. Без нея една заявка може да изчерпи паметта.
+  const tooLarge = (c) => c.json({ error: 'Заявката е твърде голяма.' }, 413);
+  const formBody = bodyLimit({ maxSize: 64 * 1024, onError: tooLarge });
+  const jsonBody = bodyLimit({ maxSize: 6 * 1024 * 1024, onError: tooLarge });
+  const uploadBody = bodyLimit({ maxSize: ctx.config.upload.maxBatchBytes + 1024 * 1024, onError: tooLarge });
 
   app.use('*', async (c, next) => {
     const p = c.req.path;
@@ -77,7 +83,10 @@ export function createApp(ctx) {
     if (UNSAFE.has(c.req.method)) {
       if (!originOk(ctx, c)) return deny(403, 'Заявката е от друг произход.');
       let token = c.req.header('x-csrf-token');
-      if (!token && (c.req.header('content-type') || '').startsWith('application/x-www-form-urlencoded')) token = (await c.req.parseBody())._csrf;
+      if (!token && (c.req.header('content-type') || '').startsWith('application/x-www-form-urlencoded')) {
+        const over = await formBody(c, async () => { token = (await c.req.parseBody())._csrf; });
+        if (over) return over;
+      }
       if (!csrfOk(session, token)) return deny(403, 'Невалиден или липсващ CSRF токен. Презаредете страницата.');
     }
     if (cf && ctx.config.cfAccess.bindEmail && (!c.get('cfEmail') || c.get('cfEmail') !== session.email)) return deny(403, 'Идентичността от Cloudflare Access не съвпада с акаунта.');
@@ -97,6 +106,9 @@ export function createApp(ctx) {
     }
     return next();
   });
+
+  // след проверката на сесията: само влезли администратори стигат до четене на големи тела
+  app.use('/admin/api/*', (c, next) => ((c.req.header('content-type') || '').startsWith('multipart/form-data') ? uploadBody : jsonBody)(c, next));
 
   registerAuthRoutes(app, ctx);
   registerLifecycle(app, ctx); // V6: списък на рецептите, кошче, масови действия, център за публикуване (преди страниците)

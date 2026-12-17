@@ -3,6 +3,7 @@
 // Правата се проверяват на сървъра при всяка заявка (/api/mod/*); страницата само показва резултата.
 import Base from '../layouts/Base.astro';
 import { getRecipes } from '../lib/recipes';
+import { jsonForScript } from '../lib/text';
 import { href, t, type Locale } from '../i18n';
 
 interface Props { locale: Locale }
@@ -53,7 +54,7 @@ const views = [['pending', 'mod.pending'], ['reported', 'mod.reported'], ['hidde
       </section>
     </div>
   </div>
-  <script type="application/json" id="recipe-index" set:html={JSON.stringify(recipes).replace(/</g, '\\u003c')} />
+  <script type="application/json" id="recipe-index" set:html={jsonForScript(recipes)} />
 </Base>
 
 <script>
