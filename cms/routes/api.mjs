@@ -8,7 +8,7 @@ import {
 import { processUpload, trashPhoto, restoreFromTrash, applyCrop, applyRotation } from '../lib/media.mjs';
 import { startBuild, activateRelease, runningJob, readLogTail } from '../lib/publish.mjs';
 import { moderate, adminReply, blockActorOf, unblockActor, dismissReports, setRatingStatus } from '../lib/community.mjs';
-import { startTotpSetup, enableTotp, disableTotp, changePassword, verifyPassword, destroyOtherSessions, checkSecondFactor } from '../lib/auth.mjs';
+import { startTotpSetup, enableTotp, disableTotp, changePassword, destroyOtherSessions, reauthenticate } from '../lib/auth.mjs';
 import { slugify, moveSync } from '../lib/util.mjs';
 import { renameCategory } from '../lib/categories.mjs';
 import { photoModel, applyLayout, layoutFromRevision, layoutRevisions } from '../lib/photos.mjs';
@@ -439,18 +439,31 @@ export function registerApi(app, ctx) {
   });
 
   // ---- Настройки: двустепенна защита, парола, резервно копие ----
-  app.post(`${A}/mfa/setup`, (c) => { const r = startTotpSetup(ctx, ctx.db.get('SELECT * FROM admin_users WHERE id = ?', who(c).id)); return c.json({ ...r, qr: qrSvg(r.uri) }); });
+  app.post(`${A}/mfa/setup`, async (c) => {
+    const u = ctx.db.get('SELECT * FROM admin_users WHERE id = ?', who(c).id);
+    // включената защита се сменя само с паролата и текущия код: отворена сесия не стига
+    if (u.totp_enabled) {
+      const input = await json(c);
+      const ok = await reauthenticate(ctx, u.id, { password: input?.password, code: input?.code });
+      if (!ok.ok) { ctx.audit(u.email, 'mfa.reauth_failed', 'setup', null, c.get('ip')); return err(c, ok.status, ok.error); }
+    }
+    const r = startTotpSetup(ctx, u);
+    ctx.audit(u.email, 'mfa.setup', u.totp_enabled ? 'replace' : 'first', null, c.get('ip'));
+    return c.json({ ...r, qr: qrSvg(r.uri) });
+  });
   app.post(`${A}/mfa/enable`, async (c) => {
     const input = await json(c);
     const r = enableTotp(ctx, who(c).id, input?.code);
-    if (!r.ok) return err(c, 422, 'Кодът не е верен.');
-    ctx.audit(who(c).email, 'mfa.enabled', null, null, c.get('ip'));
+    if (!r.ok) return err(c, 422, r.expired ? 'Настройката е изтекла. Започнете отначало.' : 'Кодът не е верен.');
+    destroyOtherSessions(ctx, who(c).id, c.get('session').id);
+    ctx.audit(who(c).email, 'mfa.enabled', who(c).totp_enabled ? 'replace' : 'first', null, c.get('ip'));
     return c.json({ ok: true, codes: r.codes });
   });
   app.post(`${A}/mfa/disable`, async (c) => {
     const input = await json(c);
     const u = ctx.db.get('SELECT * FROM admin_users WHERE id = ?', who(c).id);
-    if (!(await verifyPassword(u.password_hash, String(input?.password ?? ''))) || !checkSecondFactor(ctx, u.id, input?.code)) return err(c, 422, 'Паролата или кодът не са верни.');
+    const ok = await reauthenticate(ctx, u.id, { password: input?.password, code: input?.code });
+    if (!ok.ok) { ctx.audit(u.email, 'mfa.reauth_failed', 'disable', null, c.get('ip')); return err(c, ok.status, ok.error); }
     disableTotp(ctx, u.id);
     ctx.audit(u.email, 'mfa.disabled', null, null, c.get('ip'));
     return c.json({ ok: true });

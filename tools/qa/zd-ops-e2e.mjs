@@ -133,8 +133,8 @@ await section('04 двустепенна защита и вход с код', as
   await login(p, { email: 'qa-moderator@example.invalid' });
   await go(p, '/admin/settings');
   await p.locator('[data-mfa-start]').click();
-  const secret = (await p.locator('#mfa-box code.nowrap').innerText()).trim();
-  const enabledStep = Math.floor(Date.now() / 30000);
+  let secret = (await p.locator('#mfa-box code.nowrap').innerText()).trim();
+  let enabledStep = Math.floor(Date.now() / 30000);
   await p.locator('#mfa-code').fill('000000');
   await p.getByRole('button', { name: 'Включи защитата' }).click();
   expect(await toastOn(p, /код|Код|невалид/i), 'грешен код дава видима грешка');
@@ -156,6 +156,27 @@ await section('04 двустепенна защита и вход с код', as
   await q.fill('#code', recovery[0]); await Promise.all([q.waitForLoadState('load'), q.click('button[type=submit]')]);
   expect(!q.url().includes('/admin/login'), 'код за възстановяване пуска');
   await go(q, '/admin/settings');
+  // ново устройство: иска паролата и стар код; старият ключ важи до потвърждението
+  const replace = q.locator('form[data-mfa-replace]');
+  await replace.locator('[name=password]').fill('грешна-парола-1');
+  await replace.locator('[name=code]').fill(recovery[1]);
+  await replace.locator('[type=submit]').click();
+  expect(await toastOn(q, /не са верни/), 'смяна на устройството с грешна парола се отказва');
+  expect(!(await q.locator('#mfa-box code.nowrap').count()), 'без парола не се показва нов ключ');
+  await replace.locator('[name=password]').fill(PW);
+  await replace.locator('[type=submit]').click();
+  await q.locator('#mfa-code').waitFor({ timeout: 8000 });
+  const next = (await q.locator('#mfa-box code.nowrap').innerText()).trim();
+  await q.locator('#mfa-code').fill(totp(secret, next === secret ? 0 : 5));
+  await q.getByRole('button', { name: 'Включи защитата' }).click();
+  expect(await toastOn(q, /не е верен/), 'новото устройство се приема само със свой код');
+  enabledStep = Math.floor(Date.now() / 30000);
+  await q.locator('#mfa-code').fill(totp(next));
+  await q.getByRole('button', { name: 'Включи защитата' }).click();
+  const fresh2 = q.locator('#mfa-box li code'); await fresh2.first().waitFor({ timeout: 8000 });
+  expect(!(await fresh2.allInnerTexts()).map((x) => x.trim()).includes(recovery[2]), 'кодовете за възстановяване са нови');
+  await q.getByRole('button', { name: 'Записах ги' }).click(); await q.waitForLoadState('load');
+  secret = next;
   const form = q.locator('form[action="/admin/api/mfa/disable"]');
   await form.locator('[name=password]').fill(PW);
   await form.locator('[name=code]').fill(recovery[0]);
@@ -236,7 +257,7 @@ await section('06 избор в списъка, отговор на комент
 
 const bad = [...page.problems, ...editor.page.problems].filter((p) => !/404|woff2|favicon|Cross-Origin-Opener-Policy|Failed to load resource/i.test(p));
 expect(bad.length === 0, 'няма неочаквани грешки в конзолата' + (bad.length ? ': ' + bad.slice(0, 3).join(' | ') : ''));
-expectApiErrors([/^422 POST \/admin\/api\/mfa\/(enable|disable)$/]);
+expectApiErrors([/^422 POST \/admin\/api\/mfa\/(setup|enable|disable)$/]);
 const failed = summary(`Процес, общност, защита, изпълнение ${RUN}`);
 fs.writeFileSync(`${OUT}/ops-run${RUN}.json`, JSON.stringify({ failed }, null, 1));
 await browser.close();

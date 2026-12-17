@@ -1,4 +1,5 @@
 // Вход и изход: парола (Argon2id), по желание втори фактор (TOTP / код за възстановяване), нова сесия след успешен вход.
+import { bodyLimit } from 'hono/body-limit';
 import { esc } from '../lib/util.mjs';
 import { loginLayout } from '../views/ui.mjs';
 import { clientIp, originOk, readSessionToken, setSessionCookie, clearSessionCookie, getCookie, setCookie, isHttps, safeEq } from '../lib/http.mjs';
@@ -25,6 +26,8 @@ ${error ? `<div class="notice bad" role="alert">${esc(error)}</div>` : ''}
 }
 
 export function registerAuthRoutes(app, ctx) {
+  // тези маршрути четат тялото преди вход, затова приемат само колкото е нужно за формата
+  const small = bodyLimit({ maxSize: 16 * 1024, onError: (c) => c.text('Заявката е твърде голяма.', 413) });
   const issueLoginCsrf = (c) => {
     const t = randomToken(24);
     setCookie(c, 'rlc', t, { httpOnly: true, sameSite: 'Strict', secure: isHttps(ctx, c), path: '/admin', maxAge: 3600 });
@@ -36,7 +39,7 @@ export function registerAuthRoutes(app, ctx) {
     return c.html(loginForm({ csrf: issueLoginCsrf(c), next: safeNext(c.req.query('next')) }));
   });
 
-  app.post('/admin/login', async (c) => {
+  app.post('/admin/login', small, async (c) => {
     const ip = clientIp(c);
     const form = await c.req.parseBody();
     const next = safeNext(form.next);
@@ -86,7 +89,7 @@ ${error ? `<div class="notice bad" role="alert">${esc(error)}</div>` : ''}
     return c.html(mfaForm(s.csrf_token, '', safeNext(c.req.query('next'))));
   });
 
-  app.post('/admin/login/mfa', async (c) => {
+  app.post('/admin/login/mfa', small, async (c) => {
     const ip = clientIp(c);
     const token = readSessionToken(c);
     const s = getSession(ctx, token);
@@ -111,7 +114,7 @@ ${error ? `<div class="notice bad" role="alert">${esc(error)}</div>` : ''}
     return c.redirect(next);
   });
 
-  app.post('/admin/logout', async (c) => {
+  app.post('/admin/logout', small, async (c) => {
     const token = readSessionToken(c);
     const s = getSession(ctx, token);
     const form = await c.req.parseBody();

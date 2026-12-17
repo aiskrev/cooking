@@ -3,6 +3,7 @@
 // Страницата е статична; данните идват от /api/account/* само след вход. Публични профили няма.
 import Base from '../layouts/Base.astro';
 import { getRecipes } from '../lib/recipes';
+import { jsonForScript } from '../lib/text';
 import { href, t, type Locale } from '../i18n';
 import { te } from '../i18n/ebag';
 import { ebagEnabled } from '../lib/features';
@@ -129,7 +130,7 @@ const sections = [
       </section>
     </div>
   </div>
-  <script type="application/json" id="recipe-index" set:html={JSON.stringify(recipes).replace(/</g, '\\u003c')} />
+  <script type="application/json" id="recipe-index" set:html={jsonForScript(recipes)} />
 </Base>
 
 <script>

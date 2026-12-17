@@ -1,0 +1,58 @@
+#!/usr/bin/env bash
+# Дневно шифровано копие на рецептите за изнасяне извън сървъра. Място: /usr/local/sbin/recipes-backup (root:root, 0755),
+# пуска се от recipes-backup.timer. Описание и възстановяване: docs/admin/10-BACKUP-RESTORE.md
+#
+#   rec-<време>.data.gpg   база, таен ключ, текстове и списък със SHA-256 на всички файлове (всеки ден)
+#   rec-<време>.files.gpg  само снимките, които още не са изнасяни (първият път – всички, около 1,2 GB)
+#
+# Пакетите са шифровани с публичния ключ на собственика. Частният е само на неговия лаптоп, затова сървърът не може да ги отвори.
+# recipes-backup --full започва отначало (всички снимки отново), например ако папката на лаптопа се загуби.
+set -euo pipefail
+
+COMPOSE_FILE=${COMPOSE_FILE:-/opt/recipes/docker-compose.prod.yml}
+PUBKEY=${PUBKEY:-/etc/acs-backup/offsite.pub.asc}
+OFFSITE_DIR=${OFFSITE_DIR:-/var/backups/recipes/offsite}
+GROUP=${OFFSITE_GROUP:-acsbackup}
+KEEP=${OFFSITE_KEEP:-14}
+STAMP=${STAMP:-/var/lib/recipes-offsite/last-pull}
+PULL_MAX_AGE_HOURS=${PULL_MAX_AGE_HOURS:-72}
+MIN_FREE_MB=${MIN_FREE_MB:-3000}
+
+say() { echo "$(date -u +%FT%TZ) $*"; }
+umask 027
+install -d -m 0710 -o root -g "$GROUP" "$(dirname "$OFFSITE_DIR")"   # иначе umask затваря пътя за acsbackup
+install -d -m 0750 -o root -g "$GROUP" "$OFFSITE_DIR"
+free=$(df --output=avail -m "$OFFSITE_DIR" | tail -n 1 | tr -dc '0-9')
+[ "$free" -ge "$MIN_FREE_MB" ] || { say "СПРЯНО: само ${free} MB свободни" >&2; exit 1; }
+
+cms=${CMS_CONTAINER:-$(docker compose -f "$COMPOSE_FILE" ps -q cms)}
+[ -n "$cms" ] || { say "СПРЯНО: услугата cms не работи" >&2; exit 1; }
+cli() { docker exec "$cms" node --disable-warning=ExperimentalWarning cms/cli.mjs "$@"; }
+
+gnupg_home=$(mktemp -d)
+trap 'rm -rf "$gnupg_home"; rm -f "$OFFSITE_DIR"/.rec-*.part; docker exec "$cms" rm -rf /data/offsite/stage || true' EXIT
+seal() { # tar от стандартния вход -> шифрован пакет с име $1
+  local part="$OFFSITE_DIR/.$1.part"
+  gpg --homedir "$gnupg_home" --batch --yes --quiet --trust-model always "${@:2}" --recipient-file "$PUBKEY" --output "$part" --encrypt
+  chgrp "$GROUP" "$part"; chmod 0640 "$part"
+  mv -f "$part" "$OFFSITE_DIR/$1"
+}
+
+[ "${1:-}" != --full ] || docker exec "$cms" rm -f /data/offsite/known-sha
+name="rec-$(date -u +%Y%m%d-%H%M%S)"
+cli offsite
+if docker exec "$cms" test -s /data/offsite/new-files; then
+  docker exec "$cms" tar -C / --verbatim-files-from -T /data/offsite/new-files -cf - | seal "$name.files.gpg" --compress-algo none
+fi
+docker exec "$cms" tar -C /data/offsite/stage -cf - . | seal "$name.data.gpg"
+cli offsite --done
+say "копие: $(cd "$OFFSITE_DIR" && ls -1s --block-size=M "$name".* | tr '\n' ' ')"
+
+# срок: последните $KEEP дневни пакета; снимките остават тук още 7 дни, след като лаптопът ги е взел
+ls -1t "$OFFSITE_DIR"/rec-*.data.gpg | tail -n +$((KEEP + 1)) | xargs -r rm -f
+if [ -f "$STAMP" ]; then
+  find "$OFFSITE_DIR" -maxdepth 1 -name 'rec-*.files.gpg' ! -newer "$STAMP" -mtime +7 -delete
+  # неуспешната услуга се вижда от acs-selfcheck, а оттам – от следенето на сайта
+  age=$(( ($(date +%s) - $(stat -c %Y "$STAMP")) / 3600 ))
+  [ "$age" -lt "$PULL_MAX_AGE_HOURS" ] || { say "ВНИМАНИЕ: лаптопът не е взимал копие от ${age} ч" >&2; exit 1; }
+fi

@@ -1,10 +1,15 @@
 // Настройка на двустепенна защита (TOTP): показва ключа, потвърждава с код и показва кодовете за възстановяване еднократно.
 import { api, toast, el } from '/admin/assets/admin.js';
 
-const start = document.querySelector('[data-mfa-start]');
-start?.addEventListener('click', async () => {
+document.querySelector('[data-mfa-start]')?.addEventListener('click', () => setup({}));
+// включена защита: смяната на устройството иска паролата и текущия код
+document.querySelector('[data-mfa-replace]')?.addEventListener('submit', (e) => {
+  e.preventDefault();
+  setup({ password: e.target.elements.password.value, code: e.target.elements.code.value });
+});
+async function setup(proof) {
   try {
-    const r = await api('/admin/api/mfa/setup', { json: {} });
+    const r = await api('/admin/api/mfa/setup', { json: proof });
     const box = document.getElementById('mfa-box');
     const code = el('input', { type: 'text', id: 'mfa-code', inputmode: 'numeric', autocomplete: 'one-time-code', required: true, maxlength: '7' });
     const qrBox = el('div', { class: 'qr', style: 'background:#fff;display:inline-block;padding:4px;border:1px solid #ccc;border-radius:6px;max-width:260px' });
@@ -33,7 +38,7 @@ start?.addEventListener('click', async () => {
     });
     code.focus();
   } catch (err) { toast(err.message, true); }
-});
+}
 
 // ---- Активни сесии ----
 const box = document.querySelector('[data-sessions]');

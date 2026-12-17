@@ -318,7 +318,12 @@ ${u.totp_enabled ? `<p>${badge('Включена', 'ok')} При вход се �
 <form data-json-form action="/admin/api/mfa/disable" data-success="Двустепенната защита е изключена." data-reload style="max-width:420px">
   <div class="field"><label for="dp">Парола</label><input id="dp" name="password" type="password" required autocomplete="current-password"></div>
   <div class="field"><label for="dc">Текущ код или код за възстановяване</label><input id="dc" name="code" type="text" required autocomplete="one-time-code"></div>
-  <button class="btn danger" type="submit">Изключи</button></form>`
+  <button class="btn danger" type="submit">Изключи</button></form>
+<h3>Ново устройство</h3><p class="muted small">Старото устройство работи, докато не потвърдите новото. Другите сесии се прекратяват.</p>
+<div id="mfa-box"><form data-mfa-replace style="max-width:420px">
+  <div class="field"><label for="rp">Парола</label><input id="rp" name="password" type="password" required autocomplete="current-password"></div>
+  <div class="field"><label for="rc">Код от старото устройство или код за възстановяване</label><input id="rc" name="code" type="text" required autocomplete="one-time-code"></div>
+  <button class="btn secondary" type="submit">Смени устройството</button></form></div>`
         : `<p>${badge('Изключена')} Препоръчва се за всеки достъп извън този компютър.</p><div id="mfa-box"><button type="button" class="btn secondary" data-mfa-start>Настрой двустепенна защита</button></div>`}</section>
 ${permissionsOf(c.get('user')).has('backup.create') ? `<section class="card"><h2>Резервно копие на базата</h2><p class="muted small">Копие на оценките, коментарите, потребителите и ревизиите (SQLite). Пълното резервно копие (с оригиналите и ключа) се прави с командата <code>cms:cli backup</code> – вижте docs/LOCAL_RUNBOOK.md.</p>
 <button type="button" class="btn secondary" data-api="/admin/api/backup">Направи копие сега</button>
