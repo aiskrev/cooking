@@ -121,7 +121,8 @@ if (hb && he) {
   if (manifest && HERO_ROTATION_ENABLED && !manifest.recipes.some((r) => r.id === hb.id)) fail(`статичната рецепта ${hb.id} не е в списъка`);
 }
 
-// 4) Плочките „Разгледайте по вид ястие“: BG и EN показват едни и същи рецепти, всяка е от вида си и връзката е към нея
+// 4) Плочките „Разгледайте по вид ястие“: BG и EN показват едни и същи рецепти, всяка е от вида си и връзката е към нея.
+//    Вид без нито една преведена рецепта не е в списъка: плочката му е само на български (src/i18n/policy.json го разрешава).
 const tilesOf = (loc, prefix) => {
   const file = path.join(dist, loc, 'index.html');
   if (!fs.existsSync(file)) return [];
@@ -133,7 +134,8 @@ const tilesOf = (loc, prefix) => {
 };
 if (manifest && HERO_ROTATION_ENABLED) {
   const tb = tilesOf('bg', '/bg/recepti/'), te = tilesOf('en', '/en/recipes/'), types = new Set(manifest.recipes.map((r) => r.type));
-  if (tb.join() !== te.join()) fail(`плочките по вид ястие се различават на двата езика: ${tb.join(' ')} | ${te.join(' ')}`);
+  const shared = (tiles) => tiles.filter((x) => types.has(x.slice(0, x.lastIndexOf(':')))).join(' ');
+  if (shared(tb) !== shared(te)) fail(`плочките по вид ястие се различават на двата езика: ${shared(tb)} | ${shared(te)}`);
   if (types.has(undefined)) fail('има рецепти без вид ястие в списъка');
   for (const type of types) if (!tb.some((x) => x.startsWith(`${type}:`))) fail(`няма плочка за вида „${type}“`);
 }
