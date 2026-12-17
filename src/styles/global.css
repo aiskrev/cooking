@@ -464,7 +464,7 @@ a:hover { text-decoration-thickness: 0.12em; }
 .ing-list li { border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent); }
 .ing-list li:last-child { border-bottom: 0; }
 .ing-list label { display: flex; gap: 0.7rem; align-items: flex-start; padding: 0.55rem 0; cursor: pointer; min-height: 44px; }
-.ing-check { width: 1.25rem; height: 1.25rem; margin-top: 0.2rem; flex: none; accent-color: var(--accent); cursor: pointer; }
+.ing-check { width: 1.5rem; height: 1.5rem; margin-top: 0.1rem; flex: none; accent-color: var(--accent); cursor: pointer; }
 .ing-text { transition: color var(--dur-base) var(--ease-out); }
 .ing-check:checked + .ing-text { text-decoration: line-through; text-decoration-color: var(--line-strong); color: var(--subtle); }
 .tools { margin-bottom: 0.75rem; padding-bottom: 0.9rem; border-bottom: 1px solid var(--line); }
@@ -542,9 +542,14 @@ a:hover { text-decoration-thickness: 0.12em; }
 .filters-bar { display: none; }
 /* Телефон и таблет: допълнителните филтри се сгъват (търсене и подредба остават видими) */
 @media (max-width: 899px) {
-  .filters-bar { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; grid-column: 1 / -1; }
+  .is-collapsible .filters-bar { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; grid-column: 1 / -1; }
   .filters.is-collapsible:not(.is-open) .f-field:not(.f-search):not(.f-sort) { display: none; }
   .filters.is-collapsible.is-open .f-field:not(.f-search) { animation: rise-in var(--dur-base) var(--ease-out) both; }
+}
+/* Същото състояние още преди скрипта да тръгне: иначе филтрите се сгъват пред очите и страницата подскача */
+@media (max-width: 899px) and (scripting: enabled) {
+  .filters-bar { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; grid-column: 1 / -1; }
+  .filters:not(.is-open) .f-field:not(.f-search):not(.f-sort) { display: none; }
 }
 .filters-toggle[aria-expanded='true'] { border-color: var(--text); }
 .filters-badge { display: inline-grid; place-items: center; min-width: 1.5rem; height: 1.5rem; padding: 0 0.35rem; border-radius: var(--radius-pill); background: var(--accent); color: var(--accent-text); font-size: 0.8rem; font-weight: 400; }
@@ -713,7 +718,12 @@ html.lb-open { overflow: hidden; }
 .search-filters[hidden], .search-filter[hidden] { display: none; }
 .result-meta { margin: 0 0 0.25rem; font-size: var(--fs-xs); font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--copper); }
 .filters-panel { margin: 0 0 1rem; }
-.filters-panel[hidden] { display: none; }
+/* Без JavaScript филтрите нямат стойности и не се показват; на телефон изглеждат сгънати още преди скрипта */
+@media (scripting: none) { .filters-panel { display: none; } }
+@media (max-width: 47.99rem) { .filters-panel:not([data-ready]) .search-filters { display: none; } }
+/* Мястото на резултатите се пази, докато се заредят: долният край на страницата не подскача */
+@media (scripting: enabled) { .results:not([data-ready]), .shop-list:not([data-ready]) { min-height: 100vh; } }
+.search-status, [data-status] { min-height: 1.65em; }
 .filters-panel > summary { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 1.1rem; margin-bottom: 0.75rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); font-weight: 400; cursor: pointer; list-style: none; transition: border-color var(--dur-fast) var(--ease-out); }
 .filters-panel > summary:hover { border-color: var(--text); }
 .filters-panel > summary::-webkit-details-marker { display: none; }

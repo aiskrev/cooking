@@ -18,13 +18,17 @@ export function registerProtection(app, ctx) {
   const err = (c, status, error, extra = {}) => c.json({ error, ...extra }, status);
   const who = (c) => c.get('user');
   const json = async (c) => { try { return await c.req.json(); } catch { return null; } };
-  const sel = (name, opts, cur, dis) => `<select name="${name}"${dis ? ' disabled' : ''}>${opts.map(([v, l]) => `<option value="${esc(v)}"${String(v) === String(cur) ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>`;
-  const num = (name, v, min, max, step, dis) => `<input type="number" name="${name}" value="${esc(v)}" min="${min}" max="${max}" step="${step}"${dis ? ' disabled' : ''}>`;
+  const sel = (name, opts, cur, dis) => `<select id="f-${name}" name="${name}"${dis ? ' disabled' : ''}>${opts.map(([v, l]) => `<option value="${esc(v)}"${String(v) === String(cur) ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select>`;
+  const num = (name, v, min, max, step, dis) => `<input type="number" id="f-${name}" name="${name}" value="${esc(v)}" min="${min}" max="${max}" step="${step}"${dis ? ' disabled' : ''}>`;
 
   // ---------- Настройки ----------
   app.get('/admin/media-protection', (c) => {
     const { settings: s, errors } = readProtection(ctx), can = permissionsOf(who(c)).has('settings.write'), d = !can;
-    const field = (label, control, hint = '') => `<div class="field"><label>${esc(label)}${hint ? ` <span class="muted small">${esc(hint)}</span>` : ''}</label>${control}</div>`;
+    // етикетът сочи полето си; за отметка (тя има собствен етикет) горният ред е само заглавие
+    const field = (label, control, hint = '') => {
+      const text = `${esc(label)}${hint ? ` <span class="muted small">${esc(hint)}</span>` : ''}`, name = /^<(?:input|select)\b[^>]*\bname="([^"]+)"/.exec(control)?.[1];
+      return name ? `<div class="field"><label for="f-${esc(name)}">${text}</label>${/^<\w+ [^>]*\bid="/.test(control) ? control : control.replace(/^<(input|select)/, `<$1 id="f-${esc(name)}"`)}</div>` : `<div class="field"><span class="label">${text}</span>${control}</div>`;
+    };
     const roles = roleList().map((r) => field(`Най-голяма дълга страна – ${r.label}`, `<input type="number" name="roleMax.${r.key}" value="${esc(s.roleMax[r.key])}" min="160" max="4096" step="10"${d ? ' disabled' : ''}>`, 'px, без увеличаване над оригинала')).join('');
     const body = `<div class="page-head"><h1>Защита на медията</h1></div>
 ${notice('', '<strong>Какво е това.</strong> Всяка публична снимка получава <em>видим знак, изпечен в пикселите</em> – така той остава и при сваляне, и при снимка на екрана. Оригиналите остават непроменени и не се публикуват. Промяната на тези настройки създава <strong>нови производни с нови адреси</strong> при следващото публикуване; не презаписва нищо. <strong>Не е гаранция:</strong> снимките не могат да бъдат „несваляеми“, а знакът може да се премахне с достатъчно редакция.')}
@@ -104,13 +108,14 @@ ${notice('', 'Знакът се нанася върху публичните п�
 <img id="wm-public" alt="Публичен вариант със знак (преглед)" style="max-width:100%;border-radius:8px" src="/admin/media/wm-preview/${esc(slug)}/${encodeURIComponent(file)}?role=hero"></section></div>
 <section class="card"><form data-wm-image data-slug="${esc(slug)}" data-file="${esc(file)}" style="max-width:640px">
 <div class="field"><label><input type="checkbox" name="custom"${Object.keys(ov).length ? ' checked' : ''}${can ? '' : ' disabled'}> Собствена настройка за тази снимка <span class="muted small">(иначе – глобалните настройки)</span></label></div>
-<div class="field"><label>Роля за прегледа</label>${roleSel}</div>
-<div class="field"><label>Позиция</label>${sel('position', ANCHORS.map((a) => [a, `${a} · ${POS_LABEL[a]}`]), ov.position ?? g.position, !can)}</div>
-<div class="field"><label>Мащаб</label>${num('scale', ov.scale ?? g.scale, 0.5, 2, 0.05, !can)}</div>
-<div class="field"><label>Непрозрачност</label>${num('opacity', ov.opacity ?? g.primaryOpacity, 0.05, 0.6, 0.01, !can)}</div>
-<div class="field"><label>Режим на цвета</label>${sel('mode', MODES.map((m) => [m, m === 'auto' ? 'автоматичен' : m === 'light' ? 'светъл' : 'тъмен']), ov.mode ?? g.mode, !can)}</div>
+<div class="field"><label for="f-role">Роля за прегледа</label>${roleSel}</div>
+<div class="field"><label for="f-position">Позиция</label>${sel('position', ANCHORS.map((a) => [a, `${a} · ${POS_LABEL[a]}`]), ov.position ?? g.position, !can)}</div>
+<div class="field"><label for="f-scale">Мащаб</label>${num('scale', ov.scale ?? g.scale, 0.5, 2, 0.05, !can)}</div>
+<div class="field"><label for="f-opacity">Непрозрачност</label>${num('opacity', ov.opacity ?? g.primaryOpacity, 0.05, 0.6, 0.01, !can)}</div>
+<div class="field"><label for="f-mode">Режим на цвета</label>${sel('mode', MODES.map((m) => [m, m === 'auto' ? 'автоматичен' : m === 'light' ? 'светъл' : 'тъмен']), ov.mode ?? g.mode, !can)}</div>
 <div class="field"><label><input type="checkbox" name="secondary"${(ov.secondary ?? g.secondaryEnabled) ? ' checked' : ''}${can ? '' : ' disabled'}> Вторичен знак (вариант C)</label></div>
-<div class="field"><label>Отместване (% по хоризонтала / вертикала)</label>${num('dx', ov.dx ?? 0, -30, 30, 1, !can)} ${num('dy', ov.dy ?? 0, -30, 30, 1, !can)}</div>
+<div class="field"><label for="f-dx">Отместване по хоризонтала (%)</label>${num('dx', ov.dx ?? 0, -30, 30, 1, !can)}</div>
+<div class="field"><label for="f-dy">Отместване по вертикала (%)</label>${num('dy', ov.dy ?? 0, -30, 30, 1, !can)}</div>
 ${can ? '<div class="btn-row"><button class="btn" type="submit">Запази</button><button class="btn secondary" type="button" data-reset>Върни към глобалните</button></div>' : '<p class="muted">Нямате право да променяте снимките.</p>'}
 </form></section>`;
     return render(c, { title: 'Знак по снимка', active: 'media', body });

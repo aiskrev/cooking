@@ -29,7 +29,7 @@ const difficulties = ['лесна', 'средна', 'сложна'].map((key) =>
         <input id="f-q" type="search" autocomplete="off" placeholder={t(locale, 'catalog.qPlaceholder')} />
       </div>
       {/* Телефон/таблет: допълнителните филтри са сгънати зад този бутон (показва се само при JavaScript и под 900 px) */}
-      <div class="filters-bar" data-filters-bar hidden>
+      <div class="filters-bar" data-filters-bar>
         <button type="button" class="btn secondary small filters-toggle" aria-expanded="false" aria-controls="catalog-filters" data-filters-toggle>
           {t(locale, 'catalog.filtersToggle')} <span class="filters-badge" data-filters-badge hidden></span>
         </button>
@@ -132,11 +132,9 @@ const difficulties = ['лесна', 'средна', 'сложна'].map((key) =>
   form.addEventListener('submit', (e) => e.preventDefault());
 
   // ---- Сгъваеми филтри (телефон/таблет) и „чипове“ на активните филтри ----
-  const bar = document.querySelector<HTMLElement>('[data-filters-bar]')!;
   const toggle = document.querySelector<HTMLButtonElement>('[data-filters-toggle]')!;
   const badge = document.querySelector<HTMLElement>('[data-filters-badge]')!;
   const activeList = document.querySelector<HTMLElement>('[data-active-filters]')!;
-  bar.hidden = false;
   form.classList.add('is-collapsible');
   toggle.addEventListener('click', () => {
     const open = !form.classList.contains('is-open');
@@ -165,7 +163,7 @@ const difficulties = ['лесна', 'средна', 'сложна'].map((key) =>
       const x = document.createElement('span'); x.className = 'x'; x.setAttribute('aria-hidden', 'true'); x.textContent = '×';
       b.append(s, x);
       b.addEventListener('click', () => {
-        c.clear(); apply();
+        c.clear(); apply(true, true);
         // фокусът остава в списъка с филтри (следващият чип) или се връща в полето за търсене
         const next = activeList.querySelectorAll('button')[Math.min(i, activeList.querySelectorAll('button').length - 1)] as HTMLElement | undefined;
         (next ?? q).focus();
@@ -175,6 +173,8 @@ const difficulties = ['лесна', 'средна', 'сложна'].map((key) =>
     }));
   }
 
+  let wantedRating = '';
+  function readUrl() {
   const params = new URLSearchParams(location.search);
   q.value = params.get('q') ?? '';
   collection.value = params.get('collection') ?? '';
@@ -183,10 +183,13 @@ const difficulties = ['лесна', 'средна', 'сложна'].map((key) =>
   difficulty.value = params.get('difficulty') ?? '';
   time.value = params.get('time') ?? '';
   tag.value = params.get('tag') ?? '';
-  const wantedRating = params.get('rating') ?? '';
+  wantedRating = ratingSel.value = params.get('rating') ?? '';
   sort.value = params.get('sort') ?? 'new';
+  }
+  readUrl();
 
-  function apply(reset = true) {
+  // push: избор на филтър е нова стъпка за „Назад“; писането в полето и „Покажи още“ не са.
+  function apply(reset = true, push = false) {
     if (reset) shown = PAGE;
     const term = norm(locale, q.value.trim());
     const maxT = Number(time.value || 0);
@@ -226,14 +229,16 @@ const difficulties = ['лесна', 'средна', 'сложна'].map((key) =>
     for (const [k, el] of [['collection', collection], ['category', category], ['method', method], ['difficulty', difficulty], ['time', time], ['tag', tag]] as const) if (el.value) p.set(k, el.value);
     if (!ratingField.hidden && ratingSel.value) p.set('rating', ratingSel.value);
     if (sort.value !== 'new') p.set('sort', sort.value);
-    history.replaceState(null, '', p.toString() ? `?${p}` : location.pathname);
+    const url = p.toString() ? `?${p}` : location.pathname;
+    if (push && (p.toString() ? `?${p}` : '') !== location.search) history.pushState(null, '', url); else history.replaceState(null, '', url);
   }
   let t: number | undefined;
   q.addEventListener('input', () => { clearTimeout(t); t = window.setTimeout(() => apply(), 150); });
-  [collection, category, method, difficulty, time, tag, ratingSel, sort].forEach((el) => el.addEventListener('change', () => apply()));
+  [collection, category, method, difficulty, time, tag, ratingSel, sort].forEach((el) => el.addEventListener('change', () => apply(true, true)));
+  window.addEventListener('popstate', () => { readUrl(); apply(); });
   more.addEventListener('click', () => { shown += PAGE; apply(false); });
   document.querySelector('[data-reset]')?.addEventListener('click', () => {
-    q.value = ''; collection.value = category.value = method.value = difficulty.value = time.value = tag.value = ratingSel.value = ''; sort.value = 'new'; apply();
+    q.value = ''; collection.value = category.value = method.value = difficulty.value = time.value = tag.value = ratingSel.value = ''; sort.value = 'new'; apply(true, true);
   });
   // Оценките са реални данни от сървъра: филтърът и подредбата „по оценка“ се показват само когато има поне една оценка.
   document.addEventListener('community:summary', (e) => {
@@ -242,7 +247,7 @@ const difficulties = ['лесна', 'средна', 'сложна'].map((key) =>
     ratingField.hidden = false;
     if (![...sort.options].some((o) => o.value === 'rating')) sort.add(new Option(tc('catalog.sortRating'), 'rating'));
     if (wantedRating) ratingSel.value = wantedRating;
-    if (params.get('sort') === 'rating') sort.value = 'rating';
+    if (new URLSearchParams(location.search).get('sort') === 'rating') sort.value = 'rating';
     apply(false);
   });
   apply();

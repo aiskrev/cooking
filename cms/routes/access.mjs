@@ -51,7 +51,7 @@ ${table(['Потребител', 'Роля', 'Състояние', 'Публик
   <button class="btn" type="submit">Създай</button></form>
 <p class="muted small">Ролята „Собственик“ не се дава от интерфейса. Последният активен собственик не може да бъде понижен или изключен.</p></section>
 <section class="card"><h2>Матрица на правата</h2>
-<div class="tablewrap"><table><thead><tr><th scope="col">Право</th>${Object.entries(ROLES).map(([, v]) => `<th scope="col">${esc(v)}</th>`).join('')}</tr></thead><tbody>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Права по роли"><table><thead><tr><th scope="col">Право</th>${Object.entries(ROLES).map(([, v]) => `<th scope="col">${esc(v)}</th>`).join('')}</tr></thead><tbody>
 ${permCols.map((p) => `<tr><td>${esc(PERM_LABELS[p])}<br><code class="small">${p}</code></td>${Object.keys(ROLES).map((r) => `<td>${m[r].includes(p) ? '✔' : (['editor', 'translator'].includes(r) && ['recipes.publish', 'site.publish'].includes(p) ? '<span title="по отделно разрешение">◐</span>' : '')}</td>`).join('')}</tr>`).join('')}
 </tbody></table></div><p class="muted small">◐ – само ако е дадено право „Може да публикува“.</p></section>`;
     return render(c, { title: 'Потребители', active: 'users', body, scripts: ['/admin/assets/admin.js', '/admin/assets/users.js'] });

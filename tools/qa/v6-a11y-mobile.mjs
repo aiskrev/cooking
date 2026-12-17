@@ -6,7 +6,7 @@ import { launch, newPage, login, expect, summary, BASE } from './lib.mjs';
 
 const OUT = process.env.OUT || '/out';
 const SLUG = process.env.SLUG || 'qa-recipe-a';
-const PAGES = [['табло', '/admin'], ['рецепти', '/admin/recipes'], ['нова рецепта', '/admin/recipes/new'], ['редактор', `/admin/recipes/${SLUG}/edit`], ['кошче', '/admin/recipes/trash'], ['публикуване', '/admin/publish']];
+const PAGES = [['табло', '/admin'], ['защита на медията', '/admin/media-protection'], ['знак по снимка', `/admin/recipes/${SLUG}/watermark`], ['работен процес', '/admin/workflow'], ['потребители', '/admin/users'], ['рецепти', '/admin/recipes'], ['нова рецепта', '/admin/recipes/new'], ['редактор', `/admin/recipes/${SLUG}/edit`], ['кошче', '/admin/recipes/trash'], ['публикуване', '/admin/publish']];
 const report = [];
 const browser = await launch();
 

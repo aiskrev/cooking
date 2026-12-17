@@ -150,6 +150,7 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
         ctx.db.run('INSERT INTO site_releases (id, created_at, created_by, source, recipe_count, manifest, note) VALUES (?, ?, ?, ?, ?, ?, ?)',
           id, Date.now(), userId ?? null, 'build', Object.keys(manifest).length, JSON.stringify(manifest), note || null);
         pruneReleases(ctx);
+        pruneLogs(ctx);
         ctx.db.run("UPDATE build_jobs SET status = 'succeeded', stage = 'готово', finished_at = ? WHERE id = ?", Date.now(), jobId);
         ctx.audit(actor, 'publish.ok', id, { recipes: Object.keys(manifest).length });
       }
@@ -200,6 +201,16 @@ function pruneReleases(ctx) {
     fs.rmSync(path.join(ctx.config.releasesDir, r.id), { recursive: true, force: true });
     ctx.db.run('UPDATE site_releases SET removed_at = ? WHERE id = ?', Date.now(), r.id);
   });
+}
+
+const LOGS_KEPT = 30;
+/** Пази последните журнали на сглобяванията; името съдържа времето, затова редът по име е и ред по време. */
+export function pruneLogs(ctx) {
+  let names = [];
+  try { names = fs.readdirSync(ctx.paths.logs).filter((f) => /^build-r-\d{14}.*\.log$/.test(f)).sort().reverse(); } catch { return 0; }
+  const old = names.slice(LOGS_KEPT);
+  for (const f of old) fs.rmSync(path.join(ctx.paths.logs, f), { force: true });
+  return old.length;
 }
 
 export function readLogTail(logPath, lines = 40) {

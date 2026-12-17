@@ -7,12 +7,13 @@ import Lightbox from '../components/Lightbox.astro';
 import RecipeCard from '../components/RecipeCard.astro';
 import RecipeTools from '../components/RecipeTools.astro';
 import Community from '../components/Community.astro';
-import { getRecipes, getPhotos, getRelated, categoryName, type Photo as PhotoT, type Recipe } from '../lib/recipes';
+import { englishIngredients, getRecipes, getPhotos, getRelated, categoryName, type Photo as PhotoT, type Recipe } from '../lib/recipes';
 import { ogImage, schemaImages, stepImageUrl, thumbUrl } from '../lib/images';
 import { isoDuration, jsonForScript, slugify } from '../lib/text';
 import { siteText, authorName } from '../site.config';
 import { href, t, tn, formatMinutes, formatDate, portionsLabel, localeInfo, termLabel, type Locale } from '../i18n';
 import { ingredientLine, type Ing } from '../i18n/ingredients';
+import { ingredientNames, possibleAllergens } from '../lib/allergens.mjs';
 
 interface Props { locale: Locale; recipe: Recipe; all: Recipe[]; otherRecipe?: Recipe }
 const { locale, recipe, all, otherRecipe } = Astro.props;
@@ -134,6 +135,8 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
     {d.cuisine && <span hidden data-pagefind-filter="cuisine[data-v]" data-v={d.cuisine}></span>}
     {d.method.map((m) => <span hidden data-pagefind-filter="method[data-v]" data-v={m}></span>)}
     {d.tags.map((tg) => <span hidden data-pagefind-filter="tag[data-v]" data-v={tg}></span>)}
+    {/* за търсене „без глутен“: посочените алергени и разпознатите по съставките (имената са българските и на двата езика) */}
+    {possibleAllergens(recipe.bg.allergens, ingredientNames(recipe.bg.ingredients), ingredientNames(await englishIngredients(recipe.id))).map((a) => <span hidden data-pagefind-filter="allergen[data-v]" data-v={a}></span>)}
     <span hidden data-pagefind-filter="time[data-v]" data-v={t(locale, total <= 30 ? 'search.time.1' : total <= 60 ? 'search.time.2' : total <= 120 ? 'search.time.3' : 'search.time.4')}></span>
     <span hidden data-pagefind-meta="time[data-v]" data-v={formatMinutes(locale, total)}></span>
     <span hidden data-pagefind-meta="category[data-v]" data-v={d.category}></span>

@@ -17,7 +17,7 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
       <button class="btn" type="submit">{t(locale, 'search.button')}</button>
       <button class="btn secondary" type="button" id="search-clear" hidden>{t(locale, 'search.clear')}</button>
     </form>
-    <details class="filters-panel" id="filters-panel" hidden>
+    <details class="filters-panel" id="filters-panel" open>
       <summary><span>{t(locale, 'search.filters')}</span> <span class="filters-count" id="filters-count"></span></summary>
     <fieldset class="search-filters" id="search-filters">
       <legend class="sr-only">{t(locale, 'search.filters')}</legend>
@@ -30,7 +30,8 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
       <button class="btn secondary" type="button" id="filters-reset">{t(locale, 'search.reset')}</button>
     </fieldset>
     </details>
-    <p class="muted" id="search-status" role="status" aria-live="polite"></p>
+    <p class="muted search-status" id="search-status" role="status" aria-live="polite"></p>
+    <p class="notice" id="search-without" role="note" hidden></p>
     <ol class="results" id="search-results"></ol>
     <noscript><p set:html={t(locale, 'search.noscript', { recipes: href(locale, 'recipes'), categories: href(locale, 'categories') })} /></noscript>
   </div>
@@ -38,6 +39,8 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
 
 <script>
   import { tc, locale } from '../i18n/client';
+  import { termLabel } from '../i18n';
+  import { parseWithout } from '../lib/allergens.mjs';
   const form = document.querySelector<HTMLFormElement>('[data-search-form]')!;
   const input = form.querySelector<HTMLInputElement>('#q')!;
   const clearBtn = document.getElementById('search-clear') as HTMLButtonElement;
@@ -45,11 +48,14 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
   const panel = document.getElementById('filters-panel') as HTMLDetailsElement;
   const countEl = document.getElementById('filters-count')!;
   // На широк екран филтрите са отворени; на телефон са сгънати под „Филтри“, за да не избутват резултатите.
+  // Състоянието преди скрипта е в CSS (.filters-panel), за да не подскача страницата.
   panel.open = window.matchMedia('(min-width: 48rem)').matches;
+  panel.dataset.ready = '';
   const resetBtn = document.getElementById('filters-reset') as HTMLButtonElement;
   const selects = [...box.querySelectorAll<HTMLSelectElement>('select[data-filter]')];
   const status = document.getElementById('search-status')!;
   const list = document.getElementById('search-results')!;
+  const withoutNote = document.getElementById('search-without')!;
   const PAGE = 30;
   const TIME_ORDER = ['search.time.1', 'search.time.2', 'search.time.3', 'search.time.4'].map((k) => tc(k as any));
 
@@ -70,6 +76,7 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
     } catch {
       pagefind = null;
       status.textContent = tc('search.unavailable');
+      list.dataset.ready = '';
     }
     return pagefind;
   }
@@ -157,9 +164,11 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
     if (!pf) return;
     status.textContent = tc('search.loading');
     // Без дума – азбучен списък по заглавие; с дума – по значимост. Филтрите се прилагат и в двата случая.
-    const res = await pf.search(q || null, { filters: f, ...(q ? {} : { sort: { title: 'asc' } }) });
+    // „без глутен“ не се търси като думи: рецептите с посочен или разпознат алерген се скриват.
+    const { rest, without } = parseWithout(q);
+    const filters = without.length ? { ...f, not: { any: without.map((allergen) => ({ allergen })) } } : f;
+    const res = await pf.search(rest || null, { filters, ...(rest ? {} : { sort: { title: 'asc' } }) });
     if (my !== seq) return;
-    panel.hidden = false;
     const active = Object.keys(f).length;
     countEl.textContent = active ? `(${active})` : '';
     if (active) panel.open = true; // избраните филтри (напр. от споделен адрес) винаги се виждат
@@ -168,6 +177,9 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
     const data = await Promise.all(res.results.slice(0, PAGE).map((r: any) => r.data()));
     if (my !== seq) return;
     list.replaceChildren(...data.map(card));
+    list.dataset.ready = '';
+    withoutNote.hidden = !without.length;
+    withoutNote.textContent = without.length ? tc('search.without', { names: without.map((a) => termLabel(locale, 'allergen', a) ?? a).join(', ').toLocaleLowerCase(locale) }) : '';
     if (!total) status.textContent = Object.keys(f).length ? tc('search.none.filters') : q ? tc('search.none', { q }) : tc('search.browse');
     else status.textContent = total > PAGE ? tc('search.showing', { shown: PAGE, n: total }) : tc('search.found', { n: total });
   }

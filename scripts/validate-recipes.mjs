@@ -3,9 +3,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
+import { ingredientNames, sureAllergens } from '../src/lib/allergens.mjs';
 
 const root = path.resolve(process.argv[2] || 'src/content/recipes');
-let errors = 0, warnings = 0, recipes = 0, photosTotal = 0;
+let errors = 0, warnings = 0, allergenGaps = 0, recipes = 0, photosTotal = 0;
 const err = (s, m) => { errors++; console.error(`ГРЕШКА  ${s}: ${m}`); };
 const warn = (s, m) => { warnings++; console.warn(`ПРЕДУПР. ${s}: ${m}`); };
 
@@ -45,6 +46,12 @@ for (const slug of slugs) {
       if (it.scale === undefined && it.amount && !('unit' in it) && false) warn(slug, it.name);
     } else if (!it.trim()) err(slug, 'празна съставка');
   }
+
+  // алергени: съставката сама е алерген, а полето allergens не го посочва (само предупреждение – решава човек)
+  const enPath = path.join(dir, 'index.en.md');
+  let enNames = [];
+  try { enNames = ingredientNames(YAML.parse(/^---\n([\s\S]*?)\n---/.exec(fs.readFileSync(enPath, 'utf8').replace(/\r\n/g, '\n'))[1]).ingredients); } catch { /* няма превод или е развален: това го хваща проверката на превода */ }
+  for (const [k, names] of sureAllergens(ingredientNames(d.ingredients), enNames)) if (!(d.allergens ?? []).includes(k)) { allergenGaps++; warn(slug, `вероятно липсва алерген „${k}“ (${[...new Set(names)].join(', ')})`); }
 
   // снимки
   const photoDir = path.join(dir, 'photos');
@@ -91,5 +98,5 @@ for (const slug of slugs) {
 }
 for (const [sha, list] of globalSources) if (list.length > 1) warn(list[0].split('/')[0], `една и съща изходна снимка е използвана на няколко места: ${list.join(', ')}`);
 
-console.log(`\nПроверени рецепти: ${recipes}; файлове със снимки: ${photosTotal}; грешки: ${errors}; предупреждения: ${warnings}`);
+console.log(`\nПроверени рецепти: ${recipes}; файлове със снимки: ${photosTotal}; грешки: ${errors}; предупреждения: ${warnings}; вероятно пропуснати алергени: ${allergenGaps}`);
 process.exit(errors ? 1 : 0);

@@ -1,6 +1,7 @@
 // Удостоверяване на администратора: Argon2id, сървърни сесии, CSRF, ограничаване на опитите, TOTP и кодове за възстановяване.
 import { hash as argonHash, verify as argonVerify } from '@node-rs/argon2';
 import { sha256, hmac, randomToken, safeEq, encrypt, decrypt, newTotpSecret, verifyTotp, otpauthUri } from './crypto.mjs';
+import { isCommonPassword } from './weak-passwords.mjs';
 
 const ARGON = { algorithm: 2 /* Argon2id */, memoryCost: 19456, timeCost: 2, parallelism: 1, outputLen: 32 };
 export const MIN_PASSWORD = 12;
@@ -14,7 +15,7 @@ export function validatePassword(pw, email = '') {
   if (typeof pw !== 'string' || pw.length < MIN_PASSWORD) return `Паролата трябва да е поне ${MIN_PASSWORD} знака.`;
   if (pw.length > 200) return 'Паролата е твърде дълга.';
   if (email && pw.toLowerCase().includes(email.split('@')[0].toLowerCase()) && email.split('@')[0].length > 3) return 'Паролата не бива да съдържа имейла ви.';
-  if (/^(.)\1+$/.test(pw)) return 'Паролата е твърде проста.';
+  if (isCommonPassword(pw)) return 'Паролата е твърде проста: лесно се познава. Изберете няколко случайни думи.';
   return null;
 }
 
