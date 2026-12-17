@@ -91,6 +91,12 @@ export const inventory: StorageItem[] = [
     duration: { bg: '1 час', en: '1 hour' },
     when: { bg: 'При отваряне на страницата /admin', en: 'When the /admin page is opened' },
   },
+  {
+    name: 'rdev', kind: 'cookie', category: n, scope: 'admin', provider: own, sent: true,
+    purpose: { bg: 'Разпознава устройство, от което администратор вече е влизал, за да не го заключват чужди грешни опити. Не дава вход без парола.', en: 'Recognises a device an administrator has already signed in from, so that other people’s failed attempts do not lock it out. It does not sign anyone in without a password.' },
+    duration: { bg: '180 дни', en: '180 days' },
+    when: { bg: 'При вход в администрацията', en: 'When an administrator signs in' },
+  },
   ...(['acs-draft:*', 'acs-recipes-prefs', 'acs-gal-size', 'acs-gal-fit'].map((name): StorageItem => ({
     name, kind: 'localStorage', category: n, scope: 'admin', provider: own, sent: false,
     purpose: name === 'acs-draft:*' ? { bg: 'Незаписана чернова на рецепта в администрацията.', en: 'An unsaved recipe draft in the administration.' } : { bg: 'Изглед на списъците в администрацията.', en: 'How lists are shown in the administration.' },

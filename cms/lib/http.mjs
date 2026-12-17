@@ -33,6 +33,12 @@ export function clearSessionCookie(ctx, c) {
   deleteCookie(c, 'rsid', { path: '/' });
 }
 
+// Познато устройство на администратор (виж lib/auth.mjs): не дава вход, само отделя опитите му от чуждите.
+export const readDevice = (c) => getCookie(c, 'rdev') || null;
+export function setDeviceCookie(ctx, c, value) {
+  setCookie(c, 'rdev', value, { httpOnly: true, sameSite: 'Strict', secure: isHttps(ctx, c), path: '/admin', maxAge: Math.floor(ctx.config.login.deviceMs / 1000) });
+}
+
 // ---- Сесия на посетител с профил (отделна от администраторската) ----
 // msid – HttpOnly сесия (SameSite=Lax: работи и при отваряне от връзка в писмо; заявките, променящи състояние, изискват CSRF токен);
 // mstate – само подсказка за статичните страници, че има вход (без тайна стойност), за да не питат сървъра при всяко отваряне.
