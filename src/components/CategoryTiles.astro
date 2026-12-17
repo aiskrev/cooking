@@ -16,7 +16,7 @@ const tiles = (await Promise.all(categories.map(async (c) => {
   const type = recipeType(c.key);
   const entry = typeEntry(manifest.recipes, type, BUILD_NOW);
   if (entry) return { ...c, type, id: entry.id, title: entry[locale].title, link: entry[locale].href, photo: candidates.get(entry.id)!.photo };
-  // Видът го няма в списъка (напр. в режим за разработка): постоянна рецепта, за да не остане секцията празна
+  // Видът го няма в списъка (още няма преведени рецепти или е режим за разработка): постоянна рецепта, докато се появи
   for (const r of c.recipes) {
     const photo = r.data.cover ? await getCoverPhoto(r) : undefined;
     if (photo) return { ...c, type, id: r.id, title: r.data.title, link: href(locale, 'recipes', r.id), photo };
