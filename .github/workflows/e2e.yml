@@ -1,0 +1,54 @@
+# Браузърни сценарии на администрацията върху чиста изолирана среда със синтетични данни: всяка нощ или на ръка.
+# Продължава дълго, затова не върви при всяка заявка за сливане.
+name: E2E
+
+on:
+  schedule:
+    - cron: '30 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: e2e
+  cancel-in-progress: true
+
+jobs:
+  e2e:
+    name: Администрация в браузър (19 стъпки)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      CMS_TEST_IMAGE: recipes-cms:ci
+    steps:
+      - uses: actions/checkout@v5
+      - uses: docker/setup-buildx-action@v3
+      - name: Сглоби образа
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          target: cms
+          load: true
+          tags: recipes-cms:ci
+          cache-from: type=gha,scope=cms
+      - name: Сглоби браузъра за проверки
+        uses: docker/build-push-action@v6
+        with:
+          context: tools/qa
+          load: true
+          tags: recipes-qa:latest
+          cache-from: type=gha,scope=qa
+          cache-to: type=gha,mode=max,scope=qa
+      - name: Всички сценарии
+        run: bash tools/qa/run-zd-all.sh 1
+      - name: Запази доказателствата
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e
+          path: |
+            qa-output/zd-clean/run1/**/*.log
+            qa-output/zd-clean/run1/**/*.png
+            qa-output/zd-clean/run1/summary.tsv
+          retention-days: 7

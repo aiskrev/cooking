@@ -39,6 +39,8 @@
 	file_server
 
 	handle_errors {
+		# иначе липсващ файл остава запомнен с дългия срок на адреса си (Cloudflare, браузъри)
+		header Cache-Control "no-store"
 		rewrite * /404.html
 		file_server
 	}

@@ -35,7 +35,11 @@ export const config = {
   },
   requireMfa: env.CMS_REQUIRE_MFA === '1', // администратор без втори фактор може да ползва само „Настройки“, докато го включи
   session: { idleMs: 2 * 3600e3, absoluteMs: 12 * 3600e3 },
-  login: { maxFailures: 5, windowMs: 15 * 60e3, baseLockMs: 15 * 60e3, maxLockMs: 3600e3 },
+  login: {
+    maxFailures: 5, windowMs: 15 * 60e3, baseLockMs: 15 * 60e3, maxLockMs: 3600e3,
+    emailMaxFailures: 30, // общо за един имейл от всички непознати устройства: висок праг, за да не може друг да заключи собственика
+    deviceMs: 180 * 24 * 3600e3, // колко време устройство с успешен вход се брои за познато
+  },
   upload: {
     maxFileBytes: 25 * 1024 * 1024, // 25 MB на файл
     maxFiles: 30, // файла наведнъж
