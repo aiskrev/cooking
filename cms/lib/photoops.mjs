@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { slugs, readRecipe, writeRecipe, recordRevision, normalize, listPhotoFiles, photoDir, SLUG_RE, PLACEHOLDER_ALT } from './recipes.mjs';
-import { moveToTrash, mediaFor } from './media.mjs';
+import { moveToTrash, restoreFromTrash, mediaFor } from './media.mjs';
 import { readTranslation, writeTranslation, afterSourceSaved } from './translations.mjs';
 import { takeManifestEntries, putManifestEntries, readManifest, restoreMediaRow } from './photostore.mjs';
 import { restoreTrashed } from './library.mjs';
@@ -86,6 +86,25 @@ export function impactOf(ctx, slug, files) {
   };
 }
 
+/** Снимка на текстовите файлове и връзките с оригиналите преди операция; връщането е с най-малко писане, за да стане и при пълен диск. */
+function snapshot(ctx, slug, files) {
+  const dir = path.dirname(photoDir(ctx, slug));
+  const texts = ['index.md', 'index.en.md', 'manifest.json'].map((n) => path.join(dir, n)).filter((p) => fs.existsSync(p)).map((p) => [p, fs.readFileSync(p)]);
+  const media = files.map((f) => [f, mediaFor(ctx, slug, f)]);
+  return () => {
+    const failed = [];
+    const step = (what, fn) => { try { fn(); } catch (e) { failed.push(`${what}: ${e.message}`); } };
+    const have = () => new Set(listPhotoFiles(ctx, slug));
+    for (const f of files) if (!have().has(f)) step(f, () => { if (!restoreFromTrash(ctx, slug, f)) throw new Error('не е в кошчето'); });
+    for (const [p, buf] of texts) step(path.basename(p), () => {
+      if (fs.existsSync(p) && fs.readFileSync(p).equals(buf)) return;
+      const tmp = `${p}.tmp-${process.pid}`; fs.writeFileSync(tmp, buf); fs.renameSync(tmp, p);
+    });
+    for (const [f, row] of media) if (row) step(f, () => { if (!mediaFor(ctx, slug, f)) restoreMediaRow(ctx, slug, f, row); });
+    return failed;
+  };
+}
+
 // ---------- Изтриване в кошчето (една или група снимки) ----------
 export function trashPhotos(ctx, slug, files, { expectedMtime, userId } = {}) {
   const [r, e] = load(ctx, slug, expectedMtime); if (e) return e;
@@ -95,6 +114,8 @@ export function trashPhotos(ctx, slug, files, { expectedMtime, userId } = {}) {
   const pos = orderOf(ctx, slug, d);
   const { next, changed } = without(ctx, r, files);
   const trashed = [];
+  const undo = snapshot(ctx, slug, files);
+  try {
   for (const f of files) {
     const name = moveToTrash(ctx, slug, f, {
       bg: d.photos?.[f] ? { ...d.photos[f], order: pos.indexOf(f) + 1 } : { alt: PLACEHOLDER_ALT, order: pos.indexOf(f) + 1 },
@@ -104,13 +125,18 @@ export function trashPhotos(ctx, slug, files, { expectedMtime, userId } = {}) {
       carousel: (d.carousel ?? []).includes(f), by: userId ?? null,
     });
     if (!name) { // не би трябвало да се случи (файлът е проверен); връщат се вече преместените, за да няма частично изтриване
-      for (const t of trashed) restoreTrashed(ctx, slug, t.name, userId);
-      return fail(500, `Снимката „${f}“ не можа да се премести в кошчето. Нищо не е изтрито.`);
+      throw new Error(`Снимката „${f}“ не можа да се премести в кошчето.`);
     }
     trashed.push({ file: f, name });
   }
   const out = commit(ctx, r, next, { action: 'photo-trash', userId, enEdit: (p) => { for (const f of files) delete p[f]; return p; } });
   return { ok: true, trashed, coverChanged: changed.cover !== undefined ? changed.cover : undefined, ...out };
+  } catch (e) { // напр. пълен диск: снимката не бива да остане в кошчето, докато рецептата още я посочва
+    console.error('[photo-trash]', slug, e);
+    const failed = undo();
+    if (failed.length) return fail(500, `Изтриването не успя и не всичко можа да се върне (${failed.join('; ')}). Освободете място и проверете кошчето.`);
+    return fail(500, e.code === 'ENOSPC' ? 'Няма място на диска. Нищо не е изтрито.' : 'Изтриването не успя. Нищо не е изтрито.');
+  }
 }
 
 /** Отмяна на изтриване: връща снимките от кошчето на старите им места, с ролите им (дори ако междувременно са дадени на резервна). */

@@ -301,6 +301,7 @@ export const en: Record<UiKey, string> = {
   'search.reset': 'Clear filters',
   'search.showing': 'Showing {shown} of {n}',
   'search.none.filters': 'No recipes match the selected filters. Try clearing them.',
+  'search.without': 'We have hidden the recipes where we detected: {names}. The check is automatic and can miss something. If you have an allergy, check the ingredients and the labels.',
   'search.browse': 'All recipes in alphabetical order – choose a filter or type a word.',
 
   // ---- Favourites ----

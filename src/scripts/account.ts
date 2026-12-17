@@ -1,7 +1,7 @@
 // Общи помощници за профила в браузъра: текуща сесия, заявки с CSRF токен, сливане на любимите от браузъра.
 // Сесията е в HttpOnly бисквитка (недостъпна за скриптовете). Бисквитката-подсказка „mstate“ казва само, че има вход –
 // без нея страниците не питат сървъра (гостите не правят никакви заявки за профил).
-import { locale } from '../i18n/client';
+import { locale, tc } from '../i18n/client';
 
 export type Role = 'user' | 'moderator' | 'admin';
 export interface Me { id: number; email: string; displayName: string; role: Role; locale: 'bg' | 'en'; emailVerified: boolean; createdAt: number }
@@ -27,7 +27,7 @@ export async function api<T = any>(path: string, method = 'GET', body?: unknown)
   if (data?.csrf) csrf = data.csrf;
   if (!res.ok) {
     if (res.status === 401) { mePromise = Promise.resolve({ user: null }); document.dispatchEvent(new CustomEvent('account:change', { detail: null })); }
-    throw new ApiError(data?.error || 'Error', res.status, data?.code);
+    throw new ApiError(data?.error || tc('community.error'), res.status, data?.code);
   }
   return data as T;
 }

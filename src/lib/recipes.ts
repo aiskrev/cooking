@@ -50,6 +50,13 @@ export async function getRecipes(locale: Locale): Promise<Recipe[]> {
     .sort(byDate);
 }
 
+/** Съставките на английски (и от непубликуван превод) – по тях алергените се разпознават по-сигурно */
+export async function englishIngredients(id: string) {
+  enIngredients ??= getCollection('recipesEn').then((all) => new Map(all.map((e) => [e.id, e.data.ingredients])));
+  return (await enIngredients).get(id);
+}
+let enIngredients: Promise<Map<string, EnEntry['data']['ingredients']>> | undefined;
+
 /** Идентификатори на рецептите, които имат публикуван превод (за превключвателя на езика и hreflang) */
 export async function translatedIds(): Promise<Set<string>> {
   return new Set((await publishedEn()).keys());

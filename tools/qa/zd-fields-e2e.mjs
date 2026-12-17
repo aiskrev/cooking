@@ -375,10 +375,10 @@ if (cap.has('media')) {
   const stepFor = (f) => { const n = Number(f.key.split('#')[1]); return n <= 2 ? String(n) : ''; };
   await roundTrip('разказ в снимки', `${A}/story`, 'main', { save: () => page.locator('#story-save').click(), toastRe: /Разказът е запазен/, overrides: { '^Стъпка от приготвянето': stepFor }, ready: '.story-row' });
   // „role“ е избор за преглед (не се записва) – проверява се отделно по-долу
-  await roundTrip('знак по снимка', wmUrl, 'form[data-wm-image]', { save: () => page.locator('form[data-wm-image] [type=submit]').click(), toastRe: /Запазено/, overrides: { '^role$': null }, ready: 'form[data-wm-image]' });
+  await roundTrip('знак по снимка', wmUrl, 'form[data-wm-image]', { save: () => page.locator('form[data-wm-image] [type=submit]').click(), toastRe: /Запазено/, overrides: { '^Роля за прегледа$': null }, ready: 'form[data-wm-image]' });
 } else if (canSeeRecipes) {
   await readOnly('разказ в снимки', `${A}/story`, 'main', { probes: [['PUT', '/admin/api/recipes/qa-recipe-a/photos/story']], ready: '.story-row' });
-  await readOnly('знак по снимка', wmUrl, 'form[data-wm-image]', { allow: [/^role$/], probes: [['PUT', `/admin/api/recipes/qa-recipe-a/media/${encodeURIComponent(photoFile)}/watermark`]], ready: 'form[data-wm-image]' });
+  await readOnly('знак по снимка', wmUrl, 'form[data-wm-image]', { allow: [/^Роля за прегледа$/], probes: [['PUT', `/admin/api/recipes/qa-recipe-a/media/${encodeURIComponent(photoFile)}/watermark`]], ready: 'form[data-wm-image]' });
 }
 if (canSeeRecipes) {
   console.log('— знак по снимка: изборът „role“ обновява прегледа');
