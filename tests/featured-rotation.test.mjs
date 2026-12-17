@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { CHRISTMAS_VISIBLE, christmasOrder, FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, LEAD_VISIBLE, nextFeaturedChange, typeEntry } from '../src/lib/featured-rotation.ts';
+import { CHRISTMAS_VISIBLE, christmasOrder, FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, LEAD_VISIBLE, nextFeaturedChange, traditionalPair, typeEntry } from '../src/lib/featured-rotation.ts';
 
 const at = (iso) => Date.parse(iso);
 const H = 3_600_000;
@@ -83,4 +83,20 @@ test('по вид ястие: на всеки час друга рецепта �
   // редът в списъка няма значение; непознат или липсващ вид не дава рецепта
   assert.equal(typeEntry([...recipes].reverse(), 'deserti', 5 * H).id, typeEntry(recipes, 'deserti', 5 * H).id);
   for (const t of ['', 'nyama-takav']) assert.equal(typeEntry(recipes, t, 0), undefined);
+});
+
+test('„Традиционна българска кухня“: основно ястие и ястие от друг вид, нови на всеки час, докато минат всички', () => {
+  const main = [...Array(38)].map((_, i) => `osnovno-${i}`), other = [...Array(31)].map((_, i) => `drugo-${i}`);
+  const pairs = [...Array(38)].map((_, h) => traditionalPair({ main, other }, h * H));
+  assert.ok(pairs.every(([a, b]) => main.includes(a) && other.includes(b)));
+  assert.ok(pairs.slice(1).every(([a, b], i) => a !== pairs[i][0] && b !== pairs[i][1]), 'съседните часове нямат обща рецепта');
+  assert.equal(new Set(pairs.map((p) => p[0])).size, 38);
+  assert.equal(new Set(pairs.map((p) => p[1])).size, 31);
+  // постоянен ред, без значение от подредбата; в рамките на часа – без промяна
+  assert.deepEqual(traditionalPair({ main: [...main].reverse(), other: [...other].reverse() }, 5 * H), pairs[5]);
+  assert.deepEqual(traditionalPair({ main, other }, 5 * H + H - 1), pairs[5]);
+  // малък каталог: две различни от единия вид; само една – една; празно – празно
+  assert.equal(new Set(traditionalPair({ main: ['a', 'b', 'c'], other: [] }, 7 * H)).size, 2);
+  assert.deepEqual(traditionalPair({ main: [], other: ['x'] }, 7 * H), ['x']);
+  assert.deepEqual(traditionalPair({ main: [], other: [] }, 0), []);
 });
