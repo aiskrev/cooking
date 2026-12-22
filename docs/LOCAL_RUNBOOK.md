@@ -50,7 +50,7 @@ docker run --rm -v recipes_releases:/r recipes-web sh -c 'mkdir -p /r/r-seed && 
 | Сглобяване без интерфейса | `… cli.mjs build` |
 | Старият начин (само статичен сайт, без администрация) | `docker compose --profile static up web-static` → http://localhost:8081 |
 
-`COMPOSE`-променливи (по желание, във файл `.env`; никога не се качва в Git): `SITE_URL`, `INDEXABLE=1` (разрешава на търсачките), `CMS_COOKIE_SECURE`, `TURNSTILE_SECRET`/`TURNSTILE_SITE_KEY`.
+`COMPOSE`-променливи (по желание, във файл `.env`; никога не се качва в Git): `SITE_URL`, `INDEXABLE=1` (разрешава на търсачките), `CMS_COOKIE_SECURE`.
 
 ## Резервно копие
 
@@ -105,7 +105,7 @@ docker compose exec cms node --disable-warning=ExperimentalWarning cms/cli.mjs s
 
 1. **HTTPS** пред услугата (`deploy/Caddyfile.snippet`); `CMS_COOKIE_SECURE=auto` ще постави `Secure` и префикс `__Host-` на бисквитката. Проверете `X-Forwarded-Proto`.
 2. **Скрийте `/admin`** зад мрежова защита (VPN/IP списък/Cloudflare Access) – освен паролата да има и втори слой. Включете **TOTP** в „Настройки“.
-3. **Проверена самоличност за оценките** и Turnstile за коментарите (виж `RATINGS_COMMENTS_DESIGN.md`).
+3. **Проверена самоличност за оценките** и защита срещу ботове за коментарите, ако потрябва (виж `RATINGS_COMMENTS_DESIGN.md`).
 4. Задайте `SITE_URL` и `INDEXABLE=1` при сглобяване.
 5. Политика за поверителност: при обикновено разглеждане няма бисквитки; само входът в профил записва бисквитки (списък: `COOKIE-INVENTORY.md`).
 6. Резервни копия по график и извън сървъра; тестово възстановяване.

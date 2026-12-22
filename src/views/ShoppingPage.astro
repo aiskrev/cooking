@@ -27,8 +27,11 @@ const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) :
         <a class="btn small" href={href(locale, 'ebag')}>{te(locale, 'openFromList')}</a>
       </div>
     )}
-    <div data-list class="shop-list" data-translated={translated.join('|')}></div>
-    <p class="empty" data-empty hidden>{t(locale, 'shopping.empty')}</p>
+    {/* Мястото под бутоните е запазено и при празен списък: съобщението се появява в него, без да мести долната част (PRF-01) */}
+    <div class="shop-area">
+      <div data-list class="shop-list" data-translated={translated.join('|')}></div>
+      <p class="empty" data-empty hidden>{t(locale, 'shopping.empty')}</p>
+    </div>
     <noscript><p>{t(locale, 'shopping.noscript')}</p></noscript>
   </div>
 </Base>

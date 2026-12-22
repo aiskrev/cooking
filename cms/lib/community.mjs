@@ -117,18 +117,6 @@ export function reportComment(ctx, { id, actorId, ip, reason }) {
   return { status: 200, ok: true, already: res.changes === 0 };
 }
 
-export async function verifyTurnstile(ctx, token, ip) {
-  if (!ctx.config.turnstileSecret) return true; // локално – изключено; в продукция се задава TURNSTILE_SECRET
-  if (!token) return false;
-  try {
-    const r = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
-      method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
-      body: new URLSearchParams({ secret: ctx.config.turnstileSecret, response: String(token), remoteip: ip || '' }), signal: AbortSignal.timeout(5000),
-    });
-    return !!(await r.json()).success;
-  } catch { return false; }
-}
-
 // ---------- Модерация ----------
 export const STATUS_BG = { pending: 'Чака одобрение', approved: 'Одобрен', rejected: 'Отхвърлен', hidden: 'Скрит', deleted: 'Изтрит' };
 const TRANSITIONS = {
