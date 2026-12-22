@@ -187,7 +187,7 @@ steps:
     text: |-
       If using previously desalted cod, proceed directly to the next stage. When using traditional dried salt cod, begin preparation two to three days in advance. Rinse the fish under cold running water to remove surface salt. Place it in a sufficiently large glass or stainless-steel container.
 
-      Cover completely with cold water. Position the fish skin-side up. Refrigerate at 0–4°C. Replace the water approximately every 8 hours. For thick fillets, allow approximately 48–72 hours. The required duration depends on thickness and the degree of salt curing.
+      Cover completely with cold water. Position the fish skin-side up. Refrigerate at 0–4 °C. Replace the water approximately every 8 hours. For thick fillets, allow approximately 48–72 hours. The required duration depends on thickness and the degree of salt curing.
 
       After 48 hours, remove a small piece from the thickest section. Cook it separately and check the salt level. If the flavour remains excessively salty, continue desalting. Do not taste the fish raw. Once complete, drain and dry. The recipe requires 800 g finished desalted cod.
     photo: 02-stapka-1.webp
@@ -225,15 +225,15 @@ steps:
     photo: 07-stapka-6.webp
   - title: Gently cook the bacalhau
     text: |-
-      Use a wide saucepan large enough to accommodate all four portions in a single layer. Pour in the 2 l cold water. Add the two bay leaves, 5 g black peppercorns and two parsley sprigs. Heat gradually. When the temperature reaches approximately 80–85°C, reduce the heat.
+      Use a wide saucepan large enough to accommodate all four portions in a single layer. Pour in the 2 l cold water. Add the two bay leaves, 5 g black peppercorns and two parsley sprigs. Heat gradually. When the temperature reaches approximately 80–85 °C, reduce the heat.
 
-      Carefully lower the four cod portions into the water. Maintain the temperature at approximately 80–85°C. Do not allow vigorous boiling. Cook for approximately 8–12 minutes according to thickness. Avoid unnecessary turning. Check the thickest section with a probe thermometer.
+      Carefully lower the four cod portions into the water. Maintain the temperature at approximately 80–85 °C. Do not allow vigorous boiling. Cook for approximately 8–12 minutes according to thickness. Avoid unnecessary turning. Check the thickest section with a probe thermometer.
 
-      For home preparation, use a target internal temperature of 63°C. The flesh should be opaque and separate easily into large flakes. Remove carefully using a broad slotted spatula. Transfer to a warmed tray. Allow to drain briefly. Do not press the fish. Do not remove the skin before serving unless required by the chosen presentation.
+      For home preparation, use a target internal temperature of 63 °C. The flesh should be opaque and separate easily into large flakes. Remove carefully using a broad slotted spatula. Transfer to a warmed tray. Allow to drain briefly. Do not press the fish. Do not remove the skin before serving unless required by the chosen presentation.
     photo: 05-stapka-7.webp
   - title: Aromatic Portuguese garlic olive oil
     text: |-
-      Peel the 25 g garlic. Cut into very thin slices. Place the 160 ml extra-virgin olive oil in a small saucepan. Add the garlic. Heat gradually over low heat. Maintain a temperature of approximately 60–70°C. Allow the garlic to infuse the oil for approximately 5–7 minutes.
+      Peel the 25 g garlic. Cut into very thin slices. Place the 160 ml extra-virgin olive oil in a small saucepan. Add the garlic. Heat gradually over low heat. Maintain a temperature of approximately 60–70 °C. Allow the garlic to infuse the oil for approximately 5–7 minutes.
 
       Do not allow frying. The garlic should remain pale without brown areas. Remove the saucepan from the heat. Carefully add the 15 ml white wine vinegar, as the liquid may cause splattering. Stir vigorously. Add the 5 g finely chopped parsley. Stir again.
 
@@ -261,7 +261,7 @@ allergens:
   - Eggs
 translation:
   status: published
-  sourceHash: cf72c557c9fc2bf4
+  sourceHash: 4e85273132d89d46
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

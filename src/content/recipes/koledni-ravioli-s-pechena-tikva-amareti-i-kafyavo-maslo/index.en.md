@@ -173,7 +173,7 @@ steps:
       Turn gently. Do not add water to the tray. The objective is to roast the pumpkin and concentrate its natural sugars rather than steam it.
   - title: Roast and concentrate the pumpkin flesh
     text: |-
-      Preheat the oven to 200°C using conventional top and bottom heat. Place the tray in the middle of the oven. Roast for approximately 45–60 minutes. The time depends on the variety and thickness of the wedges. The pumpkin should become completely tender.
+      Preheat the oven to 200 °C using conventional top and bottom heat. Place the tray in the middle of the oven. Roast for approximately 45–60 minutes. The time depends on the variety and thickness of the wedges. The pumpkin should become completely tender.
 
       Lightly caramelised areas should appear around the edges. Avoid burning. Remove from the oven. Allow to cool for approximately 10–15 minutes. Using a spoon, separate the flesh from the skin. Weigh 550 g. Place the pumpkin in a wide sieve. Allow to drain for approximately 15–20 minutes.
 
@@ -249,7 +249,7 @@ allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: 639adff3bd60445c
+  sourceHash: cb2578f4010e3c8e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

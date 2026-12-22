@@ -120,7 +120,7 @@ steps:
   - title: Combine the dry ingredients
     text: Place the almond flour in the mixer bowl. Add the icing sugar and 2 g salt. Mix at low speed for approximately 60 seconds. The objective is even sugar distribution. Do not process the mixture extensively at high speed. This may release almond oil and create uneven lumps.
   - title: Incorporate the egg whites
-    text: Measure the 110 g pasteurised egg whites. Their temperature should be approximately 18–20°C. Add the first 70 g to the dry mixture. Mix using the paddle attachment at low speed for 60 seconds. Add the remaining 40 g in two portions. Mix for approximately 30 seconds after each addition. The mixture should gradually form a dense, pliable dough.
+    text: Measure the 110 g pasteurised egg whites. Their temperature should be approximately 18–20 °C. Add the first 70 g to the dry mixture. Mix using the paddle attachment at low speed for 60 seconds. Add the remaining 40 g in two portions. Mix for approximately 30 seconds after each addition. The mixture should gradually form a dense, pliable dough.
     photo: 08-stapka-3.webp
   - title: Check the consistency
     text: |-
@@ -128,27 +128,27 @@ steps:
 
       Do not add water. Do not add additional egg whites. If the dough appears excessively soft immediately after mixing, the planned chilling stage will stabilise its structure.
   - title: Chill the dough
-    text: Shape the dough into a flat rectangle approximately 30 mm thick. Wrap tightly in food-safe film. Refrigerate at 0–4°C for 8–12 hours. During this period, moisture from the egg whites will distribute throughout the almond mixture. The dough will become more stable and easier to shape. Do not leave uncovered.
+    text: Shape the dough into a flat rectangle approximately 30 mm thick. Wrap tightly in food-safe film. Refrigerate at 0–4 °C for 8–12 hours. During this period, moisture from the egg whites will distribute throughout the almond mixture. The dough will become more stable and easier to shape. Do not leave uncovered.
     photo: 04-stapka-5.webp
   - title: Prepare the moulds
     text: Use a set of metal Kransekake moulds with 18 concentric grooves. Grease the grooves using the total 15 ml sunflower oil. Distribute the 30 g fine semolina. Rotate the moulds to coat every surface. Shake out loose semolina. The coating should be thin and even. This allows the baked rings to be removed without breaking.
   - title: Temper the dough
-    text: Remove the dough from refrigeration. Leave covered for 10–15 minutes at 18–20°C. Divide into six approximately equal portions. Keep unused portions covered. Work with one portion at a time. Do not allow the dough surface to dry.
+    text: Remove the dough from refrigeration. Leave covered for 10–15 minutes at 18–20 °C. Divide into six approximately equal portions. Keep unused portions covered. Work with one portion at a time. Do not allow the dough surface to dry.
   - title: Shape the almond ropes
     text: Place the first dough portion on a clean work surface. Roll using your palms into an even rope approximately 12 mm in diameter. Work from the centre towards the ends. Avoid abrupt pressure. Check the thickness using a ruler. Every rope should have the same cross-section. Uneven thickness produces inconsistent baking and an unstable construction.
   - title: Shape the 18 rings
     text: Begin with the largest mould groove. Place the almond rope along its entire length. Trim excess dough using a sharp knife. Bring the two ends together. Press gently with your fingers until the seam becomes smooth. Do not overlap the ends. Continue progressively towards the smaller grooves. Form 18 rings in total. Check that every ring rests evenly inside its mould.
     photo: 07-stapka-9.webp
   - title: Pre-baking chill
-    text: Place the filled moulds in the refrigerator at 0–4°C for 20 minutes. This stabilises the almond fat and limits deformation during the initial baking stage. Meanwhile, preheat the oven to 200°C using conventional top and bottom heat. Position the rack in the middle. Avoid strong convection.
+    text: Place the filled moulds in the refrigerator at 0–4 °C for 20 minutes. This stabilises the almond fat and limits deformation during the initial baking stage. Meanwhile, preheat the oven to 200 °C using conventional top and bottom heat. Position the rack in the middle. Avoid strong convection.
     photo: 03-stapka-10.webp
   - title: Bake the rings
-    text: Place the moulds on a flat metal baking tray. Bake at 200°C for approximately 10–12 minutes. Begin monitoring the colour after 8 minutes. The surface should become pale golden. The edges should be slightly darker. Avoid deep-brown colouring. The centre should remain soft. Prolonged baking will make the rings dry and hard.
+    text: Place the moulds on a flat metal baking tray. Bake at 200 °C for approximately 10–12 minutes. Begin monitoring the colour after 8 minutes. The surface should become pale golden. The edges should be slightly darker. Avoid deep-brown colouring. The centre should remain soft. Prolonged baking will make the rings dry and hard.
     photo: 06-stapka-11.webp
   - title: Cool in the moulds
     text: Remove the moulds from the oven. Place on a wire rack. Allow the rings to cool inside the moulds for 20–25 minutes. Do not remove while hot. Immediately after baking, the almond structure is fragile. During cooling, the sugar and egg-white matrix gradually stabilises.
   - title: Remove the rings
-    text: Check that the moulds have cooled to approximately 25°C. Place them on a stable work surface. Carefully release each ring. Use a thin plastic spatula. Do not use a sharp metal knife that could break the rings. Arrange on a wire rack. Cool completely to 18–20°C.
+    text: Check that the moulds have cooled to approximately 25 °C. Place them on a stable work surface. Carefully release each ring. Use a thin plastic spatula. Do not use a sharp metal knife that could break the rings. Arrange on a wire rack. Cool completely to 18–20 °C.
   - title: Prepare the royal icing
     text: Sift the 200 g icing sugar. Place the 35 g pasteurised egg whites in a clean bowl. Add the 8 ml lemon juice. Whisk at low speed for 30 seconds. Add the icing sugar in four portions. Continue whisking for 3–4 minutes. The icing should become smooth, white and thick. When the whisk is lifted, it should form a stable peak.
   - title: Check the icing
@@ -158,17 +158,17 @@ steps:
   - title: Assemble the tower
     text: Pipe a thin zigzag line of royal icing over the upper surface of the largest ring. Place the next-largest ring on top. Centre carefully. Do not press firmly. Repeat progressively with the remaining 16 rings. Work from largest to smallest. Check vertical alignment after every four rings. The finished construction should form an even cone.
   - title: Final royal-icing decoration
-    text: Pipe additional fine zigzag lines over the visible sections of the rings. Follow the traditional white decoration. Do not cover the almond surfaces completely. The icing should emphasise the shape of the individual rings. Allow the tower to stand for 45–60 minutes at 18–20°C. The icing should dry and stabilise the construction.
+    text: Pipe additional fine zigzag lines over the visible sections of the rings. Follow the traditional white decoration. Do not cover the almond surfaces completely. The icing should emphasise the shape of the individual rings. Allow the tower to stand for 45–60 minutes at 18–20 °C. The icing should dry and stabilise the construction.
     photo: 09-stapka-18.webp
   - title: Storage
-    text: Store the finished Kransekake in a tall, tightly sealed container. Maintain a temperature of 15–20°C. Protect from direct sunlight and high humidity. For optimal texture, consume within 3–5 days. Do not leave the cake uncovered for extended periods. The almond rings may dry out and lose their characteristic soft centres.
+    text: Store the finished Kransekake in a tall, tightly sealed container. Maintain a temperature of 15–20 °C. Protect from direct sunlight and high humidity. For optimal texture, consume within 3–5 days. Do not leave the cake uncovered for extended periods. The almond rings may dry out and lose their characteristic soft centres.
   - title: Serve
     text: |-
-      Place the Kransekake on a stable white porcelain serving platter at 18–20°C. Present the complete tower as a traditional festive dessert. For four tasting portions, carefully remove four of the larger rings from the lower section after presenting the tower.
+      Place the Kransekake on a stable white porcelain serving platter at 18–20 °C. Present the complete tower as a traditional festive dessert. For four tasting portions, carefully remove four of the larger rings from the lower section after presenting the tower.
 
       Divide each ring into two or three pieces according to its size. Arrange the pieces on four dessert plates. Do not add sauces, creams or additional garnishes. Preserve the contrast between the lightly crisp exterior, soft almond centre and dry royal icing.
 
-      Serving temperature: 18–20°C. Final standard: Kransekake should have a stable conical shape constructed from 18 even almond rings. The exterior should be pale golden and lightly crisp, while the interior remains soft, moist and chewy. The royal icing should be dry, white and sufficiently stable to support the construction.
+      Serving temperature: 18–20 °C. Final standard: Kransekake should have a stable conical shape constructed from 18 even almond rings. The exterior should be pale golden and lightly crisp, while the interior remains soft, moist and chewy. The royal icing should be dry, white and sufficiently stable to support the construction.
 tips:
   - The most important factor in Kransekake is maintaining identical thickness across every almond rope. Keep the diameter approximately 12 mm along the entire length. Even small variations may cause uneven baking and an unstable tower. Chill the shaped rings before baking and remove them from their moulds only after they have fully stabilised. See less
 allergens:
@@ -177,7 +177,7 @@ allergens:
   - Gluten
 translation:
   status: published
-  sourceHash: d73959ebaa42d6a6
+  sourceHash: b6d205711349bd6c
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

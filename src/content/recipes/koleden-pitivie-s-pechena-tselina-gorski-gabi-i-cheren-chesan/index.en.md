@@ -157,7 +157,7 @@ ingredients:
         amount: 20
         unit: g
         scale: true
-      - name: warm water, approximately 60°C
+      - name: warm water, approximately 60 °C
         amount: 300
         unit: ml
         scale: true
@@ -249,7 +249,7 @@ steps:
       Cut the celeriac in half. Cut each half into even pieces approximately 15–20 mm thick. For this recipe, consistent thickness is important. This allows even roasting. Dry with kitchen paper. Place in a wide bowl. Add the 30 ml extra-virgin olive oil. Season with the 5 g sea salt and 2 g black pepper. Add the 3 g fresh thyme. Turn gently.
   - title: Roast and concentrate the celeriac
     text: |-
-      Preheat the oven to 200°C using conventional top and bottom heat. Place the celeriac on a parchment-lined baking tray. Arrange the pieces in a single layer. Do not pile them up. Roast for approximately 25 minutes. Then turn carefully. Add the 25 g unsalted butter, distributed in small pieces.
+      Preheat the oven to 200 °C using conventional top and bottom heat. Place the celeriac on a parchment-lined baking tray. Arrange the pieces in a single layer. Do not pile them up. Roast for approximately 25 minutes. Then turn carefully. Add the 25 g unsalted butter, distributed in small pieces.
 
       Continue roasting for another approximately 15–25 minutes. Total time depends on thickness. The celeriac should become completely tender. Light golden areas should develop on the surface. Avoid burning. Check using a thin knife. The blade should pass through the centre without significant resistance.
 
@@ -257,7 +257,7 @@ steps:
     photo: 06-stapka-2.webp
   - title: Prepare the mushroom infusion
     text: |-
-      Place the 20 g dried porcini mushrooms in a heatproof bowl. Pour in the 300 ml warm water at approximately 60°C. Cover. Allow to rehydrate for approximately 30 minutes. Remove the softened mushrooms. Chop very finely. Strain the liquid through a fine sieve.
+      Place the 20 g dried porcini mushrooms in a heatproof bowl. Pour in the 300 ml warm water at approximately 60 °C. Cover. Allow to rehydrate for approximately 30 minutes. Remove the softened mushrooms. Chop very finely. Strain the liquid through a fine sieve.
 
       Then strain again through a dampened filter. Do not use the final few millilitres if sediment remains. Reserve the clean infusion. It will be used to intensify the mushroom aroma. Do not add the entire quantity to the duxelles. Excess liquid would compromise the filling's structure.
 
@@ -299,11 +299,11 @@ steps:
     photo: 08-stapka-7.webp
   - title: Decorate and bake the pithivier
     text: |-
-      Refrigerate the assembled Pithivier for approximately 20 minutes. Preheat the oven to 200°C using conventional top and bottom heat. Place an empty metal baking tray in the middle of the oven. Allow it to preheat. Remove the Pithivier from refrigeration.
+      Refrigerate the assembled Pithivier for approximately 20 minutes. Preheat the oven to 200 °C using conventional top and bottom heat. Place an empty metal baking tray in the middle of the oven. Allow it to preheat. Remove the Pithivier from refrigeration.
 
       Brush the upper surface with a thin layer of egg wash. Using a sharp knife, create characteristic curved radial lines from the centre towards the edge. Do not cut through the pastry into the filling. Create a small steam vent in the centre. Transfer the Pithivier onto the preheated tray together with its parchment.
 
-      Bake at 200°C for approximately 15 minutes. Then reduce the temperature to 185°C. Continue baking for another 25–30 minutes. The pastry should develop a rich golden colour. The dome should rise evenly. The base should be thoroughly baked. If the upper surface browns too quickly, cover loosely with aluminium foil.
+      Bake at 200 °C for approximately 15 minutes. Then reduce the temperature to 185 °C. Continue baking for another 25–30 minutes. The pastry should develop a rich golden colour. The dome should rise evenly. The base should be thoroughly baked. If the upper surface browns too quickly, cover loosely with aluminium foil.
 
       Do not increase the temperature sharply. Remove the finished Pithivier. Transfer to a wire rack. Rest for approximately 10–12 minutes.
     photo: 04-stapka-8.webp
@@ -338,7 +338,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: e40842acf9643d9b
+  sourceHash: 6353532b69f29bf1
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

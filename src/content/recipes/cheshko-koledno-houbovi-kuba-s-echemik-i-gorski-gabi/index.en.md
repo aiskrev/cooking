@@ -94,7 +94,7 @@ ingredients:
         amount: 50
         unit: g
         scale: true
-      - name: water, heated to 65°C
+      - name: water, heated to 65 °C
         amount: 350
         unit: ml
         scale: true
@@ -159,7 +159,7 @@ ingredients:
 steps:
   - title: Mise en place and mushroom preparation
     text: |-
-      Place the 50 g dried porcini mushrooms in a heatproof bowl. Pour over the 350 ml water heated to 65°C. Cover and leave for 45 minutes. Remove the softened mushrooms using a slotted spoon. Strain the soaking liquid through a fine sieve lined with a dampened filter to remove possible grit.
+      Place the 50 g dried porcini mushrooms in a heatproof bowl. Pour over the 350 ml water heated to 65 °C. Cover and leave for 45 minutes. Remove the softened mushrooms using a slotted spoon. Strain the soaking liquid through a fine sieve lined with a dampened filter to remove possible grit.
 
       Measure 100 ml strained liquid for the final baking stage. Reserve the remainder for cooking the mushrooms. Cut the rehydrated porcini into pieces approximately 8–10 mm across. Clean the 200 g fresh brown mushrooms with a lightly dampened cloth. Slice approximately 5 mm thick. Do not soak the fresh mushrooms in water.
     photo: 04-stapka-1.webp
@@ -188,21 +188,21 @@ steps:
     photo: 03-stapka-5.webp
   - title: Prepare for baking
     text: |-
-      Preheat the oven to 190°C using conventional top and bottom heat. Use a ceramic baking dish approximately 25 × 18 cm. Grease the bottom and sides with the 15 g butter. Transfer the barley mixture to the dish. Spread into an even layer approximately 3–4 cm thick.
+      Preheat the oven to 190 °C using conventional top and bottom heat. Use a ceramic baking dish approximately 25 × 18 cm. Grease the bottom and sides with the 15 g butter. Transfer the barley mixture to the dish. Spread into an even layer approximately 3–4 cm thick.
 
       Level the surface without pressing firmly. Distribute the reserved 100 ml mushroom infusion evenly around the edges and over the mixture. Dot the surface with the 10 g butter, cut into small pieces.
     photo: 02-stapka-6.webp
   - title: Final baking
     text: |-
-      Place the dish in the middle of the oven. Bake at 190°C for 20–25 minutes. After approximately 15 minutes, inspect the surface. It should gradually develop a light golden colour. The edges should be lightly browned. The interior should remain moist. Do not stir during the final baking stage.
+      Place the dish in the middle of the oven. Bake at 190 °C for 20–25 minutes. After approximately 15 minutes, inspect the surface. It should gradually develop a light golden colour. The edges should be lightly browned. The interior should remain moist.
 
-      This allows a thin crust to develop. Remove the dish from the oven. Rest for 5–7 minutes. During this time, the structure will stabilise, allowing cleaner portions.
+      Do not stir during the final baking stage. This allows a thin crust to develop. Remove the dish from the oven. Rest for 5–7 minutes. During this time, the structure will stabilise, allowing cleaner portions.
     photo: 10-stapka-7.webp
   - title: Serve
     text: |-
       Use four warmed ceramic plates. Divide the Houbový Kuba into four equal portions. Transfer each portion using a broad spatula, preserving some of the baked surface. Position in the centre of each plate. Distribute the 12 g finely chopped fresh parsley evenly between the portions.
 
-      Do not add additional sauces, cheese or cream. Barley should remain the principal textural component, while wild mushrooms and marjoram define the aroma. Serve at approximately 60–65°C. Final standard: The barley grains should remain clearly identifiable, tender and slightly resilient. The mushrooms should have concentrated woodland aroma, the interior should remain moist, and the surface should be delicately browned.
+      Do not add additional sauces, cheese or cream. Barley should remain the principal textural component, while wild mushrooms and marjoram define the aroma. Serve at approximately 60–65 °C. Final standard: The barley grains should remain clearly identifiable, tender and slightly resilient. The mushrooms should have concentrated woodland aroma, the interior should remain moist, and the surface should be delicately browned.
 tips:
   - The most important technique in Houbový Kuba is cooking the barley and mushrooms separately before combining them. Adding raw mushrooms directly to cooked barley releases moisture during baking, producing a wet dish without clearly defined texture. Sauté the mushrooms until their free liquid evaporates, then use the strained mushroom infusion for controlled moisture adjustment. See less
 allergens:
@@ -210,7 +210,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 96abd84f4ba3aa66
+  sourceHash: 5805b41c40a424d2
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

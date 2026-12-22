@@ -202,7 +202,7 @@ steps:
 
       Fluff using a fork. Spread over a shallow tray and cool rapidly. The rice should be fully cooked with separate grains. Do not leave it at room temperature for an extended period.
   - title: Prepare the pork
-    text: Cut the 900 g pork shoulder into pieces approximately 25 mm across. Place in a chilled bowl. Add the 12 g salt, 3 g cumin, 2 g black pepper and 4 g annatto. Peel the 25 g garlic. Crush and add to the meat. Pour in the 30 ml sunflower oil. Mix until evenly coated. Cover and refrigerate at 0–4°C for 60 minutes.
+    text: Cut the 900 g pork shoulder into pieces approximately 25 mm across. Place in a chilled bowl. Add the 12 g salt, 3 g cumin, 2 g black pepper and 4 g annatto. Peel the 25 g garlic. Crush and add to the meat. Pour in the 30 ml sunflower oil. Mix until evenly coated. Cover and refrigerate at 0–4 °C for 60 minutes.
     photo: 01-stapka-3.webp
   - title: Prepare the pork skin
     text: Use a whole rectangular pork skin sheet approximately 30 × 35 cm. Inspect for remaining hairs. Remove tough sections. Dry thoroughly. The skin should have a relatively even layer of subcutaneous fat. Do not make deep cuts through the skin. It must remain intact because it will enclose the filling. Place on a rack, skin-side down and flesh-side up. Keep chilled until assembly.
@@ -216,9 +216,9 @@ steps:
     text: |-
       Add the marinated pork to the hogao. Cook over medium-high heat for approximately 8 minutes. Stir every 2 minutes. The meat should develop light surface browning. Reduce the heat. Cover and cook for another 12–15 minutes. Check the internal temperature of the largest piece.
 
-      It should reach at least 63°C at this intermediate stage. The meat will undergo further thorough cooking during roasting. Remove from the heat.
+      It should reach at least 63 °C at this intermediate stage. The meat will undergo further thorough cooking during roasting. Remove from the heat.
   - title: Prepare the filling
-    text: Place the cooked, drained yellow peas in a wide bowl. Add the cooled rice. Incorporate the pork together with the aromatic base. Fold gently using a broad spatula. Do not crush the peas. The filling should be succulent without free liquid. If liquid has separated, transfer the mixture to a wide frying pan and heat for 3–4 minutes over moderate heat to evaporate it. Cool to below 25°C before filling.
+    text: Place the cooked, drained yellow peas in a wide bowl. Add the cooled rice. Incorporate the pork together with the aromatic base. Fold gently using a broad spatula. Do not crush the peas. The filling should be succulent without free liquid. If liquid has separated, transfer the mixture to a wide frying pan and heat for 3–4 minutes over moderate heat to evaporate it. Cool to below 25 °C before filling.
     photo: 08-stapka-7.webp
   - title: Shape the lechona
     text: |-
@@ -228,13 +228,13 @@ steps:
     photo: 09-stapka-8.webp
   - title: Slow-roast
     text: |-
-      Preheat the oven to 165°C using conventional top and bottom heat. Pour the 250 ml water into the tray beneath the rack. Place the Lechona in the middle of the oven. Roast for approximately 2 hours 15 minutes. Check the water level every 45 minutes. The water must not touch the skin.
+      Preheat the oven to 165 °C using conventional top and bottom heat. Pour the 250 ml water into the tray beneath the rack. Place the Lechona in the middle of the oven. Roast for approximately 2 hours 15 minutes. Check the water level every 45 minutes. The water must not touch the skin.
 
-      After the first 90 minutes, begin monitoring the internal temperature. Insert the probe into the centre of the filling. The minimum target temperature is 74°C. Do not allow the probe to touch the metal rack.
+      After the first 90 minutes, begin monitoring the internal temperature. Insert the probe into the centre of the filling. The minimum target temperature is 74 °C. Do not allow the probe to touch the metal rack.
     photo: 06-stapka-9.webp
   - title: Crisp the skin
     text: |-
-      Once the safe internal temperature is reached, increase the oven temperature to 230°C. Continue roasting for approximately 15–25 minutes. Monitor the surface. The skin should gradually blister and develop a deep golden colour. Avoid burning. If some areas brown more quickly, rotate the tray.
+      Once the safe internal temperature is reached, increase the oven temperature to 230 °C. Continue roasting for approximately 15–25 minutes. Monitor the surface. The skin should gradually blister and develop a deep golden colour. Avoid burning. If some areas brown more quickly, rotate the tray.
 
       Remove the finished Lechona. Rest for 20 minutes on a wire rack. Do not cover tightly with foil. Steam will soften the skin.
     photo: 04-stapka-10.webp
@@ -242,7 +242,7 @@ steps:
     text: |-
       Place the Lechona on a stable cutting board. Remove the butcher's string. Using a sharp knife, divide the crisp skin into four approximately equal portions. Divide the filling between four preheated wide ceramic plates. Each portion should contain approximately equal quantities of pork, yellow peas and rice.
 
-      Place a piece of crisp skin over or immediately beside the filling. Serve one preheated 50 g corn arepa per portion. Cut the 40 g fresh spring onions into fine rings and distribute 10 g over each portion. Do not add heavy sauce. Serve at approximately 65–70°C.
+      Place a piece of crisp skin over or immediately beside the filling. Serve one preheated 50 g corn arepa per portion. Cut the 40 g fresh spring onions into fine rings and distribute 10 g over each portion. Do not add heavy sauce. Serve at approximately 65–70 °C.
 
       Final standard: The pork should be succulent and tender, the peas soft while retaining separate pieces, the rice evenly distributed, and the skin dry and distinctly crisp. Seasonings should complement the pork without masking its natural flavour.
     photo: 10-stapka-11.webp
@@ -250,7 +250,7 @@ tips:
   - The most important factor in Lechona is moisture management. The filling must remain sufficiently succulent to withstand prolonged roasting, but without free liquid that would moisten the skin from within. Dry the outer surface, position the Lechona on a rack and reserve high heat for the final crackling stage. See less
 translation:
   status: published
-  sourceHash: ebff8d877f0296af
+  sourceHash: 9de7868ae07028c4
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22
