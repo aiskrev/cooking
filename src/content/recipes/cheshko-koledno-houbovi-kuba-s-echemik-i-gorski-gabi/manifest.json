@@ -1,0 +1,105 @@
+{
+  "slug": "cheshko-koledno-houbovi-kuba-s-echemik-i-gorski-gabi",
+  "photos": {
+    "01-kadar-1.webp": {
+      "sourceName": "Christmas/Houbový Kuba Mise en Place-1.png",
+      "sourceSha256": "e01889733dfe69b72a72ea6c8abe6c70f34d6a09c2c3a292b1c6c9cc2223a246",
+      "sourceIdx": 52301,
+      "sourceBytes": 2704889,
+      "sourceSize": "1448x1086",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-stapka-6.webp": {
+      "sourceName": "Christmas/Preparing Houbový Kuba for Baking-2.png",
+      "sourceSha256": "03be0cdab30149bc6cb106756ca40224383566f99259a98de1ee618dc2638d7c",
+      "sourceIdx": 52302,
+      "sourceBytes": 2564562,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-stapka-5.webp": {
+      "sourceName": "Christmas/Folding Pearl Barley with Wild Mushrooms-3.png",
+      "sourceSha256": "ea4700c9e4a84654d2ac45a85a3f7a9d6a4bf9b29fe040c44ab658ff38a36a0b",
+      "sourceIdx": 52303,
+      "sourceBytes": 2436690,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-stapka-1.webp": {
+      "sourceName": "Christmas/Soaking Woodland Mushrooms for Houbový Kuba-4.png",
+      "sourceSha256": "15c137f2e1f229032dfce492e2c9c6a46ba7feca1c63065e03d5f8c20edd652a",
+      "sourceIdx": 52304,
+      "sourceBytes": 2451687,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar-5.webp": {
+      "sourceName": "Christmas/Slicing wild mushrooms for Czech Christmas Kuba-5.png",
+      "sourceSha256": "f1bc3b8a2e26ec8274a41fc4d359cd9568d6386c5907239e0a1d4c3494363c4a",
+      "sourceIdx": 52305,
+      "sourceBytes": 2361704,
+      "sourceSize": "1448x1086",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Czech Christmas Houbový Kuba-6.png",
+      "sourceSha256": "e1e50b1268fba0f714c9ac4e17154683e274bd07005a6f6355fee1132c162595",
+      "sourceIdx": 52306,
+      "sourceBytes": 2238982,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-stapka-3.webp": {
+      "sourceName": "Christmas/Mushrooms browning for Houbový Kuba-7.png",
+      "sourceSha256": "7821bcc97f8714d09a1d9585b9439edc24d1bcbf1824ce8a502bc41925d4550e",
+      "sourceIdx": 52307,
+      "sourceBytes": 2287330,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-stapka-2.webp": {
+      "sourceName": "Christmas/Houbový Kuba_ Barley Simmering in Mushroom Broth-8.png",
+      "sourceSha256": "e42637fb5659fba3b5c2efb67a9b568d6925924e823980e2339de8f01e7ad247",
+      "sourceIdx": 52308,
+      "sourceBytes": 2423252,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar-9.webp": {
+      "sourceName": "Christmas/Rinsing Pearl Barley for Houbový Kuba-9.png",
+      "sourceSha256": "26876b3d27042b208e839224ab64622b65b7df1a02bec168415395d0d57cc9dd",
+      "sourceIdx": 52309,
+      "sourceBytes": 2445596,
+      "sourceSize": "1448x1086",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-stapka-7.webp": {
+      "sourceName": "Christmas/Golden Czech Christmas Mushroom Barley Bake-10.png",
+      "sourceSha256": "09640a2187a472d874b1445514bde16095fc3b4d92fc01fa2fe975316f11c4e4",
+      "sourceIdx": 52310,
+      "sourceBytes": 2729352,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

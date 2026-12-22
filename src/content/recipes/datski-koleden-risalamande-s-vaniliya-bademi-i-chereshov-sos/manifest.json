@@ -1,0 +1,105 @@
+{
+  "slug": "datski-koleden-risalamande-s-vaniliya-bademi-i-chereshov-sos",
+  "photos": {
+    "01-stapka-5.webp": {
+      "sourceName": "Christmas/Danish vanilla porridge cooling over ice-1.png",
+      "sourceSha256": "805cc8f7d2c8c658ecefefc674905cdba8728f04f31d4f0f370adb92e54fa506",
+      "sourceIdx": 52101,
+      "sourceBytes": 2336935,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-stapka-1.webp": {
+      "sourceName": "Christmas/Rinsing Rice for Danish Risalamande-2.png",
+      "sourceSha256": "3784c39faca149436132ac443e4e5b16f68802d00e4792647ee6645493f844ee",
+      "sourceIdx": 52102,
+      "sourceBytes": 2695020,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Danish Christmas Risalamande with Cherry Sauce-3.png",
+      "sourceSha256": "bb7903dab55beac5ce628ded587abaff41278da844bc87d189bc61d4332b2454",
+      "sourceIdx": 52103,
+      "sourceBytes": 2270763,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-stapka-12.webp": {
+      "sourceName": "Christmas/Simmering Cherries in Ruby Sauce-4.png",
+      "sourceSha256": "7b3359b48798f7e9919faaf89a8a5399ed7711da3ec85efbfd6bc733b2672b43",
+      "sourceIdx": 52104,
+      "sourceBytes": 2547863,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar-5.webp": {
+      "sourceName": "Christmas/Danish Christmas risalamande_ mise en place-5.png",
+      "sourceSha256": "86b2813defd6fb81a30eb2849d6abb8eed9c9b4caa1757f07d5bb27533e68950",
+      "sourceIdx": 52105,
+      "sourceBytes": 2789040,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-stapka-4.webp": {
+      "sourceName": "Christmas/Creamy Danish Rice Porridge Simmering-6.png",
+      "sourceSha256": "eac906a7434a84f288f6d6ac53cf6b24e4abc1ed394176afa5214c7c5bc5dc75",
+      "sourceIdx": 52106,
+      "sourceBytes": 2293525,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-stapka-6.webp": {
+      "sourceName": "Christmas/Hand-chopped almonds for Danish risalamande-7.png",
+      "sourceSha256": "bce794223c44f0f246930ce375c9ae217d8b9e35149df7a68f500d2547c46689",
+      "sourceIdx": 52107,
+      "sourceBytes": 2450451,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-stapka-3.webp": {
+      "sourceName": "Christmas/Vanilla seeds in Danish risalamande-8.png",
+      "sourceSha256": "78803f9cfad90c80fcc74c111864f4cd42d29e48a20108112be0db27d0765e39",
+      "sourceIdx": 52108,
+      "sourceBytes": 2411532,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-stapka-9.webp": {
+      "sourceName": "Christmas/Folding cream and almonds into Risalamande-9.png",
+      "sourceSha256": "866e0bd3bce2e1df86c65c0a3019e26fc6f282279c1ea3e299dd552609f12824",
+      "sourceIdx": 52109,
+      "sourceBytes": 2435689,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-stapka-8.webp": {
+      "sourceName": "Christmas/Whipping Cream for Danish Christmas Risalamande-10.png",
+      "sourceSha256": "582dfec85df0caae3c42e1c488fa0233e6bafcf5bde774177750a209ab3f10f9",
+      "sourceIdx": 52110,
+      "sourceBytes": 2285608,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

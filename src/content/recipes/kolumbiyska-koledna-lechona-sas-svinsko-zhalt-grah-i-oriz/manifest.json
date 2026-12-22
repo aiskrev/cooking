@@ -1,0 +1,105 @@
+{
+  "slug": "kolumbiyska-koledna-lechona-sas-svinsko-zhalt-grah-i-oriz",
+  "photos": {
+    "01-stapka-3.webp": {
+      "sourceName": "Christmas/Preparing Lechona Tolimense-1.png",
+      "sourceSha256": "7ec2711f9c4e5506e0e8cbdc6ef8a09dfe857025fc9f85ac71e3d4e219eb25e4",
+      "sourceIdx": 52201,
+      "sourceBytes": 2536191,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar-2.webp": {
+      "sourceName": "Christmas/Lechona Tolimense mise en place-2.png",
+      "sourceSha256": "b09894de434ee2196195b482d16c77817c05f3e611d7d7b41efd3baaa4c11d59",
+      "sourceIdx": 52202,
+      "sourceBytes": 2669877,
+      "sourceSize": "1448x1086",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-stapka-5.webp": {
+      "sourceName": "Christmas/Scallion, Garlic and Cumin Base-3.png",
+      "sourceSha256": "c307c38a5bd60f8081b17a00192cc338b518693c4b1eadc588c22ad02dd79bc7",
+      "sourceIdx": 52203,
+      "sourceBytes": 2362381,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-stapka-10.webp": {
+      "sourceName": "Christmas/Golden Crisp Lechona Tolimense-4.png",
+      "sourceSha256": "3d264f761d6c03ea52459de090600289924f84767650a778221c8677e4f9f9dd",
+      "sourceIdx": 52204,
+      "sourceBytes": 2684138,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Colombian Lechona Christmas Plate-5.png",
+      "sourceSha256": "87f373a2c696cb5564236897805290f47f23562a61f7f7d5d11525556614cd01",
+      "sourceIdx": 52205,
+      "sourceBytes": 2311485,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-stapka-9.webp": {
+      "sourceName": "Christmas/Golden Lechona Slow-Roasting in the Oven-6.png",
+      "sourceSha256": "c5452a795876cff72c71296883a31510149082a64067d14dd04641e08f67e7d8",
+      "sourceIdx": 52206,
+      "sourceBytes": 2359134,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-stapka-1.webp": {
+      "sourceName": "Christmas/Hydrated Yellow Peas for Lechona-7.png",
+      "sourceSha256": "2386b4b60a9092a868e37d5dd939d15ed7eb949d40faada5b56b8ec5c7df3105",
+      "sourceIdx": 52207,
+      "sourceBytes": 2473004,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-stapka-7.webp": {
+      "sourceName": "Christmas/Chef Mixing Lechona Filling-8.png",
+      "sourceSha256": "ba05f20cea5da7d506fb725057b0307cfbb23110c4021d95796f30375ab198e4",
+      "sourceIdx": 52208,
+      "sourceBytes": 2468690,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-stapka-8.webp": {
+      "sourceName": "Christmas/Chef tying a Lechona Tolimense roast-9.png",
+      "sourceSha256": "1f4366302ccb0ce902c59b5644356ed2eca1f85a8c1a3e9203c6d53ef5d5550c",
+      "sourceIdx": 52209,
+      "sourceBytes": 2412952,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-stapka-11.webp": {
+      "sourceName": "Christmas/Chef Slicing Golden Lechona Tolimense-10.png",
+      "sourceSha256": "f0ac48bfa7c471c9578f1fbee3df8858c36bd1e4b45ef59705c08f9db399bef9",
+      "sourceIdx": 52210,
+      "sourceBytes": 2618589,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}
