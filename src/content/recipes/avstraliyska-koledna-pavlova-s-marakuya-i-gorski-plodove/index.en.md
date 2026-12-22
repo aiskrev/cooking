@@ -135,8 +135,7 @@ ingredients:
         amount: 10
         unit: ml
         scale: true
-  - title: The remaining approximately 20 g pulp is used directly for garnishing.
-    items: []
+        note: The remaining approximately 20 g pulp is used directly for garnishing.
 steps:
   - title: Mise en place and equipment preparation
     text: |-
@@ -205,7 +204,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: de4114fdc6250d25
+  sourceHash: fbe9f0fe12d184ae
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

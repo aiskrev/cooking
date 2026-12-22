@@ -70,8 +70,7 @@ ingredients:
         amount: 90
         unit: g
         scale: true
-  - title: For the three refreshments, prepare additional manitoba flour and water according to the quantity and maintenance schedule of your starter.
-    items: []
+        note: For the three refreshments, prepare additional Manitoba flour and water according to the quantity and maintenance schedule of your starter.
   - title: For the first dough
     items:
       - name: Strong Manitoba wheat flour, W350–400
@@ -243,7 +242,7 @@ allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 4de7ab7d50f5fb06
+  sourceHash: 241cd30db3b8c1bd
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

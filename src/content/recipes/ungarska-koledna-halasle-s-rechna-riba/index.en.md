@@ -76,8 +76,7 @@ ingredients:
         amount: 8
         unit: g
         scale: true
-  - title: Reserve approximately 650–750 g skin-on fillet for serving. use the head, backbone, tail and remaining meaty trimmings for the broth.
-    items: []
+        note: Reserve approximately 650–750 g skin-on fillet for serving. Use the head, backbone, tail and remaining meaty trimmings for the broth.
   - title: For the fish broth
     items:
       - name: Head, bones, tail and meaty trimmings from the same carp
@@ -188,7 +187,7 @@ allergens:
   - Fish
 translation:
   status: published
-  sourceHash: 55533034faa060dd
+  sourceHash: 16364449f59bdd18
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22
