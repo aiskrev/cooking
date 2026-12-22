@@ -111,20 +111,6 @@ ingredients:
         amount: 10
         unit: ml
         scale: true
-  - title: "Technical dough characteristics:"
-    items: []
-  - title: "Base hydration: 60%"
-    items: []
-  - title: "Salt relative to flour: 1.83%"
-    items: []
-  - title: "Dried yeast relative to flour: 1.17%"
-    items: []
-  - title: "Target dough weight: approximately 1025 g"
-    items: []
-  - title: "Weight per unbaked bread ring: approximately 85 g"
-    items: []
-  - title: "Expected baked weight: approximately 73–78 g"
-    items: []
 steps:
   - title: Prepare the flour
     text: Measure the 600 g type 500 wheat flour. Use flour containing approximately 11–12% protein, suitable for yeast-leavened bread. Sift through a sieve with approximately 1–2 mm openings. Check for clumps and impurities. Place the flour in a large bowl or the bowl of a stand mixer. Do not add flour beyond the allocated quantities.
@@ -187,13 +173,14 @@ steps:
       Serving temperature: 20–25 °C. Final standard: Each bread ring should have a regular circular shape, a clearly open centre and evenly braided dough ropes. The crust should be thin and golden, while the interior remains soft, elastic and fully baked. The flavour should be moderately salty, with a delicate bread aroma and without excessive sweetness.
 tips:
   - "General information: Serves: 12 bread rings · Preparation: 30 minutes · First fermentation: 60–75 minutes · Shaping: 25–30 minutes · Final proofing: 30–40 minutes · Baking: 20–25 minutes · Cooling: 35–45 minutes"
+  - "Technical dough characteristics: Base hydration: 60% · Salt relative to flour: 1.83% · Dried yeast relative to flour: 1.17% · Target dough weight: approximately 1025 g · Weight per unbaked bread ring: approximately 85 g · Expected baked weight: approximately 73–78 g"
   - The most important factor in Christmas carolers' bread rings is controlling gluten tension and final proofing after shaping. If the dough ropes shrink during rolling, allow the dough to rest for another 5–10 minutes rather than stretching it forcibly. Maintain a central opening at least 4–5 cm wide and avoid excessive final proofing. This will preserve the clearly defined braided shape after baking.
 allergens:
   - Gluten
   - Eggs
 translation:
   status: published
-  sourceHash: 4b23edf461943a5b
+  sourceHash: 6201c9e4f165c1fa
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22
