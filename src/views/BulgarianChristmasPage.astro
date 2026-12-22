@@ -1,0 +1,74 @@
+---
+// „Българска коледна трапеза“ / „Bulgarian Christmas Table“: всички рецепти с етикета „Българска коледна трапеза“.
+// Водеща рецепта: сменя се на всеки 30 минути (src/lib/bulgarian-christmas.ts). В HTML-а са всички акценти, видим е този за
+// момента на сглобяването; src/scripts/bulgarian-christmas-rotation.ts показва този за текущия момент. Под него – пълният списък.
+import Base from '../layouts/Base.astro';
+import RecipeCard from '../components/RecipeCard.astro';
+import RecipeFeature from '../components/RecipeFeature.astro';
+import { getRecipes, getCoverPhoto } from '../lib/recipes';
+import { BUILD_NOW } from '../lib/hero-manifest';
+import { bgXmasIndex, bgXmasOrder, isBulgarianChristmas } from '../lib/bulgarian-christmas';
+import { href, t, type Locale } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const recipes = (await getRecipes(locale)).filter((r) => isBulgarianChristmas(r.bg));
+const byId = new Map(recipes.map((r) => [r.id, r]));
+const ordered = bgXmasOrder([...byId.keys()]).map((id) => byId.get(id)!);
+// Водещата идва само от рецепти със снимка; рецепта без снимка остава в списъка отдолу
+const withPhoto = (await Promise.all(ordered.map(async (r) => ((await getCoverPhoto(r)) ? r : null)))).filter((r) => r !== null);
+const now = bgXmasIndex(BUILD_NOW, withPhoto.length);
+const other = locale === 'bg' ? 'en' : 'bg';
+const page = new URL(href(locale, 'bgxmas'), Astro.site).href;
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: t(locale, 'bgxmas.title'), description: t(locale, 'bgxmas.description'), url: page, inLanguage: locale,
+    mainEntity: { '@type': 'ItemList', itemListElement: ordered.map((r, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(href(locale, 'recipes', r.id), Astro.site).href })) } },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t(locale, 'breadcrumb.home'), item: new URL(href(locale), Astro.site).href },
+    { '@type': 'ListItem', position: 2, name: t(locale, 'bgxmas.title'), item: page },
+  ] },
+];
+---
+<Base locale={locale} title={t(locale, 'bgxmas.title')} description={t(locale, 'bgxmas.description')} alt={{ bg: href('bg', 'bgxmas'), en: href('en', 'bgxmas') }} fallback={href(other, 'bgxmas')} jsonLd={jsonLd}>
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label={t(locale, 'breadcrumb.label')}>
+      <ol>
+        <li><a href={href(locale)}>{t(locale, 'breadcrumb.home')}</a></li>
+        <li><a href={href(locale, 'categories')}>{t(locale, 'nav.categories')}</a></li>
+        <li aria-current="page">{t(locale, 'bgxmas.title')}</li>
+      </ol>
+    </nav>
+    <div class="page-head"><h1>{t(locale, 'bgxmas.title')}</h1><p>{t(locale, 'bgxmas.lead')}</p></div>
+
+    {withPhoto.length > 0 && (
+      <section class="section bgx-now" aria-labelledby="bgx-now">
+        <h2 id="bgx-now" class="h-display">{t(locale, 'bgxmas.now')}</h2>
+        <ul class="bgx-hero" data-bg-xmas-rotation aria-live="polite">
+          {withPhoto.map((r, pos) => <li data-pos={pos} hidden={pos !== now}><RecipeFeature recipe={r} locale={locale} /></li>)}
+        </ul>
+      </section>
+    )}
+
+    {ordered.length > 0 ? (
+      <section class="section" aria-labelledby="bgx-all">
+        <h2 id="bgx-all" class="h-display">{t(locale, 'bgxmas.all')}</h2>
+        <ul class="grid" data-reveal-group>
+          {ordered.map((r) => <li><RecipeCard recipe={r} locale={locale} /></li>)}
+        </ul>
+      </section>
+    ) : (
+      <p class="section muted">{t(locale, 'bgxmas.empty')}</p>
+    )}
+  </div>
+  <script>
+    import { startBulgarianChristmasRotation } from '../scripts/bulgarian-christmas-rotation';
+    startBulgarianChristmasRotation();
+  </script>
+</Base>
+
+<style>
+  .bgx-hero { list-style: none; margin: 0; padding: 0; transition: opacity 0.3s ease; }
+  .bgx-hero.is-swapping { opacity: 0; }
+  .bgx-now h2, .section > h2 { margin-bottom: 1.25rem; }
+  @media (prefers-reduced-motion: reduce) { .bgx-hero { transition: none; } }
+</style>

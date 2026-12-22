@@ -11,6 +11,7 @@ import TagDirectory from '../components/discovery/TagDirectory.astro';
 import { getDiscovery, discoveryUrl, hourlyIds, hourlyRecipes, pickPhoto, recipesIn, skippedPhotoIds, type FacetKey } from '../lib/discovery';
 import { christmasOrder, CHRISTMAS_VISIBLE, featuredWindow, LEAD_VISIBLE } from '../lib/featured-rotation';
 import { jsonForScript } from '../lib/text';
+import { isBulgarianChristmas } from '../lib/bulgarian-christmas';
 import { href, t, tn, type Locale, type UiKey } from '../i18n';
 
 interface Props { locale: Locale }
@@ -38,6 +39,7 @@ const xmas = opt('occasion', 'christmas');
 const xmasById = new Map(recipesIn(d, 'occasion', 'christmas').filter((r) => d.photos.get(r.id)).map((r) => [r.id, r]));
 const xmasIds = christmasOrder([...xmasById.keys()]);
 const xmasNow = featuredWindow(Date.now(), xmasIds.length, CHRISTMAS_VISIBLE);
+const hasBgXmas = d.recipes.some((r) => isBulgarianChristmas(r.bg));
 const xmasCards = xmasIds.map((id, pos) => ({ recipe: xmasById.get(id)!, photo: d.photos.get(id), pos, visible: xmasNow.includes(pos) }));
 
 // ---- Вид ястие (бенто) ----
@@ -113,6 +115,7 @@ const jsonLd = [
           <div class="dsec-head" data-reveal>
             <h2 id="dx-title">{t(locale, 'disc.col.xmas.title')}</h2>
             <a class="dlink" href={discoveryUrl(locale, { occasion: ['christmas'] })}>{t(locale, 'disc.col.xmas.all')} ({xmas.count})<span class="btn-arrow" aria-hidden="true">→</span></a>
+            {hasBgXmas && <a class="dlink" href={href(locale, 'bgxmas')}>{t(locale, 'disc.col.bgxmas')}<span class="btn-arrow" aria-hidden="true">→</span></a>}
           </div>
           <div data-reveal>
             <ul class="dhour" data-christmas-rotation>
