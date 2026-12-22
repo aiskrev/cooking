@@ -1,0 +1,96 @@
+{
+  "slug": "slovenska-koledna-potitsa-s-orehova-palnka",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 32",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Slovenian Walnut Potica Mise en Place-5.png",
+      "sourceSha256": "5d36048f5c8bd9af8bd9697bf72523d7ee56911e14db63b8101b15b693063427",
+      "sourceBytes": 2677711,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Foaming yeast for Slovenian potica-1.png",
+      "sourceSha256": "fe9f89942f7a79934e1c4364b052533ff9fca7db41584a8c533c302834c97b0e",
+      "sourceBytes": 2550200,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Kneading Slovenian Christmas Potica Dough-3.png",
+      "sourceSha256": "5364d66e2721c6ba5ea73533ce9f29d5e515be6771dd520e8a3fb67f623ad2d9",
+      "sourceBytes": 2432118,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/First rise of Slovenian potica dough-7.png",
+      "sourceSha256": "d8f6ce7dd0cfea06f9691a8daf112ad62ee3faea59a78c30d506c6804734a3b7",
+      "sourceBytes": 2536000,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Stirring Walnut Filling for Slovenian Potica-2.png",
+      "sourceSha256": "9bb411f8c972820811617948fde82342c7e81a1471fb4ed1d70c3ea4e5e1bc7e",
+      "sourceBytes": 2664883,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Rolling out Slovenian Potica dough-9.png",
+      "sourceSha256": "3112922ac39f72159d641bacd30ac0c8dc4de649ac86dcb4cfe7f2af229c1240",
+      "sourceBytes": 2412897,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Spreading Walnut Filling for Slovenian Potica-6.png",
+      "sourceSha256": "1f39bc0edc1d5f7cf5f3ccf72313e84baf59ead63aea8e21868381b395f46890",
+      "sourceBytes": 2734033,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Walnut Potica Placed in Fluted Mold-8.png",
+      "sourceSha256": "7aa9b6b11cab7f244e56dd73d11ec3a9a24141b66c7cbd638bb62125065d45b3",
+      "sourceBytes": 2410630,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Slovenian Walnut Potica in the Oven-10.png",
+      "sourceSha256": "54535a8132e12065b8e4519ee17392f19f81a220043767ae755303f7ff062215",
+      "sourceBytes": 2398662,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Golden Slovenian walnut potica slices-4.png",
+      "sourceSha256": "0b618e69b478e6fb59fdc88336a58ce52c59c3ae25bfa5b70c7bf1871cd83fc1",
+      "sourceBytes": 2973823,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

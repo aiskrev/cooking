@@ -1,0 +1,96 @@
+{
+  "slug": "rumanski-koledni-sarmi-sas-svinsko-i-kiselo-zele",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 66",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Romanian Christmas Sarmale Ingredients-2.png",
+      "sourceSha256": "dfa2f76c8bcbf14f553e0fae4d50d036d47f65072d57fe33cf66502f667db611",
+      "sourceBytes": 2794629,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Dicing onions for Romanian Christmas sarmale-9.png",
+      "sourceSha256": "db7c06051d6b629988e3ad9911a94f7d7394300e8d9cf96c8dedac21da011397",
+      "sourceBytes": 2393004,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Traditional Romanian Sarmale Filling, Gently Mixed-6.png",
+      "sourceSha256": "bafee53e2a51a5c72684d03a200c73bd4ebe66a0dea661ae83f1d38b84f5a31f",
+      "sourceBytes": 2777009,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Trimming Cabbage Leaves for Sarmale-1.png",
+      "sourceSha256": "c3829fd1ac9fed59326ca754dcc678a4536828bf6ac14186dc652ce8b5a41004",
+      "sourceBytes": 2581684,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Shaping Romanian Christmas Sarmale-7.png",
+      "sourceSha256": "fe5fa0d7d9c3b376e28efc6c922cd13ae7c986546b87bc85b87185932d0c99bb",
+      "sourceBytes": 2527855,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Romanian Christmas sarmale in cast iron-5.png",
+      "sourceSha256": "44fc01a4d1183b0af906e78787f02cfec4806c516c159ee7186247857a72d57c",
+      "sourceBytes": 2637429,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Tomato Broth Pouring Over Romanian Sarmale-10.png",
+      "sourceSha256": "ca43198be96adc55707ef07958168153106a3b3e6cb5964cb3ea03a59e927acd",
+      "sourceBytes": 2426853,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Traditional Romanian Sarmale, Gently Simmering-3.png",
+      "sourceSha256": "4e9cd758f25c23619b5841b0019cd8593107e44d4edfa8e38c1c0dadd54fafca",
+      "sourceBytes": 2353270,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Stirring golden Romanian mămăligă-4.png",
+      "sourceSha256": "042fe4c33c9be7e1b80c8004c870cd44901d713a89ded44447562575d9dacb6d",
+      "sourceBytes": 2391516,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Romanian Christmas Sarmale with Mămăligă-8.png",
+      "sourceSha256": "661be29e236012f6f5bf03c97543ef70631a4113959dce4a21003829f77141ac",
+      "sourceBytes": 2542006,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

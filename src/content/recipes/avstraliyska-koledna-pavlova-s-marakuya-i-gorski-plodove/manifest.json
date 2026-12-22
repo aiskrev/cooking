@@ -1,0 +1,96 @@
+{
+  "slug": "avstraliyska-koledna-pavlova-s-marakuya-i-gorski-plodove",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 28",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Australian Christmas Pavlova Mise en Place-3.png",
+      "sourceSha256": "deb359099fd7ddeb11ac9c321eb870ca0b7a8d105885eab9114f19c4b79284f3",
+      "sourceBytes": 2791375,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Pavlova preparation_ separating fresh egg whites-7.png",
+      "sourceSha256": "50f98688e629b789d34aa52687d46180da042e29498956cd505ac47376b61b43",
+      "sourceBytes": 2399554,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Soft peaks and vanilla seeds-8.png",
+      "sourceSha256": "3bb51694eb5c730c0e7d38109beab6a1d927664207a2727f021df89d4435efb1",
+      "sourceBytes": 2238395,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Glossy Pavlova Meringue in the Mixer-6.png",
+      "sourceSha256": "83a69050670927d827fc36f35ec213f5eac107b1829dce4df90ae56db0d23256",
+      "sourceBytes": 2555103,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Shaping an Australian pavlova meringue nest-5.png",
+      "sourceSha256": "c24b70a1f9fd37d66e8b7d9e11bb2ad5afa327feefd2c13fd5bff7c6c2660164",
+      "sourceBytes": 2237323,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Australian Christmas Pavlova Shell Drying-4.png",
+      "sourceSha256": "e8a045c0a8074f5feff11d7f515d01076625801251bfca508febce0ffce74ef3",
+      "sourceBytes": 1899919,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Cooling Australian Christmas Pavlova Shell-2.png",
+      "sourceSha256": "a464d99120eb4adc72098482555a75eda6be7c2385a1510da07a60f64e561f38",
+      "sourceBytes": 2469095,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Australian Christmas Pavlova Fruit Prep-9.png",
+      "sourceSha256": "3b56799dad9f949ef617681789b24f6d433d60f67c723f3d9468c1edc08139f2",
+      "sourceBytes": 2719881,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Assembling an Australian Christmas Pavlova-10.png",
+      "sourceSha256": "c91d5dec4502385f9fffed6bb4be85d4fa5dbcc82c7cb4edf4f802e124ea0fa5",
+      "sourceBytes": 2377114,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Australian Christmas Pavlova with Summer Berries-1.png",
+      "sourceSha256": "50108c2b2746ced2ff38ba90f4d06f583e58e49d14a292cccb43e1feffdd7bf3",
+      "sourceBytes": 2513629,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

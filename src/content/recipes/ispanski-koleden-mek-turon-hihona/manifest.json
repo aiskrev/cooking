@@ -1,0 +1,96 @@
+{
+  "slug": "ispanski-koleden-mek-turon-hihona",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 74",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Artisan Jijona turrón mise en place-7.png",
+      "sourceSha256": "9b86b086b6d192aae20f6738a68855c8271bc6663a33f234cc20868832b1f344",
+      "sourceBytes": 2511594,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Sorting Marcona Almonds for Jijona Turrón-3.png",
+      "sourceSha256": "aec6443cda74aae35df2722914595ae80e3bcb69a47ddc0253d3ebe017fb1f1c",
+      "sourceBytes": 2260041,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Oven-fresh golden Marcona almonds-4.png",
+      "sourceSha256": "34ae871c015c078e47225548426809de1c61a807ebc756e4f12bbcea40b48054",
+      "sourceBytes": 2402674,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Grinding toasted almonds for Jijona turrón-2.png",
+      "sourceSha256": "5b3b4de22dc27f72fb93c6f21f5ae35bca6f235b140c7f6ebe66148aee08e495",
+      "sourceBytes": 2713621,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Golden honey base for Jijona turrón-5.png",
+      "sourceSha256": "bc7b3ca93deb569b79dbe0408dcc2cafb57508e31de13ad088ecca0520805aa4",
+      "sourceBytes": 2393535,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Folding Toasted Almonds Into Honey Base-9.png",
+      "sourceSha256": "04ac33c6dd49e949730f477d0161473024182e2dd28c9f56476d438a1c4c2f6d",
+      "sourceBytes": 2500868,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Working Soft Jijona Nougat-1.png",
+      "sourceSha256": "b82fc1fa4b7005abae24849f3ae198ecd9c33850a9ef0df7da751fa02c42dae3",
+      "sourceBytes": 2458605,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Pressing soft Jijona nougat into mold-10.png",
+      "sourceSha256": "be95a2706f91956df03c0710ddebd64ec828f00be50d84baa6ca43ab886ab29f",
+      "sourceBytes": 2454320,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Soft Jijona nougat bars-8.png",
+      "sourceSha256": "9761ccb63b1d7616f1deb95e0739cb9532b1855532f85c83d13160ca17821bcb",
+      "sourceBytes": 2458123,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Christmas Jijona Turrón Plating-6.png",
+      "sourceSha256": "836af6dbbfdb83b7ae2ff53a1a813a7c5b002ac36fe186eb9fe5142685841f1b",
+      "sourceBytes": 2252451,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "meksikanski-koledni-romeritos-s-mole",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 58",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Mexican Christmas Romeritos Ingredients-6.png",
+      "sourceSha256": "eccb651dd5d81254e385f6400df39506a95a65e2ad806f939d6b06acabd78b4c",
+      "sourceBytes": 2809490,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Chef Cleaning Fresh Christmas Romeritos-5.png",
+      "sourceSha256": "1029c16d8bc0343a32ede456d825feb48df1f27cb6369521fb89f82826f09561",
+      "sourceBytes": 2424830,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Chef Slicing Spine-Free Nopales-9.png",
+      "sourceSha256": "6ec4fcf96b83a800c2a2559ee3e99de2b6089c3521cc11425db518490112fdb6",
+      "sourceBytes": 2154355,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Peeled potatoes simmering for Romeritos-3.png",
+      "sourceSha256": "644432479cb3774f9cb6f0644e965320032f5294217d8f7f22237a5f7440045a",
+      "sourceBytes": 2199028,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Grinding Dried Shrimp for Romeritos-8.png",
+      "sourceSha256": "5f42123b2ee7ae54aea7796b980b4d8baf161ccb34898b5384fe5555a4335641",
+      "sourceBytes": 2590479,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Folding dried shrimp into egg batter-10.png",
+      "sourceSha256": "f78842ae895b300e29dfc06b80c64d2de8bcbed34db956b857a2f17debb0a2b7",
+      "sourceBytes": 2288730,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Golden shrimp cakes frying-4.png",
+      "sourceSha256": "249e4461a964248cd418ee8bd9ca03b783f8dd2bec7b70b2bbaf525cd97405d0",
+      "sourceBytes": 2552438,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Chef Stirring Rich Mexican Mole-2.png",
+      "sourceSha256": "de8f5fa701dbd3e8996620c739a8deec2327c1b95addb989ac9d46c8f7529ef5",
+      "sourceBytes": 2462936,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Romeritos with mole, nopales, and shrimp cakes-7.png",
+      "sourceSha256": "82beaca04dce4f1a40696cda57b816dda8f76d54f6811644bb3a0c57d0504fcc",
+      "sourceBytes": 2485185,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Christmas Romeritos with Mole-1.png",
+      "sourceSha256": "d424210e46eb62f4c700dc089b05a6ed739b463d888e470a2888d47f7a511f7e",
+      "sourceBytes": 2549031,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "filipinsko-koledno-lechon-ot-svinski-gardi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 52",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Raw Filipino lechon belly mise en place-1.png",
+      "sourceSha256": "b265b426fed62607e4c04abcce67a2362d4e02ef0b7303e96e2be5372c42c590",
+      "sourceBytes": 2544615,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Trimming Filipino lechon pork belly-6.png",
+      "sourceSha256": "15878dec621e2fd463838b0d0f282af7ac9fbec589ea8926ad0410cf0f7842dc",
+      "sourceBytes": 2262228,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Preparing aromatics for Filipino lechon belly-5.png",
+      "sourceSha256": "2e6cfb01f5f6c81148db3b12c47dd3799f295c19521961ee6f72f803547147b2",
+      "sourceBytes": 2231135,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Seasoning Filipino lechon belly-7.png",
+      "sourceSha256": "9342e9f99c1eee08a907466ef629cb3794f0e01ed73678792ae119e0ec578f0d",
+      "sourceBytes": 2562822,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Trussing the lechon belly-9.png",
+      "sourceSha256": "118a8b8d654bf186f3d6eb44148eefef927801ea2e978f272dd576206ca22505",
+      "sourceBytes": 2511559,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Patting Dry a Trussed Lechon Belly-10.png",
+      "sourceSha256": "ab4b962afb4c5bd3a3c07ca2912992902343652de60c3dea24b812838425976f",
+      "sourceBytes": 2291887,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Roasting Filipino lechon belly-3.png",
+      "sourceSha256": "b3e92832821b57a7315106fa0526722191ae0d9936c784405c9ee76549c23720",
+      "sourceBytes": 2391516,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Golden Crackling Filipino Lechon Belly-8.png",
+      "sourceSha256": "24bb3482c68abbd47e7b356b90cd9b2a0ac78f752651091407046475c69d8af5",
+      "sourceBytes": 2549877,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Golden Filipino Lechon Belly Slices-4.png",
+      "sourceSha256": "84bbfdc2ac55bea10373e28b7ecba5d13d78a822821d7f4153d61a39f53bd215",
+      "sourceBytes": 2504168,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Filipino Christmas Lechon Belly Plating-2.png",
+      "sourceSha256": "9b567f929894198a71149026dd72740a16d42db8c16ae4a55b6a8f63fc1a6738",
+      "sourceBytes": 2393105,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

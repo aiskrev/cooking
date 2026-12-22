@@ -1,0 +1,96 @@
+{
+  "slug": "gratski-koledni-melomakarona-s-med-portokal-i-orehi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 36",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Greek Melomakarona Mise en Place-3.png",
+      "sourceSha256": "c3f44788bf485597ca93ed9ad97ce45c3d7edf2047867b1feeb979315235af2a",
+      "sourceBytes": 2998864,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Grating orange zest for Greek melomakarona-7.png",
+      "sourceSha256": "841c5144959dc793f5df7de015bcc9ec3f57931c9d5276965627253fd01b697c",
+      "sourceBytes": 2392872,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Whisking Dry Ingredients for Greek Melomakarona-5.png",
+      "sourceSha256": "a4e54cdc85943cd1d95db2f0d5cb3cc507b418a844394bde762cfcd9b47944b6",
+      "sourceBytes": 2301713,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Folding golden melomakarona dough-2.png",
+      "sourceSha256": "eaf103f107f1cce1e9f18264deff334d19b71ffc9f98bae839d6677ad4e53125",
+      "sourceBytes": 2367852,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Shaping Greek Christmas Melomakarona-1.png",
+      "sourceSha256": "f9329580b0ab3ec8b6354cdf02d3c2bd7edea3d0306e9658f4e27d16a31aeaa8",
+      "sourceBytes": 2306633,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Arranging uncooked Greek melomakarona on parchment-10.png",
+      "sourceSha256": "8070b7f7fd8d8286a014553bfcc84f4266d4503d497bb611c690fb25dd431589",
+      "sourceBytes": 2518251,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Golden Melomakarona Baking in the Oven-6.png",
+      "sourceSha256": "aeb7a4706f34addc8faf43393d8986d803223a77e129e9b755d41a04d44ab111",
+      "sourceBytes": 2264163,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Greek Melomakarona Honey Syrup Simmering-9.png",
+      "sourceSha256": "5729c4ffcceb945b0ce22f2570bfdac44d0cc5fb05cb756716a00881de77d77e",
+      "sourceBytes": 2400493,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Honey-Soaked Melomakarona with Walnuts-4.png",
+      "sourceSha256": "cb1b66bde65332048109d63656f69f173181341e4001643a13192aabf45ce688",
+      "sourceBytes": 2577513,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Greek melomakarona with honey, orange, and walnuts-8.png",
+      "sourceSha256": "a3bab0c95bc00651e002127b39da8054e9784512a21c647cb6e1926b5cc686e4",
+      "sourceBytes": 2603601,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "filipinski-koleden-orizov-sladkish-bibinka",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 73",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Filipino Christmas Bibingka Ingredients-7.png",
+      "sourceSha256": "b11898fe5cb3e7a710c672f780f9536eca862c6fd25c98fcc1785edb13d1b007",
+      "sourceBytes": 2869767,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Softening Banana Leaves for Bibingka-1.png",
+      "sourceSha256": "50eb634aa26329fcb8d3e9b7f14b5d2a3527f40fb856dbec66554accb37a74b5",
+      "sourceBytes": 2317539,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Bibingka Molds Lined with Banana Leaves-4.png",
+      "sourceSha256": "295cf40d0da8f3c8e80c44a71abf4a69dafc859e4f034479f960d0841f404bac",
+      "sourceBytes": 2285972,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Sifting Rice Flour for Filipino Bibingka-2.png",
+      "sourceSha256": "3a607f43900fd9e08f3811eb2799317b49cd13b62f3fcd6ff1a3c8b8829773f0",
+      "sourceBytes": 2518100,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Whisking coconut-rich bibingka batter-10.png",
+      "sourceSha256": "6d090d60b95967c74b65218e4669e884ef8511d83460a9dd7c408c130ca3f77a",
+      "sourceBytes": 2329864,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Whisking Filipino Christmas Bibingka Batter-8.png",
+      "sourceSha256": "03916a38015536394e694dc6ea300fa9d1bdee4ae1dc619a1becd31289d3ca6a",
+      "sourceBytes": 2460695,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Ladling bibingka batter into banana-leaf molds-3.png",
+      "sourceSha256": "ab6bd1cf8cc6711b947c052c2b92b01914914f8f5ac06bb517b5cfad1fdea3ba",
+      "sourceBytes": 2324337,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Banana-leaf bibingka with salted egg and cheese-6.png",
+      "sourceSha256": "feebca5d8ffb8b0b137a11dbf128cdf6326ea12e205e3ae283bd36f0accf55b0",
+      "sourceBytes": 2303659,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Golden Filipino Bibingka with Salted Egg-9.png",
+      "sourceSha256": "0ca253e1133faefc35e9acf286a1467894908ad0dd92340443a028279495728c",
+      "sourceBytes": 2446882,
+      "sourceSize": "1535x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Filipino Christmas Bibingka on Banana Leaf-5.png",
+      "sourceSha256": "d37eeb2aab81b989ef591477c298745fce2b30baecc70591dfd7a4adaf85f528",
+      "sourceBytes": 2422672,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

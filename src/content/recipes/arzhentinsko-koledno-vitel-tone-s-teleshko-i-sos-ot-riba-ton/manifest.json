@@ -1,0 +1,96 @@
+{
+  "slug": "arzhentinsko-koledno-vitel-tone-s-teleshko-i-sos-ot-riba-ton",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 61",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Vitel Toné Ingredients on a Chef’s Worktop-1.png",
+      "sourceSha256": "0b9dc267d4c01c26426b1272d2c7d6cf720b6387fd4fbfa4dcdb5cb20cb8be57",
+      "sourceBytes": 2600938,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Trimming Veal for Argentine Vitel Toné-4.png",
+      "sourceSha256": "865725dd24f02e129dfde2fb812443488eb02275285914cbcb74a628985b6228",
+      "sourceBytes": 2242135,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Aromatic broth for Vitel Toné-5.png",
+      "sourceSha256": "92726c91496c9d9edb7b3e39c9f47e7211d9a5605c2c41644368d8314797d5a2",
+      "sourceBytes": 2194057,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Gently Poaching Veal in Aromatic Broth-8.png",
+      "sourceSha256": "17ec8a1d0fcb9353c912f2d748ade34a2a9a801c6fdc23327b7e28543a69bd08",
+      "sourceBytes": 2447269,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Whole veal eye round cooling-3.png",
+      "sourceSha256": "c6b3715f7204420449240a2126a4f96bc7586346a5e69744c6c5be5cb05a9d1f",
+      "sourceBytes": 2222052,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Thin-slicing chilled veal for Vitel Toné-7.png",
+      "sourceSha256": "6dd2705dad56e977b01ed35baf51ef323b88604a84cfba749701d13ce0d0afe2",
+      "sourceBytes": 2342436,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Vitel Toné Sauce Mise en Place-10.png",
+      "sourceSha256": "7ee35bf5cd81609066c7f5370e0c4e9ff6f3be1685e486c9e60d3af26493b023",
+      "sourceBytes": 2632754,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Chef Blending Silky Vitel Toné Sauce-9.png",
+      "sourceSha256": "db5ee75c2998c0ae8a0c193377daa7adb2f73b2f678686eb7f971e0fe9db2d6a",
+      "sourceBytes": 2263499,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Argentine Vitel Toné with Silky Tuna Sauce-6.png",
+      "sourceSha256": "72f5c5b9d4a0c97f0eda0e3ab4b5cca8b1bb1fb1b1c66661d46bbde2254cb9e7",
+      "sourceBytes": 2119600,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Argentine Christmas Vitel Toné-2.png",
+      "sourceSha256": "bc8dcb77d71682a8847e9fd47db59ddb596965897fc7ceb6855bdb2b4e0dc81b",
+      "sourceBytes": 2027643,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

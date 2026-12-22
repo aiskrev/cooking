@@ -1,0 +1,96 @@
+{
+  "slug": "polski-koleden-cherven-borsh-s-ushki-s-gorski-gabi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 89",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Polish Barszcz Mise en Place-8.png",
+      "sourceSha256": "3929393e36b56bacec749bcc3ddb5465943a3e987e26013b097dedfbcade82a0",
+      "sourceBytes": 2849242,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Slicing ruby beets for Christmas barszcz-3.png",
+      "sourceSha256": "9d3a5391bf4c4118398d824b1309889e9926025b31597f4c2dc4ff38f80ee6e4",
+      "sourceBytes": 2057475,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Polish Ruby Beet Broth Steeping-7.png",
+      "sourceSha256": "caf52e36f6277403a3bd23fb3026a344c5f0812895d2aa34b46491a4dcbac6a4",
+      "sourceBytes": 2149852,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Clear Ruby Barszcz, Strained with Zakwas-2.png",
+      "sourceSha256": "135c336cbf03d8e9b425cdbb3ae174bd809a71f3aa7ba68e870ee65cfe233af7",
+      "sourceBytes": 2491300,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Sautéing Porcini Filling for Uszka-10.png",
+      "sourceSha256": "9ca822f3ca29a5836179715755994942e435c2060e77685600328a27f775221f",
+      "sourceBytes": 2448627,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Kneading dough for Polish uszka-1.png",
+      "sourceSha256": "5326a927db9b5d58fe279806df0b218c838e56195a68482d9026aef80c6de7f3",
+      "sourceBytes": 2425849,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Hand-filled mushroom uszka in progress-9.png",
+      "sourceSha256": "9b4a2d49cf60991de1921572fd183137a6eb0f96ec938fe27aeb5db690ae9065",
+      "sourceBytes": 2332950,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Folding Tiny Uszka for Barszcz-6.png",
+      "sourceSha256": "35a87f341f193b30e966f2429292106299e72c8d2940d49eaceb04c0840eec6b",
+      "sourceBytes": 2364676,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Delicate wild mushroom uszka poaching-4.png",
+      "sourceSha256": "8ce32d49efea1a385f07644ee8696ebe25ee66521e9caba73fe3c75a0e4fba35",
+      "sourceBytes": 2080529,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Ruby Barszcz with Handmade Mushroom Uszka-5.png",
+      "sourceSha256": "42f5844ad39756c8915622c6e652c5b7005b874f35bd8a08dbc7fc3f8d4a55fa",
+      "sourceBytes": 1788877,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

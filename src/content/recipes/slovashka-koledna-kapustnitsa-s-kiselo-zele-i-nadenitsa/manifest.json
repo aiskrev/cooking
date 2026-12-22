@@ -1,0 +1,69 @@
+{
+  "slug": "slovashka-koledna-kapustnitsa-s-kiselo-zele-i-nadenitsa",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 71",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Slovak Christmas Kapustnica Mise en Place-1.png",
+      "sourceSha256": "957b86d117db90c182140664f9c7081de7017816d083ae719fb2f716fc3fdab3",
+      "sourceBytes": 2573404,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Preparing Sauerkraut for Slovak Kapustnica-2.png",
+      "sourceSha256": "c055df0402ce2c316268d8e6afe4af12e6280bd68722abad5004c1328dac45dc",
+      "sourceBytes": 2379824,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Slicing smoked sausage for Slovak Kapustnica-3.png",
+      "sourceSha256": "d83595b85c325ef2118f46823a7ae43d47f9e928b706ff206f617d27c6f99d3d",
+      "sourceBytes": 2191281,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Sizzling onion and paprika for Kapustnica-7.png",
+      "sourceSha256": "a86c9d8471e45ed2fc8a3319b1d2afee0cddff8d4fa0f7cb1b5408c3de736f96",
+      "sourceBytes": 2319050,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Adding sauerkraut to Slovak Christmas soup-6.png",
+      "sourceSha256": "419008dfab5bb69ea263e694104f58e4a85496effad8645d9de5a25ff3a0bb0a",
+      "sourceBytes": 2368692,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Tasting and seasoning Slovak Kapustnica-5.png",
+      "sourceSha256": "3b4c799fcfc1a005e956453a2c81973339045fae52dcd84129fe9f47e3981704",
+      "sourceBytes": 2269727,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Slovak Christmas Kapustnica Simmering-4.png",
+      "sourceSha256": "587c8e6d12e458f8a6f117eae4a9849e95305a03e1723c229a268a739f742a84",
+      "sourceBytes": 2234764,
+      "sourceSize": "1672x941",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

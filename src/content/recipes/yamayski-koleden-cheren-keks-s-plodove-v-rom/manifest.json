@@ -1,0 +1,96 @@
+{
+  "slug": "yamayski-koleden-cheren-keks-s-plodove-v-rom",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 29",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Jamaican Christmas Black Cake Mise en Place-1.png",
+      "sourceSha256": "0069175f8c8f348dca93b713be24121426c5f77e1b6380604df6243b64f275d2",
+      "sourceBytes": 2582201,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Preparing Fruits for Jamaican Christmas Black Cake-7.png",
+      "sourceSha256": "00946ef33d48190e8defd8fe90b6dd3dd053cf871ee18925e545151e633df906",
+      "sourceBytes": 2590681,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Jamaican Christmas fruit soak-2.png",
+      "sourceSha256": "09c1f8fbd9f0d33ab8296a8dfa55c0b431fbfd830376dca0b2233289d6f32c97",
+      "sourceBytes": 2741435,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Jamaican Black Cake Fruit Paste-4.png",
+      "sourceSha256": "0a2fe9f22a6c6c6b2227bb7be6ac21f90638f498a253a344a4568949936c5c43",
+      "sourceBytes": 2686810,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Browning Syrup and Spices for Black Cake-6.png",
+      "sourceSha256": "1ff436f626d61a5539ef5ac728fab55f7294f3f41c1cfbf9b1284b15caa477ed",
+      "sourceBytes": 2616172,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Creaming the Jamaican Black Cake Base-8.png",
+      "sourceSha256": "b7706996006fae72519a92b3a44771c206ec4c8889f639b4f8d83939e483d20e",
+      "sourceBytes": 2658897,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Folding Jamaican Christmas Black Cake Batter-3.png",
+      "sourceSha256": "2f1d91a6227af0babf0b36aaf0a8ecffc32925e53a1ffa482fad7a2f626cc018",
+      "sourceBytes": 2921932,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Parchmenting the Jamaican Christmas Cake-9.png",
+      "sourceSha256": "7bdbfd8431a5c54135459eab08547ae0a83d353d8b03a23012efba06cce4c915",
+      "sourceBytes": 2500519,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Jamaican Christmas Black Cake Cooling-10.png",
+      "sourceSha256": "0124ffa9b64959d213725b99302fad73a24362cceb47a0543fdfab41cd91a799",
+      "sourceBytes": 2819902,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Jamaican Christmas Black Cake, Elegantly Plated-5.png",
+      "sourceSha256": "d5596b6a9d792c845ad8522683039fcb5c5e15dd2631fe677ac33738b9827aa4",
+      "sourceBytes": 2811833,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

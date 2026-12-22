@@ -1,0 +1,96 @@
+{
+  "slug": "koleden-gaben-uelingtan-s-kesteni-i-spanak",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 87",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Christmas mushroom Wellington mise en place-9.png",
+      "sourceSha256": "21b31d96a893c6a99fc087bdd4091a1c985754d51d059889463bfde23ca111f1",
+      "sourceBytes": 2933362,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Chef Slicing Wild Mushrooms for Wellington-5.png",
+      "sourceSha256": "44a39e666462f5c8ce60c11e270992cd84d68f59b393618731fd13fb4b94f20b",
+      "sourceBytes": 2336365,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Chef Chopping Roasted Chestnuts-4.png",
+      "sourceSha256": "69c0152fd7647f1f400f966fc23da685c0bc803e94f7d3573ed8d2278578db28",
+      "sourceBytes": 2153105,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Deep-Browned Wild Mushroom Chestnut Sauté-7.png",
+      "sourceSha256": "c97624d3933b66135bd71ca8c0fe8153f2d4c6bd973519f5a060d2f5882f2276",
+      "sourceBytes": 2704306,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Chef-Pressed Spinach in Stainless Sieve-2.png",
+      "sourceSha256": "dda6c0761928a89108102933032a0044b4a4a1e747992e596b194e18880727a8",
+      "sourceBytes": 2366256,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Mushroom Wellington assembly in progress-3.png",
+      "sourceSha256": "39422dafbfbe280e8fbce27ea416020fc1e6dc2b4cc81a87613978acadfd7e91",
+      "sourceBytes": 2388719,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Egg-Washed Mushroom Wellington-6.png",
+      "sourceSha256": "09c8e8bf2c1d12fa0cc8f86b03c60e68144d579f90d36fc952a63dd970983360",
+      "sourceBytes": 2233313,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Vegetarian Red Wine Jus Reduction-10.png",
+      "sourceSha256": "39183623674f2c455770b55bc3191832c780e3834f690d5319b61bdf97d49eab",
+      "sourceBytes": 2208300,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Golden mushroom Wellington at Christmas-8.png",
+      "sourceSha256": "8b350154c6515dce4f47fe38f4936850892d8cddb05c63bd5511575f1d9e01d7",
+      "sourceBytes": 2480705,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Christmas Mushroom Wellington with Red Wine Jus-1.png",
+      "sourceSha256": "abaeb250f129e27508c6b9322790b0cb3eba5ae1cd46a1e8628ff409e9146c16",
+      "sourceBytes": 2191486,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

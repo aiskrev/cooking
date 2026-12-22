@@ -1,0 +1,96 @@
+{
+  "slug": "brazilska-koledna-farofa-s-maniok-bekon-i-susheni-plodove",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 55",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Brazilian Christmas Farofa_ Raw Ingredients-5.png",
+      "sourceSha256": "d88a11d62b66d8d9bc9e7f984cfe2260c4083378df996744923e686a8ca2d3ac",
+      "sourceBytes": 2783659,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Chef Slicing Bacon for Christmas Farofa-3.png",
+      "sourceSha256": "18614c48ffce8df3a5fbe689807ea5ecc8bf4a819f15c6e5f1f8920ec8cd1ec9",
+      "sourceBytes": 2293947,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Chef dicing onion for Christmas farofa-9.png",
+      "sourceSha256": "552d2778b8e1eb0085fe405e6bcb549c4e7d3f71d5a7e9d88b5457ef96804a98",
+      "sourceBytes": 2273309,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Chopping apricots for Christmas farofa-2.png",
+      "sourceSha256": "4acbbf3df758e6c0f4ed6c54eac6bdd2a9c5e78729ad6a9301898d86cd9932be",
+      "sourceBytes": 2545893,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Golden bacon lardons in a sauté pan-8.png",
+      "sourceSha256": "2894987d980b731c95af95fe204da81a360479bac2cb3b54eb096a8f307d17d4",
+      "sourceBytes": 2842418,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Golden bacon, butter, and onions-6.png",
+      "sourceSha256": "43e1ae1a24e1b26bd8a799376f17195d395817f85f5792da1e2a8b178d671047",
+      "sourceBytes": 2945379,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Adding cassava flour to Christmas farofa-10.png",
+      "sourceSha256": "9b5a937b3e69553ce771f28e6774fe498d460fe293e858d689443d73f2a05e2d",
+      "sourceBytes": 2822593,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Chef stirring golden Brazilian farofa-7.png",
+      "sourceSha256": "6bb470f5c054420c0686522b10222d448cec5af8ad541a7e7fda467e3763a72a",
+      "sourceBytes": 2453461,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Folding dried fruit and cashews into farofa-4.png",
+      "sourceSha256": "13a908d712149d7cd32cc32e8d60d6550c2fe736f5119d9ee4eac8bb7547302c",
+      "sourceBytes": 2845454,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Brazilian Christmas Farofa-1.png",
+      "sourceSha256": "8acd1295739cff7b21e3bb2e1a2b937e5acb22e0aae1a0ecf42040dbef57eec6",
+      "sourceBytes": 2500594,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

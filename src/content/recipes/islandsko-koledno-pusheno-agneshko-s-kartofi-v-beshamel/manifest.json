@@ -1,0 +1,96 @@
+{
+  "slug": "islandsko-koledno-pusheno-agneshko-s-kartofi-v-beshamel",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 67",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Smoked Icelandic Lamb Mise en Place-3.png",
+      "sourceSha256": "03cffbc1a9598f14a7958a5b6524b1220593f3d46c42fc09e787f8adb5d38301",
+      "sourceBytes": 2740508,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Chef Places Smoked Icelandic Lamb Joint-1.png",
+      "sourceSha256": "ead13e652270e5f1dd4f32f0c1dc23530c0e03b1cdb764a298352ff06582d4de",
+      "sourceBytes": 2200647,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Icelandic smoked lamb gently simmering-5.png",
+      "sourceSha256": "e0edd96cc3b269582ed9ce06a993830962a34294f22eece83910061c59b98671",
+      "sourceBytes": 2136123,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Peeling Potatoes with Precision-2.png",
+      "sourceSha256": "4f987a3acfcc558c2ab5c8360ce3d1df1380bbf70188a0a96584f1b0e9dd0311",
+      "sourceBytes": 2046410,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Silky blond roux with milk-6.png",
+      "sourceSha256": "6648d8d0fd0e0a5f087df0cc9e7710d9031af1f098f66fcb48a6acc45426dae6",
+      "sourceBytes": 2443640,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Silky Béchamel, Whisk Lifted-7.png",
+      "sourceSha256": "cf7033ae19899105c27be124f271e076864a45ac5d5b2d9c5a26fcd3887b47e8",
+      "sourceBytes": 2157590,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Tender Potatoes Folded in Béchamel-10.png",
+      "sourceSha256": "4b85e93bb70134a085c1f86299863215885a6cc1f4d1c76fd7e98d37eb67546c",
+      "sourceBytes": 2001924,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Vibrant Blanched Peas, Freshly Lifted-9.png",
+      "sourceSha256": "08714262e4074b3512cd14b45db7fde95703a360942f5f52a725dd4e5be11e9d",
+      "sourceBytes": 2173387,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Slicing smoked Icelandic lamb joint-8.png",
+      "sourceSha256": "93bc5473b2ededc7eaed75dfafa3830f5a93be1bad8ad9bdf375f1d119e4374f",
+      "sourceBytes": 2214696,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Icelandic Hangikjöt with Béchamel Potatoes-4.png",
+      "sourceSha256": "f99d3ea70dff34c2597c3fad5acf57b7740bb9b20a7b8b576a6d955706415f57",
+      "sourceBytes": 2435713,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

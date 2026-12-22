@@ -1,0 +1,96 @@
+{
+  "slug": "indiysko-koledno-pileshko-biryani-sas-shafran",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 46",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Festive Chicken Biryani Mise en Place-3.png",
+      "sourceSha256": "c35f949971f3c4227cca26fdcadd56e67a41043acca68cc646493052934f9857",
+      "sourceBytes": 2950519,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Chef prepping chicken for festive biryani-6.png",
+      "sourceSha256": "09e48b84995dfb1c6ffb1a5287aac77e762730df3f36f9113b3a132e068f893e",
+      "sourceBytes": 2367493,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Chef Whisking Golden Biryani Marinade-7.png",
+      "sourceSha256": "30ae04ea03def736516b8fec33f73bdeb952ecf3e7833ae306e3cc69e75bedae",
+      "sourceBytes": 2672834,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Yogurt-Spiced Chicken for Biryani-8.png",
+      "sourceSha256": "735bc4554fbd187873282c8b56cb73bfd56151e524912473bc184fa1c2b9632b",
+      "sourceBytes": 3051399,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Basmati Rice Rinsing for Festive Biryani-9.png",
+      "sourceSha256": "d2dd57e882ee532df50cb6d7798cb78f76a4261f30d117d14288c1e2cb59c95e",
+      "sourceBytes": 2666215,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Golden Birista Frying in Ghee-4.png",
+      "sourceSha256": "890a3f90fdf475ddd50e8e6bfb7f851271c1e538712b99aa5be497049838967e",
+      "sourceBytes": 2740875,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Chef Lifting Fragrant Basmati Rice-10.png",
+      "sourceSha256": "439350159415114d5c79270c6badee5868ed253fb7f78ae41876f3f3fa963d6c",
+      "sourceBytes": 2454271,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Chef layers saffron chicken biryani-1.png",
+      "sourceSha256": "f94ca0678e44b22a8fa183636fa2cddbec92dff25a3ff2692c7012d387c6c03c",
+      "sourceBytes": 2742528,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Sealed saffron chicken biryani handi-5.png",
+      "sourceSha256": "bf9d7992595223b26ac22b3b9e06a5c1a688bd18686172dab6ca5ae2bfc4faea",
+      "sourceBytes": 2508029,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Refined Saffron Chicken Biryani Plating-2.png",
+      "sourceSha256": "469c3fd4059f34d535996792eef524000efd518623c06ed7b51dfba0c472dc05",
+      "sourceBytes": 2644529,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

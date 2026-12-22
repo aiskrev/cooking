@@ -1,0 +1,96 @@
+{
+  "slug": "egipetsko-koptsko-koledno-fata-s-govezhdo-i-oriz",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 48",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Raw ingredients for Egyptian fattah-3.png",
+      "sourceSha256": "2e68190962932c9b8d7a253ccf451bfc6060646c79a3b3f1b341a17da4e7888c",
+      "sourceBytes": 2828911,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Trimming beef shoulder into even chunks-7.png",
+      "sourceSha256": "d15add4af5b975230cfe46a9842e410626573866207d4b75b1c5b498d15a1279",
+      "sourceBytes": 2519004,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Skimming a fragrant beef broth-1.png",
+      "sourceSha256": "df9e10b3fa5f87f83ec3f8465f0ee52a8f814aaafa8f16f142d8efc900899fee",
+      "sourceBytes": 2443660,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Tender Beef Simmering in Golden Broth-6.png",
+      "sourceSha256": "1174a349df8ab8f571ad82001ad2caf0a6070bdcfd5c98bfc81f9605d33ccb85",
+      "sourceBytes": 2517641,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Gently Fluffed Egyptian Rice-10.png",
+      "sourceSha256": "347ebdd579b72da4fa7d5ea5096d912fc69634ad1916b0a04c5d8b58da6cf3e9",
+      "sourceBytes": 2233905,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Chef cuts baladi flatbread into squares-4.png",
+      "sourceSha256": "eb1e681676a351b1e99f3b299527c9abe1902f77c5118f00928dd95cb283554f",
+      "sourceBytes": 2596359,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Golden baladi bread from the oven-5.png",
+      "sourceSha256": "15aae4f4d7b3208022d31868d1655f6839096aee2bb36f017ba1bdb33ab5656c",
+      "sourceBytes": 2546687,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Sizzling Garlic-Vinegar Sauce in Copper-8.png",
+      "sourceSha256": "7fc3baec9f05870b3bdcf456d1e57ff9d682c9dec07f3cd8e51557a973d9955e",
+      "sourceBytes": 2404604,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Layering Egyptian Fattah with Rice and Beef-9.png",
+      "sourceSha256": "30f05e5a2cd98f06ac66ad323fc3c21364fa0dc8bb89d9496e47547000d29241",
+      "sourceBytes": 2624980,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Egyptian Coptic Christmas Fattah-2.png",
+      "sourceSha256": "2e4d654d576651304faac1bdf5819a1ab15914c4348c7714d006f069acbbc4a8",
+      "sourceBytes": 2633977,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

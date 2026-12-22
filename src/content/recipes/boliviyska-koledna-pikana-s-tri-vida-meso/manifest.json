@@ -1,0 +1,96 @@
+{
+  "slug": "boliviyska-koledna-pikana-s-tri-vida-meso",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 59",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Bolivian Christmas Picana mise en place-9.png",
+      "sourceSha256": "7a897ba6175752282325c621921ac0bfbc8452776ea3d5646d2a25e3c54ec563",
+      "sourceBytes": 2798097,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Bolivian Picana vegetable prep-10.png",
+      "sourceSha256": "a3c84b14e7b2eadc548bb53023f43dd7380d0acd6d21495d8970791cc13dd187",
+      "sourceBytes": 2502587,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Chef portions meats for Bolivian Picana-3.png",
+      "sourceSha256": "e966174335544bc220a3d07128a339ae0f496a2cb53630be42295b98140628ce",
+      "sourceBytes": 2551831,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Chef Browning Picana Aromatics-2.png",
+      "sourceSha256": "1edc7c402f266fc6247a0a16737d062f59d4a0b84b98e1ab282cf6c6b21b1792",
+      "sourceBytes": 2647467,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Chef Pouring Wine into Aromatic Picana Broth-8.png",
+      "sourceSha256": "1d2ed7565f24dbb3be856b98768789760f3d3366cbda789682267e242c0ee8c2",
+      "sourceBytes": 2516123,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Beef and pork in Bolivian wine broth-1.png",
+      "sourceSha256": "c984b5840362ee023c1f921e27c53a2922040f9c83204d0e331b0c4b870b14a1",
+      "sourceBytes": 2529053,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Chicken Joins Bolivian Picana Broth-6.png",
+      "sourceSha256": "b1fc6ff54558ee983e9285ed754a3ea78625c1bf3d2a0b8f3555652bdfce8fec",
+      "sourceBytes": 2487301,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Potatoes Join the Christmas Picana-7.png",
+      "sourceSha256": "13ffd0375de84e21f7f3abaaecdd360ab74a4d6021857f563447cb3ffd8b58ad",
+      "sourceBytes": 2298200,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Chef tasting steaming Bolivian Picana-5.png",
+      "sourceSha256": "e62c2b75837fd006f037e956e30c54e6fe707f2a7371fb1bb6eeb261314692d0",
+      "sourceBytes": 2525879,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Bolivian Christmas Picana in Amber Broth-4.png",
+      "sourceSha256": "ea26bd39a768dc1ad6c3caf05e28f47087668b790f5160e169d59abbb6ec1283",
+      "sourceBytes": 2358903,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

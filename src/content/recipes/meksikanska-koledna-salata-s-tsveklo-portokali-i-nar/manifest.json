@@ -1,0 +1,96 @@
+{
+  "slug": "meksikanska-koledna-salata-s-tsveklo-portokali-i-nar",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 37",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Mexican Christmas Ensalada Mise en Place-3.png",
+      "sourceSha256": "bcf66567977b4ae9b8e15f57ddb3e20a3db1ca956b05109b803ea1d6fd5a7991",
+      "sourceBytes": 2826072,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Trimming Beets for Nochebuena Salad-5.png",
+      "sourceSha256": "5ad6d5c8059ae457782889f9c28e87ad111b211a804cd855033393e459fec110",
+      "sourceBytes": 2643504,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Cooling beetroots for Ensalada de Nochebuena-9.png",
+      "sourceSha256": "03a2b13a2264f4b71d7e52d6351debbe38a59040f0d78b605b592f54d94b21ec",
+      "sourceBytes": 2596847,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Peeling Jicama for Ensalada de Nochebuena-4.png",
+      "sourceSha256": "912c4f92ee78bdc40b6cb44fcfd21ac4543c94b07d0c26d46bdd02fb3d89ac2a",
+      "sourceBytes": 2488530,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Supreming Oranges for Nochebuena Salad-8.png",
+      "sourceSha256": "7b2ed64e10a8abda7dc487584f241dde18edcf21b99b2e5e7fdcca40b68d0814",
+      "sourceBytes": 2401199,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Chef prepares peanuts and pomegranate arils-7.png",
+      "sourceSha256": "de14e69c8d904343993168034ebd0a03c03b9ca21a4fe74c175632e0be67950d",
+      "sourceBytes": 2571993,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Chef hands drying lettuce for Nochebuena salad-10.png",
+      "sourceSha256": "db93e1e44c69dcbab98dbc7084947c163f5dfd877af16765c232381aa0493d0c",
+      "sourceBytes": 2354804,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Whisking Citrus Dressing for Nochebuena Salad-6.png",
+      "sourceSha256": "9337899b9287b95346194b410b9936fcdff5e51e8fc44cdac9c2ab862d9ded00",
+      "sourceBytes": 2368775,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Chef Assembling Mexican Christmas Beet Salad-1.png",
+      "sourceSha256": "47b250cfb16afe227437f06b613ef39c2254845bbc9df886ae1e6299d0dae670",
+      "sourceBytes": 2477278,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Jewel-toned Mexican Christmas salad-2.png",
+      "sourceSha256": "87e749a7630ce493b96ea5362e66190310f8d6966225e23c49a017a24cfae7c5",
+      "sourceBytes": 2367197,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "gratski-koledni-kurabiedes-s-maslo-bademi-i-rozova-voda",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 35",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Greek Kourabiedes Ingredients, Step One-6.png",
+      "sourceSha256": "732719548de52c83f1a79880a4129ba8955247d67e9c03e6cb027f99dc215df3",
+      "sourceBytes": 2411357,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Toasting Almonds in a Greek Bakery-1.png",
+      "sourceSha256": "bd76402c647c9c5fa4f6a798080bb2450e5e4b6043149c368bb66128d36f674e",
+      "sourceBytes": 2368477,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Preparing Butter for Greek Kourabiedes-3.png",
+      "sourceSha256": "52436dc5a043a65f1c328a8ba6e99074b31b1a32ccad04248b3979ba6f2d8f6a",
+      "sourceBytes": 2402989,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Pale Butter Whipping for Greek Kourabiedes-5.png",
+      "sourceSha256": "8177a4825fd8edd098cd08cfc6bfab387cf5672b50e9af1c4a2c0801186dec4b",
+      "sourceBytes": 2373107,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Folding almonds into Greek kourabiedes dough-2.png",
+      "sourceSha256": "f8074ac39c73a30525432bd189ea663c23731e84538a219034fe9a70ab366358",
+      "sourceBytes": 2648837,
+      "sourceSize": "1535x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Shaping Greek Kourabiedes by Hand-9.png",
+      "sourceSha256": "e2fd132ca7bd6f4f47907d840e7659cc960084fc69fbf07c42fb0894d8b63624",
+      "sourceBytes": 2507567,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Unbaked Greek kourabiedes on a tray-4.png",
+      "sourceSha256": "c788d0602cb54d23cc882c4dfdebfecc40bdd32c089b696ddeeb7925650b935a",
+      "sourceBytes": 2679076,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Kourabiedes Baking in a Greek Oven-7.png",
+      "sourceSha256": "9e6f65723007570fd34652d89a6116aeb6bd36d97fc26f936747ba27c5d57900",
+      "sourceBytes": 2457151,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Rosewater Mist and Snowy Kourabiedes-10.png",
+      "sourceSha256": "afb61d2983f5d737bf034a2443d0ff68575ca2537d03ed3af4070197bf22854d",
+      "sourceBytes": 2867275,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Festive Greek Kourabiedes, Broken to Reveal Crumb-8.png",
+      "sourceSha256": "78acd0377f308d12edc6b349149bfb86c249288d515646ac7466ead31e8da2d2",
+      "sourceBytes": 2603290,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

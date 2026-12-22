@@ -1,0 +1,96 @@
+{
+  "slug": "frenski-koleden-monblan-s-kestenov-krem-i-mereng",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 77",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/French Mont Blanc pastry mise en place-4.png",
+      "sourceSha256": "15d2dfea5d767e3b31219ca172ecdaa0e1b3ffc63fca2ce3715b66f660d1f666",
+      "sourceBytes": 2764626,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Whipped French meringue peak-5.png",
+      "sourceSha256": "aa2319c3390ceb4785e4f24a31e32b88128885e04b32252fbba88b4391a10eea",
+      "sourceBytes": 2213673,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/French meringue nests ready for baking-2.png",
+      "sourceSha256": "fc6ea43e75a8692e42f11354494ed9f4ef44cecd623938d7d65ba15680ccd988",
+      "sourceBytes": 2352755,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Peeling Chestnuts for Mont Blanc-3.png",
+      "sourceSha256": "e56f3ecd2061e81b60422d80b9ebe7db52524fcd8a32717520157671e0177624",
+      "sourceBytes": 2355895,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Silky Chestnut Cream Preparation-9.png",
+      "sourceSha256": "9236b59b366e964771a9b8792bededd13cd21863706ab20d8bcef7f1bec7616a",
+      "sourceBytes": 2363674,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Whipped Vanilla Chantilly for Mont Blanc-1.png",
+      "sourceSha256": "a645fbf0344c69149edfdbff3d134ba53fb859b41da1ff71de5f3feb2b6e611c",
+      "sourceBytes": 2388115,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Piping chestnut cream Mont Blanc-8.png",
+      "sourceSha256": "defa4be16bd9c1eafe00c66f8764e1f97f025a8f37130b9b3b00b8d69ad03ca7",
+      "sourceBytes": 2063899,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Crafting elegant Mont Blanc pastries-7.png",
+      "sourceSha256": "ea875bfc230d8c1c6a4a4cd3efdfe09ccab026575010f38f6c8be5873e220525",
+      "sourceBytes": 2275214,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Elegant Mont Blanc with Candied Chestnut-10.png",
+      "sourceSha256": "f0d8d307c01caae8aef6eeac00551cc74588098e52384fa6ff60ccd9d3251985",
+      "sourceBytes": 2366854,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Classic French Christmas Mont Blanc-6.png",
+      "sourceSha256": "9e2f577a8e41e88d09196fb8db40a13a74d3c34f295c6da5b87d1065c5889f4b",
+      "sourceBytes": 2047867,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "yaponsko-koledno-parzheno-pile-sas-shio-kodzhi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 50",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Shio koji chicken mise en place-1.png",
+      "sourceSha256": "1e32a887acfd2a754af2472fdc2a3d23e9f5114c83ef7796a2039af366bfa5c1",
+      "sourceBytes": 2559502,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Japanese Chef Trims Chicken Thighs-4.png",
+      "sourceSha256": "5b91413b406b4b23cf1629ecd8efdf8a2c8b76411d565d9ee89abb81f92c0bdf",
+      "sourceBytes": 2239858,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Creamy shio koji, ginger, and garlic-10.png",
+      "sourceSha256": "8b610413be22115d10167c4c83abd324e643559f742e77af84a09598c25df2a4",
+      "sourceBytes": 2269590,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Shio koji chicken ready for coating-5.png",
+      "sourceSha256": "df37e642a86e5fa967f20732978e60b68ec1a55edd69d4382bd52f93eda89337",
+      "sourceBytes": 2298613,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Japanese garnish prep_ cabbage and cucumber pickles-2.png",
+      "sourceSha256": "9fb6c09abce6a04479bfc99269c128902bac46b8c692f934c9b096d6b3777169",
+      "sourceBytes": 2070553,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Precise potato starch and rice flour blend-6.png",
+      "sourceSha256": "ed33f3a3ab1ef9397656363008306ac2aa4bb08da6efe10abd84c750e8cc6ba3",
+      "sourceBytes": 2192776,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Shio koji chicken, lightly dredged-3.png",
+      "sourceSha256": "0b75877d078af75eec2506971a7a7d31c628f176cf9d11197ecb0f06d0f7d8d1",
+      "sourceBytes": 2292637,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Golden Shio Koji Chicken Frying-7.png",
+      "sourceSha256": "7070faa608701d9e03ff5e49efef99834bc53762589756c72c637d297be86ea4",
+      "sourceBytes": 2556283,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Golden shio koji chicken, probe check-9.png",
+      "sourceSha256": "d91c710e251ca286248b91265f6ca918b9f1d3ffe533fa596b783585e325be51",
+      "sourceBytes": 2369698,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Shio Koji Fried Chicken, Japanese Fine Dining-8.png",
+      "sourceSha256": "1be91ba8e6d7dfafb5e7ce8f201b13f2bb67329f0ffc6b69bb73d5dd88ed56ef",
+      "sourceBytes": 2455658,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "koledni-stridi-rokfeler-sas-spanak-i-bilki",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 41",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Christmas Oysters Rockefeller Mise en Place-1.png",
+      "sourceSha256": "6222ffcb2f2215c96d442a6d7bc3b39f555c3efbc3d69bee1654bf9fa0ed1524",
+      "sourceBytes": 2891582,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Chef examining tightly closed oysters on ice-3.png",
+      "sourceSha256": "1931f84bbc333e76d22c220cf54d8345c463ef2a1888c7a9bf4745af94fc6e9a",
+      "sourceBytes": 2257781,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Festive oyster shucking station-10.png",
+      "sourceSha256": "4d5ae3b0f3fdd2401ed284a49800ad295f29fbfff6ac7ef65580db27df7bf26a",
+      "sourceBytes": 2733466,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Freshly Shucked Oysters on Rock Salt-7.png",
+      "sourceSha256": "794e82d4f470042fd959915daa14821aa58f094ed4de3644e5cd1f5f87c94d30",
+      "sourceBytes": 2719448,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Chef Chopping Spinach with Fresh Herbs-6.png",
+      "sourceSha256": "2219d386dd6f79b8111a860714291375977a75729fb3908852d2187ac99b1b03",
+      "sourceBytes": 2498446,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Golden herb butter for oysters-4.png",
+      "sourceSha256": "3bb98e7752fc6b22945c7c6e3b7a4e6c3b91ea365aba83f1976f30e1f902e89f",
+      "sourceBytes": 2480247,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Spoonfuls of Christmas Oysters Rockefeller-5.png",
+      "sourceSha256": "cfd60ec74588ae1ad5b75ffd0813e300e967e05ed708fb9101b42c3940fac5df",
+      "sourceBytes": 2512142,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Spinach Rockefeller topping in progress-8.png",
+      "sourceSha256": "7cc305aa14cdaa03e1d310105552a5ca6e06363c72872f8f9311e39df0d3bc74",
+      "sourceBytes": 2515733,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Christmas Oysters Rockefeller, Fresh from the Broiler-9.png",
+      "sourceSha256": "2afa7b955d8acaf1e20891831a505c068dbed1cf3ecadfc65759a64cae64a27e",
+      "sourceBytes": 2201366,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Luxury Christmas Oysters Rockefeller-2.png",
+      "sourceSha256": "0d8dfadfea679e12148a812df63713a6b8ff98bb089cbc6d8bb1542e76e1da55",
+      "sourceBytes": 2579629,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

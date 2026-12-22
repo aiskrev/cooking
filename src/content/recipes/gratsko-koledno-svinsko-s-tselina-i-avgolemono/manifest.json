@@ -1,0 +1,96 @@
+{
+  "slug": "gratsko-koledno-svinsko-s-tselina-i-avgolemono",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 64",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Greek Christmas Pork with Celery Ingredients-4.png",
+      "sourceSha256": "2d0ce6cff806103b3980127f95f244121ae3cde0ea8ed42cfb732fc48e8d30f3",
+      "sourceBytes": 2722006,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Chef Trimming Pork for Greek Celery Stew-1.png",
+      "sourceSha256": "dc2454970d9dcf6da9d257a415730a9c1050c9bd6cf2d87de01fcd7d59bd789f",
+      "sourceBytes": 2434415,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Fresh celery prep for Greek Christmas pork-2.png",
+      "sourceSha256": "ca11a911c85e4986c3b40a5005c42ca52e387b4ed4a67d9e1b8ffa5088097b8e",
+      "sourceBytes": 2272144,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Golden-seared pork shoulder in olive oil-7.png",
+      "sourceSha256": "5e5475bbea846215481e105c200e9ba0f309595ab4bf0d7a576bf0cdc6a04b2e",
+      "sourceBytes": 2516083,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Building Greek Pork and Celery Broth-5.png",
+      "sourceSha256": "aa3e9d8cc830d7bace009b473111c611a7cb3ec16e589686eac69ec1c6d377aa",
+      "sourceBytes": 2504020,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Slow-braised Greek pork with celery-6.png",
+      "sourceSha256": "d84b2bd380700218a9dba2332fd7d9a66e7820b78872b8dfd372a7953043a0f8",
+      "sourceBytes": 2463768,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Fresh eggs and lemon for avgolemono-8.png",
+      "sourceSha256": "c7475d8d8ec65471d2b96b44632e5fb4df99a48ddd045f068243621b90037b18",
+      "sourceBytes": 2308736,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Tempering Avgolemono with Hot Broth-10.png",
+      "sourceSha256": "683afc6e92c580128f54b0be78f99e5bb0e2fff8bcfb4bb4970551ac1b8b6263",
+      "sourceBytes": 2312552,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Glossy avgolemono coating pork and celery-9.png",
+      "sourceSha256": "c3c6518c48b36bb002100ab96de0c010cab8ef1af87ce5e81f193838caa5974e",
+      "sourceBytes": 2259891,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Greek Christmas Pork with Celery and Avgolemono-3.png",
+      "sourceSha256": "29503575e6e358a6b39ac31d590d0fc06541fd53c1fa4b7b1e404105af042b7a",
+      "sourceBytes": 2237269,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

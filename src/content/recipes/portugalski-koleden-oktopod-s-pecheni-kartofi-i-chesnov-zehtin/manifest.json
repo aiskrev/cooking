@@ -1,0 +1,96 @@
+{
+  "slug": "portugalski-koleden-oktopod-s-pecheni-kartofi-i-chesnov-zehtin",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 42",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Raw Portuguese Christmas Octopus Mise en Place-1.png",
+      "sourceSha256": "db9d38715479855d3a76191dc9b1c61968c25d9b7f5bf67dd4b9425dab7be223",
+      "sourceBytes": 2851157,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Chef Rinsing Portuguese Christmas Octopus-5.png",
+      "sourceSha256": "c92f3e938a8f5d0d904a7f38cf60ec3681386d82dc7ee4cf6285f98c266b4c7e",
+      "sourceBytes": 2623018,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Portuguese octopus gently simmering with bay leaf-4.png",
+      "sourceSha256": "b2a7f027e46df77eef4bf227b9837ed60f3f996532428a111ceb65b0913416d4",
+      "sourceBytes": 2352755,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Chef checks Christmas octopus tenderness-7.png",
+      "sourceSha256": "8fd2b4ae38efa669ac5fc023a47da3b20bfb1e894ba7400d252e2b0e869dc60d",
+      "sourceBytes": 2415261,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Chef Prepares Portuguese Salt-Roasted Potatoes-3.png",
+      "sourceSha256": "a73ef4686a1bf10d07ba431cf81ebb4f40e81f602e6703b3bed847a096a2c549",
+      "sourceBytes": 2493033,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Roasted Batatas a Murro, Portuguese Christmas-10.png",
+      "sourceSha256": "9aae04c5644cc3ca074f6be6ec9ab4b56da12915d543fb21fe31f5349f31de37",
+      "sourceBytes": 2749425,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Preparing garlic for Polvo à Lagareiro-6.png",
+      "sourceSha256": "1cb7d5599f9d72ed787ed0ccd401398df7683281137b390704c40fb5d0b179b9",
+      "sourceBytes": 2283579,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Roasted Portuguese Christmas Octopus-8.png",
+      "sourceSha256": "7be6648c234c2672292a21dae40eb8205f9ce808cb0fae03cf8e2e014059eb86",
+      "sourceBytes": 2647689,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Finishing Portuguese octopus with golden olive oil-9.png",
+      "sourceSha256": "a06213fde46af0e2af2db40aa9c1a6f014730f94498415484a14f449f66f13c7",
+      "sourceBytes": 2686576,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Christmas Polvo à Lagareiro-2.png",
+      "sourceSha256": "4350a60a3e6410b50163a7f25990a6f7e775996e5673a23db834e65b698b0f09",
+      "sourceBytes": 2577903,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}
