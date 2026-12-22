@@ -1,0 +1,105 @@
+{
+  "slug": "koleden-pitivie-s-pechena-tselina-gorski-gabi-i-cheren-chesan",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Golden celeriac pithivier with wild mushrooms-1.png",
+      "sourceSha256": "ed29d9c01a9b15988322f40d61c8f99cbe7e03be363ce0ee4c0487b232437db5",
+      "sourceIdx": 52401,
+      "sourceBytes": 2203174,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar-2.webp": {
+      "sourceName": "Christmas/Celeriac Pithivier Mise en Place-2.png",
+      "sourceSha256": "74602864e3c747788fe70555cc6d851a9d0a84be43071c6e346fd36782aeebe5",
+      "sourceIdx": 52402,
+      "sourceBytes": 2642449,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-stapka-4.webp": {
+      "sourceName": "Christmas/Chef-stirred wild mushroom duxelles-3.png",
+      "sourceSha256": "bb49fe1bee9489208dbb152300c7ba2a9fb1051f9d145613332e69bcfaea6052",
+      "sourceIdx": 52403,
+      "sourceBytes": 2513956,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-stapka-8.webp": {
+      "sourceName": "Christmas/Scoring the golden pithivier-4.png",
+      "sourceSha256": "41af9cc8a9db46293dcddc79064057d9371d1e97ad09e5c758a4e362822da2b3",
+      "sourceIdx": 52404,
+      "sourceBytes": 2305474,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar-5.webp": {
+      "sourceName": "Christmas/Oven-fresh golden dome pithivier-5.png",
+      "sourceSha256": "01cd0b5f3d8c3ad8163ffb6cc951bd3847bbc0610ec5a493b12690f26458e864",
+      "sourceIdx": 52405,
+      "sourceBytes": 2340548,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-stapka-2.webp": {
+      "sourceName": "Christmas/Golden roasted celeriac discs-6.png",
+      "sourceSha256": "0f75a824bbef56a610a915e1ffdef0d049de649d043e92481692919fba405034",
+      "sourceIdx": 52406,
+      "sourceBytes": 2270907,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-stapka-10.webp": {
+      "sourceName": "Christmas/Golden pithivier sliced to reveal layers-7.png",
+      "sourceSha256": "86a9411fb74c387b559afe8a78472f976d0c57936233e841f501a795156a19c0",
+      "sourceIdx": 52407,
+      "sourceBytes": 2521883,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-stapka-7.webp": {
+      "sourceName": "Christmas/Assembling a festive celeriac pithivier-8.png",
+      "sourceSha256": "c796bb6a57e8b87f598fc8fd9163875e47ace6ce73f34013f17307785a4ed949",
+      "sourceIdx": 52408,
+      "sourceBytes": 2191202,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar-9.webp": {
+      "sourceName": "Christmas/Rolling cold puff pastry for pithivier-9.png",
+      "sourceSha256": "0e877200c9b0d4b76f5612ed165dbe6ebc4fc7b425d19aba947108861096abd1",
+      "sourceIdx": 52409,
+      "sourceBytes": 2685499,
+      "sourceSize": "1536x1024",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-stapka-6.webp": {
+      "sourceName": "Christmas/Layered celeriac and mushroom filling-10.png",
+      "sourceSha256": "2202b59cb3b014d8180d3b4477b95025478366362232da3b557ef793d2cf9e7f",
+      "sourceIdx": 52410,
+      "sourceBytes": 2331535,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

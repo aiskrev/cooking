@@ -1,0 +1,105 @@
+{
+  "slug": "norvezhka-koledna-torta-kranskake-s-bademovi-prasteni",
+  "photos": {
+    "01-kadar-1.webp": {
+      "sourceName": "Christmas/Norwegian Kransekake Ingredient Mise en Place-1 (1).png",
+      "sourceSha256": "20568433000d649a86c41b6754f9cfa8c8c95997904b4042b3d7fac8921ca357",
+      "sourceIdx": 52001,
+      "sourceBytes": 2685115,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-stapka-1.webp": {
+      "sourceName": "Christmas/Grinding almonds for Kransekake-2 (1).png",
+      "sourceSha256": "fce550119bca33e2287f3c094ea6fd0bca24d2964bb3d5c3914c27428c615b07",
+      "sourceIdx": 52002,
+      "sourceBytes": 2651850,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-stapka-10.webp": {
+      "sourceName": "Christmas/Raw Kransekake Rings in Dark Molds-3 (1).png",
+      "sourceSha256": "182ec8eac8d6ee5f427ea04e210a4514619aee8e813eb4c983539840573e39ea",
+      "sourceIdx": 52003,
+      "sourceBytes": 2682383,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-stapka-5.webp": {
+      "sourceName": "Christmas/Chilled Almond Dough for Kransekake-4 (1).png",
+      "sourceSha256": "e1f9bfba8216e8a2dee08feea252968da446f4cbd692e80f072a4730033ef98c",
+      "sourceIdx": 52004,
+      "sourceBytes": 2120633,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Golden Norwegian Kransekake Christmas Tower-5 (1).png",
+      "sourceSha256": "12d2914adc1911ad20218b4d4f125feacebbabf044bf08bd03b3c755cb0efe06",
+      "sourceIdx": 52005,
+      "sourceBytes": 2413581,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-stapka-11.webp": {
+      "sourceName": "Christmas/Golden Norwegian Kransekake in the Oven-6 (1).png",
+      "sourceSha256": "35c9e27377e124872e5ac38618d2970a28895907f330986ec166ad948128e8f2",
+      "sourceIdx": 52006,
+      "sourceBytes": 2387520,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-stapka-9.webp": {
+      "sourceName": "Christmas/Shaping Norwegian Kransekake Almond Rings-7 (1).png",
+      "sourceSha256": "338c92d75ba96b1088416d5f074c941ede35ad596ad62bcd8ba3c652a8b4d21d",
+      "sourceIdx": 52007,
+      "sourceBytes": 2749253,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-stapka-3.webp": {
+      "sourceName": "Christmas/Hand-folded Norwegian Kransekake almond dough-8 (1).png",
+      "sourceSha256": "78572bd74a3e3397161da7810651d2039db318bbafc9603dc7e780588a47a85b",
+      "sourceIdx": 52008,
+      "sourceBytes": 2629132,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-stapka-18.webp": {
+      "sourceName": "Christmas/Piping Royal Icing on a Kransekake-9.png",
+      "sourceSha256": "b8e8bb1dd994c51ca23a88a8b2a8bad936b4cfb80a96f7eddca2a6837839d52e",
+      "sourceIdx": 52009,
+      "sourceBytes": 2296947,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar-10.webp": {
+      "sourceName": "Christmas/Peeling Almonds for Norwegian Kransekake-10.png",
+      "sourceSha256": "03a0dfb486ef316f24b0eec2bcacc2cbb0d830a89e2b5b5d03e5260f43d6734b",
+      "sourceIdx": 52010,
+      "sourceBytes": 2289723,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

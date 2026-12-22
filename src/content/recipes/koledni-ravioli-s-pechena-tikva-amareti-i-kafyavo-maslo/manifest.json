@@ -1,0 +1,105 @@
+{
+  "slug": "koledni-ravioli-s-pechena-tikva-amareti-i-kafyavo-maslo",
+  "photos": {
+    "01-kadar-1.webp": {
+      "sourceName": "Christmas/Pumpkin ravioli mise en place-1.png",
+      "sourceSha256": "337558d6b78ab456735e5e8cc9f3ce27e359fc016cf5634aaab44131958de712",
+      "sourceIdx": 52501,
+      "sourceBytes": 2575171,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-stapka-6.webp": {
+      "sourceName": "Christmas/Chef Shapes Golden Pumpkin Ravioli-2.png",
+      "sourceSha256": "9a93cb4d1026c5d41e12dc29458baf7762b570fc8f4ce56e6b7a9dedf428756a",
+      "sourceIdx": 52502,
+      "sourceBytes": 2643121,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-stapka-4.webp": {
+      "sourceName": "Christmas/Silky Pumpkin Ravioli Filling-3.png",
+      "sourceSha256": "acc287bc6b17e185988178348f9a14ac51f1f72f134fc2f703097159aceaab06",
+      "sourceIdx": 52503,
+      "sourceBytes": 2603501,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-stapka-5.webp": {
+      "sourceName": "Christmas/Hand-Kneaded Golden Egg Pasta Dough-4.png",
+      "sourceSha256": "cd7e2e74e86804178e11936f92addae98fbc7c9816d6b72e5d705c369749c606",
+      "sourceIdx": 52504,
+      "sourceBytes": 2608804,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-stapka-2.webp": {
+      "sourceName": "Christmas/Caramelized Pumpkin Fresh from the Oven-5.png",
+      "sourceSha256": "ffc4f52916002732ca8d1529e55fa7d8937b6e0677450e396765035b7934a946",
+      "sourceIdx": 52505,
+      "sourceBytes": 2318950,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-stapka-9.webp": {
+      "sourceName": "Christmas/Pumpkin ravioli in sage brown butter-6.png",
+      "sourceSha256": "ac315ebb09dc92d5f1375aa158abf2ce37f3d3498c1a67944298a8b0e6c8841e",
+      "sourceIdx": 52506,
+      "sourceBytes": 2610217,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar-7.webp": {
+      "sourceName": "Christmas/Steaming Pumpkin Ravioli in the Pot-7.png",
+      "sourceSha256": "13aa94cd6df3c532194c2bd2c0eb5d43526aed61f464549b29f6b22e599860fd",
+      "sourceIdx": 52507,
+      "sourceBytes": 2296113,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar-8.webp": {
+      "sourceName": "Christmas/Chef Rolling Golden Pasta for Ravioli-8.png",
+      "sourceSha256": "7d2df98f876cd6fd4725aa1d57749a44ee789ef69dea21d249e301b6a1d057aa",
+      "sourceIdx": 52508,
+      "sourceBytes": 2480430,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Christmas pumpkin ravioli with amaretti brown butter-9.png",
+      "sourceSha256": "486ef259f4850e6d5b0f6a30700dbbcc793829db744c41a113ca623f7dd6195a",
+      "sourceIdx": 52509,
+      "sourceBytes": 2352159,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar-10.webp": {
+      "sourceName": "Christmas/Pumpkin Filling Piped onto Fresh Pasta Sheets-10.png",
+      "sourceSha256": "c06735320970c336eee88bb39c816a38a019eea9c0e63461b1fbcce31c41a945",
+      "sourceIdx": 52510,
+      "sourceBytes": 2217963,
+      "sourceSize": "1122x1402",
+      "role": "extra",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}
