@@ -1,0 +1,96 @@
+{
+  "slug": "svinski-buzi-s-cherveno-vino-i-luk",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 3 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Braised Pork Cheeks in Mahogany Wine Sauce-10.png",
+      "sourceSha256": "8ba9504949964d5da53c00ab026b738459d7555332ce0bdf15c6300db54441e9",
+      "sourceBytes": 2534965,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Braised pork cheeks in a Dutch oven-9.png",
+      "sourceSha256": "a3d987af3c0b8f17d85f7599d75de71d0ac73f1d5758d15b5e27f7122d558470",
+      "sourceBytes": 2795428,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Red Wine–Braised Pork Cheeks-8.png",
+      "sourceSha256": "9264c9c87844b61b9b22a9d4fc0d167b0dd6b475ccbe5ee887cafe98f88e0606",
+      "sourceBytes": 2808714,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Slow-braised pork cheeks in red wine-7.png",
+      "sourceSha256": "dcb7d4ee7e413d909009110f1b0b5e36f401076ee02b369417f7962e04b0490f",
+      "sourceBytes": 2727584,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Red wine pork cheeks in Dutch oven-6.png",
+      "sourceSha256": "dade4fc1840f0c54807ce8d08f89429b46c97a15d4c7758a62353c6069053398",
+      "sourceBytes": 2679473,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Seared pork cheeks in cast iron-5.png",
+      "sourceSha256": "64a8ddd75a1a1e0bf2b27928c15da9ba680997f13d8033a8084800b555c1c7a0",
+      "sourceBytes": 2953531,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Searing Pork Cheeks in Cast Iron-4.png",
+      "sourceSha256": "ab6259765cbae21f13114fb3a4fd19ad4a39da41e3453ee7de3a0e70bec3a368",
+      "sourceBytes": 2763163,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Slicing Onions for Pork Cheeks-3.png",
+      "sourceSha256": "d7f863341fc68638967c86511a1d9e84f04a6bbf9719676481dd9a49bb6ee504",
+      "sourceBytes": 2887982,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Chef trimming pork cheeks-2.png",
+      "sourceSha256": "1acd2ee83ef3d332c51cf21222414f769eb1e3f0563a9ca44662756e4364564c",
+      "sourceBytes": 2798421,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Winter Pork Cheeks Mise en Place-1.png",
+      "sourceSha256": "2bb4d9d760f39e419483652665df9901e9a9e13401fcb2dbaa2857139abb3662",
+      "sourceBytes": 2806428,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

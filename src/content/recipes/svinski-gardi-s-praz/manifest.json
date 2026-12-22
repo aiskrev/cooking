@@ -1,0 +1,96 @@
+{
+  "slug": "svinski-gardi-s-praz",
+  "source": "Написана за сайта по снимките (серия без публикация във Facebook; собственикът ще я публикува там)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Golden Pork Belly with Caramelized Leeks-7.png",
+      "sourceSha256": "4f3626bd63c0457d54b51dea7ae263e88df6878c1c154a4cde3dfa92baa0f829",
+      "sourceBytes": 2641959,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden-Roasted Bulgarian Pork Belly with Leeks-10.png",
+      "sourceSha256": "6757fc04cb5e08a8d0b23dc0037b68b414bbaf0b88322c0aa49d00e902a97a75",
+      "sourceBytes": 2897215,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Belly with Caramelized Leeks-8.png",
+      "sourceSha256": "9ac17e1bb93d5ffbdace720ea0446a05fb2cbac8acc7353fa35c24d42a13f5e3",
+      "sourceBytes": 2713718,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Early Roast_ Bulgarian Pork Belly with Leeks-5.png",
+      "sourceSha256": "dd7072e472993a451d0ed86194a62ad3f65c4c7dd7fdd91d21496f0ca7c7270f",
+      "sourceBytes": 2393417,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Seasoned Pork Belly on a Leek Bed-9.png",
+      "sourceSha256": "4c6feba029604e81b88f74bee9cdba2311a0a60ea6b2f917e00e2897064227c2",
+      "sourceBytes": 2812884,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Seasoning Bulgarian pork belly-1.png",
+      "sourceSha256": "86f3825d3defb557ce765f4ee589b76b49b80339278df9a9ed10ab31389bd2cd",
+      "sourceBytes": 2731884,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Chef slicing Bulgarian pork belly with leeks-4.png",
+      "sourceSha256": "0771c23053b7df09e79a1f9d73ae7969a0ea56ecef01903a898add2f2dd4bc03",
+      "sourceBytes": 2555206,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Slicing Leeks, Chopping Garlic for Pork Belly-3.png",
+      "sourceSha256": "7fb27c45cf88c472a3824ebfae5a4c9b1b8033f85f300d769f45673341866c72",
+      "sourceBytes": 2465727,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing leeks for Bulgarian pork belly-6.png",
+      "sourceSha256": "15013086dba87928216694c31fce60cd387a0157b9e0412294faaf4f40d4a54f",
+      "sourceBytes": 2562975,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Belly with Leeks-2.png",
+      "sourceSha256": "2dff30a261e8de63955bd70e4f1789042196dd6fce581f74409de3a0c7c587f6",
+      "sourceBytes": 2735394,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

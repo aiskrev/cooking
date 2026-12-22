@@ -1,0 +1,96 @@
+{
+  "slug": "svinski-drob-na-furna-s-luk",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 34 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pork liver with caramelized onions-3.png",
+      "sourceSha256": "3bcc2bc480b4476ccf8901af1038f94411c03f48cf61aa59b6502121ea3ad91e",
+      "sourceBytes": 2656611,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Liver with Caramelized Onions-5.png",
+      "sourceSha256": "31564a8cc69a9c6338048025d8b4333d847a0e4bbb9367a8e97533ee4d2fae1d",
+      "sourceBytes": 3041479,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Pork Liver with Onions-9.png",
+      "sourceSha256": "952696a9343d66f230205846ca0d5acb6b2cb4d1b3c32add5bf7ce76df4c1437",
+      "sourceBytes": 3202830,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Liver Roasting with Onions-4.png",
+      "sourceSha256": "a84dcfe3652eb306319d1f3d8342111d27913ce8d7ac17ed2feb2a2a7ef3a801",
+      "sourceBytes": 2613540,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Liver with Savory Onions-6.png",
+      "sourceSha256": "d31aa61eb728fdf4f67bc3ee9b69c831700ef3f24447c4e7490aa77bcf18e8c8",
+      "sourceBytes": 2855951,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Trimming and slicing Bulgarian pork liver-10.png",
+      "sourceSha256": "cb41cd6ace6d82cd1f8ded8600edd136a76627d1980ecadf73eb078d8359f7ec",
+      "sourceBytes": 2726543,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Raw Bulgarian pork liver on walnut board-1.png",
+      "sourceSha256": "035aa668a280dc2ba10a76fc706479f8d95de9db90fb6b8205c4b10116a2931b",
+      "sourceBytes": 2645040,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Onion and Lard Roast Base-7.png",
+      "sourceSha256": "037a2001fcf6e1b323942525ce76935ca58efd533b89310636ba351173b1dbc2",
+      "sourceBytes": 2570450,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Slicing Yellow Onions for Bulgarian Liver-8.png",
+      "sourceSha256": "feb7c5f1ed2d4276727905db7adf6ad10cd294a944fb4bb5b682064ddf10009e",
+      "sourceBytes": 2521493,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Liver Mise en Place-2.png",
+      "sourceSha256": "0da1faa7c0867f996e9b459a4e80a25baabc1cfb6316054a3bb8d3820b2c5376",
+      "sourceBytes": 2950612,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

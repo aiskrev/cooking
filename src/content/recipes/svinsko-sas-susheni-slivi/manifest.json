@@ -1,0 +1,96 @@
+{
+  "slug": "svinsko-sas-susheni-slivi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 22 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Braised Pork with Prunes-1.png",
+      "sourceSha256": "4f9f2aa1279c25c9d1ac8d0ad46045a4e5a9adaae50a97248c5257490415913d",
+      "sourceBytes": 2564464,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Shoulder with Prunes-8.png",
+      "sourceSha256": "9f63b627df8631b0741a5a890ddfd4b030444f203c7aef698433cb4c06573fea",
+      "sourceBytes": 2814103,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pork braise with dried prunes-2.png",
+      "sourceSha256": "eff5a96a60cd125a20d9910facb9444b29302180aa9173d53e6001f0442b0674",
+      "sourceBytes": 2637087,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Braising with Red Wine-4.png",
+      "sourceSha256": "d9b1cb2e44b76165ce743951cd90c3bcae4e506530b19e5816902dd67e9395b3",
+      "sourceBytes": 2734918,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Braise with Red Wine-9.png",
+      "sourceSha256": "1e92b59eabb242250115d92c7a69fa38248fc013a4bdfdd4a1614a86ab2e1db4",
+      "sourceBytes": 2660845,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden pork shoulder searing in cast iron-10.png",
+      "sourceSha256": "c2bd3b364cde1a309a3b22b9ef6601613d877830ae4cc69b5f55397fbe459df6",
+      "sourceBytes": 2759677,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing dried blue plums for festive pork-6.png",
+      "sourceSha256": "8df3e20a24f7014f62979d185fff397ae400098917e17e5f5c712073d031c341",
+      "sourceBytes": 2676799,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Pork Shoulder Preparation-7.png",
+      "sourceSha256": "8035c455745a939ca26abb25b3fddfc90753e08c257c8005f34fd9a7575e51d0",
+      "sourceBytes": 2771011,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pork and prune mise en place-5.png",
+      "sourceSha256": "aa4e5f1be95f57dbf7fbbef3f367619b79f7c918b771359873fe5810ae5e2904",
+      "sourceBytes": 2707008,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Thin-Sliced Onion for Bulgarian Winter Braise-3.png",
+      "sourceSha256": "b8c05eca9a6c782679c8b655082c21682a7d4693f70413ac651d0848d6fe7739",
+      "sourceBytes": 2233228,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

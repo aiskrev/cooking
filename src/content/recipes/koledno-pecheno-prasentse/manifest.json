@@ -1,0 +1,96 @@
+{
+  "slug": "koledno-pecheno-prasentse",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 29 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas suckling pig-2.png",
+      "sourceSha256": "5cae4410ed44f49fae150d2e93b5d86a262e4c297b64198214a0f21c95f60e91",
+      "sourceBytes": 2229742,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian Christmas Suckling Pig-3.png",
+      "sourceSha256": "1587b41cc5e1021ccad9232525790d71b3b8c8960d307b7cca78a6035903737c",
+      "sourceBytes": 2423011,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian Christmas Suckling Pig-1.png",
+      "sourceSha256": "54eda4d30cc84c6a9ba6a92ad254a952e9251f4f81e146cb34c1fca26455bde9",
+      "sourceBytes": 2525118,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Traditional Bulgarian Suckling Pig Roast-9.png",
+      "sourceSha256": "c78fa23e9f4597f099357fe34c126e2d330f486e3787f7dd0bfb808babbc9649",
+      "sourceBytes": 2315889,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Suckling Pig, Early Roast-10.png",
+      "sourceSha256": "054bf2fc1f5c6d26395562e7b87f1fb09872f294590931fc2dc3f701b0d8ba1b",
+      "sourceBytes": 2168183,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Seasoning a Bulgarian Christmas Suckling Pig-8.png",
+      "sourceSha256": "2f6256fb62e6d33755661939e4982669e6eca180f3e4754f18af18b056682be7",
+      "sourceBytes": 2633665,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas suckling pig ready to roast-6.png",
+      "sourceSha256": "f9a01a45ed4962a5362f293815971351577c29ac1b8ef6160261f2a7516d5ae6",
+      "sourceBytes": 2553142,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas suckling pig skin prep-7.png",
+      "sourceSha256": "19f0ecf5331af07b5c339a45205c4e0c822d933b0025c85426417139d6ba8e1c",
+      "sourceBytes": 2385343,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing a Bulgarian Christmas suckling pig-4.png",
+      "sourceSha256": "bc2e47495bc264fb96504427d730f771172d27b09dc968c7c7e3590fe9eef20e",
+      "sourceBytes": 2517533,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Suckling Pig Prep-5.png",
+      "sourceSha256": "d9790d455fa6a834120d59b4100330b67377c3fccb18793aaf06fb152e51b373",
+      "sourceBytes": 2334546,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

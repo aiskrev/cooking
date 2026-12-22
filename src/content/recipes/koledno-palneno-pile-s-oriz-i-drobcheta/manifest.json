@@ -1,0 +1,96 @@
+{
+  "slug": "koledno-palneno-pile-s-oriz-i-drobcheta",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 6 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas chicken with rice stuffing-4.png",
+      "sourceSha256": "0c4e17874fdefb23eb5e22e4f1145d6571ffe2f18575792a9b6eb427e1055f44",
+      "sourceBytes": 2148697,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian Christmas stuffed chicken-10.png",
+      "sourceSha256": "50ba79f1acc1784ef66d16c50e0babee2bdf5e534615be6a26c2e62466c09aba",
+      "sourceBytes": 2443333,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Stuffed Chicken Mid-Roast-6.png",
+      "sourceSha256": "43401afd54171058b5933305e9f16fc90bb53310da667b7c01862a816da9e0b5",
+      "sourceBytes": 2054679,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Trussed Bulgarian Christmas Chicken Ready to Roast-9.png",
+      "sourceSha256": "6941096434c729882282f1db94be894ee3811f079c776a9e89056ed32654bc0e",
+      "sourceBytes": 2121441,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing Bulgarian Christmas Stuffed Chicken-5.png",
+      "sourceSha256": "c4d4ec9db7d463cbabba6b604d9293df5c763813367ecd6b4907f537af9c86ef",
+      "sourceBytes": 2213308,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Rice Stuffing with Pork-8.png",
+      "sourceSha256": "c32eded96245bfbde57e25f519370631051d04970f4068920212e46a86df7fb8",
+      "sourceBytes": 2494602,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing a Bulgarian Christmas Chicken-3.png",
+      "sourceSha256": "4b4444604a7fd658b72cf2abd0a1eb39741b51ba4647e410863bc115af971aea",
+      "sourceBytes": 2417276,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing chicken livers for Bulgarian Christmas-2.png",
+      "sourceSha256": "4386e40bf404959a3ce7e71d9119adfc01fc3f171c8dd8c70dc0f1bd813717c4",
+      "sourceBytes": 2397113,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Chicken Mise en Place-7.png",
+      "sourceSha256": "20b4ff5e662f76e6af506268e78796d7bfff1a20ab13a5bab203269035c34392",
+      "sourceBytes": 2381288,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Chicken Mise en Place-1.png",
+      "sourceSha256": "2249d2a24bcd7581f1074091b8f2b9e209f0db9208d30f74a956d34bebe63abd",
+      "sourceBytes": 2559148,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

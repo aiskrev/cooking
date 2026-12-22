@@ -1,0 +1,96 @@
+{
+  "slug": "svinski-kebap-sas-zeleva-chorba",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 33 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pork kebap with amber juices-3.png",
+      "sourceSha256": "8bae28a2ed220e4752daec568e5726ff99fb08a5ab486b90c0d5db76a4f9e480",
+      "sourceBytes": 2628858,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Caramelized Bulgarian Pork Kebap-10.png",
+      "sourceSha256": "c9a133d5a2a21076ff46ef8ecbe76602393eef047a6ddc70989283fc88ba27d4",
+      "sourceBytes": 2883839,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Mid-Roast Bulgarian Pork Kebap-9.png",
+      "sourceSha256": "c89ff8bde97bf1f46471fbd69fa26b76a5a322f56b0aa13df6c819348093bfac",
+      "sourceBytes": 2934166,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Kebap in Fermented Brine-8.png",
+      "sourceSha256": "e7ba9be06abfe075cce560149931e5c6129ad198565e7b1fa408768597020a91",
+      "sourceBytes": 2444609,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Raw pork cubes in Bulgarian enamel tray-2.png",
+      "sourceSha256": "d536ab8b6cba000c06bf93c1cd96820ac0c19250e5614db9d6ceb5cf0293ffaa",
+      "sourceBytes": 2637939,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Slicing onions for Bulgarian pork kebap-6.png",
+      "sourceSha256": "31092d27be4e13dc63b00088b991cc4b45852f5f4331e625b9a34b58e31d027e",
+      "sourceBytes": 2751227,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Kebap with Onions and Brine-5.png",
+      "sourceSha256": "7c30e6f9c46b8290d6377e2f31821c21ca143235d7fbfd0ea52733b9b6944ef3",
+      "sourceBytes": 2627025,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing Bulgarian Pork Kebap-1.png",
+      "sourceSha256": "5376b5e664abc6da093f3ad045ed9fb0a05e69581677d405f37d16e81a6fd117",
+      "sourceBytes": 2706060,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Trimming Marbled Pork for Kebap-4.png",
+      "sourceSha256": "99058a0e9973eaeb49aa87b677c52a6818a07e14bf6be075ea7a82fe517d5a72",
+      "sourceBytes": 2807447,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pork kebap mise en place-7.png",
+      "sourceSha256": "c75ed8ef47d26a4ccfb4f87419d9de1ab5d64b9ab8ec41067b73b293b514bebe",
+      "sourceBytes": 2666609,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

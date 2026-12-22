@@ -1,0 +1,96 @@
+{
+  "slug": "postni-lozovi-sarmi-s-bulgur-i-orehi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 24 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Elegant Bulgarian vegan grape-leaf sarma-1.png",
+      "sourceSha256": "7875c5cfdd572268b4572902758dfd1085f0e8e61c30c305cae7e65044395f9e",
+      "sourceBytes": 2603635,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Festive Bulgarian Grape-Leaf Sarma-4.png",
+      "sourceSha256": "b864aebe2c01c2f3562b9bc80851e67ec1d5f76f0f158d07e22231f484b3eab8",
+      "sourceBytes": 2727659,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Arranging Bulgarian Vegan Grape-Leaf Rolls-7.png",
+      "sourceSha256": "7b24bf85376af29ed63b1ead0040d2991c490400f930e818c31a2ff59347f083",
+      "sourceBytes": 2953156,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian sarma simmering under a ceramic plate-5.png",
+      "sourceSha256": "a9bed40eb953073c3e828ef4c2a498366dc30961183fd452e4d604b7a888f9ad",
+      "sourceBytes": 2554665,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Hand-wrapping Bulgarian grape-leaf sarma-2.png",
+      "sourceSha256": "2ab05a14a151c2f0cb1f079333db6a137b7914255577785c2d7215b9ed0203a6",
+      "sourceBytes": 2878970,
+      "sourceSize": "1199x1312",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Rinsing Grape Leaves for Bulgarian Sarma-9.png",
+      "sourceSha256": "201944dee3b7ed8dfafe28613fedf8a26a158a0ec72a91c7ed0852c018809a45",
+      "sourceBytes": 2757858,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Stirring Bulgarian Bulgur-Walnut Sarma Filling-6.png",
+      "sourceSha256": "26e8b07a5624162744d9c672e8edc94750b166adab60be4dce5f473fd03dba3f",
+      "sourceBytes": 2672018,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Rinsing cracked wheat bulgur for sarma-10.png",
+      "sourceSha256": "24568001f785512d1aa8a5227405c546587926942fceca5a1b1868caf23f962a",
+      "sourceBytes": 2823144,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Chopping Onion and Walnuts-3.png",
+      "sourceSha256": "7ddc44ac447775746b444dcd5ad3d47bbe6b8fc189c7c6378b943d6d1ec374f3",
+      "sourceBytes": 2445197,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Vegan Sarma Ingredients-8.png",
+      "sourceSha256": "7500d28aa1b049b34d143f43d02d3cccd8561df45a5e72597e49fddbe35d1750",
+      "sourceBytes": 2849591,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "teleshka-opashka-s-korenoplodni",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 5 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Winter Oxtail with Root Vegetables-5.png",
+      "sourceSha256": "35316bc76d9461669fffb531eb4f36248ec62e5dd298a6d4160166336a2cf0ee",
+      "sourceBytes": 2362974,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Red Wine Oxtail Braise-6.png",
+      "sourceSha256": "5b9b666e5a1e38594a2547f3c97b138c8caa3d611581983ac8ee779c13a1ccc6",
+      "sourceBytes": 2691541,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Slow-braised Bulgarian oxtail with root vegetables-2.png",
+      "sourceSha256": "a9c608a174005934cf9ef22397bdd3a099afc01772bc777abfafcca33778ba56",
+      "sourceBytes": 2568684,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Oxtail Braise with Root Vegetables-7.png",
+      "sourceSha256": "2ec40e894a4df7b920d42bccb404f762ab0abd0afedab9c5815e71079b053d64",
+      "sourceBytes": 2708432,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Oxtail Searing in Cast Iron-9.png",
+      "sourceSha256": "21491c1b69fcfeab30a7b31575bf35a065cd5ac67eac7a7b3a49cb9e723f96ca",
+      "sourceBytes": 2376961,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Oxtail Feast in Preparation-10.png",
+      "sourceSha256": "e2720728f3aceb669cbf83a2468600307782a0d1b331f1b500e7c307d312da22",
+      "sourceBytes": 2735117,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Oxtail Braise with Root Vegetables-4.png",
+      "sourceSha256": "4aeece02141db2cddd4dc179ad5e24098dc5b43a1beb937b25b5d14fa066401e",
+      "sourceBytes": 2562746,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Oxtail Prep for Winter Braise-8.png",
+      "sourceSha256": "9806dc8a2fd660989346496b4d0633c59b60df0a402205317e9aa84d0fa3ba51",
+      "sourceBytes": 2520556,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian winter oxtail with root vegetables-1.png",
+      "sourceSha256": "faf8b6967b9b72138bfa67e0e0c5e76e6ecb88e79eccac2edc244d5a17d5545f",
+      "sourceBytes": 2493691,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Slow-Braised Bulgarian Oxtail Feast-3.png",
+      "sourceSha256": "9808826582a3abb21f5e1f273738dc5ae17356eb175288797d7d0a9408370f34",
+      "sourceBytes": 2522797,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

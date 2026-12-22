@@ -1,0 +1,96 @@
+{
+  "slug": "pechena-kokoshka-s-bulgur-i-drebolii",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 35 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Golden Roast Chicken with Bulgarian Bulgur-6.png",
+      "sourceSha256": "856aaebf6a37f30394b14748414c5b5d61730582cdea68cb55e36f6883b477bb",
+      "sourceBytes": 2482643,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Roast Chicken with Bulgur Stuffing-8.png",
+      "sourceSha256": "8390f32fa787beb2244295bc77f7327011524ec0a64e31ee9d887080b569273d",
+      "sourceBytes": 2826000,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden stuffed chicken roasting in cast iron-4.png",
+      "sourceSha256": "be6b521fce7b95e8a89423e40d3e2cb15c3f5dd476ea55116bd19a38cea437ee",
+      "sourceBytes": 2116984,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgur-Stuffed Chicken Ready for Roasting-9.png",
+      "sourceSha256": "cf51cad29dbd50a93a3eb0b25ff7c41cc439edbb7cbc7f42ed89aca81f811733",
+      "sourceBytes": 2330179,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Filling a whole chicken with bulgur stuffing-1.png",
+      "sourceSha256": "761b435bb9bf556a684282775f59a31dc7fa622236f7beaf6103b82358696d3c",
+      "sourceBytes": 2560646,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing a Whole Chicken, Bulgarian Style-7.png",
+      "sourceSha256": "f4a07f191f926f657d6817636af0954f4dcf8f865a3a83491b1cc03181fb2725",
+      "sourceBytes": 2570304,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian bulgur stuffing in cast iron-2.png",
+      "sourceSha256": "200003a549f31014831da53ad08aef827f6ada1f2a68627809495dc50ad47d05",
+      "sourceBytes": 2472309,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Dicing onions beside rinsed bulgur-10.png",
+      "sourceSha256": "6e53fe6bfd8024321b397367ee76305f4d04a99fdba718abacd20e39b167141e",
+      "sourceBytes": 2484519,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing Chicken Hearts and Livers-3.png",
+      "sourceSha256": "2c3a756216928cd922643d77ae891cad248f770d5c53c86cfca601c9db36fe44",
+      "sourceBytes": 2494011,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Raw chicken with Bulgarian stuffing ingredients-5.png",
+      "sourceSha256": "a4456e306d4663a5a7c7a56050feca310340cd67bbbd51b278550de615182f0b",
+      "sourceBytes": 2788127,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

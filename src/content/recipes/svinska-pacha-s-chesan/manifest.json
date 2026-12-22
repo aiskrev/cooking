@@ -1,0 +1,96 @@
+{
+  "slug": "svinska-pacha-s-chesan",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 32 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Refined Bulgarian Winter Pork Aspic-1.png",
+      "sourceSha256": "ee980394ae9e68f0f6251ebe73d3c849449dbb1e442b6775abf27bfa86aa1611",
+      "sourceBytes": 2437513,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Garlic Pork Aspic-5.png",
+      "sourceSha256": "2a42e2eeb1f778a072ba4bd32ba9ce58335b54b5ce60ac73c3f5f19b2dc11281",
+      "sourceBytes": 2402994,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian garlic pork aspic preparation-4.png",
+      "sourceSha256": "b627e6114eab594348878a26cdd02c2ad1e068acc172529b176a7856ff882be5",
+      "sourceBytes": 2596010,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Deboning Traditional Bulgarian Pork Aspic-8.png",
+      "sourceSha256": "c66f6f60d28f9d38c1cfcbf82c78f879e199bb219492d0649a9018c362f96aaa",
+      "sourceBytes": 2635406,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Aspic at First Boil-10.png",
+      "sourceSha256": "880b8bb1823e134d76e5632d5c50b7f1455e5571bc60952947b1efa9240c8e8e",
+      "sourceBytes": 2468551,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Straining Bulgarian Pork Aspic Broth-6.png",
+      "sourceSha256": "681987b651ec48414157f17ba929da364383017d20a79efce01a66fefa41b2c9",
+      "sourceBytes": 2583996,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Traditional Bulgarian pork aspic simmering-3.png",
+      "sourceSha256": "9846a21712e64783af484e7645fecd445cdd798b8e3e5cad1ff11c0c630a7edc",
+      "sourceBytes": 2420424,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing Bulgarian Pork Aspic for Boiling-7.png",
+      "sourceSha256": "195981187043e6abdb47231ced0cad3c51a0a2e3949c7920e31ebfdda68edd2f",
+      "sourceBytes": 2635825,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Pork Trotters and Knuckle-9.png",
+      "sourceSha256": "7c662f23129642d5969f6f4c23e818ee4778b52820a0b0f27ff4703e9e734e2c",
+      "sourceBytes": 2483221,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Winter Pork Aspic Mise en Place-2.png",
+      "sourceSha256": "319f4daa638df6b08883122465da3d6c5629115fbaf420a3749cfba965a9885a",
+      "sourceBytes": 2696582,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

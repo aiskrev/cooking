@@ -1,0 +1,96 @@
+{
+  "slug": "pechena-dyulya-s-orehi-i-med",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 2 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Golden honey-baked quince with walnuts-6.png",
+      "sourceSha256": "ceb4130c551c4b8661e95194f49376d76ab0c79638b5dd67f4908674171cde9f",
+      "sourceBytes": 1987932,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Oven-Baked Bulgarian Walnut-Stuffed Quinces-2.png",
+      "sourceSha256": "e972b1fd28fa96741b946ac821ce11787aee8f91d13d012ec7b43c0464594ca1",
+      "sourceBytes": 2214601,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Honey-Walnut Baked Quinces-8.png",
+      "sourceSha256": "91cca7e72553614cf73afc5884e1b0a5e8b5a81c079d06cc3546fb6f2f71d29d",
+      "sourceBytes": 2458817,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian quinces with walnut-honey filling-1.png",
+      "sourceSha256": "2f6b700b69be5cc93871a58284ea628105d2c1f7e5e92cfaac09f2ba5dd63e06",
+      "sourceBytes": 2165271,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden quince, honey, and chopped walnuts-9.png",
+      "sourceSha256": "8ee2a388e227e9b8fad0a2397133df9771b097e40b7f1c4dd63349387d0ecc19",
+      "sourceBytes": 2300922,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Chef Preparing Golden Bulgarian Quinces-7.png",
+      "sourceSha256": "c34271a10bf351ce452780924306af22c0b29a82e202949aedf8e2a56053a68e",
+      "sourceBytes": 2250911,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden honeyed walnuts with cinnamon-3.png",
+      "sourceSha256": "46760d266c70c2f6e76900ecb5bbff0273dfd156cf0df5d3af4a4f356d9fb978",
+      "sourceBytes": 2390154,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Chef Washing Golden Bulgarian Quinces-10.png",
+      "sourceSha256": "edb9a90e3bb3ebc34dcc502f0d4067d2976da9c310334feb8d6b7f7b8cba67e3",
+      "sourceBytes": 2586116,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian golden quince dessert setup-5.png",
+      "sourceSha256": "7139692cafe9d82680578868b9e5d02e370b81988c55900607a255bfb7dcaa3f",
+      "sourceBytes": 2567765,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden walnut-stuffed Bulgarian quinces-4.png",
+      "sourceSha256": "dbee2f7ccd33e2d996ce59d875cbe0ea302f424bcdd2d46fd50e4f9eebb4f791",
+      "sourceBytes": 2516861,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

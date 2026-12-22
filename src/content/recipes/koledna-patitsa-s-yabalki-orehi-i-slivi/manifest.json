@@ -1,0 +1,96 @@
+{
+  "slug": "koledna-patitsa-s-yabalki-orehi-i-slivi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 8 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Plated duck with apples, walnuts, and prunes-4.png",
+      "sourceSha256": "dfd345849807d677337d03041a8273ae40635d3efcb9cc88396fb1c8b6a4d186",
+      "sourceBytes": 2415005,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden carved duck with apples and plums-10.png",
+      "sourceSha256": "d4126bc2cb50e532053090e7e1b7c51e58bf03dde789fec92af3ba7b2e6128c6",
+      "sourceBytes": 2849617,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas duck, mid-roast-7.png",
+      "sourceSha256": "6d24c6e78fea46f36fcf48d0e5059ee8960d09053bf1f56cccfe2b2c3ebc619d",
+      "sourceBytes": 2276128,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Stuffed Duck-9.png",
+      "sourceSha256": "683a64f85b9cadd2c22a17d669d29f9ffa6e2bef4ee9d41b1c23d9460a6c6ea7",
+      "sourceBytes": 2634557,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Stuffing a Bulgarian Christmas Duck-5.png",
+      "sourceSha256": "963834efef69c4de269321add99795f8369a2fbaed8807068349d7902ad70e00",
+      "sourceBytes": 2383414,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Patting a Whole Duck Dry-2.png",
+      "sourceSha256": "f8d6d0ba84e4fbe01e77416233cfa35354aa8a5ed0a429462ca02e2bbea7d021",
+      "sourceBytes": 2659146,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Apple, Walnut, and Prune Stuffing-3.png",
+      "sourceSha256": "dad079ed9859e9c04a09de3c3e7190c80375f33dce8ec1e90c162046a3c51c6b",
+      "sourceBytes": 2843934,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Walnuts and Prunes Prepared for Duck-6.png",
+      "sourceSha256": "f224cdb16bf8d5ab232f3764d6565849aeabc352e6c02e1201139c835842b240",
+      "sourceBytes": 2410567,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing Apples for the Christmas Duck-8.png",
+      "sourceSha256": "041ad83c222d05abf67fc66d400e547f6d2cb7253caaf0b916ba089c5df0f7a9",
+      "sourceBytes": 2193620,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Duck Mise en Place-1.png",
+      "sourceSha256": "15f168d6870499f525bce6b0f5e509a9accd7c4efd0a1625743f4e1d1229c349",
+      "sourceBytes": 2689069,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

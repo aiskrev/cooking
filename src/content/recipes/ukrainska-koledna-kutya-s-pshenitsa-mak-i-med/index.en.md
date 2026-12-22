@@ -1,7 +1,7 @@
 ---
 title: Ukrainian Christmas Kutia · Wheat Berries · Poppy Seeds · Honey
-description: Kutia (Кутя) is a traditional Ukrainian ceremonial dish occupying a central place at Sviata Vecheria, the Ukrainian Christmas Eve supper.
-intro: Kutia (Кутя) is a traditional Ukrainian ceremonial dish occupying a central place at Sviata Vecheria, the Ukrainian Christmas Eve supper. It is prepared from cooked whole wheat berries, poppy seeds, honey and frequently walnuts and dried fruits. Wheat symbolises life and fertility, honey prosperity, and poppy seeds and nuts abundance. The dish is meatless and traditionally served as part of the festive evening meal. This professional interpretation uses whole wheat berries soaked in advance for even cooking, finely ground poppy seeds and gently warmed honey. The principal objective is to preserve the characteristic wheat texture without turning it into porridge and achieve even distribution of the honey-poppy mixture.
+description: Kutia is a traditional Ukrainian ceremonial dish occupying a central place at Sviata Vecheria, the Ukrainian Christmas Eve supper.
+intro: Kutia is a traditional Ukrainian ceremonial dish occupying a central place at Sviata Vecheria, the Ukrainian Christmas Eve supper. It is prepared from cooked whole wheat berries, poppy seeds, honey and frequently walnuts and dried fruits. Wheat symbolises life and fertility, honey prosperity, and poppy seeds and nuts abundance. The dish is meatless and traditionally served as part of the festive evening meal. This professional interpretation uses whole wheat berries soaked in advance for even cooking, finely ground poppy seeds and gently warmed honey. The principal objective is to preserve the characteristic wheat texture without turning it into porridge and achieve even distribution of the honey-poppy mixture.
 date: 2026-12-22
 status: review
 review: true

@@ -1,0 +1,96 @@
+{
+  "slug": "slivov-pestil-s-orehi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 17 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian plum pestil with walnuts-10.png",
+      "sourceSha256": "069dc8a6b6edd538f409f55e60e61d5b44c826bd7a43923cf1f820400dd1d473",
+      "sourceBytes": 2761391,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Plum Pestil with Walnuts-2.png",
+      "sourceSha256": "56a420ce8b1e91310b396249bd82fae4e30eeb6a7d3dc30b3a358ffff1f6b6cd",
+      "sourceBytes": 2535400,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Plum Pestil with Walnuts-9.png",
+      "sourceSha256": "c8eef806271fb0cf14dc0af6c5793d1d559a1106df0aabfaf34e2ec3c7ae8d97",
+      "sourceBytes": 3033575,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Spreading walnut-studded plum pestil-3.png",
+      "sourceSha256": "467e8aa7eda1d5fbded1a5927f5e38a870725185c994d44c9215811c47fff8eb",
+      "sourceBytes": 2841120,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Plum Pestil with Walnuts-7.png",
+      "sourceSha256": "a37739362fc797d2a41f324632f0d90f65c151f60109bdec90bfdb70e1618b81",
+      "sourceBytes": 2763397,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Washing Plums for Bulgarian Pestil-8.png",
+      "sourceSha256": "0c2745ccc970bbfdb5fe739b3470f3bdb941977e34c72c603ba52a365f8677ba",
+      "sourceBytes": 2468700,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Simmering Damsons for Bulgarian Plum Pestil-6.png",
+      "sourceSha256": "d61fabc398470754b7ddafe7a696dfcefc95f34f7cdf7f5a3f58ff05fe187056",
+      "sourceBytes": 2379160,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Plum Pestil with Chopped Walnuts-4.png",
+      "sourceSha256": "89029551bf6bc67d9bc412d9d9ef083e1a40cce7db5b1c88c7163e580cf27c91",
+      "sourceBytes": 2723596,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Halving Bulgarian Damson Plums-5.png",
+      "sourceSha256": "7411766c4744b50c7791fde7e8eb841dcf24b845aa77644ee965b1d6721c7b9d",
+      "sourceBytes": 2760233,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Plum Pestil Simmering-1.png",
+      "sourceSha256": "cc545064e5b26810684cebf2652b1d1b5ece9014ac85757d2c3c1e9ca8a6edd6",
+      "sourceBytes": 2580396,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

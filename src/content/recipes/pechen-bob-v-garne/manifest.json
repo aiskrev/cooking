@@ -1,0 +1,96 @@
+{
+  "slug": "pechen-bob-v-garne",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 13 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Lenten Beans, Elegantly Plated-8.png",
+      "sourceSha256": "1e1d8e976226a7d1d83c8dc9358ffe6f50870d7841e336882963da36a2b83fad",
+      "sourceBytes": 2364837,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Baked White Beans-6.png",
+      "sourceSha256": "9dca78e19b0d4f90bdcb97587fceb885959f07253e6fdce663e2870e7fcc78d3",
+      "sourceBytes": 2593186,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Clay-Pot Beans, Glossy with Paprika-9.png",
+      "sourceSha256": "9905a039addfe662bbe4029969ffa2d88c44d3206bdc1dea873b500942c8a3ce",
+      "sourceBytes": 2511614,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian White Beans Begin Baking-4.png",
+      "sourceSha256": "934cf0221400625c5dd3f55e3a7ff41e13fc1bb396eca514d200e1878e4c00fa",
+      "sourceBytes": 2138036,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian White Beans in a Clay Pot-7.png",
+      "sourceSha256": "88362cbdf8a345d3151406aa558752bfd14fba13b71a76a9c9f6a5e639ecab34",
+      "sourceBytes": 2559646,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian White Beans at a Simmer-5.png",
+      "sourceSha256": "2152d2eb699cc4896724e314653f512e3cdd8e7de2b122a0f1ed70a8a069ecc6",
+      "sourceBytes": 2208124,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Rinsing Bulgarian White Beans for Soaking-2.png",
+      "sourceSha256": "0cfd1538024ab98cdd1d9332718088d4bdeb5d85069a56bba93997fc23b57f72",
+      "sourceBytes": 2737690,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Empty Bulgarian Clay Pot, Ready to Bake-1.png",
+      "sourceSha256": "85b27f1817d4fc647bcf3410ea0857db8b863646cff2df2feb78228aae6bdfd5",
+      "sourceBytes": 2626007,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Lenten Bean Bake Setup-3.png",
+      "sourceSha256": "9b3508255d6a537f66a172e1e2bb1845ff11e7151944ff2c773ac55a6ad2678a",
+      "sourceBytes": 2648871,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing onion and carrots for Bulgarian beans-10.png",
+      "sourceSha256": "fc32bf692640ac2da0776a26fbd6011b0a539ee7842af5a6ab6cbd6a98611b46",
+      "sourceBytes": 2454458,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}
