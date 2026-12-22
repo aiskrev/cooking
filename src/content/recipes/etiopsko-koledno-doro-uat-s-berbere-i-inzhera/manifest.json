@@ -1,0 +1,96 @@
+{
+  "slug": "etiopsko-koledno-doro-uat-s-berbere-i-inzhera",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 54",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Ethiopian Christmas Doro Wat Ingredients-1.png",
+      "sourceSha256": "ff47884a78c9a629842d908c7f933718fe104673d0993630d7c997a41fbd3566",
+      "sourceBytes": 2999001,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Fine onion mince for Doro Wat-10.png",
+      "sourceSha256": "8f90c72c3f2e7cbdb9bbda7995e12f1be789ce8b085fc49e75c4e7360d0adec9",
+      "sourceBytes": 2432497,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Preparing Chicken for Ethiopian Doro Wat-6.png",
+      "sourceSha256": "df68b27c32fe635db0bb09bafd735884476c931604587db7fff01966091625d9",
+      "sourceBytes": 2463238,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Peeling Eggs for Ethiopian Doro Wat-8.png",
+      "sourceSha256": "ed7faede9d57033e2bc390b001cf077b4e824a93a9c813770c8862ea6a247f5a",
+      "sourceBytes": 2461466,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Stirring a Golden Onion Base-5.png",
+      "sourceSha256": "afd3249f30053299874dbcb5718a63a9667871460127bafe095cb69ba82d58fb",
+      "sourceBytes": 2290848,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Berbere meets the simmering onion base-4.png",
+      "sourceSha256": "8cf8cdfc5a8b5b567bd69ef29e8775543c48a65c0915e251c797c9409cb6f8e9",
+      "sourceBytes": 2340909,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Niter Kibbeh Melting Into Rich Berbere Base-7.png",
+      "sourceSha256": "d9b4e514fabd43d311fb343691e74f835fe4d02c9cf09edeef70d7cd3f7d6085",
+      "sourceBytes": 2489977,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Chicken Doro Wat Simmering in Berbere-2.png",
+      "sourceSha256": "6fba90d1222bc065d7074d2515b3332f91f65da594abf64e8c476e93026cb073",
+      "sourceBytes": 2490802,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Chef finishing a spongy injera-9.png",
+      "sourceSha256": "449782bfb90503beb7a7649f07975da0b7f041aa71187c8a5f11abc241fa64f3",
+      "sourceBytes": 2736690,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Ethiopian Christmas Doro Wat Platter-3.png",
+      "sourceSha256": "c7241b4ea470f6093f2e7d99c4354a3c89d357661a6a90d8f1dcc52067570639",
+      "sourceBytes": 2725605,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

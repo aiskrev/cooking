@@ -1,0 +1,96 @@
+{
+  "slug": "italiansko-koledno-pandoro-ot-verona",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 76",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Artisan Pandoro Ingredients in Warm Light-1.png",
+      "sourceSha256": "4f2e3f1223bfea833dc144756d5cb7eb10038a2bf485c74fddda77b3a7535242",
+      "sourceBytes": 2634199,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Mixing a bubbly Pandoro preferment-4.png",
+      "sourceSha256": "b406cf897e5f81067d01b23eea485f8eebdfb10d6501a9686f130f267f98f33e",
+      "sourceBytes": 2429310,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Artisan Pandoro Dough in the Mixer-2.png",
+      "sourceSha256": "4049938a967ba55286fc007a4591e7fccdcb33506c2617d5e0a51b526d5ad066",
+      "sourceBytes": 2436703,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Stretching golden Pandoro dough-7.png",
+      "sourceSha256": "f7347b9a46237bc40e477c76922f44d85400864d1ad6d6a7c5e62c99ccd84442",
+      "sourceBytes": 2201868,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Shaping Dough in a Pandoro Mold-10.png",
+      "sourceSha256": "d4b06b25a1b2906ee192d436a03b7956428813bd304083a03935d08b37a7701f",
+      "sourceBytes": 2332933,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Artisan Pandoro Dough in Eight-Point Mold-8.png",
+      "sourceSha256": "cd549ddaa56809b25c70d5325cb0dcb43aaf70cad1ba2f2e64b2cafa9fb4db61",
+      "sourceBytes": 2318629,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Pandoro Dough Rising in Artisan Bakery-5.png",
+      "sourceSha256": "684b2d645b02df143f072061c83504aec44ab24c566f8b198e1220277822cc18",
+      "sourceBytes": 2346813,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Freshly baked Pandoro in its mold-9.png",
+      "sourceSha256": "3e8569a9ac2f93d1ff3521ab8c919898adbd54b67616f6faf5dd68d8586af159",
+      "sourceBytes": 2407539,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Chef sifting sugar over Italian Pandoro-6.png",
+      "sourceSha256": "619e7898887c3b82f30919b5d805eadd72500a85aeb971638d891880618645e5",
+      "sourceBytes": 2734499,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Verona Pandoro with Snowy Sugar-3.png",
+      "sourceSha256": "deb76d83416dfcf52137b437371016a40d99001dc4d3187ce25d25ec58c4f543",
+      "sourceBytes": 2678191,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

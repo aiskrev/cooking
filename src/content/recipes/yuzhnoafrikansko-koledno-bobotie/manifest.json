@@ -1,0 +1,96 @@
+{
+  "slug": "yuzhnoafrikansko-koledno-bobotie",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 49",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/South African Bobotie Mise en Place-2.png",
+      "sourceSha256": "be9428b3b05b3a95b918ed6b64ffa9f5701e3e0c2199e5237f0d9b0ffe81f253",
+      "sourceBytes": 2753134,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Bobotie Prep_ Onions and Spices-7.png",
+      "sourceSha256": "937b19c10e2f37825991a3fa85ba156fdb4debbdcb116b019f0e15b49ce42158",
+      "sourceBytes": 2480456,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Spiced Beef Browning for Bobotie-3.png",
+      "sourceSha256": "220ce7a43c09551351b30d74b3721ef6c133bbe432850e78dad661b419e4cac1",
+      "sourceBytes": 2526369,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Moist spiced bobotie filling-8.png",
+      "sourceSha256": "774384e5dd35ed1e8d4d71811868fc26d7e30f025684138838466772f54f51cd",
+      "sourceBytes": 2699663,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Spiced bobotie filling with apricot chutney-10.png",
+      "sourceSha256": "2eeb7911796d92c05db5555d204a411d900f10ca767fea1e5f4237fdd8a37f7b",
+      "sourceBytes": 2391519,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Bobotie prep_ apricot chutney and yellow rice-9.png",
+      "sourceSha256": "fd9596b00b8a2bb0160fdf634af98b8ad2075b4364a75f3977cb84f42a6a64fb",
+      "sourceBytes": 2477777,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Spiced bobotie filling, ready for topping-4.png",
+      "sourceSha256": "f7b4308950fd628fc8d79a4ca58f844d51ff7ac305a795000e10e11a9fda3d70",
+      "sourceBytes": 2480647,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Golden custard whisked beside spiced bobotie-6.png",
+      "sourceSha256": "d76d96f4448dcd992f963c875493a7afb8d321ab507eb74b86db29f5185d433b",
+      "sourceBytes": 2571351,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Bobotie baking under golden custard-5.png",
+      "sourceSha256": "88f9d11d599b32449291bd08560080bbbcd378a0f93820a763f8a3d1921f6d6d",
+      "sourceBytes": 2224946,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/South African Bobotie with Golden Custard-1.png",
+      "sourceSha256": "fa2d414b9c07d95c2b4a26e2f3ec1c900b01b0042645e88b24bb6339be23e5f7",
+      "sourceBytes": 2360169,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

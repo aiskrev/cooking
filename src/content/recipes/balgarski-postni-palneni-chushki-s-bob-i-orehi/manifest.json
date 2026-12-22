@@ -1,0 +1,96 @@
+{
+  "slug": "balgarski-postni-palneni-chushki-s-bob-i-orehi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 82",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Bulgarian Christmas Eve pepper ingredients-2.png",
+      "sourceSha256": "9f92de84ec69b59e84814f7d1355f12efe95e66c43510135a875a568df45a464",
+      "sourceBytes": 3239143,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/White Beans Soaking for Bulgarian Christmas Eve-1.png",
+      "sourceSha256": "1163e39c4d7b819cc5344f7a94c379b61d0d415aafd1e1327f71d9e36e0205cd",
+      "sourceBytes": 2475504,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Soaking dried peppers for Christmas Eve-3.png",
+      "sourceSha256": "a07849748422ed6e63562bb4f916bd5ccad6c731b143b5b3c06dde639250d91a",
+      "sourceBytes": 2717278,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Simmering White Beans for Bulgarian Stuffed Peppers-5.png",
+      "sourceSha256": "73d6e449b22c040319fdeba90f7b228d64ff4461a4954960566ebffe3d3f9375",
+      "sourceBytes": 2113036,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Chopping walnuts and onions for stuffed peppers-9.png",
+      "sourceSha256": "283921ce21692eadb656539f0b51db0990f49204278956303a65bbe6855b13ba",
+      "sourceBytes": 2331147,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Bulgarian Christmas Eve bean-pepper filling-6.png",
+      "sourceSha256": "a24033fce17622ebbdaaba937cad5a0629bcc18acedec10d2a199b4aadd8450d",
+      "sourceBytes": 2979006,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Stuffing Bulgarian Christmas Eve Peppers-8.png",
+      "sourceSha256": "6b114335b2857d7d0cbb1bb29ff086c573ec02bd93eb9e9d1a873210e1fb3ccd",
+      "sourceBytes": 2491734,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Baked Bulgarian Vegan Stuffed Peppers-4.png",
+      "sourceSha256": "2c45411d950046ec7e0abbdf7ac799e7a358a24a691e06ef4ab4e8fafe9e03f6",
+      "sourceBytes": 2905580,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Bulgarian Christmas Eve Stuffed Peppers-10.png",
+      "sourceSha256": "ad872fa3e0cf723f7a12f7bb2f56d5cc44d266e41ebec488ee33b89c17576eb4",
+      "sourceBytes": 2842861,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Bulgarian Christmas Eve Stuffed Red Peppers-7.png",
+      "sourceSha256": "30ad40a2a6c960ef65b9f533d35ab555d9aa63b2d7abd46bc9ce0f763612047b",
+      "sourceBytes": 2338919,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

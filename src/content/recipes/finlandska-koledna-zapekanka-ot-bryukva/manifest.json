@@ -1,0 +1,96 @@
+{
+  "slug": "finlandska-koledna-zapekanka-ot-bryukva",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 69",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Finnish Christmas rutabaga mise en place-4.png",
+      "sourceSha256": "c0fa48670b40087342e22f31ce92f388444fcc45a588059a3d5d4fdfc10f9701",
+      "sourceBytes": 2779804,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Peeling rutabaga for Finnish Christmas-6.png",
+      "sourceSha256": "e5da0ce452913cbbd94b4c10b1961a312da6ed2cce87d79e305593c5b9a3e55b",
+      "sourceBytes": 2457859,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Rutabaga Cubes for Finnish Christmas-1.png",
+      "sourceSha256": "6ff74d7a7310b53934a14f7807654fc02d1ecc1e69f3e2e3674299d39624cdfc",
+      "sourceBytes": 2457779,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Simmering Rutabaga for Finnish Christmas-2.png",
+      "sourceSha256": "3488b7f3dc49f6719c9aa201420ce6bf032a91acb0f20d415a180fc8f1f09997",
+      "sourceBytes": 2182169,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Creamy Rutabaga Purée with Nutmeg-3.png",
+      "sourceSha256": "533c323c6bdd190a502f074d577f73fef4f6d995470ac53bfd6185878c4da78d",
+      "sourceBytes": 2523059,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Silky Finnish Rutabaga Purée-9.png",
+      "sourceSha256": "c04f67b40692afae9654403ae87c22a050b383e3737fe279ae541d97c2ab27b3",
+      "sourceBytes": 2513016,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Buttering a Finnish Rutabaga Casserole-8.png",
+      "sourceSha256": "24e577cd399bcd7912746ed02f0835c6b27c60d9f2031915265f133d28dfe1a9",
+      "sourceBytes": 2577440,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Scalloped Finnish Rutabaga Casserole-10.png",
+      "sourceSha256": "6d1705375858077c9691215597b29d785105a12560e4947ac7d66195635cad3f",
+      "sourceBytes": 2615770,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Golden Finnish rutabaga casserole-7.png",
+      "sourceSha256": "e50ede02b1098054e554ef06e73ea94327d73a9f4535b7ed9b36c43cc3510eca",
+      "sourceBytes": 2955131,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Finnish Rutabaga Casserole-5.png",
+      "sourceSha256": "0c58635736c04735f4c8674a208407d63911209d6dc21e02e3dde1153ce0bea0",
+      "sourceBytes": 2266062,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

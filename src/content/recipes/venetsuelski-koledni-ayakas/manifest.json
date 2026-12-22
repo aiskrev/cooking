@@ -1,0 +1,96 @@
+{
+  "slug": "venetsuelski-koledni-ayakas",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 63",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Venezuelan Christmas Hallaca Ingredients-1.png",
+      "sourceSha256": "dbbc924d0be0025b3e1a6f263919c943f14d09d8f0b9c1537f5abe6db6e39c38",
+      "sourceBytes": 2678988,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Three meats for Venezuelan hallacas-3.png",
+      "sourceSha256": "aa62f335364912239e9bf924bb67a4f84803ee69f9ed525e048b80082f155145",
+      "sourceBytes": 2456277,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Chef stirs aromatic Venezuelan hallaca guiso-10.png",
+      "sourceSha256": "e8148aa9f910a817a3af3e9a70960e4901cb46af5405b4584eaa92e255031c90",
+      "sourceBytes": 2427194,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Preparing banana leaves for Venezuelan hallacas-6.png",
+      "sourceSha256": "75df92febcdca121df0297a79d0c526757550606460c8080f9351cd0893ff857",
+      "sourceBytes": 2270479,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Preparing Venezuelan hallaca masa-4.png",
+      "sourceSha256": "b4e3db8bccd4792d631c59da310d8939cceffcd31c144a4b0c549546b8cd364b",
+      "sourceBytes": 2270650,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Annatto Oil Coloring Hallaca Masa-5.png",
+      "sourceSha256": "248bd3ead22154b23ef54bfdba3bf4daa3cb4fdeea6658da2a584993a1bf3714",
+      "sourceBytes": 2578697,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Hallaca Masa and Guiso Assembly-8.png",
+      "sourceSha256": "69834f909ff783fc7dce0417dacab4293dad7da00f8339445e0b3400ec279043",
+      "sourceBytes": 2395124,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Tying Venezuelan Christmas Hallacas-9.png",
+      "sourceSha256": "55b8e6b4f49edae8ae3b125cb26ab843a79c62cb48d495bdfa067ef9c7eea5dd",
+      "sourceBytes": 2271075,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Hallacas Simmering in a Stainless Steel Pot-7.png",
+      "sourceSha256": "a15afe745986d64996d844798dca44b224574e913450665f7a9051f46b3b84d1",
+      "sourceBytes": 2324540,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Venezuelan Hallaca Revealing Festive Filling-2.png",
+      "sourceSha256": "759491827ee860dbbf645acfc256e6c8e55c64d6e0c0aeaae3d6cfc9d9e4f606",
+      "sourceBytes": 2524234,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

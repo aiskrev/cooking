@@ -1,0 +1,96 @@
+{
+  "slug": "goanska-koledna-bebinka-s-kokosovo-mlyako",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 30",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Goan Christmas Bebinca Mise en Place-1.png",
+      "sourceSha256": "bf4e3257cc78c440dcf9d9c73b9835f163a876d1be63a408649ab596984072d8",
+      "sourceBytes": 2662029,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Extracting Coconut Milk for Goan Bebinca-2.png",
+      "sourceSha256": "fe69a91609cb8dfbd9862efeb32f5c1221648b2681055b2b446cb29cf99a3fa5",
+      "sourceBytes": 2505420,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Golden yolks for Goan bebinca-8.png",
+      "sourceSha256": "63ac4092e3474b8a11fc14a3cd77325a15491b74868ccf50480027fff6922279",
+      "sourceBytes": 2324590,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Whisking silky Goan bebinca batter-4.png",
+      "sourceSha256": "3c5a2f1ec5d0e4a810ee64e91d934412240165c912f431928dbbcbb7a074da96",
+      "sourceBytes": 2415983,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Brushing Ghee onto the Bebinca Tin-5.png",
+      "sourceSha256": "b7bb4901695e505d05a2f7acf5bee8a7953f15dfa0c67419804a3b5d560441d1",
+      "sourceBytes": 2665910,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Baking the First Bebinca Layer-7.png",
+      "sourceSha256": "a1e86e3ed8fccfb7da8b6238913fea475d878d382c8602c13d2d5558709df3c5",
+      "sourceBytes": 2291765,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Ladling caramel batter for Goan bebinca-6.png",
+      "sourceSha256": "6f85dba973dc4621222302606c476c8adfde5892aeda38bdf6801b3f8c17eb2b",
+      "sourceBytes": 2464606,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Glossy Goan Bebinca fresh from the oven-3.png",
+      "sourceSha256": "aada4feced84e6ab8f22b8ff887de250637f63f4155e936e3d2f3737b86d3fdf",
+      "sourceBytes": 2541656,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Slicing a Festive Goan Bebinca-9.png",
+      "sourceSha256": "7e019f6d173483b30a3de106d38286ae9e090fc724d9fb6249f4cf4b8675d709",
+      "sourceBytes": 2822746,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Layered Goan Bebinca on Ivory Plate-10.png",
+      "sourceSha256": "08596869d2bc917fb714d7d54858385433e9a90610883da97a6461a6be5651f9",
+      "sourceBytes": 2532641,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

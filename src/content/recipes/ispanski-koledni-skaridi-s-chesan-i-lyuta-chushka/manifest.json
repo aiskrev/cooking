@@ -1,0 +1,96 @@
+{
+  "slug": "ispanski-koledni-skaridi-s-chesan-i-lyuta-chushka",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 43",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Gambas al Ajillo Mise en Place-1.png",
+      "sourceSha256": "f99909c88c5c3388f1adf0555c14b715f70ff726419776695e5180d2b05ec570",
+      "sourceBytes": 3101243,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Precision garlic slicing for Spanish tapas-4.png",
+      "sourceSha256": "8005473ff3146ca1c39edef88fd231f64494260a94883e9dd67bfdb17e601e00",
+      "sourceBytes": 2383381,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Precision slicing Spanish guindilla-6.png",
+      "sourceSha256": "556aaddc54311ad1f0fe01275d1e47cf6451570659c4e2487da5b51fd490205b",
+      "sourceBytes": 2423989,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Chef prepares gambas al ajillo-10.png",
+      "sourceSha256": "426c660e3462aa095e845b481eaa691187709756ce299846658010b38f3191ea",
+      "sourceBytes": 2406415,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Olive Oil Warming in Spanish Cazuela-5.png",
+      "sourceSha256": "f1e004e7d79ee557eff273429b188cf4ac368dfad202cc524056a3a94cca84e6",
+      "sourceBytes": 2410780,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Garlic and guindilla infusing oil-9.png",
+      "sourceSha256": "240f8b6702e247f765b661e2a3e441a8ea844d934e77c75719700fbb63f3072f",
+      "sourceBytes": 2700543,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Raw prawns entering garlic guindilla oil-3.png",
+      "sourceSha256": "baefb020975e4534204fd6f7dcbf9513321d9068a7248c164436ebeca31d4ca5",
+      "sourceBytes": 2610949,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Garlic prawns sizzling in a cazuela-8.png",
+      "sourceSha256": "af23f4d95a11da75dffa29dbbf22bafac88b00f637cb5c9d6c72597f12e597dc",
+      "sourceBytes": 2575957,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Sea Salt Finishing for Garlic Prawns-7.png",
+      "sourceSha256": "9135b295bfd93339868dbc88e8895a178899f31fe7852ef936148dc05eaa8ef3",
+      "sourceBytes": 2451975,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Festive gambas al ajillo in cazuela-2.png",
+      "sourceSha256": "ed3f69770680d661998b01f68964d19b0c0a53b95b8a3daa823d8db5fa313325",
+      "sourceBytes": 2632530,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

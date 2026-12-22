@@ -1,0 +1,96 @@
+{
+  "slug": "italianski-koledni-tortelini-v-bulon-ot-kapon",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 85",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Tortellini in brodo mise en place-5.png",
+      "sourceSha256": "07c13a68683df88ca12e81b550b4114ea11eef6a89c8a51ee794fcf0166e4e3f",
+      "sourceBytes": 2911053,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Capon broth in winter light-3.png",
+      "sourceSha256": "fa894b20e2b4ae7bf55c5ca92cf679e2fc21a1f052d87a6212c077339a70b9cb",
+      "sourceBytes": 2416516,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Golden capon broth, gently strained-9.png",
+      "sourceSha256": "f7bc538172926df43199b2c9ca64d58f6d8ccb953315e02edb5c927d11e0ceb6",
+      "sourceBytes": 2357572,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Kneading golden pasta dough-1.png",
+      "sourceSha256": "23e283e98328d1938c2d5a4a44416a038170235e8074282c11ad50f1c0979290",
+      "sourceBytes": 2423025,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Wrapped golden pasta dough-8.png",
+      "sourceSha256": "78a4028a75b5a39db8cacd71c9384e5b01aa15b22ae1413e3fc1291ed7c05c63",
+      "sourceBytes": 2109960,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Lifting a Silky Golden Pasta Sheet-10.png",
+      "sourceSha256": "00c6cbcc19085af9150331aba011d1e93fbe01a34c6a2eb4dad7fddbf9082093",
+      "sourceBytes": 2229892,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Final Parmigiano fold for tortellini filling-6.png",
+      "sourceSha256": "93e8933425f38ad4192fe2c8eb94cacc64ea662f54d4c9cc093793ebb602c05c",
+      "sourceBytes": 2551860,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Hand-shaped miniature Bolognese tortellini-4.png",
+      "sourceSha256": "0973c318bc53c5b1918e5a640b9949213702e6670033bf915bafb94d74219969",
+      "sourceBytes": 2365238,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Golden tortellini in capon broth-7.png",
+      "sourceSha256": "b6c05caf0edd95dc290876651f343f91516636367f8b6482f8e9f40f19f3bd59",
+      "sourceBytes": 2331499,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Christmas Tortellini in Golden Consommé-2.png",
+      "sourceSha256": "3c0a7756959f74eda62ef6001538def7889e9956d53508b3926db40f4ff0728f",
+      "sourceBytes": 2126720,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

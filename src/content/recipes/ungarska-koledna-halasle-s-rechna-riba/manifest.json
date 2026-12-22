@@ -1,0 +1,96 @@
+{
+  "slug": "ungarska-koledna-halasle-s-rechna-riba",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 70",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Raw ingredients for Hungarian Halászlé-4.png",
+      "sourceSha256": "9da06f1aa64e448fa737772e09dae0bbac5c7f98667a090384b81c4d10ce7fd2",
+      "sourceBytes": 2726504,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Preparing Carp for Hungarian Halászlé-10.png",
+      "sourceSha256": "f13e205e10cb52f62afec8e8ed97ca66ac2c932b15f51179af398f63db0c05b0",
+      "sourceBytes": 2472224,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Preparing Carp Bones for Hungarian Fish Soup-2.png",
+      "sourceSha256": "e8014a93613d609e1cc138776c0a130c5fad6d604890072d8957700c100c54c6",
+      "sourceBytes": 2872041,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Dicing Onions and Slicing Hot Peppers-7.png",
+      "sourceSha256": "1ae8a1d568ebe94f6a8d3ea75da1d0aeaf9cfea5c65a5691041d38ad848c0a92",
+      "sourceBytes": 2193363,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Halászlé base_ softening onions and peppers-1.png",
+      "sourceSha256": "2dd4e2b74526616ca120f4c0dc3a0058f692ecf4fc900961788d421a05280375",
+      "sourceBytes": 2373419,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Simmering Hungarian carp stock-9.png",
+      "sourceSha256": "9070be8b6000de1cc017171891a77ac4c27ae85dd3a421394920b33e268d1b94",
+      "sourceBytes": 2342005,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Paprika blooms in Hungarian fish stock-6.png",
+      "sourceSha256": "a96ef564bccfc933fec1263892bc5b04100c7ab124a11e40da4c150645308a80",
+      "sourceBytes": 2307104,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Gently Simmering Hungarian Halászlé-3.png",
+      "sourceSha256": "e226a50e954fa9ee3afb34b9908078db34714ead24d26b1af7105b0b94fa6aa7",
+      "sourceBytes": 2240165,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Final Taste of Hungarian Fish Soup-5.png",
+      "sourceSha256": "94ff712164b5a4fb1774ba3d879e72f368e85426dacb566b770f56b84409a02e",
+      "sourceBytes": 2162242,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Traditional Hungarian Halászlé with Carp Steaks-8.png",
+      "sourceSha256": "ca25f9576f7b560a9e5b90a5df076c4ec594c38ee785a607c295b8d61f28fa65",
+      "sourceBytes": 2238936,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

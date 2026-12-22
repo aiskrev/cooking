@@ -1,0 +1,96 @@
+{
+  "slug": "nemski-koleden-shtolen-po-drezdenski-s-martsipan",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 79",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Dresdner Christstollen mise en place-2.png",
+      "sourceSha256": "7b2b3d9bf8e9cf28721980b944f05d208d72f7418b53e34903f393840fdd03ab",
+      "sourceBytes": 2986269,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Raisins Soaking in Dark Amber Rum-5.png",
+      "sourceSha256": "e78712061e76eb8af2fa0f2789874057531abc6d31e35168e1a50e8341c06c8b",
+      "sourceBytes": 2697376,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Butter-enriched dough in the spiral mixer-8.png",
+      "sourceSha256": "19e9099ee80186803804c6ad30d94a5d3af9e99dd7d274924d2d675a29313e83",
+      "sourceBytes": 2207493,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Folding fruit and almonds into stollen dough-1.png",
+      "sourceSha256": "b392b1a065926c9d7926867a67b0d1525cc9f155015f3277c8b7907a6009f3cb",
+      "sourceBytes": 2671544,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Rolling marzipan beside fruit-studded dough-10.png",
+      "sourceSha256": "f54f0b1af7837581cfe36427881c73830147d6ba78594d8c66bb6b807c5b805b",
+      "sourceBytes": 2758133,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Shaping marzipan-filled Stollen dough-9.png",
+      "sourceSha256": "4ee8395aa491c5b8d9c8c0a1c07b6f0bb78a3a1a66b12910104d59d6c36c495b",
+      "sourceBytes": 2762080,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Proofed fruit-studded marzipan stollen-7.png",
+      "sourceSha256": "dd262df703aca6c60a739a97364e5126a914d32a9dc8b94562120ba9d553bcf1",
+      "sourceBytes": 2707779,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Golden Christstollen in the Bakery Oven-3.png",
+      "sourceSha256": "64a9bf8b00cc980ed323135ec90f4c0a9943045a1a3f6df54412b4c7721052c4",
+      "sourceBytes": 2339750,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Butter-Brushed Stollen with Sugar Dust-4.png",
+      "sourceSha256": "93f04331bfd3d9592b3b35ad99eb917bd5f5f9b97d1040a422d95d36c1e9da67",
+      "sourceBytes": 2793724,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Dresdner Marzipan Christstollen, Snowy and Sliced-6.png",
+      "sourceSha256": "247677a07f2910853e335976dcdcf668f3ce8524418d52adacd72b00f5ba2ea8",
+      "sourceBytes": 2726808,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

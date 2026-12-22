@@ -1,0 +1,96 @@
+{
+  "slug": "italianski-koledni-lingvini-s-midi-vongole",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 44",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Linguine alle Vongole Mise en Place-1.png",
+      "sourceSha256": "c35a110a4d625b827b39f359add8c3a6d7b50188eb431b1449ed78a8a9627a48",
+      "sourceBytes": 2733611,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Chef Rinsing Fresh Vongole Clams-4.png",
+      "sourceSha256": "7edf26ebd0a281baa41a918d9147aa991d549e54093b4c07ee2a876aefab43d8",
+      "sourceBytes": 2637472,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Garlic Slicing for Linguine Alle Vongole-2.png",
+      "sourceSha256": "8c64d392664111a4ecb4e92d407f4af4d6d4bdbf444978be1dffd8e3557ab7e7",
+      "sourceBytes": 2215792,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Chef Mincing Fresh Italian Parsley-7.png",
+      "sourceSha256": "44c77f52bf45f5c01f9bad5ba4cebe5fa74d0d0280b478fccbc24424b3731750",
+      "sourceBytes": 2162685,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Linguine Cooking in Salted Boiling Water-5.png",
+      "sourceSha256": "ec5213dc7a7efe55a18a122d9af8ed9db1f705253afd7dc1c8ca0f30027c2d12",
+      "sourceBytes": 2484370,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Steaming Vongole in White Wine-8.png",
+      "sourceSha256": "bdc9db1a61a435b0f8293dd7417e92d0ac41d6782d3861a21b9eae557bab0e9d",
+      "sourceBytes": 2557074,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Chef strains golden clam liquor-6.png",
+      "sourceSha256": "9b6d767d9da51750d9b591788b0577c43d02829a362d31ba5c37228ec5af9010",
+      "sourceBytes": 2504282,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Glossy clam emulsion in the pan-10.png",
+      "sourceSha256": "146e35ae99839d11cd88a39bc730911b479c2188b2fd134e6e33a2fdcd7fe19f",
+      "sourceBytes": 2660851,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Chef Tossing Linguine alle Vongole-9.png",
+      "sourceSha256": "391edab1757b24c8992fc8cec4bd916273c33ed6f8a3ae092c668ecbac28252b",
+      "sourceBytes": 2300839,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Refined Christmas Linguine alle Vongole-3.png",
+      "sourceSha256": "71a1c0d41321092feb5c45dcc8cfa63e5946ac1164a08d4df237fad033830c4c",
+      "sourceBytes": 2072349,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

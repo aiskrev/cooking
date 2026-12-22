@@ -1,0 +1,96 @@
+{
+  "slug": "kostarikanski-koleden-tamal-sas-svinsko",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 56",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Costa Rican Christmas tamal ingredients-7.png",
+      "sourceSha256": "6fa21c3a0a2b97f637b5167ba4fc9f45556d6e34d89db7828cc62cfbb6bbf2d2",
+      "sourceBytes": 2732168,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Preparing pork for Costa Rican tamales-3.png",
+      "sourceSha256": "20ffdce418ce8e4096afe693760c26ff3e3c30214c288ac58f2a9a219578c839",
+      "sourceBytes": 2044855,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Pork simmering for Costa Rican tamales-9.png",
+      "sourceSha256": "9bcad143b91171a7dd73f2f1d64d1eab0dedf8682a5014c2423a7d0f5edc8ba4",
+      "sourceBytes": 2317271,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Costa Rican tamal vegetable prep-4.png",
+      "sourceSha256": "a2b7f3432e329d1328d8211a8be3437c53ec630e4389acfe09cfaa4b15a05637",
+      "sourceBytes": 2273295,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Chef fluffing rice for Christmas tamales-2.png",
+      "sourceSha256": "0e3063042fcb9541d0dd7b0afe2c8b35f54269d2bcccd57b2d9b2c09cd611432",
+      "sourceBytes": 1970621,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Chef stirring Costa Rican tamal masa-8.png",
+      "sourceSha256": "26465ef7d714265b48491cb70d0ad1c413276a9d72a4b5bbdf80a49057b28943",
+      "sourceBytes": 2188697,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Softening Banana Leaves for Costa Rican Tamales-1.png",
+      "sourceSha256": "b437d3e5ea644bab2625ea8c1a964cdf000aaeed9f4b9a2a6b4484fa3f85fd23",
+      "sourceBytes": 2259012,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Costa Rican Christmas tamal assembly-6.png",
+      "sourceSha256": "954c8ffda5f5bbbed61192f64f5c4677f770373a55ab67b00d6cc2781c7617cb",
+      "sourceBytes": 2243643,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Costa Rican tamales simmering in banana leaves-10.png",
+      "sourceSha256": "a7850fd46419854ce987072c23e9cbb343db8faff115968a39de81ade19e28df",
+      "sourceBytes": 2127838,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Costa Rican Christmas Tamal-5.png",
+      "sourceSha256": "2452989878c2ad36381d94b037c85639669f27a48550f7b17c23617216b94137",
+      "sourceBytes": 2050622,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

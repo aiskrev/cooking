@@ -1,0 +1,96 @@
+{
+  "slug": "datska-koledna-marinovana-heringa-s-razhen-hlyab",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 45",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Danish Christmas Herring Mise en Place-5.png",
+      "sourceSha256": "39898a6aa8fb20eccd93d86f89423db1b99defa9e1f780d6c28fa29529038f00",
+      "sourceBytes": 3138868,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Measured pickling spices for Danish julesild-4.png",
+      "sourceSha256": "4f2e4971c74f7e1a88044db7144c4241c0bc166398772f39cd9418ebb9f4400b",
+      "sourceBytes": 2710652,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Amber Nordic pickling marinade-7.png",
+      "sourceSha256": "fac3d8a99f0d339e0b6b824a733ff90d5fda8acf7ce97b6de6896c7530d2f3f9",
+      "sourceBytes": 2296495,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Precision slicing of Danish cured herring-2.png",
+      "sourceSha256": "b69312999bd85bf56f3a816737044edba9b6c0af83610b3186b950e45e50335a",
+      "sourceBytes": 2391521,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Nordic Christmas Onion Rings-3.png",
+      "sourceSha256": "a75aba1ee167c29b5e975e1443615ea3a341a4ff5f00e2ffbc61a6e0b7741d0e",
+      "sourceBytes": 2155026,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Chef Prepares Festive Pickled Herring-10.png",
+      "sourceSha256": "dfeb24c268242873929b0a8f7f84766b0a0f3ada2b6cfc82356c53366ea845a0",
+      "sourceBytes": 2443938,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Chilled Julesild with Onion and Spices-8.png",
+      "sourceSha256": "89254af912e26cdd73f6ed7dd162acc4fbba43adb574c03e7b653ea205549156",
+      "sourceBytes": 2275705,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Slicing Danish Rugbrød for Julesild-6.png",
+      "sourceSha256": "527cce877495f95bf3c4ac5a65f68bc238e8f5a3b41eba74b507e372b8c89a60",
+      "sourceBytes": 2440922,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Final garnishes for Danish pickled herring-9.png",
+      "sourceSha256": "dc6bbeef9bab7e74917e869ea82d49814c0be43720621ad3cd7c0803c5d294bc",
+      "sourceBytes": 2487865,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Danish Christmas Herring on Rye-1.png",
+      "sourceSha256": "52eabfaa07f5d43998354a732dfbbc99f385d47b424f15fc0ba185c2eac939d7",
+      "sourceBytes": 2454197,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

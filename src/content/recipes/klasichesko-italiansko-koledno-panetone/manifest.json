@@ -1,0 +1,96 @@
+{
+  "slug": "klasichesko-italiansko-koledno-panetone",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 80",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Classic panettone ingredient mise en place-1.png",
+      "sourceSha256": "3ab8a8321809886733e1502bdee8790af1651188f6cfe88e4ecec59d572887c5",
+      "sourceBytes": 2768156,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Risen stiff lievito madre starter-2.png",
+      "sourceSha256": "9f2af52b3bc562e657bc2e8270ffbae7ae9d873e0b5c19ef2f7c0ca7d4fcd5d7",
+      "sourceBytes": 2151939,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Primo impasto_ glossy panettone dough-3.png",
+      "sourceSha256": "5dbecb6f20591a54cd89bb4da8c61d2782980914e220147b5aba39f26caccecc",
+      "sourceBytes": 2167062,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Stretching Panettone Dough to Windowpane-4.png",
+      "sourceSha256": "63482a64342b72a03376911adfdee057137468e7cfa90b3dc4e6b47eb41259a2",
+      "sourceBytes": 2175199,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Folding candied orange and raisins into dough-5.png",
+      "sourceSha256": "4dad713d19610b12755334386f2d10ee7d03ca1a22423e09f8408f2973b7b0cc",
+      "sourceBytes": 2399270,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Pirlatura_ shaping a golden panettone dough-10.png",
+      "sourceSha256": "4f65519491e05284aa4f4066cce8b4c5c69cde69aecfac00decf0265fbf3d591",
+      "sourceBytes": 2165306,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Panettone in Final Proof-9.png",
+      "sourceSha256": "8241782b59abf1bff10779d9a3231bee3fe8e21d570f96da48887d91b25dffc9",
+      "sourceBytes": 2378365,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Panettone Rising in the Bakery Oven-7.png",
+      "sourceSha256": "0afb33651721f6c4692395e840b558780a178c2ffe947c7f6f213c3c23ccb437",
+      "sourceBytes": 2314354,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Inverted Panettone Cooling Between Racks-8.png",
+      "sourceSha256": "204a6f0eb922a2f5fc7bb6a2042dca7d71d50de9a9a481db6e7957e18c6dffe7",
+      "sourceBytes": 2186278,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Golden Panettone, Sliced and Plated-6.png",
+      "sourceSha256": "f9c1dd41c229bac39224a16d287efb606fe4ebbd6414f40a401ea122de8ea69b",
+      "sourceBytes": 2767506,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

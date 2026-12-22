@@ -1,0 +1,96 @@
+{
+  "slug": "gvatemalski-koledni-tamales-kolorados",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 57",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Mise en place for Guatemalan tamales-10.png",
+      "sourceSha256": "1305579f9f148bc645b3e2238632d2e776ee8a1a87d6042ce6064b81d7934231",
+      "sourceBytes": 2647318,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Dicing pork shoulder for tamales-4.png",
+      "sourceSha256": "bbba9bb3a2e2f8cdfb2bd3887549c024c648b790bf09ea20d1c672a539bb3aa8",
+      "sourceBytes": 2273995,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Charred Tomatoes and Peppers on Comal-2.png",
+      "sourceSha256": "fe997ef0fafdf0a6e36743cecfc7baaa509a4c9371446cbfe94496656f678cee",
+      "sourceBytes": 2276029,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Chef stirs deep-red Guatemalan recado rojo-6.png",
+      "sourceSha256": "175c169df2e5d40b600e6a4a5a74ca58c14d8086527adb79d7166fc459f60caf",
+      "sourceBytes": 2414284,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Preparing silky masa for tamales-9.png",
+      "sourceSha256": "a9eda5e9ebe361c5f9175060edd3ab38fc791628613279d54eef36587a6210af",
+      "sourceBytes": 2153524,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Softening Banana Leaves for Tamales-5.png",
+      "sourceSha256": "2ed6f349c24f824964d8d325edaeabd87da47733bc5b54b1000266a66a617148",
+      "sourceBytes": 2218226,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Chef Spreads Corn Masa on Banana Leaf-8.png",
+      "sourceSha256": "38c5d30d899b1171db7bf17ff3a3ab476262d4bd005dc86f8606e0adb8cc7e22",
+      "sourceBytes": 2218129,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Guatemalan Tamale Filling on Banana Leaf-7.png",
+      "sourceSha256": "d28f9540f380bd6ee60f8afd7ae7f6a6c782986999e94e373fa4955d253b42df",
+      "sourceBytes": 2306053,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Final Guatemalan tamale on the steamer-3.png",
+      "sourceSha256": "ce82ec9d71fddac01e88ea8bb36b9d9c4b57cc7ebbfa2ece5c2a0a59c6f46505",
+      "sourceBytes": 2353370,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Refined Guatemalan tamal colorado plating-1.png",
+      "sourceSha256": "2908da85fa7a2cf5f7c5d0d3e282596f8dea4336d2d0944b24dc5a19571cc87e",
+      "sourceBytes": 2555462,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

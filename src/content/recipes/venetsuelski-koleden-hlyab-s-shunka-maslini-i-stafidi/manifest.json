@@ -1,0 +1,96 @@
+{
+  "slug": "venetsuelski-koleden-hlyab-s-shunka-maslini-i-stafidi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 62",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Venezuelan Pan de Jamón Ingredients-4.png",
+      "sourceSha256": "e39feea1625d64c268e53a8c09b3dbff87a56ca09a653b8c02080ed924f5c71b",
+      "sourceBytes": 2728445,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Hands kneading Venezuelan Christmas bread dough-2.png",
+      "sourceSha256": "00be699741b0c461efa3d4c0e9da080d755960c14a29b9d713ba65ea368c5b22",
+      "sourceBytes": 2421681,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Artisan Venezuelan Pan de Jamón Dough-5.png",
+      "sourceSha256": "e4d20f227da96ce897c43f6c179037c93adc338f7ae8afa88dad1695a8a22403",
+      "sourceBytes": 2665522,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Venezuelan Pan de Jamón Dough Rising-6.png",
+      "sourceSha256": "d707c6ead131bf4a608bf8869d28755850290fe5127741976c9e65ccdd9daf09",
+      "sourceBytes": 2351646,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Rolling Venezuelan Pan de Jamón Dough-9.png",
+      "sourceSha256": "cdd593115b009922d6e0a10b23462d1574128045d76dacb68bac3b7ce7260fb0",
+      "sourceBytes": 2417372,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Traditional Venezuelan Pan de Jamón-3.png",
+      "sourceSha256": "02fd3a35fa2b45adefcf7afead3ee1982f37424b26eb21645fda130844135d48",
+      "sourceBytes": 2746493,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Rolling Venezuelan Pan de Jamón-7.png",
+      "sourceSha256": "27e8846d955a62e7aa608bccbe0d63f56b52a976603dc30a9f688c58b3059f78",
+      "sourceBytes": 2366161,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Egg-washed Venezuelan pan de jamón-8.png",
+      "sourceSha256": "903d239f784ec9cfecf6e947b4efb4739c138a71d2746f804b000ed5d9a48199",
+      "sourceBytes": 2113239,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Golden Venezuelan Pan de Jamón Loaf-10.png",
+      "sourceSha256": "13a095deab4821ef70053a1e30585c9efeccf3e58f134ef0e62e6fd80c031f70",
+      "sourceBytes": 2388013,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Artisan Venezuelan Pan de Jamón-1.png",
+      "sourceSha256": "842078c5bc65d8289eb82b26d179bc6be0150fdd1b09027ef4fc3c3cd789b714",
+      "sourceBytes": 2673612,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

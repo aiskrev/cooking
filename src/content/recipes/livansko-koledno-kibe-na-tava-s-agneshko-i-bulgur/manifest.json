@@ -1,0 +1,96 @@
+{
+  "slug": "livansko-koledno-kibe-na-tava-s-agneshko-i-bulgur",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 47",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Festive Lebanese Kibbeh Mise en Place-5.png",
+      "sourceSha256": "196d6f98ef566b89cb0a695a81558b35bcfa73e6b8758b5f996b018f4a12c37c",
+      "sourceBytes": 2687997,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Soaking fine bulgur for Lebanese kibbeh-3.png",
+      "sourceSha256": "2bc6e2cf9cb98c0283c2aeec1b611a23e57bdb1a91b56e2d709c8734df3371da",
+      "sourceBytes": 2611294,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Kneading Lebanese Christmas Kibbeh Shell-8.png",
+      "sourceSha256": "923a22081c9e10ac8bc11bf488a8fdad8dcb51238956e17e36d34e608b6e73f1",
+      "sourceBytes": 2702441,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Sizzling Lebanese Kibbeh Filling with Pine Nuts-9.png",
+      "sourceSha256": "6d27e225c45105ffc11d7f8048cf3b8ac1c08ea5d6e92aafbdab132fd2ca299a",
+      "sourceBytes": 2755724,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Lebanese Christmas Kibbeh Preparation-7.png",
+      "sourceSha256": "38c0f16da11a6f5fce0430665a42011226f51e482de041bd2b6351aace8a93bc",
+      "sourceBytes": 2573130,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Preparing Lebanese Christmas Kibbeh Bil Sanieh-1.png",
+      "sourceSha256": "b889d7de93366e689dda211f62e62c925311735903b9913fc43f533b6893d253",
+      "sourceBytes": 2422413,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Layering Lebanese Kibbeh with Lamb Filling-10.png",
+      "sourceSha256": "9f668116dafe968c2c12dd677052ed123829157b57ab44b4bf844aefcb4f3833",
+      "sourceBytes": 2880022,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Crafting Lebanese Christmas Kibbeh-6.png",
+      "sourceSha256": "37e40ce4936e22b14021bb4f7b7fc2a1234abffcd3b9bd97efa8db0f7541ad20",
+      "sourceBytes": 2628591,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Golden diamond-scored Lebanese kibbeh-4.png",
+      "sourceSha256": "5e691ca9dc2363f5aebbcdd9891eb780be1b25760cafa517ba1b8bd22072117b",
+      "sourceBytes": 3048697,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Festive Lebanese Kibbeh bil Sanieh-2.png",
+      "sourceSha256": "552c429a24ced58d27b1d92f1e27670ef69e1898b5b94493756230dc3e7365b5",
+      "sourceBytes": 2391100,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

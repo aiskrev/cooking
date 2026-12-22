@@ -1,0 +1,96 @@
+{
+  "slug": "frensko-koledno-shokoladovo-panche-s-leshnikovo-praline",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 81",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Chocolate Bûche Mise en Place.png",
+      "sourceSha256": "9095f6d4ae3695c0ecbb35a98761df1b71baa8191b946c8b7235f6b51587aa08",
+      "sourceBytes": 2651977,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Silky Hazelnut Praliné in the Food Processor-9.png",
+      "sourceSha256": "a9a1b36f7a28d4269ac7ce35271d5fce8b058db34af4894e349a725815526e0f",
+      "sourceBytes": 2436445,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Fresh cocoa sponge sheet with precise cut-4.png",
+      "sourceSha256": "5d716ec7ec415916a3e32c94a794549cc075d3e2f3717035317ba60e03df527d",
+      "sourceBytes": 2827191,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Hazelnut praline crunch on chocolate sponge-10.png",
+      "sourceSha256": "b64140f4e5f768b9c40d2d11c7889a59c8fd0551f1c1d58b7095c6b0bd47c8f4",
+      "sourceBytes": 2486867,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Folding airy chocolate mousse by hand-5.png",
+      "sourceSha256": "6450c6c3ebf6e6e96adfb670187a6da58ec4fa666fd2fa3397373215821842b1",
+      "sourceBytes": 2359674,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Chocolate bûche assembly with praline crunch-6.png",
+      "sourceSha256": "b3cdebbba32c138fb0e67cbba997c3dd576c6a93302fea7c1c25ea4e2471329c",
+      "sourceBytes": 2193010,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Frozen chocolate bûche on cooling rack-3.png",
+      "sourceSha256": "0c4afa8d864900352f608de6202e69336cb656817cfba44875a0f66c31cab2d9",
+      "sourceBytes": 2687280,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Glazing a dark chocolate bûche-2.png",
+      "sourceSha256": "e48e1d1ba215371f66f9e420c819bb22d85170a690db798d0ea61deec6c48c48",
+      "sourceBytes": 2254403,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Glossy chocolate bûche with hazelnuts-7.png",
+      "sourceSha256": "bce7b58a7e5bb7a75b548db09580840f2de7166f648f77b3497edc77d203021e",
+      "sourceBytes": 2000217,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Mirror-glazed chocolate bûche with hazelnut-8.png",
+      "sourceSha256": "a21b49207ca3ac4ed07923edca4d10b99dfdb68e0b308044171b457ac88d715d",
+      "sourceBytes": 2253117,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

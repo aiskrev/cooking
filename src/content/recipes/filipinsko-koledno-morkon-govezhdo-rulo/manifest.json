@@ -1,0 +1,96 @@
+{
+  "slug": "filipinsko-koledno-morkon-govezhdo-rulo",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 51",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Filipino morcon mise en place-8.png",
+      "sourceSha256": "3a51f26fe52f13ecb891a71528af672a55921a2d9f38d3687c3166ee98209409",
+      "sourceBytes": 2922746,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Preparing Beef for Filipino Morcon-3.png",
+      "sourceSha256": "d41d7bed496b7cc8ebdbcb29a3ef139da24e601f65493fb4d4a99441cd409fc5",
+      "sourceBytes": 2198159,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Morcon prep_ carrot, cucumber, chorizo-5.png",
+      "sourceSha256": "9c12ea88ae72eaa0e93cc943cdf78c3db81cef29a2aa7e27996fb29d5f69481b",
+      "sourceBytes": 2370154,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Peeled Eggs for Filipino Morcon-2.png",
+      "sourceSha256": "b095a30a5634e6bd439d98ec643d3c62e9e820e36babb67e1ecf54606ae656ec",
+      "sourceBytes": 2356309,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Morcon fillings on flattened beef-4.png",
+      "sourceSha256": "35763e188277703af986bf1bb18ffc9a86ecbe9f498dd5d09755e97637d39601",
+      "sourceBytes": 2816894,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Chef trussing a Filipino morcon roulade-1.png",
+      "sourceSha256": "cadff4db6e3d9453f844ac1895768838e686cbc88c50219de4142ae522d1d0cd",
+      "sourceBytes": 2259208,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Seared Filipino Morcon Roulade-9.png",
+      "sourceSha256": "137be04dd8189b226b39dfbf820723bf44fdb6e578d92879788ad40936ca2fad",
+      "sourceBytes": 2334863,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Filipino Morcon Braising in Tomato Sauce-10.png",
+      "sourceSha256": "bdbf557c89331f2cac0bf52d0e6e3377e85052bcae5e5f2e1bab9ab0eb8619cd",
+      "sourceBytes": 2597208,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Thick-Sliced Filipino Christmas Morcon-7.png",
+      "sourceSha256": "d24397d4256c49a8d5bbbedb85a35161440c8ceb7d3e1c14c204e70e8648d2c6",
+      "sourceBytes": 2319361,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Filipino Morcon Noche Buena Medallions-6.png",
+      "sourceSha256": "45d6df7560d64805745438991a357230642d638f79056c8aad454293077d67bd",
+      "sourceBytes": 2106508,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "balgarski-tikvenik-za-badni-vecher-s-orehi-i-kanela",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 38",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Bulgarian tikvenik ingredient flat lay-4.png",
+      "sourceSha256": "2e6608691b32a8e44a465c06422885a1bba4a37c6bcaa0cecf4d4538a6d9b23b",
+      "sourceBytes": 2843949,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Peeling Pumpkin for Traditional Tikvenik-2.png",
+      "sourceSha256": "f2c336c4250ef86f116892eb6b88ca0f7a39be3106918942159c078b956317b4",
+      "sourceBytes": 2475121,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Coarsely Grated Pumpkin for Tikvenik-3.png",
+      "sourceSha256": "ef57dabf6a36fbd6976d13d90438bcbb05a7226054b57ae9f4773965b8db6857",
+      "sourceBytes": 2580462,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Chopping walnuts for Bulgarian tikvenik-10.png",
+      "sourceSha256": "b7822cb0fa423dd040afb5d1c7bd4a90653a23ea959ec39cf412170ca9b71db4",
+      "sourceBytes": 2562651,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Seasoning the pumpkin-walnut filling-1.png",
+      "sourceSha256": "99d37ea86fbe32744b0ea672c2e8be8687edab2e77d838621c466bfb4653d6d4",
+      "sourceBytes": 2614477,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Preparing delicate filo for tikvenik-8.png",
+      "sourceSha256": "3197afe16c7013e3806e3e71a817a1961562a25c32c2cf698e78e7454a3453bb",
+      "sourceBytes": 2297476,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Spreading pumpkin filling for Bulgarian tikvenik-5.png",
+      "sourceSha256": "5aa855bd1a728f403e1b93d9aaf97f358cbb0a3fd3b911692c016c611a160add",
+      "sourceBytes": 2407955,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Rolling a traditional pumpkin filo spiral-7.png",
+      "sourceSha256": "17d43ab00d017444d399a7be6333939f1045be9d3d172a5a1699fdcd0e411ac0",
+      "sourceBytes": 2422267,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Golden Spiral Tikvenik in the Oven-9.png",
+      "sourceSha256": "b84917c49f99062f37cfbbc659750728c51f816db97f3e51ee26a13f46083a97",
+      "sourceBytes": 2341745,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Golden vegan pumpkin tikvenik slice-6.png",
+      "sourceSha256": "859501a3539555e01dcb3c859099dad124b31167ba8b844ef94c45ab04686d6e",
+      "sourceBytes": 2343819,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

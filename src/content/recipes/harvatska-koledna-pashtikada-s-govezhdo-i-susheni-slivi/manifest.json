@@ -1,0 +1,96 @@
+{
+  "slug": "harvatska-koledna-pashtikada-s-govezhdo-i-susheni-slivi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 65",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Raw ingredients for Dalmatian Pašticada-1.png",
+      "sourceSha256": "ae7c54e8690c1caace021b9d64d52d8f13f3d3d1b68a8e7397b38a33097b4abd",
+      "sourceBytes": 2993599,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Chef trimming beef for pašticada-2.png",
+      "sourceSha256": "6963c14e1a7d221d8881fe1dc2d17da018b581e11eaa078cd2f9e5cac9e7d7c4",
+      "sourceBytes": 2559073,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Raw Pašticada beef in red wine marinade-5.png",
+      "sourceSha256": "5d0e1a446ab2bd8113577a51a9221f379bfd02528733ec279c91c3a78cbfbea2",
+      "sourceBytes": 2871716,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Searing Croatian Pašticada in a Dark Skillet-9.png",
+      "sourceSha256": "7db70a2427c5a3f2445873799c256da336916b3c83da1a4ce4e8f2e1033c88a8",
+      "sourceBytes": 2577464,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Pašticada Simmering in a Dutch Oven-7.png",
+      "sourceSha256": "8f778984997352343b62e5b6b1863662a60e4ed297e1d0837c3933fb51246aac",
+      "sourceBytes": 2646566,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Red wine pašticada sauce simmering-4.png",
+      "sourceSha256": "048a623fd9a5235014a52e75992930ad1e8a9c4b723f4c6d6ef3cba996d1a813",
+      "sourceBytes": 2380754,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Handmade gnocchi for Dalmatian Pašticada-6.png",
+      "sourceSha256": "3e66aba1416ec7f38628a7aabf68104975c64cd4e0cf1a1bcf06f06bc257a7a2",
+      "sourceBytes": 2684437,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Hand-lifted gnocchi for Dalmatian pašticada-10.png",
+      "sourceSha256": "a244d031078b563ab7095b41742658914afd91f3273f99eef612d820f80d96cb",
+      "sourceBytes": 2716429,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Dalmatian Pašticada with Glossy Wine Sauce-8.png",
+      "sourceSha256": "e08546c3bf2e568ca7cdc15d36f4b181662df5148082f83422d0a4b15b3914db",
+      "sourceBytes": 2782379,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Dalmatian Christmas Pašticada with Gnocchi-3.png",
+      "sourceSha256": "3aaba31839ad5f49a8965ca591cd725a4eb29bb932e45985d9c0c1c830682a50",
+      "sourceBytes": 2265821,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

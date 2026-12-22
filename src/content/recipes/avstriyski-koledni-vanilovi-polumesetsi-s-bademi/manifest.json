@@ -1,0 +1,96 @@
+{
+  "slug": "avstriyski-koledni-vanilovi-polumesetsi-s-bademi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 75",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Austrian Vanillekipferl mise en place-1.png",
+      "sourceSha256": "81778d8795a90cadea61af33e1bb57d0ba786a94c51c72d3a22653b42f56303d",
+      "sourceBytes": 2823463,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Sifting Austrian Vanillekipferl Ingredients-2.png",
+      "sourceSha256": "1783739d7571af72eebfcc59f6d777a425db472c7f76bad9ebfc4982e61df606",
+      "sourceBytes": 2850061,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Vanillekipferl dough coming together-10.png",
+      "sourceSha256": "c81a1562d3ca988fb881948b72e0e46593a79d3fe2ca776b6373ec758470371f",
+      "sourceBytes": 2606922,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Chilled Vanillekipferl Dough on Marble-3.png",
+      "sourceSha256": "a1a6c07f5a3d63e36a26fd956d36e361142ef956145a221a7797da0d27ca2c18",
+      "sourceBytes": 2235798,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Vanillekipferl dough, neatly portioned-5.png",
+      "sourceSha256": "04149675065e6c446b8bd5f29a63293ca7189ecc6186e954dc32aeade62f2196",
+      "sourceBytes": 2389649,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Shaping Austrian Vanillekipferl Crescents-9.png",
+      "sourceSha256": "294da7cf86fc91d924ff57cc922e586f20a82c6c10ff610fd65a8e73234b3772",
+      "sourceBytes": 2496026,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Raw Austrian vanillekipferl on parchment-6.png",
+      "sourceSha256": "246994820c96478a849a2ce5e7e3a35eed08528edfdbefad7df46dc0accb1bf3",
+      "sourceBytes": 2745571,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Freshly Baked Vanillekipferl Crescents-4.png",
+      "sourceSha256": "362e1caeffa134235fc894a776e4ef522f12d0a411ff95297ab3bc3e0856000c",
+      "sourceBytes": 2667844,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Dusting warm Vanillekipferl with vanilla sugar-8.png",
+      "sourceSha256": "25fefe6f93b9df15c64b7002cc4028d9338c5a3cab600cad7683954576761bc0",
+      "sourceBytes": 2589698,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Elegant Austrian Vanillekipferl Dessert Plate-7.png",
+      "sourceSha256": "34834def0e1f7cab99924157db7379f70597402c780cf33ba69badcaa818e3cf",
+      "sourceBytes": 2562713,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

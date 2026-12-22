@@ -1,0 +1,96 @@
+{
+  "slug": "koledno-kestenovo-velute-s-manatarki-i-cheren-tryufel",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 88",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Chestnut, porcini and truffle mise en place-3.png",
+      "sourceSha256": "0613e91fdf5c3925262e44f1c3cd605d3603b9e6161c3b841bb6f3840a9b78da",
+      "sourceBytes": 2431547,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Scored chestnuts roasting in the oven-6.png",
+      "sourceSha256": "b4b6695c4c774689821f21c3c151f3276c68a9bec387a7fee1c882052c95ae60",
+      "sourceBytes": 2098771,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Chef peels warm roasted chestnuts-9.png",
+      "sourceSha256": "15b3004528dc6ce408c9df4715658e6acf9342d84539a15b01aaf4e8b7be728f",
+      "sourceBytes": 2221159,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Rehydrating porcini for chestnut velouté-4.png",
+      "sourceSha256": "051a655cdda1571086054f2928d9ff6e88b3dd417f2f6e6705bb34bf3dd8d762",
+      "sourceBytes": 2232258,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Chestnut and porcini soup base-5.png",
+      "sourceSha256": "43cc996a50e45beb7e9c499594325cb69f939941553ad2634578be170f8f5ed1",
+      "sourceBytes": 2448631,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Chestnut and porcini velouté simmering-8.png",
+      "sourceSha256": "83b2f7ae23bd60a18912bd7ca9a27f87cdd675645f3c81830e8715b6d6a7ecef",
+      "sourceBytes": 2269330,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Blending silky chestnut porcini velouté-1.png",
+      "sourceSha256": "107989b493394c54c4c92576b91201bd6e2f137e9e9f64ffc45ce0bad26cad1b",
+      "sourceBytes": 2291285,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Fine-strained silky chestnut velouté-10.png",
+      "sourceSha256": "dbf9139d90d7f50db79205489b7e88265782cb9c6c179dcf1239b162c6bed155",
+      "sourceBytes": 2318312,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Brown butter and winter truffle-7.png",
+      "sourceSha256": "ce0215c1cac7871768634517635b096b73dc154b0f44dd8fb1282b10e1c42a8d",
+      "sourceBytes": 2460561,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Christmas chestnut velouté with black truffle-2.png",
+      "sourceSha256": "9384961d77166d0967f085040fb2e5f62e0b6ae74622e98087cbe6f5c35f3ec1",
+      "sourceBytes": 2196753,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

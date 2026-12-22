@@ -1,0 +1,96 @@
+{
+  "slug": "koledno-sorpotel-ot-goa-sas-svinsko",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 53",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Goan Christmas Sorpotel Mise en Place-2.png",
+      "sourceSha256": "8200aea10d22ac23dcfcec7aa0a8c92d7d2eb0e484eaecec1b4b0fc28dcd38ab",
+      "sourceBytes": 2727585,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Soaking Kashmiri Chillies for Sorpotel-1.png",
+      "sourceSha256": "653360529ebc8d450a3360b186aed3126d5b969c3ec4af50ca07d3218869eb0c",
+      "sourceBytes": 2451303,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Crushing Crimson Sorpotel Spice Paste-8.png",
+      "sourceSha256": "888641852d6d97625a869d38eb3f3a4f7b8d43e86719002fc89a04ea740ced67",
+      "sourceBytes": 2579166,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Chef Prepares Pork for Goan Sorpotel-6.png",
+      "sourceSha256": "5542bfbc191154a6f053b5e04e47882a478acb80dc9e1f48f2e689ceecdf2354",
+      "sourceBytes": 2504623,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Goan pork gently simmering-4.png",
+      "sourceSha256": "79005d6e5a5c158c0adfa13864fcc4cdd7776248a75065a0aa5396db5e0ab94d",
+      "sourceBytes": 2236866,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Chef Dicing Cooled Pork and Liver-9.png",
+      "sourceSha256": "bf7427921be1c8f6bd2c5daf73c73b01c07728d01e0c4f85a2cb3b455557472a",
+      "sourceBytes": 2326644,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Browning pork with aromatic onions-10.png",
+      "sourceSha256": "37fc2572b91462408172b9080d6114af8b39044dedf7011c8e610d253bcac5dd",
+      "sourceBytes": 2732522,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Slow-simmered pork in Goan sorpotel sauce-7.png",
+      "sourceSha256": "320e53d9c6a0c6e5c39ebc49f1f62f12b85f7effe6aa978af101b317bb501c55",
+      "sourceBytes": 2441276,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Glossy Goan sorpotel reduction-5.png",
+      "sourceSha256": "2b48bb37b6e6fe41c1ccf63acb9e5376b6e308dddd9d1727e6d635a51d318077",
+      "sourceBytes": 2652652,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Goan Christmas Sorpotel with Sanna-3.png",
+      "sourceSha256": "debd928fcf13891f44eec7916b138874280731ea94b93c8a59a578724a5be1c2",
+      "sourceBytes": 2344782,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "koleden-tartar-ot-pecheno-tsveklo-s-hryan-i-yabalka",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 86",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Christmas beetroot tartare mise en place-5.png",
+      "sourceSha256": "bae06b44cf71c4ff5765e67d47656e0ddabf37d8756ce3134886e951b7d8edec",
+      "sourceBytes": 2530060,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Beetroots Enter the Oven-8.png",
+      "sourceSha256": "84927b2cb20df0e1fb89fac526e6f90c02e910842983d3f22043bf567389b6c8",
+      "sourceBytes": 2172711,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Peeling roasted beetroots for tartare-1.png",
+      "sourceSha256": "ab7d933c8382e31ba6e8c4417e3debe77c572aad5f213bf597e51d5764460c3b",
+      "sourceBytes": 2333270,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Precise Roasted Beetroot Dice-4.png",
+      "sourceSha256": "9cb50b78fb1d1d56058b9369d7436b34fe799cd6e87bb8a5ce117d6cbb9eee8d",
+      "sourceBytes": 2309126,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Precise Granny Smith Apple Brunoise-2.png",
+      "sourceSha256": "aad4c6336f0db26db79ce192f43cf9a6aa48dcbae92b15649d8e0fe9e87b22ce",
+      "sourceBytes": 2258153,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Toasted walnuts for beetroot tartare-6.png",
+      "sourceSha256": "f1e53ea528bec360a8b81efa70c461c26f7b0446d7b75af188fca09ccdec0487",
+      "sourceBytes": 2114512,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Chef whisking horseradish cream-10.png",
+      "sourceSha256": "9d98ed7dd332007d5adb839647a5343351e77b1369d520621eb4ff711999b6cb",
+      "sourceBytes": 2402366,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Chef Folding Beetroot, Apple, and Walnut Tartare-9.png",
+      "sourceSha256": "6adb148728de29ae575f3cf0a5d4d0cd99ee7ba3413b9d664761c32c1caea665",
+      "sourceBytes": 2489471,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Shaping beetroot tartare with horseradish-7.png",
+      "sourceSha256": "9b7bd1264eaa65fda7fee99ef0c7c37b91219370f60828c7d3803b2ea8a8afff",
+      "sourceBytes": 2266703,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Beetroot Tartare with Apple, Walnut and Horseradish-3.png",
+      "sourceSha256": "8ba432b5066f5ff6f4e51b3687a3782166feaf96fbd394f4b8ef116a079163fb",
+      "sourceBytes": 1980043,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

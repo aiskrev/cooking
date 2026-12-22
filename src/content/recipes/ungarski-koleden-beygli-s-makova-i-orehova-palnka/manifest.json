@@ -1,0 +1,96 @@
+{
+  "slug": "ungarski-koleden-beygli-s-makova-i-orehova-palnka",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 31",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Hungarian Bejgli Mise en Place-1.png",
+      "sourceSha256": "0aaf8874c210f742284a19f0e01d53a6e5dd548c9a491fb0cee2621677273bc2",
+      "sourceBytes": 2449776,
+      "sourceSize": "1536x1024",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Preparing buttery Hungarian Bejgli dough-7.png",
+      "sourceSha256": "ff75c02541acdfd17164685bfde50bb17203fd8d4fcf3dcce304ea41c4b2e23c",
+      "sourceBytes": 2344771,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Four Wrapped Bejgli Dough Portions-6.png",
+      "sourceSha256": "abbe4a46820bc5a30c9d5bdfcc1572bdb2c3372107f78b9be8967b6e8da7440d",
+      "sourceBytes": 2154166,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Stirring Hungarian Bejgli Poppy Seed Filling-3.png",
+      "sourceSha256": "90f9651de18d5a242d9d4233d337649ea9a82a03ca1124004f28216953ee938d",
+      "sourceBytes": 2579000,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Stirring Hungarian Bejgli Walnut Filling-9.png",
+      "sourceSha256": "9dbd4b42ce7579e856afef3da74880e717e7d7777bc7cc72487a1ed9fa9d8e73",
+      "sourceBytes": 2722460,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Rolling Chilled Dough for Hungarian Bejgli-2.png",
+      "sourceSha256": "b0a1ef0783fe90cb83693fa3cedc98360016472032a4f7bc210620fc3a319c60",
+      "sourceBytes": 2328755,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Poppy and walnut Bejgli dough-4.png",
+      "sourceSha256": "d41dffac607527ab520c3aa3ba5efc99bc966d7ecaf18e7c03173c586ba0e8a8",
+      "sourceBytes": 2756690,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Rolling Hungarian Bejgli Logs-10.png",
+      "sourceSha256": "4ad0505ea2985c02c9c16f57c46a9da55929bbb8e4db49945945ecac781f709b",
+      "sourceBytes": 2486097,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Oven-baked marbled Hungarian bejgli-8.png",
+      "sourceSha256": "5321db164c1651fd34defb4581aab352116280bf2751ebe6655d4a765c77a4a4",
+      "sourceBytes": 2594944,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Hungarian Christmas bejgli, poppy and walnut spirals-5.png",
+      "sourceSha256": "0e3428244bc42d54800172b25c91c793dd7ba7fd6c4d2d22c33784e01e2a4942",
+      "sourceBytes": 2857465,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

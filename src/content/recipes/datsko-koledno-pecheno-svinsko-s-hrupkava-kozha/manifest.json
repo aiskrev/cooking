@@ -1,0 +1,96 @@
+{
+  "slug": "datsko-koledno-pecheno-svinsko-s-hrupkava-kozha",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 68",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Danish Flæskesteg Mise en Place-1.png",
+      "sourceSha256": "2ad7983d1966b6d98f6c6445c7d896dacd3d8b37068382a44ef3fa0bf5397af0",
+      "sourceBytes": 2574045,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Preparing a Danish Christmas pork roast-5.png",
+      "sourceSha256": "de79941a1bf2ed667b413a06b8444ade1c59f98150cd853ff4cdd320f4ddcf4f",
+      "sourceBytes": 2272576,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Scoring Danish Christmas Pork Rind-4.png",
+      "sourceSha256": "927f2b64bd8db5732470c7d3b72078678c08bf54955a472d2c26fcbbd776a10e",
+      "sourceBytes": 2548197,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Salting the Danish Christmas Flæskesteg-7.png",
+      "sourceSha256": "3074ef7ccbbd37ac088b2d494884cd1e734c582b4ad3cc3b2ff30e54b94b3520",
+      "sourceBytes": 2317536,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Early-Roasted Danish Pork with Bay Leaves-9.png",
+      "sourceSha256": "174f9ee0815448ba6aafa880cf697109b8dd9d95e8c4c57e7e0350228ca851c7",
+      "sourceBytes": 2387583,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Danish potatoes draining for caramelization-2.png",
+      "sourceSha256": "75df563cfcb5ee6442b340478862500930102a701c08b5cd75c10ac16f231bc3",
+      "sourceBytes": 2553437,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Golden Danish Christmas Potatoes-3.png",
+      "sourceSha256": "fe8507817ffe8d0224663969c4160818da3f72f9c598d647f2297bcfeccb0563",
+      "sourceBytes": 2537439,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Golden Danish pork crackling-8.png",
+      "sourceSha256": "549f7e3b846d2ac957d13073f0e63ccd58862b86c9c75a688174e4688398ca26",
+      "sourceBytes": 2732168,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Slicing Crisp Danish Christmas Roast-6.png",
+      "sourceSha256": "b44ae2914e9e392f35b49585a0781e63180a8aa4dd93b1efa721ec36e07eca25",
+      "sourceBytes": 2421123,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Michelin-style Danish Christmas flæskesteg-10.png",
+      "sourceSha256": "72776f43babc76da9302b93051b1839d07481f6d80abd97da2413b1e9fef8f92",
+      "sourceBytes": 2493764,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

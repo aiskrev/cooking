@@ -1,0 +1,96 @@
+{
+  "slug": "ukrainska-koledna-kutya-s-pshenitsa-mak-i-med",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 40",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/Traditional Ukrainian Kutia Ingredients-5.png",
+      "sourceSha256": "650ae701bd3f71191503b2db7b1a38059fb30211f5d2db060dc0c106d67b523a",
+      "sourceBytes": 2951526,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Rinsing Wheat for Ukrainian Christmas Kutia-1.png",
+      "sourceSha256": "fb1aff34d2cd90215910e12b075e22ae15e6f8f547f6817546afd6fd17cec8e9",
+      "sourceBytes": 2931123,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Whole wheat berries simmering for Kutia-7.png",
+      "sourceSha256": "cfcae4fb1997cb9ae160b3724df8a3fce82be53a5ed6efe2e8ee3fb8625cbf68",
+      "sourceBytes": 2400587,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Poppy seeds soaking for Ukrainian kutia-2.png",
+      "sourceSha256": "3dfc6beb91d253cb4e9644c9e22248101af3bc0f910de006d9a3066bf4906a84",
+      "sourceBytes": 2916770,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Grinding poppy seeds for Ukrainian kutia-4.png",
+      "sourceSha256": "659e3e01201c08d19eb037f1558d4fb91c990da4b1cf0da083e71129d4472896",
+      "sourceBytes": 2626038,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Chopping dried fruit for Ukrainian Kutia-3.png",
+      "sourceSha256": "8ebfd22e0136e29cde6395eaa81813996f98a31de94647942b8d395e36429192",
+      "sourceBytes": 2485605,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Chopping Walnuts for Ukrainian Kutia-10.png",
+      "sourceSha256": "7f6c92b2dc6532427cbf4ff4788bcca9124f9b3ba2100f835d73de97980b0282",
+      "sourceBytes": 2573810,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Mixing Traditional Ukrainian Christmas Kutia-8.png",
+      "sourceSha256": "6b09bd62a99c485d5db5b43be12c195c734547d418e020457ad2bcb2fb0a3175",
+      "sourceBytes": 2765324,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Honey drizzling over Ukrainian Christmas kutia-9.png",
+      "sourceSha256": "b519a7c326b2d9bdc46f9c793e1b92ccbd452559f2d9e1b1a15eb8532f6215de",
+      "sourceBytes": 2833935,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/Traditional Ukrainian Christmas Kutia-6.png",
+      "sourceSha256": "34143371e8bf2503c0773f8888901ffcd318a77d5d5884ec36fab640ea8a6d0a",
+      "sourceBytes": 2835252,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

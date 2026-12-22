@@ -1,0 +1,96 @@
+{
+  "slug": "britanski-koleden-puding-s-brendi-i-susheni-plodove",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 78",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/British Christmas pudding mise en place-3.png",
+      "sourceSha256": "98c6c9a6ce65db3280325462b066f75df9cc1b44b2a694b10630bc24894860e9",
+      "sourceBytes": 3110771,
+      "sourceSize": "1448x1086",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/Dried Fruits Soaking in Amber Brandy-8.png",
+      "sourceSha256": "014cf76aedf1ba61e63e5e7ad84f03f43b8563828dfa89a0740c550ee0efa8db",
+      "sourceBytes": 2932892,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/Folding spiced Christmas pudding mixture-2.png",
+      "sourceSha256": "b702a20d8bc1d7f8d16a2df673c3ed0f29fc86a42855be7b902073d1e9e355e2",
+      "sourceBytes": 2678047,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/Buttering the Christmas pudding basin-4.png",
+      "sourceSha256": "17441aeedf9733697aa84bdd1eaabb7ddb8e2845e90a658885b65f92a0df44cb",
+      "sourceBytes": 2466660,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/Sealing a Traditional British Christmas Pudding-6.png",
+      "sourceSha256": "e653d51c927366929ec6879278b539dc91f7b246e743db7f1994ec76ff4b27f3",
+      "sourceBytes": 2412979,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/Steaming Christmas pudding basin-10.png",
+      "sourceSha256": "2887a78a43a390e42201a1dbf027b0b7c28ab0060b99620d8e547f3e6f5c55e7",
+      "sourceBytes": 2365301,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/Cooling British Christmas Pudding-5.png",
+      "sourceSha256": "3fdb3e776b8dc4d1955f2bf7b5c251b62be246650daca810ee3fcb897ba88e7d",
+      "sourceBytes": 2643403,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/Unmoulding a traditional British Christmas pudding-9.png",
+      "sourceSha256": "6b3d47a8d12bfff7351b3a930bb8afd871f3f008225d36c7213644848ff59a45",
+      "sourceBytes": 2319749,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/Chef stirring spiced anglaise custard-7.png",
+      "sourceSha256": "a7d58efcdac36b881d5c66c903e66f05663756a84b83cd6f50bbf43f97a5cb0e",
+      "sourceBytes": 2314238,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/British Christmas Pudding with Spiced Custard-1.png",
+      "sourceSha256": "697a10f05b4b2a530a78c71848189b5be5a91b4fce36b473397c6b3ccc2ed76d",
+      "sourceBytes": 2159863,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

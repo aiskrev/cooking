@@ -1,0 +1,96 @@
+{
+  "slug": "frenski-midi-sen-zhak-s-shampansko-i-maslen-sos",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 96",
+  "photos": {
+    "01-kadar.webp": {
+      "sourceName": "Christmas/ChatGPT Image Dec 17, 2026, 08_52_55 AM-1.png",
+      "sourceSha256": "ebcc604eedf6426dbc256c0d30f14de9652ef44507017d4bb32a1ac2d662306b",
+      "sourceBytes": 2422552,
+      "sourceSize": "1122x1402",
+      "role": "ingredients",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas/ChatGPT Image Dec 17, 2026, 08_52_56 AM-2.png",
+      "sourceSha256": "dc35a37f5e9ec2782c438780daa0c7d75fd121c2c037736f900f7c2a6bc1ecf8",
+      "sourceBytes": 2285902,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas/ChatGPT Image Dec 17, 2026, 08_52_56 AM-3.png",
+      "sourceSha256": "f551798037e71eaa7de5237cc56227e559a64d1122639856782fe404721a63d6",
+      "sourceBytes": 2383875,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas/ChatGPT Image Dec 17, 2026, 08_52_57 AM-4.png",
+      "sourceSha256": "cee71ac052ce67e8bb3c9c839d55db4d65e318cdaccae76892ca5c4b81daea75",
+      "sourceBytes": 2205277,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas/ChatGPT Image Dec 17, 2026, 08_52_58 AM-5.png",
+      "sourceSha256": "cffb67d8e7266b00afe732e05555ff73950633055fd1394c6db18df5d52c0fa9",
+      "sourceBytes": 2230901,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas/ChatGPT Image Dec 17, 2026, 08_52_59 AM-6.png",
+      "sourceSha256": "7e193232c9abc057ef6b7ad896de9f1262ff93997532de2c36d018c2e0b66447",
+      "sourceBytes": 2315213,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas/ChatGPT Image Dec 17, 2026, 08_52_59 AM-7.png",
+      "sourceSha256": "fa4e07aa760cbe5de51cd8f95c232bc757d809b1ad7a5449741d49b0099c731d",
+      "sourceBytes": 2485956,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas/ChatGPT Image Dec 17, 2026, 08_53_00 AM-8.png",
+      "sourceSha256": "25ddc7cf5755a070bf3646270e749353d4f86b8c6052a97a7a64de494904ca86",
+      "sourceBytes": 2243592,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas/ChatGPT Image Dec 17, 2026, 08_53_01 AM-9.png",
+      "sourceSha256": "e1db85ebe27147d7fcd76f1f85df0e9b4aef8f0269007440a6686de8dfc020a4",
+      "sourceBytes": 2280539,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-gotovo-yastie.webp": {
+      "sourceName": "Christmas/ChatGPT Image Dec 17, 2026, 08_53_02 AM-10.png",
+      "sourceSha256": "727d115a60661056e1e0648a5418436babf64d27cccaf4caf03c5adecfb62c30",
+      "sourceBytes": 2258805,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}
