@@ -1,7 +1,7 @@
 ---
 title: Traditional Bulgarian Pastarma with Sauerkraut
 description: Pastarma with Sauerkraut is a traditional Bulgarian winter dish combining the concentrated flavour of salted and dried meat with the characteristic acidity of fermented cabbage.
-intro: Pastarma with Sauerkraut is a traditional Bulgarian winter dish combining the concentrated flavour of salted and dried meat with the characteristic acidity of fermented cabbage. This version uses mutton pastarma, which is first soaked to reduce its salt content, then simmered and slowly braised with sauerkraut. Dried red peppers contribute a sweet vegetable aroma, while pork lard provides additional richness. Prolonged cooking tenderises the meat and allows its flavour to permeate the cabbage. Properly prepared pastarma should be tender while retaining a distinct meat structure, and the cabbage should remain succulent, moderately acidic and free from excessive salinity. The dish belongs to Bulgarian winter cuisine and is also prepared for Christmas celebrations.
+intro: Slow-Braised Salt-Cured Mutton · Sauerkraut · Dried Red Peppers · Pork Lard Pastarma with Sauerkraut is a traditional Bulgarian winter dish combining the concentrated flavour of salted and dried meat with the characteristic acidity of fermented cabbage. This version uses mutton pastarma, which is first soaked to reduce its salt content, then simmered and slowly braised with sauerkraut. Dried red peppers contribute a sweet vegetable aroma, while pork lard provides additional richness. Prolonged cooking tenderises the meat and allows its flavour to permeate the cabbage. Properly prepared pastarma should be tender while retaining a distinct meat structure, and the cabbage should remain succulent, moderately acidic and free from excessive salinity. The dish belongs to Bulgarian winter cuisine and is also prepared for Christmas celebrations.
 date: 2026-12-22
 status: review
 review: true
@@ -194,10 +194,11 @@ steps:
 
       Do not add cream, flour-based sauces or unrelated garnishes. Serving temperature: 65–70 °C. Final standard: The pastarma should be tender, with pronounced concentrated meat flavour and without excessive salinity. The sauerkraut should be completely softened while retaining identifiable strips. The dried peppers should contribute sweet vegetable aroma, while the sauce should develop natural body without flour or starch.
 tips:
+  - "General information: Serves: 4 · Preparation: 30 minutes · Desalting: 10–12 hours · Preliminary simmering: 45–75 minutes · Braising: 75–100 minutes · Final roasting: 15–20 minutes · Resting: 15 minutes · Total time: approximately 14–16 hours, including desalting"
   - The most important factor in pastarma with sauerkraut is controlling salinity twice. Desalt the pastarma under refrigeration, then evaluate the broth and cabbage separately. Do not automatically use all the meat broth, because salt released from the dried meat may become further concentrated during braising. If the broth is excessively salty, replace it with fresh water without increasing the total liquid quantity.
 translation:
   status: published
-  sourceHash: 3c9c01131fba823f
+  sourceHash: 522f697d5d612570
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Festive Baked Quince Stuffed with Walnuts and Honey
-description: Slow-Baked Bulgarian Quince · Walnut Kernels · Bulgarian Honey · Cinnamon · Natural Quince Syrup · Festive Dessert Bulgarian Festive Baked Quince Stuffed with Walnuts and Honey is an elegant winter dessert inspired by the traditional…
+description: Bulgarian Festive Baked Quince Stuffed with Walnuts and Honey is an elegant winter dessert inspired by the traditional combination of seasonal fruit, walnuts and honey in Bulgarian home cooking.
 intro: Slow-Baked Bulgarian Quince · Walnut Kernels · Bulgarian Honey · Cinnamon · Natural Quince Syrup · Festive Dessert Bulgarian Festive Baked Quince Stuffed with Walnuts and Honey is an elegant winter dessert inspired by the traditional combination of seasonal fruit, walnuts and honey in Bulgarian home cooking. Quince has a distinctive concentrated aroma, dense flesh and natural acidity. Unlike apples and pears, raw quince is generally firm and astringent. During prolonged cooking, it gradually softens, its aroma develops, and its colour may change from pale yellow to amber or pinkish tones. The walnut filling provides rich nutty flavour and delicate textural contrast. Bulgarian honey complements the fruit's natural sweetness, while cinnamon contributes a warm winter aroma. In this recipe, the quinces are first gently cooked in a moist environment to soften evenly. They are then filled with an aromatic walnut mixture and baked until tender, with a lightly caramelised surface. The honey used for final glazing is added after the main thermal processing to prevent scorching and better preserve its characteristic aroma. This recipe is an original festive interpretation using traditional Bulgarian ingredients. It is suitable for Christmas meals and for Christmas Eve in households whose fasting observance permits honey. The final result should be thoroughly tender quince that retains its shape, with aromatic walnut filling, delicate honey glaze and concentrated natural fruit syrup. Cooking time depends on quince variety, ripeness and size. Firmer fruit may require longer preliminary softening.
 date: 2026-12-22
 status: review
@@ -254,13 +254,14 @@ steps:
   - title: Serve
     text: "Serve the dessert slightly warm. Do not add cream, ice cream or dairy products if the dish is intended for the Christmas Eve fasting table. Do not use unrelated decorative components. Serving temperature: approximately 40–45 °C. Final standard: Bulgarian festive baked quince should be tender, succulent and completely softened while retaining its shape. The surface should have a light amber colour without burnt sections. The walnut filling should be aromatic, with clearly identifiable nut pieces and softened raisins. Honey should provide balanced natural sweetness, while the natural quince syrup should have concentrated fruit aroma and delicate acidity."
 tips:
+  - "General information: Serves: 4 · Main ingredient: 4 large quinces, approximately 1200–1400 g · Yield: 8 stuffed halves · Portion: 2 halves · Active preparation: 35 minutes · Preliminary softening: 35–45 minutes · Walnut filling preparation: 15 minutes · Final baking: 20–25 minutes · Syrup preparation: 10–15 minutes · Resting: 10 minutes · Total time: approximately 2 hours"
   - The most important factor in baked quince with walnuts and honey is the two-stage cooking of the fruit. Quince is considerably firmer than apple and should not be stuffed and baked using the same method. First soften it in a moist environment, then add the walnut filling and finish baking. Add the final honey syrup after the main roasting stage. This produces tender quince that retains its shape, aromatic filling and concentrated fruit flavour.
 allergens:
   - Gluten
   - Tree nuts
 translation:
   status: published
-  sourceHash: 9f16c4f2af3cef1e
+  sourceHash: db57601b47d96684
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

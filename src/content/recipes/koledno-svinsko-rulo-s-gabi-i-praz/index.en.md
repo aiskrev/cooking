@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Christmas Pork Roulade Stuffed with Mushrooms, Leeks and Homemade Pork Fat
-description: Slow-Roasted Pork Roulade · Pork Shoulder · Fresh Mushrooms · Bulgarian Leeks · Homemade Salted Pork Fat · Savory · Garlic · Natural Pork Jus Bulgarian Christmas Pork Roulade Stuffed with Mushrooms, Leeks and Homemade Pork Fat is a rich…
+description: Bulgarian Christmas Pork Roulade Stuffed with Mushrooms, Leeks and Homemade Pork Fat is a rich festive dish inspired by the traditional flavours of Bulgarian winter cuisine.
 intro: Slow-Roasted Pork Roulade · Pork Shoulder · Fresh Mushrooms · Bulgarian Leeks · Homemade Salted Pork Fat · Savory · Garlic · Natural Pork Jus Bulgarian Christmas Pork Roulade Stuffed with Mushrooms, Leeks and Homemade Pork Fat is a rich festive dish inspired by the traditional flavours of Bulgarian winter cuisine. The combination of tender pork, aromatic mushrooms, sweet softened leeks and homemade salted pork fat creates a succulent, substantial filling with pronounced savoury flavour. Pork shoulder is suitable for preparing a roulade because it contains a moderate amount of intramuscular fat and connective tissue. During controlled roasting, the meat becomes tender while the pork fat gradually renders and enriches the filling. Mushrooms provide concentrated flavour and a substantial texture. Leeks contribute natural sweetness, while garlic, savory, paprika and black pepper establish the characteristic Bulgarian aromatic profile. This recipe is an original festive interpretation using traditional Bulgarian ingredients, rather than a claim of a single regional ceremonial recipe. The professional method includes carefully butterflying the pork into a sheet, preliminary cooking of the mushrooms and leeks, controlled distribution of the pork fat, tight shaping, slow roasting and final browning. The final result should be an evenly roasted pork roulade with a golden-brown exterior, succulent meat, clearly defined filling layers and concentrated natural sauce.
 date: 2026-12-22
 status: review
@@ -311,12 +311,13 @@ steps:
 
       Sprinkle with a little fresh parsley. Do not add unrelated sauces or decorative components. Serving temperature: approximately 65–70 °C. Final standard: Bulgarian Christmas pork roulade should have an evenly roasted golden-brown exterior, tender and succulent meat and a clearly defined spiral filling. The mushrooms should be aromatic, the leeks completely softened, and the homemade pork fat properly cooked and evenly distributed. The filling should not be watery or fall apart during slicing. The natural sauce should be concentrated, with balanced acidity and moderate fat.
 tips:
+  - "General information: Serves: 6 · Main ingredient: 1500 g boneless pork shoulder · Filling: approximately 850–950 g before cooking · Expected yield: 1700–1900 g finished roulade · Active preparation: 60 minutes · Preliminary salting: 4–6 hours · Filling preparation: 30 minutes · Shaping: 20 minutes · Main roasting: 2 hours to 2 hours 30 minutes · Final browning: 15–20 minutes · Resting: 20 minutes · Total time excluding salting: approximately 4 hours"
   - The most important factor in Christmas pork roulade with mushrooms, leeks and homemade pork fat is controlling filling moisture and shaping an evenly thick meat sheet. The mushrooms should be cooked beforehand until most of their released water evaporates. The leeks should be tender, and the entire filling completely chilled before rolling. Distribute the pork fat in a thin layer, roll compactly and secure with kitchen string. This produces succulent, stable slices with a clearly defined spiral structure.
 allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 05c7a06633a6a3a6
+  sourceHash: acf513437ffd0fb3
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

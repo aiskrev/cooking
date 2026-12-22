@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Dried Prunes Stuffed with Walnuts and Honey
-description: Traditional Bulgarian Winter Dessert · Dried Prunes · Walnut Kernels · Bulgarian Honey · Cinnamon · Natural Fruit Syrup Bulgarian Dried Prunes Stuffed with Walnuts and Honey is a meatless dessert inspired by the traditional ingredients…
+description: Bulgarian Dried Prunes Stuffed with Walnuts and Honey is a meatless dessert inspired by the traditional ingredients of the Bulgarian winter table.
 intro: Traditional Bulgarian Winter Dessert · Dried Prunes · Walnut Kernels · Bulgarian Honey · Cinnamon · Natural Fruit Syrup Bulgarian Dried Prunes Stuffed with Walnuts and Honey is a meatless dessert inspired by the traditional ingredients of the Bulgarian winter table. The combination of dried fruit, walnut kernels and honey creates a rich, naturally sweet flavour suitable for Christmas Eve and the Christmas holidays. In this recipe, dried prunes are carefully hydrated, filled with walnuts and gently warmed in an aromatic fruit syrup. Honey is incorporated after the main thermal processing to preserve its delicate aroma. The principal technical challenge is preserving the integrity of the prunes while achieving a soft, succulent texture. The walnuts should retain a pleasant crunch, while the syrup should be concentrated without excessive sweetness. This is a festive culinary interpretation using traditional Bulgarian ingredients rather than a claim of a single ceremonial recipe shared across all ethnographic regions.
 date: 2026-12-22
 status: review
@@ -198,12 +198,13 @@ steps:
   - title: Serve
     text: "Serve the dessert slightly warm or at room temperature. Do not add cream, ice cream or dairy products if the dish is intended for the Christmas Eve fasting table. Do not use unrelated decorative components. Serving temperature: 35–40 °C. Final standard: The dried prunes should be tender, succulent and retain their shape. The walnut filling should provide crisp contrast and natural richness. The honey syrup should be aromatic, moderately thick and balanced with gentle acidity. Cinnamon should complement the fruit flavour without dominating."
 tips:
+  - "General information: Serves: 4 · Yield: 24 stuffed dried prunes · Portion: 6 prunes · Active preparation: 30 minutes · Hydration: 25–30 minutes · Walnut toasting: 5–7 minutes · Syrup preparation: 12–15 minutes · Final heating: 8–10 minutes · Resting: 15 minutes · Total time: approximately 1 hour 45 minutes"
   - The most important factor in dried prunes with walnuts and honey is controlling hydration and preserving fruit structure. Use warm rather than boiling water for softening. Do not overcook the prunes or stir aggressively after stuffing. Add honey after reducing the fruit liquid and warm the finished prunes gently. This produces succulent fruit, stable walnut filling and aromatic syrup.
 allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 0fd5ce1d2940478b
+  sourceHash: 07cdc216fd7d5c0b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

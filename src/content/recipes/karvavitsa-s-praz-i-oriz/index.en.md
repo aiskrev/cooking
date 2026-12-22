@@ -1,7 +1,7 @@
 ---
 title: Bulgarian Blood Sausage with Leeks and Rice
 description: Bulgarian Blood Sausage with Leeks and Rice is a traditional winter cooked sausage associated with homemade pork processing during the colder months.
-intro: Bulgarian Blood Sausage with Leeks and Rice is a traditional winter cooked sausage associated with homemade pork processing during the colder months. Its foundation combines pork blood, fatty pork, offal, leeks, rice and aromatic spices enclosed in natural pork casings. Blood provides the characteristic dark colour, concentrated flavour and protein structure that binds the filling. Rice absorbs some of the moisture and softens the density of the mixture, while leeks contribute natural sweetness. Savory, black pepper and cumin establish the traditional aromatic profile. Regional varieties differ in their proportions of meat, offal, blood and seasonings. Properly prepared blood sausage should have a firm, succulent, evenly coagulated interior, clearly identifiable rice grains and an elastic, unbroken casing.
+intro: Traditional Bulgarian Blood Sausage · Pork Blood · Leeks · Rice · Pork · Savory Bulgarian Blood Sausage with Leeks and Rice is a traditional winter cooked sausage associated with homemade pork processing during the colder months. Its foundation combines pork blood, fatty pork, offal, leeks, rice and aromatic spices enclosed in natural pork casings. Blood provides the characteristic dark colour, concentrated flavour and protein structure that binds the filling. Rice absorbs some of the moisture and softens the density of the mixture, while leeks contribute natural sweetness. Savory, black pepper and cumin establish the traditional aromatic profile. Regional varieties differ in their proportions of meat, offal, blood and seasonings. Properly prepared blood sausage should have a firm, succulent, evenly coagulated interior, clearly identifiable rice grains and an elastic, unbroken casing.
 date: 2026-12-22
 status: review
 review: true
@@ -247,12 +247,13 @@ steps:
 
       Serving temperature: 60–65 °C for hot service. Final standard: The blood sausage should have a firm, succulent and evenly coagulated interior without free liquid blood. The rice should be completely tender while retaining identifiable grains. Leeks should provide natural sweetness, while savory, cumin and black pepper establish a balanced aroma. The casing should remain intact, elastic and free from ruptures.
 tips:
+  - "General information: Serves: 4 · Actual yield: approximately 2.1–2.3 kg finished blood sausage · Number of sausages: approximately 8 sausages, 18–22 cm long · Capacity: 8–10 standard portions or 4 large festive portions · Preparation: 75 minutes · Preliminary cooking: 45–75 minutes · Rice preparation: 15 minutes · Component cooling: 45–60 minutes · Stuffing: 30–40 minutes · Final poaching: approximately 60–90 minutes · Cooling and stabilisation: 3–4 hours"
   - The most important factor in homemade blood sausage is controlling blood coagulation and pressure inside the natural casing. Do not overfill the casings because the rice continues absorbing moisture while blood proteins firm during heating. Maintain the water at 80–85 °C and measure the internal temperature of the thickest sausages. Remove the blood sausage after reaching at least 75 °C and confirming complete coagulation. This produces a safe, firm and succulent structure without bursting the casings.
 allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: 5733d59b16cf6c63
+  sourceHash: cbaf606027b96a8f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

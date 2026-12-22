@@ -1,7 +1,7 @@
 ---
 title: Bulgarian Roast Pork Belly with Leeks
 description: Bulgarian roast pork belly with leeks is a festive winter dish inspired by the home Christmas table, when pork returns to the table after the fast.
-intro: Bulgarian roast pork belly with leeks is a festive winter dish inspired by the home Christmas table, when pork returns to the table after the fast. The belly is roasted slowly on a bed of leeks so that it becomes tender inside with a golden crust on top. The leeks braise in the fat and juices of the meat and become soft, sweet and lightly caramelised. Garlic, paprika, savory and black pepper give the familiar flavour of Bulgarian winter cooking without masking the taste of the meat. This recipe is a festive interpretation using traditional Bulgarian ingredients. The final result should be tender, succulent pork with a golden surface and soft, aromatic leeks with a concentrated natural sauce.
+intro: Slow-Roasted Pork Belly · Fresh Leeks · Garlic · Lard · Paprika · Savory · Black Pepper Bulgarian roast pork belly with leeks is a festive winter dish inspired by the home Christmas table, when pork returns to the table after the fast. The belly is roasted slowly on a bed of leeks so that it becomes tender inside with a golden crust on top. The leeks braise in the fat and juices of the meat and become soft, sweet and lightly caramelised. Garlic, paprika, savory and black pepper give the familiar flavour of Bulgarian winter cooking without masking the taste of the meat. This recipe is a festive interpretation using traditional Bulgarian ingredients. The final result should be tender, succulent pork with a golden surface and soft, aromatic leeks with a concentrated natural sauce.
 date: 2026-12-22
 status: review
 review: true
@@ -135,10 +135,11 @@ steps:
   - title: Final service
     text: "Use warmed wide plates. Place a portion of braised leeks in the centre of each plate. Top with a piece of pork belly. Spoon over a little of the juices from the tray. Final standard: the meat should be tender and succulent with a crisp golden surface, and the leeks soft, sweet and aromatic."
 tips:
+  - "General information: Serves: 6 · Main ingredient: 1600 g pork belly · Active preparation: 40 minutes · Marinating: 2–12 hours · Slow roasting: 150–180 minutes · Final browning: 15–20 minutes · Resting: 15 minutes"
   - The most important thing is to wash the leeks well and cut them into thicker rounds – this way they braise in the juices of the meat without falling apart and caramelise slightly at the edges at the end of roasting.
 translation:
   status: published
-  sourceHash: 0ae6c2984ccc2a22
+  sourceHash: 32f1fdc18d727a7a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

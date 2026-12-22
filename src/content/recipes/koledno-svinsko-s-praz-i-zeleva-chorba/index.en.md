@@ -1,7 +1,7 @@
 ---
 title: Bulgarian Christmas Pork with Leeks and Sauerkraut Brine
 description: Bulgarian Christmas Pork with Leeks and Sauerkraut Brine is a winter dish combining the richness of pork shoulder, the natural sweetness of leeks and the distinctive acidity of fermented cabbage brine.
-intro: Bulgarian Christmas Pork with Leeks and Sauerkraut Brine is a winter dish combining the richness of pork shoulder, the natural sweetness of leeks and the distinctive acidity of fermented cabbage brine. It is appropriate for the festive table following Christmas Eve, when pork traditionally features in Bulgarian cooking. The meat is browned before slow braising, allowing connective tissue to soften. Leeks provide natural body to the sauce, while paprika and savory reinforce the Bulgarian culinary character. A properly executed version should contain tender, succulent pork, fully softened leeks and a concentrated sauce with balanced acidity and salinity.
+intro: Traditional Bulgarian Winter Pork · Leeks · Fermented Cabbage Brine Bulgarian Christmas Pork with Leeks and Sauerkraut Brine is a winter dish combining the richness of pork shoulder, the natural sweetness of leeks and the distinctive acidity of fermented cabbage brine. It is appropriate for the festive table following Christmas Eve, when pork traditionally features in Bulgarian cooking. The meat is browned before slow braising, allowing connective tissue to soften. Leeks provide natural body to the sauce, while paprika and savory reinforce the Bulgarian culinary character. A properly executed version should contain tender, succulent pork, fully softened leeks and a concentrated sauce with balanced acidity and salinity.
 date: 2026-12-22
 status: review
 review: true
@@ -164,10 +164,11 @@ steps:
 
       Do not add unrelated garnishes that would alter the character of the dish. Serving temperature: 65–70 °C. Final standard: The pork should be tender and succulent, with clearly identifiable muscle fibres. The leeks should be completely softened without becoming purée. The sauce should be concentrated, with moderate acidity, balanced salinity and pronounced savory and paprika aromas.
 tips:
+  - "General information: Serves: 4 · Preparation: 30 minutes · Cooking: 2 hours 15 minutes–2 hours 45 minutes · Resting: 15 minutes"
   - The most important factor is controlling the salinity of the sauerkraut brine. Do not salt the pork in advance. Add the measured brine and make the final salt adjustment only after reducing the sauce. Evaporation concentrates salt, so early seasoning may result in irreversible oversalting.
 translation:
   status: published
-  sourceHash: b580897915bc8ee1
+  sourceHash: f5f87507dc7f04f3
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

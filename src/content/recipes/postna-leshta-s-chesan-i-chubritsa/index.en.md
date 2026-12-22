@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Lenten Lentil Stew with Garlic and Savory
-description: Traditional Bulgarian Lentil Stew · Brown Lentils · Garlic · Onions · Carrots · Bulgarian Savory · Sweet Paprika Bulgarian Lenten Lentil Stew with Garlic and Savory is one of the most familiar and beloved dishes in traditional Bulgarian…
+description: Bulgarian Lenten Lentil Stew with Garlic and Savory is one of the most familiar and beloved dishes in traditional Bulgarian home cooking.
 intro: Traditional Bulgarian Lentil Stew · Brown Lentils · Garlic · Onions · Carrots · Bulgarian Savory · Sweet Paprika Bulgarian Lenten Lentil Stew with Garlic and Savory is one of the most familiar and beloved dishes in traditional Bulgarian home cooking. It is prepared from thoroughly cooked lentils, onions, carrots, garlic, sweet paprika and aromatic Bulgarian savory. Its characteristic flavour is developed through gradual softening of the vegetables, careful cooking of the lentils and final integration of all components into a thick, aromatic stew. Unlike lentil soup, where the liquid is the dominant component, the objective here is a thicker, naturally creamy consistency, with most lentils retaining their shape while a small proportion breaks down and thickens the sauce. Garlic provides characteristic pungency, savory contributes the traditional herbal aroma, and sweet paprika adds warm colour and delicate sweetness. This recipe is entirely Lenten, containing no meat, eggs, dairy products or animal fats. It is suitable for winter meals and for Christmas Eve in households that include lentils among their festive meatless dishes. The final result should be a thick, aromatic lentil stew with thoroughly softened yet clearly identifiable lentils, tender vegetables and a balanced flavour of garlic, savory and paprika.
 date: 2026-12-22
 status: review
@@ -234,10 +234,11 @@ steps:
   - title: Serve
     text: "Serve the lentils hot. Preserve the characteristic homemade appearance. Do not add decorative components that change the traditional character. Serving temperature: 65–70 °C. Final standard: Bulgarian Lenten lentil stew should have a thick, naturally creamy consistency with thoroughly tender and clearly identifiable lentils. The onions and carrots should be fully cooked. Garlic should provide characteristic aroma without excessive pungency. Savory should be the leading herbal component, while paprika contributes warm colour and balanced flavour. The stew should not be watery, dry or excessively acidic."
 tips:
+  - "General information: Serves: 4 · Main ingredient: 400 g dried brown lentils · Yield: approximately 1600–1800 g finished dish · Active preparation: 25 minutes · Vegetable preparation: 15 minutes · Main cooking: 30–45 minutes · Final thickening: 10–15 minutes · Resting: 10 minutes · Total time: approximately 1 hour 30 minutes"
   - The most important factor in Bulgarian Lenten lentil stew is controlling natural thickening and the timing of garlic and savory additions. Mash a small portion of the cooked lentils and return it to the saucepan instead of using a flour-based roux. Add most of the garlic at the beginning and the remaining portion towards the end. Incorporate savory during the final minutes of cooking. This produces a thick stew with distinct lentils, pronounced garlic aroma and characteristic Bulgarian flavour.
 translation:
   status: published
-  sourceHash: ccec2031af280fbc
+  sourceHash: 7bc7352d3c35422f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

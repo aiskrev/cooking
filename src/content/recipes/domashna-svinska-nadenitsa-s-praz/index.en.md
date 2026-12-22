@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Homemade Pork Sausage with Leeks
-description: Traditional Bulgarian Fresh Pork Sausage · Pork Shoulder · Pork Belly · Fresh Leeks · Savory · Sweet Paprika · Natural Pork Casings Bulgarian Homemade Pork Sausage with Leeks is a rich winter meat preparation inspired by traditional…
+description: Bulgarian Homemade Pork Sausage with Leeks is a rich winter meat preparation inspired by traditional Bulgarian homemade pork sausages.
 intro: Traditional Bulgarian Fresh Pork Sausage · Pork Shoulder · Pork Belly · Fresh Leeks · Savory · Sweet Paprika · Natural Pork Casings Bulgarian Homemade Pork Sausage with Leeks is a rich winter meat preparation inspired by traditional Bulgarian homemade pork sausages. The combination of freshly minced pork, a moderate proportion of fat, finely chopped leeks and characteristic Bulgarian spices produces a succulent, aromatic sausage with a distinct homemade flavour. Leeks provide natural sweetness and a fresh vegetable aroma that balances the richness of pork. Savory, paprika, black pepper and garlic establish the traditional aromatic profile. The principal technical challenge is maintaining the correct balance between meat, fat, salt and moisture. Excessively lean meat produces dry sausages, while too much fat may cause excessive fat separation during cooking. This recipe produces fresh sausage that must be thoroughly cooked, not a dry-cured or fermented sausage. It contains no curing salt and is not intended for air-drying, cold-smoking or prolonged maturation. The professional method includes chilling the ingredients, controlled grinding, preliminary cooking of the leeks, careful mixing, stuffing into natural casings, short refrigerated stabilisation and even roasting. The final result should be a succulent pork sausage with a uniform structure, clearly identifiable meat and leek particles, balanced seasoning and a golden-brown exterior.
 date: 2026-12-22
 status: review
@@ -245,10 +245,11 @@ steps:
   - title: Final service
     text: "Arrange the sausages in the centre of the plates. Keep the golden-brown exterior visible. Add a little fresh parsley. Serve the lyutenitsa separately. Do not add unrelated sauces or decorative components. Serving temperature: 65–70 °C. Final standard: Bulgarian homemade pork sausage with leeks should have an evenly roasted golden-brown exterior, a succulent, well-bound interior and clearly identifiable meat and leek particles. Fat should be evenly distributed without large free pockets. Savory, paprika, garlic and cumin should establish a balanced aromatic profile. The sausage should not be dry, rubbery, excessively salty or greasy."
 tips:
+  - "General information: Serves: 8 · Main ingredient: 1500 g pork shoulder and pork belly · Expected yield: approximately 1900–2050 g raw sausage · Portion: approximately 230–250 g raw sausage · Active preparation: 60 minutes · Ingredient chilling: 45–60 minutes · Leek preparation: 20 minutes · Mixing: 10–15 minutes · Stuffing: 25–35 minutes · Refrigerated stabilisation: 2–4 hours · Roasting: approximately 25–35 minutes · Resting after roasting: 5 minutes"
   - The most important factor in homemade pork sausage with leeks is controlling meat-mixture temperature and proper mixing. Keep the meat and equipment thoroughly chilled, grind through a 6–8 mm plate and incorporate the ice-cold water gradually. The leeks should be softened beforehand and completely chilled. Mix until a cohesive, slightly sticky structure develops without excessive warming. This produces succulent sausage with evenly distributed fat and characteristic homemade flavour.
 translation:
   status: published
-  sourceHash: a7db93b630c4e31f
+  sourceHash: 3f321a16c3f25b26
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

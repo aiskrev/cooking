@@ -1,7 +1,7 @@
 ---
 title: Traditional Bulgarian Pork Kebab with Sauerkraut Brine
 description: Traditional Bulgarian Pork Kebab with Sauerkraut Brine is a characteristic Bulgarian winter dish in which diced pork is cooked with leeks, paprika and the liquid from naturally fermented sauerkraut.
-intro: Traditional Bulgarian Pork Kebab with Sauerkraut Brine is a characteristic Bulgarian winter dish in which diced pork is cooked with leeks, paprika and the liquid from naturally fermented sauerkraut. Regional variations, including the chopped pork kebab from the village of Krepost, combine pork shoulder, pork leg and liver to provide different textures and concentrated meat flavour. Sauerkraut brine contributes distinctive acidity, while leeks balance the dish with their natural sweetness. In this version, the meat is cut into relatively small pieces and roasted covered to ensure even braising. The finished dish should contain tender pork, completely cooked yet succulent liver, softened leeks and a concentrated sauce without excessive salinity.
+intro: Bulgarian Pork Kebab · Sauerkraut Brine · Pork Shoulder · Pork Leg · Leeks · Savory Traditional Bulgarian Pork Kebab with Sauerkraut Brine is a characteristic Bulgarian winter dish in which diced pork is cooked with leeks, paprika and the liquid from naturally fermented sauerkraut. Regional variations, including the chopped pork kebab from the village of Krepost, combine pork shoulder, pork leg and liver to provide different textures and concentrated meat flavour. Sauerkraut brine contributes distinctive acidity, while leeks balance the dish with their natural sweetness. In this version, the meat is cut into relatively small pieces and roasted covered to ensure even braising. The finished dish should contain tender pork, completely cooked yet succulent liver, softened leeks and a concentrated sauce without excessive salinity.
 date: 2026-12-22
 status: review
 review: true
@@ -199,10 +199,11 @@ steps:
 
       Sprinkle with the fresh parsley, divided evenly between the four portions. Do not add additional sauces or unrelated garnishes. Serving temperature: 65–70 °C. Final standard: The pork shoulder should be tender and succulent, while the leg should be completely softened without becoming dry. The liver should be fully cooked with a tender structure. The leeks should be soft and sweet, and the sauce concentrated with balanced acidity and salinity. Savory, cumin and paprika should complement the meat flavour without dominating it.
 tips:
+  - "General information: Serves: 4 · Preparation: 40 minutes · Preliminary meat braising: 45–60 minutes · Roasting with leeks and sauerkraut brine: 35–45 minutes · Final browning: 10–15 minutes · Resting: 10 minutes · Total time: approximately 2 hours 30 minutes"
   - The most important factor in this kebab is the different cooking times required for pork muscle meat and liver. Shoulder and leg are braised for an extended period to soften connective tissue, but liver is added only towards the end. Measure its temperature using a probe thermometer and remove it when it reaches 71 °C. If the sauce requires further reduction, perform it without the liver. This preserves the characteristic flavour and prevents a dry, grainy texture.
 translation:
   status: published
-  sourceHash: 81da6fc570a7ae63
+  sourceHash: f855567ce876d05f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Pork Ribs with Sauerkraut
-description: Slow-Roasted Pork Ribs · Bulgarian Sauerkraut · Sweet Paprika · Savory · Bay Leaves · Natural Pork Jus Bulgarian Pork Ribs with Sauerkraut is a classic winter dish combining the rich flavour of pork with the characteristic acidity of…
+description: Bulgarian Pork Ribs with Sauerkraut is a classic winter dish combining the rich flavour of pork with the characteristic acidity of fermented cabbage.
 intro: Slow-Roasted Pork Ribs · Bulgarian Sauerkraut · Sweet Paprika · Savory · Bay Leaves · Natural Pork Jus Bulgarian Pork Ribs with Sauerkraut is a classic winter dish combining the rich flavour of pork with the characteristic acidity of fermented cabbage. Prolonged roasting allows the meat juices and fat to gradually penetrate the sauerkraut while the ribs become tender and develop a concentrated aroma. The traditional flavour is built from sweet Bulgarian paprika, savory, black pepper and bay leaves. The sauerkraut is initially braised to control its moisture and salinity before being roasted together with the pork ribs. Properly prepared, the dish should feature tender meat that separates easily from the bones, fully softened sauerkraut and a concentrated natural sauce, without excessive fat or a watery consistency.
 date: 2026-12-22
 status: review
@@ -242,10 +242,11 @@ steps:
 
       Do not add unrelated sauces or decorative components. Serving temperature: 65–70 °C. Final standard: The pork ribs should be tender, succulent and evenly golden-brown. The meat should separate easily from the bones without being dry or excessively shredded. The sauerkraut should be thoroughly softened, with concentrated flavour from the meat juices and pleasant acidity. Paprika and savory should be clearly identifiable without bitterness.
 tips:
+  - "General information: Serves: 4 · Main ingredient: 1600 g bone-in pork ribs · Yield: approximately 2400–2600 g finished dish, including bones · Preparation: 35 minutes · Preliminary salting: 2 hours · Sauerkraut braising: 35–40 minutes · Main roasting: 2 hours 15 minutes to 2 hours 45 minutes · Final browning: 20–25 minutes · Resting: 15 minutes"
   - The most important factor in pork ribs with sauerkraut is separating slow meat tenderisation from final browning. First cook covered at 160 °C until the connective tissue softens and the meat begins separating easily from the bones. Then remove the foil and roast at 210 °C for 20–25 minutes. This produces succulent ribs, tender sauerkraut and a concentrated natural sauce.
 translation:
   status: published
-  sourceHash: 13539bd110b8fd51
+  sourceHash: 1cdcdbddef4b0407
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

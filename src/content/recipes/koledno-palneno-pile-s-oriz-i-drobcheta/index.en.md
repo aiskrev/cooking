@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Christmas Roast Chicken Stuffed with Ground Pork, Rice and Chicken Livers
-description: Whole Roast Chicken · Ground Pork · Chicken Livers · White Rice · Onions · Savory · Spearmint · Natural Chicken Jus Bulgarian Christmas Roast Chicken Stuffed with Ground Pork, Rice and Chicken Livers is a rich festive dish inspired by…
+description: Bulgarian Christmas Roast Chicken Stuffed with Ground Pork, Rice and Chicken Livers is a rich festive dish inspired by traditional Bulgarian home cooking and the characteristic combination of poultry with rice, giblets and aromatic herbs.
 intro: "Whole Roast Chicken · Ground Pork · Chicken Livers · White Rice · Onions · Savory · Spearmint · Natural Chicken Jus Bulgarian Christmas Roast Chicken Stuffed with Ground Pork, Rice and Chicken Livers is a rich festive dish inspired by traditional Bulgarian home cooking and the characteristic combination of poultry with rice, giblets and aromatic herbs. The three main stuffing ingredients perform different culinary functions. Ground pork contributes richness and succulence, chicken livers add concentrated savoury flavour, and rice absorbs the aromatic juices while binding the ingredients together. Onions, carrots, garlic, savory and spearmint establish the characteristic Bulgarian aromatic profile. When properly prepared, the stuffing remains succulent, with clearly identifiable rice grains, small pieces of chicken liver and evenly distributed ground pork. This recipe is a festive interpretation using traditional Bulgarian ingredients, suitable for Christmas and New Year's meals after the fasting period. The professional method includes preliminary dry salting of the chicken, separate cooking of the ground pork and livers, partial hydration of the rice, careful stuffing and controlled roasting. The final result should be a whole chicken with evenly golden-brown skin, succulent fully cooked meat, rich aromatic stuffing and concentrated natural sauce. Roasting time is approximate. Doneness must be determined using internal temperature measurements. Critical food safety requirement: The chicken, chicken livers and centre of the stuffing must reach at least 74 °C. Ground pork is precooked to at least 71 °C. Place the stuffed chicken in the oven immediately after filling."
 date: 2026-12-22
 status: review
@@ -331,12 +331,13 @@ steps:
 
       For a festive presentation, serve the remaining whole chicken on a large warmed platter, preserving the visible golden skin. Serving temperature: approximately 65–70 °C for the hot components. Final standard: Bulgarian Christmas stuffed chicken should have evenly roasted golden-brown skin and tender, succulent meat. The stuffing should contain fully cooked rice, thoroughly cooked ground pork and chicken livers with a clearly identifiable structure. Savory, spearmint, garlic and black pepper should create a balanced aromatic profile. The natural sauce should be concentrated, smooth and moderately rich.
 tips:
+  - "General information: Serves: 6 · Main ingredient: 1 whole chicken, 2200–2500 g · Stuffing: approximately 1100–1250 g, including any quantity baked separately · Yield: 6 festive portions · Active preparation: 60–75 minutes · Preliminary salting: 8–12 hours · Stuffing preparation: 35–45 minutes · Stuffing and shaping: 15 minutes · Roasting: approximately 1 hour 45 minutes to 2 hours 30 minutes · Resting: 20 minutes · Sauce preparation: 10–15 minutes"
   - The most important factor in Christmas chicken stuffed with ground pork, rice and chicken livers is controlling the cooking of the three principal stuffing components. Ground pork must be precooked, chicken livers must reach at least 74 °C, and rice should be only partially hydrated before stuffing. Do not pack the cavity tightly. Use a probe thermometer and continue roasting until both the meat and the centre of the stuffing reach at least 74 °C. This produces safely cooked chicken with succulent, aromatic and well-structured stuffing.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 06f960830db192d6
+  sourceHash: 5ae1f168415da51e
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

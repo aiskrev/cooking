@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Christmas Duck Stuffed with Apples, Walnuts and Dried Prunes
-description: Whole Roast Duck · Bulgarian Apples · Walnut Kernels · Dried Prunes · Onions · Savory · Natural Duck Jus Bulgarian Christmas Duck Stuffed with Apples, Walnuts and Dried Prunes is a rich festive dish combining the concentrated flavour of…
+description: Bulgarian Christmas Duck Stuffed with Apples, Walnuts and Dried Prunes is a rich festive dish combining the concentrated flavour of duck meat with the natural sweetness of winter fruit and the characteristic aroma of Bulgarian walnuts.
 intro: Whole Roast Duck · Bulgarian Apples · Walnut Kernels · Dried Prunes · Onions · Savory · Natural Duck Jus Bulgarian Christmas Duck Stuffed with Apples, Walnuts and Dried Prunes is a rich festive dish combining the concentrated flavour of duck meat with the natural sweetness of winter fruit and the characteristic aroma of Bulgarian walnuts. During prolonged roasting, the duck's subcutaneous fat gradually renders, the skin develops a golden-brown colour, and the meat becomes tender. Apples provide fresh fruit acidity, dried prunes contribute concentrated sweetness, and walnuts create delicate textural contrast. Onions, garlic, savory and black pepper balance the sweet components and establish a characteristic Bulgarian aromatic profile. Roast duck with apples and dried fruit appears in festive cooking, including variations containing walnuts. This recipe is an original Christmas interpretation using Bulgarian ingredients and traditional herbs. The professional method includes preliminary dry salting, careful skin preparation, partial cooking of the fruit stuffing, controlled filling, slow roasting and removal of excess duck fat. The final result should be a whole duck with evenly golden skin, succulent fully cooked meat, aromatic fruit-and-walnut stuffing and a concentrated natural sauce. Roasting times are approximate. Doneness is determined using a food thermometer. Both the meat and the centre of the stuffing must reach at least 74 °C.
 date: 2026-12-22
 status: review
@@ -301,12 +301,13 @@ steps:
 
       Sprinkle with fresh parsley. For a festive presentation, the remaining whole duck may be served on a large warmed platter, preserving the visible golden skin. Serving temperature: approximately 65–70 °C for the hot components. Final standard: Bulgarian Christmas duck should have evenly roasted golden-brown skin and tender, succulent meat. The stuffing should contain thoroughly softened apples, succulent dried prunes and aromatic walnut kernels. The natural sweetness of the fruit should be balanced by apple acidity and the richness of the duck. The natural sauce should be concentrated, moderately acidic and contain minimal free fat.
 tips:
+  - "General information: Serves: 6 · Main ingredient: 1 whole duck, 2800–3200 g · Stuffing: approximately 850–950 g before roasting · Yield: 6 festive portions · Active preparation: 60–75 minutes · Preliminary salting: 12–18 hours · Stuffing preparation: 25–30 minutes · Stuffing and shaping: 15 minutes · Roasting: approximately 2 hours 30 minutes to 3 hours 30 minutes · Resting: 20–25 minutes · Sauce preparation: 15 minutes"
   - The most important factor in Christmas duck stuffed with apples, walnuts and dried prunes is controlling subcutaneous fat rendering while preserving the structure of the fruit stuffing. Dry the skin thoroughly, make shallow punctures only in fatty areas and remove excess fat during roasting. Do not pack the stuffing tightly or overcook the apples beforehand. Use a probe thermometer to ensure at least 74 °C in both the meat and the centre of the stuffing. This produces succulent duck, properly roasted skin and balanced fruit-and-walnut stuffing.
 allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 00e7a3363117cbb0
+  sourceHash: 1fc37c1f871988b8
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

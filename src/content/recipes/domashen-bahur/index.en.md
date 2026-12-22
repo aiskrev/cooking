@@ -1,7 +1,7 @@
 ---
 title: Traditional Bulgarian Homemade Bahur Sausage
 description: Traditional Bulgarian Homemade Bahur Sausage is a cooked sausage characteristic of winter pork processing and the preparation of homemade meat products around Christmas.
-intro: Traditional Bulgarian Homemade Bahur Sausage is a cooked sausage characteristic of winter pork processing and the preparation of homemade meat products around Christmas. Its foundation combines pork, liver, lungs, heart, pork fat, rice and aromatic spices enclosed in natural pork casings. Unlike dry-cured sausages, bahur undergoes complete thermal cooking in water. Properly prepared bahur has a firm yet succulent structure, identifiable pieces of meat and offal, evenly distributed rice and the characteristic aroma of savory, black pepper and allspice. Professional execution requires precise offal cleaning, controlled rice hydration, loose casing filling and gentle cooking without vigorous boiling.
+intro: Pork · Pork Offal · Rice · Bulgarian Savory · Allspice · Natural Pork Casings Traditional Bulgarian Homemade Bahur Sausage is a cooked sausage characteristic of winter pork processing and the preparation of homemade meat products around Christmas. Its foundation combines pork, liver, lungs, heart, pork fat, rice and aromatic spices enclosed in natural pork casings. Unlike dry-cured sausages, bahur undergoes complete thermal cooking in water. Properly prepared bahur has a firm yet succulent structure, identifiable pieces of meat and offal, evenly distributed rice and the characteristic aroma of savory, black pepper and allspice. Professional execution requires precise offal cleaning, controlled rice hydration, loose casing filling and gentle cooking without vigorous boiling.
 date: 2026-12-22
 status: review
 review: true
@@ -241,12 +241,13 @@ steps:
 
       Do not add unrelated sauces. Serving temperature: 60–65 °C for hot service. Final standard: Bahur should have a firm yet succulent structure, with clearly identifiable pieces of meat, offal, rice and pork fat. The casing should remain intact and elastic. The rice should be completely tender without becoming mushy. Savory, allspice and black pepper should create a balanced aroma without masking the pork flavour.
 tips:
+  - "General information: Serves: 4 · Actual yield: approximately 2.0–2.2 kg finished bahur · Number of sausages: 8 sausages approximately 20–25 cm long · Capacity: 8–10 standard portions or 4 large festive portions · Preparation: 75 minutes · Preliminary offal cooking: 45–75 minutes · Rice preparation: 15 minutes · Component cooling: 45–60 minutes · Stuffing: 30–40 minutes · Final poaching: approximately 60–90 minutes · Cooling: 2–3 hours"
   - The most important factor in homemade bahur is controlling stuffing density and poaching temperature. Do not fill the casings completely because the rice continues absorbing moisture and expanding. Maintain the water at 80–85 °C without vigorous boiling, and measure the centre temperature of the thickest sausages. This limits the risk of bursting, juice loss and uneven cooking.
 allergens:
   - Mustard
 translation:
   status: published
-  sourceHash: 9e013e6b2685274c
+  sourceHash: f46c51d83bf2c6a3
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

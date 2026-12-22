@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Lenten Cabbage Rolls with Mushrooms and Rice
-description: Traditional Bulgarian Cabbage Rolls · Sauerkraut Leaves · White Rice · Mushrooms · Leeks · Savory · Spearmint Bulgarian Lenten Cabbage Rolls with Mushrooms and Rice are a characteristic dish of Bulgarian winter cuisine and the Christmas…
+description: Bulgarian Lenten Cabbage Rolls with Mushrooms and Rice are a characteristic dish of Bulgarian winter cuisine and the Christmas Eve festive table.
 intro: "Traditional Bulgarian Cabbage Rolls · Sauerkraut Leaves · White Rice · Mushrooms · Leeks · Savory · Spearmint Bulgarian Lenten Cabbage Rolls with Mushrooms and Rice are a characteristic dish of Bulgarian winter cuisine and the Christmas Eve festive table. Tender fermented cabbage leaves enclose a succulent filling of rice, aromatic mushrooms, slowly softened leeks, onions and traditional Bulgarian herbs. Sauerkraut provides characteristic lactic acidity, rice absorbs the flavours and juices of the mushrooms, while spearmint and savory establish the familiar taste of homemade Bulgarian meatless cabbage rolls. In Bulgarian culinary tradition, cabbage rolls are prepared with various fillings, with rice, onions, leeks and herbs among the most common ingredients. Adding mushrooms enriches the meatless version with deeper flavour and a substantial texture. This recipe uses a combination of cultivated button mushrooms and oyster mushrooms, providing a balanced mushroom aroma and good structure. The technique includes preliminary evaporation of mushroom moisture, partial cooking of the rice, careful rolling and gentle braising. The final result should be compact yet succulent: completely tender cabbage leaves, distinct rice grains, identifiable mushroom pieces and balanced acidity."
 date: 2026-12-22
 status: review
@@ -249,10 +249,11 @@ steps:
 
       Final standard: The Lenten cabbage rolls should be compact, with intact and completely tender cabbage leaves. The rice should be properly hydrated while retaining distinct grains. Mushrooms should provide concentrated aroma and succulence. Leeks, onions, savory and spearmint should create a balanced traditional flavour. The cabbage acidity should be pleasant without dominating. The rolls should not be dry, watery or excessively tight.
 tips:
+  - "General information: Serves: 4 · Yield: 24 medium cabbage rolls · Portion: 6 rolls · Preparation: 35 minutes · Filling preparation: 30 minutes · Rolling: 25–30 minutes · Cooking: 65–80 minutes · Resting: 15 minutes · Total time: approximately 3 hours"
   - The most important factor in Lenten cabbage rolls with mushrooms and rice is controlling mushroom moisture and the degree of preliminary rice cooking. The mushrooms should be cooked beforehand until most of their released water evaporates. The rice should remain partially uncooked because it will continue absorbing liquid during braising. Roll the cabbage leaves compactly while leaving room for the filling to expand. This produces a succulent structure without tearing the cabbage leaves.
 translation:
   status: published
-  sourceHash: ae20ba8994daa571
+  sourceHash: 8b51a428e43542ce
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

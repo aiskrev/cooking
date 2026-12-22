@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Baked Apples with Walnuts and Honey
-description: Traditional Bulgarian Winter Dessert · Whole Baked Apples · Walnut Kernels · Bulgarian Honey · Cinnamon · Natural Apple Syrup Bulgarian Baked Apples with Walnuts and Honey is a classic homemade dessert inspired by the traditional…
+description: Bulgarian Baked Apples with Walnuts and Honey is a classic homemade dessert inspired by the traditional flavours of Bulgarian autumn and winter cuisine.
 intro: Traditional Bulgarian Winter Dessert · Whole Baked Apples · Walnut Kernels · Bulgarian Honey · Cinnamon · Natural Apple Syrup Bulgarian Baked Apples with Walnuts and Honey is a classic homemade dessert inspired by the traditional flavours of Bulgarian autumn and winter cuisine. The combination of succulent baked apples, aromatic walnuts, honey and cinnamon creates a naturally sweet dessert with rich fruit flavour and pleasant textural contrast. During gentle roasting, the apples gradually soften while retaining their overall shape. Their natural juices concentrate, and the flesh develops a tender, almost creamy consistency. The walnut filling provides delicate crunch, while honey complements the fruit's natural sweetness. This recipe is Lenten, containing no eggs, milk or butter, and is suitable for the Christmas Eve festive table. The professional method includes careful apple coring, preliminary walnut toasting, controlled stuffing, roasting in a moist environment and final glazing with honey. The final result should be a whole, properly baked apple with tender flesh, intact skin, aromatic walnut filling and concentrated natural fruit syrup.
 date: 2026-12-22
 status: review
@@ -226,13 +226,14 @@ steps:
   - title: Serve
     text: "Serve the dessert slightly warm. Do not add cream, ice cream or dairy products if the dish is intended for the Christmas Eve fasting table. Do not use unrelated decorative components. Serving temperature: 40–45 °C. Final standard: Bulgarian baked apples with walnuts and honey should be completely tender while retaining their shape and intact skin. The walnut filling should be aromatic, with clearly identifiable nut pieces and softened raisins. Honey should provide natural sweetness, while the natural apple syrup should have concentrated fruit flavour and balanced acidity. Cinnamon and lemon zest should complement the aroma without dominating."
 tips:
+  - "General information: Serves: 4 · Main ingredient: 4 apples, approximately 900–1000 g · Yield: 4 stuffed baked apples · Active preparation: 30 minutes · Walnut preparation: 10 minutes · Filling preparation: 10 minutes · Baking: 35–45 minutes · Syrup preparation: 10 minutes · Resting: 10 minutes · Total time: approximately 1 hour 45 minutes"
   - The most important factor in baked apples with walnuts and honey is controlling apple structure and filling quantity. Use firm-fleshed fruit and leave sufficiently thick walls when coring. Do not overfill the cavities and bake at a moderate temperature of 180 °C. Add the final honey syrup after baking to obtain tender, succulent apples with a well-preserved shape and aromatic walnut filling.
 allergens:
   - Gluten
   - Tree nuts
 translation:
   status: published
-  sourceHash: b8e8125eb6179308
+  sourceHash: e6f3db3195b57c05
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

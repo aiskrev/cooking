@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Festive Slow-Braised Oxtail with Root Vegetables
-description: Slow-Braised Oxtail · Carrots · Parsnips · Celeriac · Onions · Red Wine · Bulgarian Savory · Natural Collagen-Rich Jus Bulgarian Festive Slow-Braised Oxtail with Root Vegetables is a rich winter dish inspired by traditional Bulgarian…
+description: Bulgarian Festive Slow-Braised Oxtail with Root Vegetables is a rich winter dish inspired by traditional Bulgarian techniques for prolonged cooking of bone-in meat with vegetables and aromatic herbs.
 intro: "Slow-Braised Oxtail · Carrots · Parsnips · Celeriac · Onions · Red Wine · Bulgarian Savory · Natural Collagen-Rich Jus Bulgarian Festive Slow-Braised Oxtail with Root Vegetables is a rich winter dish inspired by traditional Bulgarian techniques for prolonged cooking of bone-in meat with vegetables and aromatic herbs. Oxtail is a cut containing substantial connective tissue. During prolonged braising, collagen gradually converts into gelatin, giving the sauce natural body and a characteristic silky texture. Carrots, parsnips and celeriac provide sweetness, earthy aromas and depth of flavour. Onions, garlic, red wine, savory and bay leaves complement the meat without concealing its character. Unlike an ordinary stew, this recipe uses a two-stage technique: initial browning and prolonged braising of the meat, followed by separate preparation of the root vegetables and precise reduction of the sauce. This allows the vegetables to retain their shape while the oxtail reaches the required tenderness. The recipe is an original festive interpretation using ingredients and seasonings traditional to Bulgarian cuisine, rather than a claim of a single regional ceremonial preparation. The final result should feature exceptionally tender meat that separates easily from the bones, properly cooked root vegetables retaining their structure, and a concentrated natural sauce without flour or starch."
 date: 2026-12-22
 status: review
@@ -312,6 +312,7 @@ steps:
 
       Serving temperature: approximately 65–70 °C. Final standard: Bulgarian festive oxtail should be exceptionally tender, with meat that separates easily from the bones without becoming dry. The root vegetables should be properly cooked, retaining their shape and lightly caramelised surfaces. The natural sauce should be concentrated, smooth and have a characteristic gelatinous body developed through prolonged braising.
 tips:
+  - "General information: Serves: 6 · Main ingredient: 2200 g bone-in oxtail · Expected yield: approximately 2400–2700 g finished dish, including bones and sauce · Active preparation: 60 minutes · Preliminary salting: 4–6 hours · Meat browning: 20–25 minutes · Aromatic base preparation: 20 minutes · Slow braising: 3 hours 30 minutes to 4 hours 30 minutes · Root vegetable preparation: 25–35 minutes · Sauce reduction: 15–20 minutes · Resting: 15 minutes"
   - The most important factor in oxtail is allowing sufficient time for collagen conversion. Maintain a gentle simmer without vigorous boiling and continue cooking until the meat is genuinely tender, regardless of the estimated time. Prepare the root vegetables separately and add them during service to preserve their shape. Do not use flour or starch to thicken the sauce. The natural gelatin released from the oxtail is sufficient to produce a rich, silky texture.
 allergens:
   - Milk and dairy
@@ -319,7 +320,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 4cc3159219394fb8
+  sourceHash: e1ccbf40cf71763a
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

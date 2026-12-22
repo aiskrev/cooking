@@ -1,7 +1,7 @@
 ---
 title: Bulgarian Festive Roast Hen with Bulgur and Giblets
 description: Bulgarian Festive Roast Hen with Bulgur and Giblets is a dish rooted in traditional rural and winter cooking, suitable for the Christmas table after the fasting period.
-intro: Bulgarian Festive Roast Hen with Bulgur and Giblets is a dish rooted in traditional rural and winter cooking, suitable for the Christmas table after the fasting period. Its principal component is a whole hen prepared with a filling of bulgur, chicken livers, gizzards, onions and characteristic Bulgarian seasonings. Bulgur absorbs concentrated meat juices, while the giblets contribute richness and depth of flavour. Unlike a young chicken, a mature hen has more developed muscle fibres and connective tissue, requiring preliminary gentle cooking. Proper execution should produce tender, succulent meat, evenly roasted skin and a loose, aromatic filling with clearly identifiable bulgur grains.
+intro: Roast Mature Hen · Bulgur · Chicken Livers · Gizzards · Bulgarian Savory Bulgarian Festive Roast Hen with Bulgur and Giblets is a dish rooted in traditional rural and winter cooking, suitable for the Christmas table after the fasting period. Its principal component is a whole hen prepared with a filling of bulgur, chicken livers, gizzards, onions and characteristic Bulgarian seasonings. Bulgur absorbs concentrated meat juices, while the giblets contribute richness and depth of flavour. Unlike a young chicken, a mature hen has more developed muscle fibres and connective tissue, requiring preliminary gentle cooking. Proper execution should produce tender, succulent meat, evenly roasted skin and a loose, aromatic filling with clearly identifiable bulgur grains.
 date: 2026-12-22
 status: review
 review: true
@@ -236,13 +236,14 @@ steps:
 
       Finely chop the 15 g fresh parsley. Distribute evenly between the four portions. Do not add unrelated sauces or decorative components. Serving temperature: 65–70 °C. Final standard: The hen should be completely cooked, tender and succulent, with evenly roasted skin. The bulgur should be soft yet loose, with clearly identifiable grains. The livers and gizzards should be tender and evenly distributed. Savory should be pronounced without dominating the meat flavour.
 tips:
+  - "General information: Serves: 4 · Preparation: 50 minutes · Preliminary cooking: 90–150 minutes · Filling preparation: 35–45 minutes · Final roasting: 40–60 minutes · Resting: 20 minutes · Total time: approximately 4–5 hours"
   - The most important factor in roast hen with bulgur and giblets is independent temperature control of the poultry and stuffing. Preliminary cooking of the hen does not guarantee stuffing safety after filling. Measure the centre temperature of the bulgur and the thickest meat sections. If the stuffing has not reached 74 °C, remove it and finish cooking separately instead of drying out the already cooked bird.
 allergens:
   - Gluten
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 0ffb8ee274ee8f3b
+  sourceHash: 4bbc870968b29b60
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

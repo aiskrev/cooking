@@ -1,7 +1,7 @@
 ---
 title: Traditional Bulgarian Pork Trotter Aspic with Garlic
 description: Traditional Bulgarian Pork Trotter Aspic with Garlic is a characteristic Bulgarian winter dish prepared from pork trotters, pig's ear and meat containing substantial connective tissue.
-intro: Traditional Bulgarian Pork Trotter Aspic with Garlic is a characteristic Bulgarian winter dish prepared from pork trotters, pig's ear and meat containing substantial connective tissue. Prolonged gentle simmering allows collagen to gradually convert into gelatin, producing natural setting without commercially manufactured gelatin. Garlic, black pepper and wine vinegar balance the rich meat flavour. Across different Bulgarian regions, pacha is served either as a hot broth-based dish or as a cold, jellied preparation. This recipe presents the traditional chilled version, suitable for a winter festive table. Properly prepared aspic should have a clear to slightly amber gelatin structure, evenly distributed tender meat and a pronounced yet balanced garlic aroma.
+intro: Bulgarian Jellied Pork Aspic · Pork Trotters · Pig's Ear · Garlic · Wine Vinegar Traditional Bulgarian Pork Trotter Aspic with Garlic is a characteristic Bulgarian winter dish prepared from pork trotters, pig's ear and meat containing substantial connective tissue. Prolonged gentle simmering allows collagen to gradually convert into gelatin, producing natural setting without commercially manufactured gelatin. Garlic, black pepper and wine vinegar balance the rich meat flavour. Across different Bulgarian regions, pacha is served either as a hot broth-based dish or as a cold, jellied preparation. This recipe presents the traditional chilled version, suitable for a winter festive table. Properly prepared aspic should have a clear to slightly amber gelatin structure, evenly distributed tender meat and a pronounced yet balanced garlic aroma.
 date: 2026-12-22
 status: review
 review: true
@@ -219,10 +219,11 @@ steps:
 
       Serving temperature: 6–10 °C. Final standard: The aspic should have a naturally set, slightly translucent gelatin structure without added commercial gelatin. The meat should be completely tender, with clearly identifiable pieces of skin, meat and soft cartilage. Garlic should provide a pronounced aroma, while vinegar balances the rich meat flavour. There should be no bone fragments, excessive fat layer or free liquid.
 tips:
+  - "General information: Serves: 4 · Yield: 4 portions, approximately 280–330 g each · Preparation: 40 minutes · Initial blanching: 10 minutes · Main simmering: 3–4 hours · Deboning and seasoning: 35 minutes · Cooling and setting: 6–8 hours · Total time: approximately 11–13 hours"
   - The most important factor in traditional pork pacha is controlling the concentration of natural gelatin. Do not add excessive water during simmering and do not rely solely on cooking duration. Before portioning, test 30 ml broth chilled at 0–4 °C. If it does not form a self-supporting gel, reduce the main broth by 10–15% and repeat the test. This produces a stable structure without commercial gelatin.
 translation:
   status: published
-  sourceHash: 7f384fb19c73cef4
+  sourceHash: 0449c53c43c549e7
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

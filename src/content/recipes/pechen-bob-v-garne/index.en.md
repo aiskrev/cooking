@@ -1,6 +1,6 @@
 ---
 title: Traditional Bulgarian Baked Beans in a Clay Pot
-description: Traditional Bulgarian Baked Beans · Clay Pot · White Beans · Onions · Carrots · Spearmint · Savory · Sweet Paprika Traditional Bulgarian Baked Beans in a Clay Pot is a classic meatless dish from Bulgarian home cooking.
+description: Traditional Bulgarian Baked Beans in a Clay Pot is a classic meatless dish from Bulgarian home cooking. Thoroughly cooked white beans are slowly baked in a clay vessel with an aromatic vegetable base and traditional herbs.
 intro: Traditional Bulgarian Baked Beans · Clay Pot · White Beans · Onions · Carrots · Spearmint · Savory · Sweet Paprika Traditional Bulgarian Baked Beans in a Clay Pot is a classic meatless dish from Bulgarian home cooking. Thoroughly cooked white beans are slowly baked in a clay vessel with an aromatic vegetable base and traditional herbs. Its characteristic flavour is built from sweet Bulgarian paprika, spearmint, savory, onions and garlic. Prolonged baking allows the beans to absorb the aromas while some liquid evaporates, producing a naturally thickened sauce. Unlike bean soup, the objective is a thick, concentrated texture, with completely tender beans that retain their shape. The surface should be lightly browned, with characteristic golden-red areas. The clay pot provides gradual and even heating. It is particularly suitable for slow baking, allowing the beans to cook gently in their own aromatic liquid. This recipe is entirely Lenten, containing no meat, eggs, dairy products or animal fats. It is suitable for winter meals and Christmas Eve. The final result should feature thoroughly baked beans with tender, intact grains, a thick aromatic sauce and clearly identifiable flavours of spearmint, savory and paprika.
 date: 2026-12-22
 status: review
@@ -257,10 +257,11 @@ steps:
   - title: Serve
     text: "Divide the baked beans into six approximately equal portions. Each portion should contain sufficient intact beans, vegetables and thick sauce. Do not add meat, dairy products or unrelated sauces. Serving temperature: 65–70 °C. Final standard: Traditional Bulgarian baked beans in a clay pot should have tender, thoroughly cooked beans that retain their shape. The sauce should be thick, naturally concentrated and infused with onions, garlic, spearmint, savory and paprika. The surface should be lightly browned without burnt areas. The dish should not be watery, dry or excessively oily."
 tips:
+  - "General information: Serves: 6 · Main ingredient: 500 g dried white beans · Expected yield: approximately 1600–1900 g finished dish · Active preparation: 40 minutes · Soaking: 10–12 hours · Preliminary cooking: 75–110 minutes · Vegetable base preparation: 20 minutes · Clay-pot baking: 75–100 minutes · Final browning: 15–20 minutes · Resting: 20 minutes"
   - The most important factor in clay-pot baked beans is proper preliminary cooking and liquid control during baking. The beans should be almost completely tender before being transferred to the clay vessel. Use reserved bean cooking liquid instead of plain water because its dissolved starch supports natural thickening. Bake slowly under a lid, then brown briefly uncovered to develop the characteristic golden-red surface.
 translation:
   status: published
-  sourceHash: b359bc0c927a7fc9
+  sourceHash: 5781247c4b433706
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

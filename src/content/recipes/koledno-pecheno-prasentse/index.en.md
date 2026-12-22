@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Christmas Whole Roast Suckling Pig
-description: Whole Suckling Pig · Pork Lard · Garlic · Bulgarian Savory · Crisp Crackling · Natural Pork Jus Bulgarian Christmas Whole Roast Suckling Pig is a substantial festive dish associated with the winter table and the tradition of preparing…
+description: Bulgarian Christmas Whole Roast Suckling Pig is a substantial festive dish associated with the winter table and the tradition of preparing pork after the Christmas fasting period.
 intro: Whole Suckling Pig · Pork Lard · Garlic · Bulgarian Savory · Crisp Crackling · Natural Pork Jus Bulgarian Christmas Whole Roast Suckling Pig is a substantial festive dish associated with the winter table and the tradition of preparing pork after the Christmas fasting period. The principal component is a whole young suckling pig, roasted slowly so that its delicate meat retains natural succulence while the skin gradually develops into a thin, evenly browned and crisp crackling. Pork lard, garlic, Bulgarian savory, paprika and black pepper establish a familiar Bulgarian aromatic profile without overwhelming the delicate flavour of young pork. The cooking method combines preliminary salting, thorough skin drying, controlled roasting at moderate temperature and a short high-temperature finishing stage. Properly executed suckling pig should have tender meat that separates easily from the bones around the shoulders, succulent legs and uniformly crisp skin without burnt areas. Roast suckling pig is familiar in Bulgarian festive cooking but is not a mandatory ritual dish for Christmas Eve.
 date: 2026-12-22
 status: review
@@ -250,10 +250,11 @@ steps:
 
       Distribute the natural sauce around the meat without pouring it over the skin. Sprinkle the sauerkraut with the chopped parsley. Do not add unrelated sauces or decorative components. Serving temperature: 65–70 °C for the meat. Final standard: The suckling pig should have evenly roasted, tender and succulent meat with clearly identifiable muscle fibres. The skin should be thin, dry and crisp without burnt areas. The roasting juices should form a concentrated natural sauce. Sauerkraut should provide moderate acidity, balancing the rich pork flavour.
 tips:
+  - "General information: Serves: 4 large festive portions · Actual yield: 1 whole roast suckling pig · Raw suckling pig weight: 4500–5000 g · Capacity: approximately 8–10 standard portions · Active preparation: 60 minutes · Preliminary salting: 12–18 hours · Tempering before roasting: 30 minutes · Main roasting: approximately 3–4 hours · Final browning: 15–25 minutes · Resting: 25–30 minutes"
   - The most important factor in whole roast suckling pig is separating the process of cooking the meat from the process of developing crisp skin. First roast at 150 °C until the thickest meat sections reach approximately 68–72 °C. Then dry the skin, apply a thin layer of fat and finish at 220 °C, verifying at least 74 °C at all control points. Do not baste the skin with roasting juices during cooking, and do not cover the finished pig tightly while resting. This preserves both meat succulence and crisp crackling.
 translation:
   status: published
-  sourceHash: f87d4e96f816ce7f
+  sourceHash: 455c7f40890f00dd
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

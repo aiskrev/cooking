@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Christmas Carolers' Bread Rings
-description: Traditional Bulgarian Ritual Bread · Wheat Dough · Hand-Shaped Braided Rings · Golden Crust Bulgarian Christmas Carolers' Bread Rings are traditional ceremonial bread products associated with Christmas caroling and the custom of…
+description: Bulgarian Christmas Carolers' Bread Rings are traditional ceremonial bread products associated with Christmas caroling and the custom of householders presenting bread to visiting carolers.
 intro: "Traditional Bulgarian Ritual Bread · Wheat Dough · Hand-Shaped Braided Rings · Golden Crust Bulgarian Christmas Carolers' Bread Rings are traditional ceremonial bread products associated with Christmas caroling and the custom of householders presenting bread to visiting carolers. Bulgarian tradition includes different forms of ceremonial bread rings: circular, twisted, braided and ring-shaped with a central opening. Smaller bread rings, also known as kolacheta, are associated with children's Christmas caroling. This version uses a lean wheat dough prepared with water, yeast, salt and sunflower oil, shaped into small braided wreaths. Properly prepared bread rings should have a thin, evenly golden crust, a well-developed elastic crumb and a clearly defined braided shape. The dough should not be excessively sweet or rich. The principal technical factors are correct flour hydration, sufficient gluten development, controlled fermentation and even baking. Using a lean dough keeps the bread compatible with the Christmas fasting period without changing its traditional bread-making character."
 date: 2026-12-22
 status: review
@@ -186,13 +186,14 @@ steps:
 
       Serving temperature: 20–25 °C. Final standard: Each bread ring should have a regular circular shape, a clearly open centre and evenly braided dough ropes. The crust should be thin and golden, while the interior remains soft, elastic and fully baked. The flavour should be moderately salty, with a delicate bread aroma and without excessive sweetness.
 tips:
+  - "General information: Serves: 12 bread rings · Preparation: 30 minutes · First fermentation: 60–75 minutes · Shaping: 25–30 minutes · Final proofing: 30–40 minutes · Baking: 20–25 minutes · Cooling: 35–45 minutes"
   - The most important factor in Christmas carolers' bread rings is controlling gluten tension and final proofing after shaping. If the dough ropes shrink during rolling, allow the dough to rest for another 5–10 minutes rather than stretching it forcibly. Maintain a central opening at least 4–5 cm wide and avoid excessive final proofing. This will preserve the clearly defined braided shape after baking.
 allergens:
   - Gluten
   - Eggs
 translation:
   status: published
-  sourceHash: 9a4c3d4f2fd0007c
+  sourceHash: 4b23edf461943a5b
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

@@ -1,6 +1,6 @@
 ---
 title: Traditional Bulgarian Mashed White Beans with Spearmint
-description: Bulgarian Mashed White Beans · White Beans · Spearmint · Garlic · Onion · Traditional Paprika Oil Traditional Bulgarian Mashed White Beans with Spearmint is a traditional meatless dish prepared from thoroughly cooked white beans,…
+description: Traditional Bulgarian Mashed White Beans with Spearmint is a traditional meatless dish prepared from thoroughly cooked white beans, partially mashed into a thick, creamy consistency.
 intro: Bulgarian Mashed White Beans · White Beans · Spearmint · Garlic · Onion · Traditional Paprika Oil Traditional Bulgarian Mashed White Beans with Spearmint is a traditional meatless dish prepared from thoroughly cooked white beans, partially mashed into a thick, creamy consistency. Unlike smooth bean purée, some beans retain their shape, creating the characteristic rustic texture. The flavour is built from slowly softened onions, garlic, dried spearmint and an aromatic sunflower-oil seasoning with sweet paprika. The dish is suitable for the traditional Christmas Eve fasting table and Bulgarian winter meals. Properly prepared mashed beans should have natural creaminess from the beans' starch, without added flour, starch or dairy products. Spearmint should be clearly identifiable without overpowering the beans, while the paprika seasoning should provide a gentle, sweet aroma without bitterness.
 date: 2026-12-22
 status: review
@@ -193,10 +193,11 @@ steps:
 
       Final standard: The mashed beans should have a thick, naturally creamy structure with clearly identifiable partially intact beans. The onions should be completely tender, garlic should provide moderate pungency, and spearmint should be the leading herbal aroma. Paprika should contribute characteristic colour without bitterness. The dish should not be watery, dry or sticky.
 tips:
+  - "General information: Serves: 4 · Yield: approximately 1100–1250 g · Preparation: 25 minutes · Soaking: 10–12 hours · Cooking: approximately 75–110 minutes · Paprika seasoning preparation: 15 minutes · Final cooking: 10 minutes · Resting: 10 minutes"
   - The most important factor in traditional mashed beans is controlling mechanical processing and the quantity of reserved bean cooking liquid. Mash approximately 70% of the beans and incorporate the liquid gradually. This allows natural starch to provide creaminess without adding flour or using a blender. Incorporate spearmint towards the end of cooking to preserve its characteristic aroma.
 translation:
   status: published
-  sourceHash: 5e5dd40c152fa72a
+  sourceHash: 5310507d2076eaa0
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

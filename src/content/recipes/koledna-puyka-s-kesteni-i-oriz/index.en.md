@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Christmas Turkey Stuffed with Chestnuts, Rice and Ground Pork
-description: Whole Roast Turkey · Chestnuts · Bulgarian Rice · Ground Pork · Onions · Savory · Sweet Paprika · Natural Turkey Jus Bulgarian Christmas Turkey Stuffed with Chestnuts, Rice and Ground Pork is a rich festive dish combining succulent…
+description: "Bulgarian Christmas Turkey Stuffed with Chestnuts, Rice and Ground Pork is a rich festive dish combining succulent roasted poultry with an aromatic stuffing built around three main ingredients: rice, chestnuts and pork."
 intro: "Whole Roast Turkey · Chestnuts · Bulgarian Rice · Ground Pork · Onions · Savory · Sweet Paprika · Natural Turkey Jus Bulgarian Christmas Turkey Stuffed with Chestnuts, Rice and Ground Pork is a rich festive dish combining succulent roasted poultry with an aromatic stuffing built around three main ingredients: rice, chestnuts and pork. Rice absorbs the aromatic juices, chestnuts provide delicate sweetness and a soft, almost buttery texture, while ground pork contributes richness and substantial savoury flavour. Onions, garlic, savory, paprika and black pepper establish a characteristic Bulgarian aromatic profile. Festive recipes combining stuffed turkey with rice, chestnuts and ground meat appear in Bulgarian recipe collections, although ingredients and preparation methods vary. This recipe uses a whole turkey with its abdominal cavity genuinely filled with stuffing. The stuffing is prepared immediately before roasting. The ground pork is cooked beforehand, the rice is partially hydrated, and the chestnuts are boiled and peeled. Food safety is particularly important: both the poultry and the centre of the stuffing must reach at least 74 °C. The turkey must be placed in the oven immediately after stuffing. The final result should be a festive turkey with golden-brown skin, succulent fully cooked meat, aromatic stuffing containing distinct rice grains, tender chestnuts and thoroughly cooked ground pork. Roasting times are approximate. Doneness must be determined using internal temperature measurements rather than time alone."
 date: 2026-12-22
 status: review
@@ -327,12 +327,13 @@ steps:
 
       Final standard: Bulgarian Christmas turkey should have evenly roasted golden-brown skin and succulent meat. The stuffing should be fully cooked, with distinct rice grains, tender chestnuts and evenly distributed ground pork. Savory, garlic and black pepper should create a balanced aromatic profile. The natural sauce should be concentrated, smooth and moderately rich.
 tips:
+  - "General information: Serves: 10–12 · Main ingredient: 1 whole turkey, 5000–5500 g · Stuffing: approximately 1400–1600 g, including any excess prepared for separate baking · Active preparation: 75–90 minutes · Dry salting: 12–18 hours · Chestnut preparation: 35–45 minutes · Stuffing preparation: 35–40 minutes · Stuffing and shaping: 15–20 minutes · Roasting: approximately 3 hours 45 minutes to 4 hours 45 minutes · Resting: 25–30 minutes · Sauce preparation: 15 minutes"
   - The most important factor in stuffed Christmas turkey is achieving a safe temperature in both the meat and the centre of the stuffing. Do not pack the cavity tightly or leave the stuffed bird standing before roasting. The ground pork should be cooked beforehand, while the rice should be only partially hydrated. Use a probe thermometer and continue roasting until every control point reaches at least 74 °C. This is essential for a safe, succulent and professionally prepared stuffed turkey.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: 603a1c9fc0976d6d
+  sourceHash: 6b52ddef51271f68
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

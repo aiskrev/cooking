@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Christmas Goose Stuffed with Sauerkraut, Rice and Dried Prunes
-description: Whole Roast Goose · Bulgarian Sauerkraut · White Rice · Dried Prunes · Onions · Savory · Sweet Paprika · Natural Goose Jus Bulgarian Christmas Goose Stuffed with Sauerkraut, Rice and Dried Prunes is a rich festive dish inspired by…
+description: Bulgarian Christmas Goose Stuffed with Sauerkraut, Rice and Dried Prunes is a rich festive dish inspired by Bulgarian winter cuisine and the traditional combination of poultry with fermented cabbage, grains and dried fruit.
 intro: Whole Roast Goose · Bulgarian Sauerkraut · White Rice · Dried Prunes · Onions · Savory · Sweet Paprika · Natural Goose Jus Bulgarian Christmas Goose Stuffed with Sauerkraut, Rice and Dried Prunes is a rich festive dish inspired by Bulgarian winter cuisine and the traditional combination of poultry with fermented cabbage, grains and dried fruit. Goose meat has a richer flavour than chicken and contains a substantial amount of subcutaneous fat. During proper roasting, some of this fat gradually renders, the skin develops a golden-brown colour, and the meat remains succulent. Sauerkraut balances the richness of the goose with characteristic lactic acidity. Rice absorbs the aromatic juices, while dried prunes contribute moderate natural fruit sweetness. Savory, sweet paprika, onions and black pepper establish a familiar Bulgarian aromatic profile. The combination of sauerkraut, rice and dried prunes has a foundation in Bulgarian cooking, including preparations of baked cabbage with rice and prunes. The present version, used as stuffing for a whole Christmas goose, is a festive culinary interpretation rather than a universal regional ceremonial recipe. The final result should be a whole roasted goose with evenly golden skin, tender and succulent meat, fully cooked stuffing and a concentrated natural sauce without excessive free fat. Roasting time is approximate. Doneness is determined using a food thermometer. Both the meat and the centre of the stuffing must reach at least 74 °C.
 date: 2026-12-22
 status: review
@@ -305,10 +305,11 @@ steps:
 
       For a festive presentation, the remaining whole goose may be served on a large warmed platter, preserving the visible golden skin. Serving temperature: approximately 65–70 °C for the hot components. Final standard: Bulgarian Christmas goose should have evenly roasted golden-brown skin and tender, succulent meat. The stuffing should contain fully cooked rice, thoroughly softened sauerkraut and succulent dried prunes. The cabbage acidity should balance the natural sweetness of the prunes and the richness of the goose. The natural sauce should be concentrated, moderately acidic and contain minimal free fat.
 tips:
+  - "General information: Serves: 8 · Main ingredient: 1 whole goose, 4000–4500 g · Stuffing: approximately 1250–1400 g, including any quantity baked separately · Active preparation: 75–90 minutes · Preliminary salting: 12–18 hours · Stuffing preparation: 40–50 minutes · Stuffing and shaping: 20 minutes · Roasting: approximately 3 hours 30 minutes to 4 hours 30 minutes · Resting: 25–30 minutes · Sauce preparation: 15 minutes"
   - "The most important factor in Christmas goose stuffed with sauerkraut, rice and dried prunes is simultaneously managing three processes: goose-fat rendering, rice hydration and achieving a safe stuffing temperature. Do not pack the cavity tightly. Use previously softened sauerkraut and partially hydrated rice. Remove excess goose fat during roasting and use a probe thermometer. This produces succulent meat, properly roasted skin and aromatic stuffing with balanced acidity and sweetness."
 translation:
   status: published
-  sourceHash: 40d769ecfa804259
+  sourceHash: 49145791dca4bea4
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

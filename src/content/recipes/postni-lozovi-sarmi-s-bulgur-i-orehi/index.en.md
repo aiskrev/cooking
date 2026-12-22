@@ -1,7 +1,7 @@
 ---
 title: Bulgarian Lenten Vine Leaf Rolls with Bulgur and Walnuts
 description: Bulgarian Lenten Vine Leaf Rolls with Bulgur and Walnuts are a traditional Bulgarian-inspired dish suitable for Christmas Eve and the winter festive table.
-intro: Bulgarian Lenten Vine Leaf Rolls with Bulgur and Walnuts are a traditional Bulgarian-inspired dish suitable for Christmas Eve and the winter festive table. Tender vine leaves enclose an aromatic filling of bulgur, slowly softened onions, coarsely chopped walnuts and the characteristic Bulgarian herbs spearmint and savory. Bulgur provides a pleasant grain texture, while walnuts contribute natural richness and delicate sweetness. Vine leaves introduce mild acidity that balances the filling. Unlike rice-filled vine leaf rolls, bulgur retains a more pronounced texture and requires careful hydration control. Properly prepared rolls should be compact without being excessively tight, with completely tender leaves and a succulent, aromatic filling. This recipe is Lenten, containing no meat, eggs or dairy products, while preserving the traditional character of Bulgarian vine leaf rolls.
+intro: Traditional Bulgarian Stuffed Vine Leaves · Bulgur · Walnuts · Onions · Spearmint · Savory Bulgarian Lenten Vine Leaf Rolls with Bulgur and Walnuts are a traditional Bulgarian-inspired dish suitable for Christmas Eve and the winter festive table. Tender vine leaves enclose an aromatic filling of bulgur, slowly softened onions, coarsely chopped walnuts and the characteristic Bulgarian herbs spearmint and savory. Bulgur provides a pleasant grain texture, while walnuts contribute natural richness and delicate sweetness. Vine leaves introduce mild acidity that balances the filling. Unlike rice-filled vine leaf rolls, bulgur retains a more pronounced texture and requires careful hydration control. Properly prepared rolls should be compact without being excessively tight, with completely tender leaves and a succulent, aromatic filling. This recipe is Lenten, containing no meat, eggs or dairy products, while preserving the traditional character of Bulgarian vine leaf rolls.
 date: 2026-12-22
 status: review
 review: true
@@ -224,13 +224,14 @@ steps:
 
       Final standard: The vine leaf rolls should be compact, with intact and completely tender leaves. The bulgur should be properly hydrated while retaining a distinct grain structure. Walnuts should provide delicate richness and slight textural contrast. Spearmint and savory should be clearly identifiable, while acidity from the vine leaves and lemon balances the filling. The rolls should not be dry, watery or excessively tight.
 tips:
+  - "General information: Serves: 4 · Yield: approximately 32 rolls · Portion: 8 rolls · Preparation: 40 minutes · Filling preparation: 25 minutes · Rolling: 30 minutes · Cooking: 45–55 minutes · Resting: 15 minutes · Total time: approximately 2 hours 45 minutes"
   - The most important factor in vine leaf rolls with bulgur is controlling preliminary grain hydration and rolling density. The bulgur should be only partially softened before stuffing because it continues absorbing liquid during final cooking. Leave sufficient space inside the vine leaf for the filling to expand, and maintain a gentle simmer. This allows the rolls to retain their shape without tearing.
 allergens:
   - Gluten
   - Tree nuts
 translation:
   status: published
-  sourceHash: 83c7be74d3db89d6
+  sourceHash: 9a99dbee24ccc72f
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

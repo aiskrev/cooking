@@ -1,6 +1,6 @@
 ---
 title: Traditional Bulgarian Christmas Eve Ritual Bread
-description: Traditional Lenten Pogacha · Wheat Flour · Baking Soda Dough · Ceremonial Decorations · Golden Crust Traditional Bulgarian Christmas Eve Ritual Bread is one of the most significant breads in Bulgarian Christmas ceremonial tradition.
+description: Traditional Bulgarian Christmas Eve Ritual Bread is one of the most significant breads in Bulgarian Christmas ceremonial tradition.
 intro: "Traditional Lenten Pogacha · Wheat Flour · Baking Soda Dough · Ceremonial Decorations · Golden Crust Traditional Bulgarian Christmas Eve Ritual Bread is one of the most significant breads in Bulgarian Christmas ceremonial tradition. It is prepared for Christmas Eve, when the festive meal is traditionally meatless and free from animal products, and occupies a central position among the dishes served. Across different ethnographic regions, the ceremonial bread is known as Bogovitsa, Bogova Pita, Badnyak or Pogacha. Its shape is generally round, while decorations may include a cross, sun, wheat ears, grape clusters, birds and other symbols associated with health, fertility and household prosperity. Traditionally, the bread is broken by hand rather than sliced. This recipe presents a Lenten baking-soda pogacha with handmade ceremonial decorations, prepared without yeast, eggs, milk or butter. The method preserves the characteristic flavour and texture of Bulgarian soda bread: a moderately dense yet tender crumb, a thin golden crust and clearly defined decorative elements. Unlike yeast-leavened pogacha, baking-soda dough does not require prolonged fermentation. The principal technical factors are the correct flour-to-liquid ratio, even distribution of baking soda, brief kneading and prompt baking."
 date: 2026-12-22
 status: review
@@ -202,12 +202,13 @@ steps:
 
       Final standard: The ceremonial pogacha should be round, evenly baked and decorated with clearly defined raised figures. The crust should be thin and golden, while the crumb remains soft, moderately dense and free from raw sections. The flavour should be balanced without excessive salinity, sweetness or residual alkaline taste. The bread must preserve its characteristic Lenten and ceremonial identity.
 tips:
+  - "General information: Serves: 8 · Yield: 1 round pogacha, approximately 950–1050 g after baking · Diameter: 26 cm · Preparation: 25 minutes · Dough resting: 10–15 minutes · Shaping and decoration: 20 minutes · Baking: 40–50 minutes · Cooling: 20 minutes · Total time: approximately 2 hours"
   - The most important factor in Christmas Eve baking-soda pogacha is correctly managing the reaction between baking soda and acid. Distribute the baking soda evenly through the flour, add the vinegar with the liquid ingredients and avoid prolonged kneading. Shape the decorations relatively quickly and place the pogacha into a preheated oven. This uses the released carbon dioxide effectively and produces a properly baked crumb without excessive density.
 allergens:
   - Gluten
 translation:
   status: published
-  sourceHash: 0479f6b0ccf8862e
+  sourceHash: bd0028e7590cd119
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

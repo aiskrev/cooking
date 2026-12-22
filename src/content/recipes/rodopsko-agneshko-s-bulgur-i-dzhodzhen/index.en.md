@@ -1,6 +1,6 @@
 ---
 title: Rhodope-Style Roast Lamb with Bulgur and Spearmint
-description: Slow-Roasted Lamb · Coarse Wheat Bulgur · Fresh Spearmint · Onions · Garlic · Bulgarian Savory · Natural Lamb Jus Rhodope-Style Roast Lamb with Bulgur and Spearmint is a festive dish inspired by the mountain cooking traditions of…
+description: Rhodope-Style Roast Lamb with Bulgur and Spearmint is a festive dish inspired by the mountain cooking traditions of Bulgaria's Rhodope region, where lamb, grain products and aromatic herbs feature prominently in home cooking.
 intro: Slow-Roasted Lamb · Coarse Wheat Bulgur · Fresh Spearmint · Onions · Garlic · Bulgarian Savory · Natural Lamb Jus Rhodope-Style Roast Lamb with Bulgur and Spearmint is a festive dish inspired by the mountain cooking traditions of Bulgaria's Rhodope region, where lamb, grain products and aromatic herbs feature prominently in home cooking. In this recipe, lamb shoulder is slowly roasted over an aromatic vegetable base until the connective tissue softens and the meat becomes tender and succulent. The bulgur is prepared separately with onions, garlic and some of the concentrated roasting juices, then finished in the oven together with the lamb. Fresh spearmint provides a characteristic herbal aroma that balances the richness of lamb fat. Savory, sweet paprika and black pepper complement the traditional Bulgarian flavour profile. This recipe is an original festive interpretation using ingredients and techniques associated with Bulgarian mountain cuisine, rather than a claim of a single authentic Rhodope ceremonial recipe. The professional method includes preliminary salting, controlled browning, prolonged roasting in a moist environment, separate bulgur preparation and final integration of the components. The final result should feature tender lamb with a golden-brown exterior, fluffy bulgur with separate grains, a pronounced spearmint aroma and concentrated natural sauce.
 date: 2026-12-22
 status: review
@@ -312,6 +312,7 @@ steps:
 
       Do not add unrelated sauces or decorative components. Serving temperature: approximately 65–70 °C. Final standard: Rhodope-style roast lamb should be tender and succulent, with an evenly golden-brown exterior. The meat should separate easily from the bone without becoming dry. The bulgur should be fully cooked, with separate grains and concentrated flavour from the lamb roasting juices. Spearmint should be the leading herbal aroma, complemented by savory, garlic and black pepper. The natural sauce should be concentrated, smooth and contain a moderate amount of fat.
 tips:
+  - "General information: Serves: 6 · Main ingredient: 2200 g bone-in lamb shoulder · Bulgur: 450 g dry coarse wheat bulgur · Active preparation: 60 minutes · Preliminary salting: 4–6 hours · Browning: 15–20 minutes · Main roasting: 2 hours 30 minutes to 3 hours 30 minutes · Bulgur preparation: 25–30 minutes · Final oven finishing: 20–25 minutes · Resting: 20 minutes"
   - "The most important factor in Rhodope-style roast lamb with bulgur and spearmint is separating slow meat tenderisation from final bulgur preparation. Roast the shoulder covered at 160 °C until genuinely tender. Prepare the bulgur separately using some of the strained lamb juices, then finish it briefly in the oven with the meat. Add fresh spearmint in two stages: some before oven finishing and the remainder immediately afterwards. This produces tender lamb, fluffy bulgur and a fresh, pronounced herbal aroma."
 allergens:
   - Gluten
@@ -319,7 +320,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 7717cf095e9b27aa
+  sourceHash: d25d79dc22d42cb8
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

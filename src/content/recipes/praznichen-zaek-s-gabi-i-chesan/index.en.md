@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Festive Braised Rabbit with Mushrooms and Garlic
-description: Slow-Braised Domestic Rabbit · Fresh Button Mushrooms · Oyster Mushrooms · Bulgarian Garlic · Onions · White Wine · Savory · Natural Meat Jus Bulgarian Festive Braised Rabbit with Mushrooms and Garlic is an elegant winter dish inspired…
+description: Bulgarian Festive Braised Rabbit with Mushrooms and Garlic is an elegant winter dish inspired by traditional Bulgarian home cooking and the characteristic combination of tender meat, woodland aromas, garlic and herbs.
 intro: Slow-Braised Domestic Rabbit · Fresh Button Mushrooms · Oyster Mushrooms · Bulgarian Garlic · Onions · White Wine · Savory · Natural Meat Jus Bulgarian Festive Braised Rabbit with Mushrooms and Garlic is an elegant winter dish inspired by traditional Bulgarian home cooking and the characteristic combination of tender meat, woodland aromas, garlic and herbs. Rabbit meat has a delicate flavour and relatively low fat content. This requires careful cooking because prolonged exposure to excessive heat may cause dryness, particularly in the saddle. In this recipe, the rabbit is divided into portions, carefully browned and braised in an aromatic base of onions, carrots, garlic, white wine and stock. The mushrooms are cooked separately to evaporate excess moisture and concentrate their flavour. They are then incorporated during the final stage of braising. Savory, bay leaves and black pepper complement the aromas without concealing the natural flavour of the rabbit. This recipe is an original festive interpretation using traditional Bulgarian ingredients, suitable for Christmas and New Year's meals after the fasting period. The final result should feature tender and succulent rabbit, aromatic mushrooms retaining their structure, thoroughly softened garlic and concentrated natural sauce with balanced acidity. Braising time depends on the rabbit's age and size. Older animals may require significantly longer cooking.
 date: 2026-12-22
 status: review
@@ -306,6 +306,7 @@ steps:
 
       Serving temperature: approximately 65–70 °C. Final standard: Bulgarian festive rabbit should be tender, succulent and fully cooked, without dry or tough sections. The mushrooms should have concentrated aroma while retaining their structure. Garlic should provide characteristic flavour without excessive pungency. Savory should be the leading herbal component. The natural sauce should be concentrated, smooth and moderately acidic.
 tips:
+  - "General information: Serves: 6 · Main ingredient: 1 domestic rabbit, 1800–2200 g · Mushrooms: 700 g · Active preparation: 60 minutes · Preliminary salting: 3–4 hours · Browning: 20 minutes · Vegetable preparation: 20 minutes · Main braising: 75–110 minutes · Final sauce preparation: 15 minutes · Resting: 15 minutes"
   - The most important factor in festive rabbit with mushrooms and garlic is the different cooking times required for the legs and saddle. The legs contain more connective tissue and need longer braising, while the saddle may dry out relatively quickly. Brown all sections, but begin braising with the legs and add the saddle later. Cook the mushrooms separately and incorporate them towards the end. This produces tender meat, aromatic mushrooms and concentrated sauce without sacrificing succulence.
 allergens:
   - Milk and dairy
@@ -313,7 +314,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 51350a1e14ad945f
+  sourceHash: d0b3d1dd815a4510
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

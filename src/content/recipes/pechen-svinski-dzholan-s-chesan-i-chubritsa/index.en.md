@@ -1,7 +1,7 @@
 ---
 title: Bulgarian Slow-Roasted Pork Knuckle with Garlic and Savory
 description: Bulgarian Slow-Roasted Pork Knuckle with Garlic and Savory is a characteristic winter dish in which a pork cut rich in connective tissue is transformed into tender, succulent meat through prolonged roasting at moderate temperature.
-intro: Bulgarian Slow-Roasted Pork Knuckle with Garlic and Savory is a characteristic winter dish in which a pork cut rich in connective tissue is transformed into tender, succulent meat through prolonged roasting at moderate temperature. Pork knuckle contains substantial collagen, which gradually converts into gelatin during slow cooking in a moist environment, providing natural body to the roasting juices. Garlic, dried Bulgarian savory, sweet paprika and pork lard establish the traditional Bulgarian aromatic profile. Unlike ordinary roast pork, properly cooking pork knuckle requires achieving not only a safe internal temperature but also sufficient connective-tissue tenderness. Final high-temperature roasting develops a golden-brown crust while the meat remains succulent and separates easily from the bone. The dish belongs to traditional Bulgarian winter cuisine and is suitable for festive meals following the Christmas fasting period.
+intro: Slow-Roasted Pork Knuckle · Garlic · Bulgarian Savory · Crisp Skin · Natural Pork Jus Bulgarian Slow-Roasted Pork Knuckle with Garlic and Savory is a characteristic winter dish in which a pork cut rich in connective tissue is transformed into tender, succulent meat through prolonged roasting at moderate temperature. Pork knuckle contains substantial collagen, which gradually converts into gelatin during slow cooking in a moist environment, providing natural body to the roasting juices. Garlic, dried Bulgarian savory, sweet paprika and pork lard establish the traditional Bulgarian aromatic profile. Unlike ordinary roast pork, properly cooking pork knuckle requires achieving not only a safe internal temperature but also sufficient connective-tissue tenderness. Final high-temperature roasting develops a golden-brown crust while the meat remains succulent and separates easily from the bone. The dish belongs to traditional Bulgarian winter cuisine and is suitable for festive meals following the Christmas fasting period.
 date: 2026-12-22
 status: review
 review: true
@@ -243,12 +243,13 @@ steps:
 
       Sprinkle the cabbage with the chopped parsley. Do not add unrelated sauces or decorative components. Serving temperature: 65–70 °C. Final standard: The pork knuckle should be exceptionally tender, with succulent meat separating easily from the bone. The connective tissue should soften into a gelatinous structure. The skin should be golden-brown and crisp without burnt areas. The natural sauce should be concentrated, with body provided by natural gelatin. Garlic and savory should be clearly identifiable without dominating the meat flavour.
 tips:
+  - "General information: Serves: 4 · Main ingredient: 2 bone-in, skin-on rear pork knuckles, 2400–2600 g total · Active preparation: 40 minutes · Preliminary salting: 8–12 hours · Main roasting: 3–4 hours · Final browning: 15–25 minutes · Resting: 20 minutes · Total time: approximately 12–17 hours, including salting"
   - The most important factor in roasted pork knuckle is the distinction between safe temperature and culinary tenderness. Although whole pork cuts can be safe at 63 °C with an appropriate resting period, pork knuckle requires substantially longer cooking to soften collagen. Use 88–93 °C as a guideline, but also check resistance when pierced. Only once the meat is tender should you dry the skin and roast it at 220 °C. This produces both gelatinous tenderness and crisp crackling.
 allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: d7b5c896348ef74e
+  sourceHash: 8dbfd378b1a784c7
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

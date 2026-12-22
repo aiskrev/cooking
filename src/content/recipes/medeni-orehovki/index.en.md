@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Honey Walnut Cookies
-description: Traditional Bulgarian-Inspired Walnut Cookies · Honey · Walnut Kernels · Cinnamon · Golden Crust · Soft Centre Bulgarian Honey Walnut Cookies are aromatic homemade cookies inspired by the traditional combination of walnuts, honey and…
+description: Bulgarian Honey Walnut Cookies are aromatic homemade cookies inspired by the traditional combination of walnuts, honey and spices in Bulgarian winter cuisine.
 intro: Traditional Bulgarian-Inspired Walnut Cookies · Honey · Walnut Kernels · Cinnamon · Golden Crust · Soft Centre Bulgarian Honey Walnut Cookies are aromatic homemade cookies inspired by the traditional combination of walnuts, honey and spices in Bulgarian winter cuisine. They feature a pronounced nutty flavour, delicate honey sweetness and a pleasant contrast between a lightly crisp exterior and a tender interior. In this recipe, walnuts are the principal structural ingredient. Some are finely ground to form the foundation of the dough, while the remainder are coarsely chopped to provide characteristic texture. Honey contributes sweetness and aroma while helping retain moisture. Cinnamon and lemon zest complement the flavour without overpowering the walnuts. This recipe is a Lenten interpretation, suitable for the Christmas fasting period and Christmas Eve. It contains no eggs, milk or butter. It does not claim to represent a single historical walnut-cookie recipe, as different variations exist in Bulgarian home cooking. The final result should be a small, evenly baked walnut cookie with concentrated aroma, a golden-brown surface and a tender, slightly chewy centre.
 date: 2026-12-22
 status: review
@@ -201,13 +201,14 @@ steps:
   - title: Final service
     text: "Place three cookies on each plate. Arrange in a compact triangular composition. Keep the decorative walnut halves visible. Do not add chocolate, creams or dairy components. Serving temperature: 18–22 °C. Final standard: Bulgarian honey walnut cookies should have a uniform shape, golden-brown surface and lightly crisp edges. The interior should remain tender, with clearly identifiable walnut pieces. Honey should provide natural sweetness and delicate aroma without excessive stickiness. Cinnamon and lemon zest should complement the nutty flavour without dominating."
 tips:
+  - "General information: Serves: 8 · Yield: 24 walnut cookies · Portion: 3 cookies · Active preparation: 30 minutes · Walnut preparation: 10 minutes · Dough resting: 30 minutes · Shaping: 20 minutes · Baking: 13–16 minutes per tray · Cooling: 30 minutes · Total time: approximately 2 hours"
   - The most important factor in honey walnut cookies is controlling walnut grinding and the degree of baking. Finely ground walnuts provide structure, while coarsely chopped walnuts create textural contrast. Do not grind the walnuts into paste or overbake the cookies. Remove them when the edges are set and the centre remains slightly soft. This produces cookies with a crisp exterior and tender interior.
 allergens:
   - Gluten
   - Tree nuts
 translation:
   status: published
-  sourceHash: 0a6569b2a7ff2de7
+  sourceHash: 0cec364ac07fe0b8
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

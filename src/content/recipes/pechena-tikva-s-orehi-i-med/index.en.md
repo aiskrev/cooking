@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Roasted Pumpkin with Walnuts and Honey
-description: Traditional Bulgarian Roasted Pumpkin · Bulgarian Honey · Walnut Kernels · Cinnamon · Natural Pumpkin Syrup Bulgarian Roasted Pumpkin with Walnuts and Honey is one of the most characteristic traditional desserts of Bulgarian autumn and…
+description: Bulgarian Roasted Pumpkin with Walnuts and Honey is one of the most characteristic traditional desserts of Bulgarian autumn and winter cuisine.
 intro: Traditional Bulgarian Roasted Pumpkin · Bulgarian Honey · Walnut Kernels · Cinnamon · Natural Pumpkin Syrup Bulgarian Roasted Pumpkin with Walnuts and Honey is one of the most characteristic traditional desserts of Bulgarian autumn and winter cuisine. The dish combines the natural sweetness of fully ripened pumpkin, the rich flavour of Bulgarian honey and the delicate richness of walnut kernels. During prolonged roasting, the pumpkin gradually softens, some moisture evaporates and its natural sugars become more concentrated. The surface develops a golden colour while the interior remains tender and succulent. Walnuts provide a pleasant textural contrast, while cinnamon complements the sweet aroma without dominating it. In this recipe, honey is added after the main roasting stage to better preserve its aromatic characteristics and prevent scorching. Walnuts are toasted separately and incorporated immediately before serving so they remain crisp. The dish is suitable for the Christmas Eve fasting table and Christmas celebrations when honey is permitted under the dietary observance being followed.
 date: 2026-12-22
 status: review
@@ -185,13 +185,14 @@ steps:
   - title: Serve
     text: "Serve the dessert slightly warm. Do not add cream, ice cream or dairy products if the dish is intended for the Christmas Eve fasting table. Do not use unrelated decorative components. Serving temperature: 40–45 °C. Final standard: The roasted pumpkin should be tender, succulent and naturally sweet, with concentrated flavour. The surface should be lightly caramelised without burnt areas. The walnuts should be crisp and aromatic, while the honey syrup should coat the pumpkin evenly without making it excessively sweet or watery. Cinnamon should provide a delicate aromatic finish."
 tips:
+  - "General information: Serves: 4 · Main ingredient: 1200 g prepared pumpkin · Yield: approximately 1150–1250 g finished dessert · Preparation: 25 minutes · Main roasting: 45–60 minutes · Walnut toasting: 6–8 minutes · Final preparation: 10 minutes · Resting: 10 minutes · Total time: approximately 1 hour 45 minutes"
   - The most important factor in roasted pumpkin with walnuts and honey is separating the thermal processing of the pumpkin from the addition of honey and walnuts. Roast the pumpkin independently until its natural sugars concentrate and the surface caramelises lightly. Add the honey after the main roasting stage and the walnuts immediately before serving. This preserves pumpkin succulence, honey aroma and walnut crispness.
 allergens:
   - Gluten
   - Tree nuts
 translation:
   status: published
-  sourceHash: 4f1437056e8f2895
+  sourceHash: 0e0570bdeb2373c4
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

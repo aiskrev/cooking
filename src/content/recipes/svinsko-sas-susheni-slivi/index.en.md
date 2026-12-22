@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Braised Pork with Dried Prunes
-description: Slow-Braised Pork · Dried Prunes · Onions · Red Wine · Bulgarian Savory · Natural Meat Sauce Bulgarian Braised Pork with Dried Prunes is a rich winter dish built around the combination of tender pork, the natural sweetness of dried…
+description: Bulgarian Braised Pork with Dried Prunes is a rich winter dish built around the combination of tender pork, the natural sweetness of dried fruit and the aromas of traditional Bulgarian herbs.
 intro: Slow-Braised Pork · Dried Prunes · Onions · Red Wine · Bulgarian Savory · Natural Meat Sauce Bulgarian Braised Pork with Dried Prunes is a rich winter dish built around the combination of tender pork, the natural sweetness of dried fruit and the aromas of traditional Bulgarian herbs. Prolonged braising transforms pork shoulder into succulent, tender meat, while dried prunes gradually release some of their sweetness and fruit aroma into the sauce. Onions, red wine, savory and black pepper create a balanced flavour in which sweet, acidic and savoury components complement one another. The recipe is suitable for Christmas and New Year's festive meals after the fasting period. It follows a traditional home-cooking style with professional control over meat browning, wine reduction, connective-tissue tenderness and sauce consistency.
 date: 2026-12-22
 status: review
@@ -234,13 +234,14 @@ steps:
 
       Serving temperature: 65–70 °C. Final standard: The pork should be tender, succulent and retain the shape of individual pieces. The dried prunes should be soft, with concentrated fruit flavour, without completely breaking down. The sauce should be rich, smooth and balanced between the natural sweetness of the fruit, the acidity of the wine and vinegar, and the savoury depth of the pork.
 tips:
+  - "General information: Serves: 4 · Yield: approximately 1600–1800 g finished dish · Preparation: 30 minutes · Meat browning: 15 minutes · Aromatic base preparation: 15 minutes · Slow braising: 100–130 minutes · Final preparation: 15 minutes · Resting: 10 minutes · Total time: approximately 3 hours"
   - The most important factor in pork with dried prunes is controlling when the fruit is added. If the prunes are incorporated at the beginning, they may disintegrate and turn the sauce into an excessively sweet fruit mixture. Add them during the final 25–35 minutes of braising, once the meat has begun softening. This preserves their shape and produces a balanced sauce with clearly identifiable meat and fruit components.
 allergens:
   - Milk and dairy
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 387ce6246736d743
+  sourceHash: 7e6a1f9896a98ac2
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

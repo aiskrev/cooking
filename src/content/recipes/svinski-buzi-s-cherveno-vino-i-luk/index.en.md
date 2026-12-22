@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Slow-Braised Pork Cheeks with Red Wine and Onions
-description: Slow-Braised Pork Cheeks · Bulgarian Red Wine · Caramelised Onions · Garlic · Savory · Natural Collagen-Rich Pork Jus Bulgarian Slow-Braised Pork Cheeks with Red Wine and Onions is a rich winter dish inspired by traditional Bulgarian…
+description: Bulgarian Slow-Braised Pork Cheeks with Red Wine and Onions is a rich winter dish inspired by traditional Bulgarian techniques for prolonged cooking of pork with onions, wine and aromatic herbs.
 intro: Slow-Braised Pork Cheeks · Bulgarian Red Wine · Caramelised Onions · Garlic · Savory · Natural Collagen-Rich Pork Jus Bulgarian Slow-Braised Pork Cheeks with Red Wine and Onions is a rich winter dish inspired by traditional Bulgarian techniques for prolonged cooking of pork with onions, wine and aromatic herbs. Pork cheeks contain substantial connective tissue. During prolonged braising, collagen gradually converts into gelatin, giving the meat exceptional tenderness and the sauce natural body and a silky texture. Onions are cooked slowly to develop their natural sweetness. Dry red wine contributes acidity, tannic structure and depth of flavour, while garlic, savory, paprika and black pepper establish a characteristic Bulgarian aromatic profile. Unlike an ordinary pork stew, the objective is exceptionally tender meat that retains its shape, accompanied by a small quantity of highly concentrated natural sauce. The professional method includes preliminary salting, controlled browning, slow onion caramelisation, red wine reduction, prolonged braising and final glazing. This recipe is an original festive interpretation using traditional Bulgarian ingredients rather than a single regional ceremonial preparation. The final result should feature pork with an exceptionally tender structure, concentrated savoury flavour, soft caramelised onions and a rich, glossy sauce without flour or starch.
 date: 2026-12-22
 status: review
@@ -285,6 +285,7 @@ steps:
   - title: Final service
     text: "Spoon a moderate quantity of natural sauce over the meat. Keep the glossy glazed surface visible. Sprinkle with a little fresh parsley. Do not add unrelated sauces or decorative components. Serving temperature: approximately 65–70 °C. Final standard: Bulgarian pork cheeks should be exceptionally tender, with a delicate, almost buttery structure while retaining their shape. The caramelised onions should be soft and sweet, with a concentrated aroma. The natural sauce should be rich, smooth and glossy, with characteristic gelatinous body developed through prolonged braising. Red wine should contribute depth and balanced acidity without overpowering the meat."
 tips:
+  - "General information: Serves: 6 · Main ingredient: 1800 g trimmed pork cheeks · Expected yield: approximately 1600–1900 g finished dish, including sauce · Active preparation: 50 minutes · Preliminary salting: 4–6 hours · Meat browning: 20 minutes · Onion caramelisation: 25–30 minutes · Wine reduction: 12–15 minutes · Slow braising: 2 hours 45 minutes to 3 hours 30 minutes · Final sauce reduction: 15–20 minutes · Resting: 15 minutes"
   - The most important factor in pork cheeks with red wine and onions is controlling collagen conversion and developing the sauce correctly. Do not rush the braising process. Maintain a gentle simmer until the meat is genuinely tender. Caramelise the onions slowly without added sugar and reduce the red wine before incorporating the stock. Do not use flour or starch. The natural gelatin released from the pork cheeks will provide the necessary body and silky texture.
 allergens:
   - Milk and dairy
@@ -292,7 +293,7 @@ allergens:
   - Sulphites (wine)
 translation:
   status: published
-  sourceHash: 2c6e588c04f30aeb
+  sourceHash: adfc668c693ae236
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

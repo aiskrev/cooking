@@ -1,7 +1,7 @@
 ---
 title: Bulgarian Baked Pork Liver with Onions and Savory
 description: Bulgarian Baked Pork Liver with Onions and Savory is a characteristic dish of Bulgarian home-style winter cooking, particularly appropriate during the traditional preparation of pork and offal around Christmas.
-intro: Bulgarian Baked Pork Liver with Onions and Savory is a characteristic dish of Bulgarian home-style winter cooking, particularly appropriate during the traditional preparation of pork and offal around Christmas. The principal component is fresh pork liver, cut into uniform pieces and baked over a base of slowly softened onions. Bulgarian savory, sweet paprika and black pepper establish its familiar aromatic profile. The onions provide natural sweetness and moisture, while controlled final baking prevents excessive drying of the liver. Properly prepared liver should be completely cooked, with a tender, even texture, without a raw centre or a hard, grainy exterior.
+intro: Oven-Baked Pork Liver · Sweetened Onions · Bulgarian Savory · Natural Pan Juices Bulgarian Baked Pork Liver with Onions and Savory is a characteristic dish of Bulgarian home-style winter cooking, particularly appropriate during the traditional preparation of pork and offal around Christmas. The principal component is fresh pork liver, cut into uniform pieces and baked over a base of slowly softened onions. Bulgarian savory, sweet paprika and black pepper establish its familiar aromatic profile. The onions provide natural sweetness and moisture, while controlled final baking prevents excessive drying of the liver. Properly prepared liver should be completely cooked, with a tender, even texture, without a raw centre or a hard, grainy exterior.
 date: 2026-12-22
 status: review
 review: true
@@ -191,12 +191,13 @@ steps:
 
       Final standard: The pork liver should be completely cooked, with an even, tender texture and no raw centre. The onions should be sweet, soft and succulent, while the carrots contribute natural body to the sauce. Savory should be clearly identifiable without dominating the liver flavour. There should be no burnt paprika, dry flour patches or excessive free fat.
 tips:
+  - "General information: Serves: 4 · Preparation: 30 minutes · Vegetable cooking: 20–25 minutes · Baking: approximately 18–25 minutes · Resting: 5 minutes · Total time: approximately 75–85 minutes"
   - The most important factor in oven-baked pork liver is controlling internal temperature while using the shortest necessary baking time. Cut the liver into uniform 15–18 mm pieces, arrange it over precooked softened onions and begin checking with a probe thermometer before the estimated baking time ends. Remove as soon as the thickest pieces reach 71 °C. This achieves safe doneness without unnecessary drying.
 allergens:
   - Gluten
 translation:
   status: published
-  sourceHash: 7389de3ae8dc66b6
+  sourceHash: 52bcf4f9069d2263
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

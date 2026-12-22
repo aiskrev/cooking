@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Plum Fruit Leather with Walnuts
-description: Traditional Bulgarian Fruit Dessert · Blue Plums · Walnut Kernels · Slow Dehydration · Natural Fruit Sweetness Bulgarian Plum Fruit Leather with Walnuts is a traditional fruit preparation made from fully ripened blue plums that are…
+description: Bulgarian Plum Fruit Leather with Walnuts is a traditional fruit preparation made from fully ripened blue plums that are cooked, reduced and slowly dried into a dense, flexible fruit sheet.
 intro: Traditional Bulgarian Fruit Dessert · Blue Plums · Walnut Kernels · Slow Dehydration · Natural Fruit Sweetness Bulgarian Plum Fruit Leather with Walnuts is a traditional fruit preparation made from fully ripened blue plums that are cooked, reduced and slowly dried into a dense, flexible fruit sheet. Adding walnut kernels creates a characteristic contrast between the concentrated sweet-tart flavour of the plums and the rich aroma of the nuts. Fruit leather belongs to the Bulgarian tradition of preserving seasonal fruit for winter. In the Gabrovo region, plum fruit leather with walnuts is also popularly known as“Gabrovo Chocolate.” Unlike fruit jam, fruit leather is not stored as a thick fruit mixture in jars. The plum purée is spread into a thin layer and gradually dehydrated until it develops a flexible structure suitable for cutting into strips, rolling or forming small blocks. This recipe relies on the natural sweetness of ripe fruit without added sugar. Walnuts are incorporated immediately before drying so they remain evenly distributed throughout the fruit base. The final result should be dark violet to dark brown fruit leather with concentrated plum aroma, moderate acidity, a soft elastic structure and clearly identifiable walnut pieces. Times and yield are technical estimates for this recipe. Actual drying depends on plum moisture content, layer thickness and oven characteristics.
 date: 2026-12-22
 status: review
@@ -212,12 +212,13 @@ steps:
 
       Preserve the natural character of the fruit preparation. Serving temperature: 18–22 °C. Final standard: Bulgarian plum fruit leather should be dark violet to dark brown, with even thickness and an elastic structure. The surface should be dry to the touch without wet or paste-like sections. The flavour should be intensely plum-forward, naturally sweet and moderately acidic. Walnuts should remain clearly identifiable, aromatic and evenly distributed.
 tips:
+  - "General information: Serves: 8 · Main ingredient: 2000 g fresh blue plums · Expected yield: approximately 450–650 g finished fruit leather, depending on dehydration · Portion: approximately 55–80 g · Active preparation: 30 minutes · Initial cooking: 25–35 minutes · Purée reduction: 35–50 minutes · Walnut preparation: 10 minutes · Dehydration: approximately 6–10 hours · Cooling: 30–45 minutes · Total time: approximately 9–13 hours"
   - The most important factor in plum fruit leather is controlling the thickness of the fruit layer and the degree of dehydration. Spread the purée into an even 3–4 mm layer and dry at approximately 60 °C. Do not increase the temperature to accelerate the process. Check the thickest sections because they dry last. Add the walnuts before dehydration and press them gently into the purée. This produces flexible fruit leather with securely embedded nuts, without burnt edges or a moist centre.
 allergens:
   - Tree nuts
 translation:
   status: published
-  sourceHash: 9f12a5bd93a37c7e
+  sourceHash: 37071017e7590b95
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22

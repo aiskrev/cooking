@@ -1,6 +1,6 @@
 ---
 title: Bulgarian Christmas Roast Turkey with Rice and Mushrooms
-description: Whole Roast Turkey · Rice · Button Mushrooms · Oyster Mushrooms · Onions · Bulgarian Savory · Natural Turkey Jus Bulgarian Christmas Roast Turkey with Rice and Mushrooms is a rich festive dish suitable for Christmas and New Year's…
+description: Bulgarian Christmas Roast Turkey with Rice and Mushrooms is a rich festive dish suitable for Christmas and New Year's celebrations.
 intro: Whole Roast Turkey · Rice · Button Mushrooms · Oyster Mushrooms · Onions · Bulgarian Savory · Natural Turkey Jus Bulgarian Christmas Roast Turkey with Rice and Mushrooms is a rich festive dish suitable for Christmas and New Year's celebrations. A whole turkey is slowly roasted until its skin becomes golden and its meat remains succulent, while an aromatic rice and mushroom preparation with onions, carrots and traditional Bulgarian herbs complements its flavour. The main challenge is the difference between white and dark turkey meat. Breast meat is relatively lean and can dry out easily, while the legs contain more connective tissue and require longer cooking. In this recipe, the rice and mushroom filling is prepared separately from the turkey. This allows precise control over the doneness of both the meat and rice without the risk of undercooked stuffing inside the cavity. The professional method includes preliminary dry salting, careful skin drying, controlled roasting, separate preparation of the rice and mushroom accompaniment, and reduction of the natural roasting juices.
 date: 2026-12-22
 status: review
@@ -281,12 +281,13 @@ steps:
 
       Sprinkle the rice with fresh parsley. Serving temperature: 65–70 °C. Final standard: The turkey should have evenly roasted golden skin and succulent meat without undercooked sections. The rice should be properly hydrated with distinct grains and clearly identifiable mushroom pieces. Savory and spearmint should establish a balanced Bulgarian aromatic profile. The natural sauce should be concentrated, smooth and free from excessive fat.
 tips:
+  - "General information: Serves: 8 · Main ingredient: 1 whole turkey, 4000–4500 g · Yield: approximately 8 festive portions · Active preparation: 60 minutes · Preliminary salting: 12–18 hours · Rice and mushroom preparation: 45 minutes · Turkey roasting: approximately 2 hours 45 minutes to 3 hours 45 minutes · Meat resting: 30 minutes · Final sauce preparation: 15 minutes"
   - The most important factor in whole roast turkey is controlling the internal temperature of the breast and legs. Use a probe thermometer and check several locations. All sections must reach at least 74 °C. Prepare the rice and mushroom accompaniment separately to avoid the risk of undercooked stuffing and maintain better control over meat succulence.
 allergens:
   - Milk and dairy
 translation:
   status: published
-  sourceHash: cf8c7d06874d6010
+  sourceHash: e2e73ace20c1b1eb
   reviewed: false
   translator: AI-assisted translation
   updated: 2026-12-22
