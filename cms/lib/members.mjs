@@ -197,7 +197,12 @@ export async function resetPassword(ctx, { token, password, ip }) {
   return { ok: true, user };
 }
 
+/** Опити със сегашната парола (смяна на паролата, изтриване на профила): отвлечена сесия не бива да я налучква безкрайно */
+const passwordTries = (ctx, id) => allow(ctx, 'password-check:' + id, 10, 3600e3);
+const TOO_MANY = { status: 429, error: 'Твърде много опити. Опитайте по-късно.' };
+
 export async function changePassword(ctx, user, { current, next }) {
+  if (!passwordTries(ctx, user.id)) return TOO_MANY;
   const u = ctx.db.get('SELECT * FROM users WHERE id = ?', user.id);
   if (!u || !(await verifyPassword(u.password_hash, String(current ?? '')))) return { status: 400, error: 'Текущата парола не е вярна.' };
   const bad = validatePassword(next, u.email);
@@ -231,6 +236,7 @@ export const DELETED_AUTHOR = 'Изтрит профил';
 
 /** beforeDelete – външни връзки на профила (eBag), които се прекратяват, докато кодовете им още съществуват */
 export async function deleteAccount(ctx, user, { password, ip, beforeDelete }) {
+  if (!passwordTries(ctx, user.id)) return TOO_MANY;
   const u = ctx.db.get('SELECT * FROM users WHERE id = ?', user.id);
   if (!u || !(await verifyPassword(u.password_hash, String(password ?? '')))) return { status: 400, error: 'Паролата не е вярна.' };
   try { await beforeDelete?.(u.id); } catch { /* профилът се изтрива и когато външната услуга не отговаря */ }

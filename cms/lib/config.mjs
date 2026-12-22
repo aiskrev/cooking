@@ -25,8 +25,6 @@ export const config = {
   // 'auto' – Secure бисквитка само при HTTPS (според X-Forwarded-Proto); '1' – винаги; '0' – никога
   cookieSecure: env.CMS_COOKIE_SECURE || 'auto',
   allowedOrigins: (env.CMS_ALLOWED_ORIGINS || '').split(',').map((s) => s.trim()).filter(Boolean),
-  turnstileSecret: env.TURNSTILE_SECRET || '',
-  turnstileSiteKey: env.TURNSTILE_SITE_KEY || '',
   // Cloudflare Access пред /admin (виж docs/admin/02-TARGET-ARCHITECTURE.md): без двете стойности проверката е изключена
   cfAccess: {
     teamDomain: env.CF_ACCESS_TEAM_DOMAIN || '',

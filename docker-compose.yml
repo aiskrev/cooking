@@ -31,7 +31,6 @@ services:
       SITE_URL: ${SITE_URL:-http://localhost:8080}
       INDEXABLE: ${INDEXABLE:-}
       CMS_COOKIE_SECURE: ${CMS_COOKIE_SECURE:-auto}
-      TURNSTILE_SECRET: ${TURNSTILE_SECRET:-}
       # Писма за профилите: локално – файлове в тома cms-data (/data/outbox), без реално изпращане
       MAIL_TRANSPORT: ${MAIL_TRANSPORT:-outbox}
     volumes:
