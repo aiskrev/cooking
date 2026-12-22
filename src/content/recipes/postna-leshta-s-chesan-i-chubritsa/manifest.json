@@ -1,0 +1,96 @@
+{
+  "slug": "postna-leshta-s-chesan-i-chubritsa",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 14 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian lentil stew-8.png",
+      "sourceSha256": "10eaac36443259a2ba66ec51a9eeaf0b3e1ccfe5f6a7574877fecb4dfda2de42",
+      "sourceBytes": 2488628,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Lenten Lentil Stew-1.png",
+      "sourceSha256": "6ee7ec19183ac1a6a85e91ce50a26f82f51b955c1bbb92859b6710e6454865a0",
+      "sourceBytes": 2393536,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Lenten Lentil Stew-7.png",
+      "sourceSha256": "2e521928b6debd2c1a32f54b136c7287abcd82c4fc05a95e8618eb6f706a3f16",
+      "sourceBytes": 2414169,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Lentil Stew with Garlic-3.png",
+      "sourceSha256": "136d2161ccaf952b16f9fae7bf1783a90e44d8e20825e0cb4e375cc67707b901",
+      "sourceBytes": 2439105,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Pouring Brown Lentils into a Rustic Pot-10.png",
+      "sourceSha256": "f4b093cd1c96b1e72b25cc635e7c529c8b5ffbbd9866e9d36ab67a8c5749d8bc",
+      "sourceBytes": 2433863,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Rinsing Bulgarian Brown Lentils-5.png",
+      "sourceSha256": "a0626093e0174074d25db10a60f8618b99714273bebd8d8035d8029e1d105ef1",
+      "sourceBytes": 2625808,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Sweating Onions and Carrots for Lentil Stew-2.png",
+      "sourceSha256": "3657625a4f26d812d04b21666cbe494af955ebac7f0069eae8bfd8e8d1e1d7a9",
+      "sourceBytes": 2591945,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing Bulgarian Lentil Stew-6.png",
+      "sourceSha256": "a405468b4ecd9ffcad8d817cfcc80afc2bdbcee7c042eeb5684589f712f7c790",
+      "sourceBytes": 2512173,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Lentil Stew Ingredients-4.png",
+      "sourceSha256": "ba9ca333bf04c875e838f0973e54600cd8291416922bc83b6c193bcfd0e3851a",
+      "sourceBytes": 2592826,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Lentil Stew Ingredients on Walnut Board-9.png",
+      "sourceSha256": "c075dedbdfe43f2f8f9045398747aaca038f32b41615644c86bda7f9bfb8e7f5",
+      "sourceBytes": 2619161,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

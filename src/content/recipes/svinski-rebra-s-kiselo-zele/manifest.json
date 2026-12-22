@@ -1,0 +1,96 @@
+{
+  "slug": "svinski-rebra-s-kiselo-zele",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 20 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Slow-roasted Bulgarian ribs and sauerkraut-3.png",
+      "sourceSha256": "65eea92757ee493740399cc953acc6247541147421f4feb850e6132c46a4b10b",
+      "sourceBytes": 2650089,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Ribs with Golden Sauerkraut-6.png",
+      "sourceSha256": "552ca3b9f192debe894c97f370ddc06376efdee65e00e8a4ca620ccae2b03bd6",
+      "sourceBytes": 2798696,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Roasted Ribs with Bulgarian Sauerkraut-10.png",
+      "sourceSha256": "ea778dd8b7007d87444c792b7e8a0d8982618a15ba24d9f6e5396e783552d890",
+      "sourceBytes": 2729996,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Slow-roasted ribs with sauerkraut-7.png",
+      "sourceSha256": "c848ecf883e88cc29ef5bb61c8c075d074a5e18d29be4f4490f7fed3a90848fb",
+      "sourceBytes": 2553016,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pork ribs with sauerkraut-9.png",
+      "sourceSha256": "c4a1e4ce89081f1e1ef5875497f3de490c00c10f401297323db76acae9c1485d",
+      "sourceBytes": 2443000,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Seasoned Pork Ribs Over Sauerkraut-1.png",
+      "sourceSha256": "0ad5bf80c46d39aa0ad654b00ef02f4118fd91bd1cd760ffb282d01aafab3638",
+      "sourceBytes": 2716081,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing Bulgarian pork ribs-8.png",
+      "sourceSha256": "0e79945be643c45c9d0bc0e8e7384211a36549bf1dd856a16964f6ce94f83e47",
+      "sourceBytes": 2461388,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Chef slicing fermented sauerkraut-5.png",
+      "sourceSha256": "89797e7e0856d9127bc89760ecbaae31bdc400b7ba53c37cdcbe2c734a0764f3",
+      "sourceBytes": 2600750,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Paprika, pepper and chubritsa for sauerkraut ribs-4.png",
+      "sourceSha256": "2813cf86d369cc5b45f8f29ea1966e0e101abec90949a3516dd7a895849167b9",
+      "sourceBytes": 2586631,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian winter ingredients for sauerkraut ribs-2.png",
+      "sourceSha256": "0940e1e39002a02939742e8961ac6d8e6ee8676c4bf525860506428cd9bcb3c8",
+      "sourceBytes": 2791442,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

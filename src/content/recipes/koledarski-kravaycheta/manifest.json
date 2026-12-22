@@ -1,0 +1,96 @@
+{
+  "slug": "koledarski-kravaycheta",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 27 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian Christmas Bread Rings-1.png",
+      "sourceSha256": "5805fd83c123857055dd8e3a3525c58635e93cd66a5433c293582ba5886096e0",
+      "sourceBytes": 2667701,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Koledarski Bread Rings-9.png",
+      "sourceSha256": "ff6b004971346baac2a0f0459ffe18ff966fe99d764c542e9fa2c37d856ff03e",
+      "sourceBytes": 2754431,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Raw Bulgarian Christmas Bread Rings-10.png",
+      "sourceSha256": "a405dbbffa230266d1c7e8cf7e58ba3a7de696084b1b0a4ebe4e5aa29b50325e",
+      "sourceBytes": 2508533,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Shaping Bulgarian Christmas Bread Rings-5.png",
+      "sourceSha256": "af8b168880ebf82fef67834b7dc8fb3a9489d62408c8f3ae1ec903f06bbe8c5c",
+      "sourceBytes": 2756314,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Eight rested dough rounds for koledarski kravai-6.png",
+      "sourceSha256": "1166a5ed4696f3e3ba1d3127a63503eb743aab8fd6d973dc7c74d886ec9517f8",
+      "sourceBytes": 2971933,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Rested Bulgarian Koledarski Kravai Dough-2.png",
+      "sourceSha256": "e34bc0a378a273b1c24d5ac096a6c24b62a0b524f09321c00b4faa7e40276a21",
+      "sourceBytes": 2457361,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Kneading Bulgarian Christmas bread dough-8.png",
+      "sourceSha256": "7b9622c9ed9537c27d8f2987ff5c2c401c4c303ad0207753498e276ba5b06293",
+      "sourceBytes": 2697503,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Hands mixing Bulgarian Christmas bread dough-3.png",
+      "sourceSha256": "c6db18c03a0ecfce0911e40e12c65fbd7542a5aa1d6f9b48925c25e2a2ca72df",
+      "sourceBytes": 2960632,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Flour Sifting for Bulgarian Koledarski Kravai-7.png",
+      "sourceSha256": "b75519ca4af89697e64fbc12b9b3844c2569b28f67c89556edad044591d7da5c",
+      "sourceBytes": 2715085,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Four Ingredients for Koledarski Kravai-4.png",
+      "sourceSha256": "e72f5785f17f458828170e0844b3add1533e5abb19f55e456fff72275dd5622c",
+      "sourceBytes": 2752989,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

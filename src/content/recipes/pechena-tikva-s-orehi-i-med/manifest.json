@@ -1,0 +1,96 @@
+{
+  "slug": "pechena-tikva-s-orehi-i-med",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 19 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Elegant Bulgarian Honey-Walnut Pumpkin-10.png",
+      "sourceSha256": "c35874cf9b5e963a35a6a556ed8a3ae90844846beaf937729a5f2907b9e390aa",
+      "sourceBytes": 2183928,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Honey-glazed pumpkin with toasted walnuts-9.png",
+      "sourceSha256": "9a45d3b8c868d00ec250d177e22806ff1c57fa038282acd77ea4fa8d77f2c233",
+      "sourceBytes": 2561737,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Mid-Roast Pumpkin Wedges-7.png",
+      "sourceSha256": "5c56caf2b3fde3a5fc6ace6deb9ce4b22703b8db32f6bf496df2ab4a3012e48c",
+      "sourceBytes": 2054889,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Walnuts toasting in a rustic Bulgarian kitchen-1.png",
+      "sourceSha256": "6f2a179d460422e110881b3260506fb6b4e0d16a6c4ea88565a5e8356d837efc",
+      "sourceBytes": 2370026,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pumpkin Wedges Enter the Oven-5.png",
+      "sourceSha256": "6fcaf6ab747d1e80db7274a177bb4a7e85232f76bb85e3941a6fd166acb2c4b6",
+      "sourceBytes": 2120693,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Pumpkin Wedges Ready to Roast-2.png",
+      "sourceSha256": "9fe43c48e0571eaa63482b8dd6caec6efa05787ddf97863e82293e3494901769",
+      "sourceBytes": 2187928,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Six pumpkin wedges on rustic oak-4.png",
+      "sourceSha256": "77424ffb42ba3512afa2273bf42c56c9d51e627f61da6bc0d2010c620b27e9dc",
+      "sourceBytes": 2454037,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Chef scoops seeds from a halved pumpkin-8.png",
+      "sourceSha256": "7f082e07b4d94b22a959e32482042a656b87828a4c98d8ebf8ec437c92376069",
+      "sourceBytes": 2157858,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Chef Slices Muscat Pumpkin-6.png",
+      "sourceSha256": "7b1e4f6b7b7b8d2fb0c1c0ccddda140498b628487459c04869765aae3ffea4ab",
+      "sourceBytes": 2236438,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Muscat pumpkin with walnuts and honey-3.png",
+      "sourceSha256": "c052cbcdf7c4759e6f8ebabc76d999656f89ac7ba71610599d33b988543adbe5",
+      "sourceBytes": 2617390,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

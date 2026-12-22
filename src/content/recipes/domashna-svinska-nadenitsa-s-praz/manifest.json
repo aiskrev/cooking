@@ -1,0 +1,96 @@
+{
+  "slug": "domashna-svinska-nadenitsa-s-praz",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 11 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian pork and leek sausages-7.png",
+      "sourceSha256": "fbe81c11f56f48f0cd993ab35a51e0b73f545d18de5595d23a3a7f574d0c69fc",
+      "sourceBytes": 2264579,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian Pork and Leek Sausages-9.png",
+      "sourceSha256": "b15a9bc25c78827127ffb245eb7a858f7c950cf9413b00170eb7fb5711750c69",
+      "sourceBytes": 2543844,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Raw Bulgarian pork and leek sausages-8.png",
+      "sourceSha256": "a69581cf2e3b8125d250527dcb99c57fd65eb4269b8750df85fcef79531619e8",
+      "sourceBytes": 2737432,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Stuffing Bulgarian Sausage with Leek-6.png",
+      "sourceSha256": "df6c00c3ea8f96ac474085ea4a5641d88187a328ddbb0aeeb68b0b0ac20c3dbc",
+      "sourceBytes": 2580141,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Rinsing natural hog casings-10.png",
+      "sourceSha256": "69590679ca3fbe6f7e0d4eb283c8ea2b8a56867b61155cae24af52acbeeffb6f",
+      "sourceBytes": 2412821,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Mixing Fresh Bulgarian Pork Sausage-3.png",
+      "sourceSha256": "ad0ee59bafabdbfdae34b9b65798347bad24dd55a83c76b51765f26f5d1f198d",
+      "sourceBytes": 2769443,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing Pork Shoulder for Bulgarian Sausage-5.png",
+      "sourceSha256": "7314b771c3912c65a8632009ff8e6f20c9449212b6d4ebe215ab487ceef779ea",
+      "sourceBytes": 2710797,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Dicing pork back fat for Bulgarian sausage-2.png",
+      "sourceSha256": "70d30e6e25453c5c5f650f865cfba1e5ff0c13fb36eebc4ee286b27e33e03f6c",
+      "sourceBytes": 2660967,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Finely Chopped Leek for Pork Sausage-4.png",
+      "sourceSha256": "e1577181b81928f6bcecb15dbf2da6d1b6725dfc177914e93ef26224914f88d1",
+      "sourceBytes": 2685418,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Fresh Bulgarian Pork Sausage Setup-1.png",
+      "sourceSha256": "3c6fe51ee931330a1a0f07564422d9a975f2a85fcc1efae3c42ba0dc48d1c907",
+      "sourceBytes": 2778974,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

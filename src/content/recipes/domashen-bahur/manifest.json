@@ -1,0 +1,96 @@
+{
+  "slug": "domashen-bahur",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 31 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Traditional Bulgarian bahur, elegantly plated-7.png",
+      "sourceSha256": "c21e7f886e43247625c38c32846e236d60b7833c92bd9b45d8826236cb212c0e",
+      "sourceBytes": 2526913,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Bahur, Thickly Sliced-4.png",
+      "sourceSha256": "3e41c7d9fc2fe41e199360de28cafc5f80e33c1750df7c583b5680cfd8d2ca4a",
+      "sourceBytes": 2651859,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Bahur Simmering in Enamel Pot-5.png",
+      "sourceSha256": "4204686e724452091756f5b81c35814c9acdd77f2f31e78cb2c70ea17d3b3ef3",
+      "sourceBytes": 2383210,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Filling traditional Bulgarian bahur sausage-9.png",
+      "sourceSha256": "68203299b92e8f9f5d1b130082f8ba332b19a5348be10955c4531f7573bd8f09",
+      "sourceBytes": 2720360,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Hand-mixing traditional Bulgarian bahur filling-8.png",
+      "sourceSha256": "b5a07d0081a17c36f976dc663f7b6998f4ff346570741d7250c0a6b53aa90efc",
+      "sourceBytes": 2664790,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing rice and onion for bahur-6.png",
+      "sourceSha256": "e74827cd107e1cb7f22331984c3724e879d0ba07e2986cf96db9371520c30e06",
+      "sourceBytes": 2666457,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Rinsing Natural Casings for Bulgarian Bahur-3.png",
+      "sourceSha256": "9c3b194d21b42c572b3718e29606fab1b008ff63fc527edd74b2866371be473d",
+      "sourceBytes": 2355210,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Simmering Ingredients for Traditional Bulgarian Bahur-1.png",
+      "sourceSha256": "a3c7069b74b6c5b7884eac20f65ec3c4aadaa03adf921db43db98d88442c57bd",
+      "sourceBytes": 2552718,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Rinsing Ingredients for Bulgarian Bahur-10.png",
+      "sourceSha256": "bc898c99381484693187c39e8e09e791d8bf58cbb2f6c271e503c15d25e6e136",
+      "sourceBytes": 2832703,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Traditional Bulgarian Bahur Mise en Place-2.png",
+      "sourceSha256": "34a4fe5c2480cd15a6e1e6f2b660b73c7185f783c8672dcf71ebe642ffcc2e1a",
+      "sourceBytes": 2909755,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

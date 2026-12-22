@@ -1,0 +1,96 @@
+{
+  "slug": "medeni-orehovki",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 16 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Honey Walnut Cookies on Cream Plate-6.png",
+      "sourceSha256": "272ee40e05e3502ae200571e9c3fec8169ec4347907fe66c5a92a330a0044dc1",
+      "sourceBytes": 2410629,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Honey Walnut Cookies-8.png",
+      "sourceSha256": "7d12d27dd349e27dfa6bd5041ac917672a634f7db5e0772ed4763214606c3074",
+      "sourceBytes": 2830303,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Honey Walnut Cookies Baking-5.png",
+      "sourceSha256": "70525bf3befafe464820785de8896b75abfc85862b428ab975d6948dbcac93c2",
+      "sourceBytes": 2296349,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Shaping Bulgarian honey walnut cookies-7.png",
+      "sourceSha256": "84b4cb5d50b1d32b874b2447a7f0a6926f3a4edd5bf0d4e0dbfd59d1d6ce003f",
+      "sourceBytes": 2467759,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Sticky Bulgarian Honey Walnut Mixture-9.png",
+      "sourceSha256": "a5ad485d746bfc3037da225dfdee3d61b4286a0a0324bf2791b05ef52a4b79d8",
+      "sourceBytes": 2683101,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Crafting Bulgarian Honey Walnut Cookies-10.png",
+      "sourceSha256": "4e9de8b10fb8db134825e69d6715f398e53bd005d0597f692cae7fd069ff747b",
+      "sourceBytes": 2740892,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Homemade Bulgarian Honey Walnut Cookies-3.png",
+      "sourceSha256": "ba2d36d8e79893dc37be18cf8aeba2a65174059257336c9726986741fb138bc5",
+      "sourceBytes": 2521732,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Hand-Sorting Walnuts for Bulgarian Honey Cookies-2.png",
+      "sourceSha256": "feccb44a459f9a9cdc3a87b4552801e4b0c1c1f3ec1b79eeccd01de671f5a15e",
+      "sourceBytes": 2396851,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Egg whites and honey for walnut cookies-4.png",
+      "sourceSha256": "b2833efcdaab2b75a58d0f1525d07f568bce86571826e887cf8c1ee89891664b",
+      "sourceBytes": 2749676,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Honey Walnut Cookies-1.png",
+      "sourceSha256": "36ac67fcbab18547da8bcf0c82ad69611bcac937dc7d2ba997ac9e9ae79d35bd",
+      "sourceBytes": 2703646,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

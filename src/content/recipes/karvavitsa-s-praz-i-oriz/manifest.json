@@ -1,0 +1,96 @@
+{
+  "slug": "karvavitsa-s-praz-i-oriz",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 30 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian blood sausage with rice and leeks-4.png",
+      "sourceSha256": "a9c33c7cfb3e1d10aec6f1f4a32a4648d628930f08043c11ff46dbea1999f4fb",
+      "sourceBytes": 2434653,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Sliced Bulgarian karvavitsa with rice and leek-10.png",
+      "sourceSha256": "ac773666ecaea46dc5e5dd00a3c77898363784ca0ecd203ed47d51647ae65a3c",
+      "sourceBytes": 2701530,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Blood Sausage Making-3.png",
+      "sourceSha256": "7755288f6e22653371d81e52f0fd59d5b10e3cae9168dd5ab23315cdbee11b31",
+      "sourceBytes": 2416704,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Gently poached Bulgarian karvavitsa-9.png",
+      "sourceSha256": "06cc2611587f652d338f897950887e760390799a0ce7772a8659259348ce8752",
+      "sourceBytes": 2206822,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Crafting Bulgarian Winter Blood Sausage-6.png",
+      "sourceSha256": "77427156610825559b4306fe3ca46727351f0ada1c5f4d5d7f9235fa7c14843a",
+      "sourceBytes": 2750624,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Rinsing natural casings for Bulgarian karvavitsa-8.png",
+      "sourceSha256": "16cf421b5a8f2414b0c237d70118a32fdd794e6bca5b32b1369d098bd172e8cb",
+      "sourceBytes": 2356098,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Slicing Bulgarian leeks for karvavitsa-7.png",
+      "sourceSha256": "f60ff8f3caba6d02b50432144df46b70cb6de24e5a4fa5d26f46ee9b958f1469",
+      "sourceBytes": 2115310,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Dicing pork for Bulgarian karvavitsa-2.png",
+      "sourceSha256": "5b610e04ef36b574dd183fb4fab8ce025724e266fb06f7f35bc6a23efcb60e6d",
+      "sourceBytes": 2440674,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Cooling Rice for Bulgarian Karvavitsa-1.png",
+      "sourceSha256": "94ff633795e3384d7da504d2a0ecf469cc0fe148165d47f95903e9dbace31929",
+      "sourceBytes": 2133329,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Karvavitsa Ingredients, Winter Mise en Place-5.png",
+      "sourceSha256": "1c232af62b5a4ed52aeb5b139fd8c5bd1df2e8184ddddb6010495a5fe2abf855",
+      "sourceBytes": 2695449,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

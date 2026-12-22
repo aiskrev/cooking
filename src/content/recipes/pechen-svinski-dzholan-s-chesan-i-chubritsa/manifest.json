@@ -1,0 +1,96 @@
+{
+  "slug": "pechen-svinski-dzholan-s-chesan-i-chubritsa",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 28 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian Pork Shank with Savory-2.png",
+      "sourceSha256": "89f678d65571200b8e1e4430a38c836963fe73514f1c3edec1aefe838d1e0137",
+      "sourceBytes": 2563279,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian Pork Shank-10.png",
+      "sourceSha256": "c8807c26dfbf69eb5611c09b5b4642ad5c190a6d0ece2886059706f4e1998fab",
+      "sourceBytes": 2704396,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Early-roasted Bulgarian pork shank-9.png",
+      "sourceSha256": "0de0451b24ea664af2b980f077c94aaa1679936247a82c6c1fe7c06e5575f76a",
+      "sourceBytes": 2303217,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian pork shank-8.png",
+      "sourceSha256": "4fed609ef39ab4e83e5722049743ac4ec587374e00a16a595ac3fc623189f7bd",
+      "sourceBytes": 2818019,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Slow-roasted Bulgarian pork shank-6.png",
+      "sourceSha256": "6381928065b960d4eb47f75424baefa1ff5603e69ed7d636db13941f5df0815b",
+      "sourceBytes": 2519469,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Seasoned Bulgarian Pork Shank Ready to Roast-5.png",
+      "sourceSha256": "f37db9dfe82a7d030c5e5c744a35628e24b06de2b686d219f8f334b6ff733a9d",
+      "sourceBytes": 2585169,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Seasoning a Bulgarian pork shank-1.png",
+      "sourceSha256": "44587e0539cc4248c5e5e09f786920896e5a9be3db5df62fd6da35a815a20f72",
+      "sourceBytes": 2671981,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Drying a raw pork shank-7.png",
+      "sourceSha256": "ff10bd70344dcfaf01b1fdbde16d129b199b88b1545eabb95eacebf80533e763",
+      "sourceBytes": 2517918,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Garlic and spices for Bulgarian pork shank-4.png",
+      "sourceSha256": "27011c85eafa982a91890351657f376798a5e9bb5ccc7d195344dff9471c6e29",
+      "sourceBytes": 2200966,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pork shank mise en place-3.png",
+      "sourceSha256": "c19b5c6763546dbfc78575c9f6a4aeb9b7b8fbece3ab1ccbc7a937c6994db40c",
+      "sourceBytes": 2570635,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

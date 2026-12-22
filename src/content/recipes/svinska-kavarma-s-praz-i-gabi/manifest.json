@@ -1,0 +1,96 @@
+{
+  "slug": "svinska-kavarma-s-praz-i-gabi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 12 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Elegant Bulgarian Pork Kavarma-8.png",
+      "sourceSha256": "e5cbfdcc2bdbefc3544e06fa04531839fb95eb550c239eda3bd09dd51ca537e9",
+      "sourceBytes": 2503581,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pork kavarma in a black skillet-9.png",
+      "sourceSha256": "96de1b7f9e020c8670031c194cdf5f4985759681114d7e09f1726c5220c44e02",
+      "sourceBytes": 2766224,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Pork Kavarma in Skillet-10.png",
+      "sourceSha256": "2353f7aa5e8d45effdbd22e82f9b3d367793d8a7e4d5349a810851cd281c85ce",
+      "sourceBytes": 2894998,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Kavarma in the Skillet-7.png",
+      "sourceSha256": "4ba7d97075542e1c6dfad843e3d1debf963dbd0b5af429c61345c54f0e3d37c1",
+      "sourceBytes": 2660502,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden-Seared Pork Neck in Blackened Skillet-1.png",
+      "sourceSha256": "b9aec8b7d4eb51dcbe70628eb7684e1673c65e9f5bf7b0be472df4555e884e9a",
+      "sourceBytes": 2706501,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Cubing Marbled Pork for Kavarma-5.png",
+      "sourceSha256": "24f607f6ddca357957e05146589baeaada3f58b97a7b84cd5823d21dcda7a4f1",
+      "sourceBytes": 2767276,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Leeks, onions, and mushrooms softening in lard-6.png",
+      "sourceSha256": "8e148d4cf6d283d4322a72963e9cc09c7dfaa13af3be52d175f1b9f8fd491d99",
+      "sourceBytes": 2597836,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Slicing leek and onion for Bulgarian kavarma-2.png",
+      "sourceSha256": "6ab0b6b38ce6225390263b0b37df79abe8d307a305413b20ce57acf4f75b628e",
+      "sourceBytes": 2340645,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Slicing Mushrooms for Bulgarian Kavarma-4.png",
+      "sourceSha256": "fe849eccb482f8e2685ab706a424f4fc8a7af75dc0504c6839696e13439526f3",
+      "sourceBytes": 2502659,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pork kavarma mise en place-3.png",
+      "sourceSha256": "0188a4b0cadb822289cdc3d11166f5240854df5e47c5aa18ca59230e76a69bab",
+      "sourceBytes": 2790540,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

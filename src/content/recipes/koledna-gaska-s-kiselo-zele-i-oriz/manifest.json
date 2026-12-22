@@ -1,0 +1,96 @@
+{
+  "slug": "koledna-gaska-s-kiselo-zele-i-oriz",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 9 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas goose with sauerkraut and prunes-4.png",
+      "sourceSha256": "62587ae68c3693da3a1fde1beac05abc8419ed49f8379ed54b24ebf092915a8e",
+      "sourceBytes": 2764143,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Carved golden goose with rice-sauerkraut-prune stuffing-8.png",
+      "sourceSha256": "6759c04d1f8ba8db620903939f309ea8abfcbfcbaec648c05a260d6fcda74fea",
+      "sourceBytes": 2911337,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Partway-roasted goose in an enamel pan-9.png",
+      "sourceSha256": "3f0becb02c4c56da32e42fe54b111053184b50266373eec12f82bba7b9bf6f91",
+      "sourceBytes": 2409773,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Whole Stuffed Goose Ready for the Oven-5.png",
+      "sourceSha256": "a2175c3ca73d5d7ddfa728826240f54caa3695e22089686c80112ef8b822a91d",
+      "sourceBytes": 2295834,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Stuffing a Bulgarian Christmas goose-3.png",
+      "sourceSha256": "7e5e9ed9cdd60b85dc23100f85c10a83c4637c5622dc2bf9a43d5a0b727e3d94",
+      "sourceBytes": 2414080,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Patting the Bulgarian Christmas Goose-7.png",
+      "sourceSha256": "4e16ae4fb14f76cda55abe686eca272ad0159fe4413e9d8bcb1be6803d34aecc",
+      "sourceBytes": 2406345,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden rice, sauerkraut and prune stuffing-6.png",
+      "sourceSha256": "0f1b2f11d63cecb307f728295046bb0e7b27141a3de026fef24bdf808fc054ee",
+      "sourceBytes": 2391136,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Rice, sauerkraut, and prunes_ goose prep-10.png",
+      "sourceSha256": "1495028575a187a5761fb749040a8627614dfdd91743eeec709d463e1bdad895",
+      "sourceBytes": 2681923,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing prunes for Bulgarian Christmas goose-1.png",
+      "sourceSha256": "d805c9093dc226f699d786ebc662a30ffbe10baa1885828506d30b08c69f7cfe",
+      "sourceBytes": 2399951,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Raw Goose with Sauerkraut, Rice, and Prunes-2.png",
+      "sourceSha256": "46f14204dc339a771408f6ad0a893ccd30bdf3e0b6a87674f786b5978c6ceb8d",
+      "sourceBytes": 2688767,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

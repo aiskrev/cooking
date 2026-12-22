@@ -1,0 +1,96 @@
+{
+  "slug": "koledno-svinsko-s-praz-i-zeleva-chorba",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 37 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork Shoulder with Braised Leek-7.png",
+      "sourceSha256": "597ca1dc458cd04375028b2ef5a4cce0981821d96cf3e743627e381f3448ac16",
+      "sourceBytes": 2543728,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Glossy Pork and Leek Reduction-5.png",
+      "sourceSha256": "d3e72bd4805df6122a7794ba0d9e4c99a57e0a1b4f9dd19c2908e474d4c2177e",
+      "sourceBytes": 2616043,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pork and Leek Braise-10.png",
+      "sourceSha256": "df2b3806bbfa7408c56e071dbde75b8c36855f4c61f4ba7c0c4428ceed73a4c0",
+      "sourceBytes": 2574211,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Pouring amber brine over pork and leeks-3.png",
+      "sourceSha256": "79b8068515d6ca04eb0bbec1c52842acdc859eae9718b627b75c00a2c7709657",
+      "sourceBytes": 2826125,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pork and leeks reunited-9.png",
+      "sourceSha256": "f7c820e6774d8caca262f507dcfdc668e8b86c20c67a92589577e2e1452b3a30",
+      "sourceBytes": 2663266,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden-seared pork in cast iron-6.png",
+      "sourceSha256": "05936abca82023ed682014aec38efd83b4a42df926d3af69e8dcdbbf805b8d4b",
+      "sourceBytes": 2696295,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Fresh leeks split and sliced-8.png",
+      "sourceSha256": "393b37d066db1fdba4b574a5f4ae0a409a110de2d6c80daa9ffd1efdcea6ef96",
+      "sourceBytes": 2535046,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Patted-Dry Pork Chunks with Black Pepper-4.png",
+      "sourceSha256": "dc1aeb43d884e86c3f6f491b156aed41514914d08c4ed5832793ef11eacbc71f",
+      "sourceBytes": 2699449,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Pork shoulder trimmed into uniform chunks-2.png",
+      "sourceSha256": "a8ee9f63593140f67863bf79842dddbaf57ab3b38e0c42c1a35bd268fa3acf1a",
+      "sourceBytes": 2724144,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Pork Mise en Place-1.png",
+      "sourceSha256": "44d9a583cfaff4b53bcafcf432928d844056ffc4b10de9110844e5e598908b01",
+      "sourceBytes": 2581298,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

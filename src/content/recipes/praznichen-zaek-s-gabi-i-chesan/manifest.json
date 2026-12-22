@@ -1,0 +1,96 @@
+{
+  "slug": "praznichen-zaek-s-gabi-i-chesan",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 1 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Braised rabbit with golden mushrooms-8.png",
+      "sourceSha256": "5d15f0842b5dc9511a9ac80427762c9c89b339adc5f8a394ded0fc85a0405882",
+      "sourceBytes": 2523762,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Braised Bulgarian Rabbit with Mushrooms-1.png",
+      "sourceSha256": "634c478bb941f7572d1829338db0359f8c914b70fb575d2ee63163df80f5d5e2",
+      "sourceBytes": 2617362,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian winter rabbit braise-10.png",
+      "sourceSha256": "178ab6f9d568268dfa83e2a5033eff4dd0cf221c11fc93fab4d2b383eb278e56",
+      "sourceBytes": 2614231,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Rabbit Braise with Mushrooms-7.png",
+      "sourceSha256": "07d4818f8b7e8176c9cfdb664acfe7af6c2492b7d2e6a353fe50b2cd9fbdfb1c",
+      "sourceBytes": 2647715,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Butter-Seared Rabbit in Enamel Pot-5.png",
+      "sourceSha256": "e14cdac4890bf488c4a8ea7b267319cc8077ab59f2588f298830713da0ba78ad",
+      "sourceBytes": 2600155,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Amber-lit Bulgarian rabbit braise-4.png",
+      "sourceSha256": "b2e32e0757b062b44c53422456ebf109effb64a9aece0380480d8c66c82ed02e",
+      "sourceBytes": 2700571,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Sautéed mushrooms in a Bulgarian enamel pot-6.png",
+      "sourceSha256": "fbffb8377a437f8ec65cbc80d136ad138356bb4dba3ae88740c6fe748f7870f5",
+      "sourceBytes": 2627894,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic kitchen mushroom slicing in warm light-9.png",
+      "sourceSha256": "7041bf2ec9310da56e127c17ddd70e8198f248ff4126ea8ea3df321fa81293b0",
+      "sourceBytes": 2544966,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Chef preparing rabbit for braise-3.png",
+      "sourceSha256": "beefc8d97454661adb9b8abe85312682b14537a069d85786271df0ffed360214",
+      "sourceBytes": 2633009,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian winter rabbit braise preparation-2.png",
+      "sourceSha256": "388c189cd6ca4a934ae4d391c47b574b491a192a31062a2db9b1f1602e131d87",
+      "sourceBytes": 2601838,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

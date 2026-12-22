@@ -1,0 +1,96 @@
+{
+  "slug": "koledna-puyka-s-kesteni-i-oriz",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 10 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas turkey with chestnut stuffing-10.png",
+      "sourceSha256": "125032ae01f6850df7debdc0a81add6eb6ca2152335b5f519601f8ac3836bb3c",
+      "sourceBytes": 2673998,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian Christmas Turkey with Stuffing-9.png",
+      "sourceSha256": "800710f29ecde1fa97d20f56de3d5a7164d3871d5d8b80a24cbab863c5d07629",
+      "sourceBytes": 2875640,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Stuffed Turkey Roasting-7.png",
+      "sourceSha256": "13a5c91856604ebf21793a777ea9f98c4b5013af7f69e17890fcbc4a261885dd",
+      "sourceBytes": 2299314,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Stuffed Turkey-8.png",
+      "sourceSha256": "c08406397c4049b90afba76728d3d5022affc8c36ddfa8cf97dace039dff97dc",
+      "sourceBytes": 2550516,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Stuffing a Bulgarian Christmas Turkey-5.png",
+      "sourceSha256": "0bb7d84cf86f1fad3d7962ffb4ddab3a51de3c371bc95a3567aeee2d7b61a29b",
+      "sourceBytes": 2534934,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Patting Dry a Bulgarian Christmas Turkey-6.png",
+      "sourceSha256": "f9299ffd4715e1b210dd3f8c4a185b7fdc3b4a3c62c498403fa743a5c3e26d4d",
+      "sourceBytes": 2408430,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Turkey with Chestnut Rice-4.png",
+      "sourceSha256": "a83452fa99dc19320fcc63839b57762b8398994e85b8c7d5e420921fa978b028",
+      "sourceBytes": 2758540,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Peeling chestnuts for Bulgarian Christmas turkey-1.png",
+      "sourceSha256": "0cb4a67612fdcbb93d68d957ed711c223f72656de8e87f2cbe04a7b2c36c8dde",
+      "sourceBytes": 2617464,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Turkey Stuffing Prep-2.png",
+      "sourceSha256": "a0b2f69a013d77012b7a59a66371e91e562500a7caa41d6837b285c697d570ab",
+      "sourceBytes": 2678446,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas turkey mise en place-3.png",
+      "sourceSha256": "b39e1c553f7f2c9a906b2dc0e2efbacf888581804f64efbea635e4854ec353bf",
+      "sourceBytes": 2649814,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "pechena-puyka-s-oriz-i-gabi",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 21 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas turkey with mushroom rice-1.png",
+      "sourceSha256": "dd7058ee461bbeef4810756f4a8f3a5e52590b2a0e390bb7c33cb34d4e9986db",
+      "sourceBytes": 2578451,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian Christmas Turkey with Mushroom Rice-9.png",
+      "sourceSha256": "b102795850c5b20a29aa18aab3aca1e1477cc0c4669c99fdc7658c91007845d2",
+      "sourceBytes": 2866895,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Turkey Roasting in Cast Iron-4.png",
+      "sourceSha256": "6b13752095a010a9ed81b8bc4ba3009e043b9f276aa828a0ae862d833c450836",
+      "sourceBytes": 2462864,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Butter-brushed stuffed turkey ready to bake-5.png",
+      "sourceSha256": "8c46e06a6b61fbc3192dc326c8a63f96074b2e5b5040c273f19f71ae16d966b2",
+      "sourceBytes": 2705278,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Stuffing a Bulgarian Christmas turkey-10.png",
+      "sourceSha256": "2aec30aa337c1607c5b149995c546d98fa79a2af756ad3ff304010ccd23401c0",
+      "sourceBytes": 2905693,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Hands Patting a Raw Turkey Dry-7.png",
+      "sourceSha256": "6c69f6efd77cab46890c6d55148a3dd8c9391dfa1ee1e1bd962a598ffa5cccba",
+      "sourceBytes": 2669128,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Buttered rice with mushrooms and onion-6.png",
+      "sourceSha256": "8dcea8036dc3e21706b19fb80ee139d8866e27e01570696b33a38cde198fd9de",
+      "sourceBytes": 2763506,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Chef Slicing Mushrooms on Walnut Board-8.png",
+      "sourceSha256": "59b4fa7f02c063af66334ee926eb3ea79c4407792de5f4443c3c3cfe1ed55cfe",
+      "sourceBytes": 2470459,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Rice and onion prep for roast turkey-3.png",
+      "sourceSha256": "d89de39fbfcec2009761775ef726e72eac4c1998a91123f79af32b25004dbd70",
+      "sourceBytes": 2762709,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas turkey mise-en-place-2.png",
+      "sourceSha256": "64160e9e061dae9efec76d47ba14fb345ec793a0e61e827dfd235ce0fda0419e",
+      "sourceBytes": 3059272,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "postni-zelevi-sarmi-s-gabi-i-oriz",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 23 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Fine-dining Bulgarian cabbage rolls with mushroom rice-4.png",
+      "sourceSha256": "af90b799f8a307c4eae6ae356ff8b5d47c95f42c92e182a259e5823de873c377",
+      "sourceBytes": 2329165,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Sour Cabbage Rolls with Mushroom Rice-5.png",
+      "sourceSha256": "55edd60b5531f2f9703c6fcd4bcc6fac52350fe05504da96b23968e8be53c545",
+      "sourceBytes": 2613813,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Vegan Sarmi, Slowly Simmering-2.png",
+      "sourceSha256": "dc9222b18c1a8e86bfd893278a70043c454fc7813c393a7e4381220ecbd88b50",
+      "sourceBytes": 2431174,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian sour cabbage rolls in cast iron-9.png",
+      "sourceSha256": "5ded2bd7a870fc36b0d01bbf25e3657b3575d3baf44f6783325de81a66dd94d9",
+      "sourceBytes": 2489397,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Hand-Wrapped Bulgarian Cabbage Rolls-3.png",
+      "sourceSha256": "9234fb9507dfb605373d7f878cdcecfa76c1a85565a43dead1bd0bcfd34aa431",
+      "sourceBytes": 2344394,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Steaming Mushroom Rice Sarmi Filling-10.png",
+      "sourceSha256": "899ded19ecbb5ab08a88ab195288818bbfbeab03928c58e6b5cba7e9a65d77cb",
+      "sourceBytes": 2479064,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Rinsed rice and diced onion prep-8.png",
+      "sourceSha256": "2482c706e1b4d90abf22ec98f57c145953aefcb3f212aea2ca1d082fe58db7fb",
+      "sourceBytes": 2245193,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Slicing mushrooms for Bulgarian cabbage rolls-7.png",
+      "sourceSha256": "6204d5a629f2de9d34a1a527682234128e27e655e29f864edc7d82953af37440",
+      "sourceBytes": 2476428,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing sauerkraut leaves for Bulgarian sarmi-1.png",
+      "sourceSha256": "208321d441526d83ad7bc545860b7577377dcb3aaa689a709bf73f11a463bd15",
+      "sourceBytes": 2362050,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian vegan sarmi mise en place-6.png",
+      "sourceSha256": "9e6ccdfffceee26bebf8f33a6da84e231b173fa170473798087ec15b7387ea50",
+      "sourceBytes": 2546780,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

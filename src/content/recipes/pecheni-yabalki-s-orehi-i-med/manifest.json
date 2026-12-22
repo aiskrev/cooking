@@ -1,0 +1,96 @@
+{
+  "slug": "pecheni-yabalki-s-orehi-i-med",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 15 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Honey-Glazed Walnut-Stuffed Baked Apple-2.png",
+      "sourceSha256": "f66e10bbd2e9156595c4d126eb8c8af0ca18b29a418a50b38f706f4d04927250",
+      "sourceBytes": 2210907,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Honey-Walnut Apples in the Oven-3.png",
+      "sourceSha256": "b1fc8207bd151a6039600c338b5f08a587fec008d3f19fc425794277cfadaee0",
+      "sourceBytes": 2246899,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Honey-Walnut Baked Apples-6.png",
+      "sourceSha256": "2637d475a6abd9f13511881bc0d8bbc0f186eb3bf63332e9c8327c734b5e1db1",
+      "sourceBytes": 2676840,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Six Bulgarian apples ready for baking-8.png",
+      "sourceSha256": "b189ea2e1a6d31d80d7f66646f4f8709c1decd56237c248b8285f11fdba8e5b1",
+      "sourceBytes": 2405204,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Honey-Walnut Stuffed Bulgarian Apples-4.png",
+      "sourceSha256": "fa5be3e22bc95f305142aa3041d29ca7b50ae89f356f69b1eceb2025dbb096ad",
+      "sourceBytes": 2553349,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Chopped Walnuts for Bulgarian Baked Apples-7.png",
+      "sourceSha256": "32df1ce7bfb0ff21c357dd1681c8e7241684b15617051794a2f5f59e9c940cff",
+      "sourceBytes": 2397521,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian honey-walnut filling with cored apples-10.png",
+      "sourceSha256": "3bc928358d4a2a3a9353a7aaaa9d924789ba20d92c533e6053d33d3759dbc9e1",
+      "sourceBytes": 2567273,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Coring Apples for a Bulgarian Winter Dessert-1.png",
+      "sourceSha256": "631da01911dd52d2ba444aa2411936ccf4dc90b9ed79db54b67d4faf968977af",
+      "sourceBytes": 2563027,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Washing Six Bulgarian Apples for Dessert-9.png",
+      "sourceSha256": "c3f9dbb8435ad2cc9dfde13868ba9a2ef9c4956cd10d492fb52db438b8d55f64",
+      "sourceBytes": 2626487,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Apples, Walnuts, and Honey-5.png",
+      "sourceSha256": "4e8d9f76e9a62dab7dd22abbc0d35ef8b45021d46e5fc211189d96546be9af53",
+      "sourceBytes": 2484512,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

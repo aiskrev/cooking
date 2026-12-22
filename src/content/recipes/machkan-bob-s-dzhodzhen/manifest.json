@@ -1,0 +1,96 @@
+{
+  "slug": "machkan-bob-s-dzhodzhen",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 25 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Mashed White Beans with Spearmint-8.png",
+      "sourceSha256": "5c5ed461f69e9a7a269d3db0673efc58f1f32059b647e5abb883b3b46ee531ee",
+      "sourceBytes": 2414467,
+      "sourceSize": "1122x1402",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Mashed White Beans with Spearmint-10.png",
+      "sourceSha256": "14b30cbb6e4fdd451ea6dbe37f42709b09f3c9879c8541ef545d875bec6fffab",
+      "sourceBytes": 2682572,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Beans with Spearmint-7.png",
+      "sourceSha256": "5dcb8b6d8d4def429601ea93a19ebfa36fe6236dac111464d024780a6f6eb273",
+      "sourceBytes": 2323496,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian white beans, paprika, and spearmint-4.png",
+      "sourceSha256": "6030d40edd75b9e0bc454c9e71683626de4f6bbcf4ebcafdcf971730baeb400b",
+      "sourceBytes": 2628360,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Mashed Beans with Spearmint-1.png",
+      "sourceSha256": "f3a7bc7ad85304c8540875d99202f7f9364589f17403534a95184a92e034a9cd",
+      "sourceBytes": 2469365,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian White Beans Just Beginning-5.png",
+      "sourceSha256": "5682d23be2ef94ed7cbc210dc84aecd844f742128cbb3c2c10c28823f0ffb2bc",
+      "sourceBytes": 2514187,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Simmering Bulgarian White Beans with Spearmint-3.png",
+      "sourceSha256": "336a768f94412d2ef1a359c88aa2d8ad413d944d9f2ca84ae4fd9c1f555b96b7",
+      "sourceBytes": 2571207,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Rinsed Bulgarian white beans with spearmint-9.png",
+      "sourceSha256": "18741a098ab7306f3baf0038dd38874a26d9b2f5786700811101a269fc43044d",
+      "sourceBytes": 2493973,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Rustic Bulgarian Bean Mash Prep-2.png",
+      "sourceSha256": "1423493b208c0ed8a2c06046c8dbdd85adc4c391ecb03c9cc3be2a5419372c2d",
+      "sourceBytes": 2546029,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian white beans with spearmint-6.png",
+      "sourceSha256": "ca71651162ab54ef9554896c83faf00b3ba194f7eefdfcbbf782b6155665a874",
+      "sourceBytes": 2708495,
+      "sourceSize": "1122x1402",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

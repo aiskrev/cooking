@@ -1,0 +1,96 @@
+{
+  "slug": "rodopsko-agneshko-s-bulgur-i-dzhodzhen",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 4 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Roasted Rhodope Lamb with Mint Bulgur-8.png",
+      "sourceSha256": "6c98e3d88092fa1ca052b45fccdaf263b8cb2e0cf56e144889598f69aa288467",
+      "sourceBytes": 2477371,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Rhodope Roasted Lamb with Minted Bulgur-1.png",
+      "sourceSha256": "933e247a76d2c1b075cbfa29a37e99150a031f32acd01210629ab0700152c20c",
+      "sourceBytes": 2789734,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Rhodope Lamb with Minted Bulgur-6.png",
+      "sourceSha256": "7c5bf9cf9c03b7230d6ab7458d1f3f0b0c73905de040b9a9e4678a46bb96d18e",
+      "sourceBytes": 2624068,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Early-roasted Rhodope lamb with bulgur-4.png",
+      "sourceSha256": "8fcd5e8330b4d2011eb52e602685a89739a5266328a0143d486845a587279339",
+      "sourceBytes": 2580114,
+      "sourceSize": "1672x941",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Rhodope Lamb Shoulder on Minted Bulgur-2.png",
+      "sourceSha256": "5072d7b61d81bcbdafe4561705254966f075c230074010244a186d8b6a719168",
+      "sourceBytes": 2781356,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Rhodope Lamb and Minted Bulgur-5.png",
+      "sourceSha256": "fec1d99d53c400ee90dae40ca5ef5f1d73585e28bf09ea513c24bff3a8073f2a",
+      "sourceBytes": 2584189,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Rinsing cracked bulgur in a steel strainer-3.png",
+      "sourceSha256": "5e16795eb459b985378445428cb45419c14ab5c117cebc559eeffe7bf0b0830f",
+      "sourceBytes": 2945114,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Preparing a Rhodope Lamb Shoulder-9.png",
+      "sourceSha256": "d8f45192057c22addbe672d9e8a300c1de1a16823e7727034f24e131b331b54e",
+      "sourceBytes": 2646054,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Rhodope Lamb, Bulgur, and Mint-10.png",
+      "sourceSha256": "c797a8043abc6f217bb3a148ed8b3b1b9eeb93beb0feac3a5a7ac4504ff5aa7a",
+      "sourceBytes": 2677524,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Rhodope Lamb Shoulder Mise en Place-7.png",
+      "sourceSha256": "c9d6f62b47e18b6b88eb37bb92f5d2a500bf59959baa2cfe62322d6d552a45d0",
+      "sourceBytes": 2883155,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "pastarma-s-kiselo-zele",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 36 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pastarma with Golden Sauerkraut-1.png",
+      "sourceSha256": "9a9a571afef75c3c784c3ad36d38913c97de13c12dd7c66244fa03887adf2bab",
+      "sourceBytes": 2348006,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Pastarma and Sauerkraut Casserole-7.png",
+      "sourceSha256": "21d6ce12de180718165e95f87ea5cb334e67eb06810216960daa9073499fb366",
+      "sourceBytes": 2314323,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Pastarma Casserole with Sauerkraut and Brine-5.png",
+      "sourceSha256": "48fb8160026970bb2115aeaa51f4d454721615c2f9a3edc28e36f409d2303adc",
+      "sourceBytes": 2768623,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pastarma with Golden Sauerkraut-8.png",
+      "sourceSha256": "3a2076c06b718b190d8a2fc4306dbe32967cc2cfe0d70fdf0ceb9e8f576755b1",
+      "sourceBytes": 2720556,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Slow-Baked Pastarma with Sauerkraut-10.png",
+      "sourceSha256": "2eda9ac86d28603bc58f29642b3ee17de6d76cc8d6db1c7a313a2bd32f8345c4",
+      "sourceBytes": 2372756,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Pastarma, Exposed Cured Grain-9.png",
+      "sourceSha256": "084be40b0e619215cea886a985b3162fa7a89c19398d3c5b72aca7baa43cd8d0",
+      "sourceBytes": 2857979,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Slicing Bulgarian pastarma in a rustic kitchen-6.png",
+      "sourceSha256": "e0e98801c8ebcb18864215cf915c6d2e8a037aa14ce468f0c1262f29956f43af",
+      "sourceBytes": 2677005,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pastarma and sauerkraut layers-4.png",
+      "sourceSha256": "10585ec2bc357adc4f41ed1c0065f2301a43cc6752a77d50405517c80793a920",
+      "sourceBytes": 2660465,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian pastarma and sauerkraut mise en place-3.png",
+      "sourceSha256": "3ad692df9bc0f7169a9d9d6862ea7cc34b60b3a8e33a9f0bc65ae2e33d0fa406",
+      "sourceBytes": 2608862,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Hands slicing golden Bulgarian sauerkraut-2.png",
+      "sourceSha256": "73d340267a6cb1bd1b3a35d9193a594187242a316f9a0ff09269a58d5ec43293",
+      "sourceBytes": 2741216,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

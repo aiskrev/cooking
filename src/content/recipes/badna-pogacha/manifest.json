@@ -1,0 +1,96 @@
+{
+  "slug": "badna-pogacha",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 26 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian Christmas Eve Ritual Bread-9.png",
+      "sourceSha256": "02016730b5c72da1e94e300b9b10882a087a64dd99e7ae70ea9b335904970ac8",
+      "sourceBytes": 2912948,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Golden Bulgarian Christmas Eve ritual bread-10.png",
+      "sourceSha256": "fffe71006642d25f92cd653ff37658b74e91690fdab6ccff0314fb136069939b",
+      "sourceBytes": 2934576,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Proofed Bulgarian Ritual Loaf-8.png",
+      "sourceSha256": "69164f692905de8741555e3071fe6f39d990d64ec2f66647c3a0c2ebe040ac62",
+      "sourceBytes": 2675316,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Hands shaping a Bulgarian ritual loaf-2.png",
+      "sourceSha256": "be86010bcd984961b36f99d56ba6d5299b1bf26e329b9bdfdca0bab5226c5f7c",
+      "sourceBytes": 2457390,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Shaping a Bulgarian Ritual Loaf-6.png",
+      "sourceSha256": "247b7ee0059da3704fe04519838c47cfa8a8ee58fafe652ed574ede65a079606",
+      "sourceBytes": 2801261,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Hands shaping a Bulgarian ritual loaf-7.png",
+      "sourceSha256": "7ae4a8e7b3324394758a168b42c29df7b29aa82d2182de67564a05d2f1947b11",
+      "sourceBytes": 2628090,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Kneading Bulgarian Christmas Eve dough-5.png",
+      "sourceSha256": "8058365a66941f4f20bf62bb175dc2a6c7ba5f5102466ef3e10316b08a359a03",
+      "sourceBytes": 2768309,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Hands mixing Bulgarian ritual bread dough-1.png",
+      "sourceSha256": "42a13a76399eea98298a61971a6e47a9f6c48a2ef032f33aed6234b74823e870",
+      "sourceBytes": 2690399,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Sifting Flour for Bulgarian Ritual Bread-4.png",
+      "sourceSha256": "c9648a2116a7647d232ba3ed11cbc71cfe6bbf8d4c88354b7c541ad68b4f808b",
+      "sourceBytes": 2762941,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Four Ingredients for Bulgarian Christmas Bread-3.png",
+      "sourceSha256": "f4b2cad78d594a2c20c9a0519546ba71673f88e9a8cbe48e017cd0a77f1e1c6c",
+      "sourceBytes": 2551163,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "koledno-svinsko-rulo-s-gabi-i-praz",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 7 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Pork Roulade-7.png",
+      "sourceSha256": "2cc044a6619e020575f742737d0af56794c36dcda57932b936b8470f871f6d7d",
+      "sourceBytes": 2303851,
+      "sourceSize": "1536x1024",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Sliced Bulgarian Christmas Pork Roulade-10.png",
+      "sourceSha256": "4a8f47a8c105760ab5df119b7449b4d89c7b95ec834a7662f2ee68d84338cb58",
+      "sourceBytes": 2533912,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Mushroom-stuffed Bulgarian Christmas pork roast-5.png",
+      "sourceSha256": "6fbb6eca1fc19fbf8b71b3ffcfeaadf94adf184fa76bec31eab87d3cee7e8873",
+      "sourceBytes": 2371241,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Twined Bulgarian Pork Roulade-8.png",
+      "sourceSha256": "5175dd957e5b28b2208a3ea444a3258156171400b00f98222de60ea651c3b29f",
+      "sourceBytes": 2795004,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Pork Shoulder with Mushroom Stuffing-6.png",
+      "sourceSha256": "7a37c7ceee6d6849f045fea0bb6463e2668e84d743a96db09d048f583a5fce0a",
+      "sourceBytes": 2971379,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas Stuffed Pork Shoulder-9.png",
+      "sourceSha256": "cc7ff42c74c8519fa4b915303a615b8b5da2988bb814c4e3d45fddcaeea17e04",
+      "sourceBytes": 2743486,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Butterflied pork shoulder for Bulgarian Christmas-1.png",
+      "sourceSha256": "eb07c48a49bc650bd44ff96e7ea861e6eb510c612e6fcf7f204edbe8968f694c",
+      "sourceBytes": 2744333,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Sliced Mushrooms for Bulgarian Christmas Pork-4.png",
+      "sourceSha256": "7ee024cf02046b7cf6228984fa99500ff61f60b60448bf2939ec1e5cf20e1e75",
+      "sourceBytes": 2601641,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Mushroom-Leek Stuffing-3.png",
+      "sourceSha256": "2f918f24b37e871374e4be6dd20d189e91e64cff20ba9fb4566006620cf45591",
+      "sourceBytes": 2605976,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Christmas stuffed pork shoulder-2.png",
+      "sourceSha256": "001a283d3de627a1e1965b1675d328b8968387f1a191a513b8d108c3a3ebb885",
+      "sourceBytes": 2766912,
+      "sourceSize": "1536x1024",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}

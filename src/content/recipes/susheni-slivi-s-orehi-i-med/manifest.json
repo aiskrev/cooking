@@ -1,0 +1,96 @@
+{
+  "slug": "susheni-slivi-s-orehi-i-med",
+  "source": "Facebook: Български вкус и Мишлен щрих, публикация 18 (Българска коледна трапеза)",
+  "photos": {
+    "01-gotovo-yastie.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Honeyed Walnut-Stuffed Prunes-2.png",
+      "sourceSha256": "bc373556087a766d4a456bed44a487ac984a6dc67bb4e99174be31cf984e6a73",
+      "sourceBytes": 2618941,
+      "sourceSize": "1448x1086",
+      "role": "cover",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "02-kadar.webp": {
+      "sourceName": "Christmas - BG/Honey-glazed walnut-stuffed prunes-6.png",
+      "sourceSha256": "807f829891383bb9f80e378002e8af7eb3cdef8c633ec4c366a83b88ecb4ee42",
+      "sourceBytes": 2590051,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "03-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian honey-walnut stuffed prunes-7.png",
+      "sourceSha256": "401266b018a2fc955797aca1a5ecc08c5b941a2dc9c98e9f5d2b8ba5c63ca57f",
+      "sourceBytes": 2698240,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "04-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian honey-stuffed prunes with walnuts-5.png",
+      "sourceSha256": "66a87250de003e0d5eb9cc3e8ba3c0d2873f441ccbd3054558437c192ed977d7",
+      "sourceBytes": 2752237,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "05-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian honey-walnut stuffed prunes-10.png",
+      "sourceSha256": "708493ca7c5524c02d1e7e0f3c6df9203bec9a9192ff76af08fa8de8f251109e",
+      "sourceBytes": 2523618,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "06-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian winter prunes with walnuts-4.png",
+      "sourceSha256": "c3726e9df08ec4a7134d130ca94551fe8299f1e487064dbc398a23b9dcb2aa3b",
+      "sourceBytes": 3051845,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "07-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Winter Prunes with Honey and Walnuts-3.png",
+      "sourceSha256": "c3c84d84f7f009fbf91d5f43c48022380513d37888b1c98ff8e3da80a36f290f",
+      "sourceBytes": 2477106,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "08-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian winter prunes with honey and walnuts-8.png",
+      "sourceSha256": "f8c5e268ee1e5b021c7080a4e32e862cb7a6453d912541480a8ab5f3aa42c54c",
+      "sourceBytes": 2845468,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "09-kadar.webp": {
+      "sourceName": "Christmas - BG/Honeyed walnut filling for Bulgarian prunes-9.png",
+      "sourceSha256": "33bd4e02929169c243987025f19108269ef9d7f01d7e10b8383b7d7ee5994486",
+      "sourceBytes": 2787848,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    },
+    "10-kadar.webp": {
+      "sourceName": "Christmas - BG/Bulgarian Winter Prunes, Walnuts, and Honey-1.png",
+      "sourceSha256": "b25bb3dd2567ba14d7cf2d562a316121cdb881f4a5df2bffd8053e17c9365420",
+      "sourceBytes": 2871065,
+      "sourceSize": "1448x1086",
+      "role": "step",
+      "confidence": "HIGH",
+      "provenance": "ChatGPT Image (AI-генерирана илюстрация)"
+    }
+  }
+}
