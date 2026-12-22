@@ -329,7 +329,7 @@ ${permissionsOf(c.get('user')).has('backup.create') ? `<section class="card"><h2
 <button type="button" class="btn secondary" data-api="/admin/api/backup">Направи копие сега</button>
 ${backups.length ? `<ul>${backups.map((b) => `<li><code>${esc(b)}</code></li>`).join('')}</ul>` : '<p class="muted">Още няма копия.</p>'}</section>` : ''}
 <section class="card"><h2>Система</h2><dl class="kv"><dt>Адрес на сайта</dt><dd>${esc(ctx.config.siteUrl)}</dd><dt>Индексиране от търсачки</dt><dd>${ctx.config.indexable ? 'разрешено' : 'забранено (локален режим)'}</dd>
-<dt>Проверка срещу ботове (Turnstile)</dt><dd>${ctx.config.turnstileSecret ? 'включена' : 'изключена (локално)'}</dd><dt>Бисквитки „Secure“</dt><dd>${esc(ctx.config.cookieSecure)}</dd>
+<dt>Бисквитки „Secure“</dt><dd>${esc(ctx.config.cookieSecure)}</dd>
 <dt>База данни</dt><dd>${Math.round(dbSize / 1024)} KB · миграции: ${ctx.db.all('SELECT name FROM schema_migrations ORDER BY version').map((m) => esc(m.name)).join(', ')}</dd><dt>Node.js</dt><dd>${esc(process.version)}</dd></dl></section>
 <section class="card"><h2>Журнал на действията</h2>${table(['Кога', 'Кой', 'Действие', 'Обект'], audit.map((a) => [fmtDate(a.at), esc(a.actor), esc(a.action), esc(a.target ?? '')]), 'Още няма записи.')}</section>`;
     // Раздели, които изискват право: резервно копие и журнал (иначе се махат от страницата)

@@ -19,8 +19,11 @@ const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) :
       <button type="button" class="btn small secondary" data-clear>{t(locale, 'shopping.clear')}</button>
     </div>
     <p class="muted" role="status" aria-live="polite" data-status></p>
-    <div data-list class="shop-list" data-translated={translated.join('|')}></div>
-    <p class="empty" data-empty hidden>{t(locale, 'shopping.empty')}</p>
+    {/* Мястото под бутоните е запазено и при празен списък: съобщението се появява в него, без да мести долната част (PRF-01) */}
+    <div class="shop-area">
+      <div data-list class="shop-list" data-translated={translated.join('|')}></div>
+      <p class="empty" data-empty hidden>{t(locale, 'shopping.empty')}</p>
+    </div>
     <noscript><p>{t(locale, 'shopping.noscript')}</p></noscript>
   </div>
 </Base>

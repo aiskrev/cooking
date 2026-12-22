@@ -722,7 +722,8 @@ html.lb-open { overflow: hidden; }
 @media (scripting: none) { .filters-panel { display: none; } }
 @media (max-width: 47.99rem) { .filters-panel:not([data-ready]) .search-filters { display: none; } }
 /* Мястото на резултатите се пази, докато се заредят: долният край на страницата не подскача */
-@media (scripting: enabled) { .results:not([data-ready]), .shop-list:not([data-ready]) { min-height: 100vh; } }
+@media (scripting: enabled) { .results:not([data-ready]) { min-height: 100vh; } }
+@media screen and (scripting: enabled) { .shop-area { min-height: 100vh; } }
 .search-status, [data-status] { min-height: 1.65em; }
 .filters-panel > summary { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 1.1rem; margin-bottom: 0.75rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); font-weight: 400; cursor: pointer; list-style: none; transition: border-color var(--dur-fast) var(--ease-out); }
 .filters-panel > summary:hover { border-color: var(--text); }

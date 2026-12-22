@@ -308,7 +308,7 @@ let fakeKeep = null;
 function installFakeBuilder() {
   ctx.buildStages = ({ tmp }) => [['сглобяване (тест)', 'node', ['-e', `
     const fs=require('fs'),path=require('path');
-    const content=process.env.CONTENT_DIR, out=process.env.ASTRO_OUT_DIR, keep=process.env.FAKE_KEEP||'';
+    const content=${JSON.stringify(ctx.config.contentDir)}, out=process.env.ASTRO_OUT_DIR, keep=${JSON.stringify(fakeKeep ?? '')}; // сглобяването получава само разрешените променливи (AUD-SEC-08)
     const slugs=fs.readdirSync(content,{withFileTypes:true}).filter(e=>e.isDirectory()&&fs.existsSync(path.join(content,e.name,'index.md'))).map(e=>e.name);
     const pub=slugs.filter(s=>!/publication: (draft|archived)/.test(fs.readFileSync(path.join(content,s,'index.md'),'utf8')));
     if(keep&&!pub.includes(keep)) pub.push(keep);
@@ -319,7 +319,6 @@ function installFakeBuilder() {
   `]]];
 }
 async function buildAndWait() {
-  process.env.FAKE_KEEP = fakeKeep ?? '';
   const r = P.startBuild(ctx, ownerId, { note: 'тест' });
   assert.ok(r.jobId, JSON.stringify(r));
   for (let i = 0; i < 300; i++) {

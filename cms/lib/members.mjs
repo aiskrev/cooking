@@ -195,7 +195,12 @@ export async function resetPassword(ctx, { token, password, ip }) {
   return { ok: true, user };
 }
 
+/** Опити със сегашната парола (смяна на паролата, изтриване на профила): отвлечена сесия не бива да я налучква безкрайно */
+const passwordTries = (ctx, id) => allow(ctx, 'password-check:' + id, 10, 3600e3);
+const TOO_MANY = { status: 429, error: 'Твърде много опити. Опитайте по-късно.' };
+
 export async function changePassword(ctx, user, { current, next }) {
+  if (!passwordTries(ctx, user.id)) return TOO_MANY;
   const u = ctx.db.get('SELECT * FROM users WHERE id = ?', user.id);
   if (!u || !(await verifyPassword(u.password_hash, String(current ?? '')))) return { status: 400, error: 'Текущата парола не е вярна.' };
   const bad = validatePassword(next, u.email);
@@ -228,6 +233,7 @@ export function updateProfile(ctx, user, { displayName, locale }) {
 export const DELETED_AUTHOR = 'Изтрит профил';
 
 export async function deleteAccount(ctx, user, { password, ip }) {
+  if (!passwordTries(ctx, user.id)) return TOO_MANY;
   const u = ctx.db.get('SELECT * FROM users WHERE id = ?', user.id);
   if (!u || !(await verifyPassword(u.password_hash, String(password ?? '')))) return { status: 400, error: 'Паролата не е вярна.' };
   const t = Date.now();

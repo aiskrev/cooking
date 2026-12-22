@@ -220,8 +220,13 @@ export function writeRecipe(ctx, slug, d, body = '') {
   fs.mkdirSync(path.join(dir, 'photos'), { recursive: true });
   const target = path.join(dir, 'index.md');
   const tmp = target + '.tmp-' + process.pid;
-  fs.writeFileSync(tmp, serialize(d, body), 'utf8');
-  fs.renameSync(tmp, target);
+  try {
+    fs.writeFileSync(tmp, serialize(d, body), 'utf8');
+    fs.renameSync(tmp, target);
+  } catch (e) {
+    fs.rmSync(tmp, { force: true }); // напр. пълен диск: без остатъчен index.md.tmp-… до рецептата
+    throw e;
+  }
 }
 
 /** Вярно, ако на диска вече е точно това съдържание (повторно изпратен запис – напр. след изгубен отговор или двойно щракване). */

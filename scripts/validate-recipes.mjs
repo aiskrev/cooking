@@ -4,9 +4,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
 import { ingredientNames, sureAllergens } from '../src/lib/allergens.mjs';
+import { coreTempNeed, coreTempGiven } from '../src/lib/food-safety.mjs';
 
 const root = path.resolve(process.argv[2] || 'src/content/recipes');
-let errors = 0, warnings = 0, allergenGaps = 0, recipes = 0, photosTotal = 0;
+let errors = 0, warnings = 0, allergenGaps = 0, coreTempGaps = 0, recipes = 0, photosTotal = 0;
 const err = (s, m) => { errors++; console.error(`ГРЕШКА  ${s}: ${m}`); };
 const warn = (s, m) => { warnings++; console.warn(`ПРЕДУПР. ${s}: ${m}`); };
 
@@ -33,7 +34,12 @@ for (const slug of slugs) {
   if (!d.ingredients?.length) err(slug, 'няма съставки');
   if (!d.steps?.length) err(slug, 'няма стъпки');
   if (!(d.servings >= 1)) err(slug, 'невалидни порции');
+  for (const k of ['prepTime', 'cookTime', 'restTime']) if (d[k] !== undefined && !(Number.isInteger(d[k]) && d[k] >= 0 && d[k] <= 20160)) err(slug, `невалидно време „${k}“: ${JSON.stringify(d[k])} (цяло число минути, от 0 до 14 дни)`);
+  (d.steps ?? []).forEach((s, i) => { if (s?.time !== undefined && s.time !== null && !(Number.isInteger(s.time) && s.time >= 0 && s.time <= 20160)) err(slug, `стъпка ${i + 1}: невалидно време ${JSON.stringify(s.time)}`); });
   if (!(d.prepTime + d.cookTime > 0)) warn(slug, 'нулево време за приготвяне');
+  // Птиче и кайма: безопасната вътрешна температура или ясен признак за готовност (AUD-CNT-03) – само предупреждение
+  const coreNeed = coreTempNeed(d);
+  if (coreNeed && !coreTempGiven(d)) { warn(slug, `${coreNeed} без посочена вътрешна температура (напр. „75 °C в най-дебелата част“)`); coreTempGaps++; }
   if ((d.description || '').length > 240) err(slug, 'описанието е над 240 знака');
   const text = JSON.stringify(d);
   for (const bad of ['TODO', 'ОПИШЕТЕ', 'Lorem', 'undefined', '[object']) if (text.includes(bad)) err(slug, `съдържа „${bad}“`);
@@ -98,5 +104,5 @@ for (const slug of slugs) {
 }
 for (const [sha, list] of globalSources) if (list.length > 1) warn(list[0].split('/')[0], `една и съща изходна снимка е използвана на няколко места: ${list.join(', ')}`);
 
-console.log(`\nПроверени рецепти: ${recipes}; файлове със снимки: ${photosTotal}; грешки: ${errors}; предупреждения: ${warnings}; вероятно пропуснати алергени: ${allergenGaps}`);
+console.log(`\nПроверени рецепти: ${recipes}; файлове със снимки: ${photosTotal}; грешки: ${errors}; предупреждения: ${warnings}; вероятно пропуснати алергени: ${allergenGaps}; птиче и кайма без вътрешна температура: ${coreTempGaps}`);
 process.exit(errors ? 1 : 0);

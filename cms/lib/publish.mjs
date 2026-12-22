@@ -86,10 +86,14 @@ export const runningJob = (ctx) => ctx.db.get("SELECT * FROM build_jobs WHERE st
 export const lastJobs = (ctx, n = 10) => ctx.db.all('SELECT j.*, u.display_name AS who FROM build_jobs j LEFT JOIN admin_users u ON u.id = j.triggered_by ORDER BY j.id DESC LIMIT ?', n);
 export const listReleases = (ctx) => ctx.db.all('SELECT * FROM site_releases WHERE removed_at IS NULL ORDER BY created_at DESC');
 
+// Сглобяването получава само това, което му трябва – не и пароли за пощата, ключове или тайни на администрацията
+const BUILD_ENV = /^(PATH|HOME|USER|LANG|LC_\w+|TZ|TMPDIR|NODE_\w+|UV_THREADPOOL_SIZE|MALLOC_ARENA_MAX|ASTRO_TELEMETRY_DISABLED|WM_CONCURRENCY|ENABLE_EBAG_SYNC)$/;
+export const buildEnv = (env, base = process.env) => ({ ...Object.fromEntries(Object.entries(base).filter(([k]) => BUILD_ENV.test(k))), ...env, FORCE_COLOR: '0' });
+
 function runStage(ctx, name, cmd, args, env, logFd) {
   return new Promise((resolve) => {
     fs.writeSync(logFd, `\n=== ${name} · ${new Date().toISOString()} ===\n$ ${cmd} ${args.join(' ')}\n`);
-    const child = spawn(cmd, args, { cwd: ctx.config.appDir, env: { ...process.env, ...env, FORCE_COLOR: '0' }, stdio: ['ignore', logFd, logFd] });
+    const child = spawn(cmd, args, { cwd: ctx.config.appDir, env: buildEnv(env), stdio: ['ignore', logFd, logFd] });
     const timer = setTimeout(() => child.kill('SIGKILL'), 90 * 60e3);
     child.on('exit', (code, sig) => { clearTimeout(timer); resolve(code === 0 ? null : `Етап „${name}“ завърши с код ${code ?? sig}.`); });
     child.on('error', (e) => { clearTimeout(timer); resolve(`Етап „${name}“ не стартира: ${e.message}`); });

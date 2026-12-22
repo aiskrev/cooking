@@ -235,6 +235,12 @@ export function untranslatedProse(text) {
   return false;
 }
 
+// Числа от текста на стъпка, подредени: „180 °C“, „170–180°C“, „10-12 мин“, „10 minutes“
+const stepText = (s) => [s?.text, s?.cue, s?.why, s?.avoid].filter((x) => typeof x === 'string').join(' ');
+const nums = (re, t) => [...t.matchAll(re)].flatMap((m) => [m[1], m[2]].filter(Boolean).map(Number)).sort((a, b) => a - b).join(', ');
+export const degrees = (t) => nums(/(\d{2,3})(?:\s*[–-]\s*(\d{2,3}))?\s*°\s*[CС](?![a-zа-я])/g, t);
+export const minutes = (t, lang) => nums(lang === 'en' ? /(\d+)(?:\s*(?:[–-]|to)\s*(\d+))?\s*(?:min\b|mins\b|minutes?\b)/gi : /(\d+)(?:-?(?:ата|ия|та))?(?:\s*(?:[–-]|до)\s*(\d+))?\s*мин/gi, t);
+
 function eq(a, b) { return JSON.stringify(a ?? null) === JSON.stringify(b ?? null); }
 
 /** { errors: string[], warnings: string[] } за една двойка (оригинал + превод) */
@@ -274,6 +280,7 @@ export function checkPair(item, tax, { photoFiles = null } = {}) {
     if (typeof src === 'string' && src.length > 12 && src.trim() === v.trim()) E(`преводът съвпада с оригинала: ${label}`);
   };
   textOk(en.title, 'title'); textOk(en.description, 'description');
+  if (CYR.test(en.title ?? '')) E(`title: кирилица в английското заглавие („${en.title}“)`);
   if ((en.description ?? '').length > 240) E('description е над 240 знака');
   for (const k of OPT_TEXT) { if (bg[k]) textOk(en[k], k); else if (en[k]) W(`„${k}“ го няма в оригинала`); }
   for (const k of LIST_TEXT) {
@@ -310,6 +317,11 @@ export function checkPair(item, tax, { photoFiles = null } = {}) {
     if (!!s.title !== !!es[i].title) E(`steps.${i}: заглавието не съвпада по наличие`); else if (s.title) textOk(es[i].title, `steps.${i}.title`);
     for (const k of ['why', 'cue', 'avoid']) { if (!!s[k] !== !!es[i][k]) E(`steps.${i}.${k}: не съвпада по наличие`); else if (s[k]) textOk(es[i][k], `steps.${i}.${k}`); }
     if ((s.time ?? null) !== (es[i].time ?? null)) E(`steps.${i}: времето се различава`);
+    // числата в текста: градуси и минути трябва да са същите (AUD-CNT-04); предупреждение – изразът може да е различен
+    for (const [what, fn] of [['°C', degrees], ['минути', minutes]]) {
+      const a = fn(stepText(s), 'bg'), b = fn(stepText(es[i]), 'en');
+      if (a !== b) W(`steps.${i}: ${what} се различават (bg: ${a || 'няма'}; en: ${b || 'няма'})`);
+    }
     if ((s.photo ?? null) !== (es[i].photo ?? null)) E(`steps.${i}: снимката се различава`);
   });
 

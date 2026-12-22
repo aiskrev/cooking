@@ -15,7 +15,8 @@ export function registerPhotoOps(app, ctx) {
   const A = '/admin/api';
   const err = (c, status, error, extra = {}) => c.json({ error, ...extra }, status);
   const busy = (c) => (runningJob(ctx) ? err(c, 409, 'Тече публикуване на сайта – промените са временно заключени. Изчакайте го да приключи.') : null);
-  const json = async (c) => { try { return await c.req.json(); } catch { return null; } };
+  // само обект: низ, число или списък в тялото дават 400, а не грешка на сървъра
+  const json = async (c) => { try { const b = await c.req.json(); return b && typeof b === 'object' && !Array.isArray(b) ? b : null; } catch { return null; } };
   const who = (c) => c.get('user');
   const small = bodyLimit({ maxSize: 64 * 1024, onError: (c) => err(c, 413, 'Заявката е твърде голяма.') });
   const reply = (c, out, audit) => {
