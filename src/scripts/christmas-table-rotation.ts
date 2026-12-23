@@ -1,4 +1,4 @@
-// „Българска коледна трапеза“: водещата рецепта се сменя на всеки 30 минути (логиката е в src/lib/bulgarian-christmas.ts).
+// „Българска“ и „Международна коледна трапеза“ (страниците и плочките в „Категории“): водещата рецепта се сменя на всеки 30 минути (логиката е в src/lib/bulgarian-christmas.ts).
 // Всички акценти са в HTML-а, видим е този за момента на сглобяването; скриптът показва този за текущия момент –
 // и в отворен раздел (таймер до следващата граница), и при връщане към раздела или от кеша на браузъра.
 // Без JavaScript остава рецептата от сглобяването. Скритите акценти не зареждат снимките си (loading="lazy").
@@ -7,8 +7,8 @@ import { BUSY_RETRY_MS, inUse, watchUse } from './in-use';
 
 const FADE_MS = 300;
 
-export function startBulgarianChristmasRotation(): void {
-  document.querySelectorAll<HTMLElement>('[data-bg-xmas-rotation]').forEach(rotate);
+export function startChristmasTableRotation(): void {
+  document.querySelectorAll<HTMLElement>('[data-xmas-table-rotation]').forEach(rotate);
 }
 
 function rotate(list: HTMLElement): void {
