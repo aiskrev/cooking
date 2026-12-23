@@ -3,7 +3,7 @@
 // Това е симулация с подменено време (t в секунди от началото на Unix времето), не наблюдение на живия сайт.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { BG_XMAS_INTERVAL_MS, bgXmasIndex, bgXmasOrder, isBulgarianChristmas, nextBgXmasChange } from '../src/lib/bulgarian-christmas.ts';
+import { BG_XMAS_INTERVAL_MS, bgXmasIndex, bgXmasOrder, intlXmasOrder, isBulgarianChristmas, isInternationalChristmas, nextBgXmasChange } from '../src/lib/bulgarian-christmas.ts';
 
 const s = (sec) => sec * 1000;
 
@@ -60,4 +60,21 @@ test('влизат само рецептите с етикета (без зна�
   assert.ok(isBulgarianChristmas({ tags: [' българска коледна трапеза '] }));
   assert.ok(!isBulgarianChristmas({ tags: ['Коледа', 'празнично'] }));
   assert.ok(!isBulgarianChristmas({ tags: [] }));
+});
+
+test('международната трапеза: коледните рецепти без българските – всяка коледна е в точно една от двете', () => {
+  const cases = [
+    { title: 'Коледна патица с портокалов сос', tags: ['Коледа'] },
+    { title: 'Щолен', tags: ['коледа', 'празнично'] },
+    { title: 'Бъдни вечер: постни сарми', tags: ['Коледа', 'българска коледна трапеза'] },
+    { title: 'Мусака', tags: ['основни'] },
+  ];
+  assert.deepEqual(cases.map(isInternationalChristmas), [true, true, false, false]);
+  for (const r of cases.slice(0, 3)) assert.equal(Number(isInternationalChristmas(r)) + Number(isBulgarianChristmas(r)), 1);
+});
+
+test('международната трапеза има свой постоянен ред', () => {
+  const ids = ['a', 'b', 'c', 'd', 'e', 'f', 'g'];
+  assert.deepEqual(intlXmasOrder(ids), intlXmasOrder([...ids].reverse()));
+  assert.equal(new Set(intlXmasOrder(ids)).size, ids.length);
 });

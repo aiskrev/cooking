@@ -1,9 +1,10 @@
 // „Българска коледна трапеза“ (/bg/balgarska-koledna-trapeza/, /en/bulgarian-christmas-table/): кои рецепти влизат
 // и коя е водещата в даден момент. Чиста логика без зависимости от страницата – ползва се при сглобяването
-// (BulgarianChristmasPage.astro), в браузъра (src/scripts/bulgarian-christmas-rotation.ts) и в тестовете.
+// (ChristmasTablePage.astro), в браузъра (src/scripts/christmas-table-rotation.ts) и в тестовете.
 // Водещата рецепта се сменя на всеки 30 минути по UTC: позиция = floor(unix секунди / 1800) mod N, по постоянен ред.
 // Смяната засяга само тази секция – началната страница и „Категории“ имат свои отделни ротации.
 import { indexForSlot, nextBoundary, orderIds, slotAt } from './hero-rotation.ts';
+import { isChristmas } from './christmas.ts';
 
 /** Етикетът, с който рецептата влиза в секцията (в таксономията: „Bulgarian Christmas table“). */
 export const BG_XMAS_TAG = 'българска коледна трапеза';
@@ -24,3 +25,9 @@ export const bgXmasIndex = (nowMs: number, count: number): number => indexForSlo
 
 /** Следващата смяна (00 или 30 минута по UTC), в ms. */
 export const nextBgXmasChange = (nowMs: number): number => nextBoundary(nowMs, BG_XMAS_INTERVAL_MS);
+
+// „Международна коледна трапеза“: коледните рецепти (src/lib/christmas.ts) без тези от българската трапеза.
+// Същата смяна на 30 минути, собствен постоянен ред.
+export const INTL_XMAS_SEED = 'intl-xmas-v1';
+export const isInternationalChristmas = (r: { title: string; tags: readonly string[] }): boolean => isChristmas(r) && !isBulgarianChristmas(r);
+export const intlXmasOrder = (ids: readonly string[]): string[] => orderIds(ids, INTL_XMAS_SEED);
