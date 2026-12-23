@@ -7,6 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
+import { FEATURED_VISIBLE } from '../src/lib/featured-rotation.ts';
 import { validateManifest, orderIds, isSafePhotoName, HERO_ROTATION_ENABLED, HERO_MANIFEST_SCHEMA } from '../src/lib/hero-rotation.ts';
 
 const args = process.argv.slice(2);
@@ -138,6 +139,27 @@ if (manifest && HERO_ROTATION_ENABLED) {
   if (shared(tb) !== shared(te)) fail(`плочките по вид ястие се различават на двата езика: ${shared(tb)} | ${shared(te)}`);
   if (types.has(undefined)) fail('има рецепти без вид ястие в списъка');
   for (const type of types) if (!tb.some((x) => x.startsWith(`${type}:`))) fail(`няма плочка за вида „${type}“`);
+}
+
+// 5) „Подбрани рецепти“: един и същ ред на двата езика, без повторения, всички са в списъка (оттам идват снимката и връзката)
+//    и шестте карти в HTML-а са от него.
+if (manifest && HERO_ROTATION_ENABLED) {
+  const inManifest = new Set(manifest.recipes.map((r) => r.id));
+  const [fb, fe] = ['bg', 'en'].map((loc) => {
+    let data;
+    try { data = JSON.parse(fs.readFileSync(path.join(dist, loc, 'featured.json'), 'utf8')); } catch (e) { fail(`${loc}/featured.json: ${e.message}`); return []; }
+    const ids = data.rows.map((r) => r[0]);
+    if (new Set(ids).size !== ids.length) fail(`${loc}/featured.json: повтарящи се рецепти`);
+    for (const r of data.rows) if (!inManifest.has(r[0]) || !r[1] || !r[2] || !data.labels[r[3]]) fail(`${loc}/featured.json: непълен запис за ${r[0]}`);
+    const file = path.join(dist, loc, 'index.html'), html = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+    const list = html.match(/<ul[^>]*data-featured-rotation[^>]*>([\s\S]*?)<\/ul>/)?.[1] ?? '';
+    const cards = [...list.matchAll(/<li[^>]*data-recipe-id="([^"]*)"/g)].map((m) => m[1]);
+    if (cards.length !== Math.min(FEATURED_VISIBLE, ids.length)) fail(`${loc}: ${cards.length} карти в „Подбрани рецепти“`);
+    for (const id of cards) if (!ids.includes(id)) fail(`${loc}: ${id} е в „Подбрани рецепти“, но не е в featured.json`);
+    return ids;
+  });
+  if (fb.join() !== fe.join()) fail('„Подбрани рецепти“ се различават на двата езика');
+  audit.featured = fb.length;
 }
 
 const bytes = fs.existsSync(manifestFile) ? fs.statSync(manifestFile).size : 0;

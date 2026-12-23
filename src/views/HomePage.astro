@@ -10,7 +10,8 @@ import { recipeFacets } from '../lib/discovery';
 import { featureMeta } from '../lib/feature-meta';
 import { BUILD_NOW, getHeroBuild } from '../lib/hero-manifest';
 import { jsonForScript } from '../lib/text';
-import { FEATURED_SIZES, FEATURED_SIZES_LARGE, featuredOrder, featuredWindow, traditionalPair } from '../lib/featured-rotation';
+import { FEATURED_SIZES, FEATURED_SIZES_LARGE, featuredWindow, traditionalPair } from '../lib/featured-rotation';
+import { getFeaturedPool, homeSections } from '../lib/featured-pool';
 import { siteText } from '../site.config';
 import { isBulgarianChristmas } from '../lib/bulgarian-christmas';
 import { href, t, localeInfo, type Locale } from '../i18n';
@@ -22,16 +23,11 @@ const recipes = await getRecipes(locale);
 const categories = getCategories(recipes, locale);
 // Връзка към „Българска коледна трапеза“ – само когато в секцията има рецепти
 const hasBgXmas = recipes.some((r) => isBulgarianChristmas(r.bg));
-// „Подбрани рецепти“: шест карти, които се сменят всеки час (src/lib/featured-rotation.ts). В HTML-а са всички подбрани, видими са
-// шестте за часа на сглобяването; src/scripts/featured-rotation.ts показва тези за текущия час.
-const featuredById = new Map(recipes.filter((r) => r.bg.featured).map((r) => [r.id, r]));
-const featuredIds = featuredOrder([...featuredById.keys()]);
-const featuredNow = featuredWindow(Date.now(), featuredIds.length);
-const featured = [...featuredNow, ...featuredIds.keys()].filter((pos, i, all) => all.indexOf(pos) === i).map((pos, i) => ({ recipe: featuredById.get(featuredIds[pos])!, pos, visible: i < featuredNow.length }));
-const traditional = recipes.filter((r) => r.bg.collection === 'traditional' && !r.bg.featured).slice(0, 6);
-const fine = recipes.filter((r) => r.bg.collection === 'fine-dining').slice(0, 6);
-const shownIds = new Set([...featuredById.values(), ...traditional, ...fine].map((r) => r.id));
-const latest = [...recipes].filter((r) => !shownIds.has(r.id)).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf() || a.data.title.localeCompare(b.data.title, localeInfo[locale].intl)).slice(0, 6);
+// „Подбрани рецепти“: шест карти, които се сменят всеки час. Кои участват – src/lib/featured-pool.ts. В HTML-а са шестте за часа
+// на сглобяването; startFeaturedRotation (src/scripts/type-rotation.ts) ги попълва с тези за текущия час.
+const featuredPool = await getFeaturedPool(locale);
+const featured = featuredWindow(BUILD_NOW, featuredPool.length).map((pos) => featuredPool[pos]);
+const { traditional, fine, latest } = homeSections(recipes);
 // Традиционната кухня: два акцента (снимка/текст), които се сменят всеки час, и постоянна мрежа под тях.
 // Участват всички български рецепти, които не са вече на страницата: без подбраните горе и без мрежата.
 const { candidates } = await getHeroBuild();
@@ -88,7 +84,7 @@ const words = text.name.split(' ');
   {featured.length > 0 && (
     <section class="section wrap" aria-labelledby="h-feat">
       <div class="section-head" data-reveal><h2 id="h-feat" class="h-display">{t(locale, 'home.featured')}</h2><a class="more-link" href={href(locale, 'recipes')}>{t(locale, 'home.allLink')}</a></div>
-      <ul class="grid editorial" data-reveal-group data-featured-rotation>{featured.map((f, i) => <li data-pos={f.pos} hidden={!f.visible}><RecipeCard recipe={f.recipe} locale={locale} sizes={i === 0 ? FEATURED_SIZES_LARGE : FEATURED_SIZES} /></li>)}</ul>
+      <ul class="grid editorial" data-reveal-group data-featured-rotation data-locale={locale} data-src={`${href(locale)}featured.json`}>{featured.map((r, i) => <li data-recipe-id={r.id}><RecipeCard recipe={r} locale={locale} sizes={i === 0 ? FEATURED_SIZES_LARGE : FEATURED_SIZES} /></li>)}</ul>
     </section>
   )}
 
@@ -174,8 +170,7 @@ const words = text.name.split(' ');
     <p class="center-cta"><a class="btn" href={href(locale, 'recipes')}>{t(locale, 'home.allN')} <span class="btn-arrow" aria-hidden="true">→</span></a></p>
   </section>
   <script>
-    import { startFeaturedRotation } from '../scripts/featured-rotation';
-    import { startTraditionalRotation } from '../scripts/type-rotation';
+    import { startFeaturedRotation, startTraditionalRotation } from '../scripts/type-rotation';
     startFeaturedRotation();
     startTraditionalRotation();
   </script>

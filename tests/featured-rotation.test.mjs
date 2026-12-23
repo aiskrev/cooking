@@ -16,7 +16,7 @@ test('сменят се на 1 час, точно в началото на ча�
 });
 
 test('винаги шест различни; съседните часове нямат общи карти при поне 12 рецепти', () => {
-  for (const n of [12, 13, 29, 30, 31, 100]) for (let h = 0; h < 200; h++) {
+  for (const n of [12, 13, 29, 30, 31, 100, 413]) for (let h = 0; h < 200; h++) {
     const a = featuredWindow(h * H, n), b = featuredWindow((h + 1) * H, n);
     assert.equal(new Set(a).size, FEATURED_VISIBLE);
     assert.ok(a.every((i) => i >= 0 && i < n));
@@ -28,6 +28,7 @@ test('всички подбрани се показват (30 рецепти –
   const seen = (n, hours) => new Set(Array.from({ length: hours }, (_, h) => featuredWindow(at('2026-12-15T00:00:00Z') + h * H, n)).flat()).size;
   assert.equal(seen(30, 5), 30);
   for (const n of [7, 8, 9, 13, 20, 31]) assert.equal(seen(n, n), n);
+  for (const n of [410, 413, 414]) assert.equal(seen(n, Math.ceil(n / 6)), n, 'големият списък минава за близо три денонощия');
 });
 
 test('до шест рецепти – без смяна; без рецепти – празно', () => {
