@@ -9,9 +9,9 @@ import DCard from '../components/discovery/DCard.astro';
 import FilterPanel from '../components/discovery/FilterPanel.astro';
 import TagDirectory from '../components/discovery/TagDirectory.astro';
 import { getDiscovery, discoveryUrl, hourlyIds, hourlyRecipes, pickPhoto, recipesIn, skippedPhotoIds, type FacetKey } from '../lib/discovery';
-import { christmasOrder, CHRISTMAS_VISIBLE, featuredWindow, LEAD_VISIBLE } from '../lib/featured-rotation';
+import { featuredWindow, LEAD_VISIBLE } from '../lib/featured-rotation';
 import { jsonForScript } from '../lib/text';
-import { isBulgarianChristmas } from '../lib/bulgarian-christmas';
+import { bgXmasIndex, bgXmasOrder, intlXmasOrder, isBulgarianChristmas } from '../lib/bulgarian-christmas';
 import { href, t, tn, type Locale, type UiKey } from '../i18n';
 
 interface Props { locale: Locale }
@@ -33,14 +33,19 @@ const lines = ([['traditional', 'trad'], ['fine', 'fine']] as const).flatMap(([i
 });
 // Снимките от двете водещи карти не се повтарят в редакционните колекции, когато всички останали вече са използвани
 const leadPhotos = new Set([...skippedPhotoIds, ...lines.flatMap((l) => l.cards.map((c) => c.recipe.id))]);
-// Коледна трапеза: всеки час друга рецепта с етикет „Коледа“ (src/lib/featured-rotation.ts). Новите рецепти влизат сами;
-// без такива рецепти секцията не се показва. Видима е тази за часа на сглобяването, скриптът показва тази за текущия час.
-const xmas = opt('occasion', 'christmas');
-const xmasById = new Map(recipesIn(d, 'occasion', 'christmas').filter((r) => d.photos.get(r.id)).map((r) => [r.id, r]));
-const xmasIds = christmasOrder([...xmasById.keys()]);
-const xmasNow = featuredWindow(Date.now(), xmasIds.length, CHRISTMAS_VISIBLE);
-const hasBgXmas = d.recipes.some((r) => isBulgarianChristmas(r.bg));
-const xmasCards = xmasIds.map((id, pos) => ({ recipe: xmasById.get(id)!, photo: d.photos.get(id), pos, visible: xmasNow.includes(pos) }));
+// Коледна трапеза: две плочки като „Българска традиционна“ / „Авторска кухня“ – „Международна“ (коледните рецепти без българските)
+// и „Българска коледна трапеза“ (етикетът ѝ). Всяка води към своята страница и показва същата водеща рецепта като нея:
+// смяна на 30 минути (src/lib/bulgarian-christmas.ts). Плочка без рецепти не се показва; без коледни рецепти – и секцията.
+const xmasAll = recipesIn(d, 'occasion', 'christmas');
+const bgXmasIds = new Set(d.recipes.filter((r) => isBulgarianChristmas(r.bg)).map((r) => r.id));
+const xmasTiles = ([['intlxmas', false, intlXmasOrder], ['bgxmas', true, bgXmasOrder]] as const).flatMap(([key, bg, order]) => {
+  const group = xmasAll.filter((r) => bgXmasIds.has(r.id) === bg);
+  const byId = new Map(group.filter((r) => d.photos.get(r.id)).map((r) => [r.id, r]));
+  const ids = order([...byId.keys()]);
+  if (!ids.length) return [];
+  const now = bgXmasIndex(Date.now(), ids.length);
+  return [{ key, n: group.length, cards: ids.map((id, pos) => ({ recipe: byId.get(id)!, photo: d.photos.get(id), pos, visible: pos === now })) }];
+});
 
 // ---- Вид ястие (бенто) ----
 const dishOrder = ['mains', 'desserts', 'starters', 'pastry', 'soups', 'salads', 'breakfast', 'sides'];
@@ -109,19 +114,27 @@ const jsonLd = [
       </section>
     )}
 
-    {xmas && xmasCards.length > 0 && (
+    {xmasTiles.length > 0 && (
       <section class="dsec" aria-labelledby="dx-title">
         <div class="wrap">
-          <div class="dsec-head" data-reveal>
-            <h2 id="dx-title">{t(locale, 'disc.col.xmas.title')}</h2>
-            <a class="dlink" href={discoveryUrl(locale, { occasion: ['christmas'] })}>{t(locale, 'disc.col.xmas.all')} ({xmas.count})<span class="btn-arrow" aria-hidden="true">→</span></a>
-            {hasBgXmas && <a class="dlink" href={href(locale, 'bgxmas')}>{t(locale, 'disc.col.bgxmas')}<span class="btn-arrow" aria-hidden="true">→</span></a>}
-          </div>
-          <div data-reveal>
-            <ul class="dhour" data-christmas-rotation>
-              {xmasCards.map((c) => <li data-pos={c.pos} hidden={!c.visible}><DCard locale={locale} size="xl" href={hrefOf(c.recipe.id)} title={c.recipe.data.title} text={c.recipe.data.description} photo={c.photo} sizes="(min-width: 75rem) 1170px, 94vw" widths={[480, 800, 1120]} /></li>)}
-            </ul>
-          </div>
+          <div class="dsec-head" data-reveal><h2 id="dx-title">{t(locale, 'disc.col.xmas.title')}</h2></div>
+          <ul class="dsig" data-reveal-group>
+            {xmasTiles.map((x) => {
+              const title = t(locale, `${x.key}.title` as UiKey), all = `${t(locale, 'disc.col.all')} (${x.n})`;
+              return (
+                <li class="dline">
+                  <div class="dline-head">
+                    <h3>{title}</h3>
+                    <p>{t(locale, `${x.key}.lead` as UiKey)}</p>
+                    <a class="dlink" href={href(locale, x.key)} aria-label={`${title}: ${all}`}>{all}<span class="btn-arrow" aria-hidden="true">→</span></a>
+                  </div>
+                  <ul class="dhour" data-xmas-table-rotation>
+                    {x.cards.map((c) => <li data-pos={c.pos} hidden={!c.visible}><DCard locale={locale} size="xl" href={hrefOf(c.recipe.id)} title={c.recipe.data.title} text={c.recipe.data.description} photo={c.photo} sizes="(min-width: 64rem) 50vw, 100vw" widths={[800, 1120]} /></li>)}
+                  </ul>
+                </li>
+              );
+            })}
+          </ul>
         </div>
       </section>
     )}
@@ -201,7 +214,8 @@ const jsonLd = [
 
 <script>
   import '../scripts/discovery';
-  import { startChristmasRotation, startLeadRotation } from '../scripts/featured-rotation';
-  startChristmasRotation();
+  import { startLeadRotation } from '../scripts/featured-rotation';
+  import { startChristmasTableRotation } from '../scripts/christmas-table-rotation';
   startLeadRotation();
+  startChristmasTableRotation();
 </script>

@@ -15,6 +15,7 @@ method:
 cuisine: Bulgarian
 tags:
   - Christmas
+  - Bulgarian Christmas table
   - festive
   - winter
   - beans

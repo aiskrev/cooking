@@ -16,6 +16,7 @@ method:
 cuisine: Bulgarian
 tags:
   - Christmas
+  - Bulgarian Christmas table
   - festive
   - kapama
   - Bansko cuisine
