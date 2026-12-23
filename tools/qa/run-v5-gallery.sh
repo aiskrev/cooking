@@ -19,9 +19,9 @@ docker network create "$NET" >/dev/null
 fail=0
 for r in $(seq 1 "$RUNS"); do
   echo "=== Повторение $r от $RUNS (чисти тестови данни) ==="
-  TMP=$(mktemp -d); TW=$(cygpath -w "$TMP" 2>/dev/null || echo "$TMP"); mkdir -p "$TMP/content" "$TMP/data"
+  TMP=$(mktemp -d); TW=$(cygpath -w "$TMP" 2>/dev/null || echo "$TMP"); mkdir -p "$TMP/content" "$TMP/data"   # на Linux папката е на пускащия, затова CMS контейнерът тук е root, както в другите сценарии
   VOLS=(-v "$W/cms:/app/cms" -v "$W/tools:/app/tools" -v "$W/scripts:/app/scripts" -v "$TW/content:/content" -v "$TW/data:/data")
-  ENVS=(-e CONTENT_DIR=/content -e DATA_DIR=/data -e MAIL_TRANSPORT=disabled -e SITE_URL=http://cms:3000)
+  ENVS=(--user root -e CONTENT_DIR=/content -e DATA_DIR=/data -e MAIL_TRANSPORT=disabled -e SITE_URL=http://cms:3000)
   SEED=(-e CMS_ADMIN_EMAIL="$E2E_ADMIN_EMAIL" -e CMS_ADMIN_PASSWORD="$E2E_ADMIN_PASSWORD")
   docker run --rm "${VOLS[@]}" "${ENVS[@]}" "${SEED[@]}" "$IMG" node tools/qa/seed-admin-fixture.mjs
   docker run --rm "${VOLS[@]}" "${ENVS[@]}" "${SEED[@]}" -e SEED_SLUG=test-vtora-retsepta -e SEED_TITLE='Втора тестова рецепта' -e SEED_HUE=18 -e SEED_PHOTOS=3 "$IMG" node tools/qa/seed-admin-fixture.mjs
