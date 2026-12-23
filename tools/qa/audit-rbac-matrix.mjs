@@ -16,8 +16,10 @@ const PW = 'Силна-парола-2026!';
 await A.createOwner(ctx, { email: 'owner@example.invalid', password: PW });
 const clients = {};
 let ipn = 10;
-for (const role of Object.keys(R.ROLES)) {
-  if (role !== 'owner') { const r = await AD.createAdmin(ctx, { email: `${role}@example.invalid`, password: PW, role }); ctx.db.run('UPDATE admin_users SET must_change_password = 0 WHERE id = ?', r.id); }
+// и двете роли с отделното право за публикуване (can_publish)
+const VARIANTS = [...Object.keys(R.ROLES).map((k) => [k, k, 0]), ['editorpub', 'editor', 1], ['translatorpub', 'translator', 1]];
+for (const [role, base, pub] of VARIANTS) {
+  if (role !== 'owner') { const r = await AD.createAdmin(ctx, { email: `${role}@example.invalid`, password: PW, role: base }); ctx.db.run('UPDATE admin_users SET must_change_password = 0, can_publish = ? WHERE id = ?', pub, r.id); }
   const c = adminClient(app, { ip: `198.51.100.${ipn++}` });
   const lr = await c.login(`${role}@example.invalid`, PW);
   if (lr.status !== 302) throw new Error('вход ' + role + ' ' + lr.status);
@@ -32,8 +34,8 @@ let anomalies = 0, total = 0;
 for (const r of routes) {
   const p = sub(r.path); if (p.startsWith('/admin/assets') || ['/admin/login', '/admin/login/mfa', '/admin/logout'].includes(p)) continue;
   const need = R.requiredPermission(r.method === 'HEAD' ? 'GET' : r.method, p);
-  for (const role of Object.keys(R.ROLES)) {
-    const user = { role, status: 'active', can_publish: 0 };
+  for (const [role, base, pub] of VARIANTS) {
+    const user = { role: base, status: 'active', can_publish: pub };
     const has = need === null ? true : need === undefined ? false : R.permissionsOf(user).has(need);
     if (has && SKIP_WHEN_ALLOWED.some((x) => x.test(p))) { rows.push([r.method, r.path, need, role, 'ALLOW', 'skipped', 'SKIPPED']); continue; }
     const body = ['POST', 'PUT', 'PATCH', 'DELETE'].includes(r.method) ? {} : undefined;

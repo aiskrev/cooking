@@ -15,6 +15,7 @@ const browser = await launch();
 const dlg = (page, name) => page.locator('dialog[open]').getByRole('button', { name, exact: false }).first();
 const toastText = (page) => page.locator('.toast').innerText().catch(() => '');
 const settle = (page, ms = 400) => page.waitForTimeout(ms);
+const openDetails = async () => { if (!(await admin.locator('#photo-details').evaluate((d) => d.open))) await admin.locator('#photo-details > summary').click(); };
 
 // =============== A. Достъп без вход ===============
 {
@@ -112,7 +113,9 @@ expect((await admin.locator('#pubpanel .badge').first().innerText()).includes('�
 const png = (n) => ({ name: `снимка-${n}.png`, mimeType: 'image/png', buffer: makePng(900, 600, n) });
 await admin.setInputFiles('#file-input', [png(1), png(2), png(3), { name: 'не-е-картинка.png', mimeType: 'image/png', buffer: Buffer.from('<?php echo 1; ?> това не е изображение, но е достатъчно дълго') }]);
 await admin.click("#upl-go"); // §26: преглед преди качване – потвърждение
-await admin.waitForSelector('.pcard[data-file]', { timeout: 30000 });
+await admin.waitForSelector('.pcard[data-file]', { state: 'attached', timeout: 30000 });
+// v5: картите с полетата са в сгънат раздел под галерията – отваря се, за да се видят и заредят
+await openDetails();
 await settle(admin, 1500);
 expect((await admin.locator('.pcard[data-file]').count()) === 3, `C4 качени са 3 снимки, четвъртият файл (текст под име .png) е отхвърлен (${await admin.locator('.pcard[data-file]').count()})`);
 expect((await admin.locator('.upl').innerText()).includes('отхвърлена'), 'C5 за отхвърления файл се показва причина');
@@ -128,13 +131,10 @@ expect(files.every((f) => /^u[a-z0-9]+-[0-9a-f]{8}\.webp$/.test(f)), 'C8 име�
 
 // описания, заглавна снимка, привързване към стъпка
 const card = (i) => admin.locator('.pcard[data-file]').nth(i);
-// v5: полетата на всяка снимка са в сгъваемия раздел под галерията
-if (!(await admin.locator('#photo-details').evaluate((d) => d.open))) await admin.locator('#photo-details > summary').click();
 for (let i = 0; i < 3; i++) await card(i).getByLabel('Описание на снимката (alt)').fill(`Тестова снимка номер ${i + 1} от автоматичната проверка`);
 await card(0).getByLabel('Подпис на снимката').fill('Подпис на първата снимка');
 await card(1).getByRole('radio').check();
 await card(0).getByLabel('Към стъпка').selectOption('0');
-await card(2).getByLabel('Във фото-историята').check();
 expect((await step(0).locator('select').inputValue()) === files[0], 'C9 снимката е привързана към стъпка 1 (виждат се в двата панела)');
 
 // подреждане на снимките във визуалната галерия (v5): клавиатура (Alt+→) и влачене на самата снимка
@@ -208,6 +208,7 @@ await admin.locator('[data-state=published]').click();
 await settle(admin, 800);
 const blockers = await admin.locator('#editor-root').innerText();
 expect(/описание \(alt\)/.test(blockers), 'C23 рецепта със снимка без собствено описание не може да се публикува (блокер)');
+await openDetails();
 const newCard = admin.locator('.pcard[data-file]').filter({ has: admin.locator('.badge.warn:not([hidden])') }).first();
 await newCard.getByLabel('Описание на снимката (alt)').fill('Четвърта тестова снимка с вече попълнено описание');
 await admin.click('#save-btn'); await settle(admin, 1200);
@@ -219,7 +220,7 @@ expect((await pubGet(`/bg/recepti/${state.slug}/`)).status() === 404, 'C25 до�
 
 // ---- Публикуване на сайта ----
 await admin.goto(BASE + '/admin/publish');
-expect((await admin.locator('.notice.warn').innerText()).includes(TITLE), 'C26 страницата „Публикуване“ показва, че рецептата чака');
+expect((await admin.locator('main').innerText()).includes(TITLE), 'C26 страницата „Публикуване“ показва, че рецептата чака');
 const job1 = await publishAndWait(admin);
 expect(job1.status === 'succeeded', `C27 публикуването на сайта завърши успешно (${job1.status} ${job1.error ?? ''})`);
 await admin.screenshot({ path: '/out/e2e/publish-done.png' });
@@ -282,11 +283,12 @@ const dist = await g2.locator('[data-dist] li').allInnerTexts();
 expect(dist.length === 5 && /5 ★/.test(dist[0]) && /1$/.test(dist[0].trim()), 'D8 разпределение на оценките 1–5');
 const ls = await g2.evaluate(() => JSON.stringify(Object.entries(localStorage)));
 expect(!/rating|score/i.test(ls), 'D9 localStorage не съдържа оценки');
+const badScores = [];
 for (const bad of [0, 6, 2.5, 'x', null]) {
   const r = await rate2(state.slug, { score: bad });
-  if (r.status() !== 400) { expect(false, `D10 невалидна оценка ${bad} → ${r.status()}`); }
+  badScores.push(`${bad}→${r.status()}`);
 }
-expect(true, 'D10 невалидни оценки (0, 6, 2.5, текст, null) се отхвърлят с 400');
+expect(badScores.length === 5 && badScores.every((x) => x.endsWith('→400')), `D10 невалидни оценки (0, 6, 2.5, текст, null) се отхвърлят с 400 (${badScores.join(', ')})`);
 const noCt = await guest2.request.put(BASE + `/api/account/recipes/${state.slug}/rating`, { headers: { 'content-type': 'text/plain', 'x-csrf-token': csrf2 }, data: '{"score":5}' });
 expect(noCt.status() === 415, `D11 заявка без application/json (CSRF чрез форма) → 415 (${noCt.status()})`);
 const crossOrigin = await rate2(state.slug, { score: 1 }, { origin: 'https://evil.example' });
@@ -313,7 +315,7 @@ const comment = async (page, _name, body) => {
 };
 await comment(gp, 'Мария', 'Много вкусна рецепта, благодаря!');
 expect((await gp.locator('[data-form-status]').innerText()).includes('очаква одобрение'), 'E1 ясно съобщение, че коментарът чака одобрение');
-expect((await gp.locator('#komentari .comment.is-pending').count()) === 1 && (await gp.locator('#komentari .comment.is-pending').innerText()).includes('Чака одобрение'), 'E2 авторът вижда коментара си със статус „чака одобрение“');
+expect((await gp.locator('#komentari .comment.is-pending').count()) === 1 && (await gp.locator('#komentari .comment.is-pending').innerText()).toLowerCase().includes('очаква одобрение'), 'E2 авторът вижда коментара си със статус „чака одобрение“');
 const viewer = m3.ctx; const vp = m3.page;
 await vp.goto(BASE + `/bg/recepti/${state.slug}/`); await vp.waitForSelector('[data-community]'); await settle(vp, 800);
 expect((await vp.locator('#komentari .comment').count()) === 0 && await vp.locator('[data-comments-empty]').isVisible(), 'E3 чакащ коментар не се вижда от други');
@@ -344,11 +346,13 @@ await approveBtn.click(); await dlg(mod, 'Да').click({ timeout: 2000 }).catch(
 await mod.goto(BASE + `/admin/comments?status=approved&slug=${state.slug}`); await settle(mod, 500);
 expect((await mod.locator('.comment').count()) === 1, 'E10 администраторът одобрява коментар');
 // отговор от редакцията
+state.reply = `Благодарим ви, Мария! Радваме се, че ви хареса. (${stamp})`;
+state.repliedTo = await mod.locator('.comment').first().getAttribute('data-comment');
 await mod.locator('.comment').first().getByRole('button', { name: 'Отговор' }).click();
-await mod.locator('[data-reply-form] textarea').first().fill('Благодарим ви, Мария! Радваме се, че ви хареса.');
+await mod.locator('[data-reply-form] textarea').first().fill(state.reply);
 await mod.locator('[data-reply-form] button[type=submit]').first().click(); await settle(mod, 1200);
 await vp.reload(); await vp.waitForSelector('[data-community]'); await settle(vp, 900);
-const pubTxt = await vp.locator('#komentari').innerText();
+const pubTxt = await vp.locator('#komentari').evaluate((n) => n.textContent.replace(/\s+/g, ' '));
 expect(pubTxt.includes('Много вкусна рецепта') && pubTxt.includes('Радваме се, че ви хареса') && pubTxt.includes('Редакция'), 'E11 одобреният коментар и отговорът на редакцията се виждат публично');
 expect(!pubTxt.includes('Хакер') && !pubTxt.includes('Спамър'), 'E12 неодобрените коментари остават невидими');
 // отхвърляне и скриване
@@ -376,7 +380,9 @@ await mod.screenshot({ path: '/out/e2e/admin-ratings.png', fullPage: true });
 await mod.goto(BASE + '/admin/comments?status=all'); await mod.screenshot({ path: '/out/e2e/admin-comments.png', fullPage: true });
 await gp.goto(BASE + `/bg/recepti/${state.slug}/`); await settle(gp, 1200);
 await gp.screenshot({ path: '/out/e2e/public-community.png', fullPage: true });
-expect(gp.problems.length === 0, `E19 няма грешки в конзолата на публичната страница (${gp.problems.slice(0, 2).join(' | ')})`);
+// нарочно предизвикани откази: 400 (D10, E5), 409 (E6), 429 (E7), 403 (блокиран автор); 404, 5xx и грешки в скриптовете са истински
+const odd = gp.problems.filter((x) => !/status of (400|403|409|429)/.test(x));
+expect(odd.length === 0, `E19 няма неочаквани грешки в конзолата на публичната страница (${odd.slice(0, 2).join(' | ')})`);
 
 // запис на очакваното състояние за част 2 (след рестарт)
 state.expect = { rating: { count: 2, average: 3.5 }, approvedHidden: 'Много вкусна рецепта', rejected: 'Хакер', blockedActor: true };

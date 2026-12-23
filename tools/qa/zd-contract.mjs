@@ -22,7 +22,8 @@ for (const f of files) {
   const lineOf = (i) => text.slice(0, i).split('\n').length;
   const each = (re, fn) => { for (const m of text.matchAll(re)) fn(m, lineOf(m.index)); };
   const client = f.startsWith('cms/public/');
-  each(/data-api="([^"]+)"/g, (m, l) => add(f, l, 'POST', m[1], 'data-api'));
+  const methodOf = (m) => /^[^>]*?data-method="(\w+)"/.exec(text.slice(m.index, m.index + 400))?.[1] || 'POST'; // ops.js приема data-method
+  each(/data-api="([^"]+)"/g, (m, l) => add(f, l, methodOf(m), m[1], 'data-api'));
   each(/data-api=\\?'([^']+)'/g, (m, l) => add(f, l, 'POST', m[1], 'data-api'));
   each(/\bapi\(\s*(`[^`]*`|'[^']*'|"[^"]*"|[A-Za-z_][\w.]*(?:\s*\+\s*(?:'[^']*'|`[^`]*`))?)\s*(,\s*\{[^}]*?method:\s*['"](\w+)['"])?/g, (m, l) => { if (client) add(f, l, m[3] || 'POST', m[1], 'api()'); });
   each(/\bfetch\(\s*(`[^`]*`|'[^']*'|"[^"]*")\s*(,\s*\{[^}]*?method:\s*['"](\w+)['"])?/g, (m, l) => { if (client) add(f, l, m[3] || 'GET', m[1], 'fetch()'); });

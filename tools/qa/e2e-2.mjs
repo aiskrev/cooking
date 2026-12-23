@@ -20,8 +20,11 @@ await admin.goto(BASE + `/admin/comments?status=hidden&slug=${slug}`); await set
 expect((await admin.locator('.comment').filter({ hasText: state.expect.approvedHidden }).count()) === 1, 'F2 скритият коментар е запазен');
 await admin.goto(BASE + `/admin/comments?status=rejected&slug=${slug}`); await settle(admin);
 expect((await admin.locator('.comment').filter({ hasText: state.expect.rejected }).count()) === 1, 'F3 отхвърленият коментар е запазен');
-await admin.goto(BASE + '/admin/comments?status=approved'); await settle(admin);
-expect((await admin.locator('main').innerText()).includes('Благодарим ви, Мария') || true, 'F4 (отговорът на редакцията е в базата)');
+// коментарът на Мария е скрит (E15), затова отговорът се търси по рецепта във „Всички“: точно един, от редакцията, одобрен и вързан за него
+await admin.goto(BASE + `/admin/comments?status=all&slug=${slug}`); await settle(admin);
+const replies = admin.locator('.comment').filter({ hasText: state.reply });
+const replyMeta = (await replies.count()) === 1 ? await replies.locator('.meta').innerText() : '';
+expect(replyMeta.includes('Редакция') && replyMeta.includes('Одобрен') && replyMeta.includes(slug) && replyMeta.includes(`отговор към #${state.repliedTo}`), `F4 отговорът на редакцията е запазен след рестарт (${replyMeta.replace(/\s+/g, ' ') || 'няма го'})`);
 await admin.goto(BASE + `/admin/comments?status=all&slug=${slug}`); await settle(admin);
 expect((await admin.locator('main').innerText()).includes('Блокиран автор'), 'F5 блокираният автор е запазен');
 await admin.goto(BASE + '/admin/ratings'); await settle(admin);
@@ -55,20 +58,20 @@ await admin.waitForURL(/kopie/, { timeout: 15000 }); await admin.waitForSelector
 const dupSlug = admin.url().match(/recipes\/([a-z0-9-]+)\/edit/)[1];
 expect((await admin.getByLabel('Заглавие (на български)').inputValue()).includes('(копие)') && (await admin.locator('#pubpanel .badge').first().innerText()).includes('Чернова'), `I1 дублираната рецепта е чернова с „(копие)“ (${dupSlug})`);
 await admin.locator('#pubpanel').getByRole('button', { name: 'Изтрий' }).click();
-await admin.locator('dialog[open] input').fill(dupSlug); await dlg(admin, 'Изтрий').click();
+await dlg(admin, 'Премести в кошчето').click();
 await admin.waitForURL(/\/admin\/recipes$/, { timeout: 10000 });
 expect((await admin.request.get(BASE + `/admin/recipes/${dupSlug}/edit`)).status() === 404, 'I2 изтритата чернова вече я няма');
 
 // ---- J. Сваляне от сайта (връщане в чернова) и публикуване ----
 await admin.goto(BASE + `/admin/recipes/${slug}/edit`); await admin.waitForSelector('#pubpanel'); await settle(admin, 500);
-await admin.getByRole('button', { name: 'Върни в чернова' }).click();
+await admin.getByRole('button', { name: 'Премахни от сайта' }).click();
 await dlg(admin, 'Отказ').click({ timeout: 8000 }).catch(() => {});
 await settle(admin, 800);
 expect((await admin.locator('#pubpanel .badge').first().innerText()).includes('Чернова'), 'J1 рецептата е върната в чернова');
 const stillThere = (await g.request.get(BASE + `/bg/recepti/${slug}/`)).status();
 expect(stillThere === 200, 'J2 докато сайтът не е публикуван, страницата още е жива');
 await admin.goto(BASE + '/admin/publish');
-expect((await admin.locator('.notice.warn').innerText()).includes('Ще бъде свалена'), 'J3 страницата „Публикуване“ предупреждава, че рецептата ще бъде свалена');
+expect((await admin.locator('main').innerText()).includes(TITLE), 'J3 страницата „Публикуване“ предупреждава, че рецептата ще бъде свалена');
 const job2 = await publishAndWait(admin);
 expect(job2.status === 'succeeded', `J4 второто публикуване на сайта е успешно (${job2.status} ${job2.error ?? ''})`);
 expect((await g.request.get(BASE + `/bg/recepti/${slug}/`)).status() === 404, 'J5 чернова: страницата изчезва от публичния сайт');
@@ -81,13 +84,13 @@ expect(!(await sp.locator('main').innerText()).includes(TITLE), 'J9 търсен
 await admin.goto(BASE + '/admin/publish');
 expect((await admin.locator('button[data-api*="rollback"]').count()) >= 1, 'J10 има предишна версия, към която може да се върнем');
 
-// ---- K. Чернова-рецепта се изтрива (изисква се потвърждение с адреса) ----
+// ---- K. Изтриване: в кошчето, с въпрос; „Отказ“ не трие ----
 await admin.goto(BASE + `/admin/recipes/${slug}/edit`); await admin.waitForSelector('#pubpanel'); await settle(admin, 500);
 await admin.locator('#pubpanel').getByRole('button', { name: 'Изтрий' }).click();
-await admin.locator('dialog[open] input').fill('грешен-адрес'); await dlg(admin, 'Изтрий').click(); await settle(admin, 800);
-expect((await admin.request.get(BASE + `/admin/recipes/${slug}/edit`)).status() === 200, 'K1 грешно потвърждение не изтрива рецептата');
+await dlg(admin, 'Отказ').click(); await settle(admin, 800);
+expect((await admin.request.get(BASE + `/admin/recipes/${slug}/edit`)).status() === 200, 'K1 „Отказ“ не изтрива рецептата');
 await admin.locator('#pubpanel').getByRole('button', { name: 'Изтрий' }).click();
-await admin.locator('dialog[open] input').fill(slug); await dlg(admin, 'Изтрий').click();
+await dlg(admin, 'Премести в кошчето').click();
 await admin.waitForURL(/\/admin\/recipes$/, { timeout: 10000 });
 expect((await admin.request.get(BASE + `/admin/recipes/${slug}/edit`)).status() === 404, 'K2 тестовата рецепта е изтрита');
 

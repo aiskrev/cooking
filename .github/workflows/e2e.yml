@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   e2e:
-    name: Администрация в браузър (19 стъпки)
+    name: Администрация в браузър (33 стъпки)
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     env:

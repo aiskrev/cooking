@@ -110,7 +110,7 @@ try {
   await page.goto(`${BASE}/admin/recipes/${SLUG}/translation`, { waitUntil: 'load' });
   const approve = page.getByRole('button', { name: 'Преводът е актуален' });
   await approve.waitFor({ timeout: 8000 });
-  expect(true, 'след промяна на оригинала преводът е отбелязан като остарял');
+  expect(/Преводът може да е остарял/.test(await page.locator('#translation-root').innerText()), 'след промяна на оригинала преводът е отбелязан като остарял');
   await approve.click();
   await dlg().getByRole('button', { name: 'Да, актуален е' }).click();
   await toast(/актуален/);

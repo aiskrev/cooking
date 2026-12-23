@@ -250,8 +250,7 @@ try {
     const nMine = await mine.count();
     for (let k = 0; k < Math.min(nMine, 2); k++) await mine.nth(k).locator('.tchk').check();
     await shot(page, '10-trash');
-    await page.locator('#trash-restore').click();
-    await page.waitForLoadState('load'); await page.waitForTimeout(1500);
+    await Promise.all([page.waitForEvent('load', { timeout: 15000 }), page.locator('#trash-restore').click()]); // след връщането страницата се презарежда сама
     expect(JSON.stringify(await serverOrder(page)) === JSON.stringify(before), '„Върни избраните“ слага снимките на старите им места');
   }
 
