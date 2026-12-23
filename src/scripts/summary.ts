@@ -10,7 +10,7 @@ if (slots.length || cards.length) {
     .then((j: { summary: Record<string, { ratings: number; average: number | null; comments: number }> } | null) => {
       if (!j) return;
       const s = j.summary;
-      document.querySelectorAll<HTMLElement>('[data-slug]').forEach((card) => {
+      const paint = (card: HTMLElement) => {
         const d = s[card.dataset.slug!];
         if (!d) return;
         if (d.average != null) card.dataset.rating = String(d.average);
@@ -20,6 +20,14 @@ if (slots.length || cards.length) {
         if (d.ratings && d.average != null) parts.push(`★ ${num(d.average)} (${d.ratings})`);
         if (d.comments) parts.push(tnc('community.comment', d.comments));
         if (parts.length) { slot.textContent = parts.join(' · '); slot.hidden = false; }
+      };
+      document.querySelectorAll<HTMLElement>('[data-slug]').forEach(paint);
+      // Карта в „Подбрани рецепти“ е сменила рецептата си: старата оценка се маха
+      document.addEventListener('recipe-card:changed', (e) => {
+        const card = (e as CustomEvent<HTMLElement>).detail, slot = card.querySelector<HTMLElement>('[data-rating-slot]');
+        delete card.dataset.rating;
+        if (slot) { slot.hidden = true; slot.textContent = ''; }
+        paint(card);
       });
       document.dispatchEvent(new CustomEvent('community:summary', { detail: s }));
     })

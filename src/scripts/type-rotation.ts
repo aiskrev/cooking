@@ -1,6 +1,7 @@
-// „Разгледайте по вид ястие“ и двата акцента в „Традиционна българска кухня“ на началната страница: смяната е в началото на всеки час.
-// Няма собствен таймер и заявка: hero-rotation.ts съобщава списъка при отваряне, на :00 и :30 и при връщане към раздела.
-import { traditionalPair, TRADITIONAL_SIZES, typeEntry, TYPE_SIZES } from '../lib/featured-rotation';
+// „Подбрани рецепти“, „Разгледайте по вид ястие“ и двата акцента в „Традиционна българска кухня“ на началната страница: смяната е
+// в началото на всеки час.
+// Няма собствен таймер, а заявка има само за текста на подбраните (featured.json): hero-rotation.ts съобщава списъка при отваряне, на :00 и :30 и при връщане към раздела.
+import { FEATURED_SIZES, FEATURED_SIZES_LARGE, featuredWindow, traditionalPair, TRADITIONAL_SIZES, typeEntry, TYPE_SIZES } from '../lib/featured-rotation';
 import type { HeroEntry, HeroLocale } from '../lib/hero-rotation';
 import { buildPicture, loadImage, onHeroList } from './hero-rotation';
 import { BUSY_RETRY_MS, inUse, watchUse } from './in-use';
@@ -21,6 +22,64 @@ export function startTypeRotation(): void {
       const link = tile.querySelector<HTMLAnchorElement>('.cat-recipe'), title = tile.querySelector<HTMLElement>('[data-type-title]');
       if (link && title) void show(tile, entry, TYPE_SIZES, '', () => { title.textContent = entry[locale].title; link.href = entry[locale].href; });
     });
+  });
+}
+
+type FeaturedRow = [id: string, meta: string, description: string, label: number];
+interface FeaturedData { labels: string[]; rows: FeaturedRow[] }
+
+async function loadFeatured(url: string): Promise<FeaturedData | undefined> {
+  try {
+    const res = await fetch(url, { credentials: 'same-origin', signal: AbortSignal.timeout(10_000) });
+    const data = res.ok ? await res.json() : undefined;
+    return Array.isArray(data?.rows) && Array.isArray(data.labels) ? data : undefined;
+  } catch { return undefined; }
+}
+
+/** Шестте карти в „Подбрани рецепти“: картите остават, сменя се съдържанието им. */
+export function startFeaturedRotation(): void {
+  const list = document.querySelector<HTMLElement>('[data-featured-rotation]');
+  if (!list || list.dataset.ready) return;
+  list.dataset.ready = '1';
+  const locale: HeroLocale = list.dataset.locale === 'en' ? 'en' : 'bg';
+  const cards = [...list.querySelectorAll<HTMLElement>(':scope > li')];
+  cards.forEach(watchUse);
+  let loading: Promise<FeaturedData | undefined> | undefined;
+  onHeroList(async (recipes, nowMs) => {
+    loading ??= loadFeatured(list.dataset.src ?? '');
+    const data = await loading;
+    if (!data) { loading = undefined; return; } // остават досегашните карти; нов опит при следващата проверка на часа
+    const byId = new Map(recipes.map((r) => [r.id, r]));
+    const rows = data.rows.filter(([id]) => byId.has(id));
+    featuredWindow(nowMs, rows.length).forEach((pos, i) => {
+      const [id, meta, description, label] = rows[pos], entry = byId.get(id)!;
+      const card = cards[i]?.querySelector<HTMLElement>('.card'), media = card?.querySelector<HTMLAnchorElement>('.card-media');
+      const link = card?.querySelector<HTMLAnchorElement>('.card-title a'), metaEl = card?.querySelector('.card-meta');
+      const desc = card?.querySelector('.card-desc'), tag = card?.querySelector('.card-foot .tag-soft');
+      if (!card || !media || !link || !metaEl || !desc || !tag) return;
+      void show(cards[i], entry, i === 0 ? FEATURED_SIZES_LARGE : FEATURED_SIZES, entry[locale].alt, () => {
+        card.dataset.slug = id;
+        media.href = link.href = entry[locale].href;
+        link.textContent = entry[locale].title;
+        metaEl.replaceChildren(...metaParts(meta));
+        desc.textContent = description;
+        tag.textContent = data.labels[label] ?? '';
+        document.dispatchEvent(new CustomEvent('recipe-card:changed', { detail: card })); // оценките – src/scripts/summary.ts
+      });
+    });
+  });
+}
+
+/** „Основни ястия · 1 ч · средна“ → същите елементи като в RecipeCard.astro (точките са скрити за екранните четци) */
+function metaParts(meta: string): HTMLElement[] {
+  return meta.split(' · ').flatMap((text, i) => {
+    const part = document.createElement('span');
+    part.textContent = text;
+    if (i === 0) return [part];
+    const dot = document.createElement('span');
+    dot.setAttribute('aria-hidden', 'true');
+    dot.textContent = '·';
+    return [dot, part];
   });
 }
 

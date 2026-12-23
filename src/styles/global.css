@@ -292,9 +292,10 @@ a:hover { text-decoration-thickness: 0.12em; }
   .grid.editorial > li:first-child .card-title { font-size: var(--fs-2xl); }
   .grid.editorial > li:first-child .card-desc { -webkit-line-clamp: 3; font-size: var(--fs-lg); }
 }
+/* „Подбрани рецепти“: всяка карта сменя рецептата си на всеки час */
+[data-featured-rotation] .card-media, [data-featured-rotation] .card-body { transition: opacity 300ms var(--ease-out); }
+[data-featured-rotation] > .is-swapping .card-media, [data-featured-rotation] > .is-swapping .card-body { opacity: 0; }
 /* Кратка анимация на резултатите при смяна на филтрите в каталога */
-[data-featured-rotation] { transition: opacity 300ms var(--ease-out); }
-[data-featured-rotation].is-swapping { opacity: 0; }
 .grid.is-updated > li:not([hidden]) { animation: rise-in var(--dur-base) var(--ease-out) both; }
 
 /* ---------- Плъзгач (рейл) с карти ---------- */
