@@ -38,7 +38,7 @@ if (wm) {
       img.src = `/admin/media/wm-preview/${encodeURIComponent(slug)}/${encodeURIComponent(file)}?${q}`;
     }, 250);
   };
-  wm.addEventListener('input', refresh);
+  wm.addEventListener('input', (e) => { if (!['role', 'custom'].includes(e.target.name)) wm.elements.custom.checked = true; refresh(); }); // промяна тук = собствена настройка, иначе „Запази“ би я пропуснал
   wm.addEventListener('submit', async (e) => {
     e.preventDefault();
     const btn = wm.querySelector('[type=submit]'); btn.disabled = true;

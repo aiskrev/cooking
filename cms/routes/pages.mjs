@@ -247,7 +247,7 @@ ${langTabs(slug, 'en')}
     const v = vocabulary(ctx);
     const block = (kind, title, list) => `<section class="card"><h2>${title}</h2>${table(['Име', 'Рецепти', '~Действия'], list.map((x) => [
       esc(x.name), x.count, permissionsOf(c.get('user')).has('taxonomy.write') ? `<button type="button" class="btn small ghost" data-rename="${kind}" data-from="${esc(x.name)}">Преименувай / обедини</button>` : '—',
-    ]), 'Няма записи.')}</section>`;
+    ]), 'Няма записи.', title)}</section>`;
     const body = `<div class="page-head"><h1>Категории и етикети</h1></div>
 ${notice('', 'Преименуването се прилага във всички рецепти. Ако новото име вече съществува, двете се обединяват. Промяната се вижда на сайта след публикуване.')}
 ${categoryBlock(permissionsOf(c.get('user')).has('taxonomy.write'))}
@@ -259,9 +259,10 @@ ${permissionsOf(c.get('user')).has('taxonomy.write') ? `<section class="card"><h
   app.get('/admin/comments', (c) => {
     const status = c.req.query('status') ?? 'pending';
     const reported = status === 'reported';
-    const page = Math.max(1, Number(c.req.query('page')) || 1);
     const q = (c.req.query('q') || '').trim(), slug = c.req.query('slug') || '';
-    const res = listAdminComments(ctx, { status: reported ? '' : status === 'all' ? '' : status, slug, reported, q, page });
+    const res = listAdminComments(ctx, { status: reported ? '' : status === 'all' ? '' : status, slug, reported, q, page: Number(c.req.query('page')) || 1 });
+    const page = res.page;
+    const pageUrl = (n) => esc('/admin/comments?' + new URLSearchParams({ status, ...(slug ? { slug } : {}), ...(q ? { q } : {}), page: String(n) }));
     const counts = commentCounts(ctx);
     const tab = (k, label, n) => `<a class="btn small ${status === k ? '' : 'ghost'}" href="/admin/comments?status=${k}${slug ? '&slug=' + esc(slug) : ''}"${status === k ? ' aria-current="page"' : ''}>${label}${n != null ? ` (${n})` : ''}</a>`;
     const blocked = ctx.db.all('SELECT actor_id, reason, created_at FROM blocked_actors ORDER BY created_at DESC LIMIT 20');
@@ -272,7 +273,7 @@ ${permissionsOf(c.get('user')).has('taxonomy.write') ? `<section class="card"><h
   <div><label for="slug">Рецепта (адрес)</label><input id="slug" name="slug" type="text" value="${esc(slug)}"></div>
   <div><button class="btn secondary" type="submit">Търси</button></div></form>
 ${res.rows.length ? res.rows.map((m) => commentCard(m)).join('') : '<div class="empty">Няма коментари в това състояние.</div>'}
-${res.pages > 1 ? `<nav class="pager">${page > 1 ? `<a class="btn small ghost" href="/admin/comments?status=${esc(status)}&page=${page - 1}">← Назад</a>` : ''}<span class="muted">Страница ${page} от ${res.pages}</span>${page < res.pages ? `<a class="btn small ghost" href="/admin/comments?status=${esc(status)}&page=${page + 1}">Напред →</a>` : ''}</nav>` : ''}
+${res.pages > 1 ? `<nav class="pager" aria-label="Страници">${page > 1 ? `<a class="btn small ghost" href="${pageUrl(page - 1)}">← Назад</a>` : ''}<span class="muted">Страница ${page} от ${res.pages}</span>${page < res.pages ? `<a class="btn small ghost" href="${pageUrl(page + 1)}">Напред →</a>` : ''}</nav>` : ''}
 <section class="card"><h2>Блокирани автори</h2>${blocked.length ? table(['Идентификатор (кратък)', 'Причина', 'От', '~Действия'], blocked.map((b) => [
       `<code>${esc(b.actor_id.slice(0, 8))}</code>`, esc(b.reason ?? ''), fmtDay(b.created_at), `<button class="btn small ghost" data-api="/admin/api/actors/${esc(b.actor_id)}/unblock">Отблокирай</button>`])) : '<p class="muted">Няма блокирани автори.</p>'}
 <p class="muted small">Блокира се „гост-бисквитка“, а не човек: посетител, който изчисти бисквитките си, получава нова. Политика и ограничения – в docs/RATINGS_COMMENTS_DESIGN.md.</p></section>`;

@@ -77,7 +77,7 @@ export function createApp(ctx) {
     if (p.startsWith('/admin/assets/') || OPEN.has(p)) return next();
     const isApi = p.startsWith('/admin/api/');
     const session = getSession(ctx, readSessionToken(c));
-    const deny = (status, msg) => (isApi ? c.json({ error: msg }, status) : status === 401 ? c.redirect('/admin/login?next=' + encodeURIComponent(p)) : c.text(msg, status));
+    const deny = (status, msg) => (isApi ? c.json({ error: msg }, status) : status === 401 ? c.redirect('/admin/login?next=' + encodeURIComponent(c.req.method === 'GET' ? p + new URL(c.req.url).search : '/admin')) : c.text(msg, status));
     if (!session) return deny(401, 'Необходим е вход.');
     if (!session.mfa_verified) return isApi ? c.json({ error: 'Необходим е вторият фактор.' }, 401) : c.redirect('/admin/login/mfa');
     if (UNSAFE.has(c.req.method)) {

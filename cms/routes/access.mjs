@@ -105,15 +105,16 @@ ${permCols.map((p) => `<tr><td>${esc(PERM_LABELS[p])}<br><code class="small">${p
 
   // ---------- Журнал ----------
   const auditQuery = (q) => {
-    const per = 50, page = Math.max(1, Number(q.page) || 1);
+    const per = 50;
     const where = [], args = [];
     if (q.actor) { where.push('actor LIKE ?'); args.push(`%${String(q.actor).slice(0, 80)}%`); }
     if (q.action) { where.push('action LIKE ?'); args.push(`${String(q.action).slice(0, 60).replace(/[%_]/g, '')}%`); }
     if (q.target) { where.push('target LIKE ?'); args.push(`%${String(q.target).slice(0, 80)}%`); }
     const w = where.length ? 'WHERE ' + where.join(' AND ') : '';
     const total = ctx.db.get(`SELECT COUNT(*) AS n FROM audit_events ${w}`, ...args).n;
+    const pages = Math.max(1, Math.ceil(total / per)), page = Math.min(pages, Math.max(1, Math.floor(Number(q.page)) || 1));
     const rows = ctx.db.all(`SELECT id, at, actor, action, target, detail FROM audit_events ${w} ORDER BY id DESC LIMIT ? OFFSET ?`, ...args, per, (page - 1) * per);
-    return { rows, total, page, pages: Math.max(1, Math.ceil(total / per)) };
+    return { rows, total, page, pages };
   };
   app.get(`${A}/audit`, (c) => c.json(auditQuery(c.req.query())));
   app.get('/admin/audit', (c) => {

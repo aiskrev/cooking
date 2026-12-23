@@ -191,11 +191,13 @@ export function listAdminComments(ctx, { status = '', slug = '', reported = fals
   if (q) { where.push("(c.body LIKE ? ESCAPE '\\' OR c.author_name LIKE ? ESCAPE '\\')"); const like = '%' + q.replace(/[\\%_]/g, '\\$&') + '%'; args.push(like, like); }
   const w = where.length ? 'WHERE ' + where.join(' AND ') : '';
   const total = ctx.db.get(`SELECT COUNT(*) AS n FROM comments c ${w}`, ...args).n;
+  const pages = Math.max(1, Math.ceil(total / per));
+  page = Math.min(pages, Math.max(1, Math.floor(page) || 1)); // след модерация на последния коментар страницата може вече да я няма
   const rows = ctx.db.all(
     `SELECT c.*, (SELECT COUNT(*) FROM comment_reports r WHERE r.comment_id = c.id AND r.resolved_at IS NULL) AS reports,
             EXISTS (SELECT 1 FROM blocked_actors b WHERE b.actor_id = c.actor_id) AS blocked
      FROM comments c ${w} ORDER BY (c.status = 'pending') DESC, c.created_at DESC LIMIT ? OFFSET ?`, ...args, per, (page - 1) * per);
-  return { total, rows, pages: Math.max(1, Math.ceil(total / per)) };
+  return { total, rows, page, pages };
 }
 
 export function commentCounts(ctx) {

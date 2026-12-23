@@ -94,7 +94,8 @@ async function doMove(slugs) {
 
 async function doTrash(slugs) {
   let live = 0, photos = 0, tr = 0;
-  const impacts = await Promise.all(slugs.slice(0, 50).map((s) => api(`/admin/api/recipes/${encodeURIComponent(s)}/impact`, { method: 'GET' }).catch(() => null)));
+  const impacts = []; // за всички избрани (до bulkMax), на порции
+  for (let i = 0; i < slugs.length; i += 25) impacts.push(...await Promise.all(slugs.slice(i, i + 25).map((s) => api(`/admin/api/recipes/${encodeURIComponent(s)}/impact`, { method: 'GET' }).catch(() => null))));
   for (const i of impacts) if (i) { if (i.live) live++; photos += i.photos; if (i.hasTranslation) tr++; }
   const names = slugs.slice(0, 10).map(titleOf).join('; ') + (slugs.length > 10 ? ` … и още ${slugs.length - 10}` : '');
   const msg = `${slugs.length === 1 ? 'Рецептата ще се премести' : `${slugs.length} рецепти ще се преместят`} в кошчето за рецепти: ${names}. Публикувани сега на сайта: ${live}. Езикови версии за изтриване от сайта: BG${tr ? ' и EN (' + tr + ')' : ''}. Снимки: ${photos}. Всичко се пази и може да бъде възстановено.${live ? ' От сайта рецептите изчезват едва след „Публикувай промените“.' : ''}`;
@@ -122,7 +123,8 @@ document.addEventListener('click', async (e) => {
   if (b) {
     const row = b.closest('.rc-actions'); const slug = row.dataset.slug;
     if (b.dataset.act === 'dup') {
-      try { const r = await api(`/admin/api/recipes/${encodeURIComponent(slug)}/duplicate`, { json: {} }); location.href = r.url; } catch (err) { toast(err.message, true); }
+      b.disabled = true; // двойно натискане = едно копие; при успех страницата се сменя
+      try { const r = await api(`/admin/api/recipes/${encodeURIComponent(slug)}/duplicate`, { json: {} }); location.href = r.url; } catch (err) { toast(err.message, true); b.disabled = false; }
       return;
     }
     await ACTS[b.dataset.act]?.([slug]); return;

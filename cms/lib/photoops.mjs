@@ -144,6 +144,7 @@ export function untrashPhotos(ctx, slug, names, { userId } = {}) {
   if (!Array.isArray(names) || !names.length || names.length > 500) return fail(400, 'Няма какво да се върне.');
   // по възходящ ред на старите места, за да се възстанови точният ред
   const notes = names.map((n) => ({ n, o: noteOrder(ctx, slug, n) })).sort((a, b) => a.o - b.o);
+  const prevMtime = readRecipe(ctx, slug)?.mtime; // за редактора: дали някой друг е записвал преди това
   const done = [];
   for (const { n } of notes) {
     const res = restoreTrashed(ctx, slug, String(n), userId, { reclaimRoles: true });
@@ -151,7 +152,7 @@ export function untrashPhotos(ctx, slug, names, { userId } = {}) {
     done.push(res.file);
   }
   const fresh = readRecipe(ctx, slug);
-  return { ok: true, restored: done, data: fresh.data, mtime: fresh.mtime, order: orderOf(ctx, slug, fresh.data), files: listPhotoFiles(ctx, slug) };
+  return { ok: true, restored: done, data: fresh.data, mtime: fresh.mtime, prevMtime, order: orderOf(ctx, slug, fresh.data), files: listPhotoFiles(ctx, slug) };
 }
 function noteOrder(ctx, slug, name) {
   try { return JSON.parse(fs.readFileSync(path.join(ctx.paths.trash, slug, '.meta', name + '.json'), 'utf8')).bg?.order ?? 1e9; } catch { return 1e9; }

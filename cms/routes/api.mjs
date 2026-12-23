@@ -103,7 +103,7 @@ export function registerApi(app, ctx) {
     recordRevision(ctx, r.slug, 'state', d, r.body, who(c).id);
     clearWorkflow(ctx, r.slug); // публикуване/архив/връщане в чернова приключва етапите на процеса
     ctx.audit(who(c).email, 'recipe.state', r.slug, { to }, c.get('ip'));
-    return c.json({ ok: true, publication: to, needsSitePublish: true });
+    return c.json({ ok: true, publication: to, needsSitePublish: true, prevMtime: r.mtime });
   });
 
   app.post(`${A}/recipes/:slug/duplicate`, async (c) => {
@@ -212,6 +212,7 @@ export function registerApi(app, ctx) {
     const [r, e] = loadOr404(c); if (e) return e;
     const rev = getRevision(ctx, r.slug, Number(c.req.param('rev')));
     if (!rev) return err(c, 404, 'Ревизията не е намерена.');
+    if (rev.action === 'translation') return err(c, 422, 'Това е запис на английския превод, а не на рецептата – не може да се върне тук.');
     const { data, body } = rev.snapshot;
     const files = new Set(listPhotoFiles(ctx, r.slug));
     const missing = [];
@@ -244,28 +245,37 @@ export function registerApi(app, ctx) {
     if (list.length > ctx.config.upload.maxFiles) return err(c, 413, `Най-много ${ctx.config.upload.maxFiles} файла наведнъж.`);
     const allowDuplicate = form.allowDuplicate === '1';
     const results = [];
-    let data = { ...r.data, photos: { ...(r.data.photos ?? {}) } };
-    let order = Math.max(0, ...Object.values(data.photos).map((m) => (Number.isInteger(m.order) ? m.order : 0)), listPhotoFiles(ctx, r.slug).length);
     for (const f of list) {
       const buffer = Buffer.from(await f.arrayBuffer());
       const res = await processUpload(ctx, { slug: r.slug, name: f.name || 'снимка', buffer, userId: who(c).id, allowDuplicate });
       results.push(res);
-      if (res.ok) {
-        data.photos[res.file] = { alt: `Снимка за „${data.title}“ ${PLACEHOLDER_ALT}`, order: ++order };
-        if (!data.cover) data.cover = res.file;
-      }
     }
-    if (results.some((x) => x.ok)) {
-      const d = normalize({ ...data, publication: r.data.publication }, r.data);
-      d.date = String(r.data.date).slice(0, 10);
-      writeRecipe(ctx, r.slug, d, r.body);
-      recordRevision(ctx, r.slug, 'save', d, r.body, who(c).id);
+    // Обработката на снимките отнема време и рецептата може да е записана междувременно: новите снимки се добавят към сегашния ѝ вид, не към този отпреди качването.
+    const now = readRecipe(ctx, r.slug);
+    const added = results.filter((x) => x.ok);
+    if (!now || now.error) { // току-що качените файлове не бива да заемат адреса – иначе рецептата не може да се върне от кошчето
+      const dir = photoDir(ctx, r.slug);
+      for (const { file } of added) { fs.rmSync(path.join(dir, file), { force: true }); ctx.db.run('DELETE FROM media_assets WHERE recipe_slug = ? AND file = ?', r.slug, file); }
+      for (const d of [dir, path.dirname(dir)]) { try { fs.rmdirSync(d); } catch { /* има друго вътре или вече я няма */ } }
+      return err(c, 409, 'Рецептата е преместена или изтрита, докато снимките се качваха.');
+    }
+    if (added.length) {
+      const data = { ...now.data, photos: { ...(now.data.photos ?? {}) } };
+      let order = Math.max(0, ...Object.values(data.photos).map((m) => (Number.isInteger(m.order) ? m.order : 0)), listPhotoFiles(ctx, r.slug).length - added.length);
+      for (const { file } of added) {
+        data.photos[file] = { alt: `Снимка за „${data.title}“ ${PLACEHOLDER_ALT}`, order: ++order };
+        if (!data.cover) data.cover = file;
+      }
+      const d = normalize({ ...data, publication: now.data.publication }, now.data);
+      d.date = String(now.data.date).slice(0, 10);
+      writeRecipe(ctx, r.slug, d, now.body);
+      recordRevision(ctx, r.slug, 'save', d, now.body, who(c).id);
       // английската версия: редът на общите снимки се обновява, а публикуван превод с нови (непреведени) снимки става „за преглед“
-      afterSourceSaved(ctx, r.slug, d, r.body, who(c).id);
+      afterSourceSaved(ctx, r.slug, d, now.body, who(c).id);
       ctx.audit(who(c).email, 'media.upload', r.slug, { files: results.filter((x) => x.ok).length }, c.get('ip'));
     }
     const fresh = readRecipe(ctx, r.slug);
-    return c.json({ results, data: fresh.data, files: listPhotoFiles(ctx, r.slug), mtime: fresh.mtime });
+    return c.json({ results, data: fresh.data, files: listPhotoFiles(ctx, r.slug), mtime: fresh.mtime, prevMtime: now.mtime });
   });
 
   // ---- Подредба на снимките (стабилни имена, ред в photos.<файл>.order, оптимистична конкурентност) ----
@@ -303,7 +313,7 @@ export function registerApi(app, ctx) {
     if (!res.ok) return err(c, res.code === 'missing' ? 404 : 422, res.error);
     ctx.audit(who(c).email, 'media.replace', `${r.slug}/${res.file}`, { materialChange: res.materialChange }, c.get('ip'));
     const fresh = readRecipe(ctx, r.slug);
-    return c.json({ ok: true, file: res.file, warnings: res.warnings, needsAltReview: res.materialChange, mtime: fresh.mtime, v: Date.now() });
+    return c.json({ ok: true, file: res.file, warnings: res.warnings, needsAltReview: res.materialChange, mtime: fresh.mtime, prevMtime: fresh.mtime, v: Date.now() });
   });
 
   app.post(`${A}/recipes/:slug/media/:file/crop`, async (c) => {

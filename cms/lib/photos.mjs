@@ -94,7 +94,7 @@ export function layoutFromRevision(ctx, slug, rev, { expectedMtime }, userId) {
   if (!r || r.error) return fail(404, 'Рецептата не е намерена.');
   const files = listPhotoFiles(ctx, slug);
   const old = snap.snapshot.data.photos ?? {};
-  const known = files.filter((f) => Number.isInteger(old[f]?.order)).sort((a, b) => old[a].order - old[b].order);
+  const known = files.filter((f) => old[f]).sort(byOrder(old)); // снимка без номер в ревизията – както се е показвала тогава
   const rest = files.filter((f) => !known.includes(f)).sort(byOrder(r.data.photos ?? {}));
   const cover = snap.snapshot.data.cover && files.includes(snap.snapshot.data.cover) ? snap.snapshot.data.cover : undefined;
   const out = applyLayout(ctx, slug, { order: [...known, ...rest], cover, expectedMtime, action: 'photo-order-restore' }, userId);

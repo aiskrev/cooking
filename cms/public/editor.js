@@ -6,6 +6,7 @@ const P = JSON.parse(document.getElementById('page-data').textContent);
 const root = document.getElementById('editor-root');
 const S = {
   slug: P.slug, isNew: P.isNew, d: structuredClone(P.model.data), body: P.model.body || '', files: [...P.files], mtime: P.model.mtime || 0,
+  docMtime: P.model.mtime || 0, server: P.model.data, // версията, върху която е цялата рецепта в този раздел (mtime следва и действията със снимки)
   crops: P.crops || {}, rot: P.rot || {}, revisions: P.revisions || [], siteState: P.siteState, dirty: false, v: Date.now(),
 };
 const ENUM = P.enums;
@@ -26,7 +27,7 @@ S.d.date = String(S.d.date || '').slice(0, 10);
 // Локален чернови-запас: при срив на браузъра или случайно затваряне незаписаните промени могат да се върнат (само в този браузър; не се изпраща никъде).
 const DRAFT_KEY = 'acs-draft:' + (P.slug || 'new');
 let draftTimer;
-const stashDraft = () => { try { localStorage.setItem(DRAFT_KEY, JSON.stringify({ at: Date.now(), base: S.mtime, d: S.d, body: S.body })); } catch { /* пълно хранилище – пропуска се */ } };
+const stashDraft = () => { try { localStorage.setItem(DRAFT_KEY, JSON.stringify({ at: Date.now(), base: S.docMtime, d: S.d, body: S.body })); } catch { /* пълно хранилище – пропуска се */ } };
 const clearDraft = () => { clearTimeout(draftTimer); try { localStorage.removeItem(DRAFT_KEY); } catch { /* няма значение */ } };
 // Автозапис на сървъра: работно копие на редактора (не променя рецептата, няма ревизия, не публикува). Веднъж на 20 секунди, само при промяна.
 let autoTimer, autoBusy = false;
@@ -37,18 +38,39 @@ async function autoSave() {
   if (S.isNew || !S.dirty || autoBusy) return;
   autoBusy = true;
   try {
-    const r = await api(autoUrl(), { method: 'PUT', json: { data: S.d, body: S.body, baseMtime: S.mtime } });
+    const r = await api(autoUrl(), { method: 'PUT', json: { data: S.d, body: S.body, baseMtime: S.docMtime } });
     autoState.textContent = 'Автозапис ' + new Date(r.at).toLocaleTimeString('bg-BG', { hour: '2-digit', minute: '2-digit' }) + ' (не е публикувано)'; autoState.hidden = false;
   } catch { autoState.textContent = 'Автозаписът не успя – запишете ръчно (Ctrl+S).'; autoState.hidden = false; } finally { autoBusy = false; }
 }
 const clearAuto = () => { clearTimeout(autoTimer); autoState.hidden = true; if (!S.isNew) api(autoUrl(), { method: 'DELETE' }).catch(() => {}); };
 let edits = 0, saving = null;
 const markDirty = () => { edits++; S.dirty = true; clearTimeout(draftTimer); draftTimer = setTimeout(stashDraft, 1500); clearTimeout(autoTimer); autoTimer = setTimeout(autoSave, 20000); };
+/** Черновата помни снимките отпреди: махат се вече липсващите, а ако рецептата е записвана след нея, редът и новите снимки са от сървъра. */
+function fitPhotos(d, base) {
+  const srv = P.model.data, has = (f) => P.files.includes(f), old = d.photos ?? {}, out = {};
+  for (const f of P.files) {
+    const mine = old[f], now = srv.photos?.[f]; if (!mine && !now) continue;
+    out[f] = { ...(now ?? {}), ...(mine ?? {}) };
+    if (base !== S.mtime && now) { if (now.order === undefined) delete out[f].order; else out[f].order = now.order; }
+  }
+  const r = { ...d, photos: out, steps: (d.steps ?? []).map((s) => (s.photo && !has(s.photo) ? { ...s, photo: '' } : s)) };
+  for (const k of ['cover', 'hero', 'social']) if (r[k] && !has(r[k])) { if (srv[k]) r[k] = srv[k]; else delete r[k]; }
+  if (r.carousel) r.carousel = r.carousel.filter(has);
+  return r;
+}
 try { // върнат чернови-запас (след потвърждение и презареждане)
   const pend = sessionStorage.getItem('acs-restore:' + DRAFT_KEY);
-  if (pend) { sessionStorage.removeItem('acs-restore:' + DRAFT_KEY); const dr = JSON.parse(pend); S.d = dr.d; S.body = dr.body ?? ''; S.dirty = true; }
+  if (pend) { sessionStorage.removeItem('acs-restore:' + DRAFT_KEY); const dr = JSON.parse(pend); S.d = fitPhotos(dr.d, dr.base); S.body = dr.body ?? ''; S.dirty = S.restored = true; stashDraft(); }
 } catch { /* няма достъп до хранилището */ }
-window.addEventListener('beforeunload', (e) => { if (S.dirty) { e.preventDefault(); e.returnValue = ''; } });
+S.touch = () => markDirty(); // върнато незаписано от галерията
+/** Нова версия след действие, което не праща цялата рецепта. Ако междувременно е записвал друг, docMtime не мърда и „Запази“ ще съобщи за конфликт. */
+S.bump = (r) => {
+  if (!r.mtime) return;
+  if (S.docMtime === S.mtime && (r.prevMtime === undefined || Math.abs(r.prevMtime - S.mtime) <= 1)) S.docMtime = r.mtime;
+  S.mtime = r.mtime;
+  if (S.dirty) setTimeout(() => { if (S.dirty) stashDraft(); }); // черновата следва и действията със снимки
+};
+window.addEventListener('beforeunload', (e) => { if (S.dirty || S.pending) { e.preventDefault(); e.returnValue = ''; } });
 const move = (a, from, to) => { if (to < 0 || to >= a.length || from === to) return; a.splice(to, 0, a.splice(from, 1)[0]); };
 
 // ---- Малки градивни елементи ----
@@ -104,20 +126,27 @@ function cuisinePicker() {
   const list = el('div', { class: 'chips', role: 'group', 'aria-label': 'Кухни' });
   box.append(list, el('div', { class: 'hint' }, 'Нови кухни се добавят от раздел „Кухни“. Промяната се записва веднага; на сайта се вижда след публикуване.'));
   api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/cuisines`, { method: 'GET' }).then((r) => {
-    let cur = new Set(r.assigned);
+    let cur = new Set(r.assigned), queue = Promise.resolve(); // записите са един след друг: всеки тръгва от резултата на предишния
     list.replaceChildren(...r.available.map((c) => {
       const cb = el('input', { type: 'checkbox', checked: cur.has(c.id), 'data-cuisine': c.id });
-      cb.addEventListener('change', async () => {
-        const next = new Set(cur); cb.checked ? next.add(c.id) : next.delete(c.id);
+      cb.addEventListener('change', () => { const on = cb.checked; S.pending = (S.pending || 0) + 1; queue = queue.then(() => apply(on)); });
+      const apply = async (on) => {
+        const next = new Set(cur); on ? next.add(c.id) : next.delete(c.id);
         try { await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/cuisines`, { method: 'PUT', json: { cuisines: [...next] } }); cur = next; toast('Кухните са записани.'); }
-        catch (e) { cb.checked = !cb.checked; toast(e.message, true); }
-      });
+        catch (e) { toast(e.message, true); }
+        if (!--S.pending) list.querySelectorAll('[data-cuisine]').forEach((x) => { x.checked = cur.has(x.dataset.cuisine); }); // екранът показва записаното
+      };
       return el('label', { class: 'check' }, cb, c.bg);
     }));
   }).catch((e) => list.append(el('span', { class: 'muted small' }, e.message)));
   return box;
 }
 function section(sid, title, ...kids) { return el('section', { class: 'card', id: sid, 'aria-labelledby': sid + '-h' }, el('h2', { id: sid + '-h' }, title), ...kids); }
+/** След ▲/▼ списъкът се рисува наново: фокусът се връща на същия бутон в преместения ред (за работа от клавиатурата). */
+function refocus(list, i, label) {
+  const own = (li) => [...(li?.querySelectorAll('.icon-btn') ?? [])].filter((b) => b.closest('.rep-item') === li && !b.disabled);
+  const b = own(list?.children[i]); (b.find((x) => x.getAttribute('aria-label') === label) ?? b[0])?.focus();
+}
 const iconBtn = (label, symbol, fn, extra = {}) => el('button', { type: 'button', class: 'icon-btn', 'aria-label': label, title: label, onclick: fn, ...extra }, symbol);
 
 /** Подреждане с влачене (мишка) и бутони ▲▼ (клавиатура/докосване). */
@@ -174,6 +203,8 @@ function basics() {
 const UNITS = ['г', 'кг', 'мл', 'л', 'бр.', 'с. л.', 'ч. л.', 'скилидки', 'глава', 'глави', 'връзка', 'щипка', 'шепа', 'стръка', 'листа', 'филии', 'парче'];
 function ingredients() {
   const wrap = el('div');
+  const gUl = () => wrap.querySelector('.rep-list');
+  const shift = (a, from, to, list, label) => { if (to < 0 || to >= a.length) return; move(a, from, to); markDirty(); draw(); refocus(list(), to, label); };
   const draw = () => {
     wrap.replaceChildren();
     const unitDl = el('datalist', { id: 'units' }, UNITS.map((u) => el('option', { value: u })));
@@ -194,8 +225,8 @@ function ingredients() {
         iList.append(el('li', { class: 'rep-item' }, el('span', { class: 'handle', 'aria-hidden': 'true', title: 'Влачете за подреждане' }, '⋮⋮'),
           el('div', { class: 'ing-row' }, amount, unit, name, note, el('label', { class: 'check', title: 'Количеството се преоразмерява при смяна на порциите' }, sc, 'Преоразм.')),
           el('div', { class: 'btn-row' },
-            iconBtn('Премести нагоре', '▲', () => { move(g.items, ii, ii - 1); markDirty(); draw(); }),
-            iconBtn('Премести надолу', '▼', () => { move(g.items, ii, ii + 1); markDirty(); draw(); }),
+            iconBtn('Премести нагоре', '▲', () => shift(g.items, ii, ii - 1, () => gUl()?.children[gi]?.querySelector('.rep-list'), 'Премести нагоре')),
+            iconBtn('Премести надолу', '▼', () => shift(g.items, ii, ii + 1, () => gUl()?.children[gi]?.querySelector('.rep-list'), 'Премести надолу')),
             iconBtn('Изтрий съставката', '✕', async () => { if (await confirmDialog(`Да се изтрие ли „${it.name || 'съставката'}“?`, { ok: 'Изтрий', danger: true })) { g.items.splice(ii, 1); markDirty(); draw(); } }))));
       });
       sortable(iList, `ing-${gi}`, g.items, draw);
@@ -205,8 +236,8 @@ function ingredients() {
         el('div', {}, el('div', { class: 'group-head' }, el('div', {}, el('label', { for: title.id }, `Група ${gi + 1}`), title)), iList,
           el('button', { type: 'button', class: 'btn small secondary', onclick: () => { g.items.push({ name: '', amount: '', unit: '', note: '', scale: true }); markDirty(); draw(); } }, '+ Съставка')),
         el('div', { class: 'btn-row' },
-          iconBtn('Премести групата нагоре', '▲', () => { move(groups, gi, gi - 1); markDirty(); draw(); }),
-          iconBtn('Премести групата надолу', '▼', () => { move(groups, gi, gi + 1); markDirty(); draw(); }),
+          iconBtn('Премести групата нагоре', '▲', () => shift(groups, gi, gi - 1, gUl, 'Премести групата нагоре')),
+          iconBtn('Премести групата надолу', '▼', () => shift(groups, gi, gi + 1, gUl, 'Премести групата надолу')),
           groups.length > 1 ? iconBtn('Изтрий групата', '✕', async () => { if (await confirmDialog(`Да се изтрие ли цялата група${g.title ? ` „${g.title}“` : ''} със ${g.items.length} съставки?`, { ok: 'Изтрий', danger: true })) { groups.splice(gi, 1); markDirty(); draw(); } }) : null)));
     });
     sortable(gList, 'ing-groups', groups, draw);
@@ -219,6 +250,7 @@ function ingredients() {
 // ---------- Стъпки ----------
 function steps() {
   const wrap = el('div');
+  const shift = (from, to, label) => { if (to < 0 || to >= S.d.steps.length) return; move(S.d.steps, from, to); markDirty(); draw(); refocus(wrap.querySelector('.rep-list'), to, label); };
   const photoOptions = () => [el('option', { value: '' }, '— без снимка —'), ...sortedFiles().map((f) => el('option', { value: f }, (S.d.photos[f]?.alt || f).slice(0, 60)))];
   const draw = () => {
     wrap.replaceChildren();
@@ -241,8 +273,8 @@ function steps() {
           el('div', { class: 'row' }, f('why', 'Защо (по желание)', 'input'), f('cue', 'Как разбираш, че е готово', 'input'), f('avoid', 'Какво да се избягва', 'input'), f('time', 'Време (мин, за таймера)', 'input', { type: 'number', min: '0' })),
           field('Снимка към стъпката', el('div', { class: 'step-photo' }, prev, sel), 'Снимката остава при стъпката, когато я преместите.')),
         el('div', { class: 'btn-row' },
-          iconBtn('Премести нагоре', '▲', () => { move(S.d.steps, i, i - 1); markDirty(); draw(); }),
-          iconBtn('Премести надолу', '▼', () => { move(S.d.steps, i, i + 1); markDirty(); draw(); }),
+          iconBtn('Премести нагоре', '▲', () => shift(i, i - 1, 'Премести нагоре')),
+          iconBtn('Премести надолу', '▼', () => shift(i, i + 1, 'Премести надолу')),
           iconBtn('Изтрий стъпката', '✕', async () => { if (await confirmDialog(`Да се изтрие ли стъпка ${i + 1}?`, { ok: 'Изтрий', danger: true })) { S.d.steps.splice(i, 1); markDirty(); draw(); } }))));
     });
     sortable(list, 'steps', S.d.steps, draw);
@@ -418,7 +450,7 @@ function photos() {
       });
       for (const res of r.results) if (res.ok && r.data.photos[res.file]) S.d.photos[res.file] = r.data.photos[res.file];
       if (!S.d.cover && r.data.cover) S.d.cover = r.data.cover;
-      S.files = r.files; S.mtime = r.mtime; S.v = Date.now();
+      S.files = r.files; S.bump(r); S.v = Date.now();
       draw(); S.redrawSteps?.(); S.gallery?.sync();
       const failed = r.results.map((res, i) => (res.ok ? null : files[i])).filter(Boolean);
       batch.textContent = `Готово: ${ok} от ${files.length}${failed.length ? ` · отхвърлени: ${failed.length}` : ''}.`;
@@ -428,7 +460,9 @@ function photos() {
     xhr.send(fd);
   }
 
-  async function rotatePhoto(f, step = 90) {
+  let turning = Promise.resolve(); // бързи натискания: всяко завъртане тръгва от предишното
+  const rotatePhoto = (f, step = 90) => (turning = turning.then(() => rotateNow(f, step)));
+  async function rotateNow(f, step) {
     const next = ((((S.rot?.[f] ?? 0) + step) % 360) + 360) % 360;
     try {
       await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/media/${encodeURIComponent(f)}/rotate`, { json: { rotation: next } });
@@ -475,7 +509,7 @@ function photos() {
   }
 
   draw();
-  S.gallery = S.isNew ? null : mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumber, redrawCards: () => draw(), thumbUrl, onCrop: (f) => cropDialog(f), onRotate: (f) => rotatePhoto(f) });
+  S.gallery = S.isNew ? null : mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumber, redrawCards: () => draw(), thumbUrl, onCrop: (f) => cropDialog(f), onRotate: (f, step) => rotatePhoto(f, step) });
   if (S.gallery) draw();
   const details = el('details', { class: 'photo-details', id: 'photo-details', open: !S.gallery }, el('summary', {}, 'Описания, подписи, произход и стъпки на всяка снимка'),
     el('p', { class: 'muted small' }, 'Тези полета се записват с бутона „Запази“ на рецептата. Подредбата, заглавната и изтриването се записват веднага от галерията по-горе.'), grid);
@@ -514,10 +548,11 @@ function sidePanel() {
     !S.isNew ? el('div', { class: 'btn-row' }, CAN.write ? el('button', { type: 'button', class: 'btn small ghost', onclick: duplicate }, 'Дублирай') : null,
       CAN.del ? el('button', { type: 'button', class: 'btn small danger', onclick: remove }, 'Изтрий рецептата') : null) : null));
   if (!S.isNew) {
+    const nowRev = S.revisions.find((r) => r.action !== 'translation')?.rev; // записите на превода са в същата история, но не са версии на българската рецепта
     side.append(el('div', { class: 'card', id: 'revpanel' }, el('h2', {}, 'Ревизии'),
-      S.revisions.length ? el('ul', { class: 'rep-list' }, S.revisions.slice(0, 12).map((r, i) => el('li', { class: 'rep-item', style: 'grid-template-columns:1fr auto' },
+      S.revisions.length ? el('ul', { class: 'rep-list' }, S.revisions.slice(0, 12).map((r) => el('li', { class: 'rep-item', style: 'grid-template-columns:1fr auto' },
         el('div', {}, el('strong', {}, `№ ${r.rev}`), ' ', el('span', { class: 'muted small' }, `${new Date(r.created_at).toLocaleString('bg-BG')} · ${r.action}${r.author ? ' · ' + r.author : ''}`)),
-        i === 0 ? el('span', { class: 'badge' }, 'текуща') : !CAN.write ? null : el('button', { type: 'button', class: 'btn small ghost', 'data-restore': String(r.rev), onclick: () => restore(r.rev) }, 'Върни')))) : el('p', { class: 'muted small' }, 'Няма ревизии.')));
+        r.action === 'translation' ? el('span', { class: 'muted small' }, 'английски превод') : r.rev === nowRev ? el('span', { class: 'badge' }, 'текуща') : !CAN.write ? null : el('button', { type: 'button', class: 'btn small ghost', 'data-restore': String(r.rev), onclick: () => restore(r.rev) }, 'Върни')))) : el('p', { class: 'muted small' }, 'Няма ревизии.')));
   }
 }
 
@@ -536,8 +571,9 @@ async function saveNow({ quiet = false } = {}) {
       const r = await api('/admin/api/recipes', { json: { data: S.d, body: S.body, slug: S.slugInput } });
       S.dirty = false; clearDraft(); toast('Чернова е създадена. Можете да качвате снимки.'); location.href = r.url + '#photos'; return true;
     }
-    const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}`, { method: 'PUT', json: { data: S.d, body: S.body, expectedMtime: S.mtime } });
-    S.mtime = r.mtime;
+    const done = S.gallery?.sent();
+    const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}`, { method: 'PUT', json: { data: S.d, body: S.body, expectedMtime: S.docMtime } });
+    S.mtime = S.docMtime = r.mtime; done?.();
     if (edits === at) { S.dirty = false; clearDraft(); clearAuto(); } else stashDraft(); // писано по време на записа – остава незаписано
     S.blockers = r.publishBlockers; if (S.d.publication === 'published' || S.siteState === 'live') S.siteState = 'pending';
     S.revisions = (await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/revisions`, { method: 'GET' })).revisions; sidePanel();
@@ -545,7 +581,7 @@ async function saveNow({ quiet = false } = {}) {
     return true;
   } catch (err) {
     if (err.status === 422 || err.data?.errors) showErrors(err.data?.errors || [{ msg: err.message }]);
-    else if (err.data?.conflict) { toast(err.message, true); showErrors([{ msg: err.message }], 'Конфликт:'); }
+    else if (err.data?.conflict) { stashDraft(); toast(err.message, true); showErrors([{ msg: err.message }], 'Конфликт:'); }
     else toast(err.message, true);
     return false;
   }
@@ -556,7 +592,7 @@ async function setState(to) {
   try {
     const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/state`, { json: { publication: to } });
     S.d.publication = r.publication; S.blockers = null; S.siteState = 'pending'; sidePanel();
-    const m = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}`, { method: 'GET' }); S.mtime = m.mtime;
+    const m = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}`, { method: 'GET' }); S.bump({ mtime: m.mtime, prevMtime: r.prevMtime });
     S.revisions = (await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/revisions`, { method: 'GET' })).revisions; sidePanel();
     toast(to === 'published' ? 'Рецептата е маркирана като публикувана. Публикувайте сайта, за да се покаже.' : 'Състоянието е променено. Публикувайте сайта, за да влезе в сила.');
     if (await confirmDialog('Да отида ли към публикуването на сайта сега?', { ok: 'Към публикуването' })) location.href = '/admin/publish';
@@ -565,9 +601,11 @@ async function setState(to) {
   }
 }
 
+let copying = false;
 async function duplicate() {
-  if (S.dirty && !(await save({ quiet: true }))) return;
-  try { const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/duplicate`, { json: {} }); S.dirty = false; location.href = r.url; } catch (err) { toast(err.message, true); }
+  if (copying) return; copying = true; // двойно натискане = едно копие
+  if (S.dirty && !(await save({ quiet: true }))) { copying = false; return; }
+  try { const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/duplicate`, { json: {} }); S.dirty = false; location.href = r.url; } catch (err) { copying = false; toast(err.message, true); }
 }
 async function remove() {
   if (S.dirty && !(await save({ quiet: true }))) return;
@@ -585,6 +623,7 @@ async function remove() {
 }
 async function restore(rev) {
   if (!(await confirmDialog(`Да се върне ли ревизия № ${rev}? Текущото състояние остава в историята.`, { ok: 'Върни' }))) return;
+  if (S.dirty && !(await save({ quiet: true }))) { toast('Ревизията не е върната: незаписаните промени не можаха да се запишат. Поправете ги или презаредете страницата.', true); return; } // незаписаното влиза в историята, както обещава въпросът
   try { await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/revisions/${rev}/restore`, { json: {} }); S.dirty = false; toast('Ревизията е върната.'); setTimeout(() => location.reload(), 600); }
   catch (err) { showErrors(err.data?.errors || [{ msg: err.message }], 'Ревизията не може да се върне:'); }
 }
@@ -606,11 +645,11 @@ if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoVi
 
 // Предложение за връщане на незаписани промени от предишна сесия (само ако са върху същата запазена версия)
 (async () => {
-  if (!CAN.write) return;
+  if (!CAN.write || S.restored) return; // току-що върнатото не се предлага втори път
   let dr;
   try { dr = JSON.parse(localStorage.getItem(DRAFT_KEY) || 'null'); } catch { dr = null; }
-  if (!dr || dr.base !== S.mtime || JSON.stringify(dr.d) === JSON.stringify(S.d)) {
-    if (dr && dr.base !== S.mtime) clearDraft();
+  if (!dr || JSON.stringify(dr.d) === JSON.stringify(S.d)) {
+    if (dr) clearDraft();
     // няма локален запас – проверява се автозаписът от сървъра (напр. от друг браузър или след срив)
     if (!S.isNew && !S.dirty) {
       try {
@@ -618,7 +657,7 @@ if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoVi
         if (a && JSON.stringify(a.data) !== JSON.stringify(S.d)) {
           const newer = a.baseMtime !== S.mtime ? ' ВНИМАНИЕ: рецептата е променена, откакто е правен автозаписът – проверете внимателно.' : '';
           if (await confirmDialog('Има автозапис от ' + new Date(a.at).toLocaleString('bg-BG') + ', който не е записан в рецептата.' + newer + ' Да се върне ли?', { ok: 'Върни автозаписа' })) {
-            try { sessionStorage.setItem('acs-restore:' + DRAFT_KEY, JSON.stringify({ d: a.data, body: a.body })); } catch { return; }
+            try { sessionStorage.setItem('acs-restore:' + DRAFT_KEY, JSON.stringify({ base: a.baseMtime, d: a.data, body: a.body })); } catch { return; }
             location.reload();
           } else api(autoUrl(), { method: 'DELETE' }).catch(() => {});
         }
@@ -626,7 +665,8 @@ if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoVi
     }
     return;
   }
-  if (await confirmDialog('Има незаписани промени (' + new Date(dr.at).toLocaleString('bg-BG') + '). Да се върнат ли?', { ok: 'Върни промените' })) {
+  const newer = dr.base !== S.mtime ? ' ВНИМАНИЕ: след тях рецептата е записвана отново. Ако ги върнете и запишете, по-новите промени ще бъдат заменени; те остават в историята.' : '';
+  if (await confirmDialog('Има незаписани промени (' + new Date(dr.at).toLocaleString('bg-BG') + ').' + newer + ' Да се върнат ли?', { ok: 'Върни промените' })) {
     try { sessionStorage.setItem('acs-restore:' + DRAFT_KEY, JSON.stringify(dr)); } catch { return; }
     location.reload();
   } else clearDraft();

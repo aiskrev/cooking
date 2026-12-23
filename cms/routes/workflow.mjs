@@ -53,7 +53,8 @@ ${canDecide ? `<section class="card"><h2>Дължими насрочвания</
   app.post(`${A}/workflow/run-due`, (c) => {
     const r = runDue(ctx);
     ctx.audit(who(c).email, 'workflow.run-due', null, { published: r.published.length, returned: r.returned.length }, c.get('ip'));
-    return c.json({ ok: true, ...r });
+    const n = [r.published.length, r.returned.length];
+    return c.json({ ok: true, ...r, message: n[0] + n[1] ? `Публикувани: ${n[0]}. Върнати за преглед: ${n[1]}${n[1] ? ` (${r.returned[0].why})` : ''}.` : 'Няма дължими насрочвания.' });
   });
   app.post(`${A}/workflow/:slug/:action`, async (c) => {
     const { slug, action } = c.req.param();
