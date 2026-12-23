@@ -43,17 +43,50 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
   const same = (a, b) => a.length === b.length && a.every((x, i) => x === b[i]);
   const roleOf = (f) => ({ cover: S.d.cover === f || (!S.d.cover && current()[0] === f), hero: S.d.hero === f, social: S.d.social === f, steps: S.d.steps.flatMap((s, i) => (s.photo === f ? [i + 1] : [])) });
   const label = (f) => { const m = S.d.photos[f] || {}; return (m.alt && !m.alt.includes('(добавете описание)') ? m.alt : info.get(f)?.originalName || f); };
-  /** Прилага данни, върнати от сървъра: само полетата за снимки – незаписаните текстови промени в редактора остават. */
+  // Последното състояние, което сървърът и този раздел споделят: по него се познава кое е променено тук и кое – на сървъра.
+  const ROLES = ['cover', 'hero', 'social'], TEXTS = ['alt', 'caption', 'provenance'];
+  const copy = (d) => structuredClone({ photos: d.photos ?? {}, steps: d.steps ?? [], carousel: d.carousel, cover: d.cover, hero: d.hero, social: d.social });
+  const sameStep = (a, b) => !!a && !!b && (a.text || '') === (b.text || '') && (a.title || '') === (b.title || '');
+  let shared = copy(S.server ?? S.d), stepAt = new WeakMap(); // стъпка от екрана → мястото ѝ в shared.steps
+  S.d.steps.forEach((s, i) => { const k = sameStep(shared.steps[i], s) ? i : shared.steps.findIndex((x) => sameStep(x, s)); if (k >= 0) stepAt.set(s, k); });
+  const away = new Map(), awayStep = new Map(); // незаписаното за снимки в кошчето – ако се върнат с „Отмени“
+  /** Преди запис на цялата рецепта; върнатата функция се вика при успех. */
+  function sent() { const d = copy(S.d), steps = [...S.d.steps]; return () => { shared = d; stepAt = new WeakMap(steps.map((s, i) => [s, i])); }; }
+  /** Прилага данни, върнати от сървъра. Променено само тук (незаписано) остава; всичко друго идва от сървъра. */
   function adopt(r) {
-    if (r.mtime) S.mtime = r.mtime;
+    S.bump(r);
     if (r.files) S.files = r.files;
     if (r.data) {
-      const d = r.data;
-      S.d.photos = structuredClone(d.photos ?? {});
-      for (const k of ['cover', 'hero', 'social']) { if (d[k]) S.d[k] = d[k]; else delete S.d[k]; }
-      if (d.carousel) S.d.carousel = [...d.carousel]; else delete S.d.carousel;
-      const srv = d.steps ?? [];
-      S.d.steps.forEach((s, i) => { if (srv.length === S.d.steps.length) s.photo = srv[i]?.photo || ''; else if (s.photo && !S.files.includes(s.photo)) s.photo = ''; });
+      const srv = copy(r.data), mine = S.d.photos ?? {}, here = (f) => S.files.includes(f);
+      for (const f of Object.keys(mine)) if (!srv.photos[f]) away.set(f, { m: mine[f], was: shared.photos[f] ?? {} });
+      S.d.photos = structuredClone(srv.photos);
+      for (const [f, m] of Object.entries(S.d.photos)) {
+        const own = mine[f] ? { m: mine[f], was: shared.photos[f] ?? {} } : away.get(f); away.delete(f);
+        if (own) for (const k of TEXTS) if ((own.m[k] ?? '') !== (own.was[k] ?? '') && (m[k] ?? '') !== (own.m[k] ?? '')) { m[k] = own.m[k]; if (!S.dirty) S.touch(); }
+      }
+      for (const k of ROLES) { // избор, който още не е записан, остава, освен ако точно това действие го е сменило
+        const own = S.d[k] || '', was = shared[k] || '', now = srv[k] || '';
+        const v = own !== was && now === was && (!own || here(own)) ? own : now;
+        if (v) S.d[k] = v; else delete S.d[k];
+      }
+      if (JSON.stringify(S.d.carousel ?? []) === JSON.stringify(shared.carousel ?? [])) { if (srv.carousel) S.d.carousel = [...srv.carousel]; else delete S.d.carousel; }
+      else S.d.carousel = (S.d.carousel ?? []).filter(here);
+      const next = new WeakMap();
+      for (const s of S.d.steps) { // снимката следва своята стъпка, а не номера ѝ
+        const k = stepAt.get(s), was = shared.steps[k];
+        if (was) {
+          const at = sameStep(srv.steps[k], was) ? k : srv.steps.findIndex((x) => sameStep(x, was));
+          if (at >= 0) { next.set(s, at); if ((s.photo || '') === (was.photo || '')) s.photo = srv.steps[at].photo || ''; }
+        }
+        if (s.photo && !here(s.photo)) { awayStep.set(s, s.photo); s.photo = ''; }
+      }
+      for (const s of S.d.steps) { // върнатата снимка отива само при стъпката, до която е стояла тук
+        const back = awayStep.get(s); if (!back || !here(back)) continue;
+        awayStep.delete(s); if (s.photo) continue;
+        for (const o of S.d.steps) if (o !== s && o.photo === back) o.photo = '';
+        s.photo = back; if ((srv.steps[next.get(s)]?.photo || '') !== back && !S.dirty) S.touch();
+      }
+      shared = srv; stepAt = next;
     }
     if (r.order) saved = r.order;
     for (const f of [...sel]) if (!S.files.includes(f)) sel.delete(f);
@@ -72,7 +105,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     inflight = (async () => {
       try {
         const r = await api(`${base()}/photos/layout`, { method: 'PUT', json: { order, expectedMtime: S.mtime }, keepOn401: true });
-        S.mtime = r.mtime; saved = r.order;
+        S.bump(r); saved = r.order;
         setSave(same(current(), saved) ? 'saved' : 'pending', same(current(), saved) ? `Записано ${new Date().toLocaleTimeString('bg-BG', { hour: '2-digit', minute: '2-digit' })}` : undefined);
       } catch (e) {
         if (e instanceof ApiError && e.status === 409 && e.data?.conflict) await conflict();
@@ -89,7 +122,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     })();
     return inflight;
   }
-  async function conflict() {
+  async function conflict(what = '') {
     setSave('error', 'Рецептата е променена от друго място');
     const ok = await confirmDialog('Рецептата е променена от друг раздел или потребител, откакто сте я отворили. Да се запише ли вашата подредба върху новата версия? (Снимките, добавени другаде, остават в края.) При „Отказ“ страницата се презарежда с новата версия.', { ok: 'Запиши моята подредба' });
     try {
@@ -97,9 +130,10 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
       const have = m.items.map((i) => i.file);
       if (!ok) { location.reload(); return; }
       const merged = current().filter((f) => have.includes(f)).concat(have.filter((f) => !current().includes(f)));
-      S.files = have; S.mtime = m.mtime; renumber(merged);
+      S.files = have; S.mtime = m.mtime; renumber(merged); // S.docMtime остава старият: „Запази“ ще откаже, вместо да изтрие чуждите промени
       const r = await api(`${base()}/photos/layout`, { method: 'PUT', json: { order: merged, expectedMtime: m.mtime } });
-      S.mtime = r.mtime; saved = r.order; setSave('saved'); redraw();
+      S.bump(r); saved = r.order; setSave('saved'); redraw();
+      if (what) toast(`Подредбата е записана, но ${what} – опитайте отново.`, true);
     } catch (e2) { setSave('error', e2.message); }
   }
   window.addEventListener('beforeunload', (e) => { if (!same(current(), saved) || inflight) { e.preventDefault(); e.returnValue = ''; } });
@@ -127,10 +161,11 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     await flush();
     try {
       const r = await api(`${base()}/photos/roles`, { json: { ...roles, expectedMtime: S.mtime } });
+      for (const k of Object.keys(roles)) { if (shared[k]) S.d[k] = shared[k]; else delete S.d[k]; } // изричното натискане замества незаписания избор
       adopt(r);
       if (record) { past.push({ type: 'roles', before: Object.fromEntries(Object.keys(roles).map((k) => [k, before[k]])), after: roles }); future.length = 0; }
       redraw(); return true;
-    } catch (e) { if (e.data?.conflict) await conflict(); else toast(e.message, true); return false; }
+    } catch (e) { if (e.data?.conflict) await conflict('ролята не е сменена'); else toast(e.message, true); return false; }
   }
   async function makeCover(f) {
     if (S.d.cover === f) return;
@@ -167,14 +202,14 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
       say(msg + (r.coverChanged ? ' Заглавната е сменена.' : ''));
       toastAction(msg + (r.coverChanged ? ` Нова заглавна: снимка ${current().indexOf(r.coverChanged) + 1}.` : ''), { onAction: undo });
       return true;
-    } catch (e) { if (e.data?.conflict) await conflict(); else toast(e.message, true); return false; }
+    } catch (e) { if (e.data?.conflict) await conflict('снимките не са изтрити'); else toast(e.message, true); return false; }
   }
 
   async function undo() {
     const h = past.pop(); if (!h) return;
     try {
       if (h.type === 'order') { renumber(h.before); redraw(); schedule(); say('Подредбата е върната.'); }
-      else if (h.type === 'roles') { await setRoles(h.before, { record: false }); say('Ролята е върната.'); }
+      else if (h.type === 'roles') { if (!(await setRoles(h.before, { record: false }))) { past.push(h); draw(); return; } say('Ролята е върната.'); }
       else if (h.type === 'trash') {
         await flush();
         const r = await api(`${base()}/photos/untrash`, { json: { names: h.names } });
@@ -188,7 +223,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     const h = future.pop(); if (!h) return;
     try {
       if (h.type === 'order') { renumber(h.after); redraw(); schedule(); say('Подредбата е приложена отново.'); }
-      else if (h.type === 'roles') { await setRoles(h.after, { record: false }); }
+      else if (h.type === 'roles') { if (!(await setRoles(h.after, { record: false }))) { future.push(h); draw(); return; } }
       else if (h.type === 'trash') {
         await flush();
         const r = await api(`${base()}/photos/trash`, { json: { files: h.files, expectedMtime: S.mtime } });
@@ -214,7 +249,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
       const msg = `${n} ${r.mode === 'move' ? 'преместена' : 'копирана'}${files.length > 1 ? 'и' : ''} в „${dest.title}“ (от позиция ${r.position}).` + (r.coverChanged ? ' Заглавната тук е сменена.' : '');
       say(msg);
       toastAction(msg, { label: 'Отвори рецептата', onAction: () => { location.href = `/admin/recipes/${enc(dest.slug)}/edit#photos`; } });
-    } catch (e) { if (e.data?.conflict) await conflict(); else toast(e.message, true); }
+    } catch (e) { if (e.data?.conflict) await conflict('снимките не са преместени или копирани'); else toast(e.message, true); }
   }
 
   function pickRecipe(files, mode0) {
@@ -327,7 +362,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
       const fd = new FormData(); fd.append('file', fl);
       try {
         const r = await api(`${base()}/media/${enc(file)}/replace`, { form: fd });
-        S.mtime = r.mtime || S.mtime; S.v = Date.now(); redraw();
+        S.bump(r); S.v = Date.now(); delete S.rot?.[file]; delete S.crops?.[file]; redraw(); // новият файл започва без завъртане и изрязване
         toast(r.needsAltReview ? 'Снимката е заменена. Кадърът е съществено различен – проверете описанието.' : 'Снимката е заменена. Мястото, ролите и описанието са запазени.');
       } catch (e) { toast(e.message, true); }
     };
@@ -610,7 +645,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
     try {
       const r = await api(`${base()}/photos/layout/restore`, { json: { rev, expectedMtime: S.mtime } });
       past.push({ type: 'order', before: current(), after: r.order }); future.length = 0;
-      S.mtime = r.mtime; saved = r.order; renumber(r.order); if (r.cover) S.d.cover = r.cover;
+      S.bump(r); saved = r.order; renumber(r.order); if (r.cover) shared.cover = S.d.cover = r.cover;
       toast('Редът е върнат.'); redraw(); refreshInfo();
     } catch (e) { toast(e.message, true); }
   }
@@ -628,6 +663,7 @@ export function mountGallery({ S, el, toast, confirmDialog, sortedFiles, renumbe
 
   draw(); refreshInfo();
   return {
+    sent,
     root, draw, refreshInfo, trash, flush, viewer,
     /** След качване/изтриване/външна промяна: новите снимки в края, изчезналите – от избора; историята за отмяна се пази. */
     sync() { saved = current(); for (const f of [...sel]) if (!S.files.includes(f)) sel.delete(f); refreshInfo(); draw(); },

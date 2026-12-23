@@ -2,7 +2,7 @@
 import { api, toast, confirmDialog, el } from '/admin/assets/admin.js';
 const P = JSON.parse(document.getElementById('page-data').textContent);
 const reload = () => setTimeout(() => location.reload(), 500);
-const run = async (fn, ok) => { try { await fn(); toast(ok); reload(); } catch (e) { toast(e.message, true); } };
+const run = async (fn, ok) => { try { await fn(); toast(ok); reload(); return true; } catch (e) { toast(e.message, true); return false; } };
 
 document.addEventListener('click', async (e) => {
   const st = e.target.closest('[data-cu-status]');
@@ -12,7 +12,8 @@ document.addEventListener('click', async (e) => {
   const mg = e.target.closest('[data-cu-merge]');
   if (mg) {
     const id = mg.dataset.cuMerge;
-    const [{ cuisines }, imp] = await Promise.all([api('/admin/api/cuisines', { method: 'GET' }), api(`/admin/api/cuisines/${id}/impact`, { method: 'GET' })]);
+    let cuisines, imp;
+    try { [{ cuisines }, imp] = await Promise.all([api('/admin/api/cuisines', { method: 'GET' }), api(`/admin/api/cuisines/${id}/impact`, { method: 'GET' })]); } catch (err) { toast(err.message, true); return; }
     const targets = cuisines.filter((c) => c.id !== id && c.status === 'active');
     const d = document.createElement('dialog'); d.setAttribute('aria-label', 'Сливане на кухни');
     const sel = el('select', { id: 'mg-to' }, targets.map((c) => el('option', { value: c.id }, c.bg)));
@@ -21,7 +22,7 @@ document.addEventListener('click', async (e) => {
       el('div', { class: 'field' }, el('label', { for: 'mg-to' }, 'Целева кухня'), sel),
       el('div', { class: 'btn-row' }, el('button', { class: 'btn', type: 'button', onclick: async () => { d.close(); d.remove(); run(() => api(`/admin/api/cuisines/${id}/merge`, { json: { into: sel.value } }), 'Кухните са слети.'); } }, 'Слей'),
         el('button', { class: 'btn ghost', type: 'button', onclick: () => { d.close(); d.remove(); } }, 'Отказ')));
-    document.body.append(d); d.showModal(); return;
+    d.addEventListener('close', () => d.remove()); document.body.append(d); d.showModal(); return; // Escape също го маха
   }
   const ed = e.target.closest('[data-cu-edit]');
   if (ed) {
@@ -34,10 +35,11 @@ document.addEventListener('click', async (e) => {
       f('ce-bg', 'Име (BG)', x.bg), f('ce-en', 'Name (EN)', x.en), el('div', { class: 'field' }, el('label', { for: 'ce-region' }, 'Регион'), region),
       f('ce-dbg', 'Описание (BG)', x.descBg, { area: true }), f('ce-den', 'Description (EN)', x.descEn, { area: true }), f('ce-order', 'Ред на показване', x.order, { type: 'number' }),
       el('label', { class: 'check' }, vis, 'Показва се в сайта'),
-      el('div', { class: 'btn-row' }, el('button', { class: 'btn', type: 'button', onclick: () => {
+      el('div', { class: 'btn-row' }, el('button', { class: 'btn', type: 'button', onclick: async (ev) => {
+        const btn = ev.currentTarget; btn.disabled = true;
         const body = { bg: d.querySelector('#ce-bg').value, en: d.querySelector('#ce-en').value, region: region.value, descBg: d.querySelector('#ce-dbg').value, descEn: d.querySelector('#ce-den').value, order: d.querySelector('#ce-order').value, visible: vis.checked };
-        d.close(); d.remove(); run(() => api(`/admin/api/cuisines/${x.id}`, { json: body }), 'Запазено.');
+        if (await run(() => api(`/admin/api/cuisines/${x.id}`, { json: body }), 'Запазено.')) d.close(); else btn.disabled = false; // при отказ написаното остава
       } }, 'Запази'), el('button', { class: 'btn ghost', type: 'button', onclick: () => { d.close(); d.remove(); } }, 'Отказ')));
-    document.body.append(d); d.showModal();
+    d.addEventListener('close', () => d.remove()); document.body.append(d); d.showModal(); // Escape също го маха
   }
 });

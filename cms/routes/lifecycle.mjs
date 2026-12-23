@@ -52,7 +52,7 @@ ${perms.has('recipes.delete') ? btn('trash', 'Изтрий', ' data-danger="1"')
     const lc = (r) => badge(r.lifecycle.label, r.lifecycle.level);
     const chk = (r) => `<input type="checkbox" class="rc-chk" data-slug="${esc(r.slug)}" aria-label="Избери „${esc(r.title)}“">`;
     const list = view === 'list'
-      ? `<div class="card">${table(['~', '~Снимка', 'Рецепта', 'Категория и кухня', 'Състояние', 'Снимки', 'Обновена', '~Действия'], res.rows.map((r) => [
+      ? `<div class="card">${table(['~Избор', '~Снимка', 'Рецепта', 'Категория и кухня', 'Състояние', 'Снимки', 'Обновена', '~Действия'], res.rows.map((r) => [
         chk(r), thumb(r),
         `<a href="/admin/recipes/${esc(r.slug)}/edit"><strong>${esc(r.title)}</strong></a>${r.titleEn ? `<br><span class="muted small" lang="en">${esc(r.titleEn)}</span>` : ''}${r.error ? `<br>${badge('Грешка във файла', 'bad')}` : ''}`,
         `${esc(r.category)}<br><span class="muted small">${esc(r.cuisineNames.join(', ') || '—')}</span>`,
