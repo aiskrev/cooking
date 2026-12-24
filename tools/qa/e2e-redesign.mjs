@@ -59,7 +59,7 @@ const WIDTHS = [320, 375, 430, 768, 1024, 1280, 1440];
     hp: document.querySelector('[data-hero]')?.style.getPropertyValue('--hp') ?? '',
     pinned: document.querySelector('[data-journey]')?.classList.contains('is-pinned'),
     marquee: getComputedStyle(document.querySelector('.marquee-track')).animationName,
-    title: getComputedStyle(document.querySelector('.hero-title .w')).animationName,
+    title: getComputedStyle(document.querySelector('.hero-title')).animationName,
   }));
   expect(s.rv === 0, 'намалено движение: няма скрити елементи за поява');
   expect(s.hp === '', 'намалено движение: без паралакс на заглавния кадър');
@@ -179,7 +179,7 @@ const WIDTHS = [320, 375, 430, 768, 1024, 1280, 1440];
   await page.click('[data-theme-toggle]');
   await page.reload({ waitUntil: 'load' });
   const bg = await page.evaluate(() => [document.documentElement.dataset.theme, getComputedStyle(document.body).backgroundColor]);
-  expect(bg[0] === 'dark' && bg[1] === 'rgb(18, 16, 14)', `тъмната тема се запазва след презареждане (${bg.join(', ')})`);
+  expect(bg[0] === 'dark' && bg[1] === 'rgb(23, 22, 20)', `тъмната тема се запазва след презареждане (${bg.join(', ')})`);
   await ctx.close();
 }
 

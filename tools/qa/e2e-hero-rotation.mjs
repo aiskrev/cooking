@@ -197,7 +197,8 @@ try {
     await page.route('**/hero-recipes.json', async (route) => { const res = await route.fetch(); const h = { ...res.headers() }; delete h.date; await route.fulfill({ response: res, headers: h }); });
     await page.clock.install({ time: t });
     await page.goto(`${BASE}/bg/`, { waitUntil: 'load' });
-    await page.clock.pauseAt(t + 1000);
+    // на бавна машина зареждането трае над секунда, а часовникът не може да се върне назад
+    await page.clock.pauseAt(Math.max(t + 1000, (await page.evaluate(() => Date.now())) + 250));
     await waitFor(page, A.id);
     await page.clock.pauseAt(T(15, 29, 59)); await page.clock.runFor(3000); await sleep(3000); await page.clock.runFor(1000); await sleep(500);
     const c = await consistent(page);
@@ -303,6 +304,7 @@ try {
     const cdp = await ctx.newCDPSession(page);
     const heap = async () => { await cdp.send('HeapProfiler.collectGarbage'); return (await cdp.send('Runtime.getHeapUsage')).usedSize; };
     const listeners = async () => { const { result } = await cdp.send('Runtime.evaluate', { expression: 'window' }); const r = await cdp.send('DOMDebugger.getEventListeners', { objectId: result.objectId }); return r.listeners.length; };
+    for (let i = 0; i < 40 && (await state(page)).layers !== 1; i++) { await page.clock.runFor(100); await sleep(50); } // началната смяна свършва преди броенето, иначе се брои и изчезващият кадър
     const h0 = await heap(), l0 = await listeners(), n0 = (await state(page)).nodes;
     let fails = 0, inconsistent = 0;
     const req0 = log.manifestRequests;
