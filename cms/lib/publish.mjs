@@ -6,6 +6,7 @@ import { spawn } from 'node:child_process';
 import { slugs, contentHash, readRecipe, listPhotoFiles } from './recipes.mjs';
 import { readRegistry } from './cuisine-store.mjs';
 import { readTranslation } from './translations.mjs';
+import { copyRelease } from './release-copy.mjs';
 
 const CURRENT = 'current';
 const stamp = () => new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14);
@@ -148,7 +149,9 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
       if (!error && !fs.existsSync(path.join(tmp, 'index.html'))) error = 'Липсва index.html в сглобената версия.';
       if (!error) {
         ctx.db.run('UPDATE build_jobs SET stage = ? WHERE id = ?', 'включване', jobId);
-        fs.cpSync(tmp, stage, { recursive: true, verbatimSymlinks: true });
+        const live = currentReleaseId(ctx);
+        const copy = await copyRelease(tmp, stage, live && path.join(ctx.config.releasesDir, live));
+        fs.writeSync(logFd, `\n=== копиране === нови: ${copy.copied}, общи с ${live ?? '–'}: ${copy.linked} (спестени ${Math.round(copy.savedBytes / 1048576)} MB)\n`);
         if (!fs.existsSync(path.join(stage, 'index.html'))) throw new Error('Копирането на версията не успя.');
         activateDir(ctx, stage, id);
         ctx.db.run('INSERT INTO site_releases (id, created_at, created_by, source, recipe_count, manifest, note) VALUES (?, ?, ?, ?, ?, ?, ?)',
