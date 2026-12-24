@@ -6,12 +6,13 @@ import Base from '../layouts/Base.astro';
 import Hero from '../components/discovery/Hero.astro';
 import DiscoverySearch from '../components/discovery/DiscoverySearch.astro';
 import DCard from '../components/discovery/DCard.astro';
+import ChristmasTiles from '../components/discovery/ChristmasTiles.astro';
 import FilterPanel from '../components/discovery/FilterPanel.astro';
 import TagDirectory from '../components/discovery/TagDirectory.astro';
 import { getDiscovery, discoveryUrl, hourlyIds, hourlyRecipes, pickPhoto, recipesIn, skippedPhotoIds, type FacetKey } from '../lib/discovery';
 import { featuredWindow, LEAD_VISIBLE } from '../lib/featured-rotation';
 import { jsonForScript } from '../lib/text';
-import { bgXmasIndex, bgXmasOrder, intlXmasOrder, isBulgarianChristmas } from '../lib/bulgarian-christmas';
+import { getChristmasTiles } from '../lib/christmas-tiles';
 import { href, t, tn, type Locale, type UiKey } from '../i18n';
 
 interface Props { locale: Locale }
@@ -33,19 +34,8 @@ const lines = ([['traditional', 'trad'], ['fine', 'fine']] as const).flatMap(([i
 });
 // Снимките от двете водещи карти не се повтарят в редакционните колекции, когато всички останали вече са използвани
 const leadPhotos = new Set([...skippedPhotoIds, ...lines.flatMap((l) => l.cards.map((c) => c.recipe.id))]);
-// Коледна трапеза: две плочки като „Българска традиционна“ / „Авторска кухня“ – „Международна“ (коледните рецепти без българските)
-// и „Българска коледна трапеза“ (етикетът ѝ). Всяка води към своята страница и показва същата водеща рецепта като нея:
-// смяна на 30 минути (src/lib/bulgarian-christmas.ts). Плочка без рецепти не се показва; без коледни рецепти – и секцията.
-const xmasAll = recipesIn(d, 'occasion', 'christmas');
-const bgXmasIds = new Set(d.recipes.filter((r) => isBulgarianChristmas(r.bg)).map((r) => r.id));
-const xmasTiles = ([['intlxmas', false, intlXmasOrder], ['bgxmas', true, bgXmasOrder]] as const).flatMap(([key, bg, order]) => {
-  const group = xmasAll.filter((r) => bgXmasIds.has(r.id) === bg);
-  const byId = new Map(group.filter((r) => d.photos.get(r.id)).map((r) => [r.id, r]));
-  const ids = order([...byId.keys()]);
-  if (!ids.length) return [];
-  const now = bgXmasIndex(Date.now(), ids.length);
-  return [{ key, n: group.length, cards: ids.map((id, pos) => ({ recipe: byId.get(id)!, photo: d.photos.get(id), pos, visible: pos === now })) }];
-});
+// Коледна трапеза: „Международна“ и „Българска“ – същите плочки като на началната страница (src/lib/christmas-tiles.ts)
+const xmasTiles = await getChristmasTiles(locale, Date.now());
 
 // ---- Вид ястие (бенто) ----
 const dishOrder = ['mains', 'desserts', 'starters', 'pastry', 'soups', 'salads', 'breakfast', 'sides'];
@@ -118,23 +108,7 @@ const jsonLd = [
       <section class="dsec" aria-labelledby="dx-title">
         <div class="wrap">
           <div class="dsec-head" data-reveal><h2 id="dx-title">{t(locale, 'disc.col.xmas.title')}</h2></div>
-          <ul class="dsig" data-reveal-group>
-            {xmasTiles.map((x) => {
-              const title = t(locale, `${x.key}.title` as UiKey), all = `${t(locale, 'disc.col.all')} (${x.n})`;
-              return (
-                <li class="dline">
-                  <div class="dline-head">
-                    <h3>{title}</h3>
-                    <p>{t(locale, `${x.key}.lead` as UiKey)}</p>
-                    <a class="dlink" href={href(locale, x.key)} aria-label={`${title}: ${all}`}>{all}<span class="btn-arrow" aria-hidden="true">→</span></a>
-                  </div>
-                  <ul class="dhour" data-xmas-table-rotation>
-                    {x.cards.map((c) => <li data-pos={c.pos} hidden={!c.visible}><DCard locale={locale} size="xl" href={hrefOf(c.recipe.id)} title={c.recipe.data.title} text={c.recipe.data.description} photo={c.photo} sizes="(min-width: 64rem) 50vw, 100vw" widths={[800, 1120]} /></li>)}
-                  </ul>
-                </li>
-              );
-            })}
-          </ul>
+          <ChristmasTiles locale={locale} tiles={xmasTiles} />
         </div>
       </section>
     )}

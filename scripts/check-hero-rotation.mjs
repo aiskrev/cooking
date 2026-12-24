@@ -162,6 +162,22 @@ if (manifest && HERO_ROTATION_ENABLED) {
   audit.featured = fb.length;
 }
 
+// 6) „Коледна трапеза“ на началната: рецептите на двете плочки са в списъка, редът е еднакъв на двата езика и има карта в HTML-а.
+if (manifest && HERO_ROTATION_ENABLED) {
+  const inManifest = new Set(manifest.recipes.map((r) => r.id));
+  const [xb, xe] = ['bg', 'en'].map((loc) => {
+    let data;
+    try { data = JSON.parse(fs.readFileSync(path.join(dist, loc, 'christmas-tables.json'), 'utf8')); } catch (e) { fail(`${loc}/christmas-tables.json: ${e.message}`); return ''; }
+    const file = path.join(dist, loc, 'index.html'), html = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+    return Object.entries(data).map(([key, rows]) => {
+      for (const [id, text] of rows) if (!inManifest.has(id) || !text) fail(`${loc}/christmas-tables.json: непълен запис за ${id}`);
+      if (rows.length && !new RegExp(`data-xmas-tile="${key}"`).test(html)) fail(`${loc}: липсва коледната плочка „${key}“`);
+      return `${key}:${rows.map((r) => r[0]).join()}`;
+    }).join('|');
+  });
+  if (xb !== xe) fail('коледните плочки се различават на двата езика');
+}
+
 const bytes = fs.existsSync(manifestFile) ? fs.statSync(manifestFile).size : 0;
 const summary = { ...audit, manifestBytes: bytes, manifestCount: manifest?.recipes.length ?? 0, exclusions };
 if (reportFile) fs.writeFileSync(reportFile, JSON.stringify(summary, null, 2));

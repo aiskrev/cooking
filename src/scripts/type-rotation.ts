@@ -1,7 +1,8 @@
 // „Подбрани рецепти“, „Разгледайте по вид ястие“ и двата акцента в „Традиционна българска кухня“ на началната страница: смяната е
-// в началото на всеки час.
+// в началото на всеки час; двете плочки в „Коледна трапеза“ – на всеки 30 минути.
 // Няма собствен таймер, а заявка има само за текста на подбраните (featured.json): hero-rotation.ts съобщава списъка при отваряне, на :00 и :30 и при връщане към раздела.
 import { FEATURED_SIZES, FEATURED_SIZES_LARGE, featuredWindow, traditionalPair, TRADITIONAL_SIZES, typeEntry, TYPE_SIZES } from '../lib/featured-rotation';
+import { bgXmasIndex, TILE_SIZES } from '../lib/bulgarian-christmas';
 import type { HeroEntry, HeroLocale } from '../lib/hero-rotation';
 import { buildPicture, loadImage, onHeroList } from './hero-rotation';
 import { BUSY_RETRY_MS, inUse, watchUse } from './in-use';
@@ -107,6 +108,29 @@ export function startTraditionalRotation(): void {
         [meta.textContent, desc.textContent] = text;
       });
     });
+  });
+}
+
+/** Двете плочки в „Коледна трапеза“: на всеки 30 минути, същата рецепта като в „Категории“ и на страницата на трапезата. */
+export function startChristmasTiles(): void {
+  const box = document.querySelector<HTMLElement>('[data-christmas-tiles]');
+  if (!box || box.dataset.ready) return;
+  box.dataset.ready = '1';
+  const locale: HeroLocale = box.dataset.locale === 'en' ? 'en' : 'bg';
+  const tiles = [...box.querySelectorAll<HTMLElement>('[data-xmas-tile]')];
+  tiles.forEach(watchUse);
+  let loading: Promise<Record<string, [id: string, text: string][]> | undefined> | undefined;
+  onHeroList(async (recipes, nowMs) => {
+    loading ??= fetch(box.dataset.src ?? '', { credentials: 'same-origin', signal: AbortSignal.timeout(10_000) }).then((r) => (r.ok ? r.json() : undefined)).catch(() => undefined);
+    const data = await loading;
+    if (!data) { loading = undefined; return; } // остават досегашните плочки; нов опит при следващата смяна
+    const byId = new Map(recipes.map((r) => [r.id, r]));
+    for (const tile of tiles) {
+      const rows = data[tile.dataset.xmasTile ?? ''] ?? [], row = rows[bgXmasIndex(nowMs, rows.length)], entry = row && byId.get(row[0]);
+      const card = tile.querySelector<HTMLAnchorElement>('.dcard'), title = tile.querySelector('.dcard-title'), text = tile.querySelector('.dcard-text');
+      if (!entry || !card || !title || !text) continue;
+      void show(tile, entry, TILE_SIZES, '', () => { card.href = entry[locale].href; title.textContent = entry[locale].title; text.textContent = row[1]; });
+    }
   });
 }
 
