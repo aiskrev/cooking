@@ -4,6 +4,7 @@
 // Без JavaScript остава рецептата от сглобяването. Скритите акценти не зареждат снимките си (loading="lazy").
 import { bgXmasIndex, nextBgXmasChange } from '../lib/bulgarian-christmas';
 import { BUSY_RETRY_MS, inUse, watchUse } from './in-use';
+import { still } from './motion-pref';
 
 const FADE_MS = 300;
 
@@ -30,8 +31,7 @@ function rotate(list: HTMLElement): void {
     if (next && next.hidden) {
       // Посетителят тъкмо ползва акцента: не се сменя под ръката му, а щом спре за малко
       if (animate && inUse(list)) { schedule(BUSY_RETRY_MS); return; }
-      const still = !animate || document.hidden || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (still) show(next);
+      if (!animate || document.hidden || still()) show(next);
       else {
         list.classList.add('is-swapping');
         window.setTimeout(() => { show(next); list.classList.remove('is-swapping'); }, FADE_MS);

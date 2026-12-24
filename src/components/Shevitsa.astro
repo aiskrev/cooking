@@ -1,0 +1,13 @@
+---
+// Мотив от шевица (кръстат бод, геометрична елха) под заглавията на сезонните колекции. Рисува се веднъж, когато влезе в кадър
+// (setupDraw в motion.ts); без движение и при печат стои готов. Чист SVG – без снимка и без външен файл.
+const diamond = (x: number) => `M${x} 12 l3 -3 h3 v-3 h3 v-3 h3 v3 h3 v3 h3 l3 3 l-3 3 h-3 v3 h-3 v3 h-3 v-3 h-3 v-3 h-3 z`;
+const cross = (x: number) => `M${x} 9 h3 v-3 h3 v3 h3 v6 h-3 v3 h-3 v-3 h-3 z`;
+const at = [30, 78, 126, 174];
+---
+<svg class="ornament" data-draw viewBox="0 0 240 24" aria-hidden="true" focusable="false">
+  <path pathLength="1" d="M0 12 H28 M54 12 H60 M70 12 H76 M102 12 H108 M118 12 H124 M150 12 H156 M166 12 H172 M198 12 H240" />
+  {at.map((x) => <path pathLength="1" d={diamond(x)} />)}
+  {at.map((x) => <path pathLength="1" d={`M${x + 9} 12 l3 -3 l3 3 l-3 3 z`} />)}
+  {[60, 108, 156].map((x) => <path pathLength="1" d={cross(x + 0.5)} />)}
+</svg>

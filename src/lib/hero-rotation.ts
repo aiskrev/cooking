@@ -17,7 +17,7 @@ export const HERO_MANIFEST_SCHEMA = 1;
 export const HERO_ORDER_SEED = 'hero-v1';
 /** Стълбица на ширините – същата като на статичната снимка, за да се ползват едни и същи файлове. */
 export const HERO_WIDTHS = [480, 800, 1120];
-export const HERO_SIZES = '(min-width: 1280px) 560px, (min-width: 900px) 42vw, calc(100vw - 32px)';
+export const HERO_SIZES = '(min-width: 1280px) 650px, (min-width: 900px) calc(58vw - 90px), calc(100vw - 56px)';
 
 export type HeroLocale = 'bg' | 'en';
 export interface HeroText { title: string; href: string; alt: string }

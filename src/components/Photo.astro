@@ -19,19 +19,23 @@ interface Props {
   label?: string;
   /** роля на изображението – определя най-голямата публична резолюция и профила на знака (по подразбиране: галерия) */
   role?: Role;
+  /** рамка: cover – водеща, card – карта, step – стъпка и галерия, thumb – миниатюра; false – рамката е на родителя (заглавният кадър) */
+  frame?: 'cover' | 'card' | 'step' | 'thumb' | false;
   class?: string;
 }
-const { locale, photo, sizes, widths = [480, 800, 1120], eager = false, zoom = false, lite = false, label, role = 'gallery', class: cls = '' } = Astro.props;
+const { locale, photo, sizes, widths = [480, 800, 1120], eager = false, zoom = false, lite = false, label, role = 'gallery', frame = 'card', class: cls = '' } = Astro.props;
 const max = capWidth(photo, role);
 const wm = wmProps(photo, role);
 const usable = fitWidths(widths, max);
 const lb = zoom && !lite ? await lightboxData(photo) : null;
 const alt = label ? '' : photo.alt;
 const w = usable[usable.length - 1];
+const framed = frame ? `frame frame-${frame}` : '';
 ---
 {zoom ? (
   <a
-    class={`photo-link ${cls}`}
+    class={`photo-link ${framed} ${cls}`}
+    data-frame={frame || undefined}
     href={lb?.href ?? '#'}
     data-lightbox
     data-key={photo.key}
@@ -62,7 +66,8 @@ const w = usable[usable.length - 1];
     {!label && <span class="sr-only">{t(locale, 'photo.zoomHidden')}</span>}
   </a>
 ) : (
-  <span class={`photo ${cls}`}>
+  <span class={framed ? `${framed} ${cls}` : `frameless ${cls}`} data-frame={frame || undefined}>
+  <span class="photo">
     <img class="lqip" src={photo.lqip} alt="" width="20" height="25" aria-hidden="true" />
     <Picture
       src={photo.image}
@@ -77,5 +82,6 @@ const w = usable[usable.length - 1];
       width={w}
       {...wm}
     />
+  </span>
   </span>
 )}

@@ -26,6 +26,8 @@ const { locale, servings, canScale } = Astro.props;
 <script>
   import { tc, locale } from '../i18n/client';
   import { ingredientLine, nice, type Ing } from '../i18n/ingredients';
+  import { confirmOn, paintCounts } from '../scripts/confirm';
+  import { still } from '../scripts/motion-pref';
 
   type IngData = { titles: Record<string, string | undefined>; lines: Record<string, Ing[] | undefined> };
   const ingData: IngData | null = (() => { try { return JSON.parse(document.getElementById('ing-data')?.textContent || 'null'); } catch { return null; } })();
@@ -40,18 +42,23 @@ const { locale, servings, canScale } = Astro.props;
     const status = root.querySelector<HTMLElement>('[data-tools-status]')!;
     const mine = ingData?.lines[locale] ?? [];
 
+    // Кратко осветяване на променените количества (само цвят, 180 ms); без движение – веднага
+    root.addEventListener('animationend', (e) => { if (e.animationName === 'flash') (e.target as HTMLElement).classList.remove('is-changed'); });
+
     const render = () => {
       const k = servings / base;
+      const changed: HTMLElement[] = [];
       ings.forEach((li, idx) => {
         const ing = mine[idx];
         if (!ing || !ing.s) return;
-        li.querySelector<HTMLElement>('.ing-text')!.textContent = ingredientLine(locale, ing, k);
+        const text = li.querySelector<HTMLElement>('.ing-text')!, line = ingredientLine(locale, ing, k);
+        if (text.textContent === line) return;
+        text.textContent = line;
+        changed.push(text);
       });
-      if (out) {
-        out.textContent = String(servings);
-        // кратък визуален отклик при промяна на порциите (само CSS анимация; при намалено движение е изключена)
-        out.classList.remove('bump'); void out.offsetWidth; out.classList.add('bump');
-      }
+      if (out && out.textContent !== String(servings)) { out.textContent = String(servings); changed.push(out); }
+      changed.forEach((el) => el.classList.remove('is-changed'));
+      if (changed.length) { void root.offsetWidth; changed.forEach((el) => el.classList.add('is-changed')); }
       if (reset) reset.hidden = servings === base;
       document.dispatchEvent(new CustomEvent('recipe:scaled'));
     };
@@ -75,7 +82,7 @@ const { locale, servings, canScale } = Astro.props;
         ta.remove();
       }
     });
-    root.querySelector('[data-add-list]')?.addEventListener('click', () => {
+    root.querySelector<HTMLElement>('[data-add-list]')?.addEventListener('click', (e) => {
       try {
         // Стабилният идентификатор на рецептата е последният сегмент от адреса – еднакъв в двата езика
         const slug = location.pathname.split('/').filter(Boolean).pop()!;
@@ -97,6 +104,7 @@ const { locale, servings, canScale } = Astro.props;
         list.push({ slug, servings, titles, items: byLang[locale], itemsByLang: byLang, ...(raw ? { raw } : {}), at: Date.now() });
         localStorage.setItem('shopping-list', JSON.stringify(list));
         say(tc('tools.added', { n: byLang[locale].length }));
+        confirmOn(e.currentTarget as HTMLElement); paintCounts('shopping');
         // с вход: и в профила; без връзка остава в браузъра до следващото отваряне на списъка
         if (root.querySelector('[data-sync]')) import('../scripts/shopping-store').then((m) => m.syncShopping()).catch(() => {});
       } catch { say(tc('tools.addFail')); }
@@ -105,27 +113,88 @@ const { locale, servings, canScale } = Astro.props;
 
   // ---------------- Режим „готвене“ ----------------
   const dataEl = document.getElementById('cook-data');
-  const openBtn = document.querySelector<HTMLElement>('[data-cook-open]');
-  if (dataEl && openBtn) {
+  const openBtns = [...document.querySelectorAll<HTMLElement>('[data-cook-open]')];
+  if (dataEl && openBtns.length) {
     const data = JSON.parse(dataEl.textContent || '{}') as { title: string; steps: { n: number; title: string; text: string; why: string; cue: string; avoid: string; time: number }[] };
     let dlg: HTMLDialogElement | null = null;
-    let idx = 0, wake: any = null, timer: number | undefined, left = 0;
+    let idx = 0, wake: any = null, tick: number | undefined, opener: HTMLElement = openBtns[0];
+    // Таймерът е на стъпката, не на екрана: преминаването към друга стъпка не го спира. Пази се краят (абсолютно време),
+    // затова заспал раздел или закъснял браузър не забавят отброяването.
+    type Timer = { end?: number; left: number; up?: boolean };
+    const timers = new Map<number, Timer>();
+    const timerOf = (i: number): Timer => { let t = timers.get(i); if (!t) { t = { left: data.steps[i].time * 60 }; timers.set(i, t); } return t; };
+    const secondsLeft = (t: Timer) => (t.end ? Math.max(0, Math.ceil((t.end - Date.now()) / 1000)) : t.left);
     const $ = <T extends HTMLElement>(s: string) => dlg!.querySelector<T>(s)!;
     const pad = (n: number) => String(n).padStart(2, '0');
 
     async function lock() { try { wake = await (navigator as any).wakeLock?.request('screen'); } catch { wake = null; } }
     function unlock() { try { wake?.release(); } catch {} wake = null; }
 
-    function stopTimer() { clearInterval(timer); timer = undefined; }
+    const clock = (sec: number) => `${pad(Math.floor(sec / 60))}:${pad(sec % 60)}`;
+    /** Всички работещи таймери: изтеклият съобщава веднъж, чиито и стъпка да е отворена */
+    function beat() {
+      for (const [, t] of timers) {
+        if (!t.end || secondsLeft(t) > 0) continue;
+        t.end = undefined; t.left = 0; t.up = true;
+        try { navigator.vibrate?.([300, 150, 300]); } catch {}
+      }
+      drawTimer();
+      if (![...timers.values()].some((t) => t.end)) { clearInterval(tick); tick = undefined; }
+    }
+    function run() { if (!tick) tick = window.setInterval(beat, 250); }
     function drawTimer() {
-      $('.ck-clock').textContent = `${pad(Math.floor(left / 60))}:${pad(left % 60)}`;
+      if (!dlg) return;
+      const s = data.steps[idx];
+      if (s.time) {
+        const t = timerOf(idx), sec = secondsLeft(t);
+        $('.ck-clock').textContent = clock(sec);
+        $('.ck-start').textContent = tc(t.end ? 'cook.pause' : sec > 0 && sec < s.time * 60 ? 'cook.resume' : 'cook.start');
+        const done = t.up ? tc('cook.timeUp') : '';
+        if ($('.ck-done').textContent !== done) $('.ck-done').textContent = done;
+      }
+      // Бутон към таймера на друга стъпка: работи или току-що е изтекъл
+      const chip = $('.ck-running');
+      const others = [...timers].filter(([i, t]) => i !== idx && (t.end || t.up)).sort((a, b) => Number(!!b[1].up) - Number(!!a[1].up) || secondsLeft(a[1]) - secondsLeft(b[1]));
+      chip.hidden = !others.length;
+      if (others.length) {
+        const [i, t] = others[0];
+        const label = tc('cook.running', { n: i + 1, time: t.up ? tc('cook.timeUp') : clock(secondsLeft(t)) });
+        chip.dataset.to = String(i); chip.classList.toggle('is-up', !!t.up);
+        if (chip.textContent !== label) chip.textContent = label;
+      }
+      const alert = others.find(([, t]) => t.up);
+      const text = alert ? tc('cook.running', { n: alert[0] + 1, time: tc('cook.timeUp') }) : '';
+      if ($('.ck-alert').textContent !== text) $('.ck-alert').textContent = text;
+    }
+    /** Прелистване: предишната стъпка се плъзга настрани като копие, новата идва от другата страна. Кликовете не чакат. */
+    let turning: Animation[] = [];
+    function turn(dir: 1 | -1, change: () => void) {
+      turning.forEach((a) => a.cancel()); turning = [];
+      dlg!.querySelectorAll('.ck-page.is-old').forEach((el) => el.remove());
+      const page = $('.ck-page');
+      if (still() || !page.animate || !dlg!.open) { change(); return; }
+      const old = page.cloneNode(true) as HTMLElement;
+      old.classList.add('is-old'); old.setAttribute('aria-hidden', 'true'); old.inert = true;
+      old.querySelectorAll('[role]').forEach((el) => el.removeAttribute('role'));
+      const shift = $('.ck-main').scrollTop;
+      change();
+      page.after(old);
+      const ease = 'cubic-bezier(0.22, 0.8, 0.24, 1)';
+      const out = old.animate([{ opacity: 1, transform: `translate(0, ${-shift}px)` }, { opacity: 0, transform: `translate(${-20 * dir}px, ${-shift}px)` }], { duration: 180, easing: ease, fill: 'forwards' });
+      const inn = page.animate([{ opacity: 0, transform: `translateX(${20 * dir}px)` }, { opacity: 1, transform: 'none' }], { duration: 260, easing: ease });
+      out.onfinish = out.oncancel = () => old.remove();
+      turning = [out, inn];
     }
     function show(i: number) {
-      idx = Math.max(0, Math.min(data.steps.length - 1, i));
+      const to = Math.max(0, Math.min(data.steps.length - 1, i));
+      if (to === idx) { fill(); return; }
+      const dir = to > idx ? 1 : -1;
+      turn(dir, () => { idx = to; fill(); });
+    }
+    function fill() {
       const s = data.steps[idx];
-      stopTimer();
       $('.ck-progress').textContent = tc('cook.progress', { n: idx + 1, total: data.steps.length });
-      $('.ck-bar-fill').className = 'ck-bar-fill w' + Math.round(((idx + 1) / data.steps.length) * 10) * 10;
+      $('.ck-bar-fill').style.setProperty('--done', String((idx + 1) / data.steps.length));
       $('.ck-title').textContent = s.title || tc('recipe.step', { n: idx + 1 });
       $('.ck-text').textContent = s.text;
       $('.ck-main').scrollTop = 0; // дългите стъпки се превъртат; следващата започва отгоре
@@ -137,13 +206,19 @@ const { locale, servings, canScale } = Astro.props;
         p.append(b, v); notes.appendChild(p);
       }
       const tw = $('.ck-timer');
-      tw.hidden = !s.time; left = s.time * 60; if (s.time) drawTimer();
-      $('.ck-start').textContent = tc('cook.start');
-      $('.ck-done').textContent = '';
+      tw.hidden = !s.time;
+      drawTimer();
       const img = document.querySelector<HTMLImageElement>(`#stapka-${s.n} .step-photo img:not(.lqip)`);
       const ph = $('.ck-photo'); ph.replaceChildren();
       const src = img?.currentSrc || img?.src; // ленивите снимки още нямат currentSrc
-      if (img && src) { const im = document.createElement('img'); im.src = src; im.alt = img.alt || ''; ph.appendChild(im); }
+      if (img && src) {
+        const frame = document.createElement('span'), photo = document.createElement('span'), im = document.createElement('img');
+        frame.className = 'frame frame-step'; frame.dataset.frame = 'step'; photo.className = 'photo';
+        im.src = src; im.alt = img.closest('a')?.dataset.alt || document.querySelector<HTMLImageElement>(`.story-slide a[data-key="${CSS.escape(img.closest('a')?.dataset.key ?? '')}"] img:not(.lqip)`)?.alt || '';
+        photo.append(im); frame.append(photo); ph.append(frame);
+      }
+      ph.hidden = !ph.firstChild;
+      $('.ck-page').classList.toggle('has-photo', !ph.hidden);
       ($('.ck-prev') as HTMLButtonElement).disabled = idx === 0;
       ($('.ck-next') as HTMLButtonElement).textContent = idx === data.steps.length - 1 ? tc('cook.done') : tc('cook.next');
     }
@@ -151,8 +226,8 @@ const { locale, servings, canScale } = Astro.props;
       const list = $('.ck-ings'); list.replaceChildren();
       document.querySelectorAll<HTMLElement>('[data-recipe] [data-ing]').forEach((li) => {
         const src = li.querySelector<HTMLInputElement>('.ing-check')!;
-        const row = document.createElement('li'); const lab = document.createElement('label'); const cb = document.createElement('input'); cb.type = 'checkbox'; cb.checked = src.checked;
-        const span = document.createElement('span'); span.textContent = li.querySelector('.ing-text')!.textContent;
+        const row = document.createElement('li'); const lab = document.createElement('label'); const cb = document.createElement('input'); cb.type = 'checkbox'; cb.className = 'ing-check'; cb.checked = src.checked;
+        const span = document.createElement('span'); span.className = 'ing-text'; span.textContent = li.querySelector('.ing-text')!.textContent;
         cb.addEventListener('change', () => { src.checked = cb.checked; });
         lab.append(cb, span); row.appendChild(lab); list.appendChild(row);
       });
@@ -162,12 +237,12 @@ const { locale, servings, canScale } = Astro.props;
       dlg.className = 'cook';
       dlg.setAttribute('aria-label', tc('cook.label', { title: data.title }));
       dlg.innerHTML = `
-        <div class="ck-top"><div><p class="ck-recipe"></p><p class="ck-progress" aria-live="polite"></p></div>
-          <div class="ck-top-btns"><button type="button" class="ck-btn ck-ing-toggle" aria-expanded="false"></button><button type="button" class="ck-btn ck-close"></button></div></div>
+        <div class="ck-top"><div><p class="ck-recipe"></p><p class="ck-progress" aria-live="polite"></p><p class="ck-alert sr-only" role="status"></p></div>
+          <div class="ck-top-btns"><button type="button" class="ck-btn ck-running" hidden></button><button type="button" class="ck-btn ck-ing-toggle" aria-expanded="false"></button><button type="button" class="ck-btn ck-close"></button></div></div>
         <div class="ck-bar"><div class="ck-bar-fill"></div></div>
-        <div class="ck-main"><div class="ck-step"><h2 class="ck-title"></h2><p class="ck-text"></p><div class="ck-notes"></div>
+        <div class="ck-main"><div class="ck-page"><div class="ck-step"><h2 class="ck-title"></h2><p class="ck-text"></p><div class="ck-notes"></div>
           <div class="ck-timer" hidden><span class="ck-clock" role="timer"></span><button type="button" class="ck-btn ck-start"></button><button type="button" class="ck-btn ck-reset"></button><span class="ck-done" role="status"></span></div></div>
-          <div class="ck-photo"></div>
+          <div class="ck-photo"></div></div>
           <aside class="ck-panel" hidden><h3></h3><ul class="ck-ings"></ul></aside></div>
         <div class="ck-foot"><button type="button" class="ck-btn ck-prev"></button><button type="button" class="ck-btn primary ck-next"></button></div>`;
       document.body.appendChild(dlg);
@@ -183,30 +258,29 @@ const { locale, servings, canScale } = Astro.props;
       $('.ck-ing-toggle').addEventListener('click', (e) => {
         const p = $('.ck-panel'); p.hidden = !p.hidden; (e.currentTarget as HTMLElement).setAttribute('aria-expanded', String(!p.hidden)); if (!p.hidden) syncIngredients();
       });
+      $('.ck-running').addEventListener('click', (e) => show(Number((e.currentTarget as HTMLElement).dataset.to)));
       $('.ck-start').addEventListener('click', () => {
-        if (timer) { stopTimer(); $('.ck-start').textContent = tc('cook.resume'); return; }
-        if (left <= 0) return;
-        $('.ck-start').textContent = tc('cook.pause');
-        timer = window.setInterval(() => {
-          left--; drawTimer();
-          if (left <= 0) { stopTimer(); $('.ck-start').textContent = tc('cook.start'); $('.ck-done').textContent = tc('cook.timeUp'); try { navigator.vibrate?.([300, 150, 300]); } catch {} }
-        }, 1000);
+        const t = timerOf(idx);
+        if (t.end) { t.left = secondsLeft(t); t.end = undefined; drawTimer(); return; }
+        if (t.left <= 0) return;
+        t.end = Date.now() + t.left * 1000; t.up = false; run(); drawTimer();
       });
-      $('.ck-reset').addEventListener('click', () => { stopTimer(); left = data.steps[idx].time * 60; drawTimer(); $('.ck-start').textContent = tc('cook.start'); $('.ck-done').textContent = ''; });
+      $('.ck-reset').addEventListener('click', () => { timers.delete(idx); drawTimer(); });
       dlg.addEventListener('keydown', (e) => {
         if (e.key === 'ArrowRight') { e.preventDefault(); if (idx < data.steps.length - 1) show(idx + 1); }
         if (e.key === 'ArrowLeft') { e.preventDefault(); show(idx - 1); }
       });
-      dlg.addEventListener('close', () => { stopTimer(); unlock(); document.documentElement.classList.remove('lb-open'); openBtn!.focus(); });
-      document.addEventListener('visibilitychange', () => { if (dlg?.open && document.visibilityState === 'visible') lock(); });
+      dlg.addEventListener('close', () => { clearInterval(tick); tick = undefined; timers.clear(); unlock(); document.documentElement.classList.remove('lb-open'); opener.focus(); });
+      document.addEventListener('visibilitychange', () => { if (dlg?.open && document.visibilityState === 'visible') { lock(); beat(); } });
       document.addEventListener('recipe:scaled', () => { if (dlg?.open && !$('.ck-panel').hidden) syncIngredients(); });
     }
-    openBtn.addEventListener('click', () => {
+    openBtns.forEach((btn) => btn.addEventListener('click', () => {
       if (typeof HTMLDialogElement === 'undefined') return;
       if (!dlg) build();
-      show(0); lock();
+      opener = btn;
+      idx = 0; fill(); lock();
       document.documentElement.classList.add('lb-open');
       dlg!.showModal();
-    });
+    }));
   }
 </script>

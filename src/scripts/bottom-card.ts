@@ -6,7 +6,11 @@ let watch: ResizeObserver | null = null;
 export function showCard(box: HTMLElement): void {
   box.hidden = false;
   root.classList.add('has-cookie-card');
-  const fit = () => root.style.setProperty('--cookie-pad', getComputedStyle(box).position === 'fixed' ? `${Math.ceil(box.offsetHeight + 24)}px` : '0px');
+  const fit = () => {
+    const pad = getComputedStyle(box).position === 'fixed' ? `${Math.ceil(box.offsetHeight + 24)}px` : '0px';
+    // Направо свойствата: CSS променлива в <html> би пресметнала стиловете на цялата страница
+    root.style.scrollPaddingBottom = pad; document.body.style.paddingBottom = pad;
+  };
   fit();
   watch?.disconnect();
   watch = new ResizeObserver(fit);
@@ -16,5 +20,5 @@ export function hideCard(box: HTMLElement): void {
   box.hidden = true;
   watch?.disconnect();
   root.classList.remove('has-cookie-card');
-  root.style.removeProperty('--cookie-pad');
+  root.style.scrollPaddingBottom = ''; document.body.style.paddingBottom = '';
 }

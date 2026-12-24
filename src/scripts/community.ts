@@ -1,5 +1,6 @@
 import { tc, tnc, intl, num, hrefc } from '../i18n/client';
 import { api, getMe, localFavorites, setLocalFavorites, ApiError } from './account';
+import { confirmOn, paintCounts } from './confirm';
 // Оценки, коментари, „Сготвих“, любими и „Сподели“ на страницата на рецепта.
 // Четенето е за всички. Оценки, коментари, сигнали и история „Сготвих“ – само за влезли (коментари и оценки – с потвърден имейл).
 // Любими: за гости – в браузъра (както досега); за влезли – в профила (оптимистично, с връщане при грешка).
@@ -282,6 +283,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-cooked-toggle]').forEach((b)
     const r = await api(`/api/account/recipes/${slug}/cooked`, 'POST', {});
     if (state) state.cooked = r.cooked;
     renderCooked(r.cooked);
+    confirmOn(b);
     // кратко потвърждение + предложение за оценка
     say(tc('recipe.cookedSaved'), me().verified && !state?.rating.mine ? { href: '#ocenki', label: tc('recipe.cookedRate') } : { href: `${hrefc('account')}#sgotveni`, label: tc('recipe.cookedAddNote') });
   } catch (e) { say(msg(e)); }
@@ -291,19 +293,26 @@ document.querySelectorAll<HTMLButtonElement>('[data-cooked-toggle]').forEach((b)
 // ---------- Любими ----------
 function paintFav() {
   const on = me().signedIn ? !!state?.me.favorite : localFavorites().includes(slug);
-  document.querySelectorAll<HTMLButtonElement>('[data-fav-toggle]').forEach((b) => { b.setAttribute('aria-pressed', String(on)); b.textContent = on ? tc('favorites.on') : tc('favorites.add'); });
+  document.querySelectorAll<HTMLButtonElement>('[data-fav-toggle]').forEach((b) => {
+    b.setAttribute('aria-pressed', String(on));
+    const label = on ? tc('favorites.on') : tc('favorites.add');
+    if (b.firstChild?.textContent !== label) b.textContent = label;
+  });
 }
 document.querySelectorAll<HTMLButtonElement>('[data-fav-toggle]').forEach((b) => b.addEventListener('click', async () => {
   if (!me().signedIn) {
     const f = localFavorites();
-    setLocalFavorites(f.includes(slug) ? f.filter((x) => x !== slug) : [...f, slug]);
+    const add = !f.includes(slug);
+    setLocalFavorites(add ? [...f, slug] : f.filter((x) => x !== slug));
     paintFav();
+    // Само ако наистина е записано (в частен режим браузърът може да откаже)
+    if (localFavorites().includes(slug) === add) { if (add) confirmOn(b); paintCounts(add ? 'favorites' : undefined); }
     return;
   }
   const next = !state!.me.favorite;
   state!.me.favorite = next; paintFav(); // оптимистично
   b.setAttribute('aria-busy', 'true');
-  try { await getMe(); await api(`/api/account/favorites/${slug}`, next ? 'PUT' : 'DELETE', next ? {} : undefined); }
+  try { await getMe(); await api(`/api/account/favorites/${slug}`, next ? 'PUT' : 'DELETE', next ? {} : undefined); if (next) confirmOn(b); }
   catch { state!.me.favorite = !next; paintFav(); say(tc('favorites.error')); }
   finally { b.removeAttribute('aria-busy'); }
 }));

@@ -6,6 +6,7 @@ import { bgXmasIndex, TILE_SIZES } from '../lib/bulgarian-christmas';
 import type { HeroEntry, HeroLocale } from '../lib/hero-rotation';
 import { buildPicture, loadImage, onHeroList } from './hero-rotation';
 import { BUSY_RETRY_MS, inUse, watchUse } from './in-use';
+import { still } from './motion-pref';
 
 const FADE_MS = 300;
 const NEAR_PX = 600;
@@ -160,7 +161,7 @@ async function show(tile: HTMLElement, entry: HeroEntry, sizes: string, alt: str
     if (waiting.get(tile) !== turn) return; // междувременно е дошла по-нова смяна
     // Посетителят тъкмо ползва плочката: не се сменя под ръката му, а щом спре за малко
     if (inUse(tile)) { turn.timer = window.setTimeout(swap, BUSY_RETRY_MS); return; }
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { commit(); return; }
+    if (still()) { commit(); return; }
     tile.classList.add('is-swapping');
     window.setTimeout(() => { if (waiting.get(tile) === turn) commit(); tile.classList.remove('is-swapping'); }, FADE_MS);
   };

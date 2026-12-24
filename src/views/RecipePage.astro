@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Photo from '../components/Photo.astro';
+import Draw from '../components/Draw.astro';
 import Carousel from '../components/Carousel.astro';
 import Lightbox from '../components/Lightbox.astro';
 import RecipeCard from '../components/RecipeCard.astro';
@@ -33,7 +34,7 @@ const statusKey = recipe.bg.status;
 // ---- Снимки: една заглавна (най-силният кадър на готовото ястие) + карусел с всички кадри на рецептата ----
 // Каруселът започва със заглавната снимка (представянето на ястието), после следват кадрите в подредената последователност
 // (поле order в photos:): съставки → подготовка → готвене → сервиране → готово ястие.
-// Всеки кадър е с подпис на езика на страницата. Снимките не се повтарят до стъпките – всичко е в карусела.
+// Всеки кадър е с подпис на езика на страницата. До стъпка със свой кадър същата снимка се показва малка (повторение, без нови файлове).
 const storyFiles = [...new Set([cover?.file, ...allPhotos.map((p) => p.file)].filter((f): f is string => !!f))];
 const storyPhotos = storyFiles.map((f) => photos.get(f)).filter((p): p is PhotoT => !!p);
 const showStory = storyPhotos.length >= 2;
@@ -43,6 +44,7 @@ const rendered = new Set<string>();
 const first = (p: PhotoT) => { const lite = rendered.has(p.key); rendered.add(p.key); return { photo: p, lite }; };
 const heroItem = heroPhoto ? first(heroPhoto) : undefined;
 const storyItems = showStory ? storyPhotos.map(first) : [];
+const stepItems = d.steps.map((s) => { const p = s.photo ? photos.get(s.photo) : undefined; return p && first(p); });
 
 // ---- Съставки ----
 const toIngs = (r: Recipe) =>
@@ -128,7 +130,9 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
   modified={d.updated}
   alt={alt}
   fallback={href(locale === 'bg' ? 'en' : 'bg', 'recipes')}
+  expect={heroItem ? 'glavna-snimka' : undefined}
 >
+  <div class="read-line" data-read-line aria-hidden="true"></div>
   <article class="wrap recipe" data-pagefind-body data-recipe data-base-servings={d.servings}>
     <span hidden data-pagefind-filter="category[data-v]" data-v={d.category}></span>
     {d.difficulty && <span hidden data-pagefind-filter="difficulty[data-v]" data-v={d.difficulty}></span>}
@@ -159,9 +163,13 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
     )}
 
     <header class="recipe-head">
-      <div>
+      <div class="recipe-intro">
+        <div class="recipe-top">
         <p class="eyebrow">{t(locale, `collection.${recipe.bg.collection}.name` as any)}</p>
         <h1>{d.title}</h1>
+        <span class="title-line" aria-hidden="true"></span>
+        </div>
+        <div class="recipe-lead">
         <p class="lead">{d.description}</p>
         {d.intro && <p class="intro">{d.intro}</p>}
         <dl class="facts">
@@ -189,10 +197,11 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
         </div>
         <p class="muted small" data-cooked-count hidden></p>
         <p class="small" role="status" aria-live="polite" data-actions-status></p>
+        </div>
       </div>
       {heroItem && (
-        <figure class="hero-fig">
-          <Photo role="hero" photo={heroItem.photo} locale={locale} lite={heroItem.lite} zoom eager class="hero-photo" sizes="(min-width: 1280px) 560px, (min-width: 900px) 44vw, calc(100vw - 32px)" widths={[480, 800, 1120]} />
+        <figure class="hero-fig" id="glavna-snimka">
+          <span class="hero-mount"><Photo role="hero" photo={heroItem.photo} locale={locale} lite={heroItem.lite} zoom eager frame="cover" class="hero-photo" sizes="(min-width: 1280px) 500px, (min-width: 900px) 42vw, calc(100vw - 32px)" widths={[480, 800, 1120]} /><Draw /></span>
           {d.illustrative && <p class="photo-note"><span class="badge">{t(locale, 'recipe.illustrative')}</span></p>}
         </figure>
       )}
@@ -249,7 +258,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
 
       <section aria-labelledby="h-prigotvyane" class="method" id="prigotvyane">
         <h2 id="h-prigotvyane">{t(locale, 'recipe.method')}</h2>
-        <ol class="steps" data-reveal-group>
+        <ol class="steps">
           {d.steps.map((s, i) => (
             <li class="step" id={`stapka-${i + 1}`} data-step>
               <div class="step-body">
@@ -259,6 +268,11 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
                 {s.cue && <p class="step-note"><strong>{t(locale, 'recipe.cue')}</strong> {s.cue}</p>}
                 {s.avoid && <p class="step-note avoid"><strong>{t(locale, 'recipe.avoid')}</strong> {s.avoid}</p>}
               </div>
+              {stepItems[i] && (
+                <figure class="step-photo" data-pagefind-ignore>
+                  <Photo role="gallery" photo={stepItems[i].photo} locale={locale} lite={stepItems[i].lite} zoom label={t(locale, 'photo.zoomLabel', { n: storyFiles.indexOf(stepItems[i].photo.file) + 1, text: stepItems[i].photo.caption ?? stepItems[i].photo.alt })} frame="step" sizes="(min-width: 1200px) 232px, (min-width: 640px) 352px, calc(100vw - 32px)" widths={[480, 800]} />
+                </figure>
+              )}
             </li>
           ))}
         </ol>
@@ -328,6 +342,12 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
   )}
 
   <Community locale={locale} slug={recipe.id} title={d.title} />
+
+  <nav class="quick-bar" data-quick-bar aria-label={t(locale, 'recipe.quickNav')}>
+    <a href="#sastavki">{t(locale, 'recipe.navIngredients')}</a>
+    <a href="#prigotvyane">{t(locale, 'recipe.quickSteps')}</a>
+    <button type="button" data-cook-open>{t(locale, 'recipe.quickCook')}</button>
+  </nav>
 
   <script type="application/json" id="cook-data" set:html={jsonForScript({ title: d.title, steps: cookData })} />
   <script type="application/json" id="ing-data" set:html={jsonForScript(ingData)} />

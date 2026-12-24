@@ -30,6 +30,12 @@ export const inventory: StorageItem[] = [
     when: { bg: 'Когато натиснете бутона за тема', en: 'When you select the theme button' },
   },
   {
+    name: 'motion', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Помни избора ви за анимациите: пълни, намалени или изключени.', en: 'Remembers your choice about motion: full, reduced or off.' },
+    duration: untilCleared,
+    when: { bg: 'Когато изберете „Анимации“ в долния край на страницата; „Системни“ изтрива записа', en: 'When you choose “Motion” at the bottom of the page; “System” deletes the entry' },
+  },
+  {
     name: 'favorites', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
     purpose: { bg: 'Списъкът с любимите ви рецепти, когато не сте влезли в профил. При вход рецептите се добавят в профила ви.', en: 'Your list of favourite recipes when you are not signed in. When you sign in, the recipes are added to your account.' },
     duration: untilCleared,

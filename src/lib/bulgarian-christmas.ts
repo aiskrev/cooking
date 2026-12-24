@@ -12,7 +12,7 @@ export const BG_XMAS_TAG = 'българска коледна трапеза';
 export const BG_XMAS_INTERVAL_MINUTES = 30;
 export const BG_XMAS_INTERVAL_MS = BG_XMAS_INTERVAL_MINUTES * 60_000;
 /** Ширина на снимката в плочките „Коледна трапеза“ („Категории“ и началната). */
-export const TILE_SIZES = '(min-width: 64rem) 50vw, 100vw';
+export const TILE_SIZES = '(min-width: 1280px) 590px, (min-width: 640px) 46vw, calc(100vw - 44px)';
 /** Постоянен ключ за подредбата: смяната му разбърква реда (без да се сменя наборът). */
 export const BG_XMAS_SEED = 'bg-xmas-v1';
 

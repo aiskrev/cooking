@@ -1,6 +1,8 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { createHash } from 'node:crypto';
+import { INLINE_STYLES } from './src/lib/inline-styles.mjs';
 
 // Публичният адрес на сайта се задава при сборка: SITE_URL=https://recepti.вашдомейн.bg
 const site = (process.env.SITE_URL || 'http://localhost:8080').replace(/\/+$/, '');
@@ -34,6 +36,8 @@ export default defineConfig({
     csp: {
       // 'wasm-unsafe-eval' – нужно на търсачката Pagefind (WebAssembly)
       scriptDirective: { resources: ["'self'", "'wasm-unsafe-eval'"] },
+      // Точните отпечатъци на двата стила в <head> (Base.astro) – без 'unsafe-inline'
+      styleDirective: { hashes: INLINE_STYLES.map((css) => /** @type {const} */ (`sha256-${createHash('sha256').update(css).digest('base64')}`)) },
       directives: [
         "default-src 'self'",
         "img-src 'self' data:",

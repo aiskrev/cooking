@@ -6,6 +6,7 @@
 import Base from '../layouts/Base.astro';
 import RecipeCard from '../components/RecipeCard.astro';
 import RecipeFeature from '../components/RecipeFeature.astro';
+import Shevitsa from '../components/Shevitsa.astro';
 import { getRecipes, getCoverPhoto } from '../lib/recipes';
 import { BUILD_NOW } from '../lib/hero-manifest';
 import { bgXmasIndex, bgXmasOrder, intlXmasOrder, isBulgarianChristmas, isInternationalChristmas } from '../lib/bulgarian-christmas';
@@ -42,11 +43,11 @@ const jsonLd = [
         <li aria-current="page">{t(locale, `${K}.title` as UiKey)}</li>
       </ol>
     </nav>
-    <div class="page-head"><h1>{t(locale, `${K}.title` as UiKey)}</h1><p>{t(locale, `${K}.lead` as UiKey)}</p></div>
+    <div class="page-head"><h1>{t(locale, `${K}.title` as UiKey)}</h1><Shevitsa /><p>{t(locale, `${K}.lead` as UiKey)}</p></div>
 
     {withPhoto.length > 0 && (
       <section class="section bgx-now" aria-labelledby="bgx-now">
-        <h2 id="bgx-now" class="h-display">{t(locale, `${K}.now` as UiKey)}</h2>
+        <h2 id="bgx-now" class="h-display underlined">{t(locale, `${K}.now` as UiKey)}</h2>
         <ul class="bgx-hero" data-xmas-table-rotation aria-live="polite">
           {withPhoto.map((r, pos) => <li data-pos={pos} hidden={pos !== now}><RecipeFeature recipe={r} locale={locale} /></li>)}
         </ul>
@@ -55,7 +56,7 @@ const jsonLd = [
 
     {ordered.length > 0 ? (
       <section class="section" aria-labelledby="bgx-all">
-        <h2 id="bgx-all" class="h-display">{t(locale, `${K}.all` as UiKey)}</h2>
+        <h2 id="bgx-all" class="h-display underlined">{t(locale, `${K}.all` as UiKey)}</h2>
         <ul class="grid" data-reveal-group>
           {ordered.map((r) => <li><RecipeCard recipe={r} locale={locale} /></li>)}
         </ul>
@@ -74,5 +75,4 @@ const jsonLd = [
   .bgx-hero { list-style: none; margin: 0; padding: 0; transition: opacity 0.3s ease; }
   .bgx-hero.is-swapping { opacity: 0; }
   .bgx-now h2, .section > h2 { margin-bottom: 1.25rem; }
-  @media (prefers-reduced-motion: reduce) { .bgx-hero { transition: none; } }
 </style>
