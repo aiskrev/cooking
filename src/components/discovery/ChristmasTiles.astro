@@ -4,6 +4,7 @@
 // „Категории“: всички рецепти са в HTML-а (src/scripts/christmas-table-rotation.ts показва тази за момента).
 // Начална (single): само рецептата от сглобяването; src/scripts/type-rotation.ts я сменя с данни от christmas-tables.json.
 import DCard from './DCard.astro';
+import Shevitsa from '../Shevitsa.astro';
 import { TILE_SIZES } from '../../lib/bulgarian-christmas';
 import type { getChristmasTiles } from '../../lib/christmas-tiles';
 import { href, t, type Locale, type UiKey } from '../../i18n';
@@ -19,6 +20,7 @@ const { locale, tiles, single = false } = Astro.props;
       <li class="dline">
         <div class="dline-head">
           <h3>{title}</h3>
+          <Shevitsa />
           <p>{t(locale, `${x.key}.lead` as UiKey)}</p>
           <a class="dlink" href={href(locale, x.key)} aria-label={`${title}: ${all}`}>{all}<span class="btn-arrow" aria-hidden="true">→</span></a>
         </div>

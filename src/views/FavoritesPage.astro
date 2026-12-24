@@ -28,6 +28,9 @@ const recipes = await getRecipes(locale);
 <script>
   import { tc } from '../i18n/client';
   import { api, getMe, localFavorites, setLocalFavorites } from '../scripts/account';
+  import { paintCounts } from '../scripts/confirm';
+  import { flip } from '../scripts/flip';
+  import { still } from '../scripts/motion-pref';
   const grid = document.querySelector<HTMLElement>('[data-fav-grid]')!;
   const empty = document.querySelector<HTMLElement>('[data-fav-empty]')!;
   const status = document.querySelector<HTMLElement>('[data-fav-status]')!;
@@ -37,19 +40,22 @@ const recipes = await getRecipes(locale);
 
   // Кратко „изчезване“ на картата преди премахването (без него при намалено движение)
   const leave = (li: HTMLElement) => new Promise<void>((done) => {
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return done();
+    if (still()) return done();
     li.classList.add('is-leaving');
     window.setTimeout(() => { li.classList.remove('is-leaving'); done(); }, 220);
   });
 
   async function remove(slug: string, li: HTMLElement) {
     await leave(li);
-    if (!member) { setLocalFavorites(localFavorites().filter((x) => x !== slug)); render(); return; }
+    if (!member) { setLocalFavorites(localFavorites().filter((x) => x !== slug)); rearrange(); paintCounts(); return; }
     const before = server;
-    server = server.filter((x) => x !== slug); render(); // оптимистично
+    server = server.filter((x) => x !== slug); rearrange(); // оптимистично
     try { await api(`/api/account/favorites/${slug}`, 'DELETE'); }
     catch { server = before; render(); status.textContent = tc('favorites.error'); li.querySelector<HTMLElement>('.fav-remove')?.focus(); }
   }
+
+  /** Останалите карти се плъзгат до новите си места */
+  const rearrange = () => flip(() => grid.querySelectorAll<HTMLElement>('[data-fav-item]:not([hidden])'), (li) => li.querySelector<HTMLElement>('[data-slug]')?.dataset.slug ?? '', render);
 
   function render() {
     const favs = current();

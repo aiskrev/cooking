@@ -41,6 +41,7 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
   import { tc, locale } from '../i18n/client';
   import { termLabel } from '../i18n';
   import { parseWithout } from '../lib/allergens.mjs';
+  import { flip } from '../scripts/flip';
   const form = document.querySelector<HTMLFormElement>('[data-search-form]')!;
   const input = form.querySelector<HTMLInputElement>('#q')!;
   const clearBtn = document.getElementById('search-clear') as HTMLButtonElement;
@@ -126,11 +127,18 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
   function card(d: any) {
     const li = document.createElement('li');
     li.className = 'result';
+    li.dataset.url = d.url;
+    // Рамка като в Photo.astro
+    const media = document.createElement('span'), photo = document.createElement('span');
+    media.className = 'result-media frame frame-card'; media.dataset.frame = 'card';
+    photo.className = 'photo';
+    media.append(photo);
     const img = document.createElement('img');
     img.alt = '';
     img.width = 96; img.height = 96;
     img.loading = 'lazy';
-    if (d.meta?.image) img.src = d.meta.image; else img.hidden = true;
+    if (d.meta?.image) img.src = d.meta.image; else media.hidden = true;
+    photo.append(img);
     const body = document.createElement('div');
     const h = document.createElement('h2');
     const a = document.createElement('a');
@@ -150,7 +158,7 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
       p.append(...excerptNodes(d.excerpt));
       body.append(p);
     }
-    li.append(img, body);
+    li.append(media, body);
     return li;
   }
 
@@ -176,7 +184,7 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
     const total = res.results.length;
     const data = await Promise.all(res.results.slice(0, PAGE).map((r: any) => r.data()));
     if (my !== seq) return;
-    list.replaceChildren(...data.map(card));
+    flip(() => list.querySelectorAll<HTMLElement>(':scope > li'), (li) => li.dataset.url!, () => list.replaceChildren(...data.map(card)));
     list.dataset.ready = '';
     withoutNote.hidden = !without.length;
     withoutNote.textContent = without.length ? tc('search.without', { names: without.map((a) => termLabel(locale, 'allergen', a) ?? a).join(', ').toLocaleLowerCase(locale) }) : '';

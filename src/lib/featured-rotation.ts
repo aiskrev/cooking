@@ -10,7 +10,7 @@ export const FEATURED_INTERVAL_MS = FEATURED_INTERVAL_MINUTES * 60_000;
 export const FEATURED_VISIBLE = 6;
 /** Ширина на снимката според мястото: голямата карта заема две колони. */
 export const FEATURED_SIZES_LARGE = '(min-width: 960px) 780px, (min-width: 600px) 45vw, 100vw';
-export const FEATURED_SIZES = '(min-width: 960px) 360px, (min-width: 600px) 45vw, 100vw';
+export const FEATURED_SIZES = '(min-width: 1280px) 300px, (min-width: 960px) 30vw, (min-width: 600px) 45vw, calc(100vw - 44px)';
 
 /** „Коледна трапеза“ в „Категории“: една рецепта на час, по реда от christmasOrder. */
 export const CHRISTMAS_VISIBLE = 1;
@@ -20,7 +20,7 @@ export const christmasOrder = (ids: readonly string[]): string[] => orderIds(ids
 export const LEAD_VISIBLE = 1;
 
 /** „Разгледайте по вид ястие“ на началната: по една рецепта на час за всеки вид. Участват всички рецепти от вида, всяка по ред. */
-export const TYPE_SIZES = '(min-width: 900px) 220px, 45vw';
+export const TYPE_SIZES = '(min-width: 900px) 270px, 176px';
 export const typeOrder = (ids: readonly string[]): string[] => orderIds(ids, 'type-v1');
 export function typeEntry<T extends { id: string; type?: string }>(recipes: readonly T[], type: string, nowMs: number): T | undefined {
   const own = new Map(recipes.filter((r) => type && r.type === type).map((r) => [r.id, r]));

@@ -6,6 +6,7 @@ import {
   slotAt, nextBoundary, pickForTime, validateManifest, srcsetOf,
   type HeroEntry, type HeroImage, type HeroManifest, type HeroLocale,
 } from '../lib/hero-rotation';
+import { still } from './motion-pref';
 
 const FETCH_TIMEOUT_MS = 10_000;
 const IMAGE_TIMEOUT_MS = 20_000;
@@ -244,8 +245,7 @@ function commit(s: State, entry: HeroEntry, slot: number, old: HTMLElement, laye
   old.removeAttribute('data-hero-layer');
   old.classList.add('is-leaving');
   // Старият слой се маха след преливането (или веднага при намалено движение)
-  const reduce = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-  window.setTimeout(() => old.remove(), reduce ? 0 : 700);
+  window.setTimeout(() => old.remove(), still() ? 0 : 700);
   // Други остатъци (напр. прекъснато преливане) не се натрупват
   s.card.querySelectorAll('.hero-frame > .is-leaving').forEach((el) => { if (el !== old) el.remove(); });
 }
@@ -310,6 +310,11 @@ function buildLayer(s: State, entry: HeroEntry): HTMLElement {
     small.textContent = s.card.dataset.note ?? '';
     caption.append(small);
   }
+  const go = document.createElement('span'), arrow = document.createElement('span');
+  go.className = 'hero-go'; go.setAttribute('aria-hidden', 'true');
+  arrow.className = 'btn-arrow'; arrow.textContent = '→';
+  go.append(`${s.card.dataset.cta ?? ''} `, arrow);
+  caption.append(go);
   layer.append(photo, caption);
   return layer;
 }

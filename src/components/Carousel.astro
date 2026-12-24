@@ -19,23 +19,74 @@ const { locale, items, title } = Astro.props;
     {items.map(({ photo, lite }, i) => (
       <li class="story-slide">
         <figure>
-          <Photo role="gallery" locale={locale} photo={photo} zoom lite={lite} label={t(locale, 'photo.zoomLabel', { n: i + 1, text: photo.caption ?? photo.alt })} sizes="(min-width: 960px) 300px, 70vw" widths={[480, 800]} class="story-photo" />
+          <Photo role="gallery" locale={locale} photo={photo} zoom lite={lite} label={t(locale, 'photo.zoomLabel', { n: i + 1, text: photo.caption ?? photo.alt })} sizes="(min-width: 960px) 364px, 82vw" widths={[480, 800]} frame="step" class="story-photo" />
           <figcaption><span class="story-no">{i + 1}</span> {photo.caption}</figcaption>
         </figure>
       </li>
     ))}
   </ol>
+  {/* Миниатюри: скок до кадъра; рамката се плъзга до текущия. Строи ги скриптът от големите кадри, когато галерията наближи екрана –
+      в рецепта с десетки снимки те биха били една трета от страницата, а без JavaScript не вършат работа */}
+  <ul class="story-thumbs" data-thumbs data-label={t(locale, 'story.goTo', { n: '{n}' })}></ul>
 </section>
 
 <script>
+  import { scrollBehavior } from '../scripts/motion-pref';
+  import { moveIndicator } from '../scripts/indicator';
+
   document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((root) => {
     const track = root.querySelector<HTMLElement>('.story-track')!;
+    const slides = [...track.querySelectorAll<HTMLElement>('.story-slide')];
+    const strip = root.querySelector<HTMLElement>('[data-thumbs]')!;
+    let thumbs: HTMLButtonElement[] = [];
     const step = () => Math.max(track.clientWidth * 0.85, 240);
-    root.querySelector('[data-prev]')?.addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
-    root.querySelector('[data-next]')?.addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+    const by = (dir: 1 | -1) => track.scrollBy({ left: dir * step(), behavior: scrollBehavior() });
+    root.querySelector('[data-prev]')?.addEventListener('click', () => by(-1));
+    root.querySelector('[data-next]')?.addEventListener('click', () => by(1));
     track.addEventListener('keydown', (e) => {
-      if (e.key === 'ArrowRight') { e.preventDefault(); track.scrollBy({ left: step(), behavior: 'smooth' }); }
-      if (e.key === 'ArrowLeft') { e.preventDefault(); track.scrollBy({ left: -step(), behavior: 'smooth' }); }
+      if (e.target !== track && !(e.target as HTMLElement).closest('.story-slide')) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); by(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); by(-1); }
     });
+    // Текущ кадър: най-левият, който е изцяло в лентата; в самия край – последният
+    let current = -1, ticking = false;
+    const left = (el: HTMLElement) => el.offsetLeft - track.offsetLeft;
+    const mark = () => {
+      ticking = false;
+      const max = track.scrollWidth - track.clientWidth;
+      let i = slides.findIndex((s) => left(s) >= track.scrollLeft - 8);
+      if (i < 0 || (max > 4 && track.scrollLeft >= max - 2)) i = slides.length - 1;
+      if (i === current) return;
+      current = i;
+      thumbs.forEach((b, k) => (k === i ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current')));
+      moveIndicator(strip, thumbs[i], 'ind-box', true);
+      const b = thumbs[i].parentElement!;
+      strip.scrollTo({ left: b.offsetLeft - strip.clientWidth / 2 + b.offsetWidth / 2, behavior: scrollBehavior() });
+    };
+    const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(mark); } };
+    /** Миниатюра от кадъра: същата снимка в най-малкия размер, в същата рамка като в Photo.astro */
+    const thumb = (slide: HTMLElement, k: number) => {
+      const li = document.createElement('li'), b = document.createElement('button'), frame = document.createElement('span'), photo = document.createElement('span');
+      b.type = 'button'; b.setAttribute('aria-label', strip.dataset.label!.replace('{n}', String(k + 1)));
+      frame.className = 'frame frame-thumb'; frame.dataset.frame = 'thumb'; photo.className = 'photo';
+      const picture = slide.querySelector('picture')!.cloneNode(true) as HTMLElement;
+      picture.querySelectorAll('source, img').forEach((el) => el.setAttribute('sizes', '52px'));
+      picture.querySelector('img')!.alt = ''; // името е в бутона
+      photo.append(picture); frame.append(photo); b.append(frame); li.append(b);
+      b.addEventListener('click', () => track.scrollTo({ left: left(slides[k]) - 2, behavior: scrollBehavior() }));
+      return li;
+    };
+    const build = () => {
+      strip.replaceChildren(...slides.map(thumb));
+      thumbs = [...strip.querySelectorAll('button')];
+      track.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', () => { current = -1; onScroll(); }, { passive: true });
+      mark();
+    };
+    if (!('IntersectionObserver' in window)) build();
+    else {
+      const near = new IntersectionObserver((seen) => { if (seen.some((e) => e.isIntersecting)) { near.disconnect(); build(); } }, { rootMargin: '300px 0px' });
+      near.observe(root);
+    }
   });
 </script>

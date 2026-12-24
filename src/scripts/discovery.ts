@@ -9,6 +9,9 @@ interface Rec { i: string; u: string; n: string; c: string; im?: [string, number
 interface Opt { id: string; label: string; count: number; href?: string }
 interface Index { recipes: Rec[]; facets: Record<Facet, Opt[]>; categories: Array<{ n: string; s: string; c: number }>; tags: Array<{ n: string; s: string; c: number }>; aliases: string[][] }
 
+import { flip } from './flip';
+import { scrollBehavior } from './motion-pref';
+
 const root = document.querySelector<HTMLElement>('[data-disc]');
 if (root) init(root);
 
@@ -21,7 +24,7 @@ function init(root: HTMLElement) {
   const plural = (key: string, n: number) => fmt(S[`${key}.${pr.select(n) === 'one' ? 'one' : 'other'}`] ?? '', { n });
   const norm = (s: string) => s.toLocaleLowerCase(lang).normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC').replace(/[„“”"'’]/g, ' ').replace(/\s+/g, ' ').trim();
   const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
-  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const FRAME = '<span class="frame frame-card" data-frame="card"><span class="photo">'; // същата рамка като в Photo.astro
 
   // ---------- Състояние ----------
   const empty = () => Object.fromEntries(FACETS.map((f) => [f, new Set<string>()])) as Record<Facet, Set<string>>;
@@ -99,7 +102,11 @@ function init(root: HTMLElement) {
     count!.textContent = all ? '' : plural('disc.f.found', n);
     stEmpty!.hidden = n > 0;
     const slice = current.slice(0, state.shown);
-    grid.innerHTML = slice.map((r) => `<li><a class="dres" href="${esc(r.u)}"><span class="dres-media">${r.im ? `<img class="dres-img" src="${esc(r.im[0])}" width="${r.im[1]}" height="${r.im[2]}" alt="" loading="lazy" decoding="async">` : '<span class="dres-img"></span>'}</span><span class="dres-body"><span class="dres-title">${esc(r.n)}</span><span class="dres-meta">${esc(r.c)}</span></span></a></li>`).join('');
+    const old = new Map([...grid.children].map((li) => [li.querySelector('a')?.getAttribute('href') ?? '', li as HTMLElement]));
+    const html = (r: Rec) => `<a class="dres" href="${esc(r.u)}"><span class="dres-media">${FRAME}${r.im ? `<img class="dres-img" src="${esc(r.im[0])}" width="${r.im[1]}" height="${r.im[2]}" alt="" loading="lazy" decoding="async">` : '<span class="dres-img"></span>'}</span></span></span><span class="dres-body"><span class="dres-title">${esc(r.n)}</span><span class="dres-meta">${esc(r.c)}</span></span></a>`;
+    // Картите, които остават, са същите елементи – плъзгат се до новото си място, а снимките им не се зареждат наново
+    const next = slice.map((r) => { const kept = old.get(r.u); if (kept) return kept; const li = document.createElement('li'); li.innerHTML = html(r); return li; });
+    flip(() => grid.querySelectorAll<HTMLElement>(':scope > li'), (li) => li.querySelector('a')!.getAttribute('href')!, () => grid.replaceChildren(...next));
     more!.hidden = current.length <= state.shown;
     // чипове
     const items: Array<{ label: string; remove: () => void }> = [];
@@ -157,7 +164,7 @@ function init(root: HTMLElement) {
   // Натискане извън листа: целта е самият dialog (фонът). Натиснатите отметки не се броят – при label/клавиатура координатите им може да са 0,0
   dlg?.addEventListener('click', (e) => { if (e.target !== dlg || !dlg.matches(':modal')) return; const r = dlg.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) dlg.close(); });
   $('[data-close]')?.addEventListener('click', () => dlg?.close());
-  applyBtn?.addEventListener('click', () => { skipRestore = true; dlg?.close(); results?.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth', block: 'start' }); results?.focus({ preventScroll: true }); });
+  applyBtn?.addEventListener('click', () => { skipRestore = true; dlg?.close(); results?.scrollIntoView({ behavior: scrollBehavior(), block: 'start' }); results?.focus({ preventScroll: true }); });
   form?.addEventListener('change', (e) => {
     const c = e.target as HTMLInputElement; if (c.type !== 'checkbox') return;
     const set = state.sel[c.name as Facet]; if (!set) return;
@@ -214,7 +221,7 @@ function init(root: HTMLElement) {
     else {
       for (const it of items) {
         if (it.group !== last) { html += `<div class="dsg-title" role="presentation">${esc(S[it.group])}</div>`; last = it.group; }
-        html += `<a class="dsg-opt" role="option" id="dso-${n}" aria-selected="false" href="${esc(it.href)}" data-i="${n}">${it.thumb ? `<img class="dsg-thumb" src="${esc(it.thumb)}" alt="" width="40" height="40" loading="lazy">` : ''}<span class="dsg-main">${esc(it.label)}</span>${it.sub ? `<span class="dsg-sub">${esc(it.sub)}</span>` : ''}</a>`;
+        html += `<a class="dsg-opt" role="option" id="dso-${n}" aria-selected="false" href="${esc(it.href)}" data-i="${n}">${it.thumb ? `<span class="dsg-thumb frame frame-thumb" data-frame="thumb"><img src="${esc(it.thumb)}" alt="" width="40" height="40" loading="lazy"></span>` : ''}<span class="dsg-main">${esc(it.label)}</span>${it.sub ? `<span class="dsg-sub">${esc(it.sub)}</span>` : ''}</a>`;
         n++;
       }
       html += `<a class="dsg-opt" role="option" id="dso-${n}" aria-selected="false" href="${esc(`${R.categories}?q=${encodeURIComponent(q)}#rezultati`)}" data-i="${n}" data-all><span class="dsg-main">${esc(fmt(S['disc.search.all'], { q }))}</span></a>`;
@@ -228,7 +235,7 @@ function init(root: HTMLElement) {
     (list as any)._items = items;
     if (status) status.textContent = msg ? '' : plural('disc.search.count', Math.max(0, n));
   }
-  const jump = () => { closeList(); results?.scrollIntoView({ behavior: reduced.matches ? 'auto' : 'smooth', block: 'start' }); };
+  const jump = () => { closeList(); results?.scrollIntoView({ behavior: scrollBehavior(), block: 'start' }); };
   function suggest() {
     const q = input!.value.trim(); const my = ++seq; clearBtn!.hidden = !input!.value;
     if (q.length < 1) { closeList(); return; }
