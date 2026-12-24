@@ -28,7 +28,7 @@
 .disc .dcard-media .photo picture img { object-fit: cover; }
 .dcard-fallback { display: grid; place-items: center; aspect-ratio: 4 / 3; border: 1px solid var(--d-line); background: var(--d-bg2); font-family: var(--font-head); font-size: clamp(3rem, 2rem + 6vw, 7rem); color: var(--d-line-strong); }
 .dcard-body { display: grid; align-content: start; gap: 0.25rem; min-width: 0; padding-top: 0.8rem; }
-.dcard-title { font-family: var(--font-head); font-size: clamp(1.08rem, 1rem + 0.5vw, 1.4rem); line-height: 1.2; text-wrap: balance; overflow-wrap: break-word; transition: color var(--d-dur-fast) var(--d-ease); }
+.dcard-title { font-family: var(--font-head); font-size: min(4.75vw, clamp(1.08rem, 1rem + 0.5vw, 1.4rem)); line-height: 1.2; text-wrap: balance; overflow-wrap: anywhere; transition: color var(--d-dur-fast) var(--d-ease); }
 .dcard:hover .dcard-title { color: var(--d-accent); }
 .dcard-xl .dcard-title { font-size: clamp(1.4rem, 1.1rem + 1vw, 2rem); }
 .dcard-sm .dcard-title { font-size: clamp(1rem, 0.95rem + 0.3vw, 1.2rem); }
