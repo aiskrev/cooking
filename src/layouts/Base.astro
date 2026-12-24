@@ -3,6 +3,7 @@ import '../styles/global.css';
 import { site, siteText, copyrightHolder } from '../site.config';
 import { exploreItems } from '../lib/discovery';
 import { jsonForScript } from '../lib/text';
+import { MOTION_CSS, VIEW_TRANSITION_CSS } from '../lib/inline-styles.mjs';
 import { setup } from '../lib/consent/registry';
 import CookieNotice from '../components/consent/CookieNotice.astro';
 import ConsentManager from '../components/consent/ConsentManager.astro';
@@ -25,8 +26,10 @@ interface Props {
   fallback?: string;
   /** страница „Начало“ – заглавието е „Име – подзаглавие“ */
   home?: boolean;
+  /** id на водещия кадър, който браузърът изчаква при плавен преход от друга страница (само рецептата) */
+  expect?: string;
 }
-const { locale, title, description, image, type = 'website', jsonLd, noindex = false, published, modified, alt = {}, fallback, home = false } = Astro.props;
+const { locale, title, description, image, type = 'website', jsonLd, noindex = false, published, modified, alt = {}, fallback, home = false, expect } = Astro.props;
 const info = localeInfo[locale];
 const text = siteText[locale];
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
@@ -36,8 +39,8 @@ const nav = [
   { href: href(locale, 'recipes'), label: t(locale, 'nav.recipes') },
   { href: href(locale, 'categories'), label: t(locale, 'nav.categories') },
   { href: href(locale, 'search'), label: t(locale, 'nav.search') },
-  { href: href(locale, 'shopping'), label: t(locale, 'nav.shopping') },
-  { href: href(locale, 'favorites'), label: t(locale, 'nav.favorites') },
+  { href: href(locale, 'shopping'), label: t(locale, 'nav.shopping'), count: 'shopping' },
+  { href: href(locale, 'favorites'), label: t(locale, 'nav.favorites'), count: 'favorites' },
 ];
 const explore = await exploreItems(locale);
 const path = Astro.url.pathname;
@@ -89,11 +92,38 @@ switchTo[other] = switchHref;
     <meta name="twitter:image" content={ogImage.url} />
 
     {jsonLd && <script is:inline type="application/ld+json" set:html={jsonForScript(jsonLd)} />}
+    <style is:inline set:html={VIEW_TRANSITION_CSS}></style>
+    {/* „Намалени“ и „Изключени“: включва се от скрипта по-долу и от motion-pref.ts само когато режимът не е „Пълни“ –
+        правило за всички елементи би тежало на всяко пресмятане на стиловете */}
+    <style is:inline id="motion-css" media="not all" set:html={MOTION_CSS}></style>
+    {expect && <link rel="expect" href={`#${expect}`} blocking="render" />}
+    {/* Тема, режим на движението и преходът между карта и рецепта – преди първото рисуване.
+        Преходът: само избраният кадър получава view-transition-name; браузър без поддръжка просто отваря страницата. */}
     <script is:inline>
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
-      } catch (e) {}
+      (function (d) {
+        var r = d.documentElement, t, m;
+        try { t = localStorage.getItem('theme'); m = localStorage.getItem('motion'); } catch (e) {}
+        if (t === 'light' || t === 'dark') r.dataset.theme = t;
+        r.dataset.motion = m === 'full' || m === 'reduced' || m === 'off' ? m : matchMedia('(prefers-reduced-motion: reduce)').matches ? 'reduced' : 'full';
+        if (r.dataset.motion !== 'full') d.getElementById('motion-css').media = 'all';
+        var seen = function (el) { var b = el && el.getBoundingClientRect(); return b && b.width && b.bottom > 0 && b.top < innerHeight ? el : null; };
+        var photo = function (url) {
+          var p = new URL(url, location.href).pathname, a = d.querySelectorAll('main a[href]'), i, c;
+          if (/^\/(bg\/recepti|en\/recipes)\/[^/]+\/$/.test(p)) for (i = 0; i < a.length; i++) if (a[i].pathname === p && (c = a[i].closest('.card, .feature, .cat-tile, .dcard, .hero-media, .dres, .result, .journey-item')) && (c = seen(c.querySelector('[data-hero-layer] .photo, .photo')))) return c;
+          return seen(d.querySelector('.hero-fig .photo'));
+        };
+        var mark = function (e, url) {
+          if (!e.viewTransition) return;
+          e.viewTransition.ready.catch(function () {}); e.viewTransition.finished.catch(function () {}); // пропуснат преход (напр. скрит раздел) не е грешка
+          if (r.dataset.motion !== 'full') { e.viewTransition.skipTransition(); return; }
+          var el = url && photo(url);
+          if (!el) return;
+          el.style.viewTransitionName = 'recipe-photo';
+          e.viewTransition.finished.then(function () { el.style.viewTransitionName = ''; }, function () { el.style.viewTransitionName = ''; });
+        };
+        addEventListener('pageswap', function (e) { mark(e, e.activation && e.activation.entry && e.activation.entry.url); });
+        addEventListener('pagereveal', function (e) { var n = window.navigation && navigation.activation; mark(e, n && n.from && n.from.url); });
+      })(document);
     </script>
   </head>
   <body>
@@ -108,13 +138,22 @@ switchTo[other] = switchHref;
           <img class="brand-mark" src="/brand/mark-80.webp" srcset="/brand/mark-80.webp 2x, /brand/mark-120.webp 3x" width="36" height="36" alt="" decoding="async" />
           <span class="brand-text">{text.name}</span>
         </a>
-        <nav class="main-nav" aria-label={t(locale, 'nav.label')}>
-          <ul>
-            {nav.map((n) => (
-              <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>
-            ))}
-          </ul>
-        </nav>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-menu" aria-label={t(locale, 'nav.menu')}><span class="menu-bars" aria-hidden="true"></span></button>
+        {/* На телефон панелът е зад бутона; без JavaScript стои отворен (global.css). На компютър обвивките изчезват (display: contents). */}
+        <div class="header-panel" id="site-menu" data-menu>
+          <div class="header-panel-in">
+            <nav class="main-nav" aria-label={t(locale, 'nav.label')}>
+              <ul>
+                {nav.map((n) => (
+                  <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}{n.count && <span class="nav-count" data-nav-count={n.count} aria-hidden="true" hidden></span>}</a></li>
+                ))}
+              </ul>
+            </nav>
+            <button type="button" class="theme-toggle" data-theme-toggle data-label-dark={t(locale, 'theme.dark')} data-label-light={t(locale, 'theme.light')} aria-pressed="false" title={t(locale, 'theme.dark')}>
+              <span class="theme-icon" aria-hidden="true"></span><span class="theme-label">{t(locale, 'theme.dark')}</span>
+            </button>
+          </div>
+        </div>
         <div class="header-tools">
         <div class="account" data-account>
           <a class="account-link" href={href(locale, 'login')} data-account-link title={t(locale, 'nav.signIn')} aria-current={path === href(locale, 'login') ? 'page' : undefined}>
@@ -132,9 +171,6 @@ switchTo[other] = switchHref;
             </>
           ))}
         </nav>
-        <button type="button" class="theme-toggle" data-theme-toggle data-label-dark={t(locale, 'theme.dark')} data-label-light={t(locale, 'theme.light')} aria-pressed="false" title={t(locale, 'theme.dark')}>
-          <span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">{t(locale, 'theme.dark')}</span>
-        </button>
         </div>
       </div>
     </header>
@@ -142,8 +178,8 @@ switchTo[other] = switchHref;
       <slot />
     </main>
     <footer class="site-footer">
-      {/* Бягаща лента с кухните и видовете ястия; всяко име води към рецептите. За клавиатура и екранен четец същите връзки са в „Категории“.
-          Съдържанието е два пъти, за да няма прекъсване; при намалено движение стои неподвижно */}
+      {/* Лента с кухните и видовете ястия; всяко име води към рецептите. За клавиатура и екранен четец същите връзки са в „Категории“.
+          Съдържанието е два пъти, за да е пълна и на широк екран; при намалено движение стои неподвижно */}
       <div class="footer-marquee" aria-hidden="true">
         <div class="marquee-track">
           {[0, 1].map(() => explore.map((x) => <a href={x.href} tabindex="-1">{x.label}</a>))}
@@ -173,6 +209,12 @@ switchTo[other] = switchHref;
             {setup.mode === 'consent' && <li><button type="button" class="footer-btn" data-consent-open aria-haspopup="dialog" hidden>{t(locale, 'consent.settings')}</button></li>}
           </ul>
           <p class="footer-note">{t(locale, 'footer.privacy')}</p>
+          <p class="motion-pick">
+            <label for="motion-select">{t(locale, 'motion.label')}</label>
+            <select id="motion-select" data-motion-select autocomplete="off">
+              {(['system', 'full', 'reduced', 'off'] as const).map((v) => <option value={v}>{t(locale, `motion.${v}`)}</option>)}
+            </select>
+          </p>
         </div>
       </div>
       <div class="wrap footer-bottom">
@@ -186,6 +228,7 @@ switchTo[other] = switchHref;
       import '../scripts/motion';
     </script>
     <script>
+      import { motionMode } from '../scripts/motion-pref';
       const root = document.documentElement;
       const btn = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
       const mq = window.matchMedia('(prefers-color-scheme: dark)');
@@ -194,11 +237,21 @@ switchTo[other] = switchHref;
         const dark = current() === 'dark';
         btn?.setAttribute('aria-pressed', String(dark));
       };
+      let turn = 0, asked: string | undefined;
       btn?.addEventListener('click', () => {
-        const next = current() === 'dark' ? 'light' : 'dark';
-        root.dataset.theme = next;
+        // Преходът боядисва малко по-късно: следващото бързо натискане тръгва от вече поисканата тема, а не от видимата
+        const next = (asked ?? current()) === 'dark' ? 'light' : 'dark'; asked = next;
+        // Записът и смяната не зависят от анимацията: при прекъсване темата вече е сменена
+        const paint = () => { root.dataset.theme = next; if (asked === next) asked = undefined; sync(); };
         try { localStorage.setItem('theme', next); } catch {}
-        sync();
+        if (motionMode() !== 'full' || !document.startViewTransition || document.hidden) { paint(); return; }
+        const r = btn.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+        const far = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+        root.classList.add('theme-reveal');
+        const vt = document.startViewTransition(paint);
+        const mine = String(++turn); root.dataset.themeTurn = mine;
+        vt.ready.then(() => root.animate({ clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${far}px at ${x}px ${y}px)`] }, { duration: 420, easing: 'cubic-bezier(0.22, 0.8, 0.24, 1)', pseudoElement: '::view-transition-new(root)' })).catch(() => {});
+        void vt.finished.catch(() => {}).finally(() => { if (root.dataset.themeTurn === mine) { root.classList.remove('theme-reveal'); delete root.dataset.themeTurn; } });
       });
       sync();
 

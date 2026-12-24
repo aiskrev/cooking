@@ -1,24 +1,28 @@
 ---
-// Кинематографичен редакционен герой: постоянна снимка с ястия от различни кухни (избрана от собственика), мек градиент, надпис, заглавие, описание и две връзки.
-// Работи без JavaScript; движението е само CSS (поява) и спира при prefers-reduced-motion.
+// Редакционен герой на „Категории“: текстът е до постоянната снимка с ястия от различни кухни (избрана от собственика), не върху нея.
+// Работи без JavaScript; движението е само CSS (медната линия и леко повдигане на заглавието).
 import { Picture } from 'astro:assets';
 import dishes from './hero-dishes.webp';
+import Draw from '../Draw.astro';
 import { href as url, t, type Locale } from '../../i18n';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 ---
 <section class="dhero" aria-labelledby="dh-title">
-  <div class="dhero-media" aria-hidden="true">
-    <span class="photo"><Picture src={dishes} alt="" widths={[800, 1120, 1600]} width={1600} sizes="(max-width: 48rem) 250vw, 100vw" formats={['avif']} fallbackFormat="webp" loading="eager" decoding="sync" fetchpriority="high" wmRole="hero" /></span>
-  </div>
-  <div class="dhero-shade" aria-hidden="true"></div>
-  <div class="wrap dhero-inner">
-    <p class="dhero-eyebrow">{t(locale, 'disc.hero.eyebrow')}</p>
-    <h1 id="dh-title" class="dhero-title">{t(locale, 'disc.hero.title')}</h1>
-    <p class="dhero-lead">{t(locale, 'disc.hero.lead')}</p>
-    <p class="dhero-actions">
-      <a class="dbtn dbtn-primary" href={url(locale, 'recipes')}>{t(locale, 'disc.hero.cta1')}<span class="btn-arrow" aria-hidden="true">→</span></a>
-      <a class="dbtn dbtn-ghost" href="#vid-yastie">{t(locale, 'disc.hero.cta2')}</a>
-    </p>
+  <div class="wrap dhero-grid">
+    <div class="dhero-copy">
+      <p class="dhero-eyebrow">{t(locale, 'disc.hero.eyebrow')}</p>
+      <h1 id="dh-title" class="dhero-title">{t(locale, 'disc.hero.title')}</h1>
+      <span class="title-line" aria-hidden="true"></span>
+      <p class="dhero-lead">{t(locale, 'disc.hero.lead')}</p>
+      <p class="dhero-actions">
+        <a class="dbtn dbtn-primary" href={url(locale, 'recipes')}>{t(locale, 'disc.hero.cta1')}<span class="btn-arrow" aria-hidden="true">→</span></a>
+        <a class="dbtn dbtn-ghost" href="#vid-yastie">{t(locale, 'disc.hero.cta2')}</a>
+      </p>
+    </div>
+    <div class="dhero-media" aria-hidden="true">
+      <span class="frame frame-cover" data-frame="cover"><span class="photo"><Picture src={dishes} alt="" widths={[800, 1120, 1600]} width={1600} sizes="(min-width: 80rem) 1120px, (min-width: 56rem) 88vw, 135vw" formats={['avif']} fallbackFormat="webp" loading="eager" decoding="sync" fetchpriority="high" wmRole="hero" /></span></span>
+      <Draw />
+    </div>
   </div>
 </section>

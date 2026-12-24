@@ -3,6 +3,7 @@
 // Без JavaScript остават тези от момента на сглобяването.
 import { CHRISTMAS_VISIBLE, LEAD_VISIBLE, featuredWindow, nextFeaturedChange } from '../lib/featured-rotation';
 import { BUSY_RETRY_MS, inUse, watchUse } from './in-use';
+import { still } from './motion-pref';
 
 const FADE_MS = 300;
 
@@ -39,8 +40,7 @@ function rotateList(list: HTMLElement, visible: number): void {
     if (next.length !== current.length || next.some((li, i) => li !== current[i])) {
       // Посетителят тъкмо ползва картите: не се сменят под ръката му, а щом спре за малко
       if (animate && inUse(list)) { schedule(BUSY_RETRY_MS); return; }
-      const still = !animate || document.hidden || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (still) show(next);
+      if (!animate || document.hidden || still()) show(next);
       else {
         list.classList.add('is-swapping');
         window.setTimeout(() => { show(next); list.classList.remove('is-swapping'); }, FADE_MS);

@@ -1,78 +1,49 @@
 /* Карти със снимка и двойка плочки с рецепта, която се сменя: „Категории“ (discovery.css) и „Коледна трапеза“ на началната страница.
-   Всичко е в .disc – там са цветовете; .disc-part е същото, но върху фона на страницата. */
+   Всичко е в .disc – имената --d-* сочат към общите токени от global.css; .disc-part е същото, но върху фона на страницата.
+   Текстът е под снимката, на хартията – храната не се закрива с надписи и градиенти. */
 .disc {
-  /* светла тема */
-  --d-bg: #f7f4ee; --d-bg2: #efeae1; --d-card: #ffffff; --d-text: #242321; --d-muted: #68635c;
-  --d-accent: #81602b; --d-accent-hover: #6a4e22; --d-on-accent: #ffffff; --d-line: #ddd5c8; --d-line-strong: #b9ac97;
-  --d-sage: #5c6652; --d-focus: #0b57d0; --d-shade: rgb(12 13 14 / 0.84); --d-onimg: #f4efe6; --d-onimg-muted: #d9d2c5;
-  --d-shadow: 0 1px 2px rgb(36 35 33 / 0.06), 0 18px 40px -24px rgb(36 35 33 / 0.35);
-  /* движение */
-  --d-ease: cubic-bezier(0.22, 0.8, 0.24, 1); --d-dur: 500ms; --d-dur-fast: 180ms;
+  --d-bg: var(--bg); --d-bg2: var(--surface-2); --d-card: var(--surface); --d-text: var(--text); --d-muted: var(--muted);
+  --d-accent: var(--accent); --d-accent-hover: var(--accent-hover); --d-on-accent: var(--accent-text); --d-line: var(--line); --d-line-strong: var(--line-strong);
+  --d-focus: var(--focus); --d-shadow: var(--shadow);
+  --d-ease: var(--ease-out); --d-dur: var(--dur-slow); --d-dur-fast: var(--dur-fast);
   /* ритъм: 8-точкова мрежа */
-  --d-gap: 1rem; --d-gap-lg: 1.5rem; --d-sec: clamp(2.5rem, 1.5rem + 4vw, 6rem);
-  --d-radius: 10px;
+  --d-gap: clamp(1rem, 0.6rem + 1.2vw, 1.75rem); --d-gap-lg: clamp(1.5rem, 1rem + 2vw, 3rem); --d-sec: clamp(2.5rem, 1.5rem + 4vw, 6rem);
+  --d-radius: var(--radius);
   background: var(--d-bg); color: var(--d-text); font-family: var(--font-body);
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) .disc {
-    --d-bg: #0c0d0e; --d-bg2: #17191b; --d-card: #202225; --d-text: #f4efe6; --d-muted: #b5b0a8;
-    --d-accent: #c5a059; --d-accent-hover: #d8b773; --d-on-accent: #0c0d0e; --d-line: #363128; --d-line-strong: #5a4f3d;
-    --d-sage: #848d79; --d-focus: #e6c77a; --d-shadow: 0 1px 2px rgb(0 0 0 / 0.5), 0 22px 44px -24px rgb(0 0 0 / 0.8);
-  }
-}
-:root[data-theme='dark'] .disc {
-  --d-bg: #0c0d0e; --d-bg2: #17191b; --d-card: #202225; --d-text: #f4efe6; --d-muted: #b5b0a8;
-  --d-accent: #c5a059; --d-accent-hover: #d8b773; --d-on-accent: #0c0d0e; --d-line: #363128; --d-line-strong: #5a4f3d;
-  --d-sage: #848d79; --d-focus: #e6c77a; --d-shadow: 0 1px 2px rgb(0 0 0 / 0.5), 0 22px 44px -24px rgb(0 0 0 / 0.8);
 }
 .disc :focus-visible { outline: 3px solid var(--d-focus); outline-offset: 3px; }
 .disc a { color: inherit; }
 .disc h1, .disc h2, .disc h3, .disc h4 { font-family: var(--font-head); font-weight: 400; letter-spacing: -0.012em; color: var(--d-text); }
 .disc ul { list-style: none; margin: 0; padding: 0; }
 .disc-part { background: transparent; }
-.dlink .btn-arrow { transition: transform var(--d-dur-fast) var(--d-ease); }
 .dlink { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; color: var(--d-accent); font-weight: 400; text-decoration: none; }
 .dlink:hover { text-decoration: underline; text-underline-offset: 0.25em; }
-.dlink:hover .btn-arrow { transform: translateX(5px); }
 
 /* ---------- Карти със снимка ---------- */
-.dcard { min-width: 0; position: relative; display: block; isolation: isolate; width: 100%; height: 100%; min-height: 12rem; overflow: hidden; border-radius: var(--d-radius); border: 1px solid var(--d-line); background: var(--d-bg2); color: var(--d-onimg); text-decoration: none; box-shadow: var(--d-shadow); transition: border-color var(--d-dur) var(--d-ease); }
-.dcard:hover, .dcard:focus-visible { border-color: var(--d-accent); text-decoration: none; }
-.dcard-media { position: absolute; inset: 0; z-index: -2; }
-.disc .dcard-media .photo, .disc .dcard-media .photo picture, .disc .dcard-media .photo picture img { position: absolute; inset: 0; width: 100%; height: 100%; }
-.disc .dcard-media .photo picture img { object-fit: cover; transition: transform var(--d-dur) var(--d-ease); will-change: transform; }
-.dcard:hover .dcard-media .photo picture img, .dcard:focus-visible .dcard-media .photo picture img { transform: scale(1.055); }
-.dcard::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgb(12 13 14 / 0) 30%, var(--d-shade) 100%); transition: opacity var(--d-dur) var(--d-ease); }
-.dcard:hover::after { opacity: 0.92; }
-.dcard-nophoto { background: linear-gradient(135deg, var(--d-bg2), var(--d-card)); color: var(--d-text); }
-.dcard-nophoto::after { display: none; }
-.dcard-fallback { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--font-head); font-size: clamp(3rem, 2rem + 6vw, 7rem); color: var(--d-line-strong); opacity: 0.6; }
-.dcard-body { position: absolute; inset: auto 0 0 0; display: grid; gap: 0.25rem; padding: clamp(1rem, 0.8rem + 1vw, 1.75rem); padding-right: 4.25rem; }
-.dcard-title { font-family: var(--font-head); font-size: clamp(1.15rem, 1rem + 0.7vw, 1.65rem); line-height: 1.15; text-wrap: balance; overflow-wrap: break-word; hyphens: auto; }
-.dcard-xl .dcard-title { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.5rem); }
+.dcard { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: minmax(0, 1fr) auto; gap: 0 0.75rem; width: 100%; height: 100%; text-decoration: none; }
+.dcard:hover, .dcard:focus-visible { text-decoration: none; }
+.dcard-media { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr); min-height: 0; }
+.dcard-media .photo { width: 100%; aspect-ratio: 4 / 3; min-height: 100%; }
+.disc .dcard-media .photo picture, .disc .dcard-media .photo picture img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.disc .dcard-media .photo picture img { object-fit: cover; }
+.dcard-fallback { display: grid; place-items: center; aspect-ratio: 4 / 3; border: 1px solid var(--d-line); background: var(--d-bg2); font-family: var(--font-head); font-size: clamp(3rem, 2rem + 6vw, 7rem); color: var(--d-line-strong); }
+.dcard-body { display: grid; align-content: start; gap: 0.25rem; min-width: 0; padding-top: 0.8rem; }
+.dcard-title { font-family: var(--font-head); font-size: clamp(1.08rem, 1rem + 0.5vw, 1.4rem); line-height: 1.2; text-wrap: balance; overflow-wrap: break-word; transition: color var(--d-dur-fast) var(--d-ease); }
+.dcard:hover .dcard-title { color: var(--d-accent); }
+.dcard-xl .dcard-title { font-size: clamp(1.4rem, 1.1rem + 1vw, 2rem); }
 .dcard-sm .dcard-title { font-size: clamp(1rem, 0.95rem + 0.3vw, 1.2rem); }
-.dcard-text { font-size: 0.97rem; line-height: 1.45; color: var(--d-onimg-muted); max-width: 30rem; }
-.dcard-count { font-size: 0.85rem; font-weight: 400; letter-spacing: 0.04em; color: #d8b773; }
-.dcard-nophoto .dcard-count { color: var(--d-accent); }
-.dcard-arrow { position: absolute; right: clamp(1rem, 0.8rem + 1vw, 1.5rem); bottom: clamp(1rem, 0.8rem + 1vw, 1.6rem); display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; border: 1px solid rgb(244 239 230 / 0.55); color: var(--d-onimg); font-size: 1.1rem; transition: transform var(--d-dur) var(--d-ease), background-color var(--d-dur-fast) var(--d-ease), border-color var(--d-dur-fast) var(--d-ease); }
-.dcard:hover .dcard-arrow, .dcard:focus-visible .dcard-arrow { transform: translateX(5px); background: #c5a059; border-color: #c5a059; color: #0c0d0e; }
-.dcard-nophoto .dcard-arrow { border-color: var(--d-line-strong); color: var(--d-text); }
-/* Тясна карта (кухни, продукти, видове ястия на таблет и телефон): стрелката е в горния ъгъл, а заглавието заема цялата ширина –
-   дългите имена („Индонезийска“) не излизат от картата и не опират в стрелката */
-.dcard { container-type: inline-size; }
-@container (max-width: 15rem) {
-  .dcard .dcard-body { padding: 1rem; }
-  .dcard .dcard-title { font-size: clamp(0.95rem, 10cqi, 1.2rem); }
-  .dcard .dcard-arrow { top: 0.75rem; right: 0.75rem; bottom: auto; width: 2rem; height: 2rem; }
-  .dcard:where(:not(.dcard-nophoto)) .dcard-arrow { background: rgb(12 13 14 / 0.55); }
-}
+.dcard-text { font-size: 0.97rem; line-height: 1.5; color: var(--d-muted); max-width: 44rem; }
+.dcard-count { font-size: 0.85rem; font-weight: 400; color: var(--copper); font-variant-numeric: tabular-nums; }
+.dcard-arrow { padding-top: 0.8rem; color: var(--d-accent); font-size: 1.1rem; line-height: 1.3; transition: transform var(--dur-base) var(--d-ease); }
+.dcard:hover .dcard-arrow, .dcard:focus-visible .dcard-arrow { transform: translateX(var(--nudge)); }
+/* Тясна карта (кухни, продукти на телефон): без стрелка, за да заема името цялата ширина */
+@media (max-width: 39.99rem) { .dcard:not(.dcard-xl) { grid-template-columns: minmax(0, 1fr); } .dcard:not(.dcard-xl) .dcard-arrow { display: none; } }
 
 /* ---------- Двойка плочки ---------- */
 .dsig { display: grid; gap: var(--d-gap-lg); grid-template-columns: minmax(0, 1fr); }
-.dsig .dcard { min-height: clamp(18rem, 12rem + 24vw, 34rem); }
 /* Двете водещи линии: име на линията и връзка към всички, под тях рецепта, която се сменя всеки час */
 .dline { display: grid; grid-template-rows: auto 1fr; gap: 1rem; min-width: 0; }
-.dline-head h3 { margin: 0 0 0.25rem; font-size: clamp(1.5rem, 1.3rem + 0.8vw, 2rem); font-weight: 400; line-height: 1.15; }
+.dline-head h3 { margin: 0 0 0.25rem; font-size: clamp(1.4rem, 1.25rem + 0.7vw, 1.85rem); font-weight: 400; line-height: 1.15; }
 .dline-head p { margin: 0; color: var(--d-muted); line-height: 1.5; }
 .dline .dhour, .dline .dhour > li { min-width: 0; }
 .dline .dhour > li { height: 100%; }
@@ -80,15 +51,11 @@
 /* „Коледна трапеза“: една рецепта, която се сменя всеки час */
 .dhour { transition: opacity 300ms var(--d-ease); }
 .dhour.is-swapping { opacity: 0; }
-.dhour .dcard { min-height: clamp(22rem, 14rem + 24vw, 34rem); }
-.dhour .dcard-text { max-width: 44rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; }
+.dhour .dcard { grid-template-rows: auto 1fr; }
+.dhour .dcard-media .photo { aspect-ratio: 5 / 4; }
+.dhour .dcard-title { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+.dhour .dcard-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; line-clamp: 4; overflow: hidden; }
 @media (min-width: 40rem) { .dsig { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-.disc .dcard { color: var(--d-onimg); }
-.disc .dcard-nophoto { color: var(--d-text); }
+.disc .dcard { color: var(--d-text); }
 .disc .dlink { color: var(--d-accent); }
-@media (prefers-reduced-motion: reduce) {
-  .dcard * { animation: none !important; transition: none !important; }
-  .dcard:hover .dcard-media .photo picture img, .dcard:focus-visible .dcard-media .photo picture img { transform: none; }
-}
-@media (forced-colors: active) { .dcard::after { display: none; } .dcard-body { background: Canvas; color: CanvasText; } }

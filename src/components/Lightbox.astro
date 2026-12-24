@@ -4,6 +4,7 @@
 ---
 <script>
   import { tc } from '../i18n/client';
+  import { motionMode } from '../scripts/motion-pref';
   type Item = { el: HTMLAnchorElement; key: string };
 
   const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('a[data-lightbox]'));
@@ -47,16 +48,19 @@
     count = dialog.querySelector('.lb-count')!;
     prevBtn = dialog.querySelector('.lb-prev')!;
     nextBtn = dialog.querySelector('.lb-next')!;
-    dialog.querySelector('.lb-close')!.addEventListener('click', () => dialog!.close());
+    dialog.querySelector('.lb-close')!.addEventListener('click', () => leave());
     prevBtn.addEventListener('click', () => show(current - 1));
     nextBtn.addEventListener('click', () => show(current + 1));
     // клик върху тъмния фон затваря
     dialog.addEventListener('click', (e) => {
       const t = e.target as HTMLElement;
-      if (t === dialog || t.classList.contains('lb-stage') || t.classList.contains('lb-picture')) dialog!.close();
+      if (t === dialog || t.classList.contains('lb-stage') || t.classList.contains('lb-picture')) leave();
     });
+    dialog.addEventListener('cancel', (e) => { e.preventDefault(); leave(); }); // Escape
     dialog.addEventListener('close', () => {
       document.documentElement.classList.remove('lb-open');
+      dialog!.classList.remove('is-closing');
+      moving?.cancel(); moving = null;
       stage.replaceChildren();
       opener?.focus();
     });
@@ -106,9 +110,15 @@
   }
 
   function show(i: number) {
+    if (dialog?.classList.contains('is-closing')) return;
     current = (i + items.length) % items.length;
     const el = items[current].el;
-    stage.replaceChildren(pictureFor(el));
+    moving?.cancel(); moving = null;
+    const frame = document.createElement('span'); // дискретна линия по ръба, без паспарту: снимката е възможно най-голяма
+    frame.className = 'frame frame-full'; frame.dataset.frame = 'full';
+    if (el.dataset.w && el.dataset.h) frame.style.setProperty('--ar', String(Number(el.dataset.w) / Number(el.dataset.h)));
+    frame.append(pictureFor(el));
+    stage.replaceChildren(frame);
     const text = el.dataset.caption || el.dataset.alt || '';
     caption.textContent = text;
     count.textContent = tc('lightbox.count', { n: current + 1, total: items.length });
@@ -117,12 +127,60 @@
     preload(current + 1); preload(current - 1);
   }
 
+  // ---- Разгръщане от миниатюрата и връщане към нея ----
+  let moving: Animation | null = null;
+  const EASE = 'cubic-bezier(0.22, 0.8, 0.24, 1)';
+  /** Снимката на същия кадър в страницата, ако се вижда (след прелистване вътре може да е друга) */
+  function thumbRect(): DOMRect | null {
+    const key = items[current].key;
+    const from = [opener, ...links.filter((a) => (a.dataset.key ?? a.href) === key)].find((a) => {
+      if (!a || ((a as HTMLAnchorElement).dataset.key ?? (a as HTMLAnchorElement).href) !== key) return false;
+      const r = a.getBoundingClientRect();
+      return r.width > 0 && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth;
+    });
+    return (from?.querySelector('.photo') ?? from)?.getBoundingClientRect() ?? null;
+  }
+  /** Кадърът се движи само с transform; изрязването изравнява различните пропорции. Без видима миниатюра – кратко избледняване. */
+  function zoom(back: boolean): Animation | null {
+    const mode = motionMode();
+    const el = stage.firstElementChild as HTMLElement | null;
+    if (!el || mode === 'off' || !el.animate) return null;
+    const b = el.getBoundingClientRect();
+    const a = mode === 'full' ? thumbRect() : null;
+    let hidden: Keyframe = { opacity: 0 }, shown: Keyframe = { opacity: 1 };
+    if (a && b.width > 40 && b.height > 40) {
+      const k = Math.max(a.width / b.width, a.height / b.height);
+      const cx = Math.max(0, (b.width - a.width / k) / 2), cy = Math.max(0, (b.height - a.height / k) / 2);
+      hidden = { transform: `translate(${a.left + a.width / 2 - (b.left + b.width / 2)}px, ${a.top + a.height / 2 - (b.top + b.height / 2)}px) scale(${k})`, clipPath: `inset(${cy}px ${cx}px)` };
+      shown = { transform: 'none', clipPath: 'inset(0px)' };
+    }
+    return el.animate(back ? [shown, hidden] : [hidden, shown], { duration: mode === 'full' ? (back ? 220 : 280) : 140, easing: EASE, fill: back ? 'forwards' : 'none' });
+  }
+
   function open(index: number, from: HTMLElement) {
     if (!dialog) build();
     opener = from;
     show(index);
     document.documentElement.classList.add('lb-open');
     if (!dialog!.open) dialog!.showModal();
+    // Докато голямата снимка се тегли, под нея е тази от страницата – разгръщането не тръгва от празно
+    const small = from.querySelector<HTMLImageElement>('picture img');
+    const big = stage.querySelector('img');
+    if (small?.currentSrc && big && !big.complete) {
+      big.style.backgroundImage = `url("${small.currentSrc}")`; big.style.backgroundSize = 'cover'; big.style.backgroundPosition = 'center';
+      big.addEventListener('load', () => { big.style.backgroundImage = ''; }, { once: true });
+    }
+    moving = zoom(false);
+  }
+
+  function leave() {
+    if (!dialog?.open || dialog.classList.contains('is-closing')) return;
+    dialog.classList.add('is-closing');
+    moving?.cancel();
+    const anim = zoom(true);
+    if (!anim) { dialog.close(); return; }
+    moving = anim;
+    anim.onfinish = anim.oncancel = () => { if (moving === anim) dialog!.close(); };
   }
 
   for (const el of links) {

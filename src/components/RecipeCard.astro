@@ -4,7 +4,7 @@ import { getCoverPhoto } from '../lib/recipes';
 import { formatMinutes, href, norm, t, type Locale } from '../i18n';
 import Photo from './Photo.astro';
 interface Props { recipe: Recipe; locale: Locale; eager?: boolean; level?: 2 | 3; filterable?: boolean; sizes?: string }
-const { recipe, locale, eager = false, level = 3, filterable = false, sizes = '(min-width: 960px) 360px, (min-width: 600px) 45vw, 100vw' } = Astro.props;
+const { recipe, locale, eager = false, level = 3, filterable = false, sizes = '(min-width: 1280px) 300px, (min-width: 960px) 30vw, (min-width: 600px) 45vw, calc(100vw - 44px)' } = Astro.props;
 const Heading = level === 2 ? 'h2' : 'h3';
 const cover = await getCoverPhoto(recipe);
 const d = recipe.data;
