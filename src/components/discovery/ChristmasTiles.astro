@@ -1,0 +1,31 @@
+---
+// Стиловете (src/styles/dcards.css) се зареждат от страницата, не оттук: в „Категории“ са вътре в discovery.css и втори път, след него, биха сменили цветовете на връзките.
+// Плочките „Международна“ и „Българска коледна трапеза“: име, текст, връзка към всички и една рецепта, която се сменя на 30 минути.
+// „Категории“: всички рецепти са в HTML-а (src/scripts/christmas-table-rotation.ts показва тази за момента).
+// Начална (single): само рецептата от сглобяването; src/scripts/type-rotation.ts я сменя с данни от christmas-tables.json.
+import DCard from './DCard.astro';
+import { TILE_SIZES } from '../../lib/bulgarian-christmas';
+import type { getChristmasTiles } from '../../lib/christmas-tiles';
+import { href, t, type Locale, type UiKey } from '../../i18n';
+
+interface Props { locale: Locale; tiles: Awaited<ReturnType<typeof getChristmasTiles>>; single?: boolean }
+const { locale, tiles, single = false } = Astro.props;
+---
+<ul class="dsig" data-reveal-group>
+  {tiles.map((x) => {
+    const title = t(locale, `${x.key}.title` as UiKey), all = `${t(locale, 'disc.col.all')} (${x.n})`;
+    const cards = single ? x.cards.filter((c) => c.visible) : x.cards;
+    return (
+      <li class="dline">
+        <div class="dline-head">
+          <h3>{title}</h3>
+          <p>{t(locale, `${x.key}.lead` as UiKey)}</p>
+          <a class="dlink" href={href(locale, x.key)} aria-label={`${title}: ${all}`}>{all}<span class="btn-arrow" aria-hidden="true">→</span></a>
+        </div>
+        <ul class="dhour" {...(single ? { 'data-xmas-tile': x.key, 'data-recipe-id': cards[0].recipe.id } : { 'data-xmas-table-rotation': '' })}>
+          {cards.map((c) => <li data-pos={c.pos} hidden={!c.visible}><DCard locale={locale} size="xl" href={href(locale, 'recipes', c.recipe.id)} title={c.recipe.data.title} text={c.recipe.data.description} photo={c.photo} sizes={TILE_SIZES} widths={[800, 1120]} /></li>)}
+        </ul>
+      </li>
+    );
+  })}
+</ul>

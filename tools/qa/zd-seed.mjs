@@ -34,3 +34,5 @@ if (!ctx.db.get('SELECT 1 AS x FROM comments LIMIT 1')) {
 }
 console.log('Роли:', ctx.db.all('SELECT email, role, can_publish FROM admin_users').map((u) => `${u.email.split('@')[0]}=${u.role}${u.can_publish ? '+pub' : ''}`).join(', '));
 console.log('Коментари:', ctx.db.get('SELECT COUNT(*) AS n FROM comments').n, 'оценки:', ctx.db.get('SELECT COUNT(*) AS n FROM ratings').n);
+// дълъг списък за прелистването: само при QA_LONG_LIST=1 (другите сценарии броят коментарите на страницата)
+if (process.env.QA_LONG_LIST && !ctx.db.get("SELECT 1 AS x FROM comments WHERE recipe_slug = 'qa-big' LIMIT 1")) for (let i = 1; i <= 25; i++) ctx.db.run("INSERT INTO comments (recipe_slug, author_name, body, status, body_hash, created_at, updated_at) VALUES ('qa-big', ?, ?, 'rejected', ?, ?, ?)", `Гост ${i}`, `Синтетичен дълъг списък ${i}`, `qa-long-${i}`, Date.now() - i * 1000, Date.now() - i * 1000);

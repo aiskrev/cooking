@@ -1,0 +1,28 @@
+# Изолиран набор за run-e2e.sh: собствени томове (името на проекта), собствен порт, копие на няколко рецепти. Нищо общо с локалната инсталация „recipes“.
+services:
+  web:
+    ports: !override ["127.0.0.1:${E2E_PORT:?}:8080"]
+    restart: "no"
+  cms:
+    image: ${E2E_CMS_IMAGE:?}
+    user: root
+    volumes: !override
+      - cms-data:/data
+      - releases:/releases
+      - astro-cache:/app/node_modules/.astro
+      - ${E2E_CONTENT:?}:/app/src/content/recipes
+      - ./cms:/app/cms:ro
+      - ./src/lib:/app/src/lib:ro
+      - ./scripts:/app/scripts:ro
+    environment:
+      SITE_URL: http://localhost:8080
+      CMS_COOKIE_SECURE: "0"
+      MAIL_TRANSPORT: outbox
+    restart: "no"
+  qa-local:
+    image: ${E2E_QA_IMAGE:?}
+    environment: { QA_ISOLATED: "1" }
+    volumes: !override
+      - ${E2E_OUT:?}:/out
+      - ./tools/qa:/qa/t:ro
+      - cms-data:/cmsdata:ro

@@ -2,7 +2,7 @@
 // и коя е водещата в даден момент. Чиста логика без зависимости от страницата – ползва се при сглобяването
 // (ChristmasTablePage.astro), в браузъра (src/scripts/christmas-table-rotation.ts) и в тестовете.
 // Водещата рецепта се сменя на всеки 30 минути по UTC: позиция = floor(unix секунди / 1800) mod N, по постоянен ред.
-// Смяната засяга само тази секция – началната страница и „Категории“ имат свои отделни ротации.
+// Плочките в „Категории“ и на началната страница показват същата рецепта в същия момент (src/lib/christmas-tiles.ts).
 import { indexForSlot, nextBoundary, orderIds, slotAt } from './hero-rotation.ts';
 import { isChristmas } from './christmas.ts';
 
@@ -11,6 +11,8 @@ export const BG_XMAS_TAG = 'българска коледна трапеза';
 /** През колко минути се сменя водещата рецепта. Единственото място с това число. */
 export const BG_XMAS_INTERVAL_MINUTES = 30;
 export const BG_XMAS_INTERVAL_MS = BG_XMAS_INTERVAL_MINUTES * 60_000;
+/** Ширина на снимката в плочките „Коледна трапеза“ („Категории“ и началната). */
+export const TILE_SIZES = '(min-width: 64rem) 50vw, 100vw';
 /** Постоянен ключ за подредбата: смяната му разбърква реда (без да се сменя наборът). */
 export const BG_XMAS_SEED = 'bg-xmas-v1';
 

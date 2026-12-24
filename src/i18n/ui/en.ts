@@ -167,8 +167,6 @@ export const en: Record<UiKey, string> = {
   'intlxmas.now': 'On the table now',
   'intlxmas.all': 'All recipes from the international Christmas table',
   'intlxmas.empty': 'Recipes are coming soon.',
-  'home.bgxmas.text': 'Meatless dishes for Christmas Eve and a festive table for Christmas Day.',
-  'home.bgxmas.link': 'Go to the Bulgarian Christmas table',
   'disc.col.open': 'View recipes',
   'disc.col.all': 'All recipes',
   'disc.dish.heading': 'Dish type',

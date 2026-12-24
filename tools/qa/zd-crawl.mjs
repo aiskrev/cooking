@@ -27,8 +27,8 @@ const describe = (page, scope) => page.$$eval(CONTROLS, (els, scope) => els.map(
   const lab = el.labels?.[0]?.textContent;
   return {
     i, tag: el.tagName.toLowerCase(), type: el.getAttribute('type') || '', data, id: el.id || '', href: el.getAttribute('href'),
-    label: (el.getAttribute('aria-label') || (['INPUT', 'SELECT', 'TEXTAREA'].includes(el.tagName) ? lab || el.name || el.placeholder : el.innerText) || el.title || el.value || '').replace(/\s+/g, ' ').trim().slice(0, 80),
-    disabled: !!el.disabled || el.getAttribute('aria-disabled') === 'true', title: el.title || '', visible: el.checkVisibility ? el.checkVisibility() : !!el.getClientRects().length,
+    label: (el.getAttribute('aria-label') || (['INPUT', 'SELECT', 'TEXTAREA'].includes(el.tagName) ? lab || el.name || el.placeholder : el.innerText || el.textContent) || el.title || el.value || '').replace(/\s+/g, ' ').trim().slice(0, 80),
+    disabled: el.matches(':disabled') || el.getAttribute('aria-disabled') === 'true', title: el.title || '', visible: el.checkVisibility ? el.checkVisibility() : !!el.getClientRects().length,
     cls: el.className?.toString?.().slice(0, 60) || '', pressed: el.getAttribute('aria-pressed') === 'true',
   };
 }).filter(Boolean), scope);
@@ -56,6 +56,9 @@ async function open(path) {
   page.problems.length = 0;
   const res = await page.goto(BASE + path, { waitUntil: 'load' }).catch((e) => ({ status: () => 0, err: e.message }));
   await settle();
+  // предишно натискане е оставило местна чернова: въпросът „Да се върнат ли?“ закрива страницата – отговаря се с „Отказ“ и се отбелязва
+  const ask = page.locator('dialog[open]', { hasText: /незаписани промени|автозапис/ });
+  if (await ask.count()) { await ask.getByRole('button', { name: 'Отказ' }).click(); result.draftPrompts = (result.draftPrompts ?? 0) + 1; await settle(); }
   return res?.status() ?? 200;
 }
 

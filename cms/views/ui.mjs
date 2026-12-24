@@ -138,8 +138,8 @@ export function stars(avg) {
   return `<span class="stars" aria-hidden="true">${'★'.repeat(full)}${'☆'.repeat(5 - full)}</span>`;
 }
 
-/** Таблица от редове; празно състояние, когато няма данни. */
-export function table(headers, rows, empty = 'Няма данни.') {
+/** Таблица от редове; празно състояние, когато няма данни. `label` е името за екранни четци; задава се, когато в страницата има таблици с еднакви колони. */
+export function table(headers, rows, empty = 'Няма данни.', label = headers.filter((h) => !h.startsWith('~')).join(', ')) {
   if (!rows.length) return `<div class="empty">${esc(empty)}</div>`;
-  return `<div class="tablewrap" tabindex="0" role="region" aria-label="Таблица (превърта се настрани)"><table><thead><tr>${headers.map((h) => (h.startsWith('~') ? `<th scope="col"><span class="sr-only">${esc(h.slice(1))}</span></th>` : `<th scope="col">${esc(h)}</th>`)).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  return `<div class="tablewrap" tabindex="0" role="region" aria-label="Таблица: ${esc(label)} (превърта се настрани)"><table><thead><tr>${headers.map((h) => (h.startsWith('~') ? `<th scope="col"><span class="sr-only">${esc(h.slice(1))}</span></th>` : `<th scope="col">${esc(h)}</th>`)).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 }

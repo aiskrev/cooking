@@ -16,7 +16,7 @@ export async function api(url, { method = 'POST', json, form, signal, keepOn401 
   let data = null;
   try { data = await res.json(); } catch { /* не е JSON */ }
   // keepOn401: страницата остава (незаписаните промени не се губят), а извикващият показва как да се влезе отново
-  if (res.status === 401) { if (!keepOn401) location.href = '/admin/login?next=' + encodeURIComponent(location.pathname); throw new ApiError('Сесията е изтекла.', data, 401); }
+  if (res.status === 401) { if (!keepOn401) location.href = '/admin/login?next=' + encodeURIComponent(location.pathname + location.search); throw new ApiError('Сесията е изтекла.', data, 401); }
   if (!res.ok) throw new ApiError(data?.error || `Грешка ${res.status}`, data, res.status);
   return data;
 }
@@ -85,7 +85,7 @@ document.addEventListener('click', async (e) => {
   b.disabled = true;
   try {
     const data = await api(b.dataset.api, { json: b.dataset.body ? JSON.parse(b.dataset.body) : {} });
-    toast(data?.name ? `Копието е създадено: ${data.name}` : 'Готово.');
+    toast(data?.message ?? (data?.name ? `Копието е създадено: ${data.name}` : 'Готово.'));
     if (!b.hasAttribute('data-no-reload')) setTimeout(() => location.reload(), 500);
   } catch (err) { toast(err.message, true); }
   finally { b.disabled = false; }
@@ -116,8 +116,9 @@ document.addEventListener('submit', async (e) => {
   const f = e.target.closest('[data-reply-form]');
   if (!f) return;
   e.preventDefault();
+  const btn = f.querySelector('[type=submit]'); if (btn?.disabled) return; if (btn) btn.disabled = true;
   try { await api(`/admin/api/comments/${f.dataset.replyForm}/reply`, { json: { body: f.querySelector('textarea').value } }); toast('Отговорът е публикуван.'); setTimeout(() => location.reload(), 500); }
-  catch (err) { toast(err.message, true); }
+  catch (err) { toast(err.message, true); if (btn) btn.disabled = false; }
 });
 
 // ---- Преименуване на категории/етикети ----
@@ -138,6 +139,7 @@ if (box) {
   const stages = ['проверка на рецептите', 'сглобяване на сайта', 'индекс за търсене', 'проверка на връзките', 'проверка на структурираните данни', 'проверка на снимките', 'проверка на защитата на снимките', 'проверка на премахнатите рецепти', 'включване'];
   let timer;
   const poll = async () => {
+    clearTimeout(timer); // една верига, и когато следенето е пуснато отново
     try {
       const r = await api('/admin/api/publish/status', { method: 'GET' });
       if (!r.job) return;
@@ -158,7 +160,10 @@ if (box) {
         if (startBtn) startBtn.disabled = false;
         sessionStorage.removeItem('publishWatching');
       }
-    } catch (err) { stage.textContent = err.message; }
+    } catch (err) { // кратко прекъсване не спира следенето; при изтекла сесия или отказ няма смисъл да се повтаря
+      stage.textContent = err.message;
+      if (!err.status || err.status >= 500) { stage.textContent += ' Нов опит след малко…'; timer = setTimeout(poll, 5000); }
+    }
   };
   startBtn?.addEventListener('click', async () => {
     let scope = 'Да се сглоби и публикува ли новата версия на сайта?';
