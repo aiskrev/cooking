@@ -63,7 +63,9 @@ for (const scheme of ['light', 'dark']) {
   for (let i = 0; i < 3; i++) { await page.keyboard.press('Tab'); order.push(await page.evaluate(() => document.activeElement.id || document.activeElement.tagName)); }
   expect(order.join() === 'email,password,BUTTON' || order.join() === 'password,BUTTON,BODY' || order[0] === 'password' || order[0] === 'email', `Вход: ред на табулация (${order.join(' → ')})`);
   await page.goto(BASE + '/bg/recepti/kartofena-yahniya/'); await page.waitForSelector('[data-community]'); await page.waitForTimeout(800);
-  await page.locator('[data-score="1"]').focus();
+  // без профил бутоните са скрити (оценка дава само влязъл потребител) – показват се тук, за да се провери самият вид на фокуса
+  await page.evaluate(() => { document.querySelector('[data-star-input]').hidden = false; });
+  await page.locator('[data-score="1"]').focus(); await page.keyboard.press('Tab'); await page.keyboard.press('Shift+Tab'); // фокус, получен от клавиатурата (:focus-visible)
   const ring = await page.locator('[data-score="1"]').evaluate((b) => { const s = getComputedStyle(b); return `${s.outlineStyle} ${s.outlineWidth}`; });
   expect(!/^none/.test(ring) && !/ 0px$/.test(ring), `Бутоните за оценка имат видим фокус (${ring})`);
   const names = await page.locator('[data-score]').evaluateAll((b) => b.map((x) => x.getAttribute('aria-label')));

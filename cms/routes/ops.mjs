@@ -27,7 +27,7 @@ export function registerOps(app, ctx) {
   const who = (c) => c.get('user');
   const json = async (c) => { try { return await c.req.json(); } catch { return null; } };
   const bar = (n, max) => `<span class="bar" style="display:inline-block;height:.6rem;width:${max ? Math.max(2, Math.round(160 * n / max)) : 0}px;background:var(--gold,#b8913f);border-radius:3px" aria-hidden="true"></span>`;
-  const barTable = (title, rows, label = 'Рецепти') => { const max = Math.max(1, ...rows.map((r) => r.count)); return `<section class="card"><h2>${esc(title)}</h2>${table([title.split(' ').pop(), label, '~Диаграма'], rows.map((r) => [esc(r.name), r.count, bar(r.count, max)]), 'Няма данни.')}</section>`; };
+  const barTable = (title, rows, label = 'Рецепти') => { const max = Math.max(1, ...rows.map((r) => r.count)); return `<section class="card"><h2>${esc(title)}</h2>${table([title.split(' ').pop(), label, '~Диаграма'], rows.map((r) => [esc(r.name), r.count, bar(r.count, max)]), 'Няма данни.', title)}</section>`; };
   const list = (rows, empty) => (rows.length ? `<ul>${rows.slice(0, 40).map((r) => `<li><a href="/admin/recipes/${esc(r.slug)}/edit">${esc(r.title)}</a></li>`).join('')}</ul>${rows.length > 40 ? `<p class="muted small">… и още ${rows.length - 40}</p>` : ''}` : `<p class="muted">${esc(empty)}</p>`);
 
   // ---------- Справки ----------

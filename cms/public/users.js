@@ -2,13 +2,13 @@
 import { api, toast, confirmDialog, promptDialog } from '/admin/assets/admin.js';
 
 const reload = () => setTimeout(() => location.reload(), 500);
-const post = async (url, json, ok) => { try { await api(url, { json }); toast(ok); reload(); } catch (e) { toast(e.message, true); } };
+const post = async (url, json, ok, back) => { try { await api(url, { json }); toast(ok); reload(); } catch (e) { back?.(); toast(e.message, true); } };
 
 document.addEventListener('change', (e) => {
   const sel = e.target.closest('[data-user-role]');
-  if (sel) post(`/admin/api/users/${sel.dataset.userRole}`, { role: sel.value }, 'Ролята е променена. Потребителят трябва да влезе отново.');
+  if (sel) post(`/admin/api/users/${sel.dataset.userRole}`, { role: sel.value }, 'Ролята е променена. Потребителят трябва да влезе отново.', () => { for (const o of sel.options) o.selected = o.defaultSelected; });
   const chk = e.target.closest('[data-user-publish]');
-  if (chk) post(`/admin/api/users/${chk.dataset.userPublish}`, { can_publish: chk.checked }, chk.checked ? 'Правото за публикуване е дадено.' : 'Правото за публикуване е отнето.');
+  if (chk) post(`/admin/api/users/${chk.dataset.userPublish}`, { can_publish: chk.checked }, chk.checked ? 'Правото за публикуване е дадено.' : 'Правото за публикуване е отнето.', () => { chk.checked = chk.defaultChecked; });
 });
 document.addEventListener('click', async (e) => {
   const t = e.target.closest('[data-user-toggle]');

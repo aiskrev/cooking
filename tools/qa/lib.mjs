@@ -1,6 +1,7 @@
 // Общи помощници за браузърните тестове: резултати, влизане в администрацията, генериране на тестови снимки (без външни файлове).
 import { chromium } from 'playwright-core';
 import zlib from 'node:zlib';
+import { instrument } from './ledger.mjs';
 
 export const BASE = process.env.BASE || 'http://localhost:8080';
 export const EMAIL = process.env.E2E_ADMIN_EMAIL || '';
@@ -27,8 +28,20 @@ export function summary(title) {
 }
 export const expect = (cond, msg) => log(!!cond, msg);
 
+// Сценариите променят данни, публикуват и възстановяват копия: позволени са само тестови адреси, никога порт 8080 (локалната инсталация) или истински домейн.
+export function assertTestHost(base, allowed = process.env.QA_ALLOW_HOST || '') {
+  const u = new URL(base);
+  const inside = u.hostname === 'localhost' && u.port === '8080' && process.env.QA_ISOLATED === '1'; // мрежата на изолирания набор (run-e2e.sh)
+  const net = u.hostname === 'cms' && u.port === '3000'; // собствена мрежа на Docker (run-v5-*.sh)
+  const test = ['localhost', '127.0.0.1', 'host.docker.internal'].includes(u.hostname) && u.port !== '8080';
+  if (!inside && !net && !test && u.host !== allowed) throw new Error(`отказ: ${u.host} не е изолирана тестова среда (QA_ALLOW_HOST=${u.host} за съзнателно изключение само за четене)`);
+}
 export async function launch() {
-  return chromium.launch({ executablePath: '/usr/bin/chromium', args: ['--no-sandbox'] });
+  assertTestHost(BASE);
+  const browser = await chromium.launch({ executablePath: '/usr/bin/chromium', args: ['--no-sandbox'] });
+  const make = browser.newContext.bind(browser);
+  browser.newContext = async (o) => instrument(await make(o)); // дневник на натисканията за всички сценарии
+  return browser;
 }
 
 /** Нов контекст със събиране на грешки от конзолата и неуспешни заявки. */
@@ -38,6 +51,10 @@ export async function newPage(browser, opts = {}) {
   // Известието за бисквитките е закрепено долу и може да закрива бутони: в тестовете е „видяно“, освен ако тестът проверява самото известие.
   if (!cookieNotice) await ctx.addInitScript(() => { try { localStorage.setItem('cookie-notice-v2', new Date().toISOString().slice(0, 10)); } catch { /* */ } });
   const page = await ctx.newPage();
+  // Администрацията се презарежда сама след някои записи. Ако тестът отваря страница точно тогава, браузърът прекъсва едното отваряне:
+  // повтаря се веднъж и се отбелязва в журнала. Всяка друга грешка при отваряне остава грешка.
+  const go = page.goto.bind(page);
+  page.goto = async (url, o) => { try { return await go(url, o); } catch (e) { if (!/interrupted by another navigation|ERR_ABORTED/.test(e.message)) throw e; console.log(`  (повторно отваряне: ${url})`); await page.waitForLoadState('load').catch(() => {}); return go(url, o); } };
   page.problems = [];
   page.on('console', (m) => { if (['error', 'warning'].includes(m.type())) page.problems.push(`${m.type()}: ${m.text()}`); });
   page.on('pageerror', (e) => page.problems.push('pageerror: ' + e.message));

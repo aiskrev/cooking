@@ -56,7 +56,7 @@ try {
   await page.click('#save-btn'); // при нова рецепта страницата се пренасочва веднага
   await page.waitForURL(new RegExp(`/admin/recipes/${SLUG}/edit`), { timeout: 15000 });
   await page.waitForSelector('#save-btn');
-  expect(true, 'нова чернова е създадена и редакторът я отваря');
+  expect((await page.getByLabel('Заглавие (на български)').inputValue()) === TITLE, 'нова чернова е създадена и редакторът я отваря');
   expect(!/(^|\n)null(\n|$)/.test(await page.locator('main').innerText()), 'в редактора няма изписано „null“');
   let d = (await data()).data;
   expect(d.publication === 'draft', 'новата рецепта е чернова');
