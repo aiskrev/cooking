@@ -15,7 +15,7 @@ const entry = (id, type) => ({
   image: { width: 1120, height: 1400, widths: [480], avif: [`/_astro/${id}.h480.avif`], webp: [`/_astro/${id}.h480.webp`] },
 });
 /** recipes: [адрес, вид, има ли превод]; tiles: плочките на всеки език като [вид, адрес]; featured: „Подбрани рецепти“ на всеки език (по подразбиране – всички). */
-function check(recipes, tiles, featured = {}) {
+function check(recipes, tiles, featured = {}, xmas = {}) { // xmas: рецептите в плочката „Българска коледна трапеза“ на всеки език
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'hero-check-'));
   const put = (f, s) => { const p = path.join(dir, f); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, s); };
   try {
@@ -29,7 +29,8 @@ function check(recipes, tiles, featured = {}) {
     for (const r of list) { for (const u of [...r.image.avif, ...r.image.webp]) put('dist' + u, 'x'); for (const l of ['bg', 'en']) put(`dist${r[l].href}index.html`, 'x'); }
     const pool = (l) => featured[l] ?? list.map((r) => r.id);
     for (const l of ['bg', 'en']) put(`dist/${l}/featured.json`, JSON.stringify({ labels: ['Вид'], rows: pool(l).map((id) => [id, 'Супи · 1 ч', 'Описание', 0]) }));
-    for (const l of ['bg', 'en']) put(`dist/${l}/index.html`, `<a href="${LINK[l]}${list[0].id}/" data-hero-card data-hero-rotation data-recipe-id="${list[0].id}">`
+    for (const l of ['bg', 'en']) put(`dist/${l}/christmas-tables.json`, JSON.stringify({ bgxmas: (xmas[l] ?? []).map((id) => [id, 'Описание']) }));
+    for (const l of ['bg', 'en']) put(`dist/${l}/index.html`, (xmas.html ?? '') + `<a href="${LINK[l]}${list[0].id}/" data-hero-card data-hero-rotation data-recipe-id="${list[0].id}">`
       + `<ul data-featured-rotation>${pool(l).slice(0, 6).map((id) => `<li data-recipe-id="${id}"></li>`).join('')}</ul>`
       + tiles[l].map(([type, id]) => `<li class="cat-tile" data-type="${type}" data-recipe-id="${id}"> <a class="cat-recipe" href="${LINK[l]}${id}/">`).join('</li>'));
     const r = spawnSync(process.execPath, [path.join(root, 'scripts/check-hero-rotation.mjs'), path.join(dir, 'dist'), '--content', path.join(dir, 'content')], { cwd: root, encoding: 'utf8' });
@@ -55,4 +56,12 @@ test('„Подбрани рецепти“: грешен списък спир�
   bad({ bg: ['supa-a', 'supa-b'], en: ['supa-b', 'supa-a'] }, /„Подбрани рецепти“ се различават/);
   bad({ bg: ['supa-a', 'supa-a'], en: ['supa-a', 'supa-a'] }, /повтарящи се рецепти/);
   bad({ bg: ['nyama'], en: ['nyama'] }, /непълен запис за nyama/);
+});
+test('„Коледна трапеза“ на началната: липсваща плочка, чужда рецепта или различен ред спира публикуването', () => {
+  const tiles = { bg: [['supi', 'supa-a']], en: [['supi', 'supa-a']] }, html = '<ul data-xmas-tile="bgxmas"></ul>', ids = ['supa-a', 'supa-b'];
+  assert.equal(check(two, tiles, {}, { bg: ids, en: ids, html }).code, 0);
+  const bad = (xmas, re) => { const r = check(two, tiles, {}, xmas); assert.equal(r.code, 1); assert.match(r.out, re); };
+  bad({ bg: ids, en: ids }, /липсва коледната плочка/);
+  bad({ bg: ids, en: ['supa-b', 'supa-a'], html }, /коледните плочки се различават/);
+  bad({ bg: ['nyama'], en: ['nyama'], html }, /непълен запис за nyama/);
 });
