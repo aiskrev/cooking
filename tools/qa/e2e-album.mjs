@@ -83,6 +83,18 @@ async function layout() {
     ok(!bad.length, `${w} px, ${lang}, ${scheme === 'dark' ? 'тъмна' : 'светла'}: 7 страници без преливане, всяка снимка в една рамка, заглавка на един ред, без удебелен текст и грешки`, bad);
     await ctx.close();
   }));
+  // Имената на кухните идват от съдържанието на сървъра: слагаме най-дългото известно във всяка карта и гледаме да не се чупи, да не излиза и да не стига до стрелката
+  await section('дълги имена', async () => {
+    const { ctx, page } = await open(P.bg.categories); const bad = [];
+    const n = await page.evaluate(() => { const t = [...document.querySelectorAll('.dcard-md .dcard-title')]; t.forEach((e) => { e.textContent = 'Южноафриканска'; }); return t.length; });
+    for (const w of [320, 344, 360, 390, 412, 500, 639, 640, 700, 768, 900, 1023, 1024, 1100, 1200, 1280, 1440, 1920, 2560]) {
+      await page.setViewportSize({ width: w, height: 900 }); await settle(page, 80);
+      const r = await page.evaluate(() => { const c = { 'скъсани': 0, 'извън картата': 0, 'до стрелката': 0, 'страница': Math.max(0, document.documentElement.scrollWidth - innerWidth) }; for (const e of document.querySelectorAll('.dcard-md .dcard-title')) { if (!e.getClientRects().length) continue; const g = document.createRange(); g.selectNodeContents(e); const b = [...g.getClientRects()], right = Math.max(...b.map((x) => x.right)), card = e.closest('.dcard'), a = card.querySelector('.dcard-arrow'); if (new Set(b.map((x) => Math.round(x.top))).size > 1) c['скъсани']++; if (right > card.getBoundingClientRect().right + 0.5) c['извън картата']++; else if (a?.getClientRects().length && right > a.getBoundingClientRect().left + 0.5) c['до стрелката']++; } return c; });
+      if (Object.values(r).some(Boolean)) bad.push(`${w}: ${JSON.stringify(r)}`);
+    }
+    ok(n && !bad.length, `„Южноафриканска“ в ${n} карти на „Категории“ се събира на един ред при 19 ширини (320–2560 px)`, bad);
+    await ctx.close();
+  });
 }
 // Останалите шаблони и рецепти с различни галерии
 async function pages() {
