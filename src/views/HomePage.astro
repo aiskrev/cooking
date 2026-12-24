@@ -1,8 +1,10 @@
 ---
+import '../styles/dcards.css';
 import Base from '../layouts/Base.astro';
 import RecipeCard from '../components/RecipeCard.astro';
 import RecipeFeature from '../components/RecipeFeature.astro';
 import CategoryTiles from '../components/CategoryTiles.astro';
+import ChristmasTiles from '../components/discovery/ChristmasTiles.astro';
 import Photo from '../components/Photo.astro';
 import HomeHeroRecipe from '../components/HomeHeroRecipe.astro';
 import { getRecipes, getCategories, getPhotos } from '../lib/recipes';
@@ -13,7 +15,7 @@ import { jsonForScript } from '../lib/text';
 import { FEATURED_SIZES, FEATURED_SIZES_LARGE, featuredWindow, traditionalPair } from '../lib/featured-rotation';
 import { getFeaturedPool, homeSections } from '../lib/featured-pool';
 import { siteText } from '../site.config';
-import { isBulgarianChristmas } from '../lib/bulgarian-christmas';
+import { getChristmasTiles } from '../lib/christmas-tiles';
 import { href, t, localeInfo, type Locale } from '../i18n';
 
 interface Props { locale: Locale }
@@ -21,8 +23,8 @@ const { locale } = Astro.props;
 const text = siteText[locale];
 const recipes = await getRecipes(locale);
 const categories = getCategories(recipes, locale);
-// Връзка към „Българска коледна трапеза“ – само когато в секцията има рецепти
-const hasBgXmas = recipes.some((r) => isBulgarianChristmas(r.bg));
+// „Коледна трапеза“: същите две плочки като в „Категории“, рецептата се сменя на всеки 30 минути (startChristmasTiles)
+const xmasTiles = await getChristmasTiles(locale, BUILD_NOW);
 // „Подбрани рецепти“: шест карти, които се сменят всеки час. Кои участват – src/lib/featured-pool.ts. В HTML-а са шестте за часа
 // на сглобяването; startFeaturedRotation (src/scripts/type-rotation.ts) ги попълва с тези за текущия час.
 const featuredPool = await getFeaturedPool(locale);
@@ -88,12 +90,10 @@ const words = text.name.split(' ');
     </section>
   )}
 
-  {hasBgXmas && (
-    <section class="section wrap" aria-labelledby="h-bgxmas">
-      <div class="section-head" data-reveal>
-        <div><h2 id="h-bgxmas" class="h-display">{t(locale, 'bgxmas.title')}</h2><p class="muted">{t(locale, 'home.bgxmas.text')}</p></div>
-        <a class="more-link" href={href(locale, 'bgxmas')}>{t(locale, 'home.bgxmas.link')} <span class="btn-arrow" aria-hidden="true">→</span></a>
-      </div>
+  {xmasTiles.length > 0 && (
+    <section class="section wrap" aria-labelledby="h-xmas">
+      <div class="section-head" data-reveal><h2 id="h-xmas" class="h-display">{t(locale, 'disc.col.xmas.title')}</h2></div>
+      <div class="disc disc-part" data-christmas-tiles data-locale={locale} data-src={`${href(locale)}christmas-tables.json`}><ChristmasTiles locale={locale} tiles={xmasTiles} single /></div>
     </section>
   )}
 
@@ -170,8 +170,9 @@ const words = text.name.split(' ');
     <p class="center-cta"><a class="btn" href={href(locale, 'recipes')}>{t(locale, 'home.allN')} <span class="btn-arrow" aria-hidden="true">→</span></a></p>
   </section>
   <script>
-    import { startFeaturedRotation, startTraditionalRotation } from '../scripts/type-rotation';
+    import { startChristmasTiles, startFeaturedRotation, startTraditionalRotation } from '../scripts/type-rotation';
     startFeaturedRotation();
     startTraditionalRotation();
+    startChristmasTiles();
   </script>
 </Base>
