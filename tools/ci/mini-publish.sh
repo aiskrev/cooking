@@ -14,4 +14,6 @@ docker run --rm -u 0 -v "$W/tools/ci:/app/tools/ci:ro" -v "$W/src/content/recipe
   for f in bg/index.html en/index.html hero-recipes.json sitemap-index.xml pagefind/pagefind.js; do [ -s "$f" ] || { echo "липсва $f"; exit 1; }; done
   # „Гарнитури“ е само на български: плочка има там и няма в английската страница
   grep -q "data-type=\"garnituri\"" bg/index.html && ! grep -q "data-type=\"garnituri\"" en/index.html || { echo "плочката за непреведената категория не е както трябва"; exit 1; }
+  # каталогът за мобилното приложение: верни отпечатъци, същите рецепти и нито един липсващ файл със снимка
+  (cd /app && node scripts/mobile/check-export.mjs /releases/current/mobile/v1 src/content/recipes --dist /releases/current)
   echo "Пробното публикуване е успешно."'

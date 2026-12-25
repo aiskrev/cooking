@@ -5,6 +5,8 @@ import { exploreItems } from '../lib/discovery';
 import { jsonForScript } from '../lib/text';
 import { MOTION_CSS, VIEW_TRANSITION_CSS } from '../lib/inline-styles.mjs';
 import { setup } from '../lib/consent/registry';
+import AppBand from '../components/AppBand.astro';
+import { appPage } from '../lib/app-page';
 import CookieNotice from '../components/consent/CookieNotice.astro';
 import ConsentManager from '../components/consent/ConsentManager.astro';
 import { locales, localeInfo, otherLocale, href, t, type Locale } from '../i18n';
@@ -70,6 +72,9 @@ switchTo[other] = switchHref;
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {/* Икона на началния екран на iPhone: на цял екран, с кратко име */}
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content={locale === 'bg' ? 'Модерна кухня' : 'Modern Cuisine'} />
     <link rel="alternate" type="application/rss+xml" title={t(locale, 'rss.title', { name: text.name })} href={`/${locale}/rss.xml`} />
     <link rel="sitemap" href="/sitemap-index.xml" />
 
@@ -185,6 +190,7 @@ switchTo[other] = switchHref;
           {[0, 1].map(() => explore.map((x) => <a href={x.href} tabindex="-1">{x.label}</a>))}
         </div>
       </div>
+      <AppBand locale={locale} />
       <div class="wrap footer-grid">
         <div class="footer-brand">
           <img src="/brand/mark-80.webp" width="44" height="44" alt="" decoding="async" loading="lazy" />
@@ -204,6 +210,7 @@ switchTo[other] = switchHref;
           <ul class="footer-links">
             <li><a href={`/${locale}/rss.xml`}>{t(locale, 'footer.rss')}</a></li>
             <li><a href="/sitemap-index.xml">{t(locale, 'footer.sitemap')}</a></li>
+            <li><a href={href(locale, 'app')}>{appPage[locale].nav}</a></li>
             <li><a href={href(locale, 'privacy')}>{t(locale, 'footer.privacyLink')}</a></li>
             <li><a href={href(locale, 'cookies')}>{t(locale, 'cookies.policy')}</a></li>
             {setup.mode === 'consent' && <li><button type="button" class="footer-btn" data-consent-open aria-haspopup="dialog" hidden>{t(locale, 'consent.settings')}</button></li>}

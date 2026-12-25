@@ -1,0 +1,39 @@
+---
+// Лентата „Рецептите на телефона ви“ в края на всяка страница (Base.astro). Android: бутонът и кодът свалят файла, но само
+// когато има публикуван подписан файл (lib/app-release.ts). iPhone: водят към упътването.
+// Без значките на App Store и Google Play: приложението не е в магазините, а правилата им ги позволяват само тогава.
+import { href, type Locale } from '../i18n';
+import { appPage } from '../lib/app-page';
+import { ANDROID_PATH, appRelease } from '../lib/app-release';
+import AppButton from './AppButton.astro';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { band, android } = appPage[locale];
+const page = href(locale, 'app');
+---
+<section class="wrap app-band" aria-labelledby="app-band-title">
+  <h2 id="app-band-title">{band.title}</h2>
+  <p class="app-lead">{band.lead}</p>
+  <div class:list={['app-cards', !appRelease && 'one']}>
+    {appRelease && (
+      <div class="app-card">
+        <img class="app-qr" src="/app/qr-android.svg" width="160" height="160" alt={band.android.qr} loading="lazy" decoding="async" />
+        <div>
+          <h3>{band.android.title}</h3>
+          <p>{band.android.text}</p>
+          <AppButton platform="android" href={ANDROID_PATH} label={band.android.button} />
+          <a class="app-how" href={`${page}#android`}>{android.stepsTitle}</a>
+        </div>
+      </div>
+    )}
+    <div class="app-card">
+      <img class="app-qr" src={`/app/qr-iphone-${locale}.svg`} width="160" height="160" alt={band.iphone.qr} loading="lazy" decoding="async" />
+      <div>
+        <h3>{band.iphone.title}</h3>
+        <p>{band.iphone.text}</p>
+        <AppButton platform="iphone" href={`${page}#iphone`} label={band.iphone.button} />
+      </div>
+    </div>
+  </div>
+</section>

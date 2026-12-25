@@ -4,11 +4,12 @@
 import Base from '../layouts/Base.astro';
 import ControllerInfo from '../components/consent/ControllerInfo.astro';
 import { formatDate, href, t, type Locale } from '../i18n';
+import { appRelease } from '../lib/app-release';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const bg = locale === 'bg';
-const updated = formatDate(locale, new Date('2026-12-16'));
+const updated = formatDate(locale, new Date(appRelease && appRelease.date > '2026-12-16' ? appRelease.date : '2026-12-16'));
 ---
 <Base locale={locale} title={t(locale, 'privacy.title')} description={t(locale, 'privacy.description')} alt={{ bg: href('bg', 'privacy'), en: href('en', 'privacy') }}>
   <article class="wrap narrow prose-page">
@@ -39,6 +40,15 @@ const updated = formatDate(locale, new Date('2026-12-16'));
         </ul>
         <p>Не искаме и не пазим телефон, адрес, дата на раждане или други данни, които не са нужни за профила.</p>
         <p>Данните получаваме от вас. Не сте длъжни да ги давате, но без имейл, име и парола не можем да създадем профил.</p>
+
+        {appRelease && (
+          <>
+            <h2 id="prilozhenie">Приложението за Android</h2>
+            <p>Приложението няма профили, реклами и проследяване. Любимите рецепти, колекциите, списъкът за пазаруване, историята и започнатото готвене се пазят само на устройството ви. Можете да ги изтриете от „Настройки“ или като премахнете приложението.</p>
+            <p>Приложението се свързва със сайта, за да вземе рецепти и снимки. Както при всяко отваряне на сайта, сървърът записва в техническия журнал IP адреса, държавата според него, вида на приложението, поискания файл, датата и часа. Любимите, списъкът и търсенето не се изпращат. Известията за таймерите се създават на самото устройство и не минават през нас.</p>
+            <p>Файлът за инсталиране се сваля от GitHub, Inc. (САЩ). При свалянето GitHub вижда IP адреса ви и обработва данните по своите правила.</p>
+          </>
+        )}
 
         <h2>Защо и колко дълго</h2>
         <ul>
@@ -108,6 +118,15 @@ const updated = formatDate(locale, new Date('2026-12-16'));
         </ul>
         <p>We do not ask for or keep your phone number, address, date of birth or any other data that the account does not need.</p>
         <p>We receive the data from you. You are not obliged to provide it, but without an email address, a name and a password we cannot create an account.</p>
+
+        {appRelease && (
+          <>
+            <h2 id="prilozhenie">The Android app</h2>
+            <p>The app has no accounts, advertising or tracking. Favourite recipes, collections, the shopping list, history and cooking in progress are kept only on your device. You can delete them in Settings or by removing the app.</p>
+            <p>The app contacts the website to get recipes and photos. As with any visit to the website, the server writes the IP address, the country it belongs to, the type of app, the requested file, and the date and time to the technical log. Favourites, the shopping list and searches are not sent. Timer notifications are created on the device and do not pass through us.</p>
+            <p>The installation file is downloaded from GitHub, Inc. (USA). GitHub then sees your IP address and processes the data under its own rules.</p>
+          </>
+        )}
 
         <h2>Why and for how long</h2>
         <ul>

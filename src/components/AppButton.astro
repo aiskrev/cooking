@@ -1,0 +1,12 @@
+---
+// Бутон на два реда („Свалете за / Android“): размерът и формата са познати от магазините, думите и знаците са наши.
+interface Props { platform: 'android' | 'iphone'; href: string; label: string[] }
+const { platform, href, label } = Astro.props;
+---
+<a class={`app-btn is-${platform}`} href={href}>
+  <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M13 21H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v7M11 5.5h2" />
+    <path d={platform === 'android' ? 'M18.5 15.5v6M15.5 18.8l3 3 3-3' : 'M18.5 15.5v6M15.5 18.5h6'} />
+  </svg>
+  <span><span class="app-btn-1">{label[0]} </span><span class="app-btn-2">{label[1]}</span></span>
+</a>
