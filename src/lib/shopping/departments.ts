@@ -43,7 +43,7 @@ export const isHeading = (bgName: string): boolean => /^\s*за .*:\s*$/i.test(b
 /** Отделът на продукта по българското му име */
 export function departmentOf(bgName: string): Department {
   const p = productOf(bgName);
-  const low = ` ${bgName.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/,\s.*$/, ' ').replace(/[„“”"]/g, '').replace(/\s+/g, ' ').trim()} `;
+  const low = ` ${bgName.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/,\s.*$/, ' ').replace(/[„“”"]/g, '').replace(/ без (?:семки|костилки|кост|кожа)(?=$|[^а-я])/g, ' ').replace(/\s+/g, ' ').trim()} `;
   const known = p && BY_KEY.get(p.key);
   if (known) return known;
   if (isHeading(bgName)) return 'other';

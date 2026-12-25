@@ -3,7 +3,8 @@
 //   • събират се само г с кг, мл с л, бройки с бройки и еднаква мярка с еднаква мярка, и само за един и същ продукт (identity.ts);
 //   • ред без число („сол на вкус“, „2–3 скилидки“) никога не влиза в сбор: показва се отделно с оригиналния си текст;
 //   • отметката помни купеното количество: ако после потрябва повече, редът показва какво остава.
-// Същите правила има списъкът в мобилното приложение (apps/mobile/src/core/shopping.ts); разликите са описани в docs/SHOPPING-LIST.md.
+// Мобилното приложение (apps/mobile/src/core/shopping.ts) събира по същите мерки, но само редове с еднакво име и закръгля всяка рецепта
+// преди сбора; каквото се събира там, се събира и тук – проверява го тестът с истинските рецепти.
 import { canonUnit, formatQty, type UnitKey } from '../kitchen/units.ts';
 import { DEPARTMENTS, departmentOf, isHeading, type Department } from './departments.ts';
 import { bgLabel, headIsPiece, identify } from './identity.ts';
