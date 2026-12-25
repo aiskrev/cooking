@@ -1,0 +1,41 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Две рецепти с общ продукт: сбор, нови порции, махане, рестарт"
+---
+- setAirplaneMode: enabled
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: add-list }, timeout: 15000 }
+- tapOn: { id: add-list }
+- extendedWaitUntil: { visible: "Добавено.*", timeout: 8000 }
+- openLink: modernkitchenpreview:///recipe/banitsa-sas-sirene
+- extendedWaitUntil: { visible: "Баница.*", timeout: 15000 }
+- tapOn: { id: add-list }
+- openLink: modernkitchenpreview:///list
+# 400 г + 400 г
+- extendedWaitUntil: { visible: "800 г готови кори за баница.*", timeout: 15000 }
+- takeScreenshot: evidence/13-sum
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: "Тиквеник.*", timeout: 15000 }
+- scrollUntilVisible: { element: { id: more }, direction: DOWN, timeout: 40000 }
+- tapOn: { id: more }
+- tapOn: { id: more }
+- scrollUntilVisible: { element: { id: list-update }, direction: DOWN, timeout: 40000 }
+- tapOn: { id: list-update }
+- openLink: modernkitchenpreview:///list
+# тиквеник за 10 (500 г) + баница за 8 (400 г)
+- extendedWaitUntil: { visible: "900 г готови кори за баница.*", timeout: 15000 }
+- stopApp
+- openLink: modernkitchenpreview:///list
+- extendedWaitUntil: { visible: "900 г готови кори за баница.*", timeout: 60000 }
+- scrollUntilVisible: { element: { id: batch-remove-tikvenik }, direction: DOWN, timeout: 40000 }
+- tapOn: { id: batch-remove-tikvenik }
+- scrollUntilVisible: { element: "400 г готови кори за баница.*", direction: UP, timeout: 40000 }
+- assertNotVisible: ".*орехови ядки.*"
+- takeScreenshot: evidence/13-removed
+# отказът от споделяне не променя списъка
+- scrollUntilVisible: { element: { id: list-share }, direction: UP, timeout: 40000 }
+- tapOn: { id: list-share }
+- back
+- extendedWaitUntil: { visible: { id: list-share }, timeout: 15000 }
+- setAirplaneMode: disabled

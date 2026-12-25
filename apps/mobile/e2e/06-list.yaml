@@ -1,0 +1,28 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Списък: свой ред, отметка, премахване и връщане"
+---
+- setAirplaneMode: enabled
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- tapOn: { id: tab-list, retryTapIfNoChange: true }
+- tapOn: { id: list-input }
+- inputText: "Salt"
+- tapOn: { id: list-add }
+- assertVisible: { id: item-Salt }
+- inputText: "Bread"
+- tapOn: { id: list-add }
+- hideKeyboard
+- tapOn: { id: item-Salt }
+- extendedWaitUntil: { visible: { id: item-Salt, checked: true }, timeout: 15000 }
+- tapOn: { id: list-bought }
+- assertNotVisible: { id: item-Salt }
+- tapOn: "Отмени"
+- assertVisible: { id: item-Salt }
+- stopApp
+- launchApp: { stopApp: false }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- tapOn: { id: tab-list, retryTapIfNoChange: true }
+- extendedWaitUntil: { visible: { id: item-Salt, checked: true }, timeout: 15000 }
+- extendedWaitUntil: { visible: { id: item-Bread }, timeout: 15000 }
+- takeScreenshot: evidence/06-list
+- setAirplaneMode: disabled

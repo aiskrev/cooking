@@ -1,0 +1,20 @@
+appId: com.aicommercestudio.recipes.preview
+name: Първо пускане без мрежа, после истинският сайт (каталогът за приложението още не е качен там)
+---
+- setAirplaneMode: enabled
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///settings
+- scrollUntilVisible: { element: { id: refresh }, direction: DOWN }
+- tapOn: { id: refresh }
+- extendedWaitUntil: { visible: { id: sync-state, text: "Няма връзка.*" }, timeout: 20000 }
+- setAirplaneMode: disabled
+- waitForAnimationToEnd: { timeout: 9000 }
+- retry:
+    maxRetries: 3
+    commands:
+      - tapOn: { id: refresh }
+      - extendedWaitUntil: { visible: { id: sync-state, text: "Сайтът още не предлага.*" }, timeout: 25000 }
+- openLink: modernkitchenpreview:///discover
+- extendedWaitUntil: { visible: { id: result-count, text: "547 рецепти" }, timeout: 15000 }
+- openLink: modernkitchenpreview:///recipe/ratatuy

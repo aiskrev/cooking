@@ -1,0 +1,16 @@
+﻿web_page,mobile_screen,source,status,offline,test
+Начало /bg/ и /en/,app/(tabs)/index.tsx,index.home + hero-rotation + featured-rotation,готово,снимките на устройството; останалото след връзка,e2e/01 17; docker/device-check.sh rotation; tests/core
+Търсене /bg/tursene/,app/(tabs)/discover.tsx,местна база SQLite FTS5,готово,пълно,e2e/04 14
+"Кухни, видове, категории, етикети",филтри в app/(tabs)/discover.tsx,index.facets,готово,пълно,e2e/04 14 17
+Рецепта /bg/recepti/<id>/,app/recipe/[id].tsx,recipes/<id>.json,готово,текст винаги; снимки след сваляне,e2e/01 02 07 09 12
+Готвене (режим на сайта),app/cook/[id].tsx,собствено копие в базата,готово,пълно,e2e/02 03 16; docker/timers-check.sh
+Рецептата в кадри,app/gallery/[id].tsx,recipe.photos,готово,след сваляне,e2e/05
+Списък /bg/spisak/,app/(tabs)/list.tsx,SQLite,готово,пълно,e2e/06 13 17
+Любими /bg/lyubimi/,app/(tabs)/kitchen.tsx,SQLite,готово; не се пренася от браузъра,пълно,e2e/02 15
+Международна и българска коледна трапеза,секция на началния екран,index.home.christmas,готово,снимките на устройството,tests/core; сверка с живия сайт
+"Вход, регистрация, профил, парола",няма,-,изключено: приложението е без профил,-,-
+"Оценки, коментари, модериране",няма,-,изключено за v1,-,-
+eBag /bg/ebag/,няма,-,изключено: няма екран и връзка,-,-
+Поверителност /bg/poveritelnost/,връзка в app/settings.tsx,сайтът,готово,иска връзка,ръчно
+RSS,няма,-,не е за телефон,-,-
+Администрация,няма,-,не е за телефон,-,-

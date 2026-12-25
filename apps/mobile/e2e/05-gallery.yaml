@@ -1,0 +1,23 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Галерия с увеличаване"
+---
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- scrollUntilVisible: { element: { id: gallery }, direction: DOWN }
+- tapOn: { id: gallery }
+- extendedWaitUntil: { visible: { id: gallery-screen }, timeout: 8000 }
+- assertVisible: { id: gallery-count, text: "Снимка 1 от.*" }
+- takeScreenshot: evidence/05-gallery
+- swipe: { direction: LEFT }
+- assertVisible: { id: gallery-count, text: "Снимка 2 от.*" }
+- doubleTapOn: { point: "50%,45%", delay: 40 }
+- takeScreenshot: evidence/05-zoom
+- swipe: { direction: LEFT }
+- assertVisible: { id: gallery-count, text: "Снимка 2 от.*" }
+- doubleTapOn: { point: "50%,45%", delay: 40 }
+- tapOn: { id: gallery-next }
+- assertVisible: { id: gallery-count, text: "Снимка 3 от.*" }
+- tapOn: { id: gallery-close }
+- assertVisible: { id: recipe }

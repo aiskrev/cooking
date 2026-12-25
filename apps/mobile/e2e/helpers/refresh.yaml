@@ -1,0 +1,6 @@
+appId: com.aicommercestudio.recipes.preview
+---
+- evalScript: ${http.get('http://localhost:8099/__mode/' + MODE)}
+- scrollUntilVisible: { element: { id: refresh }, direction: DOWN }
+- tapOn: { id: refresh }
+- extendedWaitUntil: { visible: { id: sync-state, text: "${EXPECT}" }, timeout: 40000 }

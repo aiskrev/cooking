@@ -1,0 +1,41 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Търсене: нула резултати, няколко филтъра, връщане към мястото, дълга рецепта"
+---
+- setAirplaneMode: enabled
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///discover
+- tapOn: { id: search, retryTapIfNoChange: true }
+- inputText: "zzqqxx"
+- extendedWaitUntil: { visible: "Няма рецепта с тези условия.", timeout: 10000 }
+- takeScreenshot: evidence/14-none
+- hideKeyboard
+- tapOn: { id: search-clear }
+- extendedWaitUntil: { visible: "547 рецепти", timeout: 10000 }
+- tapOn: { id: filters }
+- tapOn: "Италианска.*"
+- scrollUntilVisible: { element: "Десерти.*", direction: DOWN, timeout: 40000 }
+- tapOn: "Десерти.*"
+- tapOn: { id: filters-done }
+- extendedWaitUntil: { visible: "Филтри \\(2\\)", timeout: 10000 }
+- takeScreenshot: evidence/14-two-filters
+- tapOn: { id: filters }
+- tapOn: { id: filters-reset }
+- tapOn: { id: filters-done }
+- extendedWaitUntil: { visible: "547 рецепти", timeout: 10000 }
+# връщането от рецепта пази мястото в списъка
+- scrollUntilVisible: { element: { id: "row-.*", index: 5 }, direction: DOWN, timeout: 20000 }
+- swipe: { direction: UP }
+- swipe: { direction: UP }
+- takeScreenshot: evidence/14-place-before
+- copyTextFrom: { id: "row-.*", index: 2 }
+- tapOn: { id: "row-.*", index: 2 }
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- tapOn: { id: back }
+- extendedWaitUntil: { visible: { id: result-count }, timeout: 10000 }
+- takeScreenshot: evidence/14-place-after
+# 68 стъпки: връзка право към последната
+- openLink: modernkitchenpreview:///recipe/praznichen-zaek-s-gabi-i-chesan?step=68
+- extendedWaitUntil: { visible: { id: step-68 }, timeout: 20000 }
+- takeScreenshot: evidence/14-long
+- setAirplaneMode: disabled

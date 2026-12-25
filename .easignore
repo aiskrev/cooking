@@ -1,0 +1,22 @@
+# Към облачното компилиране (EAS) пътува само apps/mobile: без снимките, CMS-а, сайта и частните папки.
+# С този файл EAS не чете .gitignore, затова забраните се повтарят. Проверка: scripts/mobile/archive.ps1
+/*
+!/apps/
+/apps/*
+!/apps/mobile/
+.git/
+node_modules/
+.expo/
+/apps/mobile/dist/
+/apps/mobile/android/
+/apps/mobile/ios/
+/apps/mobile/artifacts/
+/apps/mobile/evidence/
+/apps/mobile/e2e/
+/apps/mobile/docker/
+.env*
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision

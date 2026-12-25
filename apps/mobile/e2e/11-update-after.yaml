@@ -1,0 +1,21 @@
+appId: com.aicommercestudio.recipes.preview
+name: "След обновяване: данните са тук, каталогът е новият"
+tags: [update]
+---
+- launchApp: { clearState: false }
+- extendedWaitUntil: { visible: { id: resume }, timeout: 90000 }
+- openLink: modernkitchenpreview:///settings
+- extendedWaitUntil: { visible: { id: catalog-info }, timeout: 15000 }
+- takeScreenshot: evidence/11-after
+- openLink: modernkitchenpreview:///list
+- extendedWaitUntil: { visible: { id: item-Bread, checked: true }, timeout: 15000 }
+- openLink: modernkitchenpreview:///kitchen
+- extendedWaitUntil: { visible: "Тиквеник.*", timeout: 15000 }
+- openLink: modernkitchenpreview:///recipe/tarator
+- extendedWaitUntil: { visible: "Таратор", timeout: 15000 }
+- scrollUntilVisible: { element: { id: offline-ready }, direction: DOWN, timeout: 40000 }
+- takeScreenshot: evidence/11-offline-kept
+- openLink: modernkitchenpreview:///kitchen
+- tapOn: { id: resume }
+- extendedWaitUntil: { visible: { id: cook-step, text: "Стъпка 2 от.*" }, timeout: 15000 }
+- setAirplaneMode: disabled

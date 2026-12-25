@@ -1,0 +1,28 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Търсене, филтри и „Какво имам вкъщи?“"
+---
+- setAirplaneMode: enabled
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- tapOn: { id: home-search }
+- tapOn: { id: search }
+- inputText: "tikvenik"
+- extendedWaitUntil: { visible: { id: row-tikvenik }, timeout: 8000 }
+- takeScreenshot: evidence/04-search
+- hideKeyboard
+- tapOn: { id: search-clear }
+- tapOn: { id: filters }
+- takeScreenshot: evidence/04-filters
+- tapOn: "Италианска.*"
+- tapOn: { id: filters-done }
+- assertVisible: { id: result-count }
+- takeScreenshot: evidence/04-filtered
+- tapOn: { id: pantry }
+- tapOn: { id: pantry-input }
+- inputText: "tikva"
+- tapOn: { id: pantry-add }
+- extendedWaitUntil: { visible: { id: pantry-count }, timeout: 8000 }
+- extendedWaitUntil: { visible: "Тиквеник.*", timeout: 8000 }
+- hideKeyboard
+- takeScreenshot: evidence/04-pantry
+- setAirplaneMode: disabled

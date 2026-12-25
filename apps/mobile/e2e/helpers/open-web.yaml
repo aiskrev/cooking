@@ -1,0 +1,7 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Докосване на „Виж на сайта“ (пуска се от docker/device-check.sh openweb)"
+---
+- openLink: modernkitchenpreview:///recipe/tarator
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 30000 }
+- scrollUntilVisible: { element: { id: open-web }, direction: DOWN, speed: 85, centerElement: true, timeout: 120000 }
+- tapOn: { id: open-web }

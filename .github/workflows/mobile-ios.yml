@@ -1,0 +1,52 @@
+# iOS в симулатор, само ръчно пускане: истинско native сглобяване, отваряне, снимки на екрана и проверка на базата.
+# Без подписи, без ключове и без качване в магазина. Файлът .app.zip е само за симулатор и не се инсталира на iPhone.
+name: Mobile iOS Simulator
+
+on:
+  workflow_dispatch:
+    inputs:
+      variant:
+        description: Вариант
+        type: choice
+        options: [preview, development, production]
+        default: preview
+      device_compile:
+        description: И компилация за истински iPhone (без подпис)
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mobile-ios
+  cancel-in-progress: false
+
+jobs:
+  simulator:
+    name: Release за симулатор
+    # Стандартната машина (безплатна за публични проекти). Не се заменя с -large или -xlarge: те са платени.
+    runs-on: macos-26
+    timeout-minutes: 75
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.5.app/Contents/Developer
+      VARIANT: ${{ inputs.variant }}
+      EXTRA: ${{ inputs.device_compile && '--device-compile' || '' }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24.24.0
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - name: Сглобяване и проба
+        run: bash scripts/mobile/ios-simulator.sh -v "$VARIANT" -o "$RUNNER_TEMP/ios" ${EXTRA:+"$EXTRA"}
+      - name: Резултати
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: mobile-ios-${{ inputs.variant }}
+          path: ${{ runner.temp }}/ios
+          retention-days: 5

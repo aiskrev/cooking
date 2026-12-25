@@ -1,0 +1,31 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Таймери: няколко, пауза, разрешение за известия"
+---
+- setAirplaneMode: disabled
+- launchApp: { clearState: true, permissions: { notifications: unset } }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///cook/tikvenik
+- extendedWaitUntil: { visible: { id: cook }, timeout: 15000 }
+- scrollUntilVisible: { element: { id: timer-custom }, direction: DOWN }
+- tapOn: { id: timer-custom }
+- tapOn: { id: name-input }
+- inputText: "9"
+- extendedWaitUntil: { visible: { id: name-save, enabled: true }, timeout: 10000 }
+- tapOn: { id: name-save }
+- extendedWaitUntil: { visible: { id: timer-allow }, timeout: 5000 }
+- takeScreenshot: evidence/03-permission-why
+- tapOn: { id: timer-allow }
+- tapOn: { text: "Allow|Разреши.*|Разрешаване", optional: true }
+- scrollUntilVisible: { element: { id: timer-running }, direction: DOWN }
+- tapOn: { id: timer-custom }
+- tapOn: { id: name-input }
+- inputText: "20"
+- extendedWaitUntil: { visible: { id: name-save, enabled: true }, timeout: 10000 }
+- tapOn: { id: name-save }
+- scrollUntilVisible: { element: { id: timer-pause, index: 1 }, direction: DOWN }
+- tapOn: { id: timer-pause, index: 1 }
+- assertVisible: { id: timer-paused }
+- takeScreenshot: evidence/03-two-timers
+- scrollUntilVisible: { element: { id: timer-exact }, direction: DOWN, timeout: 30000 }
+- takeScreenshot: evidence/03-exact
+- pressKey: Home
