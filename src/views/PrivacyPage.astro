@@ -5,11 +5,12 @@ import Base from '../layouts/Base.astro';
 import ControllerInfo from '../components/consent/ControllerInfo.astro';
 import { formatDate, href, t, type Locale } from '../i18n';
 import { ebagEnabled } from '../lib/features';
+import { appRelease } from '../lib/app-release';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const bg = locale === 'bg';
-const updated = formatDate(locale, new Date('2026-12-16'));
+const updated = formatDate(locale, new Date(appRelease && appRelease.date > '2026-12-16' ? appRelease.date : '2026-12-16'));
 ---
 <Base locale={locale} title={t(locale, 'privacy.title')} description={t(locale, 'privacy.description')} alt={{ bg: href('bg', 'privacy'), en: href('en', 'privacy') }}>
   <article class="wrap narrow prose-page">
@@ -47,6 +48,15 @@ const updated = formatDate(locale, new Date('2026-12-16'));
             <p>Когато сте влезли, списъкът ви за пазаруване (рецепти, порции, съставки и отметки) се пази и в профила ви, за да е еднакъв на всичките ви устройства.</p>
             <p>Ако сами свържете профила си в eBag, пазим шифровани кодове за достъп, датата на свързване и кой продукт сте избрали за дадена съставка. Не виждаме и не пазим паролата ви за eBag. Разрешението на eBag е общо и обхваща и профила, поръчките и адресите ви там, но сайтът чете само продукти и количката ви и я променя само след ваше потвърждение. Съдържанието на количката не се пази, освен резултатът от последното добавяне – до 24 часа, за да не се добави два пъти.</p>
             <p>На eBag изпращаме имената на съставките, които търсите, и избраните продукти и количества. От там нататък eBag обработва данните ви по своите правила. Основанието е услугата, която сте заявили (чл. 6, пар. 1, буква „б“). Можете да изключите eBag по всяко време; тогава кодовете и изборите се изтриват веднага. Същото става и при изтриване на профила.</p>
+          </>
+        )}
+
+        {appRelease && (
+          <>
+            <h2 id="prilozhenie">Приложението за Android</h2>
+            <p>Приложението няма профили, реклами и проследяване. Любимите рецепти, колекциите, списъкът за пазаруване, историята и започнатото готвене се пазят само на устройството ви. Можете да ги изтриете от „Настройки“ или като премахнете приложението.</p>
+            <p>Приложението се свързва със сайта, за да вземе рецепти и снимки. Както при всяко отваряне на сайта, сървърът записва в техническия журнал IP адреса, държавата според него, вида на приложението, поискания файл, датата и часа. Любимите, списъкът и търсенето не се изпращат. Известията за таймерите се създават на самото устройство и не минават през нас.</p>
+            <p>Файлът за инсталиране се сваля от GitHub, Inc. (САЩ). При свалянето GitHub вижда IP адреса ви и обработва данните по своите правила.</p>
           </>
         )}
 
@@ -125,6 +135,15 @@ const updated = formatDate(locale, new Date('2026-12-16'));
             <p>When you are signed in, your shopping list (recipes, servings, ingredients and ticks) is also kept in your account so that it is the same on all your devices.</p>
             <p>If you choose to connect your eBag account, we keep encrypted access codes, the date of connection and which product you chose for an ingredient. We never see or keep your eBag password. eBag’s permission is a general one and also covers your profile, orders and addresses there, but this website reads only products and your cart, and changes the cart only after you confirm. The contents of the cart are not kept, except for the result of the last addition – for up to 24 hours, so that nothing is added twice.</p>
             <p>We send eBag the names of the ingredients you look for and the products and quantities you choose. From then on eBag processes your data under its own rules. The legal basis is the service you asked for (Art. 6(1)(b)). You can disconnect eBag at any time; the codes and choices are then deleted immediately. The same happens when you delete your account.</p>
+          </>
+        )}
+
+        {appRelease && (
+          <>
+            <h2 id="prilozhenie">The Android app</h2>
+            <p>The app has no accounts, advertising or tracking. Favourite recipes, collections, the shopping list, history and cooking in progress are kept only on your device. You can delete them in Settings or by removing the app.</p>
+            <p>The app contacts the website to get recipes and photos. As with any visit to the website, the server writes the IP address, the country it belongs to, the type of app, the requested file, and the date and time to the technical log. Favourites, the shopping list and searches are not sent. Timer notifications are created on the device and do not pass through us.</p>
+            <p>The installation file is downloaded from GitHub, Inc. (USA). GitHub then sees your IP address and processes the data under its own rules.</p>
           </>
         )}
 

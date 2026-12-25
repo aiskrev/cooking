@@ -1,0 +1,17 @@
+---
+// Трайният адрес от QR кода: пренасочва към текущия файл. Отпечатан или сниман код остава верен и след нова версия.
+import { href } from '../../i18n';
+import { appRelease } from '../../lib/app-release';
+const to = appRelease?.url ?? href('bg', 'app');
+---
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta http-equiv="refresh" content={`0; url=${to}`} />
+    <title>Модерна кухня за Android</title>
+  </head>
+  <body><p><a href={to}>Свалете за Android / Download for Android</a></p><p><a href={href('bg', 'app')}>Как се инсталира</a> · <a href={href('en', 'app')} lang="en">How to install it</a></p></body>
+</html>

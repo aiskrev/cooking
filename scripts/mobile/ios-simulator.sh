@@ -8,7 +8,7 @@ set -euo pipefail
 VARIANT=preview; DEVICE=0; ROOT=$(cd "$(dirname "$0")/../.." && pwd); OUT="$ROOT/reports/mobile-ios"
 while [ $# -gt 0 ]; do case "$1" in --device-compile) DEVICE=1;; -v) VARIANT=$2; shift;; -o) OUT=$2; shift;; *) echo "непозната опция $1"; exit 2;; esac; shift; done
 [ "$(uname)" = Darwin ] || { echo "Нужен е Mac. На Windows вървят само проверките от verify.ps1."; exit 2; }
-for t in xcodebuild xcrun node npm pod python3 sqlite3; do command -v $t >/dev/null || { echo "липсва $t"; exit 2; }; done
+for t in xcodebuild xcrun node npm pod python3; do command -v $t >/dev/null || { echo "липсва $t"; exit 2; }; done
 mkdir -p "$OUT"; OUT=$(cd "$OUT" && pwd); W=$(mktemp -d "${TMPDIR:-/tmp}/moderna-ios.XXXXXX"); FAILS=0; ROWS="$OUT/ios.csv"
 printf '\xef\xbb\xbfпроверка,резултат,бележка\n' > "$ROWS"
 say() { printf '%s  %s – %s\n' "$1" "$2" "${3:-}"; printf '"%s","%s","%s"\n' "$2" "$1" "$(printf '%s' "${3:-}" | tr '"\n' "' ")" >> "$ROWS"; if [ "$1" = FAIL ]; then FAILS=$((FAILS+1)); fi; }
@@ -60,7 +60,8 @@ if not rt: sys.exit("няма iOS симулатор")
 p=[x for x in d[rt[-1]] if x["name"].startswith("iPhone")]
 pick=lambda pats:next((x for q in pats for x in p if re.search(q,x["name"])),p[0])
 for x in {y["udid"]:y for y in (pick([r"SE",r"mini",r"\de$",r"iPhone \d+$"]),pick([r"Pro Max$",r"Plus$",r"Pro$"]))}.values(): print(x["udid"],rt[-1].split(".")[-1],x["name"],sep="|")' > "$W/devices"
-sql() { sqlite3 "file:$1?mode=ro" "$2" 2>/dev/null || true; }
+# През Node, а не през sqlite3 от машината: там първа може да е програмата от Android SDK, която няма FTS5. Грешката се вижда в резултата.
+sql() { node --no-warnings -e 'try { const { DatabaseSync } = require("node:sqlite"); const r = new DatabaseSync(process.argv[1], { readOnly: true }).prepare(process.argv[2]).get(); console.log(r ? Object.values(r)[0] : ""); } catch (e) { console.log("грешка: " + e.message); }' "$1" "$2"; }
 while IFS='|' read -r U RT NAME; do
   slug=$(echo "$NAME" | tr ' ' '-'); crashes() { find ~/Library/Logs/DiagnosticReports -newer "$W/mark" -name '*.ips' -exec grep -l "$ID" {} + 2>/dev/null || true; }
   touch "$W/mark"; xcrun simctl boot "$U" 2>/dev/null || true; xcrun simctl bootstatus "$U" -b >/dev/null
@@ -75,9 +76,11 @@ while IFS='|' read -r U RT NAME; do
   DATA=$(xcrun simctl get_app_container "$U" "$ID" data); DB=$(find "$DATA" -name cooking.db | head -1)
   n=$(sql "$DB" 'SELECT count(*) FROM recipe'); rel=$(sql "$DB" "SELECT v FROM meta WHERE k='release'"); want=$(node -p 'const m=JSON.parse(require("fs").readFileSync("assets/catalog/catalog.pack")).manifest; m.locales.bg.count+m.locales.en.count')
   [ "$n" = "$want" ] && say PASS "$NAME: базата е попълнена" "$n езикови версии, издание $rel" || say FAIL "$NAME: базата е попълнена" "${n:-няма база} вместо $want"
-  s=$(sql "$DB" "SELECT count(*) FROM search WHERE search MATCH '\"тиквеник\"*'"); [ "${s:-0}" -gt 0 ] && say PASS "$NAME: търсене в базата (FTS5)" "$s" || say FAIL "$NAME: търсене в базата (FTS5)"
-  # Схемата е на самото приложение; ако iOS поиска потвърждение, разгледаната рецепта няма да се запише и проверката остава непотвърдена.
-  SCH=$(node -p 'JSON.parse(require("child_process").execSync("npx expo config --type public --json")).scheme'); xcrun simctl openurl "$U" "$SCH:///recipe/tikvenik?step=3" || true; sleep 6; xcrun simctl io "$U" screenshot "$OUT/$slug-recipe-step-3.png" >/dev/null 2>&1
+  s=$(sql "$DB" "SELECT count(*) FROM search WHERE search MATCH '\"тиквеник\"*'"); case "$s" in [1-9]*) say PASS "$NAME: търсене в базата (FTS5)" "$s";; *) say FAIL "$NAME: търсене в базата (FTS5)" "${s:-няма отговор}";; esac
+  # Схемата е на самото приложение. Без предварително съгласие симулаторът пита „Open in …?“ и връзката не стига до него.
+  SCH=$(node -p 'JSON.parse(require("child_process").execSync("npx expo config --type public --json")).scheme')
+  xcrun simctl spawn "$U" defaults write com.apple.launchservices.schemeapproval "com.apple.CoreSimulator.CoreSimulatorBridge-->$SCH" "$ID" || true
+  xcrun simctl openurl "$U" "$SCH:///recipe/tikvenik?step=3" || true; sleep 6; xcrun simctl io "$U" screenshot "$OUT/$slug-recipe-step-3.png" >/dev/null 2>&1
   xcrun simctl terminate "$U" "$ID" || true; sleep 2; xcrun simctl launch "$U" "$ID" >/dev/null; sleep 8
   v=$(sql "$DB" "SELECT count(*) FROM viewed WHERE id='tikvenik'"); [ "$v" = 1 ] && say PASS "$NAME: отворената рецепта е запазена след спиране и нов старт" || say "NOT RUN" "$NAME: отворената рецепта е запазена след спиране и нов старт" "връзката не е приета от симулатора; виж снимката"
   xcrun simctl io "$U" screenshot "$OUT/$slug-restart.png" >/dev/null 2>&1

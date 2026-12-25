@@ -14,7 +14,9 @@ npx expo prebuild --platform android --no-install; echo "$VARIANT" > .variant
 cd android
 TASK=$([ "$KIND" = aab ] && echo bundle || echo assemble)$([ "$MODE" = debug ] && echo Debug || echo Release)
 SIGN=()
-if [ "$VARIANT" = production ]; then
+if [ "$VARIANT" = production ] && [ "${UNSIGNED:-0}" = 1 ]; then
+  SIGN=(--init-script /src/docker/unsigned.gradle)
+elif [ "$VARIANT" = production ]; then
   # Качващият ключ стои извън проекта и се монтира само при одобрено издание.
   [ -f "${UPLOAD_KEYSTORE:-/none}" ] || { echo "Няма качващ ключ (UPLOAD_KEYSTORE). Изданието за магазина не се подписва с тестов ключ."; exit 3; }
   SIGN=(-Pandroid.injected.signing.store.file="$UPLOAD_KEYSTORE" -Pandroid.injected.signing.store.password="$UPLOAD_STORE_PASSWORD" -Pandroid.injected.signing.key.alias="$UPLOAD_KEY_ALIAS" -Pandroid.injected.signing.key.password="$UPLOAD_KEY_PASSWORD")
@@ -23,6 +25,9 @@ ABI=${ABI:-arm64-v8a,armeabi-v7a,x86_64}
 ./gradlew --no-daemon "-Dorg.gradle.jvmargs=-Xmx5g -XX:MaxMetaspaceSize=1g" --max-workers="${WORKERS:-6}" ":app:$TASK" -PreactNativeArchitectures="$ABI" -x lintVitalRelease -x lintVitalAnalyzeRelease "${SIGN[@]}" -q
 F=$(find app/build/outputs -name "*.$KIND" | head -1)
 V=$(node -p "require('../package.json').version")
-NAME="moderna-kuhnya-$V-$VARIANT-$MODE${CONTENT_BASE:+-fixture}.$KIND"
+U=; [ "${UNSIGNED:-0}" = 1 ] && U=-unsigned
+NAME="moderna-kuhnya-$V-$VARIANT-$MODE${CONTENT_BASE:+-fixture}$U.$KIND"
+# неподписаният файл не бива да носи пробния подпис
+if [ -n "$U" ] && "$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner" verify "$F" >/dev/null 2>&1; then echo "Файлът е подписан, а трябваше да не е."; exit 5; fi
 cp "$F" "/out/$NAME"
 echo "ARTIFACT $NAME $(stat -c %s "/out/$NAME") $(sha256sum "/out/$NAME" | cut -d' ' -f1)"
