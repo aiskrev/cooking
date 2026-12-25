@@ -122,12 +122,15 @@ export function parse(input: string, opts: ParseOptions): Parsed {
   // ---- Правопис и шльокавица ----
   const known = new Set([...KEYWORDS, ...[...cuisines.keys()].flatMap((k) => k.split(' '))]);
   const isKnown = (w: string) => known.has(w) || !!vocab?.knows(w);
+  const toCyr = (w: string): string | undefined => {
+    if (opts.locale !== 'bg' || w.length < 2 || CYR.test(w)) return undefined;
+    const forms = latinForms(w);
+    for (const list of [known, vocab?.words ?? []]) for (const x of list) if (CYR.test(x) && forms.includes(latin(x))) return x;
+    return undefined;
+  };
   const fix = (w: string): string | undefined => {
     if (w.length < 2 || isKnown(w)) return undefined;
-    if (opts.locale === 'bg' && !CYR.test(w)) {
-      const forms = latinForms(w);
-      for (const list of [known, vocab?.words ?? []]) for (const x of list) if (CYR.test(x) && forms.includes(latin(x))) return x;
-    }
+    const cyr = toCyr(w); if (cyr) return cyr;
     if (w.length < 4) return undefined;
     const max = w.length >= 8 ? 2 : 1;
     let best: string | undefined, d = max + 1;
@@ -141,6 +144,8 @@ export function parse(input: string, opts: ParseOptions): Parsed {
     t.from = t.w; t.w = f;
     if (CYR.test(t.from) === CYR.test(f)) spelled.push({ kind: 'spelling', word: q.slice(t.s, t.e), to: f });
   }
+  // „pile do 30 minuti“: щом една дума е на шльокавица, и „do“ е „до“, а не английското „do“
+  if (toks.some((t) => t.from && !CYR.test(t.from) && CYR.test(t.w))) for (const t of toks) { const f = t.kind === 'w' && !t.from ? toCyr(t.w) : undefined; if (f) { t.from = t.w; t.w = f; } }
   out.fixed = toks.reduceRight((s, t) => (t.from ? s.slice(0, t.s) + t.w + s.slice(t.e) : s), q);
 
   // ---- Помощници върху думите ----
@@ -357,7 +362,7 @@ export function parse(input: string, opts: ParseOptions): Parsed {
   return out;
 }
 
-const EDGE = /^(?:[\s,;.+&/-]|(?:и|или|но|с|със|and|or|but|with)(?![\p{L}\p{N}]))+|(?:[\s,;+&/-]|(?<![\p{L}\p{N}])(?:и|или|но|с|със|and|or|but|with))+$/giu;
+const EDGE = /^(?:[\s,;.+&/]|-(?!\p{L})|(?:и|или|но|с|със|and|or|but|with)(?![\p{L}\p{N}]))+|(?:[\s,;+&/-]|(?<![\p{L}\p{N}])(?:и|или|но|с|със|and|or|but|with))+$/giu;
 function removeTokens(q: string, toks: readonly Token[], kill: readonly number[]): string {
   let s = q; for (const i of [...new Set(kill)].sort((a, b) => b - a)) s = `${s.slice(0, toks[i].s)} ${s.slice(toks[i].e)}`;
   return s.replace(/\s+/g, ' ').replace(/ -(?= )/g, '').replace(/\s*,(?:\s*,)+/g, ',').replace(/ ,/g, ',').replace(EDGE, '').trim();
@@ -365,6 +370,7 @@ function removeTokens(q: string, toks: readonly Token[], kill: readonly number[]
 /** Заявката без едно от условията; останалите се разпознават както преди */
 export function without(p: Parsed, key: string): string {
   const c = p.chips.find((x) => x.key === key); if (!c) return p.q;
+  if (p.chips.length === 1) return ''; // останалите думи („ядене“, „рецепта“) не търсят нищо
   const kill = [...c.tok];
   for (const l of p.lists) {
     const at = l.items.findIndex((x) => x.key === key); if (at < 0) continue;
