@@ -1,6 +1,6 @@
-// Публикуваният файл на приложението за Android (src/app-release.json). null = още няма подписан и качен файл:
+// Публикуваният файл на приложението за Android (src/lib/app-release.json). null = още няма подписан и качен файл:
 // тогава никъде няма бутон за сваляне, а остава само упътването за iPhone.
-import data from '../app-release.json' with { type: 'json' };
+import data from './app-release.json' with { type: 'json' };
 
 export interface AppRelease {
   version: string;
@@ -25,7 +25,7 @@ export function parseAppRelease(v: unknown): AppRelease | null {
     // сертификатът на пробния ключ на Android е еднакъв за всички и не доказва от кого е файлът
     && r.certificateSha256 !== 'fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c'
     && /^\d{4}-\d{2}-\d{2}$/.test(r.date);
-  if (!ok) throw new Error('src/app-release.json не е валиден запис за публикувано приложение');
+  if (!ok) throw new Error('src/lib/app-release.json не е валиден запис за публикувано приложение');
   return r;
 }
 export const appRelease = parseAppRelease(data);
