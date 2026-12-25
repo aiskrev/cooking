@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { CHRISTMAS_VISIBLE, christmasOrder, dishPools, FEATURED_INTERVAL_MS, FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, LEAD_VISIBLE, nextFeaturedChange, traditionalPair, typeEntry } from '../src/lib/featured-rotation.ts';
+import { CHRISTMAS_VISIBLE, christmasOrder, FEATURED_INTERVAL_MS, FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, LEAD_VISIBLE, TILE_MIN, tilePools, nextFeaturedChange, traditionalPair, typeEntry } from '../src/lib/featured-rotation.ts';
 import { pickForTime } from '../src/lib/hero-rotation.ts';
 
 const at = (iso) => Date.parse(iso);
@@ -60,7 +60,16 @@ test('двете водещи карти в „Категории“: подбр
   assert.equal(new Set([...traditional, ...fine]).size, traditional.length + fine.length);
   for (const id of [...traditional, ...fine]) {
     assert.ok(existsSync(new URL(`../src/content/recipes/${id}/index.md`, import.meta.url)), id);
-    assert.ok(!map.notOnCategories.includes(id), id);
+    assert.ok(!map.notOnCategories.includes(id) && !map.sameCover.includes(id), id);
+  }
+});
+
+test('прегледаните списъци за плочките в „Категории“ сочат съществуващи рецепти, без повторения', () => {
+  const { skip, add } = map.tileProducts;
+  const lists = [[...map.notOnCategories, ...map.sameCover], ...Object.keys({ ...skip, ...add }).map((k) => [...(skip[k] ?? []), ...(add[k] ?? [])])];
+  for (const ids of lists) {
+    assert.equal(new Set(ids).size, ids.length);
+    for (const id of ids) assert.ok(existsSync(new URL(`../src/content/recipes/${id}/index.md`, import.meta.url)), id);
   }
 });
 
@@ -103,18 +112,28 @@ test('„Традиционна българска кухня“: основно
   assert.deepEqual(traditionalPair({ main: [], other: [] }, 0), []);
 });
 
-test('„Вид ястие“ в „Категории“: всяка плочка се сменя всеки час, без еднакви снимки едновременно', () => {
-  const ids = (p, n) => Array.from({ length: n }, (_, i) => `${p}-${i}`);
-  const salads = ids('salata', 5), breakfast = ids('zakuska', 7), mains = [...ids('osnovno', 332), ...breakfast.slice(0, 3)], starters = [...ids('meze', 72), ...salads];
-  const pools = dishPools({ mains, starters, salads, breakfast });
-  const now = (h) => Object.values(pools).map((p) => pickForTime(p, h * H, FEATURED_INTERVAL_MS));
+test('Плочките в „Категории“: всяка се сменя всеки час, без еднакви снимки едновременно', () => {
+  // 540 рецепти, всяка с вид, продукт и стил, а една трета – и с кухня: както в каталога
+  const pick = (list, i, k) => list[Math.floor(((i * k) % 97) / 97 * list.length)];
+  const groups = {}, all = [];
+  for (let i = 0; i < 540; i++) {
+    const id = `r-${i}`; all.push(id);
+    const own = [`dish:${i < 5 ? 'salads' : i < 12 ? 'breakfast' : i < 340 ? 'mains' : pick(['soups', 'desserts', 'starters'], i, 31)}`, `ingredient:${pick(['fish', 'pork', 'beef', 'eggs', 'cheese', 'fruit'], i, 17)}`, `style:${i % 3 ? 'fine' : 'home'}`];
+    if (i % 3 === 0) own.push(`cuisine:${i < 9 ? 'tiny' : pick(['japanese', 'french', 'italian', 'greek'], i, 53)}`);
+    for (const k of own) (groups[k] ??= []).push(id);
+  }
+  const pools = tilePools(groups), keys = Object.keys(pools);
+  assert.deepEqual(keys.sort(), Object.keys(groups).sort());
+  assert.deepEqual(Object.values(pools).flat().sort(), [...all].sort(), 'всяка рецепта е точно в една плочка');
+  for (const k of keys) { assert.ok(pools[k].every((id) => groups[k].includes(id)), k); assert.ok(pools[k].length >= Math.min(TILE_MIN, groups[k].length) / 3 && pools[k].length >= 2, `${k}: ${pools[k].length}`); }
+  assert.ok(pools['dish:mains'].length > 2 * TILE_MIN, 'голямата група пази разнообразието си');
+  const now = (h) => keys.map((k) => pickForTime(pools[k], h * H, FEATURED_INTERVAL_MS));
   for (let h = 0; h < 400; h++) {
     const a = now(h), b = now(h + 1);
-    assert.equal(new Set(a).size, 4, `еднакви в час ${h}`);
-    a.forEach((id, i) => assert.notEqual(id, b[i], `без смяна в час ${h}`));
+    assert.equal(new Set(a).size, keys.length, `еднакви в час ${h}`);
+    a.forEach((id, i) => assert.notEqual(id, b[i], `без смяна в час ${h}: ${keys[i]}`));
   }
-  assert.deepEqual([...pools.salads].sort(), salads, 'малкият вид пази всичките си рецепти');
-  assert.equal(pools.starters.length, 72);
-  assert.deepEqual(new Set(Object.values(pools).flat()), new Set([...mains, ...starters, ...breakfast]), 'никоя рецепта не отпада');
-  assert.deepEqual(dishPools({ salads: ['a'], soups: ['a'] }), { salads: ['a'], soups: ['a'] }, 'вид, чиито рецепти са все в друг, не остава празен');
+  assert.deepEqual(tilePools(Object.fromEntries(Object.entries(groups).reverse().map(([k, v]) => [k, [...v].reverse()]))), pools, 'редът на данните е без значение');
+  assert.deepEqual(tilePools({ a: ['x'], b: ['x'] }), { a: ['x'], b: ['x'] }, 'група, чиито рецепти са все в друга, не остава празна');
+  assert.deepEqual(tilePools({ a: [] }), { a: [] });
 });
