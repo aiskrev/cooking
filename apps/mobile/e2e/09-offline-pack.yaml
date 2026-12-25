@@ -1,0 +1,31 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Офлайн пакет: размер, сваляне, отказ, грешка, общи снимки, премахване"
+tags: [fixture]
+---
+- setAirplaneMode: disabled
+- evalScript: ${http.get('http://localhost:8099/__mode/base')}
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///recipe/tarator
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- evalScript: ${http.get('http://localhost:8099/__mode/noimages')}
+- scrollUntilVisible: { element: { id: offline }, direction: DOWN }
+- tapOn: { id: offline }
+- extendedWaitUntil: { visible: "Свали|СВАЛИ", timeout: 30000 }
+- tapOn: "Свали|СВАЛИ"
+- extendedWaitUntil: { visible: { id: offline-error }, timeout: 40000 }
+- takeScreenshot: evidence/09-error
+- evalScript: ${http.get('http://localhost:8099/__mode/slow')}
+- tapOn: { id: offline }
+- extendedWaitUntil: { visible: "Свали|СВАЛИ", timeout: 40000 }
+- tapOn: "Свали|СВАЛИ"
+- extendedWaitUntil: { visible: { id: offline-cancel }, timeout: 10000 }
+- tapOn: { id: offline-cancel }
+- extendedWaitUntil: { visible: { id: offline-error }, timeout: 40000 }
+- evalScript: ${http.get('http://localhost:8099/__mode/base')}
+- tapOn: { id: offline }
+- extendedWaitUntil: { visible: ".*MB.*", timeout: 30000 }
+- takeScreenshot: evidence/09-size
+- tapOn: "Свали|СВАЛИ"
+- extendedWaitUntil: { visible: { id: offline-ready }, timeout: 60000 }
+- takeScreenshot: evidence/09-ready

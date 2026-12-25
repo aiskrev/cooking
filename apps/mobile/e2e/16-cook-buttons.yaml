@@ -1,0 +1,84 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Готвене: всички останали бутони – стъпка с време, пауза, отначало, отказани известия, назад, край"
+---
+- setAirplaneMode: enabled
+- launchApp: { clearState: true, permissions: { notifications: deny } }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+# рецепта с времена по стъпки
+- openLink: modernkitchenpreview:///cook/banitsa-sas-zele
+- extendedWaitUntil: { visible: { id: cook }, timeout: 20000 }
+- repeat: { while: { notVisible: { id: timer-start } }, times: 5, commands: [{ tapOn: { id: cook-next } }] }
+- scrollUntilVisible: { element: { id: timer-start }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: timer-start }
+- tapOn: { id: timer-skip, optional: true }
+- scrollUntilVisible: { element: { id: timer-running }, direction: DOWN, timeout: 20000 }
+# обяснението стои, докато таймерът върви
+- extendedWaitUntil: { visible: "Известията са изключени.*", timeout: 8000 }
+- extendedWaitUntil: { visible: { id: timer-turn-on }, timeout: 8000 }
+- takeScreenshot: evidence/16-denied
+- tapOn: { id: timer-pause }
+- extendedWaitUntil: { visible: { id: timer-paused }, timeout: 8000 }
+- tapOn: { id: timer-resume }
+- extendedWaitUntil: { visible: { id: timer-running }, timeout: 8000 }
+- tapOn: { id: timer-reset }
+- extendedWaitUntil: { visible: { id: timer-running }, timeout: 8000 }
+- takeScreenshot: evidence/16-timer
+# таймерът се вижда и извън готвенето
+- tapOn: { id: cook-close }
+- extendedWaitUntil: { visible: { id: timers-bar }, timeout: 10000 }
+- takeScreenshot: evidence/16-timers-bar
+- tapOn: { id: timers-bar }
+- extendedWaitUntil: { visible: { id: timer-running }, timeout: 8000 }
+- takeScreenshot: evidence/16-timers-sheet
+- tapOn: { id: timer-remove }
+- extendedWaitUntil: { notVisible: { id: timers-bar }, timeout: 8000 }
+- tapOn: { id: resume }
+- extendedWaitUntil: { visible: { id: cook }, timeout: 10000 }
+# назад и напред
+- tapOn: { id: cook-prev }
+- tapOn: { id: cook-next }
+# продължаване и започване отначало
+- tapOn: { id: cook-close }
+- openLink: modernkitchenpreview:///cook/banitsa-sas-zele
+- extendedWaitUntil: { visible: { id: cook-resume }, timeout: 15000 }
+- takeScreenshot: evidence/16-resume
+- tapOn: { id: cook-resume }
+- extendedWaitUntil: { visible: { id: cook-step }, timeout: 15000 }
+- tapOn: { id: cook-close }
+- openLink: modernkitchenpreview:///cook/banitsa-sas-zele
+- extendedWaitUntil: { visible: { id: cook-restart }, timeout: 15000 }
+- tapOn: { id: cook-restart }
+- extendedWaitUntil: { visible: "Стъпка 1 от 6", timeout: 15000 }
+# стъпка без снимка
+- openLink: modernkitchenpreview:///cook/balgarski-gyuvech-s-meso-i-gradinski-zelenchutsi
+- extendedWaitUntil: { visible: "Стъпка 1 от 6", timeout: 15000 }
+- repeat: { times: 3, commands: [{ tapOn: { id: cook-next } }] }
+- extendedWaitUntil: { visible: "Стъпка 4 от 6", timeout: 10000 }
+- takeScreenshot: evidence/16-no-photo
+# край: „Още не“, после „Да, сготвено“
+- repeat: { times: 3, commands: [{ tapOn: { id: cook-next } }] }
+- extendedWaitUntil: { visible: { id: cooked-no }, timeout: 10000 }
+- takeScreenshot: evidence/16-finish
+- tapOn: { id: cooked-no }
+- extendedWaitUntil: { visible: "Стъпка 6 от 6", timeout: 10000 }
+- tapOn: { id: cook-next }
+- tapOn: { id: cooked-yes }
+# връща се към предишния екран; тук отдолу стои другото започнато готвене
+- extendedWaitUntil: { notVisible: "Български гювеч.*", timeout: 10000 }
+- openLink: modernkitchenpreview:///kitchen
+- tapOn: "Сготвени"
+- extendedWaitUntil: { visible: { id: row-balgarski-gyuvech-s-meso-i-gradinski-zelenchutsi }, timeout: 10000 }
+- takeScreenshot: evidence/16-cooked
+# приключване без отбелязване
+- openLink: modernkitchenpreview:///cook/tikvenik
+- extendedWaitUntil: { visible: { id: cook }, timeout: 15000 }
+- repeat: { while: { notVisible: { id: cooked-end } }, times: 12, commands: [{ tapOn: { id: cook-next } }] }
+- tapOn: { id: cooked-end }
+- extendedWaitUntil: { notVisible: { id: cooked-end }, timeout: 10000 }
+- stopApp
+- openLink: modernkitchenpreview:///kitchen
+- extendedWaitUntil: { visible: "Сготвени", timeout: 60000 }
+- tapOn: "Сготвени"
+- extendedWaitUntil: { visible: { id: row-balgarski-gyuvech-s-meso-i-gradinski-zelenchutsi }, timeout: 10000 }
+- assertNotVisible: { id: row-tikvenik }
+- setAirplaneMode: disabled

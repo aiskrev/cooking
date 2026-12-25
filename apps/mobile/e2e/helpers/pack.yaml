@@ -1,0 +1,10 @@
+appId: com.aicommercestudio.recipes.preview
+name: Един офлайн пакет (docker/measure.sh packs)
+---
+- openLink: modernkitchenpreview:///recipe/${ID}
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- scrollUntilVisible: { element: { id: offline }, direction: DOWN, timeout: 30000, centerElement: true }
+- tapOn: { id: offline }
+- extendedWaitUntil: { visible: "Свали|СВАЛИ", timeout: 20000 }
+- tapOn: "Свали|СВАЛИ"
+- extendedWaitUntil: { visible: { id: offline-ready }, timeout: 60000 }

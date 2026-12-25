@@ -1,0 +1,124 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Останалите бутони: начален екран, списък, колекция, галерия, история, връзки към сайта"
+---
+- setAirplaneMode: disabled
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+# начален екран
+- tapOn: { id: home-pantry }
+- extendedWaitUntil: { visible: { id: pantry-input }, timeout: 10000 }
+- back
+- extendedWaitUntil: { visible: { id: home }, timeout: 10000 }
+- scrollUntilVisible: { element: { id: home-hero }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: home-hero }
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- tapOn: { id: back }
+# бутонът го има само когато водещата рецепта за този половин час е с повече от една снимка
+- swipe: { start: "50%, 60%", end: "50%, 48%" }
+- runFlow:
+    when: { visible: { id: home-frames } }
+    commands:
+      - tapOn: { id: home-frames }
+      - extendedWaitUntil: { visible: { id: gallery-screen }, timeout: 15000 }
+      - tapOn: { id: gallery-next }
+      - extendedWaitUntil: { visible: "Снимка 2 от.*", timeout: 10000 }
+      - tapOn: { id: gallery-prev }
+      - extendedWaitUntil: { visible: "Снимка 1 от.*", timeout: 10000 }
+      - tapOn: { id: gallery-close }
+- scrollUntilVisible: { element: "Италианска", direction: DOWN, timeout: 60000, centerElement: true }
+- takeScreenshot: evidence/17-cuisines
+- tapOn: "Италианска"
+- extendedWaitUntil: { visible: "Филтри \\(1\\)", timeout: 10000 }
+# списък: партида, още една, смяна, редакция, махане, изчистване и отмяна
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- tapOn: { id: add-list }
+- waitForAnimationToEnd: { timeout: 2000 }
+- tapOn: { id: add-list }
+- extendedWaitUntil: { visible: { id: list-more }, timeout: 10000 }
+- takeScreenshot: evidence/17-already
+- tapOn: { id: list-more }
+- scrollUntilVisible: { element: { id: less }, direction: DOWN, timeout: 30000, centerElement: true }
+- tapOn: { id: less }
+- openLink: modernkitchenpreview:///list
+- extendedWaitUntil: { visible: { id: list }, timeout: 10000 }
+- extendedWaitUntil: { visible: "800 г .*", timeout: 10000 }
+- takeScreenshot: evidence/17-two-batches
+- tapOn: { id: list-input }
+- inputText: "Sol"
+- tapOn: { id: list-add }
+- hideKeyboard: { optional: true }
+- scrollUntilVisible: { element: "Редакция: Sol", direction: DOWN, timeout: 30000, centerElement: true }
+- tapOn: "Редакция: Sol"
+- tapOn: { id: name-input }
+- eraseText: 10
+- inputText: "Kafe"
+- extendedWaitUntil: { visible: { id: name-save, enabled: true }, timeout: 10000 }
+- tapOn: { id: name-save }
+- extendedWaitUntil: { visible: { id: item-Kafe }, timeout: 10000 }
+- takeScreenshot: evidence/17-edited
+- tapOn: "Махни: Kafe"
+- extendedWaitUntil: { notVisible: { id: item-Kafe }, timeout: 8000 }
+- tapOn: "Отмени"
+- extendedWaitUntil: { visible: { id: item-Kafe }, timeout: 8000 }
+- scrollUntilVisible: { element: { id: list-clear }, direction: DOWN, timeout: 40000 }
+- tapOn: { id: list-clear }
+- extendedWaitUntil: { visible: "Да се изчисти ли целият списък\\?", timeout: 8000 }
+- tapOn: "Изчисти всичко|ИЗЧИСТИ ВСИЧКО"
+- extendedWaitUntil: { visible: "Списъкът е празен.*", timeout: 8000 }
+- tapOn: "Отмени"
+- extendedWaitUntil: { visible: "800 г .*", timeout: 8000 }
+# колекция: създаване от „Моята кухня“, рецепта в нея, преименуване, махане, изтриване
+- openLink: modernkitchenpreview:///kitchen
+- tapOn: "Колекции"
+- tapOn: { id: new-collection }
+- tapOn: { id: name-input }
+- inputText: "Winter"
+- extendedWaitUntil: { visible: { id: name-save, enabled: true }, timeout: 10000 }
+- tapOn: { id: name-save }
+- extendedWaitUntil: { visible: { id: collection-Winter }, timeout: 8000 }
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- scrollUntilVisible: { element: { id: collections }, direction: DOWN, timeout: 30000 }
+- tapOn: { id: collections }
+- tapOn: "Winter"
+- takeScreenshot: evidence/17-collection-sheet
+- tapOn: { id: sheet-close }
+- openLink: modernkitchenpreview:///kitchen
+- tapOn: { id: collection-Winter }
+- extendedWaitUntil: { visible: { id: row-tikvenik }, timeout: 8000 }
+- takeScreenshot: evidence/17-collection
+- tapOn: "Редакция"
+- tapOn: { id: name-input }
+- eraseText: 10
+- inputText: "Zima"
+- extendedWaitUntil: { visible: { id: name-save, enabled: true }, timeout: 10000 }
+- tapOn: { id: name-save }
+- extendedWaitUntil: { visible: "Zima", timeout: 8000 }
+- tapOn: "Махни: Тиквеник.*"
+- extendedWaitUntil: { visible: "Колекцията е празна.", timeout: 8000 }
+- tapOn: "Изтрий колекцията"
+- extendedWaitUntil: { visible: "Да се изтрие ли.*", timeout: 8000 }
+- tapOn: "Изтрий|ИЗТРИЙ"
+- extendedWaitUntil: { visible: "Събирай рецепти в свои колекции.", timeout: 8000 }
+# история
+- tapOn: "Разгледани"
+- extendedWaitUntil: { visible: { id: row-tikvenik }, timeout: 8000 }
+- openLink: modernkitchenpreview:///settings
+- scrollUntilVisible: { element: { id: clear-history }, direction: DOWN, timeout: 30000 }
+- tapOn: { id: clear-history }
+- tapOn: "Изтрий|ИЗТРИЙ"
+- openLink: modernkitchenpreview:///kitchen
+- tapOn: "Разгледани"
+- extendedWaitUntil: { visible: "Още не си отварял рецепта.", timeout: 8000 }
+# настройки: тъмен изглед, буден екран, Wi-Fi; остават след рестарт
+- openLink: modernkitchenpreview:///settings
+- extendedWaitUntil: { visible: { id: settings-screen }, timeout: 8000 }
+- tapOn: "Тъмен"
+- tapOn: { id: keep-awake }
+- takeScreenshot: evidence/17-dark
+- stopApp
+- openLink: modernkitchenpreview:///settings
+- extendedWaitUntil: { visible: { id: settings-screen }, timeout: 60000 }
+- assertVisible: { text: "Тъмен", selected: true }
+- assertNotVisible: { id: keep-awake, checked: true }

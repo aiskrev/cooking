@@ -1,0 +1,17 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Първо отваряне без интернет"
+---
+- setAirplaneMode: enabled
+- launchApp: { clearState: true, clearKeychain: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- assertVisible: "Какво да сготвя?"
+- assertVisible: "Без интернет.*"
+- takeScreenshot: evidence/01-home-offline
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- assertVisible: "Тиквеник.*"
+- takeScreenshot: evidence/01-recipe-offline
+- scrollUntilVisible: { element: { id: offline-ready }, direction: DOWN }
+- scrollUntilVisible: { element: { id: step-1 }, direction: DOWN, timeout: 30000 }
+- takeScreenshot: evidence/01-step-offline
+- setAirplaneMode: disabled

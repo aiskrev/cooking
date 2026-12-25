@@ -9,3 +9,7 @@ _private-imports
 data
 .cache
 docs
+apps
+release
+.mobile-export
+.mobile-build

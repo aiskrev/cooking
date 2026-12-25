@@ -1,0 +1,30 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Един пакет за двата езика: английският не сваля нищо втори път"
+tags: [fixture]
+---
+- setAirplaneMode: disabled
+- evalScript: ${http.get('http://localhost:8099/__mode/base')}
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///recipe/tarator
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- scrollUntilVisible: { element: { id: offline }, direction: DOWN }
+- tapOn: { id: offline }
+- extendedWaitUntil: { visible: "Свали|СВАЛИ", timeout: 40000 }
+- tapOn: "Свали|СВАЛИ"
+- extendedWaitUntil: { visible: { id: offline-ready }, timeout: 60000 }
+- evalScript: ${http.get('http://localhost:8099/__stats')}
+- openLink: modernkitchenpreview:///recipe/tarator?lang=en
+- extendedWaitUntil: { visible: "Tarator.*", timeout: 15000 }
+- scrollUntilVisible: { element: { id: offline-ready }, direction: DOWN }
+- takeScreenshot: evidence/12-en-ready
+- scrollUntilVisible: { element: { id: step-3 }, direction: DOWN, timeout: 60000 }
+- evalScript: ${output.photos = Object.keys(json(http.get('http://localhost:8099/__stats').body).paths).filter(function (p) { return p.indexOf('/_astro/') === 0 }).length}
+- assertTrue: ${output.photos == 0}
+# без мрежа, след пълно спиране
+- setAirplaneMode: enabled
+- stopApp
+- openLink: modernkitchenpreview:///recipe/tarator?lang=en&step=3
+- extendedWaitUntil: { visible: { id: step-3 }, timeout: 60000 }
+- takeScreenshot: evidence/12-en-offline
+- setAirplaneMode: disabled

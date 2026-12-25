@@ -1,0 +1,61 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Рецепта, порции, любими, списък, готвене, спиране на приложението, език"
+---
+- launchApp: { clearState: true, permissions: { notifications: unset } }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- tapOn: { id: favorite }
+- assertVisible: "Махни от любими"
+- scrollUntilVisible: { element: { id: more }, direction: DOWN }
+- tapOn: { id: more }
+- tapOn: { id: more }
+- assertVisible: { id: original }
+- takeScreenshot: evidence/02-servings
+- tapOn: { id: add-list }
+- extendedWaitUntil: { visible: "Добавено.*", timeout: 5000 }
+- tapOn: { id: add-list }
+- assertVisible: { id: list-replace }
+- takeScreenshot: evidence/02-list-again
+- tapOn: { id: list-replace }
+- tapOn: { id: start-cook }
+- extendedWaitUntil: { visible: { id: cook }, timeout: 10000 }
+- assertVisible: { id: cook-step, text: "Стъпка 1 от.*" }
+- tapOn: { id: cook-next }
+- assertVisible: { id: cook-step, text: "Стъпка 2 от.*" }
+- tapOn: { id: cook-food }
+- tapOn: { id: tick-0 }
+- assertVisible: { id: tick-0, checked: true }
+- takeScreenshot: evidence/02-cook-ingredients
+- tapOn: { id: sheet-close }
+- tapOn: { id: cook-next }
+- assertVisible: { id: cook-step, text: "Стъпка 3 от.*" }
+- takeScreenshot: evidence/02-cook-3
+- setAirplaneMode: enabled
+- stopApp
+- launchApp: { stopApp: false }
+- extendedWaitUntil: { visible: { id: resume }, timeout: 60000 }
+- takeScreenshot: evidence/02-resume
+- tapOn: { id: resume }
+- extendedWaitUntil: { visible: { id: cook-step, text: "Стъпка 3 от.*" }, timeout: 10000 }
+- tapOn: { id: cook-food }
+- assertVisible: { id: tick-0, checked: true }
+- tapOn: { id: sheet-close }
+- tapOn: { id: cook-close }
+- tapOn: { id: tab-kitchen }
+- assertVisible: "Тиквеник.*"
+- takeScreenshot: evidence/02-favourites
+- tapOn: { id: settings }
+- tapOn: "English"
+- extendedWaitUntil: { visible: "Settings", timeout: 5000 }
+- takeScreenshot: evidence/02-settings-en
+- tapOn: { id: back }
+- tapOn: { id: tab-list, retryTapIfNoChange: true }
+- extendedWaitUntil: { visible: "Shopping list", timeout: 5000 }
+- takeScreenshot: evidence/02-list-en
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- takeScreenshot: evidence/02-recipe-en-top
+- scrollUntilVisible: { element: "Ingredients", direction: DOWN, timeout: 40000 }
+- takeScreenshot: evidence/02-recipe-en
+- setAirplaneMode: disabled

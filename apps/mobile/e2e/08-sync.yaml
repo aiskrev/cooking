@@ -1,0 +1,46 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Синхронизация: ново, редактирано, спряно, повредено, връщане"
+tags: [fixture]
+---
+- setAirplaneMode: disabled
+- evalScript: ${http.get('http://localhost:8099/__mode/base')}
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- tapOn: { id: favorite }
+- openLink: modernkitchenpreview:///recipe/banitsa-sas-sirene
+- extendedWaitUntil: { visible: "Баница.*", timeout: 15000 }
+- tapOn: { id: favorite }
+- openLink: modernkitchenpreview:///settings
+- extendedWaitUntil: { visible: { id: settings-screen }, timeout: 10000 }
+# повредени отговори: старият каталог остава (съседните случаи чакат различен надпис, за да не се засече старият)
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: broken, EXPECT: "Обновяването не успя.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: future, EXPECT: "Нужна е по-нова версия.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: badhash, EXPECT: "Обновяването не успя.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: missing, EXPECT: "Сайтът още не предлага.*" } }
+- assertVisible: { id: catalog-info, text: ".*[0-9]{3} рецепти.*" }
+- takeScreenshot: evidence/08-broken-kept
+# ново издание
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: changed, EXPECT: ".*обновен.*" } }
+- openLink: modernkitchenpreview:///recipe/testova-recepta
+- extendedWaitUntil: { visible: "Тестова рецепта за телефона", timeout: 15000 }
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: "Тиквеник, обновен", timeout: 15000 }
+- openLink: modernkitchenpreview:///recipe/banitsa-sas-sirene
+- extendedWaitUntil: { visible: "Рецептата вече не е публикувана.*", timeout: 15000 }
+- takeScreenshot: evidence/08-unpublished
+# връщане на предишното издание
+- openLink: modernkitchenpreview:///settings
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: base, EXPECT: ".*обновен.*" } }
+- openLink: modernkitchenpreview:///recipe/testova-recepta
+- extendedWaitUntil: { visible: "Рецептата вече не е публикувана.*", timeout: 15000 }
+- openLink: modernkitchenpreview:///recipe/banitsa-sas-sirene
+- extendedWaitUntil: { visible: "Махни от любими", timeout: 15000 }
+# стар адрес на индекса (404): вторият опит взима новото издание
+- openLink: modernkitchenpreview:///settings
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: missing, EXPECT: "Сайтът още не предлага.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: stale, EXPECT: ".*обновен.*" } }
+- openLink: modernkitchenpreview:///recipe/testova-recepta
+- extendedWaitUntil: { visible: "Тестова рецепта за телефона", timeout: 15000 }
+- evalScript: ${http.get('http://localhost:8099/__mode/base')}

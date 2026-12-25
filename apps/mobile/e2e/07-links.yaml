@@ -1,0 +1,12 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Връзки от сайта: BG, EN и стъпка"
+---
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///recipe/tikvenik?lang=en&step=3
+- extendedWaitUntil: { visible: { id: step-3 }, timeout: 15000 }
+- takeScreenshot: evidence/07-step-en
+- tapOn: { id: back }
+- openLink: modernkitchenpreview:///recipe/nyama-takava
+- extendedWaitUntil: { visible: { id: tab-discover }, timeout: 5000, optional: true }
+- takeScreenshot: evidence/07-gone

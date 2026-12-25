@@ -1,0 +1,51 @@
+appId: com.aicommercestudio.recipes.preview
+name: Екрани за магазина (docker/store-shots.sh)
+---
+- launchApp: { clearState: true, permissions: { notifications: allow } }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///settings
+- extendedWaitUntil: { visible: { id: settings-screen }, timeout: 15000 }
+- tapOn: "${LANGUAGE}"
+- waitForAnimationToEnd: { timeout: 2000 }
+- openLink: modernkitchenpreview:///
+- extendedWaitUntil: { visible: { id: home-hero }, timeout: 15000 }
+- waitForAnimationToEnd: { timeout: 9000 }
+- takeScreenshot: evidence/store-${L}-1-home
+- openLink: modernkitchenpreview:///discover?facet=ingredient&option=${PRODUCT}
+- extendedWaitUntil: { visible: { id: result-count }, timeout: 15000 }
+- waitForAnimationToEnd: { timeout: 9000 }
+- takeScreenshot: evidence/store-${L}-2-search
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- scrollUntilVisible: { element: { id: more }, direction: DOWN, timeout: 30000, centerElement: true }
+- tapOn: { id: more }
+- tapOn: { id: more }
+- waitForAnimationToEnd: { timeout: 3000 }
+- takeScreenshot: evidence/store-${L}-3-servings
+- tapOn: { id: add-list }
+- tapOn: { id: start-cook }
+- extendedWaitUntil: { visible: { id: cook }, timeout: 15000 }
+- repeat: { times: 2, commands: [{ tapOn: { id: cook-next } }] }
+- scrollUntilVisible: { element: { id: timer-custom }, direction: DOWN, timeout: 20000 }
+- waitForAnimationToEnd: { timeout: 3000 }
+- tapOn: { id: timer-custom }
+- tapOn: { id: name-input }
+- inputText: "25"
+- waitForAnimationToEnd: { timeout: 2000 }
+- extendedWaitUntil: { visible: { id: name-save, enabled: true }, timeout: 10000 }
+- tapOn: { id: name-save }
+- extendedWaitUntil: { visible: { id: timer-running }, timeout: 15000 }
+- waitForAnimationToEnd: { timeout: 5000 }
+# и снимката, и таймерът в един кадър
+- swipe: { start: "50%, 40%", end: "50%, 58%", duration: 1500 }
+- waitForAnimationToEnd: { timeout: 5000 }
+- takeScreenshot: evidence/store-${L}-4-cook
+- tapOn: { id: cook-close }
+- openLink: modernkitchenpreview:///list
+- extendedWaitUntil: { visible: { id: list }, timeout: 15000 }
+- waitForAnimationToEnd: { timeout: 6000 }
+- takeScreenshot: evidence/store-${L}-5-list
+- openLink: modernkitchenpreview:///kitchen
+- tapOn: "${OFFLINE}"
+- waitForAnimationToEnd: { timeout: 4000 }
+- takeScreenshot: evidence/store-${L}-6-offline

@@ -1,0 +1,53 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Моята кухня и настройки: колекция, сготвено, споделяне, кеш, история, изтриване"
+---
+- setAirplaneMode: enabled
+- launchApp: { clearState: true }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///pantry
+- tapOn: { id: pantry-input }
+- inputText: "kartofi"
+- tapOn: { id: pantry-add }
+- extendedWaitUntil: { visible: "картофи", timeout: 8000 }
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- tapOn: { id: favorite }
+- scrollUntilVisible: { element: { id: collections }, direction: DOWN, timeout: 40000 }
+- tapOn: { id: collections }
+- tapOn: { id: name-input }
+- inputText: "Winter"
+- extendedWaitUntil: { visible: { id: name-save, enabled: true }, timeout: 10000 }
+- tapOn: { id: name-save }
+- tapOn: { id: collections }
+- extendedWaitUntil: { visible: "Winter.*", timeout: 10000 }
+- takeScreenshot: evidence/15-collection
+- tapOn: { id: sheet-close, optional: true }
+- tapOn: { id: share }
+- extendedWaitUntil: { visible: ".*recipes.ai-commercestudio.com/bg/recepti/tikvenik.*", timeout: 15000 }
+- takeScreenshot: evidence/15-share
+- back
+- stopApp
+- openLink: modernkitchenpreview:///kitchen
+- extendedWaitUntil: { visible: "Колекции", timeout: 60000 }
+- tapOn: "Колекции"
+- extendedWaitUntil: { visible: ".*Winter.*", timeout: 10000 }
+- takeScreenshot: evidence/15-kitchen
+- openLink: modernkitchenpreview:///settings
+- scrollUntilVisible: { element: { id: clear-cache }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: clear-cache }
+- extendedWaitUntil: { visible: "Кешът е изчистен.*", timeout: 10000 }
+- scrollUntilVisible: { element: { id: clear-all }, direction: DOWN, timeout: 30000 }
+- tapOn: { id: clear-all }
+- extendedWaitUntil: { visible: "Ще се изтрият.*", timeout: 10000 }
+- takeScreenshot: evidence/15-clear-ask
+- tapOn: "Изтрий|ИЗТРИЙ"
+- openLink: modernkitchenpreview:///kitchen
+- tapOn: "Колекции"
+- extendedWaitUntil: { visible: "Събирай рецепти в свои колекции.", timeout: 8000 }
+- tapOn: "Любими"
+- extendedWaitUntil: { visible: "Докосни сърцето.*|Още нямаш.*|Няма.*", timeout: 8000 }
+- assertNotVisible: { id: row-tikvenik }
+- openLink: modernkitchenpreview:///pantry
+- extendedWaitUntil: { visible: { id: pantry-input }, timeout: 8000 }
+- assertNotVisible: "картофи"
+- setAirplaneMode: disabled

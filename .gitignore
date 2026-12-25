@@ -26,3 +26,15 @@ node_modules
 .buildout/
 .wm-manifest/
 reports/image-protection/_smoke/
+
+# мобилно приложение
+.mobile-export*/
+.mobile-build/
+.live-content/
+docs/mobile/.images.txt
+# работни бележки за този компютър
+docs/mobile/ARTIFACTS.md
+docs/mobile/SESSION_STATE.md
+docs/mobile/FINAL_BG.md
+docs/mobile/OWNER_CHECKLIST_BG.md
+docs/mobile/BASELINE_BG.md

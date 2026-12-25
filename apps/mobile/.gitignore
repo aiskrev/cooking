@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+dist/
+android/
+ios/
+artifacts/
+evidence/
+*.jks
+*.keystore
+*.p8
+*.p12
+*.mobileprovision
+
+# общото правило data/ на проекта не важи за кода на приложението
+!src/data/
