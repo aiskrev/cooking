@@ -40,6 +40,8 @@
 /* ---------- Колекции и мрежи ---------- */
 .dbento { display: grid; gap: var(--d-gap-lg) var(--d-gap); grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .dbento > li:first-child { grid-column: 1 / -1; grid-row: span 2; }
+.dbento .photo picture { transition: opacity 300ms var(--d-ease); }
+.dbento > .is-swapping .photo picture { opacity: 0; }
 @media (min-width: 40rem) { .dbento > li:first-child .dcard-media .photo { aspect-ratio: 16 / 9; } }
 @media (min-width: 64rem) { .dbento > li:first-child .dcard-media .photo { aspect-ratio: auto; } }
 .dcuis { display: grid; gap: var(--d-gap-lg) var(--d-gap); grid-template-columns: repeat(2, minmax(0, 1fr)); }

@@ -178,6 +178,16 @@ if (manifest && HERO_ROTATION_ENABLED) {
   if (xb !== xe) fail('коледните плочки се различават на двата езика');
 }
 
+// 7) „Вид ястие“ в „Категории“: рецептите в списъка са публикувани и снимките им са в тази версия.
+if (manifest && HERO_ROTATION_ENABLED) for (const loc of ['bg', 'en']) {
+  let data;
+  try { data = JSON.parse(fs.readFileSync(path.join(dist, loc, 'dish-tiles.json'), 'utf8')); } catch (e) { fail(`${loc}/dish-tiles.json: ${e.message}`); continue; }
+  for (const { id, image } of Object.values(data).flat()) {
+    if (!status.get(id)?.[loc === 'en' ? 'enPub' : 'pub']) fail(`${loc}/dish-tiles.json: ${id} не е публикувана`);
+    for (const u of [...image.avif, ...image.webp]) if (!fs.existsSync(path.join(dist, u))) fail(`${loc}/dish-tiles.json: липсва ${u}`);
+  }
+}
+
 const bytes = fs.existsSync(manifestFile) ? fs.statSync(manifestFile).size : 0;
 const summary = { ...audit, manifestBytes: bytes, manifestCount: manifest?.recipes.length ?? 0, exclusions };
 if (reportFile) fs.writeFileSync(reportFile, JSON.stringify(summary, null, 2));

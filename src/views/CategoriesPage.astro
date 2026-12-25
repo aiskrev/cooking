@@ -13,6 +13,7 @@ import { getDiscovery, discoveryUrl, hourlyIds, hourlyRecipes, pickPhoto, recipe
 import { featuredWindow, LEAD_VISIBLE } from '../lib/featured-rotation';
 import { jsonForScript } from '../lib/text';
 import { getChristmasTiles } from '../lib/christmas-tiles';
+import { DISH_WIDTHS, getDishPicks } from '../lib/dish-tiles';
 import { href, t, tn, type Locale, type UiKey } from '../i18n';
 
 interface Props { locale: Locale }
@@ -37,10 +38,12 @@ const leadPhotos = new Set([...skippedPhotoIds, ...lines.flatMap((l) => l.cards.
 // Коледна трапеза: „Международна“ и „Българска“ – същите плочки като на началната страница (src/lib/christmas-tiles.ts)
 const xmasTiles = await getChristmasTiles(locale, Date.now());
 
-// ---- Вид ястие (бенто) ----
+// ---- Вид ястие (бенто): снимката във всяка плочка се сменя всеки час (src/lib/dish-tiles.ts) ----
 const dishOrder = ['mains', 'desserts', 'starters', 'pastry', 'soups', 'salads', 'breakfast', 'sides'];
 const dishes = [...d.facets.dish].sort((a, b) => dishOrder.indexOf(a.id) - dishOrder.indexOf(b.id));
-const dishCards = dishes.map((o, i) => ({ o, pick: pickPhoto(d, recipesIn(d, 'dish', o.id), used), size: i === 0 ? 'xl' : i < 3 ? 'lg' : 'md' }) as const);
+const dishPicks = await getDishPicks(locale);
+for (const id of dishPicks.values()) used.add(id);
+const dishCards = dishes.map((o, i) => { const id = dishPicks.get(o.id); return { o, id, photo: id ? d.photos.get(id) : undefined, size: i === 0 ? 'xl' : i < 3 ? 'lg' : 'md' } as const; });
 
 // ---- Кухни ----
 const cuisineCards = d.facets.cuisine.map((o) => ({ o, pick: pickPhoto(d, recipesIn(d, 'cuisine', o.id), used) }));
@@ -116,9 +119,9 @@ const jsonLd = [
     <section class="dsec" id="vid-yastie" aria-labelledby="dd-title">
       <div class="wrap">
         <div class="dsec-head" data-reveal><h2 id="dd-title">{t(locale, 'disc.dish.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.dish.lead')}</p></div>
-        <ul class="dbento" data-reveal-group>
-          {dishCards.map(({ o, pick, size }) => (
-            <li><DCard locale={locale} size={size} href={o.href ?? discoveryUrl(locale, { dish: [o.id] })} title={o.label} count={count(o.count)} photo={pick.photo} sizes={size === 'xl' ? '(min-width: 64rem) 50vw, 100vw' : '(min-width: 64rem) 25vw, 50vw'} /></li>
+        <ul class="dbento" data-reveal-group data-dish-rotation data-src={`${href(locale)}dish-tiles.json`}>
+          {dishCards.map(({ o, id, photo, size }) => (
+            <li data-dish={o.id} data-recipe-id={id}><DCard locale={locale} size={size} href={o.href ?? discoveryUrl(locale, { dish: [o.id] })} title={o.label} count={count(o.count)} photo={photo} widths={DISH_WIDTHS} sizes={size === 'xl' ? '(min-width: 64rem) 50vw, 100vw' : '(min-width: 64rem) 25vw, 50vw'} /></li>
           ))}
         </ul>
       </div>
@@ -190,6 +193,8 @@ const jsonLd = [
   import '../scripts/discovery';
   import { startLeadRotation } from '../scripts/featured-rotation';
   import { startChristmasTableRotation } from '../scripts/christmas-table-rotation';
+  import { startDishRotation } from '../scripts/dish-rotation';
   startLeadRotation();
+  startDishRotation();
   startChristmasTableRotation();
 </script>

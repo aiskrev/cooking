@@ -144,7 +144,7 @@ a:hover { text-decoration-thickness: 0.12em; }
 @keyframes draw-x { from { transform: scaleX(0); } to { transform: none; } }
 @keyframes draw-y { from { transform: scaleY(0); } to { transform: none; } }
 @keyframes flash { from { background-color: color-mix(in srgb, var(--honey) 34%, transparent); } to { background-color: transparent; } }
-@keyframes marquee { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-24rem, 0, 0); } }
+@keyframes marquee { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
 :root[data-motion='reduced'], :root[data-motion='off'] { --zoom: 1; --nudge: 0px; scroll-behavior: auto; }
 /* Общите правила за „Намалени“ и „Изключени“ са в Base.astro (#motion-css): при „Пълни“ те изобщо не се проверяват */
 :root[data-motion='reduced'] .hero-frame .hero-layer { transition: none !important; } /* смяната на заглавната рецепта е в един кадър */
@@ -274,9 +274,10 @@ a:hover { text-decoration-thickness: 0.12em; }
 .site-footer a { color: #f0d9bf; }
 .site-footer a:hover { color: #fff; }
 .footer-marquee { overflow: hidden; border-bottom: 1px solid rgb(255 255 255 / 0.1); white-space: nowrap; }
-/* Лентата не тече сама: мести се малко, докато посетителят превърта страницата (където браузърът го поддържа) */
-.marquee-track { display: inline-flex; width: max-content; }
-@supports (animation-timeline: view()) { .marquee-track { animation: marquee linear both; animation-timeline: view(); } }
+/* Тече непрекъснато; съдържанието е два пъти, затова -50% е точно началото. Спира под мишката, за да се избере име.
+   Без animation-timeline: при сглобяване попада в краткия запис „animation“ и браузърът отхвърля цялото правило. */
+.marquee-track { display: inline-flex; width: max-content; animation: marquee 110s linear infinite; }
+@media (hover: hover) { .footer-marquee:hover .marquee-track { animation-play-state: paused; } }
 .marquee-track a { display: inline-flex; align-items: center; min-height: 44px; font-size: clamp(0.9rem, 0.86rem + 0.2vw, 1.05rem); color: rgb(255 255 255 / 0.78); text-decoration: none; }
 .marquee-track a::after { content: '✦'; color: #d9aa79; font-size: 0.6em; margin-inline: 1.4rem; }
 

@@ -137,7 +137,8 @@ export function startChristmasTiles(): void {
 
 const waiting = new WeakMap<HTMLElement, { id: string; timer?: number }>();
 
-async function show(tile: HTMLElement, entry: HeroEntry, sizes: string, alt: string, apply: () => void): Promise<void> {
+/** Сменя рецептата в плочката, щом снимката е заредена и посетителят не я ползва. Ползва се и от dish-rotation.ts. */
+export async function show(tile: HTMLElement, entry: Pick<HeroEntry, 'id' | 'image'>, sizes: string, alt: string, apply: () => void): Promise<void> {
   clearTimeout(waiting.get(tile)?.timer);
   const turn: { id: string; timer?: number } = { id: entry.id };
   waiting.set(tile, turn);

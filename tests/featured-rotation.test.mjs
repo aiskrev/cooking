@@ -2,7 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
-import { CHRISTMAS_VISIBLE, christmasOrder, FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, LEAD_VISIBLE, nextFeaturedChange, traditionalPair, typeEntry } from '../src/lib/featured-rotation.ts';
+import { CHRISTMAS_VISIBLE, christmasOrder, dishPools, FEATURED_INTERVAL_MS, FEATURED_INTERVAL_MINUTES, FEATURED_VISIBLE, featuredWindow, featuredOrder, LEAD_VISIBLE, nextFeaturedChange, traditionalPair, typeEntry } from '../src/lib/featured-rotation.ts';
+import { pickForTime } from '../src/lib/hero-rotation.ts';
 
 const at = (iso) => Date.parse(iso);
 const H = 3_600_000;
@@ -100,4 +101,20 @@ test('„Традиционна българска кухня“: основно
   assert.equal(new Set(traditionalPair({ main: ['a', 'b', 'c'], other: [] }, 7 * H)).size, 2);
   assert.deepEqual(traditionalPair({ main: [], other: ['x'] }, 7 * H), ['x']);
   assert.deepEqual(traditionalPair({ main: [], other: [] }, 0), []);
+});
+
+test('„Вид ястие“ в „Категории“: всяка плочка се сменя всеки час, без еднакви снимки едновременно', () => {
+  const ids = (p, n) => Array.from({ length: n }, (_, i) => `${p}-${i}`);
+  const salads = ids('salata', 5), breakfast = ids('zakuska', 7), mains = [...ids('osnovno', 332), ...breakfast.slice(0, 3)], starters = [...ids('meze', 72), ...salads];
+  const pools = dishPools({ mains, starters, salads, breakfast });
+  const now = (h) => Object.values(pools).map((p) => pickForTime(p, h * H, FEATURED_INTERVAL_MS));
+  for (let h = 0; h < 400; h++) {
+    const a = now(h), b = now(h + 1);
+    assert.equal(new Set(a).size, 4, `еднакви в час ${h}`);
+    a.forEach((id, i) => assert.notEqual(id, b[i], `без смяна в час ${h}`));
+  }
+  assert.deepEqual([...pools.salads].sort(), salads, 'малкият вид пази всичките си рецепти');
+  assert.equal(pools.starters.length, 72);
+  assert.deepEqual(new Set(Object.values(pools).flat()), new Set([...mains, ...starters, ...breakfast]), 'никоя рецепта не отпада');
+  assert.deepEqual(dishPools({ salads: ['a'], soups: ['a'] }), { salads: ['a'], soups: ['a'] }, 'вид, чиито рецепти са все в друг, не остава празен');
 });

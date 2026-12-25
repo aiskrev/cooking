@@ -3,7 +3,7 @@
 // Снимките минават през услугата със знак (роля „hero“), със същите ширини като статичната снимка – файловете се споделят.
 import { getImage } from 'astro:assets';
 import { getRecipes, getPhoto, type Recipe, type Photo } from './recipes';
-import { capWidth, fitWidths, wmProps } from './images';
+import { capWidth, fitWidths, wmProps, type Role } from './images';
 import { slugify } from './text';
 import { href } from '../i18n';
 import {
@@ -21,11 +21,11 @@ export interface HeroBuild { manifest: HeroManifest; candidates: Map<string, Her
 /** Кадърът на завършеното ястие: изрично зададеният за героя, иначе заглавният (cover). Без него рецептата не участва. */
 export const finishedDishFile = (r: Recipe): string | undefined => r.bg.hero ?? r.bg.cover;
 
-async function imageSet(photo: Photo) {
-  const widths = fitWidths(HERO_WIDTHS, capWidth(photo, 'hero'));
+export async function imageSet(photo: Photo, role: Role = 'hero', ladder: number[] = HERO_WIDTHS) {
+  const widths = fitWidths(ladder, capWidth(photo, role));
   const width = widths[widths.length - 1];
-  const wm = wmProps(photo, 'hero');
-  // Същите параметри като <Photo role="hero" … widths={HERO_WIDTHS}> → едни и същи файлове (без дублиране).
+  const wm = wmProps(photo, role);
+  // Същите параметри като <Photo role={role} … widths={ladder}> → едни и същи файлове (без дублиране).
   const [avif, webp] = await Promise.all([
     getImage({ src: photo.image, widths, width, format: 'avif', ...wm }),
     getImage({ src: photo.image, widths, width, format: 'webp', ...wm }),
