@@ -28,6 +28,21 @@ export function typeEntry<T extends { id: string; type?: string }>(recipes: read
   return id === undefined ? undefined : own.get(id);
 }
 
+/**
+ * „Вид ястие“ в „Категории“: по една снимка на час за всеки вид. Рецепта от няколко вида (напр. салата, която е и мезе) влиза само
+ * в най-малкия от тях: две плочки не показват една и съща снимка, а малките видове не остават без рецепти.
+ */
+export function dishPools(groups: Record<string, readonly string[]>): Record<string, string[]> {
+  const used = new Set<string>(), out: Record<string, string[]> = {};
+  const keys = Object.keys(groups).sort((a, b) => groups[a].length - groups[b].length || (a < b ? -1 : 1));
+  for (const key of keys) {
+    const own = groups[key].filter((id) => !used.has(id));
+    out[key] = orderIds(own.length ? own : groups[key], 'dish-v1');
+    for (const id of out[key]) used.add(id);
+  }
+  return out;
+}
+
 /** „Традиционна българска кухня“ на началната: двата големи акцента, нови на всеки час. */
 export const TRADITIONAL_SIZES = '(min-width: 900px) 640px, calc(100vw - 32px)';
 /** Първият акцент е основно ястие, вторият – от друг вид: така никога няма две капами или два гювеча един до друг. */
