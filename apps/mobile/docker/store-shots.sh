@@ -16,7 +16,7 @@ rm -rf /tmp/s "$OUT"; mkdir -p "$OUT"
 for x in "bg Български Офлайн" "en English Offline"; do
   set -- $x; case "${ONLY:-$1}" in $1) ;; *) continue;; esac # ONLY=en – само единият език
   language "$([ $1 = bg ] && echo bg-BG || echo en-US)"; bar; sleep 5; bar; sleep 3; bar # след рестарт на екрана първите команди се губят
-  maestro test --test-output-dir /tmp/s -e L=$1 -e LANGUAGE="$2" -e OFFLINE="$3" -e PRODUCT="${PRODUCT:-mushrooms}" e2e/helpers/store-shots.yaml 2>&1 | grep -E "FAILED|Element not found|Assertion is false" 
+  maestro test --test-output-dir /tmp/s -e L=$1 -e LANGUAGE="$2" -e OFFLINE="$3" -e PRODUCT="${PRODUCT:-mushrooms}" e2e/helpers/store-shots.yaml 2>&1 | grep -E "FAILED|Element not found|Assertion is false"
 done
 find /tmp/s -name 'store-*.png' -path '*evidence*' -exec cp {} "$OUT"/ \;
 ls "$OUT"
