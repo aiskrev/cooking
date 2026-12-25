@@ -1,8 +1,9 @@
 // Локалната база. Екраните четат синхронно и се обновяват, когато се промени темата, от която зависят.
-import { openDatabaseSync, type SQLiteBindValue } from 'expo-sqlite';
+import { openDatabaseSync, type SQLiteBindValue, type SQLiteDatabase } from 'expo-sqlite';
 import { useCallback, useMemo, useSyncExternalStore } from 'react';
 
-export const db = openDatabaseSync('cooking.db');
+/** Отваря се в migrate(): грешка тук се показва на човека (app/_layout.tsx), вместо приложението да спре на празен екран. */
+export let db: SQLiteDatabase;
 
 const MIGRATIONS: string[] = [
   `CREATE TABLE meta (k TEXT PRIMARY KEY, v TEXT NOT NULL) WITHOUT ROWID;
@@ -24,6 +25,9 @@ const MIGRATIONS: string[] = [
 ];
 
 export function migrate(): void {
+  // При повторен опит връзката към повредения файл се затваря; самият файл никога не се трие.
+  if (db) { try { db.closeSync(); } catch { /* вече е затворена */ } }
+  db = openDatabaseSync('cooking.db', { useNewConnection: true });
   db.execSync('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON;');
   const at = db.getFirstSync<{ user_version: number }>('PRAGMA user_version')!.user_version;
   for (let v = at; v < MIGRATIONS.length; v++) db.withTransactionSync(() => { db.execSync(MIGRATIONS[v]); db.execSync(`PRAGMA user_version = ${v + 1}`); });

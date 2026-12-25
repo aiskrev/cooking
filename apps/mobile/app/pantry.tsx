@@ -1,4 +1,3 @@
-import { router } from 'expo-router';
 import { useMemo, useState } from 'react';
 import { FlatList, TextInput, View } from 'react-native';
 import { pantry } from '../src/core/search';
@@ -7,6 +6,7 @@ import { catalog } from '../src/data/catalog';
 import { getMeta, setMeta, touch, useLive } from '../src/data/db';
 import { Row } from '../src/ui/cards';
 import { Bar, Chip, Empty, IconBtn, Txt, useSides } from '../src/ui/kit';
+import { goBack } from '../src/ui/navigate';
 import { count } from '../src/ui/strings';
 import { radius, space, useUi } from '../src/ui/theme';
 
@@ -19,11 +19,11 @@ export default function Pantry() {
   const save = (l: string[]) => { setMeta('pantry', JSON.stringify(l)); touch('library'); };
   const add = () => { const v = locale === 'bg' ? fromLatin(text.trim()) : text.trim(); if (v && !have.some((h) => fold(h) === fold(v))) save([...have, v.slice(0, 60)]); setText(''); };
   const cat = useLive(['catalog'], () => catalog(locale), [locale]);
-  const list = useMemo(() => pantry(cat.list, have), [cat, have]);
+  const list = useMemo(() => pantry(cat.list, have, cat.head.aliases), [cat, have]);
   const line = (label: string, items: string[], color: string) => (items.length ? <Txt v="small" color={color}>{label}: {items.join(', ')}</Txt> : null);
   return (
     <View style={{ flex: 1 }}>
-      <Bar title={t('search.pantry')} left={<IconBtn icon="back" label={t('common.back')} onPress={() => router.back()} testID="back" />} />
+      <Bar title={t('search.pantry')} left={<IconBtn icon="back" label={t('common.back')} onPress={goBack} testID="back" />} />
       <FlatList data={list} keyExtractor={(x) => x.recipe.id} keyboardShouldPersistTaps="handled" contentContainerStyle={{ ...sides, paddingBottom: 32 }}
         ListHeaderComponent={
           <View style={{ padding: space.m, gap: 12 }}>

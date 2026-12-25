@@ -1,11 +1,12 @@
 import * as Network from 'expo-network';
 import { router, useFocusEffect } from 'expo-router';
-import { useCallback, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import { AppState, Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import type { Summary } from '../../src/core/contract';
 import { homeAt, nextChange, onlyAvailable } from '../../src/core/home';
 import { catalog } from '../../src/data/catalog';
+import { timed } from '../../src/data/config';
 import { useLive } from '../../src/data/db';
 import { onDevice } from '../../src/data/offline';
 import { Card, openRecipe, Shelf, useMeta } from '../../src/ui/cards';
@@ -35,7 +36,10 @@ export default function Home() {
   const touching = useMemo(() => ({ current: false }), []);
   const now = useSlot(touching);
   const cat = useLive(['catalog', 'settings'], () => catalog(locale), [locale]);
-  const view = useLive(['offline'], () => {
+  // Търсенето, голямата снимка и първият ред излизат веднага; останалите редове са под екрана и се чертаят след тях.
+  const [below, setBelow] = useState(false);
+  useEffect(() => { let t: ReturnType<typeof setTimeout>; const f = requestAnimationFrame(() => { t = setTimeout(() => setBelow(true), 0); }); return () => { cancelAnimationFrame(f); clearTimeout(t); }; }, []);
+  const view = useLive(['offline'], () => timed('подборът за началния екран', () => {
     const { home } = cat.head;
     const p = homeAt(home, cat.list, now);
     const ok = (id: string) => { const i = cat.byId.get(id)?.image; return !!i && onDevice(i[0]); };
@@ -49,7 +53,7 @@ export default function Home() {
       types: p.types.filter((x) => !offline || ok(x.id)).map((x) => cat.byId.get(x.id)!), fine: own(home.fine), latest: own(home.latest),
       cuisines: cat.head.facets.find((f) => f.key === 'cuisine')?.options ?? [],
     };
-  }, [cat, now, offline]);
+  }), [cat, now, offline]);
   const inner = width - left - right;
   const land = width > height;
   // Търсенето е преди снимката, за да се вижда без превъртане (двете пробвани подредби: docs/mobile/screens/nachalen-ekran-a-b.webp).
@@ -76,6 +80,7 @@ export default function Home() {
       {ask}{hero}
       {h && h.photos > 1 ? <View style={{ paddingHorizontal: space.m }}><Btn testID="home-frames" label={t('home.frames')} icon="book" onPress={() => router.push({ pathname: '/gallery/[id]', params: { id: h.id } })} /></View> : null}
       <Shelf title={t('home.featured')} items={view.featured} wide />
+      {below ? <>
       {view.christmas.length ? (
         <View style={{ gap: 12, paddingHorizontal: space.m }}>
           <Txt v="h2">{t('home.xmas')}</Txt>
@@ -93,6 +98,7 @@ export default function Home() {
       </View>
       <Shelf title={t('home.fine')} items={view.fine} />
       <Shelf title={t('home.latest')} items={view.latest} />
+      </> : null}
     </ScrollView>
   );
 }

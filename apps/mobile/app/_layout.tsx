@@ -1,5 +1,5 @@
 import { Image } from 'expo-image';
-import { Stack, usePathname, router } from 'expo-router';
+import { type ErrorBoundaryProps, Stack, usePathname, router } from 'expo-router';
 import * as Notifications from 'expo-notifications';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
@@ -9,7 +9,7 @@ import { AppState, Platform, Vibration, View } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
 import { fetchMissing, loadBundled, sync } from '../src/data/catalog';
-import { mark } from '../src/data/config';
+import { mark, timed } from '../src/data/config';
 import { migrate, onFull, touch } from '../src/data/db';
 import { getSession } from '../src/data/library';
 import { initOffline, tidyOffline } from '../src/data/offline';
@@ -18,35 +18,54 @@ import { Btn, snack, SnackHost, Txt } from '../src/ui/kit';
 import { UiProvider, useUi } from '../src/ui/theme';
 
 SplashScreen.preventAutoHideAsync().catch(() => {});
-migrate();
-initOffline();
-// Временният кеш за снимки: на Android системата го държи до 250 MB, на iOS границата се задава тук.
-if (Platform.OS === 'ios') Image.configureCache({ maxDiskSize: 250e6 });
+// Базата и папката със снимки. При грешка (повреден файл, пълен диск) се вижда обяснение с нов опит, а данните остават на място.
+let booted = false;
+function boot(): void {
+  if (booted) return;
+  migrate();
+  initOffline();
+  // Временният кеш за снимки: на Android системата го държи до 250 MB, на iOS границата се задава тук.
+  if (Platform.OS === 'ios') Image.configureCache({ maxDiskSize: 250e6 });
+  booted = true;
+}
+mark('кодът е зареден');
+try { timed('базата е отворена', boot); } catch { /* повтаря се в Root и там се показва */ }
+const hideSplash = () => { SplashScreen.hideAsync().catch(() => {}); };
 
 const refresh = () => { sync().then(async (s) => { if (s.state === 'ok') { tidyOffline(); await fetchMissing(); } }).catch(() => {}); };
 
 export default function Root() {
-  const [ready, setReady] = useState<'wait' | 'ok' | 'error'>('wait');
+  const [ready, setReady] = useState<'wait' | 'slow' | 'ok' | 'error'>('wait');
   const [tries, setTries] = useState(0);
   useEffect(() => {
-    loadBundled().then(() => setReady('ok'), () => setReady('error')).finally(() => SplashScreen.hideAsync().catch(() => {}));
+    // Началният знак не остава завинаги: ако подготовката се проточи, се вижда какво става.
+    const slow = setTimeout(() => { setReady((r) => (r === 'wait' ? 'slow' : r)); hideSplash(); }, 10_000);
+    (async () => { boot(); touch('settings'); await loadBundled(); })().then(() => setReady('ok'), () => setReady('error')).finally(() => { clearTimeout(slow); hideSplash(); });
+    return () => clearTimeout(slow);
   }, [tries]);
   useEffect(() => {
     if (ready !== 'ok') return;
     initNotifications().then(reconcile).catch(() => {});
-    refresh();
+    // Проверката за нови рецепти изчаква първия екран: тя чете целия каталог и на двата езика.
+    const first = setTimeout(refresh, 2500);
     const sub = AppState.addEventListener('change', (s) => { if (s === 'active') { touch('timers'); reconcile().catch(() => {}); refresh(); } });
-    return () => sub.remove();
+    return () => { clearTimeout(first); sub.remove(); };
   }, [ready]);
   return (
     <GestureHandlerRootView style={{ flex: 1 }}><SafeAreaProvider><UiProvider>
-      {ready === 'ok' ? <Shell /> : ready === 'error' ? <Broken retry={() => { setReady('wait'); setTries((n) => n + 1); }} /> : null}
+      {ready === 'ok' ? <Shell /> : ready === 'error' ? <Broken retry={() => { setReady('wait'); setTries((n) => n + 1); }} /> : ready === 'slow' ? <Message text="start.wait" /> : null}
     </UiProvider></SafeAreaProvider></GestureHandlerRootView>
   );
 }
-function Broken({ retry }: { retry: () => void }) {
+/** Грешка при изчертаване, където и да е: обяснение с нов опит вместо празен екран. */
+export function ErrorBoundary({ retry }: ErrorBoundaryProps) {
+  useEffect(hideSplash, []);
+  return <SafeAreaProvider><UiProvider><Broken retry={() => { void retry(); }} /></UiProvider></SafeAreaProvider>;
+}
+const Broken = ({ retry }: { retry: () => void }) => <Message text="start.error" retry={retry} />;
+function Message({ text, retry }: { text: 'start.error' | 'start.wait'; retry?: () => void }) {
   const { c, dark, t } = useUi();
-  return <View style={{ flex: 1, justifyContent: 'center', padding: 24, gap: 16, backgroundColor: c.bg }}><StatusBar style={dark ? 'light' : 'dark'} /><Txt>{t('common.error')}</Txt><Btn label={t('offline.retry')} onPress={retry} /></View>;
+  return <View testID={text} style={{ flex: 1, justifyContent: 'center', padding: 24, gap: 16, backgroundColor: c.bg }}><StatusBar style={dark ? 'light' : 'dark'} /><Txt>{t(text)}</Txt>{retry ? <Btn testID="start-retry" label={t('offline.retry')} onPress={retry} /> : null}</View>;
 }
 function Shell() {
   const { c, dark, t, reduceMotion } = useUi();

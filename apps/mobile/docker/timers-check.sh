@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Поведение на таймера извън екрана. В контейнера с емулатора; всяка част е отделна и трае до 2 минути:
-#   bash docker/timers-check.sh [background] [lock] [doze] [force] [denied] [exact-lock] [exact-doze] [windows] [clock] [sound] [tap] [return] [grant]
+#   bash docker/timers-check.sh [background] [lock] [doze] [force] [denied] [exact-lock] [exact-doze] [windows] [clock] [zone] [sound] [tap] [return] [grant]
 # Без част – всички подред.
 set -uo pipefail
 P="${PKG:-com.aicommercestudio.recipes.preview}"; S=modernkitchenpreview; OUT=/src/evidence
@@ -34,6 +34,7 @@ for part in "$@"; do case "$part" in
   exact-lock) exact; startN 1; adb shell input keyevent POWER; report "точни известия, заключен екран"; wake;;
   exact-doze) exact; startN 1; doze; report "точни известия, Doze"; undoze;;
   windows) fresh; for m in 5 20; do startN $m; done; adb shell dumpsys alarm | tr -d '\r' | awk '/Alarm\{/{w=0} /walarm.*expo.modules.notifications/{w=1} w&&/window=/{match($0,/window=[^ ]+/); print substr($0,RSTART,RLENGTH); w=0}' | sort -u | tr '\n' ' ' | sed 's/^/таймери 5 и 20 мин, прозорец на системата: /'; echo;;
+  zone) fresh; startN 5; go /cook/tikvenik 3; old=$(adb shell getprop persist.sys.timezone | tr -d '\r'); a=$(dump | grep -m1 'resource-id="timer-running"' | grep -oE '[0-9]+:[0-9]{2}' | head -1); adb shell cmd alarm set-timezone Asia/Tokyo; sleep 4; b=$(dump | grep -m1 'resource-id="timer-running"' | grep -oE '[0-9]+:[0-9]{2}' | head -1); echo "часова зона $old → $(adb shell getprop persist.sys.timezone | tr -d '\r'): остатък $a → $b"; adb exec-out screencap -p > $OUT/timer-zone.png; adb shell cmd alarm set-timezone "$old";;
   clock) fresh; startN 5; adb shell input keyevent HOME; adb root >/dev/null; sleep 3; adb wait-for-device; adb shell settings put global auto_time 0; T=$(now); adb shell "date @$(( T/1000 + 600 ))" >/dev/null; sleep 20; w=$(last); echo "часовникът е преместен с 10 минути напред: известие ${w:+има}${w:-няма}" | sed 's/има[0-9]*/има/'; go /cook/tikvenik 5; adb exec-out screencap -p > $OUT/timer-clock.png; echo "на екрана: $(dump | grep -c 'resource-id="timer-done"') изтекъл таймер"
     adb shell "date @$(( T/1000 + 30 ))" >/dev/null; adb shell settings put global auto_time 1; adb unroot >/dev/null; sleep 2; adb wait-for-device;;
   sound) fresh; startN 1; while [ "$(now)" -lt $(( END + 9000 )) ]; do sleep 1; done; adb exec-out screencap -p > $OUT/timer-front.png; w=$(last); echo "на екрана: сигнали на секунда $(pings $(( END - 2000 ))) след края; изтекъл таймер: $(dump | grep -c 'resource-id="timer-done"'); известие отгоре: ${w:-няма}; още записани: $(alarms)";;

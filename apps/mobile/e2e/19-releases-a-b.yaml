@@ -1,0 +1,94 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Издания А → Б → А: любими, снимки, списък и започнато готвене"
+tags: [fixture]
+---
+- setAirplaneMode: disabled
+- evalScript: ${http.get('http://localhost:8099/__mode/base')}
+- launchApp: { clearState: true, permissions: { notifications: allow } }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+# издание А: любими, свалени снимки, списък и готвене до стъпка 3 с отметнат продукт
+- openLink: modernkitchenpreview:///recipe/banitsa-sas-sirene
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- tapOn: { id: favorite }
+- openLink: modernkitchenpreview:///recipe/tarator
+- extendedWaitUntil: { visible: "Таратор.*", timeout: 15000 }
+- tapOn: { id: favorite }
+- scrollUntilVisible: { element: { id: offline }, direction: DOWN, centerElement: true }
+- tapOn: { id: offline }
+- extendedWaitUntil: { visible: "Свали|СВАЛИ", timeout: 40000 }
+- tapOn: "Свали|СВАЛИ"
+- extendedWaitUntil: { visible: { id: offline-ready }, timeout: 60000 }
+- tapOn: { id: add-list }
+- tapOn: { id: start-cook }
+- extendedWaitUntil: { visible: { id: cook }, timeout: 15000 }
+- tapOn: { id: cook-next }
+- tapOn: { id: cook-next }
+- extendedWaitUntil: { visible: { id: cook-text, text: "Счукайте чесъна.*" }, timeout: 10000 }
+- tapOn: { id: cook-food }
+- tapOn: { text: ".*кисело мляко.*", index: 0 }
+- takeScreenshot: evidence/19-a-ticked
+- tapOn: { id: sheet-close }
+- tapOn: { id: cook-close }
+# повредени отговори: издание А остава
+- openLink: modernkitchenpreview:///settings
+- extendedWaitUntil: { visible: { id: settings-screen }, timeout: 10000 }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: missing, EXPECT: "Сайтът още не предлага.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: html, EXPECT: "Обновяването не успя.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: missing, EXPECT: "Сайтът още не предлага.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: baddate, EXPECT: "Обновяването не успя.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: missing, EXPECT: "Сайтът още не предлага.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: duplicate, EXPECT: "Обновяването не успя.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: missing, EXPECT: "Сайтът още не предлага.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: half, EXPECT: "Обновяването не успя.*|Няма връзка.*" } }
+- openLink: modernkitchenpreview:///recipe/tarator
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- assertNotVisible: "Таратор, второ издание"
+# издание Б
+- openLink: modernkitchenpreview:///settings
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: b, EXPECT: ".*обновен.*" } }
+- openLink: modernkitchenpreview:///recipe/tarator
+- extendedWaitUntil: { visible: "Таратор, второ издание", timeout: 15000 }
+- assertVisible: "Махни от любими"
+- scrollUntilVisible: { element: { id: offline-ready }, direction: DOWN, centerElement: true }
+- takeScreenshot: evidence/19-b-recipe
+- openLink: modernkitchenpreview:///recipe/banitsa-sas-sirene
+- extendedWaitUntil: { visible: "Рецептата вече не е публикувана.*", timeout: 15000 }
+- openLink: modernkitchenpreview:///discover?focus=
+- extendedWaitUntil: { visible: { id: search }, timeout: 10000 }
+- tapOn: { id: search }
+- inputText: "testova"
+- extendedWaitUntil: { visible: { text: "Тестова рецепта за телефона.*" }, timeout: 15000 }
+- hideKeyboard
+# започнатото по А готвене остава на същия текст и казва, че рецептата е сменена
+- stopApp
+- setAirplaneMode: enabled
+- openLink: modernkitchenpreview:///cook/tarator?resume=1
+- extendedWaitUntil: { visible: { id: cook-text, text: "Счукайте чесъна.*" }, timeout: 60000 }
+- assertVisible: { id: cook-step, text: ".*3.*9.*" }
+- takeScreenshot: evidence/19-b-session
+- tapOn: { id: cook-close }
+- openLink: modernkitchenpreview:///list
+- extendedWaitUntil: { visible: { id: list }, timeout: 15000 }
+- assertVisible: ".*кисело мляко.*"
+- takeScreenshot: evidence/19-b-list
+# обратно към А и рестарт без мрежа
+- setAirplaneMode: disabled
+- openLink: modernkitchenpreview:///settings
+- extendedWaitUntil: { visible: { id: settings-screen }, timeout: 10000 }
+- waitForAnimationToEnd: { timeout: 6000 }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: missing, EXPECT: "Сайтът още не предлага.*" } }
+- runFlow: { file: helpers/refresh.yaml, env: { MODE: base, EXPECT: ".*обновен.*" } }
+- stopApp
+- setAirplaneMode: enabled
+- openLink: modernkitchenpreview:///recipe/banitsa-sas-sirene
+- extendedWaitUntil: { visible: "Махни от любими", timeout: 60000 }
+- openLink: modernkitchenpreview:///recipe/tarator
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- assertNotVisible: "Таратор, второ издание"
+- assertVisible: "Махни от любими"
+- openLink: modernkitchenpreview:///recipe/testova-recepta
+- extendedWaitUntil: { visible: "Рецептата вече не е публикувана.*", timeout: 15000 }
+- openLink: modernkitchenpreview:///cook/tarator?resume=1
+- extendedWaitUntil: { visible: { id: cook-text, text: "Счукайте чесъна.*" }, timeout: 15000 }
+- takeScreenshot: evidence/19-a-again
+- setAirplaneMode: disabled

@@ -106,6 +106,15 @@ test('какво имам вкъщи: частичното съвпадение 
   assert.equal(haveMatch('лукова супа', 'лук'), 'no');
   const [p] = pantry([sum('a', { ingredients: ['картофи', 'кокосово мляко', 'лук', 'сол'] })], ['картофи', 'мляко']);
   assert.deepEqual([p.found, p.unsure, p.missing], [['картофи'], ['кокосово мляко'], ['лук']]);
+  // празен избор, нулев резултат, главни букви, няколко думи и смяна на езика
+  assert.deepEqual(pantry([sum('a')], []), []);
+  assert.deepEqual(pantry([sum('a')], ['ананас']), []);
+  assert.deepEqual(pantry([sum('a', { ingredients: ['Кисело мляко'] })], ['КИСЕЛО  мляко'])[0].found, ['Кисело мляко']);
+  const same = [['яйце', 'яйца', 'egg', 'eggs'], ['телешко', 'говеждо', 'beef', 'veal']];
+  const en = sum('a', { ingredients: ['eggs', 'flour'] });
+  assert.deepEqual(pantry([en], ['яйца']), [], 'без синоними друг език не се познава');
+  assert.deepEqual([pantry([en], ['яйца'], same)[0].unsure, pantry([en], ['eggs'], same)[0].found], [['eggs'], ['eggs']]);
+  assert.deepEqual(pantry([sum('a', { ingredients: ['телешко филе'] })], ['говеждо'], same)[0].unsure, ['телешко филе'], 'сродно, но не същото');
 });
 
 const home = { hero: ['a', 'b', 'c'], featured: ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'], traditional: { main: ['a', 'b'], other: ['c', 'd'] }, traditionalGrid: [], fine: [], latest: [], christmas: { intlxmas: ['e', 'f'], bgxmas: ['g', 'h'] }, types: ['supi', 'deserti', 'garnituri'] };
@@ -125,9 +134,10 @@ test('начален екран: смяна точно на границите 1
 
 test('договор: грешен отпечатък, чужд адрес, повторен или липсващ идентификатор се отхвърлят', () => {
   const ref = (l: string) => ({ url: `/mobile/v1/${l}/index.${'b'.repeat(16)}.json`, bytes: 5, sha256: 'b'.repeat(64) });
-  const m = { schemaVersion: 1, minSchemaVersion: 1, releaseId: 'x', generatedAt: 'y', locales: { bg: { count: 1, index: ref('bg') }, en: { count: 1, index: ref('en') } } };
+  const m = { schemaVersion: 1, minSchemaVersion: 1, releaseId: 'x', generatedAt: '2026-12-24T10:00:00.000Z', locales: { bg: { count: 1, index: ref('bg') }, en: { count: 1, index: ref('en') } } };
   assert.equal(parseManifest(m).locales.bg.count, 1);
   assert.throws(() => parseManifest({ ...m, minSchemaVersion: 2 }), /unsupported-schema/);
+  for (const generatedAt of ['y', '', '9999', '2026-13-45T10:00:00Z', null, undefined]) assert.throws(() => parseManifest({ ...m, generatedAt }), /дата/, String(generatedAt));
   assert.throws(() => parseManifest({ ...m, locales: { ...m.locales, en: { count: 1, index: { ...ref('en'), url: 'https://evil.com/x' } } } }), /адрес/);
   const none = { hero: [], featured: [], traditional: { main: [], other: [] }, traditionalGrid: [], fine: [], latest: [], christmas: {}, types: [] };
   const ix = (recipes: Summary[], h: unknown = none) => ({ schemaVersion: 1, locale: 'bg', facets: [], aliases: [], home: h, recipes });

@@ -1,5 +1,5 @@
 import { activateKeepAwakeAsync, deactivateKeepAwake } from 'expo-keep-awake';
-import { router, useLocalSearchParams } from 'expo-router';
+import { useLocalSearchParams } from 'expo-router';
 import { type ComponentRef, useEffect, useRef, useState } from 'react';
 import { ActivityIndicator, AppState, BackHandler, ScrollView, StyleSheet, useWindowDimensions, View } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
@@ -16,9 +16,10 @@ import { useSettings } from '../../src/data/settings';
 import { clearTimers, useTimers } from '../../src/data/timers';
 import { afterSheet, Btn, Empty, IconBtn, Notice, Photo, Sheet, Txt, useSides } from '../../src/ui/kit';
 import { minutes } from '../../src/ui/strings';
+import { goBack } from '../../src/ui/navigate';
 import { radius, space, useUi } from '../../src/ui/theme';
 
-const leave = () => (router.canGoBack() ? router.back() : router.replace('/'));
+const leave = goBack;
 
 export default function CookScreen() {
   const { c, t, locale: ui } = useUi();

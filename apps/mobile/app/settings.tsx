@@ -1,8 +1,7 @@
 import Constants from 'expo-constants';
 import { Image } from 'expo-image';
-import { router } from 'expo-router';
 import { useState, type ReactNode } from 'react';
-import { Alert, Linking, ScrollView, Switch, View } from 'react-native';
+import { Alert, ScrollView, Switch, View } from 'react-native';
 import { catalog, fetchMissing, sync, syncState } from '../src/data/catalog';
 import { SITE } from '../src/data/config';
 import { getMeta, useLive } from '../src/data/db';
@@ -12,6 +11,7 @@ import { setSettings, useSettings } from '../src/data/settings';
 import { clearTimers } from '../src/data/timers';
 import { Bar, Btn, Chip, IconBtn, snack, Txt, useSides } from '../src/ui/kit';
 import { megabytes } from '../src/ui/strings';
+import { goBack, openOnSite } from '../src/ui/navigate';
 import { space, useUi } from '../src/ui/theme';
 
 export default function SettingsScreen() {
@@ -30,7 +30,7 @@ export default function SettingsScreen() {
   const chips = (list: { v: string; label: string }[], on: string, set: (v: never) => void) => <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>{list.map((x) => <Chip key={x.v} label={x.label} on={x.v === on} onPress={() => set(x.v as never)} />)}</View>;
   return (
     <View style={{ flex: 1 }}>
-      <Bar title={t('settings.title')} left={<IconBtn icon="back" label={t('common.back')} onPress={() => router.back()} testID="back" />} />
+      <Bar title={t('settings.title')} left={<IconBtn icon="back" label={t('common.back')} onPress={goBack} testID="back" />} />
       <ScrollView testID="settings-screen" contentContainerStyle={{ ...sides, paddingTop: space.m, gap: space.l, paddingBottom: 48 }}>
         {group(t('settings.language'), chips([{ v: 'bg', label: 'Български' }, { v: 'en', label: 'English' }], s.locale, (v) => setSettings({ locale: v })))}
         {group(t('settings.theme'), chips((['system', 'light', 'dark'] as const).map((v) => ({ v, label: t(`settings.theme.${v}`) })), s.theme, (v) => setSettings({ theme: v })))}
@@ -38,7 +38,7 @@ export default function SettingsScreen() {
         {group(t('settings.catalog'), <><Txt testID="catalog-info" v="small" color={c.muted}>{t('settings.count', { n: info.n, date })}</Txt><Txt testID="sync-state" v="small" accessibilityLiveRegion="polite">{t(`sync.${state.state}`)}</Txt><Btn testID="refresh" busy={busy} label={t('settings.refresh')} onPress={refresh} disabled={busy} /></>)}
         {group(t('settings.storage'), <><Txt testID="used" v="small" color={c.muted}>{t('settings.used', { size: megabytes(locale, used) })}</Txt><Btn testID="clear-cache" label={t('settings.clearCache')} onPress={async () => { await Image.clearMemoryCache(); await Image.clearDiskCache(); snack(t('settings.cacheCleared')); }} /></>)}
         {group(t('settings.privacy'), <><Txt v="small" color={c.muted}>{t('settings.privacyText')}</Txt>
-          <Btn testID="privacy-policy" kind="plain" label={t('settings.policy')} onPress={() => Linking.openURL(SITE + (locale === 'bg' ? '/bg/poveritelnost/' : '/en/privacy/')).catch(() => snack(t('common.error')))} />
+          <Btn testID="privacy-policy" kind="plain" label={t('settings.policy')} onPress={() => openOnSite(SITE + (locale === 'bg' ? '/bg/poveritelnost/' : '/en/privacy/')).catch(() => snack(t('common.error')))} />
           <Btn testID="clear-history" label={t('settings.clearHistory')} onPress={() => ask(t('settings.clearHistory'), t('settings.clearHistoryAsk'), clearHistory)} />
           <Btn testID="clear-all" kind="plain" label={t('settings.clearAll')} onPress={() => ask(t('settings.clearAll'), t('settings.clearAllAsk'), () => { clearPersonal(); clearTimers().catch(() => {}); })} /></>)}
         <Txt v="small" color={c.muted}>{t('settings.version', { v: `${Constants.expoConfig?.version ?? ''} (${Constants.expoConfig?.android?.versionCode ?? ''})` })}</Txt>

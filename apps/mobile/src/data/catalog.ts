@@ -3,7 +3,7 @@ import * as Network from 'expo-network';
 import { Asset } from 'expo-asset';
 import * as Crypto from 'expo-crypto';
 import { File } from 'expo-file-system';
-import { parseDetail, parseIndex, parseManifest, LOCALES, type Detail, type FileRef, type Index, type Locale, type Manifest, type Summary } from '../core/contract';
+import { isTime, parseDetail, parseIndex, parseManifest, LOCALES, type Detail, type FileRef, type Index, type Locale, type Manifest, type Summary } from '../core/contract';
 import { ftsQuery, searchText } from '../core/search';
 import { CONTENT_BASE, mark, timed } from './config';
 import { all, db, getMeta, one, run, setMeta, touch } from './db';
@@ -15,8 +15,11 @@ const memory = new Map<Locale, Loaded>();
 export function catalog(locale: Locale): Loaded {
   let c = memory.get(locale);
   if (!c) {
-    const list = all<{ body: string }>('SELECT body FROM recipe WHERE locale = ? ORDER BY pos', locale).map((r) => JSON.parse(r.body) as Summary);
-    c = { head: JSON.parse(getMeta(`head.${locale}`)!) as Head, list, byId: new Map(list.map((r) => [r.id, r])) };
+    c = timed('каталогът от базата', () => {
+      // Един низ вместо ред по ред: всяко минаване между базата и кода струва време при всяко отваряне.
+      const list = JSON.parse(one<{ x: string }>("SELECT '[' || COALESCE(group_concat(body, ','), '') || ']' AS x FROM (SELECT body FROM recipe WHERE locale = ? ORDER BY pos)", locale)!.x) as Summary[];
+      return { head: JSON.parse(getMeta(`head.${locale}`)!) as Head, list, byId: new Map(list.map((r) => [r.id, r])) };
+    });
     memory.set(locale, c);
   }
   return c;
@@ -53,6 +56,8 @@ function activate(manifest: Manifest, indexes: Record<Locale, Index>, details?: 
       run('DELETE FROM detail WHERE locale = ? AND id NOT IN (SELECT id FROM recipe WHERE locale = ?)', locale, locale);
     }
     setMeta('release', manifest.releaseId);
+    // Отпечатъкът на стария manifest вече не описва каталога в базата: иначе след обновяване на приложението сайтът отговаря „без промяна“.
+    setMeta('etag', null);
     setMeta('generatedAt', manifest.generatedAt);
   });
   memory.clear();
@@ -67,7 +72,7 @@ export async function loadBundled(): Promise<void> {
 async function readBundled(): Promise<void> {
   const built = require('../../assets/catalog/version.json') as { releaseId: string; generatedAt: string };
   const have = getMeta('generatedAt');
-  if (have && have >= built.generatedAt) return;
+  if (isTime(have) && have >= built.generatedAt) return;
   const at = performance.now();
   const asset = await Asset.fromModule(require('../../assets/catalog/catalog.pack')).downloadAsync();
   const text = await new File(asset.localUri!).text();

@@ -1,0 +1,52 @@
+# Мобилното приложение: общи правила, типове, тестове, настройки и JS пакети за Android и iOS (без native сглобяване).
+# Пуска се само при промяна, която стига до приложението: самото то, общите правила на сайта или каталогът /mobile/v1.
+name: Mobile
+
+on:
+  pull_request:
+    paths:
+      - 'apps/mobile/**'
+      - 'scripts/mobile/**'
+      - 'src/lib/hero-rotation.ts'
+      - 'src/lib/featured-rotation.ts'
+      - 'src/i18n/**'
+      - 'src/lib/mobile-export.ts'
+      - 'src/pages/mobile/**'
+      - 'tests/mobile-*.test.mjs'
+      - '.easignore'
+      - '.github/workflows/mobile.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mobile-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Mobile verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24.24.0
+          cache: npm
+          cache-dependency-path: apps/mobile/package-lock.json
+      - name: Правилата за файловете с връзките
+        run: node --test tests/mobile-links.test.mjs
+      - name: Проверки
+        working-directory: apps/mobile
+        run: node scripts/verify.mjs --install --out "$RUNNER_TEMP/mobile-verify"
+      - name: Дневници
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: mobile-verify
+          path: ${{ runner.temp }}/mobile-verify
+          retention-days: 7

@@ -39,15 +39,18 @@ function matchWords(a: readonly string[], b: readonly string[]): Match {
 const seen = new Map<string, readonly string[]>();
 const split = (s: string): readonly string[] => { let w = seen.get(s); if (!w) seen.set(s, (w = words(s))); return w; };
 export interface Pantry { recipe: Summary; found: string[]; unsure: string[]; missing: string[] }
-export function pantry(recipes: readonly Summary[], have: readonly string[]): Pantry[] {
+/** aliases: „яйца“ намира и „яйце“, а след смяна на езика и „eggs“. Съвпадение само през синоним е „провери дали е същото“ (говеждо и телешко са в една група). */
+export function pantry(recipes: readonly Summary[], have: readonly string[], aliases: readonly string[][] = []): Pantry[] {
   if (!have.length) return [];
   const mine = have.map(words);
+  const like = mine.map((w) => (w.length === 1 ? aliases.map((g) => g.map(words)).filter((g) => g.some((x) => x.length === 1 && x[0] === w[0])).flat().filter((x) => x.join(' ') !== w[0]) : []));
+  const match = (w: readonly string[], i: number): Match => { const m = matchWords(w, mine[i]); return m === 'no' && like[i].some((x) => matchWords(w, x) !== 'no') ? 'maybe' : m; };
   return recipes.map((recipe) => {
     const out: Pantry = { recipe, found: [], unsure: [], missing: [] };
     for (const i of recipe.ingredients) {
       const w = split(i);
       if (STAPLES.test(w.join(' '))) continue;
-      const m = mine.map((h) => matchWords(w, h));
+      const m = mine.map((_, i) => match(w, i));
       (m.includes('yes') ? out.found : m.includes('maybe') ? out.unsure : out.missing).push(i);
     }
     return out;

@@ -1,6 +1,6 @@
 import { router, useLocalSearchParams } from 'expo-router';
 import { type ComponentRef, useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, Alert, Linking, ScrollView, Share, useWindowDimensions, View } from 'react-native';
+import { ActivityIndicator, Alert, ScrollView, Share, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import type { Detail, Locale, Summary } from '../../src/core/contract';
 import { Ingredients, Servings } from '../../src/features/ingredients';
@@ -13,6 +13,7 @@ import { cancelDownload, download, estimate, removeOffline, useOfflineStatus } f
 import { setSettings } from '../../src/data/settings';
 import { Shelf } from '../../src/ui/cards';
 import { afterSheet, Bar, Btn, Chip, Empty, IconBtn, Notice, Photo, Sheet, snack, Txt } from '../../src/ui/kit';
+import { goBack, openOnSite } from '../../src/ui/navigate';
 import { count, megabytes, minutes } from '../../src/ui/strings';
 import { radius, space, useUi } from '../../src/ui/theme';
 
@@ -27,7 +28,7 @@ export default function RecipeScreen() {
   const other: Locale = locale === 'bg' ? 'en' : 'bg';
   return (
     <View style={{ flex: 1 }}>
-      <Bar left={<IconBtn icon="back" label={t('common.back')} onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))} testID="back" />}
+      <Bar left={<IconBtn icon="back" label={t('common.back')} onPress={goBack} testID="back" />}
         title={d.state === 'ok' ? d.detail.title : ''} right={d.state === 'ok' ? <Actions detail={d.detail} /> : null} />
       {d.state === 'ok' ? <Body key={`${locale}-${p.id}`} detail={d.detail} stale={d.stale} step={Number(p.step) || undefined} />
         : d.state === 'loading' ? <ActivityIndicator style={{ marginTop: 60 }} />
@@ -137,7 +138,7 @@ function Body({ detail: d, stale, step }: { detail: Detail; stale: boolean; step
             {(d.allergens.length ? d.allergens : d.possibleAllergens).length ? <Notice title={t('recipe.allergens')} text={(d.allergens.length ? d.allergens : d.possibleAllergens).join(', ')} /> : null}
             {d.notice.illustrative ? <Notice title={t('recipe.illustrative')} text={d.notice.illustrative} /> : null}
             {d.notice.translation ? <Notice text={d.notice.translation} /> : null}
-            <Btn testID="open-web" kind="plain" label={t('recipe.openWeb')} onPress={() => Linking.openURL(SITE + d.url).catch(() => snack(t('common.error')))} />
+            <Btn testID="open-web" kind="plain" label={t('recipe.openWeb')} onPress={() => openOnSite(SITE + d.url).catch(() => snack(t('common.error')))} />
             {d.locale !== locale ? <Btn kind="plain" label={`${t('settings.language')}: ${t(`lang.${d.locale}`)}`} onPress={() => setSettings({ locale: d.locale })} /> : null}
           </View>
           <Shelf title={t('recipe.related')} items={related} />

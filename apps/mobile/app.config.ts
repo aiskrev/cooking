@@ -13,6 +13,10 @@ if (variant !== 'development' && !/^https:\/\//.test(contentBase) && process.env
 // Изданието за магазина чете само живия сайт: без локален адрес и без тестови данни, дори при изрично разрешение за проба.
 if (variant === 'production' && (contentBase !== `https://${HOST}` || process.env.ALLOW_TEST_CONTENT)) throw new Error('production: само живият сайт, без тестово съдържание.');
 const local = contentBase.startsWith('http://');
+// Безплатният личен екип на Apple (Xcode Personal Team) не поддържа Associated Domains. Само за проба на собствен iPhone, само в development:
+// всичко друго остава същото, а връзките от сайта към приложението в този вариант НЕ са проверими.
+const personalTeam = process.env.IOS_PERSONAL_TEAM === '1';
+if (personalTeam && variant !== 'development') throw new Error('IOS_PERSONAL_TEAM е само за development.');
 
 // Известията са само местни: правото за отдалечени известия, което expo-notifications добавя, не се иска от Apple.
 const withoutPush = (c: ExpoConfig): ExpoConfig => withEntitlementsPlist(c, (x) => { delete x.modResults['aps-environment']; return x; });
@@ -29,7 +33,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   name: `Модерна кухня${v.name}`, slug: 'cooking', version: '1.0.0', orientation: 'default', scheme: `modernkitchen${v.id.replace('.', '')}`,
   userInterfaceStyle: 'automatic', primaryColor: '#772e38', icon: './assets/icon.png', platforms: ['ios', 'android'],
   ios: {
-    bundleIdentifier: id, buildNumber: '2', supportsTablet: false, associatedDomains: [`applinks:${HOST}`],
+    bundleIdentifier: id, buildNumber: '3', supportsTablet: false, associatedDomains: personalTeam ? [] : [`applinks:${HOST}`],
     infoPlist: { NSAppTransportSecurity: { NSAllowsArbitraryLoads: false, NSAllowsLocalNetworking: variant === 'development' }, ITSAppUsesNonExemptEncryption: false, CFBundleDevelopmentRegion: 'bg', CFBundleLocalizations: ['bg', 'en'], UISupportedInterfaceOrientations: ['UIInterfaceOrientationPortrait', 'UIInterfaceOrientationLandscapeLeft', 'UIInterfaceOrientationLandscapeRight'] },
     privacyManifests: {
       NSPrivacyTracking: false, NSPrivacyTrackingDomains: [], NSPrivacyCollectedDataTypes: [],
@@ -42,7 +46,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     },
   },
   android: {
-    package: id, versionCode: 2, allowBackup: false, predictiveBackGestureEnabled: false,
+    package: id, versionCode: 3, allowBackup: false, predictiveBackGestureEnabled: false,
     adaptiveIcon: { foregroundImage: './assets/icon-foreground.png', monochromeImage: './assets/icon-monochrome.png', backgroundColor: '#150809' },
     permissions: ['android.permission.INTERNET', 'android.permission.POST_NOTIFICATIONS', 'android.permission.VIBRATE', 'android.permission.SCHEDULE_EXACT_ALARM'],
     blockedPermissions: ['android.permission.READ_EXTERNAL_STORAGE', 'android.permission.WRITE_EXTERNAL_STORAGE', 'android.permission.READ_MEDIA_IMAGES', 'android.permission.SYSTEM_ALERT_WINDOW', 'android.permission.USE_EXACT_ALARM', 'android.permission.RECORD_AUDIO', 'android.permission.CAMERA', 'com.google.android.gms.permission.AD_ID', 'com.google.android.c2dm.permission.RECEIVE',

@@ -24,6 +24,17 @@
 ```
 `-Recipes` е папката с рецептите от пълно и актуално копие на сайта, със снимките, а `-Overlay` – рецепти, редактирани на живо в администрацията. Скриптът спира, ако снимките липсват, и сверява бройката с живия `sitemap`: непълен каталог не може да влезе в приложението.
 
+Всички проверки без емулатор – общи правила със сайта, типове, тестове, настройки и пакети за Android и iOS в трите варианта (около 5 минути):
+```powershell
+./scripts/mobile/verify.ps1
+```
+Резултатът е в `reports/mobile-verify/verify.csv`; провалена проверка връща код 1.
+
+Живият каталог и файловете за връзките, само четене:
+```powershell
+docker run --rm -v ${PWD}/scripts/mobile:/s:ro --entrypoint node cooking-mobile-android /s/check-live.mjs
+```
+
 Емулатор и тестове:
 ```powershell
 ./scripts/mobile/emulator.ps1 start
@@ -46,6 +57,10 @@
 ```
 
 ## iPhone и облачно компилиране
+На Mac с Xcode 26.4 или по-нов: `bash scripts/mobile/ios-simulator.sh` компилира, инсталира и пуска приложението на малък и голям симулатор. Същото прави `.github/workflows/mobile-ios.yml`, който се пуска само ръчно от GitHub → Actions, след като влезе в основния клон.
+
+На собствен iPhone с безплатен Apple профил: в `apps/mobile` се пуска `IOS_PERSONAL_TEAM=1 APP_VARIANT=development npx expo run:ios --device --configuration Release` (с `Release` не му трябва компютър след инсталирането). Не е изпробвано, защото няма Mac. Изтича след 7 дни и връзките от сайта не отварят приложението.
+
 Какво би пътувало към EAS Build (нищо не се качва):
 ```powershell
 ./scripts/mobile/archive.ps1

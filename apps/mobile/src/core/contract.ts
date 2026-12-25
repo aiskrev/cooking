@@ -49,11 +49,14 @@ function fileRef(v: unknown, w: string, prefix: string): FileRef {
   return { url, sha256, bytes: int(r.bytes, w, 2, 20e6) };
 }
 
+export const isTime = (v: unknown): v is string => typeof v === 'string' && /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d+)?Z$/.test(v) && !Number.isNaN(Date.parse(v));
 export function parseManifest(v: unknown): Manifest {
   const m = obj(v, 'manifest');
   if (int(m.minSchemaVersion, 'minSchemaVersion', 1) > SCHEMA) fail('unsupported-schema');
   const locales = obj(m.locales, 'locales');
   const one = (l: Locale) => { const x = obj(locales[l], l); return { count: int(x.count, `${l}.count`, 1, 20000), index: fileRef(x.index, `${l}.index`, `/mobile/v1/${l}/index`) }; };
+  // Датата решава кой каталог е по-нов (вграденият или вече приетият): неразчетена стойност би спряла следващите вградени каталози.
+  if (!isTime(m.generatedAt)) fail('generatedAt: дата');
   return { schemaVersion: int(m.schemaVersion, 'schemaVersion', 1), minSchemaVersion: m.minSchemaVersion, releaseId: str(m.releaseId, 'releaseId', 64), generatedAt: str(m.generatedAt, 'generatedAt', 40), locales: { bg: one('bg'), en: one('en') } };
 }
 
