@@ -215,7 +215,7 @@ export function discoveryUrl(locale: Locale, state: Partial<Record<FacetKey, str
 
 export interface ExploreItem { label: string; href: string }
 /**
- * Бягащата лента във футъра: кухните (без сборната „Азиатска“), подредени по брой рецепти, и след всеки две – по един вид ястие.
+ * Бягащата лента във футъра: само кухните (без сборната „Азиатска“), подредени по брой рецепти.
  * Чете само данните на рецептите (без снимки), затова е евтина за всяка страница. Нова кухня с рецепта влиза сама.
  */
 const exploreCache = new Map<Locale, Promise<ExploreItem[]>>();
@@ -224,21 +224,12 @@ export const exploreItems = (locale: Locale) => {
   return exploreCache.get(locale)!;
 };
 async function buildExplore(locale: Locale): Promise<ExploreItem[]> {
-  const recipes = await getRecipes(locale);
-  const facets = recipes.map(recipeFacets);
-  const list = (k: 'cuisine' | 'dish') => GROUPS[k]
-    .map((g) => ({ g, n: facets.filter((f) => f[k].includes(g.id)).length }))
+  const facets = (await getRecipes(locale)).map(recipeFacets);
+  return GROUPS.cuisine
+    .map((g) => ({ g, n: facets.filter((f) => f.cuisine.includes(g.id)).length }))
     .filter((x) => x.n > 0 && x.g.id !== 'asian')
-    .sort((a, b) => b.n - a.n);
-  const categories = getCategories(recipes, locale);
-  const cuisines = list('cuisine').map(({ g }) => ({ label: t(locale, 'footer.cuisine', { name: g.label(locale) }), href: discoveryUrl(locale, { cuisine: [g.id] }) }));
-  const dishes = list('dish').map(({ g }) => {
-    const c = g.category && categories.find((x) => x.key === g.category);
-    return { label: g.label(locale), href: c ? href(locale, 'categories', c.slug) : discoveryUrl(locale, { dish: [g.id] }) };
-  });
-  const out: ExploreItem[] = [];
-  while (cuisines.length || dishes.length) out.push(...cuisines.splice(0, 2), ...dishes.splice(0, 1));
-  return out;
+    .sort((a, b) => b.n - a.n)
+    .map(({ g }) => ({ label: t(locale, 'footer.cuisine', { name: g.label(locale) }), href: discoveryUrl(locale, { cuisine: [g.id] }) }));
 }
 
 /** Подредба по азбука на езика (bg: Ѐ-ӿ, en: A-Z) */

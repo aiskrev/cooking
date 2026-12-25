@@ -276,7 +276,7 @@ a:hover { text-decoration-thickness: 0.12em; }
 .footer-marquee { overflow: hidden; border-bottom: 1px solid rgb(255 255 255 / 0.1); white-space: nowrap; }
 /* Тече непрекъснато; съдържанието е два пъти, затова -50% е точно началото. Спира под мишката, за да се избере име.
    Без animation-timeline: при сглобяване попада в краткия запис „animation“ и браузърът отхвърля цялото правило. */
-.marquee-track { display: inline-flex; width: max-content; animation: marquee 110s linear infinite; }
+.marquee-track { display: inline-flex; width: max-content; animation: marquee 97s linear infinite; }
 @media (hover: hover) { .footer-marquee:hover .marquee-track { animation-play-state: paused; } }
 .marquee-track a { display: inline-flex; align-items: center; min-height: 44px; font-size: clamp(0.9rem, 0.86rem + 0.2vw, 1.05rem); color: rgb(255 255 255 / 0.78); text-decoration: none; }
 .marquee-track a::after { content: '✦'; color: #d9aa79; font-size: 0.6em; margin-inline: 1.4rem; }
