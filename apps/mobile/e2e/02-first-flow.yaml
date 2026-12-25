@@ -42,7 +42,10 @@ name: "Рецепта, порции, любими, списък, готвене,
 - assertVisible: { id: tick-0, checked: true }
 - tapOn: { id: sheet-close }
 - tapOn: { id: cook-close }
-- tapOn: { id: tab-kitchen }
+- extendedWaitUntil: { visible: { id: tab-kitchen }, timeout: 5000 }
+- waitForAnimationToEnd
+- tapOn: { id: tab-kitchen, retryTapIfNoChange: true }
+- extendedWaitUntil: { visible: { id: settings }, timeout: 5000 }
 - assertVisible: "Тиквеник.*"
 - takeScreenshot: evidence/02-favourites
 - tapOn: { id: settings }

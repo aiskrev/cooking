@@ -26,9 +26,9 @@ export function ResumeBar() {
   return (
     <>
       <View style={{ flexDirection: side ? 'row' : 'column' }}>
-      {timers.length && focused ? <Pressable testID="timers-bar" accessibilityRole="button" accessibilityLabel={`${t('timer.list')}: ${timers.length}`} onPress={() => setOpen(true)} style={[row, side && s && { flex: 1, paddingRight: 12 }, { backgroundColor: c.surface2, borderTopWidth: 1, borderColor: c.line }]}><Nearest list={timers} /></Pressable> : null}
+      {timers.length && focused ? <Pressable testID="timers-bar" accessibilityRole="button" accessibilityLabel={`${t('timer.list')}: ${timers.length}`} onPress={() => setOpen(true)} style={[row, side && { flex: 1 }, side && s && { paddingRight: 12 }, { backgroundColor: c.surface2, borderTopWidth: 1, borderColor: c.line }]}><Nearest list={timers} /></Pressable> : null}
       {s ? (
-        <Pressable testID="resume" accessibilityRole="button" accessibilityLabel={`${text}. ${s.detail.title}`} onPress={() => router.push({ pathname: '/cook/[id]', params: { id: s.recipeId, resume: '1' } })} style={[row, side && timers.length > 0 && { flex: 1, paddingLeft: space.m }, { backgroundColor: c.accent }]}>
+        <Pressable testID="resume" accessibilityRole="button" accessibilityLabel={`${text}. ${s.detail.title}`} onPress={() => router.push({ pathname: '/cook/[id]', params: { id: s.recipeId, resume: '1' } })} style={[row, side && { flex: 1 }, side && timers.length > 0 && { paddingLeft: space.m }, { backgroundColor: c.accent }]}>
           <Icon name="pot" color={c.onAccent} />
           <View style={{ flex: 1 }}><Txt v="small" color={c.onAccent}>{text}</Txt><Txt v="small" color={c.onAccent} numberOfLines={1}>{s.detail.title}</Txt></View>
           <Icon name="next" color={c.onAccent} size={20} />

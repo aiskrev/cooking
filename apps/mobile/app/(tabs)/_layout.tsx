@@ -9,8 +9,8 @@ export default function TabsLayout() {
   const { c, t } = useUi();
   const { top } = useSafeAreaInsets();
   const tab = (name: string, title: string, icon: IconName) => (
-    // Лентата е с постоянна височина: етикетът расте до 125 %, а четецът винаги чете целия.
-    <Tabs.Screen name={name} options={{ title, tabBarAccessibilityLabel: title, tabBarLabel: ({ color }) => <Text numberOfLines={1} maxFontSizeMultiplier={1.25} style={{ fontSize: 12.5, color }}>{title}</Text>, tabBarButtonTestID: `tab-${name}`, tabBarIcon: ({ color, focused }) => <Icon name={icon} color={color as string} fill={focused && icon === 'heart'} /> }} />
+    // Лентата е с постоянна височина: етикетът расте до 125 % и се събира в мястото си, а четецът винаги чете целия.
+    <Tabs.Screen name={name} options={{ title, tabBarAccessibilityLabel: title, tabBarLabel: ({ color }) => <Text numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.75} maxFontSizeMultiplier={1.25} style={{ fontSize: 12.5, color }}>{title}</Text>, tabBarButtonTestID: `tab-${name}`, tabBarIcon: ({ color, focused }) => <Icon name={icon} color={color as string} fill={focused && icon === 'heart'} /> }} />
   );
   return (
     <View style={{ flex: 1, backgroundColor: c.bg }}>
