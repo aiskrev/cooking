@@ -1,1 +1,8 @@
-null
+{
+  "version": "1.0.0",
+  "url": "https://github.com/aiskrev/cooking/releases/download/app-v1.0.0/moderna-kuhnya-1.0.0.apk",
+  "bytes": 68589511,
+  "sha256": "c95402011acb5a97e98c51b85bd1559a1c3ae253ae8081c08be86e2b652088e1",
+  "certificateSha256": "6761115383582032316dba0b77dc09b7878f9a8a2087cb2bfc4932cb821882bc",
+  "date": "2026-12-25"
+}
