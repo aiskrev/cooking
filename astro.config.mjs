@@ -28,7 +28,7 @@ export default defineConfig({
     sitemap({
       filter: (page) => {
         const p = new URL(page).pathname;
-        return p !== '/' && !PRIVATE.test(p) && !p.startsWith('/404');
+        return p !== '/' && !PRIVATE.test(p) && !p.startsWith('/app/') && !p.startsWith('/404');
       },
     }),
   ],

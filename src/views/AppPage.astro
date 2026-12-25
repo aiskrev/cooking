@@ -1,0 +1,45 @@
+---
+// „Мобилно приложение“: сваляне и инсталиране за Android (само при публикуван файл) и икона на началния екран за iPhone.
+import Base from '../layouts/Base.astro';
+import AppButton from '../components/AppButton.astro';
+import { formatDate, href, localeInfo, type Locale } from '../i18n';
+import { appPage } from '../lib/app-page';
+import { ANDROID_PATH, appRelease as r } from '../lib/app-release';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const p = appPage[locale];
+const a = p.android;
+const size = r && `${new Intl.NumberFormat(localeInfo[locale].intl, { maximumFractionDigits: 0 }).format(r.bytes / 1e6)} MB`;
+const facts = r && [[a.facts.version, r.version], [a.facts.size, size], [a.facts.needs, a.facts.needsValue], [a.facts.date, formatDate(locale, new Date(r.date))]];
+---
+<Base locale={locale} title={p.nav} description={r ? p.description : p.descriptionIphone} alt={{ bg: href('bg', 'app'), en: href('en', 'app') }}>
+  <article class="wrap narrow prose-page app-page">
+    <div class="page-head"><h1>{p.title}</h1></div>
+    {r && facts && (
+      <section aria-labelledby="android">
+        <h2 id="android">{p.band.android.title}</h2>
+        <p>{a.lead}</p>
+        <AppButton platform="android" href={ANDROID_PATH} label={p.band.android.button} />
+        <dl class="app-facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+        <h3>{a.stepsTitle}</h3>
+        <ol>{a.steps.map((x) => <li>{x}</li>)}</ol>
+        <h3>{a.notesTitle}</h3>
+        <ul>{a.notes.map((x) => <li>{x}</li>)}</ul>
+        <p><a href={`${href(locale, 'privacy')}#prilozhenie`}>{p.privacy}</a></p>
+        <details>
+          <summary>{a.verify}</summary>
+          <p>{a.verifyText}</p>
+          <dl class="app-sha"><dt>{a.file}</dt><dd><code>{r.sha256}</code></dd><dt>{a.cert}</dt><dd><code>{r.certificateSha256}</code></dd></dl>
+        </details>
+      </section>
+    )}
+    <section aria-labelledby="iphone">
+      <h2 id="iphone">{p.band.iphone.title}</h2>
+      <p>{p.iphone.lead}</p>
+      <h3>{p.iphone.stepsTitle}</h3>
+      <ol>{p.iphone.steps.map((x) => <li>{x}</li>)}</ol>
+      <p class="muted">{p.iphone.note}</p>
+    </section>
+  </article>
+</Base>

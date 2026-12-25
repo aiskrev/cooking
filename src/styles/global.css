@@ -281,6 +281,35 @@ a:hover { text-decoration-thickness: 0.12em; }
 .marquee-track a { display: inline-flex; align-items: center; min-height: 44px; font-size: clamp(0.9rem, 0.86rem + 0.2vw, 1.05rem); color: rgb(255 255 255 / 0.78); text-decoration: none; }
 .marquee-track a::after { content: '✦'; color: #d9aa79; font-size: 0.6em; margin-inline: 1.4rem; }
 
+/* Приложението за телефон: QR код и бутон за всеки вид телефон (AppBand.astro, AppPage.astro) */
+.app-band { padding-block: 2.75rem 2.5rem; border-bottom: 1px solid rgb(255 255 255 / 0.1); }
+.app-band h2 { margin: 0; font-size: var(--fs-xl); color: #fff; }
+.app-lead { display: none; margin: 0.5rem 0 0; color: rgb(239 230 218 / 0.75); }
+.app-cards { display: grid; gap: 1rem; margin-top: 1.5rem; }
+.app-card { display: flex; align-items: center; gap: 1.5rem; min-width: 0; padding: 1.25rem; background: #26221e; border: 1px solid rgb(255 255 255 / 0.12); border-radius: var(--radius); }
+.app-card > div { min-width: 0; }
+.app-card h3 { margin: 0; font-size: 1.2rem; color: #fff; }
+.app-card p { margin: 0.5rem 0 0; line-height: 1.55; color: rgb(239 230 218 / 0.78); }
+.app-qr { display: none; flex: none; width: 160px; height: 160px; border-radius: var(--radius); }
+.site-footer .app-btn, .app-btn { display: inline-flex; align-items: center; gap: 0.85rem; min-height: 60px; margin-top: 1rem; padding: 0.4rem 1.5rem 0.45rem 1rem; color: #fff; background: #12100e; border: 2px solid #9a8b7a; border-radius: 12px; text-decoration: none; transition: border-color var(--dur-base) var(--ease-out), background-color var(--dur-base) var(--ease-out); }
+.app-btn:hover { background: #1d1a17; border-color: #fff; }
+.app-btn svg { flex: none; }
+.app-btn.is-android svg { color: #7fc391; }
+.app-btn.is-iphone svg { color: #e3b07f; }
+.app-btn-1, .app-btn-2 { display: block; line-height: 1.2; }
+.app-btn-1 { font-size: 0.8rem; }
+.app-btn-2 { font-size: 1.5rem; }
+.app-how { display: flex; align-items: center; width: fit-content; min-height: 44px; margin-top: 0.35rem; }
+/* Телефонът не може да снима собствения си екран: там работи бутонът */
+@media (min-width: 640px) { .app-qr, .app-lead { display: block; } }
+@media (min-width: 1024px) { .app-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .app-cards.one { grid-template-columns: minmax(0, 40rem); } }
+.app-page h3 { margin-top: 2rem; }
+.app-facts { margin: 1.5rem 0 0; }
+.app-facts div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+.app-facts dt, .app-sha dt { color: var(--muted); }
+.app-facts dd, .app-sha dd { margin: 0; }
+.app-sha dd { margin-bottom: 0.75rem; overflow-wrap: anywhere; }
+
 .footer-grid { display: grid; gap: 2rem; padding-block: 3rem 2rem; }
 @media (min-width: 800px) { .footer-grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr) minmax(0, 1fr); gap: 3rem; } }
 .footer-brand { display: flex; gap: 0.85rem; align-items: flex-start; }

@@ -1,0 +1,6 @@
+// Само за production без ключ: изключва пробния подпис на Expo шаблона, за да излезе неподписан файл. Подписва го собственикът (scripts/mobile/sign-release.ps1).
+allprojects { p ->
+  if (p.path == ':app') p.plugins.withId('com.android.application') {
+    p.extensions.getByName('androidComponents').finalizeDsl({ dsl -> dsl.buildTypes.getByName('release').signingConfig = null } as org.gradle.api.Action)
+  }
+}
