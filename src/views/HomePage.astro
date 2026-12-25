@@ -7,6 +7,7 @@ import CategoryTiles from '../components/CategoryTiles.astro';
 import ChristmasTiles from '../components/discovery/ChristmasTiles.astro';
 import Photo from '../components/Photo.astro';
 import HomeHeroRecipe from '../components/HomeHeroRecipe.astro';
+import HomeKitchen from '../components/HomeKitchen.astro';
 import { getRecipes, getCategories, getPhotos } from '../lib/recipes';
 import { recipeFacets } from '../lib/discovery';
 import { featureMeta } from '../lib/feature-meta';
@@ -83,6 +84,8 @@ const jsonLd = {
       </div>
     </div>
   </section>
+
+  <HomeKitchen locale={locale} />
 
   {featured.length > 0 && (
     <section class="section wrap" aria-labelledby="h-feat">

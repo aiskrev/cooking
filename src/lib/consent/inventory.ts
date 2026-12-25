@@ -53,6 +53,12 @@ export const inventory: StorageItem[] = [
     duration: untilCleared,
     when: { bg: 'Когато отметнете продукт', en: 'When you tick an item' },
   },
+  {
+    name: 'cook-session:*', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Помни докъде сте стигнали в режим „готвене“: стъпка, порции, отметнати продукти и таймери. Отделен запис за всяка рецепта; ако сте влезли в профил, името съдържа номера му.', en: 'Remembers where you are in cooking mode: step, servings, ticked ingredients and timers. One entry per recipe; if you are signed in, the name contains your account number.' },
+    duration: { bg: 'До „Завърши“, най-много 30 дни от последната промяна', en: 'Until you select “Finish”, at most 30 days after the last change' },
+    when: { bg: 'Когато отворите режим „готвене“ в рецепта', en: 'When you open cooking mode in a recipe' },
+  },
   // ---- Само с профил ----
   {
     name: '__Host-msid', kind: 'cookie', category: n, scope: 'account', provider: own, sent: true,

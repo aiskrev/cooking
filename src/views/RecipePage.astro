@@ -15,6 +15,8 @@ import { siteText, authorName } from '../site.config';
 import { href, t, tn, formatMinutes, formatDate, portionsLabel, localeInfo, termLabel, type Locale } from '../i18n';
 import { ingredientLine, type Ing } from '../i18n/ingredients';
 import { ingredientNames, possibleAllergens } from '../lib/allergens.mjs';
+import { recipeMarks } from '../lib/cook/session';
+import { tCook } from '../i18n/features/cook';
 
 interface Props { locale: Locale; recipe: Recipe; all: Recipe[]; otherRecipe?: Recipe }
 const { locale, recipe, all, otherRecipe } = Astro.props;
@@ -109,7 +111,9 @@ const crumbs = {
   ],
 };
 const related = getRelated(recipe, all, 3);
-const cookData = d.steps.map((s, i) => ({ n: i + 1, title: s.title ?? '', text: s.text, why: s.why ?? '', cue: s.cue ?? '', avoid: s.avoid ?? '', time: s.time ?? 0 }));
+const cookData = d.steps.map((s, i) => ({ n: i + 1, title: s.title ?? '', text: s.text, why: s.why ?? '', cue: s.cue ?? '', avoid: s.avoid ?? '', time: s.time ?? 0, ...(s.photo ? { photo: s.photo } : {}) }));
+// Отпечатъците са от българския оригинал: започнатото готвене е едно и също на двата езика
+const cookPayload = { id: recipe.id, title: d.title, titles: ingData.titles, ...recipeMarks(recipe.bg), steps: cookData };
 const chef = [
   d.technique && { h: t(locale, 'recipe.technique'), t: d.technique },
   d.temperature && { h: t(locale, 'recipe.temperature'), t: d.temperature },
@@ -194,6 +198,18 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
           <button type="button" class="btn secondary" data-cooked-toggle aria-pressed="false">{t(locale, 'recipe.cooked')}</button>
           <button type="button" class="btn secondary" data-print>{t(locale, 'recipe.print')}</button>
           <button type="button" class="btn secondary" data-share data-share-title={d.title}>{t(locale, 'recipe.share')}</button>
+        </div>
+        {/* Започнато готвене (src/scripts/cook-mode.ts): показва се само ако има запис в този браузър */}
+        <div class="notice cook-resume" data-cook-resume role="region" aria-label={tCook(locale, 'resume.label')} tabindex="-1" hidden>
+          <p data-resume-lead></p>
+          <p class="muted small" data-resume-at></p>
+          <p class="cook-resume-timers" data-resume-timers hidden></p>
+          <p class="muted small" data-resume-note hidden>{tCook(locale, 'timer.note')}</p>
+          <div class="actions">
+            <button type="button" class="btn small" data-resume-go></button>
+            <button type="button" class="btn small secondary" data-resume-restart>{tCook(locale, 'resume.restart')}</button>
+            <button type="button" class="btn small secondary" data-resume-finish>{tCook(locale, 'resume.finish')}</button>
+          </div>
         </div>
         <p class="muted small" data-cooked-count hidden></p>
         <p class="small" role="status" aria-live="polite" data-actions-status></p>
@@ -349,7 +365,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
     <button type="button" data-cook-open>{t(locale, 'recipe.quickCook')}</button>
   </nav>
 
-  <script type="application/json" id="cook-data" set:html={jsonForScript({ title: d.title, steps: cookData })} />
+  <script type="application/json" id="cook-data" set:html={jsonForScript(cookPayload)} />
   <script type="application/json" id="ing-data" set:html={jsonForScript(ingData)} />
   <Lightbox />
 </Base>

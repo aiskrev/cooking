@@ -21,9 +21,16 @@ test('всеки запис в браузъра, който кодът прав�
   let n = 0;
   for (const [f, s] of code) for (const m of s.matchAll(/(localStorage|sessionStorage)\.setItem\(\s*('[^']+'(?=\s*,)|[^,]+),/g)) {
     const raw = m[2].trim(); n++;
+    if (f === 'src/scripts/keep.ts') continue; // общият запис: имената се проверяват при извикването му
     if (f === 'cms/public/gallery.js' && raw === 'k') { for (const k of ['acs-gal-size', 'acs-gal-fit']) assert.ok(s.includes(k) && known('localStorage', k)); continue; }
     const name = /^'[^']+'$/.test(raw) ? raw.slice(1, -1) : consts[raw];
     assert.ok(name, `${f}: непознат ключ ${raw}`); assert.ok(known(m[1], name), `${f}: „${name}“ (${m[1]}) липсва в inventory.ts`);
+  }
+  // личните функции пишат през src/scripts/keep.ts: keepSet('име', подключ, …); подключът прави името „име:*“
+  for (const [f, s] of code) for (const m of s.matchAll(/(?<!function )\bkeepSet\(\s*([^,]+),\s*([^,]+),/g)) {
+    n++; const name = /^'[a-z0-9-]+'$/.exec(m[1].trim())?.[0].slice(1, -1);
+    assert.ok(name, `${f}: името в keepSet трябва да е изписано (${m[1]})`);
+    assert.ok(known('localStorage', m[2].trim() === 'undefined' ? name : `${name}:x`), `${f}: „${name}“ липсва в inventory.ts`);
   }
   assert.ok(n >= 14, `намерени са само ${n} записа`);
 });

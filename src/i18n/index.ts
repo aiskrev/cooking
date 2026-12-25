@@ -21,15 +21,17 @@ export const routeSegments = {
     recipes: 'recepti', categories: 'kategorii', tags: 'etiketi', search: 'tursene', favorites: 'lyubimi', shopping: 'spisak',
     login: 'vhod', register: 'registratsia', forgot: 'zabravena-parola', reset: 'nova-parola', verify: 'potvarzhdenie',
     account: 'profil', moderation: 'moderatsia', privacy: 'poveritelnost', cookies: 'biskvitki', ebag: 'ebag-kolichka', bgxmas: 'balgarska-koledna-trapeza', intlxmas: 'mezhdunarodna-koledna-trapeza', app: 'prilozhenie',
+    pantry: 'kakvo-imam', menu: 'sedmichno-menyu', plan: 'plan-za-gotvene', worldmap: 'karta-na-sveta', bgmap: 'karta-na-balgariya', seasons: 'sezonen-kalendar', diary: 'dnevnik', products: 'produkti', techniques: 'tehniki',
   },
   en: {
     recipes: 'recipes', categories: 'categories', tags: 'tags', search: 'search', favorites: 'favorites', shopping: 'shopping-list',
     login: 'sign-in', register: 'register', forgot: 'forgot-password', reset: 'reset-password', verify: 'verify-email',
     account: 'account', moderation: 'moderation', privacy: 'privacy', cookies: 'cookies', ebag: 'ebag-cart', bgxmas: 'bulgarian-christmas-table', intlxmas: 'international-christmas-table', app: 'app',
+    pantry: 'what-i-have', menu: 'weekly-menu', plan: 'cooking-plan', worldmap: 'world-map', bgmap: 'map-of-bulgaria', seasons: 'seasonal-calendar', diary: 'cooking-diary', products: 'ingredients', techniques: 'techniques',
   },
 } as const;
 /** Лични и служебни страници: noindex и извън картата на сайта (вход, профил, модерация, любими) */
-export const privateRoutes: RouteKey[] = ['favorites', 'login', 'register', 'forgot', 'reset', 'verify', 'account', 'moderation', 'ebag'];
+export const privateRoutes: RouteKey[] = ['favorites', 'login', 'register', 'forgot', 'reset', 'verify', 'account', 'moderation', 'ebag', 'menu', 'plan', 'diary'];
 export type RouteKey = keyof (typeof routeSegments)['bg'];
 
 /** /bg/ , /en/recipes/ , /en/recipes/<slug>/  – винаги с наклонена черта накрая (trailingSlash: 'always') */

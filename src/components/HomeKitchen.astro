@@ -1,0 +1,17 @@
+---
+// Лични входове на началната страница. Тук са само функциите, които имат смисъл в момента: картата „Продължете готвенето“
+// се показва единствено при започнато готвене в този браузър и за текущия профил.
+import type { Locale } from '../i18n';
+import { tCook } from '../i18n/features/cook';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+---
+<section class="wrap home-kitchen" aria-labelledby="h-resume" data-home-resume hidden>
+  <div class="notice">
+    <h2 id="h-resume" class="home-kitchen-title">{tCook(locale, 'home.title')}</h2>
+    <ul class="home-resume" data-home-resume-list></ul>
+  </div>
+</section>
+<script>
+  import '../scripts/home-resume';
+</script>

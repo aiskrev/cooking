@@ -819,6 +819,17 @@ html.lb-open { overflow: hidden; }
 .ck-ings li { break-inside: avoid; }
 .ck-ings label { font-size: 1.1rem; }
 .ck-foot { display: flex; justify-content: space-between; gap: 1rem; padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); }
+.ck-ask { margin: 0; align-self: center; flex: 1 1 10rem; text-align: center; color: var(--muted); }
+.ck-ask:empty { display: none; }
+.cook-resume[hidden] { display: none; }
+.cook-resume .actions { margin-block: 0.75rem 0; }
+.home-kitchen[hidden] { display: none; }
+.home-kitchen { margin-block: 1.5rem 0; }
+.home-kitchen-title { font-size: 1.25rem; margin: 0; }
+.home-resume { list-style: none; margin: 0.25rem 0 0; padding: 0; }
+.home-resume li { padding-block: 0.35rem; }
+.home-resume a { display: inline-block; padding-block: 0.5rem; }
+.cook-resume-timers { font-variant-numeric: tabular-nums; }
 .ck-foot .ck-btn { min-width: 9rem; min-height: 56px; font-size: 1.2rem; }
 
 /* ---------- Печат ---------- */

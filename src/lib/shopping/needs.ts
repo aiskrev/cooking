@@ -284,6 +284,16 @@ export function needIn(need: Pick<Need, 'g' | 'ml' | 'pcs' | 'perMl' | 'perPc'>,
   return perPc ? grams / perPc : null;
 }
 
+/** Кой продукт е това: общ ключ за двата езика (по българското име). „x:“ – няма правило и ключът е изчистеното име. null – вода, лед, празен ред. */
+export interface Product { key: string; bg: string; en: string; pantry: boolean }
+export function productOf(name: string, en?: string): Product | null {
+  const low = ` ${name.toLowerCase()} `, clean = cleanName(name);
+  if (!clean || /^ *за .*: *$/.test(low) || (SKIP.test(` ${clean} `) && !NOT_WATER.test(low) && clean.split(' ').length <= 2)) return null;
+  const head = low.replace(/целина(?:, | \()корен\)?/, 'корен целина').replace(/\([^)]*\)/g, ' ').replace(/,.*$/, ' ');
+  const rule = RULES.find((r) => r.r.test(head));
+  return { key: rule?.k ?? `x:${clean}`, bg: rule ? rule.label ?? rule.q : clean, en: label({ n: name, e: en }, rule, clean), pantry: rule?.pantry === true };
+}
+
 /** Ред от стар запис в списъка („200 г масло (меко)“) → съставка */
 export function parseLine(line: string): RawItem {
   const m = /^\s*(\d+(?:[.,]\d+)?|[½¼¾⅓⅔])?\s*(кг|г|мл|л|с\. ?л\.|ч\. ?л\.|щипк[аи]|скилидк[аи]|стрък[а-я]*|връзк[аи]|глав[аи]|бр\.|листа?|филии|филия)?(?![а-я])\s*(.+)$/iu.exec(line.trim());
