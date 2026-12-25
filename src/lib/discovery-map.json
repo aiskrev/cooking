@@ -199,6 +199,75 @@
       "treska-s-midi-rezene-kumkuat-i-shafranov-sos"
     ]
   },
+  "sameCover": [
+    "teleshka-supa",
+    "kyufteta-v-domatov-sos",
+    "vrachanski-luchnik",
+    "banitsa-s-luk",
+    "selski-gyuvech-v-zidana-pesht",
+    "kapama",
+    "morski-grebenki-s-karfiol-i-leshnitsi",
+    "skaridi-s-limonovo-maslo-na-krem-ot-karfiol",
+    "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen",
+    "kenel-ot-kartofeno-pyure-s-div-luk",
+    "gravlaks-ot-syomga",
+    "elensko-file-s-karamelizirana-endiviya-chereshi-i-kakao",
+    "vit-tutmanik-sas-sirene",
+    "byala-riba-s-miso-glazura-i-laym",
+    "bavno-zadusheni-teleshki-rebra-s-pyure-ot-tselina",
+    "oktopod-na-grill",
+    "kordon-blyo",
+    "sen-zhak-s-leshnikovo-maslo-i-limon",
+    "telesho-s-tsitrusova-sol",
+    "teleshki-stek-s-tsitrusov-vinegret"
+  ],
+  "tileProducts": {
+    "skip": {
+      "pork": [
+        "koledna-puyka-s-kesteni-i-oriz"
+      ],
+      "mushrooms": [
+        "pechena-puyka-s-oriz-i-gabi",
+        "polski-koleden-cherven-borsh-s-ushki-s-gorski-gabi",
+        "praznichen-zaek-s-gabi-i-chesan",
+        "koleden-kapon-sas-smrachkuli-i-vin-jaune",
+        "pueshko-rulo-s-manatarki-briosh-i-chervena-borovinka"
+      ],
+      "vegetables": [
+        "koledna-gaska-s-kiselo-zele-i-oriz",
+        "koledna-gaska-s-yabalki-slivi-i-cherveno-zele",
+        "pastarma-s-kiselo-zele",
+        "venetsuelski-koleden-hlyab-s-shunka-maslini-i-stafidi"
+      ],
+      "chocolate": [
+        "roz-greypfrut-s-kampari-zehtin-rozmarin-i-byal-shokolad",
+        "limon-i-kokos-s-byal-shokolad-i-beze",
+        "yagodi-s-bazilik-i-byal-shokolad"
+      ]
+    },
+    "add": {
+      "chicken": [
+        "pile-s-biira-i-kartofi",
+        "pileshko-s-gabenen-krem-sos",
+        "pileshko-kiev-sas-zeleno-maslo",
+        "pile-s-oriz-na-furna-s-morkov-i-cherven-piper",
+        "pileshki-butcheta-sas-zelenchutsi",
+        "pileshko-file-s-gaben-sos-i-oriz",
+        "pile-ala-kachatora",
+        "petel-vav-vino-kok-o-ven",
+        "pile-v-mole-verde-s-tikveni-semki",
+        "koledno-palneno-pile-s-oriz-i-drobcheta"
+      ],
+      "mushrooms": [
+        "koleden-gaben-uelingtan-s-kesteni-i-spanak",
+        "koleden-pitivie-s-pechena-tselina-gorski-gabi-i-cheren-chesan"
+      ],
+      "chocolate": [
+        "tamen-shokolad-s-tsveklo-malina-pushena-sol-i-kakaovi-zarna",
+        "torta-garash"
+      ]
+    }
+  },
   "notOnCategories": [
     "aguachile-verde-ot-skaridi",
     "aguachile-verde-s-hrupkava-tostada",

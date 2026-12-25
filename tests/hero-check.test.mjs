@@ -30,7 +30,7 @@ function check(recipes, tiles, featured = {}, xmas = {}, dish = {}) { // xmas: �
     const pool = (l) => featured[l] ?? list.map((r) => r.id);
     for (const l of ['bg', 'en']) put(`dist/${l}/featured.json`, JSON.stringify({ labels: ['Вид'], rows: pool(l).map((id) => [id, 'Супи · 1 ч', 'Описание', 0]) }));
     for (const l of ['bg', 'en']) put(`dist/${l}/christmas-tables.json`, JSON.stringify({ bgxmas: (xmas[l] ?? []).map((id) => [id, 'Описание']) }));
-    for (const l of ['bg', 'en']) put(`dist/${l}/dish-tiles.json`, JSON.stringify(dish[l] ?? { soups: list.map((r) => ({ id: r.id, image: r.image })) }));
+    for (const l of ['bg', 'en']) put(`dist/${l}/category-tiles.json`, JSON.stringify(dish[l] ?? { 'dish:soups': list.map((r) => ({ id: r.id, image: r.image })) }));
     for (const l of ['bg', 'en']) put(`dist/${l}/index.html`, (xmas.html ?? '') + `<a href="${LINK[l]}${list[0].id}/" data-hero-card data-hero-rotation data-recipe-id="${list[0].id}">`
       + `<ul data-featured-rotation>${pool(l).slice(0, 6).map((id) => `<li data-recipe-id="${id}"></li>`).join('')}</ul>`
       + tiles[l].map(([type, id]) => `<li class="cat-tile" data-type="${type}" data-recipe-id="${id}"> <a class="cat-recipe" href="${LINK[l]}${id}/">`).join('</li>'));
@@ -66,9 +66,9 @@ test('„Коледна трапеза“ на началната: липсва�
   bad({ bg: ids, en: ['supa-b', 'supa-a'], html }, /коледните плочки се различават/);
   bad({ bg: ['nyama'], en: ['nyama'], html }, /непълен запис за nyama/);
 });
-test('„Вид ястие“ в „Категории“: липсваща снимка или непубликувана рецепта спира публикуването', () => {
+test('Плочките в „Категории“: липсваща снимка или непубликувана рецепта спира публикуването', () => {
   const tiles = { bg: [['supi', 'supa-a']], en: [['supi', 'supa-a']] };
   const bad = (dish, re) => { const r = check(two, tiles, {}, {}, dish); assert.equal(r.code, 1, r.out); assert.match(r.out, re); };
-  bad({ en: { soups: [{ id: 'nyama', image: entry('supa-a', 'supi').image }] } }, /nyama не е публикувана/);
-  bad({ bg: { soups: [{ id: 'supa-a', image: entry('drug-fayl', 'supi').image }] } }, /липсва \/_astro\/drug-fayl/);
+  bad({ en: { 'dish:soups': [{ id: 'nyama', image: entry('supa-a', 'supi').image }] } }, /nyama не е публикувана/);
+  bad({ bg: { 'dish:soups': [{ id: 'supa-a', image: entry('drug-fayl', 'supi').image }] } }, /липсва \/_astro\/drug-fayl/);
 });

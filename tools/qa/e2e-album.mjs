@@ -279,19 +279,20 @@ async function access() {
     await page.locator('.footer-marquee').hover(); await settle(page, 100); const c = await at(page); await settle(page, 600); ok(Math.abs(await at(page) - c) < 1, 'лентата спира под мишката'); await page.mouse.move(5, 5); await settle(page, 600); ok(c - await at(page) > perSec * 0.3, 'лентата продължава, щом мишката излезе'); await ctx.close();
     const r = await open(P.bg.home, { reducedMotion: 'reduce' }); const d = await at(r.page); await settle(r.page, 600); ok(await at(r.page) === d, 'при намалено движение лентата стои'); await r.ctx.close();
   });
-  await section('вид ястие', async () => {
+  await section('плочки', async () => {
     for (const lang of ['bg', 'en']) {
       const { ctx, page } = await open(P[lang].categories, { clock: new Date('2026-12-25T09:20:00Z') }); await noSmooth(page);
-      const lists = await page.evaluate(async () => (await fetch(document.querySelector('[data-dish-rotation]').dataset.src)).json());
+      const lists = await page.evaluate(async () => (await fetch(document.querySelector('[data-tiles-src]').dataset.tilesSrc)).json());
       const want = (h) => Object.fromEntries(Object.entries(lists).filter(([, r]) => r.length).map(([k, r]) => [k, r[(Math.floor(Date.parse('2026-12-25T09:20:00Z') / 3600e3) + h) % r.length].id]));
-      const now = () => page.evaluate(() => [...document.querySelectorAll('[data-dish-rotation] > li')].map((li) => { const i = li.querySelector('picture img'); return { dish: li.dataset.dish, id: li.dataset.recipeId, src: i?.currentSrc, ok: !!i && i.complete && i.naturalWidth > 0, text: li.innerText, href: li.querySelector('a').href }; }));
-      const wait = (w) => until(page, (x) => [...document.querySelectorAll('[data-dish-rotation] > li')].every((li) => !x[li.dataset.dish] || (li.dataset.recipeId === x[li.dataset.dish] && !li.classList.contains('is-swapping') && li.querySelector('picture img').naturalWidth > 0)), w, 15000);
-      await page.locator('[data-dish-rotation]').scrollIntoViewIfNeeded(); for (const li of await page.locator('[data-dish-rotation] > li').all()) await li.scrollIntoViewIfNeeded(); await page.mouse.move(2, 2);
-      ok(await wait(want(0)), `вид ястие (${lang}): рецептите за текущия час`, { want: want(0), now: await now() }); const a = await now();
-      await page.clock.fastForward(41 * 60e3); for (const li of await page.locator('[data-dish-rotation] > li').all()) await li.scrollIntoViewIfNeeded();
-      ok(await wait(want(1)), `вид ястие (${lang}): в началото на часа всички плочки са сменени`, { want: want(1), now: await now() }); const b = await now();
-      ok(a.every((x, i) => (lists[x.dish]?.length ?? 0) < 2 || (x.id !== b[i].id && x.src !== b[i].src)), `вид ястие (${lang}): всяка плочка е с друга снимка`); ok(a.every((x, i) => x.text === b[i].text && x.href === b[i].href), `вид ястие (${lang}): името, броят и връзката са същите`);
-      ok(new Set(b.map((x) => x.src)).size === b.length, `вид ястие (${lang}): без еднакви снимки едновременно`, b.map((x) => x.id)); clean(page, `вид ястие (${lang})`); await ctx.close();
+      const now = () => page.evaluate(() => [...document.querySelectorAll('[data-tile-rotation] > li')].map((li) => { const i = li.querySelector('picture img'); return { key: li.dataset.tile, id: li.dataset.recipeId, src: i?.currentSrc, ok: !!i && i.complete && i.naturalWidth > 0, text: li.innerText, href: li.querySelector('a').href }; }));
+      const wait = (w) => until(page, (x) => [...document.querySelectorAll('[data-tile-rotation] > li')].every((li) => !x[li.dataset.tile] || (li.dataset.recipeId === x[li.dataset.tile] && !li.classList.contains('is-swapping') && li.querySelector('picture img').naturalWidth > 0)), w, 15000);
+      await page.locator('[data-tile-rotation]').first().scrollIntoViewIfNeeded(); for (const li of await page.locator('[data-tile-rotation] > li').all()) await li.scrollIntoViewIfNeeded(); await page.mouse.move(2, 2);
+      ok(await wait(want(0)), `плочки (${lang}): рецептите за текущия час`, { want: want(0), now: await now() }); const a = await now();
+      await page.clock.fastForward(41 * 60e3); for (const li of await page.locator('[data-tile-rotation] > li').all()) await li.scrollIntoViewIfNeeded();
+      ok(await wait(want(1)), `плочки (${lang}): в началото на часа всички плочки са сменени`, { want: want(1), now: await now() }); const b = await now();
+      ok(a.every((x, i) => (lists[x.key]?.length ?? 0) < 2 || (x.id !== b[i].id && x.src !== b[i].src)), `плочки (${lang}): всяка плочка е с друга снимка`); ok(a.every((x, i) => x.text === b[i].text && x.href === b[i].href), `плочки (${lang}): името, броят и връзката са същите`);
+      for (const f of ['dish', 'cuisine', 'ingredient', 'style']) ok(b.some((x) => x.key.startsWith(f + ':')), `плочки (${lang}): има от ${f}`);
+      ok(new Set(b.map((x) => x.src)).size === b.length, `плочки (${lang}): без еднакви снимки едновременно`, b.map((x) => x.id)); clean(page, `плочки (${lang})`); await ctx.close();
     }
   });
   await section('без JavaScript', async () => {
