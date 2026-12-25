@@ -283,7 +283,7 @@ export function parse(input: string, opts: ParseOptions): Parsed {
       const start = j; while (W.FILLER.has(word(j) ?? '')) j++;
       if (terms.length === 0 && /^(?:с|със|with)$/.test(word(j) ?? '')) j++;
       const m = look(W.NOT_METHODS, j), diff = look(W.DIFFICULTY, j), p = product(j, neg.v === 'hard', true);
-      if (m && (!p || m.end > p.end)) { const tok = use(start, m.end); list.items.push({ key: m.v.is ? method(m.v.is, tok) : notMethod(m.v.not!, tok), tok, sep }); sure = true; j = m.end; }
+      if (m && (!p || m.end >= p.end)) { const tok = use(start, m.end); list.items.push({ key: m.v.is ? method(m.v.is, tok) : notMethod(m.v.not!, tok), tok, sep }); sure = true; j = m.end; }
       else if (diff && !p && !list.items.length) { const v = (['easy', 'medium', 'hard'] as Difficulty[]).filter((x) => !diff.v.includes(x)); out.difficulty = v; const tok = use(start, diff.end); list.items.push({ key: chip({ key: 'difficulty', kind: 'difficulty', ids: v, tok }).key, tok, sep }); sure = true; j = diff.end; }
       else if (p) { const tok = use(start, p.end); terms.push({ term: p.term, tok }); list.items.push({ key: exclude(p.term, tok), tok, sep }); j = p.end; }
       else if (neg.v === 'hard' && !list.items.length && word(j) !== undefined && !control(word(j)!)) { // непозната дума след „без“ никога не се подминава
@@ -377,4 +377,11 @@ export function without(p: Parsed, key: string): string {
     if (l.items.length === 1) kill.push(...l.neg); else kill.push(...(at === 0 ? l.items[1].sep : l.items[at].sep));
   }
   return removeTokens(p.q, p.tokens, kill);
+}
+/** Заявката с друг текст на мястото на едно условие: „под 30 минути“ → „до 45 минути“ */
+export function swap(p: Parsed, key: string, by: string): string {
+  const c = p.chips.find((x) => x.key === key); if (!c) return p.q;
+  const tok = [...c.tok].sort((a, b) => a - b), first = p.tokens[tok[0]], rest = tok.slice(1);
+  const s = [...rest].reverse().reduce((q, i) => `${q.slice(0, p.tokens[i].s)} ${q.slice(p.tokens[i].e)}`, p.q);
+  return `${s.slice(0, first.s)}${by} ${s.slice(first.e)}`.replace(/\s+/g, ' ').replace(/ (?=[,;.])/g, '').trim();
 }

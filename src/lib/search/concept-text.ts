@@ -56,8 +56,8 @@ const RULES: Record<string, Rule> = {
   walnuts: { sure: '‹орех(?!ч)|walnut', no: 'кокосов[а-я]* орех[а-я]*|мускатов[а-я]* орех[а-я]*', may: '‹(?:смесени |натрошени |печени |сурови )?ядки›(?! от)|‹(?:mixed |crushed |chopped )?nuts›|нуга|nougat|туррон|turr[óo]n' },
   almonds: { sure: 'бадем|almond|амарет|amarett|марципан|marzipan|мар[чц]ипан|marcona|франжипан|frangipan', may: '‹ядки›|‹nuts›|пралин|pralin|нуга|nougat|туррон|turr[óo]n' },
   hazelnuts: { sure: 'лешни[кц]|лешников|hazelnut|джандуя|gianduja', no: 'лешниково масло', may: '‹ядки›|‹nuts›|пралин|pralin|нуга|nougat' },
-  wine: { sure: '‹вин(?:о|ото|а)›|винен (?:сос|редукц)|шампанск|просеко|игристо|марсала|мадейра|портвайн|‹порто›|‹шери›|херес|вермут|сотерн|‹wines?›(?! vinegar)|champagne|prosecco|‹cava›|marsala|madeira|‹port›|sherry(?! vinegar)|vermouth|barolo|pinot noir|merlot|sauternes|albari[ñn]o', no: 'вин[а-я]+ оцет|винен оцет|(?:wine|sherry|champagne) vinegar|оцет от (?:вино|шери)' },
-  alcohol: { sure: '‹вин(?:о|ото|а)›|винен (?:сос|редукц)|шампанск|просеко|игристо|марсала|мадейра|портвайн|‹порто›|‹шери›|херес|вермут|сотерн|‹wines?›(?! vinegar)|champagne|prosecco|‹cava›|marsala|madeira|‹port›|sherry(?! vinegar)|vermouth|barolo|pinot noir|merlot|sauternes|‹бира|‹лагер›|стаут|‹beer|stout|‹ale›|‹lager|бренди|brandy|коняк|cognac|арманяк|armagnac|ракия|rakia|‹ром›|‹rum›|уиски|whisk|бърбън|bourbon(?! vanilla)|лик[ьй]ор|liqueur|калвадос|calvados|кирш|kirsch|водка|vodka|текила|tequila|мескал|mezcal|мирин|mirin|‹саке›|‹sake›|pernod|пастис|pastis|кампари|campari|‹джин›|‹gin›|сайдер|cider(?! vinegar)|eau-de-vie|grand marnier|cointreau|оризово вино|rice wine|shaoxing|‹амарето›|amaretto', no: 'вин[а-я]+ оцет|(?:wine|sherry|champagne|cider) vinegar|оцет от (?:вино|шери|сайдер)|bourbon vanilla|ванилия бърбън', may: 'екстракт (?:от )?ванилия|ванилов екстракт|vanilla extract' },
+  wine: { sure: '‹вин(?:о|ото|а)›|винен (?:сос|редукц)|шампанск|просеко|игристо|марсала|мадейра|портвайн|‹порто›|‹шери›|херес|вермут|сотерн|‹wines?›(?! vinegar)|champagne|prosecco|‹cava›|marsala|madeira|‹port›|sherry(?! vinegar)|vermouth|barolo|pinot noir|merlot|sauternes|albari[ñn]o', no: 'вин[а-я]+ оцет|винен оцет|(?:wine|sherry|champagne) vinegar|(?:шери|хересов[а-я]*) оцет|оцет от (?:вино|шери|херес)' },
+  alcohol: { sure: '‹вин(?:о|ото|а)›|винен (?:сос|редукц)|шампанск|просеко|игристо|марсала|мадейра|портвайн|‹порто›|‹шери›|херес|вермут|сотерн|‹wines?›(?! vinegar)|champagne|prosecco|‹cava›|marsala|madeira|‹port›|sherry(?! vinegar)|vermouth|barolo|pinot noir|merlot|sauternes|‹бира|‹лагер›|стаут|‹beer|stout|‹ale›|‹lager|бренди|brandy|коняк|cognac|арманяк|armagnac|ракия|rakia|‹ром›|‹rum›|уиски|whisk|бърбън|bourbon(?! vanilla)|лик[ьй]ор|liqueur|калвадос|calvados|кирш|kirsch|водка|vodka|текила|tequila|мескал|mezcal|мирин|mirin|‹саке›|‹sake›|pernod|пастис|pastis|кампари|campari|‹джин›|‹gin›|сайдер|cider(?! vinegar)|eau-de-vie|grand marnier|cointreau|оризово вино|rice wine|shaoxing|‹амарето›|amaretto', no: 'вин[а-я]+ оцет|(?:wine|sherry|champagne|cider) vinegar|(?:шери|хересов[а-я]*) оцет|оцет от (?:вино|шери|херес|сайдер)|bourbon vanilla|ванилия бърбън', may: 'екстракт (?:от )?ванилия|ванилов екстракт|vanilla extract' },
   mushrooms: { sure: '‹гъб[аие]|печурк|манатарк|шийтаке|кладниц|смръчкул|‹лисичк|кантарел|шампиньон|портобел|дюксел|mushroom|porcini|boletus|‹morels?›|chanterelle|cremini|portobello|shiitake|duxelles|‹c[èe]pes?›|huitlacoche', no: 'гъбест[а-я]*', may: 'трюфел|truffle|tuber (?:melanosporum|magnatum|aestivum)', made: MADE },
   onion: { sure: '‹лук(?:а|ът|чета|че)?›|шалот|арпаджик|onion|shallot|scallion|cebol', no: 'праз лук|див лук|лук резанка', may: 'праз|див лук|лук резанка|‹leeks?›|chives?›', made: MADE },
   garlic: { sure: 'чесън|чеснов|garlic|айоли|al?ioli' },
@@ -86,7 +86,7 @@ const compiled = CONCEPTS.map((c) => {
 
 const lower = (s: string) => s.normalize('NFC').toLowerCase();
 /** „без кожа“, „не се добавя захар“, „no added sugar“ не са съдържание */
-const NEGATED = /(?<!\p{L})(?:не се (?:добавят?|използват?)[^.;)]*|не съдържа[^.;)]*|без (?:добавен[аио]? |видим[аи]? )?[\p{L}-]+|(?:do(?:es)? not|not) (?:add|contain|use)[^.;)]*|no added [\p{L}-]+|without (?:added |any |visible )?[\p{L}-]+)/giu;
+const NEGATED = /(?<!\p{L})(?:не се (?:добавят?|използват?)[^.;)]*|не съдържа[^.;)]*|без (?:добавен[аио]? |видим[аи]? )?[\p{L}-]+|(?:do(?:es)? not|not) (?:add|contain|use)[^.;)]*|no added [\p{L}-]+|no [^.;)]* (?:is|are) added|without (?:added |any |visible )?[\p{L}-]+)/giu;
 export const ingredientText = (s: string) => lower(s).replace(NEGATED, ' ').replace(/\s+/g, ' ').trim();
 const OPTIONAL = /по желание|незадължител|по избор|optional/iu;
 const branches = (s: string) => s.split(/\s+(?:и\/или|или|and\/or|or)\s+/iu);
@@ -99,12 +99,14 @@ export function readIngredient(bg: string, en = ''): Reading {
   const hit = (k: (typeof compiled)[number], s: string) => !!k.sure?.test(k.no ? s.replace(k.no, ' ') : s);
   const known = (s: string) => /(?<!\p{L})(?:вода|бульон)(?!\p{L})/u.test(s) || compiled.some((k) => hit(k, s)) || /^(?!x:)/.test(productOf(s)?.key ?? 'x:');
   const bb = branches(b), eb = branches(e), either = bb.length > 1 && bb.every(known);
+  // „плешка, с умерена мазнина“ е месо, „свинска мазнина“ – производно: гледа се само името, без уточнението след него
+  const head = `${b.split(/[,(;]| със? /)[0]} ¦ ${e.split(/[,(;]| with /)[0]}`;
   const levels = new Map<number, Level>();
   const sureA = sureAllergens([b], [e]) as Map<string, string[]>;
   compiled.forEach((k, i) => {
     // масло на български може да е „олио“ в превода („билково масло“ – herb oil): двата текста се четат заедно, както при алергените
     const oil = k.c.id === 'butter' && /(?<!\p{L})oil(?!\p{L})/iu.test(e) && !/butter/iu.test(e);
-    let lvl: Level | 0 = !oil && hit(k, full) ? (k.made?.test(full) ? 2 : 3) : 0;
+    let lvl: Level | 0 = !oil && hit(k, full) ? (k.made?.test(head) ? 2 : 3) : 0;
     if (!lvl && !k.sure && k.c.a?.some((a) => sureA.has(a))) lvl = 3;
     if (!lvl && k.may?.test(full)) lvl = 1;
     if (lvl > 1 && optional) lvl = 1;

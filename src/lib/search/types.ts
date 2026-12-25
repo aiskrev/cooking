@@ -17,9 +17,11 @@ export interface SearchIndex {
   /** начини на готвене: [ключ, име] */
   m: Array<[string, string]>;
   cuisines: CuisineName[];
-  /** рецепта → [редове, етикети, начини, понятия от заглавието] */
-  r: Record<string, [number[], number[], number[], number[]]>;
+  /** рецепта → [редове, етикети, начини, понятия от заглавието, стойностите на ръчните филтри: категория, кухня, трудност] */
+  r: Record<string, SearchRow>;
 }
+
+export type SearchRow = [number[], number[], number[], number[], [string, string, string]];
 
 /** Продукт в заявката: id от concepts.ts или „w:дума“ за продукт, който се търси по самата дума */
 export interface Term { id: string; label: string }
