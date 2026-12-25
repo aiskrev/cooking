@@ -83,6 +83,18 @@ async function layout() {
     ok(!bad.length, `${w} px, ${lang}, ${scheme === 'dark' ? 'тъмна' : 'светла'}: 7 страници без преливане, всяка снимка в една рамка, заглавка на един ред, без удебелен текст и грешки`, bad);
     await ctx.close();
   }));
+  // Имената на кухните идват от съдържанието на сървъра: слагаме най-дългото известно във всяка карта и гледаме да не се чупи, да не излиза и да не стига до стрелката
+  await section('дълги имена', async () => {
+    const { ctx, page } = await open(P.bg.categories); const bad = [];
+    const n = await page.evaluate(() => { const t = [...document.querySelectorAll('.dcard-md .dcard-title')]; t.forEach((e) => { e.textContent = 'Южноафриканска'; }); return t.length; });
+    for (const w of [320, 344, 360, 390, 412, 500, 639, 640, 700, 768, 900, 1023, 1024, 1100, 1200, 1280, 1440, 1920, 2560]) {
+      await page.setViewportSize({ width: w, height: 900 }); await settle(page, 80);
+      const r = await page.evaluate(() => { const c = { 'скъсани': 0, 'извън картата': 0, 'до стрелката': 0, 'страница': Math.max(0, document.documentElement.scrollWidth - innerWidth) }; for (const e of document.querySelectorAll('.dcard-md .dcard-title')) { if (!e.getClientRects().length) continue; const g = document.createRange(); g.selectNodeContents(e); const b = [...g.getClientRects()], right = Math.max(...b.map((x) => x.right)), card = e.closest('.dcard'), a = card.querySelector('.dcard-arrow'); if (new Set(b.map((x) => Math.round(x.top))).size > 1) c['скъсани']++; if (right > card.getBoundingClientRect().right + 0.5) c['извън картата']++; else if (a?.getClientRects().length && right > a.getBoundingClientRect().left + 0.5) c['до стрелката']++; } return c; });
+      if (Object.values(r).some(Boolean)) bad.push(`${w}: ${JSON.stringify(r)}`);
+    }
+    ok(n && !bad.length, `„Южноафриканска“ в ${n} карти на „Категории“ се събира на един ред при 19 ширини (320–2560 px)`, bad);
+    await ctx.close();
+  });
 }
 // Останалите шаблони и рецепти с различни галерии
 async function pages() {
@@ -259,6 +271,29 @@ async function access() {
     ok(await mode() === 'off' && await page.locator('.rv, .is-waiting').count() === 0 && await page.evaluate(() => getComputedStyle(document.querySelector('.marquee-track')).animationName) === 'none', '„Изключени“ важи веднага, без презареждане'); await page.goto(BASE + P.bg.recipe); ok(await mode() === 'off' && await page.evaluate(() => document.getAnimations().length) === 0, 'изборът важи и на следващата страница, още от първия кадър');
     await page.locator('.recipe-head [data-cook-open]').click(); await page.locator('.ck-next').click(); ok(await page.evaluate(() => document.querySelectorAll('.ck-page').length === 1 && document.getAnimations().length === 0), '„Изключени“: „Готвене“ се прелиства мигновено'); await page.keyboard.press('Escape'); await page.locator('.hero-photo').first().click(); ok(await page.locator('.lightbox[open]').count() === 1 && await page.evaluate(() => document.getAnimations().length) === 0, '„Изключени“: снимката се увеличава мигновено'); ok(await page.evaluate(() => [...document.querySelectorAll('.frame, .draw, a, button, summary')].every((e) => [null, '::before', '::after'].every((x) => { const s = getComputedStyle(e, x); return s.animationName === 'none' && s.transitionDuration.split(',').every((d) => parseFloat(d) === 0); }))), '„Изключени“: и линиите на рамките, и всички псевдоелементи са без преход'); await page.keyboard.press('Escape'); ok(await until(page, () => !document.querySelector('.lightbox[open]'), null, 400), '„Изключени“: и се затваря мигновено'); await page.locator('[data-motion-select]').selectOption('system'); ok(await mode() === 'full' && await page.evaluate(() => localStorage.getItem('motion')) === null, '„Системни“ изтрива записа'); clean(page, 'настройка'); await ctx.close();
     const r = await open(P.en.home, { reducedMotion: 'reduce' }); const m = (v) => until(r.page, (x) => document.documentElement.dataset.motion === x, v, 2500); ok(await m('reduced') && await r.page.locator('.rv').count() === 0 && await r.page.evaluate(() => !document.getAnimations().some((a) => a.effect.getKeyframes().some((k) => k.transform && k.transform !== 'none'))), 'система с намалено движение: без премествания и мащабиране'); ok((await r.page.locator('[data-motion-select] option').allTextContents()).join() === 'System,Full,Reduced,Off', 'настройката е и на английски'); await r.page.locator('[data-motion-select]').selectOption('full'); ok(await m('full'), 'изрично „Пълни“ има предимство пред системата'); await r.page.locator('[data-motion-select]').selectOption('system'); ok(await m('reduced'), 'връщане на „Системни“'); await r.page.emulateMedia({ reducedMotion: 'no-preference' }); ok(await m('full'), 'смяна в системата важи без презареждане'); await r.ctx.close();
+  });
+  await section('лента', async () => {
+    // Мери се истинско преместване в сглобената страница: веднъж правилото изпадна при сглобяването и лентата стоеше неподвижна
+    const at = (page) => page.evaluate(() => document.querySelector('.marquee-track').getBoundingClientRect().left); const { ctx, page } = await open(P.bg.home); await noSmooth(page); await page.locator('.footer-marquee').scrollIntoViewIfNeeded(); await page.mouse.move(5, 5);
+    const a = await at(page); await settle(page, 1000); const b = await at(page); const half = await page.evaluate(() => document.querySelector('.marquee-track').offsetWidth / 2), perSec = half / 110; /* скоростта зависи от броя имена */ ok(a - b > perSec * 0.6, 'лентата с кухните тече сама, без превъртане', { a, b }); ok(await page.evaluate(() => { const t = document.querySelector('.marquee-track'), n = t.children.length / 2; return Math.abs(t.children[n].getBoundingClientRect().left - t.getBoundingClientRect().left - t.getBoundingClientRect().width / 2) < 1; }), 'лентата се повтаря без скок');
+    await page.locator('.footer-marquee').hover(); await settle(page, 100); const c = await at(page); await settle(page, 600); ok(Math.abs(await at(page) - c) < 1, 'лентата спира под мишката'); await page.mouse.move(5, 5); await settle(page, 600); ok(c - await at(page) > perSec * 0.3, 'лентата продължава, щом мишката излезе'); await ctx.close();
+    const r = await open(P.bg.home, { reducedMotion: 'reduce' }); const d = await at(r.page); await settle(r.page, 600); ok(await at(r.page) === d, 'при намалено движение лентата стои'); await r.ctx.close();
+  });
+  await section('плочки', async () => {
+    for (const lang of ['bg', 'en']) {
+      const { ctx, page } = await open(P[lang].categories, { clock: new Date('2026-12-25T09:20:00Z') }); await noSmooth(page);
+      const lists = await page.evaluate(async () => (await fetch(document.querySelector('[data-tiles-src]').dataset.tilesSrc)).json());
+      const want = (h) => Object.fromEntries(Object.entries(lists).filter(([, r]) => r.length).map(([k, r]) => [k, r[(Math.floor(Date.parse('2026-12-25T09:20:00Z') / 3600e3) + h) % r.length].id]));
+      const now = () => page.evaluate(() => [...document.querySelectorAll('[data-tile-rotation] > li')].map((li) => { const i = li.querySelector('picture img'); return { key: li.dataset.tile, id: li.dataset.recipeId, src: i?.currentSrc, ok: !!i && i.complete && i.naturalWidth > 0, text: li.innerText, href: li.querySelector('a').href }; }));
+      const wait = (w) => until(page, (x) => [...document.querySelectorAll('[data-tile-rotation] > li')].every((li) => !x[li.dataset.tile] || (li.dataset.recipeId === x[li.dataset.tile] && !li.classList.contains('is-swapping') && li.querySelector('picture img').naturalWidth > 0)), w, 15000);
+      await page.locator('[data-tile-rotation]').first().scrollIntoViewIfNeeded(); for (const li of await page.locator('[data-tile-rotation] > li').all()) await li.scrollIntoViewIfNeeded(); await page.mouse.move(2, 2);
+      ok(await wait(want(0)), `плочки (${lang}): рецептите за текущия час`, { want: want(0), now: await now() }); const a = await now();
+      await page.clock.fastForward(41 * 60e3); for (const li of await page.locator('[data-tile-rotation] > li').all()) await li.scrollIntoViewIfNeeded();
+      ok(await wait(want(1)), `плочки (${lang}): в началото на часа всички плочки са сменени`, { want: want(1), now: await now() }); const b = await now();
+      ok(a.every((x, i) => (lists[x.key]?.length ?? 0) < 2 || (x.id !== b[i].id && x.src !== b[i].src)), `плочки (${lang}): всяка плочка е с друга снимка`); ok(a.every((x, i) => x.text === b[i].text && x.href === b[i].href), `плочки (${lang}): името, броят и връзката са същите`);
+      for (const f of ['dish', 'cuisine', 'ingredient', 'style']) ok(b.some((x) => x.key.startsWith(f + ':')), `плочки (${lang}): има от ${f}`);
+      ok(new Set(b.map((x) => x.src)).size === b.length, `плочки (${lang}): без еднакви снимки едновременно`, b.map((x) => x.id)); clean(page, `плочки (${lang})`); await ctx.close();
+    }
   });
   await section('без JavaScript', async () => {
     const { ctx, page } = await open(P.bg.home, { javaScriptEnabled: false, viewport: { width: 390, height: 780 }, cookies: true }); const v = (s) => page.locator(s).first().isVisible(); ok(await v('.main-nav a') && await v('.hero-media img:not(.lqip)') && await v('.card-title a'), 'без JavaScript: меню, заглавна снимка и карти са видими'); ok(!(await v('[data-menu-toggle]')) && !(await v('[data-motion-select]')), 'без JavaScript: бутоните, които не биха работили, са скрити'); await page.goto(BASE + P.bg.recipe); ok(await v('.ing-text') && await v('.step-text') && await v('.step-photo img:not(.lqip)') && !(await v('.quick-bar')) && !(await v('.story-thumbs')), 'без JavaScript: рецептата е цяла'); await ctx.close();

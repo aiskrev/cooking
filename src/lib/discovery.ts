@@ -265,5 +265,16 @@ export function hourlyRecipes(d: Discovery, candidates: Recipe[], ids: readonly 
   return found.map((id) => byId.get(id)!);
 }
 /** Рецепти, чиято заглавна снимка не се избира за лентата и картите в „Категории“ (самите рецепти остават навсякъде) */
-export const skippedPhotoIds = map.notOnCategories as string[];
+/** sameCover: рецепти с почти същата снимка като друга; в „Категории“ се показва само другата. */
+export const skippedPhotoIds: string[] = [...map.notOnCategories, ...map.sameCover];
+/**
+ * Подходяща ли е снимката за плочката на продукта: той е единственият основен продукт и е в името („Свинско с праз“, а не
+ * „Гъска с кисело зеле“ в „Зеленчуци“). Прегледаните изключения са в tileProducts (discovery-map.json).
+ */
+export function showsProduct(r: Recipe, id: string): boolean {
+  const { skip, add } = map.tileProducts as Record<'skip' | 'add', Record<string, string[] | undefined>>;
+  if (add[id]?.includes(r.id)) return true;
+  const own = recipeFacets(r).ingredient;
+  return own.length === 1 && own[0] === id && INGREDIENT.find((g) => g.id === id)!.title.test(title(r.bg)) && !skip[id]?.includes(r.id);
+}
 const skippedPhotos: ReadonlySet<string> = new Set(skippedPhotoIds);

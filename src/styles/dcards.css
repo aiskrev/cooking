@@ -38,6 +38,14 @@
 .dcard:hover .dcard-arrow, .dcard:focus-visible .dcard-arrow { transform: translateX(var(--nudge)); }
 /* Тясна карта (кухни, продукти на телефон): без стрелка, за да заема името цялата ширина */
 @media (max-width: 39.99rem) { .dcard:not(.dcard-xl) { grid-template-columns: minmax(0, 1fr); } .dcard:not(.dcard-xl) .dcard-arrow { display: none; } }
+/* Кухни и стилове: размерът на името следва ширината на самата карта, за да се събира най-дългата дума („Южноафриканска“)
+   на един ред, без да се чупи и без да стига до стрелката. В карта под 12.5rem стрелката се скрива, както на телефон. */
+.dcard-md { container-type: inline-size; }
+.dcard-md .dcard-title { font-size: min(clamp(1.08rem, 1rem + 0.5vw, 1.4rem), 11.1cqi); }
+@media (min-width: 40rem) {
+  @container (min-width: 12.5rem) { .dcard-md .dcard-title { font-size: min(clamp(1.08rem, 1rem + 0.5vw, 1.4rem), (100cqi - 2rem) / 9); } }
+  @container (max-width: 12.49rem) { .dcard-md .dcard-body { grid-column: 1 / -1; } .dcard-md .dcard-arrow { display: none; } }
+}
 
 /* ---------- Двойка плочки ---------- */
 .dsig { display: grid; gap: var(--d-gap-lg); grid-template-columns: minmax(0, 1fr); }
