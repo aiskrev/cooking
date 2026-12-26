@@ -3,6 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { parseCommand, parseDuration, normalize } from '../src/lib/voice/commands.ts';
 import { createGate } from '../src/lib/voice/gate.ts';
+import { pickVoice, chunks } from '../src/lib/voice/speech.ts';
 
 const is = (lang, text, want, conf) => assert.deepEqual(parseCommand(text, lang, conf), want, `${lang}: ${text}`);
 
@@ -71,4 +72,19 @@ test('докато сайтът чете и кратко след това ни�
   g.speaking(false, 1000);
   assert.equal(g.accept('следваща стъпка', 1500), false);
   assert.equal(g.accept('следваща стъпка', 1900), true);
+});
+
+test('гласът за четене: само на езика на страницата, първо този на устройството', () => {
+  const v = [{ lang: 'en-US', localService: false }, { lang: 'bg-BG', localService: false, name: 'r' }, { lang: 'bg_BG', localService: true, name: 'l' }, { lang: 'de-DE', localService: true }];
+  assert.equal(pickVoice(v, 'bg').name, 'l');
+  assert.equal(pickVoice(v, 'en').lang, 'en-US');
+  assert.equal(pickVoice([{ lang: 'ru-RU' }], 'bg'), null);
+  assert.equal(pickVoice([], 'en'), null);
+});
+test('дълъг текст се чете на части без загуба на думи', () => {
+  const text = 'Първо изречение. Второ! ' + 'дума '.repeat(100) + '\nНов ред';
+  const parts = chunks(text, 80);
+  assert.ok(parts.every((p) => p.length <= 80));
+  assert.equal(parts.join(' ').replace(/\s+/g, ' '), text.replace(/\s+/g, ' '));
+  assert.deepEqual(chunks('  '), []);
 });
