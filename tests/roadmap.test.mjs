@@ -1,5 +1,5 @@
 // Самият скрипт за регистъра: повредени временни копия трябва да се хващат. node --test tests/roadmap.test.mjs
-import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
+import test from 'node:test'; import { spawnSync } from 'node:child_process'; import assert from 'node:assert/strict'; import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path';
 import { check, DIR, EVIDENCE, fingerprint, inputsOf, testIndex } from '../scripts/roadmap/lib.mjs';
 const repo = path.resolve(import.meta.dirname, '..');
 // временно копие: регистърът е истинският, а F04 е единствената „готова“ задача с малки входни файлове и пълно доказателство
@@ -39,3 +39,26 @@ test('пропуснат задължителен тест, критерий б�
 });
 test('сценарий с PASS без доказан тест; PARTIAL без причина', () => { has(copy((g) => { g.scenarios[0].status = 'PASS'; }), /T01: PASS без тест/); has(copy((g) => { Object.assign(g.tasks[0], { status: 'PARTIAL', before: 'a', promise: 'b', files: ['src/'] }); }), /PARTIAL без посочена причина/); });
 test('критерий без списък tests се съобщава, а проверката не спира', () => { const r = copy((g) => { delete g.tasks[8].criteria[0].tests; }); has(r, /F09\.01: липсва списък tests/); has(r, /^F01: TODO/, 'open'); });
+
+// Сценарий T10: същата команда, с която се отчита „готово“, пусната върху отделна тестова папка с две задачи
+test('T10: премахнато доказателство и променен вход се хващат от самата команда; след връщане пак е чисто', () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'reg-')), put = (f, s) => { fs.mkdirSync(path.dirname(path.join(root, f)), { recursive: true }); fs.writeFileSync(path.join(root, f), s); };
+  const reg = JSON.parse(fs.readFileSync(path.join(repo, DIR, 'TASKS.json'), 'utf8')); put(`${DIR}/MASTER_BG.md`, fs.readFileSync(path.join(repo, DIR, 'MASTER_BG.md'), 'utf8'));
+  // всичко е „готово“: всяка задача има един тест, а сценариите сочат към тестовете на F01 и F02
+  for (const t of reg.tasks) {
+    const id = `${t.id}-x`; put(`src/${t.id}/a.ts`, 'a'); put(`src/${t.id}/b.ts`, 'b');
+    Object.assign(t, { status: 'VERIFIED_LOCAL', blocker: '', next: 'x', before: 'a', promise: 'b', deps: [], files: [`src/${t.id}/`], tests: [{ id, title: 'x', kind: 'unit', cmd: 'true', expected: 'ok', inputs: [`src/${t.id}/a.ts`, `src/${t.id}/b.ts`], required: true }] });
+    t.criteria.forEach((c) => { c.tests = [id]; delete c.why; });
+  }
+  for (const s of reg.scenarios) Object.assign(s, { status: 'PASS', reason: 'проба', tests: ['F01-x', 'F02-x'] });
+  put(`${DIR}/TASKS.json`, JSON.stringify(reg)); put(`${EVIDENCE}/x.log`, 'ok 1');
+  const index = testIndex(reg), proof = (id) => `${EVIDENCE}/results/${id}.json`;
+  for (const [id, x] of index) put(proof(id), JSON.stringify({ utc: 'u', cmd: 'true', expected: 'ok', actual: 'ok', exit: 0, status: 'PASS', env: 'e', base: 'b', log: 'x.log', fingerprint: fingerprint(root, inputsOf(reg, x)) }));
+  const run = () => { const r = spawnSync(process.execPath, [path.join(repo, 'scripts/roadmap/check.mjs'), '--strict', '--status', '--stdout', '--root', root], { encoding: 'utf8' }); return { code: r.status, all: r.stdout + r.stderr }; };
+  const clean = run(); assert.equal(clean.code, 0, clean.all.slice(-1500));
+  const kept = fs.readFileSync(path.join(root, proof('F01-x'))); fs.rmSync(path.join(root, proof('F01-x'))); // 1) доказателството на F01 липсва
+  const one = run(); assert.notEqual(one.code, 0); assert.match(one.all, /F01[^\n]*F01-x/); assert.doesNotMatch(one.all, /ГРЕШКА F02/);
+  fs.writeFileSync(path.join(root, proof('F01-x')), kept); put('src/F02/b.ts', 'b – променен след теста'); // 2) вторият входен файл на F02 е друг
+  const two = run(); assert.notEqual(two.code, 0); assert.match(two.all, /F02[^\n]*(остарял|F02-x)/); assert.doesNotMatch(two.all, /(ГРЕШКА|НЕЗАВЪРШЕНО) F01/);
+  put('src/F02/b.ts', 'b'); const back = run(); assert.equal(back.code, 0, back.all.slice(-1500)); fs.rmSync(root, { recursive: true, force: true });
+});

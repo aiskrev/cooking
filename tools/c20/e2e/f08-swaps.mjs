@@ -13,6 +13,7 @@ const total = async (l = 'bg') => { await t.go(l === 'bg' ? '/bg/spisak/' : '/en
 const addList = async (n) => { await L('[data-add-list]').click(); await P().waitForFunction(() => /добавени|вече е в списъка/i.test(document.querySelector('[data-tools-status]').textContent)); eq((await store('shopping-list')).length, n); };
 
 await t.go(bg(M)); await clear(); await t.go(bg(M));
+const writes = []; t.context.on('request', (r) => { if (r.method() !== 'GET') writes.push(`${r.method()} ${new URL(r.url()).pathname}`); });
 const html = {}, urls = [bg(M), en(M), bg(K), '/mobile/v1/manifest.json', '/bg/kitchen.json', `/kitchen/${M}.json`]; for (const u of urls) html[u] = await raw(u);
 await t.step('страницата: „Замени“ само където има с какво; оригиналът е непроменен; без JavaScript няма празни бутони', async () => {
   eq(await ing(3), '7 г суха мая'); ok(await li(3).locator('.swap-btn').first().isVisible()); eq(await li(5).locator('.swap-btn').count(), 0, 'сол'); ok(await L('[data-swap-open]').isVisible()); ok(!(await L('[data-swap-mine]').isVisible()));
@@ -47,7 +48,8 @@ await t.step('T03: списъкът получава новия продукт, 
   await t.go(bg(M)); await L('.is-swapped').waitFor(); await L('[data-swap-list] .link-btn').click(); await status(/Върнахме „суха мая“\. Обновихме и списъка/); eq(await ing(3), '7 г суха мая'); eq(await L('.is-swapped, .swap-note').count(), 0); eq(await store(KEY), null);
   e = (await store('shopping-list'))[0]; eq([e.items, e.raw, e.itemsByLang], [plain.items, plain.raw, plain.itemsByLang]); ok((await total()).some((x) => /^мая|суха мая/.test(x)));
 });
-await t.step('T03: публичният HTML, мобилният експорт и данните на рецептата са същите байт по байт', async () => { for (const u of urls) ok((await raw(u)) === html[u], u); });
+await t.step('T03: публичният HTML, мобилният експорт и данните на рецептата са същите байт по байт', async () => {
+  eq(writes, [], 'замяната и връщането не изпращат нищо към администрацията'); for (const u of urls) ok((await raw(u)) === html[u], u); });
 await t.step('половината продукт: остава половината, новият е отделно и в „Общо“; алергенът, който го няма в рецептата, се казва', async () => {
   await clear(); await t.go(bg(K)); await openRow(0); const p = await txt('.swap-preview'); ok(/Тези алергени ги няма в оригиналната рецепта: целина/.test(p), p); ok(/Източникът не дава количество/.test(p)); await L('[data-swap-use]').click(); await L('.is-swapped').waitFor();
   eq(await ing(0), '400 г брашнести картофи, еднакви по размер и корен от целина (вместо останалото количество)'); ok(/Новите продукти съдържат: целина/.test(await txt('[data-swap-allergens]'))); await addList(1);
