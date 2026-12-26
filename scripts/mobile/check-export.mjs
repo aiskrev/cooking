@@ -1,5 +1,5 @@
 // Сравнява мобилния каталог с изходните рецепти: същите идентификатори, стъпки, снимки, порции и времена; без чернови и лични полета.
-// Употреба: node scripts/mobile/check-export.mjs <папка /mobile/v1> <src/content/recipes> [--dist <dist>] [--csv <файл>]
+// Употреба: node scripts/mobile/check-export.mjs <папка /mobile/v1> <src/content/recipes> [--dist <dist>] [--csv <файл>] [--json <файл>]
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -58,6 +58,7 @@ for (const [id, x] of Object.entries(stepsOf)) if (x.bg && x.en) {
 }
 if (dist) for (const u of images) if (!fs.existsSync(path.join(dist, u))) err(`липсва в dist: ${u}`);
 if (opt('csv')) fs.writeFileSync(opt('csv'), rows.map((r) => r.join(',')).join('\n') + '\n');
+if (opt('json')) fs.writeFileSync(opt('json'), JSON.stringify({ checked: rows.length - 1, images: images.size, errors }));
 if (opt('images')) fs.writeFileSync(opt('images'), [...images].join('\n'));
 console.log(`Мобилен каталог: bg ${expected.bg.size}, en ${expected.en.size}; снимки ${images.size}${dist ? ' (всички са в dist)' : ''}; грешки ${errors.length}`);
 for (const e of errors.slice(0, 25)) console.error(`✗ ${e}`);

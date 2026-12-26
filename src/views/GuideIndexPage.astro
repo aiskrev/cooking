@@ -1,0 +1,23 @@
+---
+// Указател на продуктите или техниките, за които има страница (F18)
+import Base from '../layouts/Base.astro';
+import { href, t, type Locale } from '../i18n';
+import { tGuides } from '../i18n/features/guides';
+import { getGuides, routeOf, type GuideKind } from '../lib/guides/catalog';
+
+interface Props { locale: Locale; kind: GuideKind }
+const { locale, kind } = Astro.props, route = routeOf(kind), otherRoute = kind === 'product' ? 'techniques' : 'products', list = (await getGuides(locale)).list[kind];
+const abs = (u: string) => (Astro.site ? new URL(u, Astro.site).href : u), title = tGuides(locale, `${route}.title`), description = tGuides(locale, `${route}.description`);
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[t(locale, 'breadcrumb.home'), href(locale)], [tGuides(locale, route), href(locale, route)]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(u!) })) },
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: abs(href(locale, route)), inLanguage: locale, mainEntity: { '@type': 'ItemList', itemListElement: list.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.name, url: abs(g.url) })) } },
+];
+---
+<Base locale={locale} title={title} description={description} alt={{ bg: href('bg', route), en: href('en', route) }} jsonLd={jsonLd}>
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label={t(locale, 'breadcrumb.label')}><ol><li><a href={href(locale)}>{t(locale, 'breadcrumb.home')}</a></li><li aria-current="page">{tGuides(locale, route)}</li></ol></nav>
+    <div class="page-head"><h1>{tGuides(locale, route)}</h1><p>{tGuides(locale, `${route}.lead`)}</p></div>
+    <ul class="chips big section">{list.map((g) => <li><a href={g.url}>{g.name}</a></li>)}</ul>
+    <p class="section"><a href={href(locale, otherRoute)}>{tGuides(locale, otherRoute)}</a></p>
+  </div>
+</Base>

@@ -23,6 +23,7 @@ import { registerOps } from './routes/ops.mjs';
 import { registerProtection } from './routes/protection.mjs';
 import { registerWorkflow } from './routes/workflow.mjs';
 import { registerPhotoOps } from './routes/photos.mjs';
+import { registerQuality } from './routes/quality.mjs';
 
 export function createApp(ctx) {
   const app = new Hono();
@@ -120,6 +121,7 @@ export function createApp(ctx) {
   registerCuisines(app, ctx);
   registerOrigin(app, ctx);
   registerOps(app, ctx);
+  registerQuality(app, ctx);
   registerProtection(app, ctx);
   registerWorkflow(app, ctx);
   registerPublic(app, ctx);

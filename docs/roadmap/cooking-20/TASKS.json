@@ -2460,80 +2460,243 @@
    "title": "SEO и откриваемост",
    "stage": "D",
    "deps": [],
-   "status": "TODO",
+   "status": "PARTIAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Адресите се проверяваха с отделни скриптове за връзки и за Recipe, без класификация и без сравнение със стари отклонения. Списъкът за пазаруване беше в картата на сайта. Нямаше страници за продукти и техники.",
+   "promise": "Сглобеният сайт се обхожда за секунди: заглавия, адреси, hreflang, карта, данни за рецептата спрямо видимото, връзки и лични страници, с нови и познати отклонения. Продуктите и техниките имат собствени страници – само със сметнатото от рецептите и дословни редове с връзка към тях.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "PASS",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "scripts/quality/checks/seo.mjs",
+    "scripts/quality/seo/classify.mjs",
+    "scripts/quality/seo/page.mjs",
+    "scripts/quality/seo/crawl.mjs",
+    "scripts/quality/seo/live.mjs",
+    "src/lib/guides/registry.ts",
+    "src/lib/guides/facts.ts",
+    "src/lib/guides/catalog.ts",
+    "src/views/GuidePage.astro",
+    "src/views/GuideIndexPage.astro",
+    "src/components/RecipeGuides.astro",
+    "src/i18n/features/guides.ts",
+    "src/styles/guides.css",
+    "src/pages/bg/produkti/[slug].astro",
+    "src/pages/en/ingredients/[slug].astro",
+    "src/pages/bg/tehniki/[slug].astro",
+    "src/pages/en/techniques/[slug].astro",
+    "src/views/RecipePage.astro",
+    "src/views/CategoriesPage.astro",
+    "src/views/ShoppingPage.astro",
+    "src/i18n/index.ts",
+    "astro.config.mjs",
+    "tools/c20/perf.mjs",
+    "tools/c20/perf.sh"
+   ],
    "criteria": [
     {
      "id": "F18.01",
      "text": "Създай автоматичен обход на пълния локален dist и ограничена безопасна извадка от живия сайт.",
-     "tests": []
+     "tests": [
+      "F18-unit",
+      "F18-crawl",
+      "F18-live"
+     ]
     },
     {
      "id": "F18.02",
      "text": "Провери HTTP и крайно съдържание, title, H1, descriptions, canonical, hreflang, robots, sitemap, структурирани данни Recipe и HowToStep, изображения, OG, време, порции, автор и видимо съдържание.",
-     "tests": []
+     "tests": [
+      "F18-unit",
+      "F18-crawl"
+     ]
     },
     {
      "id": "F18.03",
      "text": "Не генерирай фалшиви оценки, хранителни данни или dateModified при всяка компилация.",
-     "tests": []
+     "tests": [
+      "F18-unit",
+      "F18-crawl"
+     ]
     },
     {
      "id": "F18.04",
      "text": "Класифицирай търсене, параметри, архиви, езици, фасети и лични страници.",
-     "tests": []
+     "tests": [
+      "F18-unit"
+     ]
     },
     {
      "id": "F18.05",
      "text": "Избягвай индексиране на безкрайни комбинации, лични списъци и дневници.",
-     "tests": []
+     "tests": [
+      "F18-unit",
+      "F18-e2e-chromium",
+      "F18-e2e-firefox",
+      "F18-e2e-webkit"
+     ]
     },
     {
      "id": "F18.06",
      "text": "Добави страниците за продукти и техники с реална полезна информация, близки рецепти и контекстни вътрешни връзки.",
-     "tests": []
+     "tests": [
+      "F18-unit",
+      "F18-e2e-chromium",
+      "F18-e2e-firefox",
+      "F18-e2e-webkit"
+     ]
     },
     {
      "id": "F18.07",
      "text": "Не генерирай масово празни SEO страници.",
-     "tests": []
+     "tests": [
+      "F18-unit",
+      "F18-crawl"
+     ]
     },
     {
      "id": "F18.08",
      "text": "Подобните рецепти се дават за редакторско решение без автоматично изтриване.",
-     "tests": []
+     "tests": [
+      "F20-unit"
+     ]
     },
     {
      "id": "F18.09",
      "text": "Предай нови и стари отклонения по URL, страници без вътрешни връзки и BG/EN несъответствия.",
-     "tests": []
+     "tests": [
+      "F18-unit",
+      "F18-crawl"
+     ]
     },
     {
      "id": "F18.10",
      "text": "Измери натоварването на начална, каталог и дълга рецепта преди/след при еднакви условия.",
-     "tests": []
+     "tests": [
+      "F18-perf"
+     ]
     },
     {
      "id": "F18.11",
      "text": "Не обещавай позиции в Google или индексиране въз основа на локален тест.",
-     "tests": []
+     "tests": [
+      "F18-unit"
+     ]
     }
    ],
-   "tests": [],
-   "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "tests": [
+    {
+     "id": "F18-unit",
+     "title": "Обход на измислен сайт (чист и с точно известни дефекти), класификация, извадка без мрежа, страници за продукти и техники",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/quality-seo.test.mjs tests/guides.test.mjs",
+     "expected": "13/13, код 0",
+     "inputs": [
+      "tests/quality-seo.test.mjs",
+      "tests/guides.test.mjs",
+      "scripts/quality/checks/seo.mjs",
+      "scripts/quality/seo/classify.mjs",
+      "scripts/quality/seo/page.mjs",
+      "scripts/quality/seo/crawl.mjs",
+      "scripts/quality/seo/live.mjs",
+      "src/lib/guides/registry.ts",
+      "src/lib/guides/facts.ts"
+     ],
+     "required": true
+    },
+    {
+     "id": "F18-crawl",
+     "title": "Обход на сглобения сайт спрямо базовия файл",
+     "kind": "content",
+     "cmd": "bash tools/c20/quality.sh --modules seo --quiet --fail-on new-error",
+     "expected": "няма нови доказани грешки, код 0",
+     "inputs": [
+      "scripts/quality/checks/seo.mjs",
+      "scripts/quality/seo/classify.mjs",
+      "scripts/quality/seo/page.mjs",
+      "scripts/quality/seo/crawl.mjs",
+      "scripts/quality/seo/live.mjs",
+      "scripts/quality/baseline.json"
+     ],
+     "required": true
+    },
+    {
+     "id": "F18-e2e-chromium",
+     "title": "9 стъпки със сглобения сайт в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f18-seo.mjs chromium",
+     "expected": "9/9, код 0",
+     "inputs": [
+      "tools/c20/e2e/f18-seo.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F18-e2e-firefox",
+     "title": "9 стъпки със сглобения сайт в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f18-seo.mjs firefox",
+     "expected": "9/9, код 0",
+     "inputs": [
+      "tools/c20/e2e/f18-seo.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F18-e2e-webkit",
+     "title": "9 стъпки със сглобения сайт в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f18-seo.mjs webkit",
+     "expected": "9/9, код 0",
+     "inputs": [
+      "tools/c20/e2e/f18-seo.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F18-live",
+     "title": "Извадка от живия сайт: до 30 адреса, само GET; отклоненията се предават, без да спират",
+     "kind": "live",
+     "cmd": "bash tools/c20/quality.sh live --base https://recipes.ai-commercestudio.com --fail-on never",
+     "expected": "извадката завършва и изброява отклоненията, код 0",
+     "inputs": [
+      "scripts/quality/seo/live.mjs"
+     ],
+     "required": false
+    },
+    {
+     "id": "F18-perf",
+     "title": "Начална, каталог и дълга рецепта: медиана от 3 при еднакви условия",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/perf.sh posle",
+     "expected": "таблица за трите страници, код 0",
+     "inputs": [
+      "tools/c20/perf.mjs",
+      "tools/c20/perf.sh"
+     ],
+     "required": true
+    }
+   ],
+   "blocker": "Няма измерване „преди“: иска сглобяване на cb752b32, което прави главната сесия. Обходът и страниците са проверени с малкия набор, не с пълния сайт.",
+   "next": "Сглобяване на cb752b32 и на крайния код с еднакъв набор, после perf.sh predi <том> и perf.sh posle \"\" predi; quality.sh --write-baseline след пълно сглобяване и преглед на новите отклонения. Решение на собственика: живият сайт е затворен за търсачки (robots.txt Disallow: /).",
+   "verified": {
+    "base": "cb752b32",
+    "utc": "2026-12-26"
+   },
+   "surfaceNotes": {
+    "cms": "отклоненията се виждат в „Контрол на качеството“ (F20)",
+    "android": "приложението няма публични адреси за търсачки",
+    "ios": "както Android",
+    "production": "на живия сайт е направена само извадка с GET на днешната версия; новите страници не са качени"
+   }
   },
   {
    "id": "F19",
@@ -2673,135 +2836,373 @@
     "F16",
     "F18"
    ],
-   "status": "TODO",
+   "status": "PARTIAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Проверките бяха отделни скриптове с изход само в конзолата; в администрацията нямаше обща картина, история и сравнение.",
+   "promise": "Едно ядро проверява рецепти, снимки, преводи, съдържание, SEO, мобилен каталог, производителност и нови функции – от командния ред, в CI и в администрацията, с обхват, напредък, прекратяване, история, сравнение, филтри и износ. Само чете.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "N/A",
+    "web-en": "N/A",
+    "cms": "PASS",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "scripts/quality/core.mjs",
+    "scripts/quality/issue.mjs",
+    "scripts/quality/export.mjs",
+    "scripts/quality/checks/recipes.mjs",
+    "scripts/quality/checks/photos.mjs",
+    "scripts/quality/checks/translations.mjs",
+    "scripts/quality/checks/content.mjs",
+    "scripts/quality/checks/seo.mjs",
+    "scripts/quality/checks/mobile.mjs",
+    "scripts/quality/checks/performance.mjs",
+    "scripts/quality/checks/features.mjs",
+    "scripts/quality/cli.mjs",
+    "scripts/quality/baseline.json",
+    "scripts/quality/extensions/README.md",
+    "cms/lib/quality/store.mjs",
+    "cms/lib/quality/runner.mjs",
+    "cms/lib/quality/worker.mjs",
+    "cms/routes/quality.mjs",
+    "cms/lib/quality/migrations/001_quality.sql",
+    "cms/public/quality.js",
+    "cms/public/admin.css",
+    "cms/lib/rbac.mjs",
+    "cms/views/ui.mjs",
+    "cms/app.mjs",
+    "docs/QUALITY-CENTER.md",
+    "tools/ci/mini-publish.sh",
+    "package.json",
+    "tools/c20/quality.sh",
+    "tools/c20/cms-e2e.sh",
+    "tools/c20/cms-seed.mjs"
+   ],
    "criteria": [
     {
      "id": "F20.01",
      "text": "Реализирай едно общо ядро за проверка, достъпно през CLI, CI и защитен CMS екран.",
-     "tests": []
+     "tests": [
+      "F20-unit",
+      "F20-content",
+      "F20-cms",
+      "F20-e2e-chromium",
+      "F20-e2e-firefox",
+      "F20-e2e-webkit"
+     ]
     },
     {
      "id": "F20.02",
      "text": "Първо направи работещ минимален вертикален сценарий от реален валидатор до ред в панела.",
-     "tests": []
+     "tests": [
+      "F20-cms",
+      "F20-e2e-chromium",
+      "F20-e2e-firefox",
+      "F20-e2e-webkit"
+     ]
     },
     {
      "id": "F20.03",
      "text": "После добави всички групи.",
-     "tests": []
+     "tests": [
+      "F20-unit",
+      "F20-content"
+     ]
     },
     {
      "id": "F20.04",
      "text": "Рецепти — количества, единици, порции, времена, потенциално пропуснати или неизползвани продукти.",
-     "tests": []
+     "tests": [
+      "F20-unit"
+     ]
     },
     {
      "id": "F20.05",
      "text": "Снимки — липси, нарушен ред, повтарящи се файлове, вероятно сходни кадри, различна корица, счупени връзки към стъпки.",
-     "tests": []
+     "tests": [
+      "F20-unit"
+     ]
     },
     {
      "id": "F20.06",
      "text": "Преводи — липсващи, остарели или непубликувани EN варианти, разлика в числата, единиците и стъпките.",
-     "tests": []
+     "tests": [
+      "F20-unit"
+     ]
     },
     {
      "id": "F20.07",
      "text": "Съдържание — публикация, редакторски статус, доказателства, потенциални несъответствия между текст и кадър.",
-     "tests": []
+     "tests": [
+      "F20-unit"
+     ]
     },
     {
      "id": "F20.08",
      "text": "Не твърди, че файлова проверка разпознава продукт в изображение.",
-     "tests": []
+     "tests": [
+      "F20-unit",
+      "F20-e2e-chromium",
+      "F20-e2e-firefox",
+      "F20-e2e-webkit"
+     ]
     },
     {
      "id": "F20.09",
      "text": "SEO и връзки — резултатите от F18, редиректи и локализирани адреси.",
-     "tests": []
+     "tests": [
+      "F18-unit",
+      "F18-crawl"
+     ]
     },
     {
      "id": "F20.10",
      "text": "Мобилен каталог — съпоставка на публичните ID, версии, manifest, стъпки, кадри, офлайн пакети и общите правила.",
-     "tests": []
+     "tests": [
+      "F20-unit"
+     ]
     },
     {
      "id": "F20.11",
      "text": "Производителност — размери на страници, JS, изображения, време за build, заявки и регресии по шаблон.",
-     "tests": []
+     "tests": [
+      "F20-unit"
+     ]
     },
     {
      "id": "F20.12",
      "text": "Нови функции — покритие на хранителни данни, източници, валидност на цените, регионални връзки, замени, празни колекции и статус на тестовете.",
-     "tests": []
+     "tests": [
+      "F20-unit"
+     ]
     },
     {
      "id": "F20.13",
      "text": "Покажи последна успешна проверка, обхват, прогрес, прекратяване, повторение само за променените файлове, история и сравнение.",
-     "tests": []
+     "tests": [
+      "F20-cms",
+      "F20-e2e-chromium",
+      "F20-e2e-firefox",
+      "F20-e2e-webkit"
+     ]
     },
     {
      "id": "F20.14",
      "text": "Филтрирай по тежест, език, рецепта, модул и период.",
-     "tests": []
+     "tests": [
+      "F20-cms",
+      "F20-e2e-chromium",
+      "F20-e2e-firefox",
+      "F20-e2e-webkit"
+     ]
     },
     {
      "id": "F20.15",
      "text": "Всеки проблем има уникален ключ, причина, доказателство, очаквано поведение, реално поведение и връзка към редакция.",
-     "tests": []
+     "tests": [
+      "F20-unit",
+      "F20-cms",
+      "F20-e2e-chromium",
+      "F20-e2e-firefox",
+      "F20-e2e-webkit"
+     ]
     },
     {
      "id": "F20.16",
      "text": "Разграничавай доказана грешка от съмнение.",
-     "tests": []
+     "tests": [
+      "F20-unit",
+      "F20-cms"
+     ]
     },
     {
      "id": "F20.17",
      "text": "Експорт JSON/CSV с безопасно представяне на потребителски текст.",
-     "tests": []
+     "tests": [
+      "F20-unit",
+      "F20-cms",
+      "F20-e2e-chromium",
+      "F20-e2e-firefox",
+      "F20-e2e-webkit"
+     ]
     },
     {
      "id": "F20.18",
      "text": "Първоначално само четене.",
-     "tests": []
+     "tests": [
+      "F20-unit",
+      "F20-cms"
+     ]
     },
     {
      "id": "F20.19",
      "text": "Всяка бъдеща корекция изисква preview, diff, потвърждение и възстановяване.",
-     "tests": []
+     "tests": [
+      "F20-unit"
+     ]
     },
     {
      "id": "F20.20",
      "text": "Проверявай правата на сървъра.",
-     "tests": []
+     "tests": [
+      "F20-cms",
+      "F20-e2e-chromium",
+      "F20-e2e-firefox",
+      "F20-e2e-webkit"
+     ]
     },
     {
      "id": "F20.21",
      "text": "Тежките задачи да не блокират нормалната работа на CMS.",
-     "tests": []
+     "tests": [
+      "F20-cms",
+      "F20-e2e-chromium",
+      "F20-e2e-firefox",
+      "F20-e2e-webkit"
+     ]
     },
     {
      "id": "F20.22",
      "text": "Тествай с умишлено дефектни временни копия и известен брой грешки, чист контролен набор, отказан достъп за обикновен потребител и повторение без дублиране на проблеми.",
-     "tests": []
+     "tests": [
+      "F20-unit",
+      "F20-cms",
+      "F20-e2e-chromium",
+      "F20-e2e-firefox",
+      "F20-e2e-webkit"
+     ]
     }
    ],
-   "tests": [],
-   "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "tests": [
+    {
+     "id": "F20-unit",
+     "title": "Чист контролен набор, умишлено дефектно копие с точно известни проблеми, повторение, прекратяване, износ, разширяване",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/quality.test.mjs tests/quality-site.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/quality.test.mjs",
+      "tests/quality-site.test.mjs",
+      "tests/helpers/quality-set.mjs",
+      "scripts/quality/core.mjs",
+      "scripts/quality/issue.mjs",
+      "scripts/quality/export.mjs",
+      "scripts/quality/checks/recipes.mjs",
+      "scripts/quality/checks/photos.mjs",
+      "scripts/quality/checks/translations.mjs",
+      "scripts/quality/checks/content.mjs",
+      "scripts/quality/checks/seo.mjs",
+      "scripts/quality/checks/mobile.mjs",
+      "scripts/quality/checks/performance.mjs",
+      "scripts/quality/checks/features.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F20-content",
+     "title": "Всички рецепти и снимки през общото ядро спрямо базовия файл",
+     "kind": "content",
+     "cmd": "bash tools/c20/quality.sh --full-content --quiet --fail-on new-error",
+     "expected": "няма нови доказани грешки, код 0",
+     "inputs": [
+      "scripts/quality/core.mjs",
+      "scripts/quality/issue.mjs",
+      "scripts/quality/export.mjs",
+      "scripts/quality/checks/recipes.mjs",
+      "scripts/quality/checks/photos.mjs",
+      "scripts/quality/checks/translations.mjs",
+      "scripts/quality/checks/content.mjs",
+      "scripts/quality/checks/seo.mjs",
+      "scripts/quality/checks/mobile.mjs",
+      "scripts/quality/checks/performance.mjs",
+      "scripts/quality/checks/features.mjs",
+      "scripts/quality/baseline.json"
+     ],
+     "required": true
+    },
+    {
+     "id": "F20-cms",
+     "title": "Екран, права, процес, повторение, филтри, износ, сравнение; матрица на правата",
+     "kind": "cms",
+     "cmd": "CMS_TEST_IMAGE=recipes-cms:lenta-kuhni bash tools/run-cms-tests.sh cms/test/quality.test.mjs cms/test/rbac.test.mjs cms/test/ui-permissions.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "cms/test/quality.test.mjs",
+      "cms/test/ui-permissions.test.mjs",
+      "cms/lib/quality/store.mjs",
+      "cms/lib/quality/runner.mjs",
+      "cms/lib/quality/worker.mjs",
+      "cms/routes/quality.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F20-e2e-chromium",
+     "title": "10 стъпки в изолирана администрация с измислени потребители в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/cms-e2e.sh tools/c20/e2e/f20-quality.mjs chromium",
+     "expected": "10/10, код 0",
+     "inputs": [
+      "tools/c20/e2e/f20-quality.mjs",
+      "tools/c20/cms-seed.mjs",
+      "tools/c20/cms-e2e.sh",
+      "cms/lib/quality/store.mjs",
+      "cms/lib/quality/runner.mjs",
+      "cms/lib/quality/worker.mjs",
+      "cms/routes/quality.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F20-e2e-firefox",
+     "title": "10 стъпки в изолирана администрация с измислени потребители в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/cms-e2e.sh tools/c20/e2e/f20-quality.mjs firefox",
+     "expected": "10/10, код 0",
+     "inputs": [
+      "tools/c20/e2e/f20-quality.mjs",
+      "tools/c20/cms-seed.mjs",
+      "tools/c20/cms-e2e.sh",
+      "cms/lib/quality/store.mjs",
+      "cms/lib/quality/runner.mjs",
+      "cms/lib/quality/worker.mjs",
+      "cms/routes/quality.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F20-e2e-webkit",
+     "title": "10 стъпки в изолирана администрация с измислени потребители в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/cms-e2e.sh tools/c20/e2e/f20-quality.mjs webkit",
+     "expected": "10/10, код 0",
+     "inputs": [
+      "tools/c20/e2e/f20-quality.mjs",
+      "tools/c20/cms-seed.mjs",
+      "tools/c20/cms-e2e.sh",
+      "cms/lib/quality/store.mjs",
+      "cms/lib/quality/runner.mjs",
+      "cms/lib/quality/worker.mjs",
+      "cms/routes/quality.mjs"
+     ],
+     "required": true
+    }
+   ],
+   "blocker": "F20.12: покритието на хранителни данни, източници, цени, региони и замени чака F05, F08, F09, F12, F13 и F16. Точката за включване работи и е проверена; дотогава проверките стоят „пропуснато“ с причина.",
+   "next": "Всяка от тези функции добавя файл в scripts/quality/extensions/ с registerCoverage(); после F20.12 се проверява с истинските данни.",
+   "verified": {
+    "base": "cb752b32",
+    "utc": "2026-12-26"
+   },
+   "surfaceNotes": {
+    "web-bg": "само администрация; тя е на български",
+    "web-en": "само администрация",
+    "android": "проверява се публикуваният мобилен каталог, приложението не се променя",
+    "ios": "както Android",
+    "production": "качване само с отделно разрешение"
+   }
   }
  ],
  "scenarios": [
