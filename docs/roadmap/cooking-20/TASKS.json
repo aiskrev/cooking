@@ -2148,70 +2148,199 @@
    "title": "Кулинарна карта на света",
    "stage": "D",
    "deps": [],
-   "status": "TODO",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Кухните се разглеждаха само като плочки на страницата „Кухни“ и като филтър; карта нямаше.",
+   "promise": "Карта на света и пълен списък на кухните: избор на държава или кухня, търсене, филтри, споделим адрес, връщане и връзки към рецептите; списъкът работи и без карта и без JavaScript.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "N/A",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "scripts/worldmap/extract.mjs",
+    "public/geo/world.json",
+    "src/lib/worldmap/places.json",
+    "src/lib/worldmap/core.ts",
+    "src/i18n/features/worldmap.ts",
+    "src/views/WorldMapPage.astro",
+    "src/scripts/worldmap.ts",
+    "src/styles/worldmap.css",
+    "src/pages/bg/karta-na-sveta.astro",
+    "src/pages/en/world-map.astro",
+    "src/views/CategoriesPage.astro",
+    "scripts/quality/extensions/worldmap.mjs"
+   ],
    "criteria": [
     {
      "id": "F11.01",
      "text": "Създай интерактивна карта с легално използваеми географски данни, посочен лиценз и достъпен списък.",
-     "tests": []
+     "tests": [
+      "F11-unit",
+      "F11-e2e-chromium",
+      "F11-e2e-firefox",
+      "F11-e2e-webkit"
+     ]
     },
     {
      "id": "F11.02",
      "text": "Отдели държава, кухня и културен регион.",
-     "tests": []
+     "tests": [
+      "F11-unit",
+      "F11-e2e-chromium",
+      "F11-e2e-firefox",
+      "F11-e2e-webkit"
+     ]
     },
     {
      "id": "F11.03",
      "text": "Не приписвай автоматично всяка кухня на една държава.",
-     "tests": []
+     "tests": [
+      "F11-unit",
+      "F11-e2e-chromium",
+      "F11-e2e-firefox",
+      "F11-e2e-webkit"
+     ]
     },
     {
      "id": "F11.04",
      "text": "Свържи с действителни ID, локализирани имена и актуални бройки.",
-     "tests": []
+     "tests": [
+      "F11-e2e-chromium",
+      "F11-e2e-firefox",
+      "F11-e2e-webkit"
+     ]
     },
     {
      "id": "F11.05",
      "text": "Осигури търсене, избор, връщане, споделим адрес, филтри и връзки към рецепти.",
-     "tests": []
+     "tests": [
+      "F11-e2e-chromium",
+      "F11-e2e-firefox",
+      "F11-e2e-webkit"
+     ]
     },
     {
      "id": "F11.06",
      "text": "Зареждай геометрията при нужда.",
-     "tests": []
+     "tests": [
+      "F11-unit",
+      "F11-e2e-chromium",
+      "F11-e2e-firefox",
+      "F11-e2e-webkit"
+     ]
     },
     {
      "id": "F11.07",
      "text": "Провери клавиатура, екранен четец, сензорен екран, малки острови, увеличаване, нулеви резултати, повече от една държава, липсваща геометрия и точност на броя спрямо списъка.",
-     "tests": []
+     "tests": [
+      "F11-unit",
+      "F11-e2e-chromium",
+      "F11-e2e-firefox",
+      "F11-e2e-webkit"
+     ]
     },
     {
      "id": "F11.08",
      "text": "Не разчитай само на цвят.",
-     "tests": []
+     "tests": [
+      "F11-e2e-chromium",
+      "F11-e2e-firefox",
+      "F11-e2e-webkit"
+     ]
     },
     {
      "id": "F11.09",
      "text": "Началният екран да работи и при недостъпна карта.",
-     "tests": []
+     "tests": [
+      "F11-e2e-chromium",
+      "F11-e2e-firefox",
+      "F11-e2e-webkit"
+     ]
     }
    ],
-   "tests": [],
+   "tests": [
+    {
+     "id": "F11-unit",
+     "title": "Таблица кухня ↔ държава/регион, геометрия, адрес, филтри, увеличаване, проверка на качеството",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/worldmap.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/worldmap.test.mjs",
+      "src/lib/worldmap/core.ts",
+      "src/lib/worldmap/places.json",
+      "public/geo/world.json",
+      "scripts/quality/extensions/worldmap.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F11-e2e-chromium",
+     "title": "11 стъпки със сглобения сайт в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f11-world.mjs chromium",
+     "expected": "11/11, код 0",
+     "inputs": [
+      "tools/c20/e2e/f11-world.mjs",
+      "src/lib/worldmap/core.ts",
+      "src/lib/worldmap/places.json",
+      "public/geo/world.json",
+      "src/views/WorldMapPage.astro",
+      "src/scripts/worldmap.ts",
+      "src/styles/worldmap.css",
+      "src/i18n/features/worldmap.ts"
+     ],
+     "required": true
+    },
+    {
+     "id": "F11-e2e-firefox",
+     "title": "11 стъпки със сглобения сайт в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f11-world.mjs firefox",
+     "expected": "11/11, код 0",
+     "inputs": [
+      "tools/c20/e2e/f11-world.mjs",
+      "src/lib/worldmap/core.ts",
+      "src/lib/worldmap/places.json",
+      "public/geo/world.json",
+      "src/views/WorldMapPage.astro",
+      "src/scripts/worldmap.ts",
+      "src/styles/worldmap.css",
+      "src/i18n/features/worldmap.ts"
+     ],
+     "required": true
+    },
+    {
+     "id": "F11-e2e-webkit",
+     "title": "11 стъпки със сглобения сайт в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f11-world.mjs webkit",
+     "expected": "11/11, код 0",
+     "inputs": [
+      "tools/c20/e2e/f11-world.mjs",
+      "src/lib/worldmap/core.ts",
+      "src/lib/worldmap/places.json",
+      "public/geo/world.json",
+      "src/views/WorldMapPage.astro",
+      "src/scripts/worldmap.ts",
+      "src/styles/worldmap.css",
+      "src/i18n/features/worldmap.ts"
+     ],
+     "required": true
+    }
+   ],
    "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "next": "Публикуване след разрешение; при нова кухня от администрацията – ред в places.json, ако държавата е сигурна.",
+   "verified": null,
+   "surfaceNotes": {
+    "cms": "Картата няма настройки в администрацията; кухните се управляват от /admin/cuisines, а проверката на качеството показва кухня без място на картата.",
+    "android": "Приложението няма карти в обхвата на F11.",
+    "ios": "Приложението няма карти в обхвата на F11."
+   }
   },
   {
    "id": "F12",
