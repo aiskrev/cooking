@@ -60,6 +60,24 @@ export const inventory: StorageItem[] = [
     when: { bg: 'Когато отворите режим „готвене“ в рецепта', en: 'When you open cooking mode in a recipe' },
   },
   {
+    name: 'cooking-diary', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Личният кулинарен дневник на гост: кои рецепти сте готвили, дата, порции, лична оценка, бележки и колекции. Изпраща се към профил само ако сами изберете да го прехвърлите.', en: 'The personal cooking diary of a guest: which recipes you cooked, the date, servings, your own rating, notes and collections. It is sent to an account only if you choose to move it there.' },
+    duration: untilCleared,
+    when: { bg: 'Когато натиснете „Сготвих“ без профил или промените запис в дневника', en: 'When you select “I cooked it” without an account or change a diary entry' },
+  },
+  {
+    name: 'cooking-diary-damaged', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Копие на дневника, ако записът в браузъра се окаже повреден, за да не се изгуби при следващата промяна.', en: 'A copy of the diary if the stored entry turns out to be damaged, so that the next change does not lose it.' },
+    duration: untilCleared,
+    when: { bg: 'Само при повреден запис на дневника', en: 'Only when the stored diary is damaged' },
+  },
+  {
+    name: 'cooking-diary', kind: 'indexedDB', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Вашите снимки към записите в дневника (намалени и без данни за мястото и апарата). Изпращат се към профил само ако сами изберете.', en: 'Your photos attached to diary entries (resized, without location or camera data). They are sent to an account only if you choose so.' },
+    duration: untilCleared,
+    when: { bg: 'Когато добавите снимка в дневника без профил', en: 'When you add a photo to the diary without an account' },
+  },
+  {
     name: 'week-menu', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
     purpose: { bg: 'Вашето седмично меню: кои рецепти, за кой ден и хранене и за колко души.', en: 'Your weekly menu: which recipes, for which day and meal, and for how many people.' },
     duration: { bg: 'Дните, по-стари от 120 дни, се махат; иначе докато изтриете данните в браузъра', en: 'Days older than 120 days are removed; otherwise until you clear the browser data' },

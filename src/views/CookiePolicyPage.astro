@@ -34,7 +34,7 @@ const day = (d: string) => formatDate(locale, new Date(d));
 
         <h2>Какво са бисквитките и локалното съхранение</h2>
         <p>Бисквитката е малък текст, който сайтът записва в браузъра и който браузърът връща при следващо посещение. Бисквитките за сесия се изтриват при затваряне на браузъра, а постоянните остават до определен срок.</p>
-        <p>Локалното съхранение (localStorage) също е запис в браузъра, но не се изпраща автоматично на сървъра и няма собствен срок. Записите в sessionStorage изчезват, когато затворите раздела.</p>
+        <p>Локалното съхранение (localStorage) също е запис в браузъра, но не се изпраща автоматично на сървъра и няма собствен срок. Записите в sessionStorage изчезват, когато затворите раздела. IndexedDB е хранилище в браузъра за по-големи неща – тук в него остават само снимките от личния Ви дневник.</p>
 
         <h2>Какво записва сайтът</h2>
         <p>Когато само разглеждате рецепти, сайтът не записва нищо. Всеки от записите е свързан с нещо, което сами сте натиснали.</p>
@@ -108,7 +108,7 @@ const day = (d: string) => formatDate(locale, new Date(d));
 
         <h2>What cookies and local storage are</h2>
         <p>A cookie is a small piece of text that a website stores in your browser and that the browser returns on the next visit. Session cookies are deleted when you close the browser; persistent cookies stay until a set date.</p>
-        <p>Local storage (localStorage) is also kept in the browser, but it is not sent to the server automatically and has no expiry of its own. Entries in sessionStorage disappear when you close the tab.</p>
+        <p>Local storage (localStorage) is also kept in the browser, but it is not sent to the server automatically and has no expiry of its own. Entries in sessionStorage disappear when you close the tab. IndexedDB is browser storage for larger items – here it holds only the photos from your cooking diary.</p>
 
         <h2>What the website stores</h2>
         <p>If you only browse recipes, the website stores nothing. Each entry is linked to something you selected yourself.</p>

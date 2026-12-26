@@ -4,10 +4,10 @@ export type OptionalCategoryId = Exclude<CategoryId, 'necessary'>;
 /** Текст на двата езика */
 export interface Text { bg: string; en: string }
 
-/** Един запис в браузъра на посетителя (бисквитка или localStorage/sessionStorage). */
+/** Един запис в браузъра на посетителя (бисквитка или localStorage/sessionStorage/IndexedDB). */
 export interface StorageItem {
   name: string;
-  kind: 'cookie' | 'localStorage' | 'sessionStorage';
+  kind: 'cookie' | 'localStorage' | 'sessionStorage' | 'indexedDB';
   category: CategoryId;
   /** public – всички посетители; account – само с профил; admin – само за администраторите; infra – може да се зададе от Cloudflare пред сайта */
   scope: 'public' | 'account' | 'admin' | 'infra';
