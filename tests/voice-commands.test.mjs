@@ -1,6 +1,7 @@
 // F10: разбор на гласовите команди и филтърът пред тях. Проверява само ТЕКСТ – не доказва, че браузърът разпознава гласа (F10.12).
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { parseCommand, parseDuration, normalize } from '../src/lib/voice/commands.ts';
 import { createGate } from '../src/lib/voice/gate.ts';
 import { pickVoice, chunks } from '../src/lib/voice/speech.ts';
@@ -87,4 +88,12 @@ test('дълъг текст се чете на части без загуба н
   assert.ok(parts.every((p) => p.length <= 80));
   assert.equal(parts.join(' ').replace(/\s+/g, ' '), text.replace(/\s+/g, ' '));
   assert.deepEqual(chunks('  '), []);
+});
+
+test('текстовете на гласа имат едни и същи ключове на двата езика', () => {
+  const src = readFileSync(new URL('../src/i18n/features/voice.ts', import.meta.url), 'utf8').replace(/\r/g, '');
+  const keys = (from, to) => [...src.slice(from, to).matchAll(/(?:^\s+|, )'([a-z][a-zA-Z.\-]*)':/gm)].map((m) => m[1]).sort();
+  const bg = src.indexOf('  bg: {'), en = src.indexOf('  en: {');
+  assert.ok(keys(bg, en).length > 40);
+  assert.deepEqual(keys(en, src.length), keys(bg, en));
 });
