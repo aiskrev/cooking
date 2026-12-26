@@ -1,0 +1,6 @@
+---
+import BulgariaMapPage from '../../../views/BulgariaMapPage.astro';
+import { REGIONS } from '../../../lib/bulgaria/site';
+export const getStaticPaths = () => [...REGIONS.map((r) => r.id), 'unspecified'].map((region) => ({ params: { region } }));
+---
+<BulgariaMapPage locale="en" region={Astro.params.region} />

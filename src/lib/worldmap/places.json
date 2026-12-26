@@ -1,0 +1,288 @@
+{
+ "_": "Кухня (id от регистъра _cuisines.json) → държава/и или културен регион. Нова кухня без запис тук стои само в списъка, без държава. Културният регион не е държава: „countries“ са само държавите, които определението му включва (празно = твърде широк, не се оцветява).",
+ "cuisines": {
+  "american": {
+   "countries": [
+    "US"
+   ]
+  },
+  "argentine": {
+   "countries": [
+    "AR"
+   ]
+  },
+  "asian": {
+   "region": "asia"
+  },
+  "australian": {
+   "countries": [
+    "AU"
+   ]
+  },
+  "austrian": {
+   "countries": [
+    "AT"
+   ]
+  },
+  "bolivian": {
+   "countries": [
+    "BO"
+   ]
+  },
+  "brazilian": {
+   "countries": [
+    "BR"
+   ]
+  },
+  "british": {
+   "countries": [
+    "GB"
+   ]
+  },
+  "bulgarian": {
+   "countries": [
+    "BG"
+   ]
+  },
+  "chinese": {
+   "countries": [
+    "CN"
+   ]
+  },
+  "colombian": {
+   "countries": [
+    "CO"
+   ]
+  },
+  "costa-rican": {
+   "countries": [
+    "CR"
+   ]
+  },
+  "croatian": {
+   "countries": [
+    "HR"
+   ]
+  },
+  "czech": {
+   "countries": [
+    "CZ"
+   ]
+  },
+  "egyptian": {
+   "countries": [
+    "EG"
+   ]
+  },
+  "ethiopian": {
+   "countries": [
+    "ET"
+   ]
+  },
+  "filipino": {
+   "countries": [
+    "PH"
+   ]
+  },
+  "finnish": {
+   "countries": [
+    "FI"
+   ]
+  },
+  "french": {
+   "countries": [
+    "FR"
+   ]
+  },
+  "german": {
+   "countries": [
+    "DE"
+   ]
+  },
+  "greek": {
+   "countries": [
+    "GR"
+   ]
+  },
+  "guatemalan": {
+   "countries": [
+    "GT"
+   ]
+  },
+  "hungarian": {
+   "countries": [
+    "HU"
+   ]
+  },
+  "icelandic": {
+   "countries": [
+    "IS"
+   ]
+  },
+  "indian": {
+   "countries": [
+    "IN"
+   ]
+  },
+  "indonesian": {
+   "countries": [
+    "ID"
+   ]
+  },
+  "italian": {
+   "countries": [
+    "IT"
+   ]
+  },
+  "jamaican": {
+   "countries": [
+    "JM"
+   ]
+  },
+  "japanese": {
+   "countries": [
+    "JP"
+   ]
+  },
+  "korean": {
+   "countries": [
+    "KR"
+   ]
+  },
+  "lebanese": {
+   "countries": [
+    "LB"
+   ]
+  },
+  "mexican": {
+   "countries": [
+    "MX"
+   ]
+  },
+  "polish": {
+   "countries": [
+    "PL"
+   ]
+  },
+  "portuguese": {
+   "countries": [
+    "PT"
+   ]
+  },
+  "romanian": {
+   "countries": [
+    "RO"
+   ]
+  },
+  "scandinavian": {
+   "region": "scandinavia"
+  },
+  "singaporean": {
+   "countries": [
+    "SG"
+   ]
+  },
+  "slovak": {
+   "countries": [
+    "SK"
+   ]
+  },
+  "slovenian": {
+   "countries": [
+    "SI"
+   ]
+  },
+  "south-african": {
+   "countries": [
+    "ZA"
+   ]
+  },
+  "spanish": {
+   "countries": [
+    "ES"
+   ]
+  },
+  "thai": {
+   "countries": [
+    "TH"
+   ]
+  },
+  "ukrainian": {
+   "countries": [
+    "UA"
+   ]
+  },
+  "venezuelan": {
+   "countries": [
+    "VE"
+   ]
+  },
+  "vietnamese": {
+   "countries": [
+    "VN"
+   ]
+  }
+ },
+ "regions": {
+  "scandinavia": {
+   "countries": [
+    "DK",
+    "NO",
+    "SE"
+   ],
+   "part": "europe"
+  },
+  "asia": {
+   "countries": [],
+   "part": "asia"
+  }
+ },
+ "parts": {
+  "AR": "americas",
+  "AT": "europe",
+  "AU": "oceania",
+  "BG": "europe",
+  "BO": "americas",
+  "BR": "americas",
+  "CN": "asia",
+  "CO": "americas",
+  "CR": "americas",
+  "CZ": "europe",
+  "DE": "europe",
+  "DK": "europe",
+  "EG": "africa",
+  "ES": "europe",
+  "ET": "africa",
+  "FI": "europe",
+  "FR": "europe",
+  "GB": "europe",
+  "GR": "europe",
+  "GT": "americas",
+  "HR": "europe",
+  "HU": "europe",
+  "ID": "asia",
+  "IN": "asia",
+  "IS": "europe",
+  "IT": "europe",
+  "JM": "americas",
+  "JP": "asia",
+  "KR": "asia",
+  "LB": "asia",
+  "MX": "americas",
+  "NO": "europe",
+  "PH": "asia",
+  "PL": "europe",
+  "PT": "europe",
+  "RO": "europe",
+  "SE": "europe",
+  "SG": "asia",
+  "SI": "europe",
+  "SK": "europe",
+  "TH": "asia",
+  "UA": "europe",
+  "US": "americas",
+  "VE": "americas",
+  "VN": "asia",
+  "ZA": "africa"
+ }
+}

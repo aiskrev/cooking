@@ -56,6 +56,9 @@ test('производителност: без предишни размери �
 test('нови функции: празна и счупена колекция; липсващите данни стоят „пропуснато“ с причина, а не „чисто“', async (t) => {
   const contentDir = tmp(t, 'c-'), distDir = site(t); await cleanSet(contentDir); put(path.join(distDir, 'bg/a.json'), '{"items":[1]}'); put(path.join(distDir, 'en/a.json'), '{"items":[1]}');
   const run = async () => { const r = await runQuality({ contentDir, distDir, appDir, modules: ['features'] }); return [r, r.issues.filter((i) => i.code.startsWith('collection'))]; };
-  let [r, bad] = await run(); assert.deepEqual(r.failed, []); assert.deepEqual(bad, []); const skipped = r.coverage.filter((c) => c.status === 'skipped'); assert.ok(skipped.length >= 5); assert.ok(skipped.every((c) => c.note || c.reason));
+  let [r, bad] = await run(); assert.deepEqual(r.failed, []); assert.deepEqual(bad, []); const skipped = r.coverage.filter((c) => c.status === 'skipped'); assert.ok(skipped.every((c) => c.note || c.reason));
+  // модулите без регистрирано покритие остават „пропуснато“; кулинарните области (F12) вече го регистрират и се проверяват
+  for (const id of ['nutrition', 'sources', 'prices', 'substitutions']) assert.ok(skipped.some((c) => c.id === `features-${id}`), id);
+  assert.equal(r.coverage.find((c) => c.id === 'features-regions').status, 'ran');
   put(path.join(distDir, 'bg/a.json'), '{"items":[]}'); put(path.join(distDir, 'en/a.json'), '{'); [r, bad] = await run(); assert.deepEqual(bad.map((i) => `${i.code} ${i.lang}`).sort(), ['collection-broken en', 'collection-empty bg']);
 });

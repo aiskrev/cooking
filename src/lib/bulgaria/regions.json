@@ -1,0 +1,984 @@
+{
+ "_": "Осемте кулинарни области. Формите са схематични и ориентировъчни – не са административни или исторически граници. terms: коренът (регулярен израз от началото на дума), по който текстът на рецептата изрично назовава областта. Нова област = нов запис тук.",
+ "sources": {
+  "smilyan": {
+   "url": "https://kulinar.ibl.bas.bg/smilyan/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Смилян",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Smilyan"
+  },
+  "momchilovtsi": {
+   "url": "https://kulinar.ibl.bas.bg/momchilovczi/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Момчиловци",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Momchilovtsi"
+  },
+  "bansko": {
+   "url": "https://kulinar.ibl.bas.bg/bansko/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Банско",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Bansko"
+  },
+  "yakoruda": {
+   "url": "https://kulinar.ibl.bas.bg/yakoruda/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Якоруда",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Yakoruda"
+  },
+  "hisarya": {
+   "url": "https://kulinar.ibl.bas.bg/hisarya/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Хисаря",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Hisarya"
+  },
+  "topolovgrad": {
+   "url": "https://kulinar.ibl.bas.bg/topolovgrad/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Тополовград",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Topolovgrad"
+  },
+  "trn": {
+   "url": "https://kulinar.ibl.bas.bg/trn/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Трън",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Tran"
+  },
+  "godech": {
+   "url": "https://kulinar.ibl.bas.bg/godech/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Годеч",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Godech"
+  },
+  "paskalevo": {
+   "url": "https://kulinar.ibl.bas.bg/paskalevo/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Паскалево",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Paskalevo"
+  },
+  "dobrich": {
+   "url": "https://kulinar.ibl.bas.bg/dobrich/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Добрич",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Dobrich"
+  },
+  "brashlyan": {
+   "url": "https://kulinar.ibl.bas.bg/brshlyan/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Бръшлян",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Brashlyan"
+  },
+  "kutovo": {
+   "url": "https://kulinar.ibl.bas.bg/kutovo/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Кутово",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Kutovo"
+  },
+  "bregovo": {
+   "url": "https://kulinar.ibl.bas.bg/bregovo/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Брегово",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Bregovo"
+  },
+  "pomorie": {
+   "url": "https://kulinar.ibl.bas.bg/pomorie/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Поморие",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Pomorie"
+  },
+  "nesebar": {
+   "url": "https://kulinar.ibl.bas.bg/nesebr/",
+   "checked": "2026-12-26",
+   "bg": "Кулинарна карта на Института за български език (БАН): Несебър",
+   "en": "Culinary map of the Institute for Bulgarian Language (BAS): Nesebar"
+  },
+  "visit": {
+   "url": "https://visitbulgaria.com/about-bulgaria/traditional-cuisine/",
+   "checked": "2026-12-26",
+   "bg": "visitbulgaria.com: традиционна кухня (на английски)",
+   "en": "visitbulgaria.com: traditional cuisine"
+  },
+  "patatnik": {
+   "url": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B0%D1%82%D0%B0%D1%82%D0%BD%D0%B8%D0%BA",
+   "checked": "2026-12-26",
+   "bg": "Уикипедия: Пататник",
+   "en": "Wikipedia (Bulgarian): Patatnik"
+  },
+  "shopluk": {
+   "url": "https://bg.wikipedia.org/wiki/%D0%A8%D0%BE%D0%BF%D0%BB%D1%83%D0%BA",
+   "checked": "2026-12-26",
+   "bg": "Уикипедия: Шоплук (Трън и Годеч са в него)",
+   "en": "Wikipedia (Bulgarian): Shopluk (includes Tran and Godech)"
+  },
+  "shopska": {
+   "url": "https://en.wikipedia.org/wiki/Shopska_salad",
+   "checked": "2026-12-26",
+   "bg": "Уикипедия (англ.): шопската салата",
+   "en": "Wikipedia: Shopska salad"
+  }
+ },
+ "regions": [
+  {
+   "id": "rhodopes",
+   "bg": "Родопи",
+   "en": "The Rhodopes",
+   "summary": {
+    "bg": "Планинска област в южната част на страната. В записите от Смилян и Момчиловци и в обзорните източници личат ястия с картофи, боб, тесто и млечни продукти.",
+    "en": "A mountain area in the south. The records from Smilyan and Momchilovtsi and the overview sources show dishes with potatoes, beans, dough and dairy."
+   },
+   "products": {
+    "bg": [
+     "картофи",
+     "смилянски боб",
+     "домашно масло и бърканица",
+     "джоджен"
+    ],
+    "en": [
+     "potatoes",
+     "Smilyan beans",
+     "home-made butter and buttermilk",
+     "spearmint"
+    ]
+   },
+   "techniques": {
+    "bg": [
+     "печене на сач",
+     "биене на масло в бурилка"
+    ],
+    "en": [
+     "baking on a sach (flat griddle)",
+     "churning butter in a wooden churn"
+    ]
+   },
+   "dishes": [
+    {
+     "bg": "пататник",
+     "en": "patatnik (potato pie)",
+     "sources": [
+      "patatnik",
+      "visit",
+      "momchilovtsi"
+     ]
+    },
+    {
+     "bg": "клин",
+     "en": "klin (rice pie)",
+     "sources": [
+      "momchilovtsi"
+     ]
+    },
+    {
+     "bg": "боб по смилянски",
+     "en": "Smilyan-style beans",
+     "sources": [
+      "smilyan",
+      "visit"
+     ]
+    },
+    {
+     "bg": "пареник с месо, яйца и сирене",
+     "en": "parenik with meat, eggs and cheese",
+     "sources": [
+      "smilyan"
+     ]
+    },
+    {
+     "bg": "мазани колаци",
+     "en": "buttered griddle cakes",
+     "sources": [
+      "momchilovtsi"
+     ]
+    },
+    {
+     "bg": "чеверме",
+     "en": "cheverme (spit roast)",
+     "sources": [
+      "visit"
+     ]
+    }
+   ],
+   "terms": [
+    "родоп",
+    "смилянск"
+   ],
+   "shape": [
+    [
+     24.05,
+     41.95
+    ],
+    [
+     24.9,
+     42.1
+    ],
+    [
+     26.15,
+     41.85
+    ],
+    [
+     26.3,
+     41.15
+    ],
+    [
+     24.05,
+     41.15
+    ]
+   ],
+   "label": [
+    24.9,
+    41.6
+   ],
+   "sources": [
+    "smilyan",
+    "momchilovtsi",
+    "visit",
+    "patatnik"
+   ]
+  },
+  {
+   "id": "thrace",
+   "bg": "Тракия",
+   "en": "Thrace",
+   "summary": {
+    "bg": "Равнинна област в Южна България. Тук са подбрани записи от Хисаря и Тополовград и ястието с пълнени листа, което източникът отнася към Тракия.",
+    "en": "A lowland area in southern Bulgaria. It draws on records from Hisarya and Topolovgrad and on the stuffed leaves that the source links to Thrace."
+   },
+   "products": {
+    "bg": [
+     "бакла",
+     "нахут",
+     "смокини",
+     "лозови и зелеви листа"
+    ],
+    "en": [
+     "broad beans",
+     "chickpeas",
+     "figs",
+     "vine and cabbage leaves"
+    ]
+   },
+   "techniques": {
+    "bg": [
+     "печене на сач, намазан със сланина",
+     "мариноване на туршия със саламура",
+     "увиване на плънка в листа"
+    ],
+    "en": [
+     "baking on a sach greased with fatback",
+     "pickling in brine",
+     "wrapping a filling in leaves"
+    ]
+   },
+   "dishes": [
+    {
+     "bg": "сарми (пълнени листа)",
+     "en": "sarmi (stuffed leaves)",
+     "sources": [
+      "visit"
+     ]
+    },
+    {
+     "bg": "биди",
+     "en": "bidi (griddle flatbreads)",
+     "sources": [
+      "hisarya"
+     ]
+    },
+    {
+     "bg": "джуркан боб (бакла)",
+     "en": "mashed broad beans",
+     "sources": [
+      "hisarya"
+     ]
+    },
+    {
+     "bg": "пиле с ориз и нахут",
+     "en": "chicken with rice and chickpeas",
+     "sources": [
+      "hisarya"
+     ]
+    },
+    {
+     "bg": "тракийска туршия",
+     "en": "Thracian pickle",
+     "sources": [
+      "topolovgrad"
+     ]
+    },
+    {
+     "bg": "зелник",
+     "en": "zelnik (greens pie)",
+     "sources": [
+      "topolovgrad"
+     ]
+    }
+   ],
+   "terms": [
+    "тракий(?!ц)",
+    "тракия"
+   ],
+   "shape": [
+    [
+     24.0,
+     42.55
+    ],
+    [
+     25.6,
+     42.55
+    ],
+    [
+     26.6,
+     42.55
+    ],
+    [
+     26.75,
+     42.0
+    ],
+    [
+     26.15,
+     41.85
+    ],
+    [
+     24.9,
+     42.1
+    ],
+    [
+     24.05,
+     41.95
+    ]
+   ],
+   "label": [
+    25.3,
+    42.2
+   ],
+   "sources": [
+    "hisarya",
+    "topolovgrad",
+    "visit"
+   ]
+  },
+  {
+   "id": "shopluk",
+   "bg": "Шоплук",
+   "en": "Shopluk",
+   "summary": {
+    "bg": "Област около София и на запад от нея. Подбраните записи са от Трън и Годеч.",
+    "en": "The area around Sofia and west of it. The records used here are from Tran and Godech."
+   },
+   "products": {
+    "bg": [
+     "коприва",
+     "кисело мляко и сирене",
+     "заешко или свинско месо"
+    ],
+    "en": [
+     "nettles",
+     "yoghurt and white cheese",
+     "rabbit or pork"
+    ]
+   },
+   "techniques": {
+    "bg": [
+     "печене в подница под връшник",
+     "задушаване в глинен гювеч"
+    ],
+    "en": [
+     "baking in an earthenware pan under a heated lid",
+     "braising in a clay pot"
+    ]
+   },
+   "dishes": [
+    {
+     "bg": "покриварник (коприварник)",
+     "en": "pokrivarnik (nettle pie)",
+     "sources": [
+      "trn",
+      "shopluk"
+     ]
+    },
+    {
+     "bg": "зеляник",
+     "en": "zelyanik (greens pie)",
+     "sources": [
+      "godech",
+      "shopluk"
+     ]
+    },
+    {
+     "bg": "задушено с дребен лук и чесън",
+     "en": "stew with small onions and garlic",
+     "sources": [
+      "godech",
+      "shopluk"
+     ]
+    },
+    {
+     "bg": "качамак и спържа",
+     "en": "kachamak with cracklings",
+     "sources": [
+      "godech",
+      "shopluk"
+     ]
+    }
+   ],
+   "terms": [
+    "шопск",
+    "шоплук"
+   ],
+   "shape": [
+    [
+     22.2,
+     43.25
+    ],
+    [
+     23.0,
+     43.15
+    ],
+    [
+     23.95,
+     42.95
+    ],
+    [
+     23.9,
+     42.35
+    ],
+    [
+     23.3,
+     42.15
+    ],
+    [
+     22.2,
+     42.25
+    ]
+   ],
+   "label": [
+    23.0,
+    42.65
+   ],
+   "note": {
+    "bg": "Шопската салата носи името на областта, но източникът посочва, че е създадена в средата на XX век за туризма край Черно море, а не е стара шопска рецепта.",
+    "en": "Shopska salad carries the name of the area, but the source says it was created in the mid-20th century for tourism on the Black Sea coast and is not an old Shopluk recipe.",
+    "sources": [
+     "shopska"
+    ]
+   },
+   "sources": [
+    "trn",
+    "godech",
+    "shopluk",
+    "shopska"
+   ]
+  },
+  {
+   "id": "dobrudzha",
+   "bg": "Добруджа",
+   "en": "Dobrudzha",
+   "summary": {
+    "bg": "Равнинна област в североизточната част на страната. Подбраните записи са от Добрич и Паскалево.",
+    "en": "A plain in the north-east. The records used here are from Dobrich and Paskalevo."
+   },
+   "products": {
+    "bg": [
+     "пшенично брашно",
+     "зрял и зелен фасул",
+     "чушки"
+    ],
+    "en": [
+     "wheat flour",
+     "dried and green beans",
+     "peppers"
+    ]
+   },
+   "techniques": {
+    "bg": [
+     "сгъстяване на боба с брашно",
+     "запръжка с червен пипер"
+    ],
+    "en": [
+     "thickening beans with flour",
+     "frying paprika in oil as a finish"
+    ]
+   },
+   "dishes": [
+    {
+     "bg": "триен фасул със содена питка",
+     "en": "mashed beans with soda bread",
+     "sources": [
+      "dobrich"
+     ]
+    },
+    {
+     "bg": "булгурник",
+     "en": "bulgur dish",
+     "sources": [
+      "dobrich"
+     ]
+    },
+    {
+     "bg": "кешкек",
+     "en": "keshkek",
+     "sources": [
+      "dobrich"
+     ]
+    },
+    {
+     "bg": "добруджанска каварма (баница)",
+     "en": "Dobrudzha kavarma (a pie)",
+     "sources": [
+      "paskalevo"
+     ]
+    },
+    {
+     "bg": "пипер с прясно мляко",
+     "en": "peppers in milk sauce",
+     "sources": [
+      "paskalevo"
+     ]
+    }
+   ],
+   "terms": [
+    "добруджа",
+    "добруджан"
+   ],
+   "shape": [
+    [
+     26.7,
+     44.3
+    ],
+    [
+     28.75,
+     44.1
+    ],
+    [
+     28.75,
+     43.75
+    ],
+    [
+     27.6,
+     43.75
+    ],
+    [
+     27.55,
+     43.35
+    ],
+    [
+     26.95,
+     43.4
+    ],
+    [
+     26.6,
+     43.8
+    ]
+   ],
+   "label": [
+    27.3,
+    43.75
+   ],
+   "sources": [
+    "paskalevo",
+    "dobrich"
+   ]
+  },
+  {
+   "id": "pirin",
+   "bg": "Пирински край",
+   "en": "The Pirin region",
+   "summary": {
+    "bg": "Югозападната планинска част на страната. Подбраните записи са от Банско и Якоруда.",
+    "en": "The mountainous south-west. The records used here are from Bansko and Yakoruda."
+   },
+   "products": {
+    "bg": [
+     "кисело зеле",
+     "суджук и кървавица",
+     "киселец и извара"
+    ],
+    "en": [
+     "sauerkraut",
+     "sujuk and blood sausage",
+     "sorrel and curd cheese"
+    ]
+   },
+   "techniques": {
+    "bg": [
+     "редене на пластове в глинен съд",
+     "бавно печене"
+    ],
+    "en": [
+     "layering in an earthenware pot",
+     "slow baking"
+    ]
+   },
+   "dishes": [
+    {
+     "bg": "капама",
+     "en": "kapama",
+     "sources": [
+      "bansko",
+      "visit"
+     ]
+    },
+    {
+     "bg": "чомлек",
+     "en": "chomlek",
+     "sources": [
+      "bansko",
+      "visit"
+     ]
+    },
+    {
+     "bg": "гаргалета",
+     "en": "gargaleta",
+     "sources": [
+      "yakoruda"
+     ]
+    },
+    {
+     "bg": "шупла",
+     "en": "shupla (sorrel bake)",
+     "sources": [
+      "yakoruda"
+     ]
+    }
+   ],
+   "terms": [
+    "пирин",
+    "банск[аио]",
+    "разложк"
+   ],
+   "shape": [
+    [
+     22.7,
+     42.15
+    ],
+    [
+     23.3,
+     42.15
+    ],
+    [
+     23.7,
+     42.1
+    ],
+    [
+     24.05,
+     41.95
+    ],
+    [
+     24.05,
+     41.15
+    ],
+    [
+     22.8,
+     41.15
+    ]
+   ],
+   "label": [
+    23.45,
+    41.6
+   ],
+   "sources": [
+    "bansko",
+    "yakoruda",
+    "visit"
+   ]
+  },
+  {
+   "id": "strandzha",
+   "bg": "Странджа",
+   "en": "Strandzha",
+   "summary": {
+    "bg": "Планинска област в югоизточния край на страната. Подбраните записи са от Бръшлян край Малко Търново.",
+    "en": "A mountain area in the far south-east. The records used here are from Brashlyan near Malko Tarnovo."
+   },
+   "products": {
+    "bg": [
+     "манов мед",
+     "спанак и сирене"
+    ],
+    "en": [
+     "honeydew honey",
+     "spinach and white cheese"
+    ]
+   },
+   "techniques": {
+    "bg": [
+     "печене в подница под връшник"
+    ],
+    "en": [
+     "baking in an earthenware pan under a heated lid"
+    ]
+   },
+   "dishes": [
+    {
+     "bg": "странджански дядо",
+     "en": "Strandzha dyado (cured pork)",
+     "sources": [
+      "brashlyan"
+     ]
+    },
+    {
+     "bg": "странджански гювеч",
+     "en": "Strandzha gyuvech",
+     "sources": [
+      "brashlyan"
+     ]
+    },
+    {
+     "bg": "зелник",
+     "en": "zelnik (greens pie)",
+     "sources": [
+      "brashlyan"
+     ]
+    }
+   ],
+   "terms": [
+    "странджа",
+    "странджан"
+   ],
+   "shape": [
+    [
+     26.75,
+     42.0
+    ],
+    [
+     26.7,
+     42.35
+    ],
+    [
+     27.65,
+     42.4
+    ],
+    [
+     28.15,
+     42.0
+    ],
+    [
+     27.9,
+     41.85
+    ],
+    [
+     27.0,
+     41.85
+    ]
+   ],
+   "label": [
+    27.25,
+    42.1
+   ],
+   "sources": [
+    "brashlyan"
+   ]
+  },
+  {
+   "id": "northwest",
+   "bg": "Северозапад",
+   "en": "The North-West",
+   "summary": {
+    "bg": "Северозападният край на страната, край Дунав. Подбраните записи са от Кутово и Брегово, Видинско.",
+    "en": "The north-western corner, along the Danube. The records used here are from Kutovo and Bregovo near Vidin."
+   },
+   "products": {
+    "bg": [
+     "дунавска риба",
+     "царевично брашно",
+     "лозови листа"
+    ],
+    "en": [
+     "Danube fish",
+     "maize flour",
+     "vine leaves"
+    ]
+   },
+   "techniques": {
+    "bg": [
+     "застройване с царевично брашно"
+    ],
+    "en": [
+     "thickening with maize flour"
+    ]
+   },
+   "dishes": [
+    {
+     "bg": "саламура де пеще (рибена чорба)",
+     "en": "salamura de peshte (fish soup)",
+     "sources": [
+      "kutovo"
+     ]
+    },
+    {
+     "bg": "мамалига",
+     "en": "mamaliga (maize porridge)",
+     "sources": [
+      "kutovo"
+     ]
+    },
+    {
+     "bg": "сарми с лозова шума",
+     "en": "sarmi in vine leaves",
+     "sources": [
+      "bregovo"
+     ]
+    },
+    {
+     "bg": "баница със сирене",
+     "en": "cheese banitsa",
+     "sources": [
+      "bregovo"
+     ]
+    }
+   ],
+   "terms": [
+    "северозапад",
+    "видинск",
+    "врачанск",
+    "монтанск"
+   ],
+   "shape": [
+    [
+     22.2,
+     44.4
+    ],
+    [
+     24.3,
+     43.9
+    ],
+    [
+     24.3,
+     43.15
+    ],
+    [
+     23.4,
+     43.05
+    ],
+    [
+     22.9,
+     43.15
+    ],
+    [
+     22.2,
+     43.45
+    ]
+   ],
+   "label": [
+    23.35,
+    43.6
+   ],
+   "sources": [
+    "kutovo",
+    "bregovo"
+   ]
+  },
+  {
+   "id": "black-sea",
+   "bg": "Черноморие",
+   "en": "The Black Sea coast",
+   "summary": {
+    "bg": "Крайбрежната ивица на изток. Подбраните записи са от Поморие и Несебър.",
+    "en": "The coastal strip in the east. The records used here are from Pomorie and Nesebar."
+   },
+   "products": {
+    "bg": [
+     "риба",
+     "орехи и чесън",
+     "трахана"
+    ],
+    "en": [
+     "fish",
+     "walnuts and garlic",
+     "trahana (dried dough)"
+    ]
+   },
+   "techniques": {
+    "bg": [
+     "печене на риба на фурна върху зеленчуци",
+     "сушене на трахана"
+    ],
+    "en": [
+     "baking fish on a bed of vegetables",
+     "drying trahana"
+    ]
+   },
+   "dishes": [
+    {
+     "bg": "рибни чорби",
+     "en": "fish soups",
+     "sources": [
+      "visit"
+     ]
+    },
+    {
+     "bg": "кефал плакия",
+     "en": "mullet plakia",
+     "sources": [
+      "nesebar"
+     ]
+    },
+    {
+     "bg": "скордаля",
+     "en": "skordalia (garlic dip)",
+     "sources": [
+      "pomorie"
+     ]
+    },
+    {
+     "bg": "трахана",
+     "en": "trahana",
+     "sources": [
+      "pomorie"
+     ]
+    }
+   ],
+   "terms": [
+    "черномор",
+    "поморийск",
+    "созополск",
+    "несебърск"
+   ],
+   "shape": [
+    [
+     27.55,
+     43.75
+    ],
+    [
+     28.75,
+     43.8
+    ],
+    [
+     28.75,
+     43.2
+    ],
+    [
+     28.3,
+     42.4
+    ],
+    [
+     28.15,
+     42.0
+    ],
+    [
+     27.65,
+     42.4
+    ],
+    [
+     27.3,
+     42.45
+    ],
+    [
+     27.6,
+     42.75
+    ],
+    [
+     27.65,
+     43.2
+    ]
+   ],
+   "label": [
+    27.85,
+    42.95
+   ],
+   "sources": [
+    "pomorie",
+    "nesebar",
+    "visit"
+   ]
+  }
+ ]
+}
