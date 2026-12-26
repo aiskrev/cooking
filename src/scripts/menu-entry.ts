@@ -1,7 +1,6 @@
 // Входовете „Добави в менюто“: бутонът на рецептата, „Изненадай ме“ (събитието menu:add), любимите и резултатите от търсенето.
 // Прозорецът и данните се зареждат чак при натискане.
 import { locale } from '../i18n/client';
-import { tMenu } from '../i18n/features/menu';
 
 document.documentElement.setAttribute('data-menu-add', '');
 const open = (id: string) => void import('./menu-add').then((m) => m.openAdd(id));
@@ -12,7 +11,8 @@ document.addEventListener('click', (e) => {
 });
 
 const idFrom = (a: HTMLAnchorElement | null) => (a ? new URL(a.href).pathname.split('/').filter(Boolean).pop() : undefined);
-function decorate(list: Element, item: string, link: string): void {
+async function decorate(list: Element, item: string, link: string): Promise<void> {
+  const { tMenu } = await import('../i18n/features/menu'); // текстовете трябват само в любимите и търсенето
   const run = () => list.querySelectorAll<HTMLElement>(item).forEach((li) => {
     if (li.querySelector('[data-menu-open]')) return;
     const a = li.querySelector<HTMLAnchorElement>(link), id = idFrom(a);
@@ -26,5 +26,5 @@ function decorate(list: Element, item: string, link: string): void {
   new MutationObserver(run).observe(list, { childList: true, subtree: true });
 }
 const favorites = document.querySelector('[data-fav-grid]'), results = document.getElementById('search-results');
-if (favorites) decorate(favorites, '[data-fav-item]', '.card-title a');
-if (results) decorate(results, ':scope > li', 'a[href*="/recepti/"], a[href*="/recipes/"]');
+if (favorites) void decorate(favorites, '[data-fav-item]', '.card-title a');
+if (results) void decorate(results, ':scope > li', 'a[href*="/recepti/"], a[href*="/recipes/"]');

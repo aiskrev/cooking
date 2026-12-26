@@ -5,7 +5,7 @@ const Y = 'yahniya-ot-zelen-fasul', bg = (s) => `/bg/recepti/${s}/`, en = (s) =>
 const axe = fs.readFileSync(createRequire('/e/package.json').resolve('axe-core/axe.min.js'), 'utf8');
 const t = await start('f09-cost');
 const P = () => t.page, L = (s) => P().locator(s), flat = (s) => s.replace(/[\s\u00a0\u202f]+/g, ' ').trim(), txt = async (s) => flat(await L(s).first().textContent());
-const open = async () => { if (!(await L('[data-cost][open]').count())) await L('[data-cost] > summary').click(); await L('[data-cost][open]').waitFor(); };
+const open = async () => { if (!(await L('[data-cost][open]').count())) await L('[data-cost] > summary').click(); await L('[data-cost][open] .cost-row').first().waitFor(); };
 const sum = (k) => txt(`[data-cost] [data-sum="${k}"] dd`);
 const row = (key) => L(`[data-cost] .cost-row[data-key="${key}"]`);
 const fill = async (key, v) => { await row(key).locator('button').click(); const d = L('.cost-dialog[open]'); await d.waitFor(); for (const [n, value] of Object.entries(v)) await (['unit', 'cur'].includes(n) ? d.locator(`[name=${n}]`).selectOption(value) : d.locator(`[name=${n}]`).fill(value)); await d.locator('button[type=submit]').click(); };
@@ -13,8 +13,14 @@ const saved = () => P().evaluate(() => JSON.parse(localStorage.getItem('prices')
 const BEANS = 'n:зелен фасул|g';
 
 await t.go(bg(Y)); await P().evaluate(() => localStorage.clear()); await t.go(bg(Y));
+await t.step('кодът на блока се зарежда чак при отваряне; без връзка го казва, след презареждане работи', async () => {
+  const got = []; P().on('request', (r) => got.push(r.url())); await P().reload(); await P().waitForTimeout(400); ok(await L('[data-cost]').isVisible());
+  const heavy = () => got.filter((u) => /\/_astro\/(cost|nutrition|shopping-local|needs)\./.test(u)).length; eq(heavy(), 0, 'преди отваряне');
+  await P().route(/\/_astro\/cost\./, (r) => r.abort()); await L('[data-cost] > summary').click(); await L('[data-panel-fail]').waitFor(); ok(/презаредете страницата/.test(await txt('[data-panel-fail]')));
+  await P().unroute(/\/_astro\/cost\./); t.errors.length = 0; await P().reload(); await L('[data-cost] > summary').click(); await L('[data-cost] .cost-row').first().waitFor(); ok(heavy() > 0); eq(await L('[data-panel-fail]').count(), 0); await t.go(bg(Y));
+});
 await t.step('празно състояние: сгънат блок, всичко е без цена, няма суми; нищо не се записва от само себе си', async () => {
-  ok(await L('[data-cost]').isVisible()); await L('[data-cost] > summary').focus(); await P().keyboard.press('Enter'); await L('[data-cost][open]').waitFor();
+  ok(await L('[data-cost]').isVisible()); await L('[data-cost] > summary').focus(); await P().keyboard.press('Enter'); await L('[data-cost][open] .cost-row').first().waitFor();
   ok(/Още няма въведени цени/.test(await txt('[data-cost-body]'))); eq(await L('[data-cost] [data-sum]').count(), 0); eq(await saved(), null);
 });
 await t.step('грешни стойности се отказват с обяснение и фокус в полето', async () => {

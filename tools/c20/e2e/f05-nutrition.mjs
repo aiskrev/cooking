@@ -5,7 +5,7 @@ const C = 'krem-karamel', Y = 'yahniya-ot-zelen-fasul', U = 'mish-mash', bg = (s
 const axe = fs.readFileSync(createRequire('/e/package.json').resolve('axe-core/axe.min.js'), 'utf8');
 const t = await start('f05-nutrition');
 const P = () => t.page, L = (s) => P().locator(s), txt = async (s) => (await L(s).first().innerText()).replace(/\s+/g, ' ').trim(), nums = (s) => s.replace(/[\s\u00a0\u202f]/g, '');
-const open = async () => { await L('[data-nutri] > summary').click(); await L('[data-nutri][open]').waitFor(); };
+const open = async () => { await L('[data-nutri] > summary').click(); await L('[data-nutri][open] [data-nutri-body] > p').first().waitFor(); };
 const table = () => L('[data-nutri] tbody tr').evaluateAll((rows) => Object.fromEntries(rows.map((r) => [r.dataset.row, [...r.querySelectorAll('td')].map((c) => c.textContent.replace(/[\s\u00a0\u202f]/g, ''))])));
 const raw = async (u) => (await P().request.get(BASE + u)).text();
 const swapOil = async () => { await L('[data-ing]').nth(5).locator('.swap-btn').first().click(); await L('[data-swap-dialog][open]').waitFor(); await L('[data-swap-use]').click(); await L('.is-swapped').waitFor(); };

@@ -6,8 +6,11 @@ import '../styles/panel.css';
 interface Props { locale: Locale; mode: 'recipe' | 'list' }
 const { locale, mode } = Astro.props;
 ---
-<details class="panel cost" data-cost={mode} data-pagefind-ignore hidden>
+<details class="panel cost" data-cost={mode} data-fail={tCost(locale, 'load.fail')} data-pagefind-ignore hidden>
   <summary>{tCost(locale, 'title')}</summary>
   <div class="panel-body" data-cost-body></div>
 </details>
-<script>import '../scripts/cost';</script>
+<script>
+  import { loadWhenOpened } from '../scripts/panel-load';
+  loadWhenOpened(document.querySelector('[data-cost]'), () => import('../scripts/cost'));
+</script>

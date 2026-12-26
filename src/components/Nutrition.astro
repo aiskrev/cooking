@@ -11,9 +11,13 @@ interface Props { locale: Locale; recipe: Recipe; other?: Recipe }
 const { locale, recipe, other } = Astro.props;
 const data = await pageNutrition(locale, recipe, other);
 ---
-<details class="panel" data-nutri data-pagefind-ignore hidden>
+<details class="panel" data-nutri data-fail={tNutri(locale, 'load.fail')} data-pagefind-ignore hidden>
   <summary>{tNutri(locale, 'title')}</summary>
   <div class="panel-body" data-nutri-body></div>
 </details>
 <script type="application/json" id="nutrition-data" set:html={jsonForScript(data)} />
-<script>import '../scripts/nutrition';</script>
+<script>
+  import { loadWhenOpened } from '../scripts/panel-load';
+  // без данни блокът остава скрит
+  if ((document.getElementById('nutrition-data')?.textContent ?? 'null') !== 'null') loadWhenOpened(document.querySelector('[data-nutri]'), () => import('../scripts/nutrition'));
+</script>

@@ -2,7 +2,7 @@
 import { texts } from './text.ts';
 export const tCost = texts({
   bg: {
-    'title': 'Себестойност и бюджет',
+    'load.fail': 'Не се зареди. Проверете връзката и презаредете страницата.', 'title': 'Себестойност и бюджет',
     'lead': 'Въведете цените, които знаете. Пазят се само в този браузър. Не показваме цени и наличности от магазини.',
     'empty': 'Още няма въведени цени.', 'nothing': 'Няма продукти за сметка.',
     'sum.full': 'Общо', 'sum.partial': 'Известна междинна сума',
@@ -24,7 +24,7 @@ export const tCost = texts({
     'u.g': 'г', 'u.kg': 'кг', 'u.ml': 'мл', 'u.l': 'л', 'u.pcs': 'бр.', 'u.tbsp': 'с. л.', 'u.tsp': 'ч. л.', 'u.pinch': 'щипки', 'u.clove': 'скилидки', 'u.sprig': 'стръка', 'u.bunch': 'връзки', 'u.head': 'глави', 'u.leaf': 'листа', 'u.slice': 'филии',
   },
   en: {
-    'title': 'Cost and budget',
+    'load.fail': 'Could not load. Check your connection and reload the page.', 'title': 'Cost and budget',
     'lead': 'Enter the prices you know. They are stored in this browser only. We do not show shop prices or availability.',
     'empty': 'No prices entered yet.', 'nothing': 'There is nothing to cost.',
     'sum.full': 'Total', 'sum.partial': 'Known subtotal',

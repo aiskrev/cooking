@@ -2,7 +2,7 @@
 import { texts } from './text.ts';
 export const tNutri = texts({
   bg: {
-    'title': 'Хранителна стойност', 'lead': 'Приблизителни стойности за продуктите в рецептата, преди готвене.',
+    'load.fail': 'Не се зареди. Проверете връзката и презаредете страницата.', 'title': 'Хранителна стойност', 'lead': 'Приблизителни стойности за продуктите в рецептата, преди готвене.',
     'col.what': 'Показател', 'col.total': 'Цялото', 'col.total.label': 'Цялото ястие', 'col.portion': 'Порция',
     'portions.one': 'За {n} порция.', 'portions.other': 'За {n} порции.',
     'kcal': 'Енергия, kcal', 'protein': 'Белтъчини, г', 'carbs': 'Въглехидрати с фибрите, г', 'fat': 'Мазнини, г', 'fibre': 'Фибри, г', 'salt': 'Сол, г', 'sodium': 'Натрий, мг',
@@ -27,7 +27,7 @@ export const tNutri = texts({
     'medical': 'Ориентировъчна информация, не медицински или диетичен съвет. Действителните стойности зависят от продуктите и приготвянето. За алергии и диети проверявайте етикетите.',
   },
   en: {
-    'title': 'Nutrition', 'lead': 'Approximate values for the ingredients as listed, before cooking.',
+    'load.fail': 'Could not load. Check your connection and reload the page.', 'title': 'Nutrition', 'lead': 'Approximate values for the ingredients as listed, before cooking.',
     'col.what': 'Value', 'col.total': 'Whole', 'col.total.label': 'Whole dish', 'col.portion': 'Per serving',
     'portions.one': 'For {n} serving.', 'portions.other': 'For {n} servings.',
     'kcal': 'Energy, kcal', 'protein': 'Protein, g', 'carbs': 'Carbohydrate incl. fibre, g', 'fat': 'Fat, g', 'fibre': 'Fibre, g', 'salt': 'Salt, g', 'sodium': 'Sodium, mg',
