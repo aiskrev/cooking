@@ -71,8 +71,8 @@ export function trialState(trial: PublicTrial | undefined, now: Marks): TrialSta
 }
 
 // ---------- Кадърът и текстът ----------
-const DIFF = /^(?:На (?:част от )?снимките|Снимките (?:показват|се различават))\s[\s\S]*(?:рецепт|текста)/;
-const DIFF_EN = /^(?:(?:In|On) the photos|The photos (?:show|differ)|Some photos show)\s[\s\S]*(?:recipe|text)/;
+const DIFF = /^(?:На (?:част от )?снимките|Снимките (?:показват|се различават))\s[\s\S]*(?:рецепт|текста)/i;
+const DIFF_EN = /^(?:(?:In|On) the photos|The photos (?:show|differ)|Some photos show)\s[\s\S]*(?:recipe|text)/i;
 /** Кои от съветите са всъщност бележка „снимките показват друго“. Местата са еднакви на двата езика. */
 export function photoDiffIndexes(bgTips: readonly string[]): number[] {
   return bgTips.flatMap((x, i) => (DIFF.test(x) ? [i] : []));

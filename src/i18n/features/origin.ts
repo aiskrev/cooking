@@ -1,4 +1,4 @@
-import { texts } from './text';
+import { texts } from './text.ts';
 // „За тази рецепта“: произход, проба в кухня, редакция, превод и снимки. „Проверена по източник“ и „сготвена от нас“ са различни неща.
 export const tOrigin = texts({
   bg: {

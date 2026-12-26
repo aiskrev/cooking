@@ -9,7 +9,7 @@ import '../styles/origin.css';
 interface Props { locale: Locale; recipe: Recipe; other?: Recipe; view: OriginView }
 const { locale, recipe, other, view } = Astro.props;
 const bg = recipe.bg, tr = recipe.translation ?? other?.translation;
-const T = (key: string, params?: Record<string, string | number>) => tOrigin(locale, key as never, params);
+const T = (key: string, params?: Record<string, string | number>) => tOrigin(locale, key as never, params).replace('г..', 'г.'); // датата завършва с „г.“ – без втора точка в края
 const day = (d: Date) => formatDate(locale, d);
 const state = bg.review ? t(locale, `status.${bg.status}` as never) : T(`state.${bg.status}`);
 // Обяснението идва от самата рецепта, когато я има; рецепта с посочен източник не се нарича „възстановена по снимките“

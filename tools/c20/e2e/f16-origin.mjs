@@ -39,7 +39,7 @@ await t.step('EN: честно за превода и пробата; алерг
 await t.step('нищо вътрешно в HTML: имена, адреси, пътища, преводач, награди', async () => {
   for (const u of [bg(A), en(A), bg('kozunak'), bg('mekitsi')]) {
     const html = await (await P().request.get(BASE + u)).text(), part = html.slice(html.indexOf('data-about'), html.indexOf('</details>', html.indexOf('data-about')));
-    ok(part.length > 200); ok(!/@|index\.md|src\/content|D:\\|translator|assisted|provenance|sourceHash|basis|Мишлен|Michelin|наград|award|сертифи|certif/i.test(part), u);
+    ok(part.length > 200); ok(!part.includes('..'), `${u}: двойна точка`); ok(!/@|index\.md|src\/content|D:\\|translator|assisted|provenance|sourceHash|basis|Мишлен|Michelin|наград|award|сертифи|certif/i.test(part), u);
   }
 });
 await t.step('клавиатура: резюмето се достига с Tab, отваря се с Enter и има видим фокус', async () => {

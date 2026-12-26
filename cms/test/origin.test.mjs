@@ -171,14 +171,18 @@ test('публикуване: файлът се сглобява от базат
   assert.equal((await owner.req('POST', `${url}/trials`, trial('edna-supa', { on: '2026-04-01' }))).status, 201);
 });
 
-test('миграцията само добавя: 009 минава и без 008, и върху база с данни', async () => {
+test('миграцията само добавя: 009 минава без 008, 008 може да дойде и по-късно', async () => {
   const { openDb, migrate } = await import('../lib/db.mjs');
   const dir = path.join(process.cwd(), 'cms/migrations'), tmp = fs.mkdtempSync(path.join(ctx.config.contentDir, '..', 'mig-')), old = path.join(tmp, 'm');
-  fs.mkdirSync(old); for (const f of fs.readdirSync(dir)) if (parseInt(f, 10) < 9) fs.copyFileSync(path.join(dir, f), path.join(old, f));
+  fs.mkdirSync(old); for (const f of fs.readdirSync(dir)) if (parseInt(f, 10) < 8) fs.copyFileSync(path.join(dir, f), path.join(old, f));
   const db = openDb(path.join(tmp, 'a.sqlite')); migrate(db, old);
   db.run("INSERT INTO recipe_workflow (slug, stage, updated_at) VALUES ('x', 'draft', 1)");
   const names = () => db.all("SELECT name, sql FROM sqlite_master WHERE type = 'table'"), before = names();
-  assert.ok(migrate(db, dir).includes('009_trials.sql')); assert.deepEqual(migrate(db, dir), []);
+  // само до 009 и без 008 – както ще изглежда базата, ако клоновете се качат в друг ред; после се появява 008 (измислена миграция за теста)
+  fs.copyFileSync(path.join(dir, '009_trials.sql'), path.join(old, '009_trials.sql')); for (const f of fs.readdirSync(old)) if (parseInt(f, 10) === 8) fs.rmSync(path.join(old, f));
+  assert.ok(migrate(db, old).includes('009_trials.sql')); assert.deepEqual(migrate(db, old), []);
+  fs.writeFileSync(path.join(old, '008_later.sql'), 'CREATE TABLE later_008 (id INTEGER PRIMARY KEY);');
+  assert.deepEqual(migrate(db, old), ['008_later.sql'], 'закъснялата 008 се прилага и след 009'); assert.deepEqual(migrate(db, old), []);
   assert.equal(db.get("SELECT count(*) AS n FROM recipe_workflow").n, 1);
   for (const t of before) assert.equal(names().find((x) => x.name === t.name).sql, t.sql, t.name);
   db.close();
