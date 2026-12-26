@@ -121,6 +121,7 @@ function render(focus?: string): void {
     hiddenBox.hidden = !hidden.length;
     hiddenBox.querySelector('ul')!.replaceChildren(...hidden.map((r) => el('li', {}, el('span', { textContent: r.text }), ' ', button(`show:${r.key}`, x('restore'), () => apply(setEdit(r.key, r.edited ? { t: r.name } : {}), x('restored', { name: r.name }), true), 'link-btn', { label: `${x('restore')}: ${r.name}` }))));
   }
+  document.dispatchEvent(new Event('shopping:render'));
   if (key) { const same = [...document.querySelectorAll<HTMLElement>('main [data-f]')].find((n) => n.dataset.f === key && !(n as HTMLButtonElement).disabled); if (same) same.focus({ preventScroll: !focus }); else if (!undoBtn.hidden) undoBtn.focus({ preventScroll: true }); }
 }
 

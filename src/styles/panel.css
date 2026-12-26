@@ -18,3 +18,21 @@
 .panel-warn { padding-left: 0.7rem; border-left: 2px solid var(--copper); }
 .panel-notes { font-size: var(--fs-sm); color: var(--muted); }
 @media print { .panel:not([open]) { display: none; } }
+/* „Себестойност и бюджет“ */
+.cost-sums { display: grid; gap: 0.2rem; margin: 0; }
+.cost-sums div { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 1rem; border-bottom: 1px solid var(--line); padding: 0.3rem 0; }
+.cost-sums dt { color: var(--muted); }
+.cost-sums dd { margin: 0; font-variant-numeric: tabular-nums; }
+.panel-body ul.cost-list { margin: 0; padding: 0; list-style: none; }
+.cost-row { display: grid; grid-template-columns: 1fr auto; column-gap: 0.75rem; align-items: center; padding: 0.45rem 0; border-bottom: 1px solid var(--line); }
+.cost-row > span { grid-column: 1; min-width: 0; }
+.cost-btn { grid-column: 2; grid-row: 1 / span 3; min-width: 44px; min-height: 44px; font-size: var(--fs-sm); }
+.cost-tools { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.75rem; }
+.cost-dialog { width: min(30rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 1.5rem); padding: 0 1.25rem 1.25rem; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); color: var(--text); overflow: auto; }
+.cost-dialog::backdrop { background: var(--overlay); }
+.cost-head { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.9rem 0 0.6rem; background: var(--surface); }
+.cost-head h2 { margin: 0; font-size: 1.2rem; overflow-wrap: anywhere; }
+.cost-dialog label { display: grid; gap: 0.25rem; margin-top: 0.6rem; font-size: var(--fs-sm); color: var(--muted); }
+.cost-dialog input, .cost-dialog select { width: 100%; min-width: 0; min-height: 44px; padding: 0 0.7rem; font: inherit; font-size: 1rem; color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); border-radius: var(--radius-sm); }
+.cost-foot { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
+.panel-warn:empty { display: none; }

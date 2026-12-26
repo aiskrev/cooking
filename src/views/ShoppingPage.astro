@@ -5,6 +5,7 @@ import { getRecipes } from '../lib/recipes';
 import { te } from '../i18n/ebag';
 import { ebagEnabled } from '../lib/features';
 import PantryLink from '../components/PantryLink.astro';
+import Cost from '../components/Cost.astro';
 import { tShop } from '../i18n/features/shopping';
 import '../styles/shopping.css';
 interface Props { locale: Locale }
@@ -47,6 +48,7 @@ const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) :
         <p class="muted small shop-note" data-total-note>{tShop(locale, 'total.note')}</p>
         <div data-rows></div>
         <details class="shop-hidden" data-hidden-rows hidden><summary>{tShop(locale, 'hidden.title')}</summary><ul></ul></details>
+        <Cost locale={locale} mode="list" />
       </div>
       <p class="empty" data-empty hidden>{t(locale, 'shopping.empty')}</p>
     </div>
