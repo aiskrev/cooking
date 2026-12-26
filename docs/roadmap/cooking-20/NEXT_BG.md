@@ -11,7 +11,11 @@
 - Последен работещ тест: `bash tools/c20/record.sh -j 3 F04-e2e-chromium F04-e2e-firefox F04-e2e-webkit`.
 - Проверка на състоянието: `bash tools/c20/record.sh --check`.
 
+Свалени с разрешение на собственика на 2026-12-26 (извън хранилището, в `D:\Projects\recipes-20-data`; в repo-то влиза само извадката, която се ползва):
+- USDA FoodData Central, SR Legacy, издание 2018-04 (CC0), sha256 `0fe8ae48…d338ef` – за F05;
+- USDA FoodData Central, Foundation Foods, издание 2026-04-30 (CC0), sha256 `186e988e…9c77a` – за F05;
+- Natural Earth, Admin 0 – Countries, 1:50m (обществено достояние), sha256 `3e458fc0…7fdeb` – за F11.
+
 Чака решение от собственика:
-- изтегляне на отворените набори USDA FoodData Central (F05) и Natural Earth (F11);
 - доставчик, ключ и месечен таван за истински AI (F07);
 - качване на живия сайт – след всички проверки.
