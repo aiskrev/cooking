@@ -80,8 +80,8 @@ ${table(['№', 'Начало', 'Вид', 'Състояние', 'Времетр�
 <section class="card"><h2>Изчезнали (${d.gone.length})</h2>${cut(d.gone)}${issues(d.gone.slice(0, 200), 'Няма изчезнали проблеми.', 'изчезнали проблеми')}</section>` });
   });
 
-  app.get('/admin/quality/runs/:id{[0-9]+}', (c) => {
-    const r = getRun(q, Number(c.req.param('id'))); if (!r) return c.text('Няма такава проверка.', 404);
+  app.get('/admin/quality/runs/:id', (c) => {
+    const n = c.req.param('id'), r = /^\d{1,9}$/.test(n) ? getRun(q, Number(n)) : null; if (!r) return c.text('Няма такава проверка.', 404);
     return render(c, { title: `Проверка № ${r.id}`, body: `<div class="page-head"><h1>Проверка № ${r.id}</h1><a class="btn small ghost" href="/admin/quality">Назад</a></div>
 <section class="card"><dl class="kv"><dt>Състояние</dt><dd>${badge(...STATUS[r.status])}${r.error ? ` ${esc(r.error)}` : ''}</dd><dt>Начало</dt><dd>${fmtDate(r.started_at)}</dd><dt>Времетраене</dt><dd>${secs(r)}</dd><dt>Вид</dt><dd>${esc(modeLabel(r))}</dd><dt>Модули</dt><dd>${esc(r.modules.map((m) => MODULES[m] ?? m).join(', '))}</dd><dt>Версия на сайта</dt><dd>${esc(r.release_id ?? '—')}</dd><dt>Пусната от</dt><dd>${esc(r.started_by)}</dd>${r.summary ? `<dt>Проблеми</dt><dd>${r.summary.total} (${Object.entries(SEVERITIES).map(([k, l]) => `${esc(l.toLowerCase())} ${r.summary.severity[k] ?? 0}`).join(', ')})</dd>` : ''}</dl></section>
 <section class="card"><h2>Обхват</h2>${coverage(r)}</section>` });

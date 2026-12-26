@@ -85,7 +85,7 @@ export const ROUTES = [
   // справки и SEO проверка (само четене)
   R('GET', /^\/admin\/(reports|seo|translations)$/, 'recipes.read'),
   // контрол на качеството: всичко е четене; отделно право само за пускане и прекратяване
-  R('GET', /^\/admin\/quality(\/compare|\/runs\/\d+)?$/, 'quality.read'),
+  R('GET', /^\/admin\/quality(\/compare|\/runs\/[^/]+)?$/, 'quality.read'),
   R('GET', /^\/admin\/api\/quality\/(status|export\.json|export\.csv)$/, 'quality.read'),
   R('POST', /^\/admin\/api\/quality\/(run|cancel)$/, 'quality.run'),
   // дубликати на снимки

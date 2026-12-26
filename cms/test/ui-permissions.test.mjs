@@ -25,7 +25,7 @@ ctx.db.run("UPDATE admin_users SET can_publish = 1 WHERE email LIKE '%-pub@%'");
 
 const PAGES = ['/admin', '/admin/recipes', '/admin/recipes?view=list', '/admin/recipes/new', '/admin/recipes/edna-supa/edit', '/admin/recipes/chernova/edit', '/admin/recipes/edna-supa/translation', '/admin/recipes/edna-supa/story',
   '/admin/recipes/trash', '/admin/publish', '/admin/workflow', '/admin/translations', '/admin/categories', '/admin/cuisines', '/admin/media', '/admin/media/library', '/admin/media/trash', '/admin/comments', '/admin/ratings',
-  '/admin/reports', '/admin/seo', '/admin/duplicates', '/admin/import', '/admin/backups', '/admin/site-settings', '/admin/media-protection', '/admin/users', '/admin/audit', '/admin/settings'];
+  '/admin/reports', '/admin/quality', '/admin/seo', '/admin/duplicates', '/admin/import', '/admin/backups', '/admin/site-settings', '/admin/media-protection', '/admin/users', '/admin/audit', '/admin/settings'];
 
 for (const v of variants) {
   test(`${v.name}: няма бутони и връзки към забранени действия`, async () => {

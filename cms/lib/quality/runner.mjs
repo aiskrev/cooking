@@ -12,7 +12,7 @@ const buildHistory = (ctx) => {
 };
 
 export function createRunner(ctx, q) {
-  let child = null, childId = null, timer = null;
+  let child = null, childId = null, stopped = false;
   const cancel = (id, why) => {
     if (!requestCancel(q, id)) return false;
     if (child && childId === id) { const c = child; c.kill('SIGTERM'); setTimeout(() => { if (c.exitCode === null && c.signalCode === null) c.kill('SIGKILL'); }, KILL_MS).unref(); }
@@ -28,16 +28,17 @@ export function createRunner(ctx, q) {
       const c = spawn(process.execPath, ['--disable-warning=ExperimentalWarning', '--max-old-space-size=900', path.join(import.meta.dirname, 'worker.mjs'), String(id)], { cwd: ctx.config.appDir, env, stdio: ['ignore', 'ignore', 'inherit', 'ipc'] });
       child = c; childId = id;
       const done = (error) => {
-        if (child === c) { child = null; childId = null; clearInterval(timer); }
+        if (stopped) return; // базата вече е затворена; при следващото пускане записът се отбелязва като прекъснат
+        clearInterval(timer); if (child === c) { child = null; childId = null; } // следваща проверка може вече да е започнала
         const row = q.get('SELECT status, cancel_requested AS c FROM quality_runs WHERE id = ?', id); if (row?.status !== 'running') return;
         row.c ? finish(q, id, 'cancelled') : finish(q, id, 'failed', { error });
       };
       c.on('error', (e) => done(`Проверката не стартира: ${e.message}`)); c.on('exit', (code, sig) => done(`Процесът на проверката спря (${code ?? sig}).`));
-      timer = setInterval(() => { if (runningJob(ctx)) cancel(id, 'Спряна: започна публикуване на сайта.'); }, 2000); timer.unref();
+      const timer = setInterval(() => { if (stopped) clearInterval(timer); else if (runningJob(ctx)) cancel(id, 'Спряна: започна публикуване на сайта.'); }, ctx.qualityWatchMs ?? 2000); timer.unref();
       return { id };
     },
     active: () => activeRun(q),
     /** За тестовете и при спиране на услугата */
-    stop: () => { if (child) child.kill('SIGKILL'); },
+    stop: () => { stopped = true; if (child) child.kill('SIGKILL'); },
   };
 }
