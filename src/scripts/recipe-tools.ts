@@ -1,7 +1,8 @@
 // Инструменти към рецептата: порции, копиране на продуктите, списък за пазаруване.
 import { tc, locale } from '../i18n/client';
-import { ingredientLine, nice, type Ing } from '../i18n/ingredients';
-import { confirmOn, paintCounts } from './confirm';
+import { tShop } from '../i18n/features/shopping';
+import { ingredientLine, type Ing } from '../i18n/ingredients';
+import { confirmOn } from './confirm';
 import { base, getChecks, getServings, recipeId, root, setServings } from './recipe-state';
 
 type IngData = { titles: Record<string, string | undefined>; lines: Record<string, Ing[] | undefined> };
@@ -54,30 +55,28 @@ if (root) {
       ta.remove();
     }
   });
-  root.querySelector<HTMLElement>('[data-add-list]')?.addEventListener('click', (e) => {
+  // ---------- списък за пазаруване ----------
+  // Общата логика се зарежда чак при нужда: страницата на рецептата не я чака.
+  let api: Promise<typeof import('../lib/shopping/store-api')> | null = null;
+  const shop = () => (api ??= import('../lib/shopping/store-api').then((m) => {
+    if (ingData) m.knowRecipe({ id: recipeId, servings: base, titles: { ...ingData.titles, [locale]: ingData.titles[locale] ?? (document.querySelector('h1')?.textContent ?? recipeId).trim() }, lines: ingData.lines });
+    return m;
+  }).catch((e) => { api = null; throw e; }));
+  const addBtn = root.querySelector<HTMLButtonElement>('[data-add-list]'), again = root.querySelector<HTMLButtonElement>('[data-add-batch]');
+  for (const ev of ['pointerenter', 'focus'] as const) addBtn?.addEventListener(ev, () => { shop().catch(() => {}); }, { once: true });
+  let busy = false;
+  const add = async (btn: HTMLButtonElement, batch?: 'new') => {
+    if (busy) return; // двойно натискане не прави втора партида
+    busy = true;
     try {
-      const slug = recipeId, servings = getServings();
-      const list = JSON.parse(localStorage.getItem('shopping-list') || '[]').filter((x: any) => x.slug !== slug);
-      const idx = selected();
-      const k = servings / base;
-      // редовете се записват и на двата езика (ако рецептата има превод), за да се показват на избрания език
-      const byLang: Record<string, string[]> = {};
-      for (const l of ['bg', 'en'] as const) {
-        const src = ingData?.lines[l];
-        if (src) byLang[l] = idx.map((i) => (src[i] ? ingredientLine(l, src[i], k) : '')).filter(Boolean);
-      }
-      byLang[locale] = lines();
-      const titles: Record<string, string> = {};
-      for (const l of ['bg', 'en']) { const tt = ingData?.titles[l]; if (tt) titles[l] = tt; }
-      titles[locale] = titles[locale] ?? (document.querySelector('h1')?.textContent ?? slug).trim();
-      // съставките на български с количествата за избраните порции – за търсене в магазин
-      const raw = ingData?.lines.bg && idx.filter((i) => ingData.lines.bg![i]).map((i) => ({ g: ingData.lines.bg![i], e: ingData.lines.en?.[i]?.n })).map(({ g, e }) => ({ n: g.n, ...(e ? { e } : {}), ...(g.a !== undefined ? { a: g.s && k !== 1 ? nice(g.a * k, g.u ?? '') : g.a } : {}), ...(g.u ? { u: g.u } : {}) }));
-      list.push({ slug, servings, titles, items: byLang[locale], itemsByLang: byLang, ...(raw ? { raw } : {}), at: Date.now() });
-      localStorage.setItem('shopping-list', JSON.stringify(list));
-      say(tc('tools.added', { n: byLang[locale].length }));
-      confirmOn(e.currentTarget as HTMLElement); paintCounts('shopping');
-      // с вход: и в профила; без връзка остава в браузъра до следващото отваряне на списъка
-      if (root.querySelector('[data-sync]')) import('./shopping-store').then((m) => m.syncShopping()).catch(() => {});
-    } catch { say(tc('tools.addFail')); }
-  });
+      const servings = getServings(), r = await (await shop()).addToList({ recipeId, servings, items: selected(), batch });
+      const portions = tShop.n(locale, 'tools.portions', servings);
+      if (!r.ok) { say(r.reason === 'storage' ? tc('tools.addFail') : tShop(locale, 'tools.offline')); return; }
+      say(r.status === 'added' ? tc('tools.added', { n: r.lines }) : tShop(locale, r.status === 'batch' ? 'tools.batched' : 'tools.updated', { portions }));
+      if (again) again.hidden = r.status === 'added';
+      confirmOn(btn);
+    } catch { say(tShop(locale, 'tools.offline')); } finally { busy = false; }
+  };
+  addBtn?.addEventListener('click', () => { void add(addBtn); });
+  again?.addEventListener('click', () => { void add(again, 'new'); });
 }

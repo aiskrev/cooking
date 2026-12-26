@@ -1,0 +1,13 @@
+---
+// Вход към „Какво имам в хладилника“ от началната страница, търсенето и списъка за пазаруване
+import { href, type Locale } from '../i18n';
+import { tPantry } from '../i18n/features/pantry';
+interface Props { locale: Locale; place: 'home' | 'search' | 'shopping' }
+const { locale, place } = Astro.props;
+---
+<p class:list={['pantry-link', place === 'home' && 'wrap']} data-pantry-link><a href={href(locale, 'pantry')}>{tPantry(locale, `link.${place}`)}</a></p>
+<style>
+  .pantry-link { margin-block: 0.75rem 0; }
+  .pantry-link a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media print { .pantry-link { display: none; } }
+</style>

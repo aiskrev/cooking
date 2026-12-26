@@ -1,0 +1,20 @@
+/* Търсене с условия (F06): махаеми етикети, уточнения, „Защо“. Само на страниците за търсене. */
+.search-terms[hidden], .search-asks[hidden], .search-zero[hidden], .filters-panel[hidden] { display: none; }
+.search-terms { margin-block: 1.25rem 1rem; }
+.search-terms-title { margin: 0 0 0.5rem; font-family: inherit; font-size: 0.72rem; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--subtle); }
+.search-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+.search-chips li { margin: 0; max-width: 100%; }
+.search-chip { display: inline-flex; align-items: center; gap: 0.6rem; max-width: 100%; min-height: 44px; padding: 0 0.6rem 0 1rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); font: inherit; font-size: 0.95rem; text-align: left; overflow-wrap: anywhere; cursor: pointer; }
+.search-chip:hover { border-color: var(--text); }
+.search-chip[data-kind='exclude'] { border-color: var(--accent); }
+.search-chip-x { display: grid; place-items: center; flex: none; width: 1.5rem; height: 1.5rem; line-height: 1; color: var(--muted); }
+.search-chip:focus-visible, .search-link:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.search-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.25rem; border: 0; background: none; color: var(--accent); font: inherit; text-align: left; text-decoration: underline; text-underline-offset: 0.25em; cursor: pointer; }
+.search-asks { margin-block: 0 1rem; color: var(--muted); font-size: 0.95rem; }
+.search-ask { margin: 0; min-height: 1.6em; }
+.search-zero-title { margin: 0 0 0.25rem; font-size: 1.15rem; font-weight: 400; }
+.search-zero .actions { margin-block: 0.6rem; }
+.result .result-why { color: var(--text); }
+.result-why-label { margin-right: 0.35em; color: var(--subtle); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.result .result-check { margin-top: 0.35rem; padding-left: 0.75rem; border-left: 2px solid var(--honey); color: var(--text); }
+@media print { .search-terms, .search-asks, .search-zero { display: none; } }

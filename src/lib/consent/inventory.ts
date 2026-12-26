@@ -43,7 +43,7 @@ export const inventory: StorageItem[] = [
   },
   {
     name: 'shopping-list', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
-    purpose: { bg: 'Вашият списък за пазаруване.', en: 'Your shopping list.' },
+    purpose: { bg: 'Вашият списък за пазаруване: рецептите, порциите и купените количества.', en: 'Your shopping list: the recipes, servings and amounts already bought.' },
     duration: untilCleared,
     when: { bg: 'Когато добавите продукти в списъка', en: 'When you add ingredients to the list' },
   },
@@ -58,6 +58,24 @@ export const inventory: StorageItem[] = [
     purpose: { bg: 'Помни докъде сте стигнали в режим „готвене“: стъпка, порции, отметнати продукти и таймери. Отделен запис за всяка рецепта; ако сте влезли в профил, името съдържа номера му.', en: 'Remembers where you are in cooking mode: step, servings, ticked ingredients and timers. One entry per recipe; if you are signed in, the name contains your account number.' },
     duration: { bg: 'До „Завърши“, най-много 30 дни от последната промяна', en: 'Until you select “Finish”, at most 30 days after the last change' },
     when: { bg: 'Когато отворите режим „готвене“ в рецепта', en: 'When you open cooking mode in a recipe' },
+  },
+  {
+    name: 'surprise-recent', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Последните предложения от „Изненадай ме“, за да не се повтарят (до 40 рецепти).', en: 'The latest suggestions from “Surprise me”, so that they do not repeat (up to 40 recipes).' },
+    duration: untilCleared,
+    when: { bg: 'Когато поискате предложение от „Изненадай ме“', en: 'When you ask “Surprise me” for a suggestion' },
+  },
+  {
+    name: 'pantry', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Продуктите, които сте написали в „Какво имам в хладилника“, и кои основни продукти не се броят.', en: 'The ingredients you typed in “What’s in my fridge” and which basics are not counted.' },
+    duration: { bg: 'Докато махнете отметката „Запомни в този браузър“ или изтриете данните в браузъра', en: 'Until you untick “Remember in this browser” or clear the browser data' },
+    when: { bg: 'Само ако сложите отметка „Запомни в този браузър“', en: 'Only if you tick “Remember in this browser”' },
+  },
+  {
+    name: 'shopping-extra', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Продуктите, които сте написали сами в списъка за пазаруване, редовете, които сте поправили или скрили, и избраният изглед („По рецепти“ или „Общо“).', en: 'Items you typed into the shopping list yourself, lines you changed or hid, and the chosen view (“By recipe” or “Combined”).' },
+    duration: untilCleared,
+    when: { bg: 'Когато добавите свой продукт, поправите или скриете ред или смените изгледа на списъка', en: 'When you add your own item, change or hide a line, or switch the list view' },
   },
   // ---- Само с профил ----
   {
