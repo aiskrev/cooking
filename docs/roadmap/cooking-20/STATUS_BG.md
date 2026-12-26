@@ -7,7 +7,7 @@
 | Функция | Етап | Реализация | Публикуване | Тестове | Критерии с тест | Причина или следващо действие |
 |---|---|---|---|---|---|---|
 | F01 Какво имам в хладилника? | A | VERIFIED_LOCAL | NOT_DEPLOYED | 4 PASS | 14/14 | Качване заедно с F03 след разрешение; проба на истински телефон с екранен четец. |
-| F02 Седмично меню | C | PARTIAL | NOT_DEPLOYED | 4 PASS, 3 FAIL | 12/12 | Синхронизацията на менюто в профила: сървърът няма място за меню – нужни са нова миграция и API (забранени в тази задача). Менюто се пази само в браузъра (localStorage „week-menu“). |
+| F02 Седмично меню | C | PARTIAL | NOT_DEPLOYED | 7 PASS | 12/12 | Синхронизацията на менюто в профила: сървърът няма място за меню – нужни са нова миграция и API (забранени в тази задача). Менюто се пази само в браузъра (localStorage „week-menu“). |
 | F03 Обединен списък за пазаруване | A | VERIFIED_LOCAL | NOT_DEPLOYED | 8 PASS | 16/16 | Качване заедно (сайт и CMS) след разрешение; проба с истински профил и системно споделяне на телефон. |
 | F04 Продължи готвенето | A | VERIFIED_LOCAL | NOT_DEPLOYED | 4 PASS | 17/17 | Качване заедно с останалите функции след разрешение; проба на истински телефон (заключен екран, вибрация). |
 | F05 Хранителна стойност | B | PARTIAL | NOT_DEPLOYED | 4 PASS | 14/14 | Двигателят работи, но оценка имат 21 от 549 рецепти и 0 от 247 съпоставки са потвърдени от редактор. |
@@ -17,7 +17,7 @@
 | F09 Себестойност и бюджет | B | VERIFIED_LOCAL | NOT_DEPLOYED | 4 PASS | 10/12 | Качване след одобрение. |
 | F10 Гласово управление | E | TODO | NOT_DEPLOYED | – | 0/12 | Реализация според реда в order. |
 | F11 Кулинарна карта на света | D | VERIFIED_LOCAL | NOT_DEPLOYED | 4 PASS | 9/9 | Публикуване след разрешение; при нова кухня от администрацията – ред в places.json, ако държавата е сигурна. |
-| F12 Кулинарна карта на България | D | VERIFIED_LOCAL | NOT_DEPLOYED | 7 PASS, 1 FAIL | 8/8 | Редактор да прегледа предложенията в /admin/regions (без това областите на сайта са без рецепти); после публикуване след разрешение. |
+| F12 Кулинарна карта на България | D | VERIFIED_LOCAL | NOT_DEPLOYED | 8 PASS | 8/8 | Редактор да прегледа предложенията в /admin/regions (без това областите на сайта са без рецепти); после публикуване след разрешение. |
 | F13 Сезонен кулинарен календар | C | VERIFIED_LOCAL | NOT_DEPLOYED | 8 PASS | 9/9 | Качване с разрешение. След качване: сверяване на датите веднъж годишно и при нови рецепти с етикет за празник. |
 | F14 Изненадай ме | C | VERIFIED_LOCAL | NOT_DEPLOYED | 4 PASS | 8/8 | Преглед и сливане. |
 | F15 Приготви цялото меню | C | VERIFIED_LOCAL | NOT_DEPLOYED | 4 PASS | 10/10 | Преглед и сливане. Видът и времето на задачите се разпознават по текста на стъпките и са предложение, което човекът проверява. |
@@ -42,12 +42,6 @@
 
 ## Проверка
 
-- Грешка: F09: VERIFIED_LOCAL, но F09.07 → F02-e2e-chromium е FAIL (PASS  тъмна и светла тема, axe на страницата и прозореца; снимки / PASS  без localStorage менюто работи и казва, че не се записва / f02-menu (chromium): 18/30)
-- Грешка: F09: VERIFIED_LOCAL, но F09.07 → F02-e2e-firefox е FAIL (PASS  тъмна и светла тема, axe на страницата и прозореца; снимки / PASS  без localStorage менюто работи и казва, че не се записва / f02-menu (firefox): 18/30)
-- Грешка: F09: VERIFIED_LOCAL, но F09.07 → F02-e2e-webkit е FAIL (PASS  тъмна и светла тема, axe на страницата и прозореца; снимки / PASS  без localStorage менюто работи и казва, че не се записва / f02-menu (webkit): 18/30)
-- Грешка: F12: VERIFIED_LOCAL, но F12.02 → F12-cms-e2e-firefox е FAIL (cp: cannot stat '/d/dist/plan': No such file or directory / cp: cannot stat '/d/dist/robots.txt': No such file or directory / cp: cannot stat '/d/dist/index.html': No such file or directory)
-- Грешка: F12: VERIFIED_LOCAL, но F12.05 → F12-cms-e2e-firefox е FAIL (cp: cannot stat '/d/dist/plan': No such file or directory / cp: cannot stat '/d/dist/robots.txt': No such file or directory / cp: cannot stat '/d/dist/index.html': No such file or directory)
-- Грешка: F12: VERIFIED_LOCAL, но F12.07 → F12-cms-e2e-firefox е FAIL (cp: cannot stat '/d/dist/plan': No such file or directory / cp: cannot stat '/d/dist/robots.txt': No such file or directory / cp: cannot stat '/d/dist/index.html': No such file or directory)
-- Грешка: F12: VERIFIED_LOCAL с пропуснат задължителен тест F12-cms-e2e-firefox
+Структурата е наред.
 
 Незавършено за строгия режим: 13.
