@@ -104,6 +104,8 @@ test('„Какво имам“: липсва новият продукт, а с
   const ix = { names: ['масло', 'олио', 'лук'], ids: [0, 1, 2], recipes: [{ i: 'a', k: [0, 2] }, { i: 'b', k: [0] }] }, copy = JSON.stringify(ix), s = (to, rest) => [{ i: 0, id: 'x', from: { key: 'butter', bg: 'масло', en: 'butter' }, to: { key: 'k', bg: to, en: to, al: [] }, base: 4, ...(rest ? { rest } : {}) }];
   assert.deepEqual(withSwaps(ix, 'bg', (id) => (id === 'a' ? s('олио') : [])).recipes.map((r) => r.k), [[1, 2], [0]]);
   const n = withSwaps(ix, 'bg', (id) => (id === 'a' ? s('ТЕСТ') : [])); assert.deepEqual([n.names[3], n.ids[3], n.recipes[0].k], ['тест', 3, [3, 2]]);
+  // рецептата е променена и на мястото вече е друг продукт: замяната не се прилага към чуждия ред
+  assert.equal(withSwaps(ix, 'bg', (id) => (id === 'a' ? [{ ...s('олио')[0], i: 1 }] : [])), ix); assert.deepEqual(forShopping(s('олио'), 4, [{ n: 'лук' }]), []); assert.equal(forShopping(s('олио'), 4, [{ n: 'масло' }]).length, 1);
   assert.equal(withSwaps(ix, 'bg', (id) => (id === 'a' ? s('олио', 0.5) : [])), ix); assert.equal(JSON.stringify(ix), copy);
 });
 test('текстове: английските са без кирилица, без удебеляване и обещания; предложението е ясно отделено от проверената замяна', () => {

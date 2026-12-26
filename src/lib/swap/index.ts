@@ -66,15 +66,15 @@ export function stillValid(list: readonly ActiveSwap[], rows: readonly RowOption
 }
 
 // ---------- Списък за пазаруване и „Какво имам“ ----------
-/** Както го очаква src/lib/shopping/entry.ts. Количество има само ако източникът го дава; rest – частта от оригинала, която пак трябва. */
-export const forShopping = (list: readonly ActiveSwap[], servings: number) =>
-  list.map((x) => ({ i: x.i, bg: x.to.bg, en: x.to.en, s: x.a !== undefined, ...(x.a !== undefined ? { a: (x.a * servings) / x.base, u: x.u, eu: x.eu } : {}), ...(x.rest ? { rest: x.rest } : {}) }));
+/** Както го очаква src/lib/shopping/entry.ts. С lines (съставките на български) се пропускат замени за ред, който вече е друг. Количество има само ако източникът го дава; rest – частта от оригинала, която пак трябва. */
+export const forShopping = (list: readonly ActiveSwap[], servings: number, lines?: readonly { n: string }[]) =>
+  list.filter((x) => !lines || lines[x.i]?.n === x.from.bg).map((x) => ({ i: x.i, bg: x.to.bg, en: x.to.en, s: x.a !== undefined, ...(x.a !== undefined ? { a: (x.a * servings) / x.base, u: x.u, eu: x.eu } : {}), ...(x.rest ? { rest: x.rest } : {}) }));
 interface Index { names: string[]; ids: number[]; recipes: { i: string; k: number[] }[] }
 /** Индексът с личните замени: липсващите се смятат по новия продукт. При частична замяна оригиналът пак трябва и не се маха. */
 export function withSwaps<T extends Index>(ix: T, l: Lang, swaps: (id: string) => readonly ActiveSwap[]): T {
   const ns = [...ix.names], ids = [...ix.ids]; let next = Math.max(-1, ...ids) + 1, touched = false;
   const recipes = ix.recipes.map((r) => {
-    const list = swaps(r.i).filter((x) => !x.rest && r.k[x.i] !== undefined && r.k[x.i] >= 0); if (!list.length) return r;
+    const list = swaps(r.i).filter((x) => !x.rest && ix.names[r.k[x.i]] === x.from[l].toLowerCase()); if (!list.length) return r;
     const k = [...r.k]; touched = true;
     for (const x of list) { const n = x.to[l].toLowerCase(); let at = ns.indexOf(n); if (at < 0) { at = ns.push(n) - 1; ids.push(next++); } k[x.i] = at; }
     return { ...r, k };

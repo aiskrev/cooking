@@ -115,7 +115,7 @@ function sender(h: Hit): HTMLElement {
     let data; try { data = await recipeData(h.recipe.i); } catch { note.textContent = x('offline'); box.append(button(x('retry'), () => { void load(); }, 'btn small secondary')); return; }
     note.textContent = '';
     let servings = data.servings; const lines = [...(data.lines[locale] ?? data.lines.bg ?? [])];
-    for (const s of activeSwaps(h.recipe.i)) if (!s.rest && lines[s.i]) lines[s.i] = { n: s.to[locale], s: s.a !== undefined, ...(s.a !== undefined ? { a: (s.a * data.servings) / s.base, u: locale === 'bg' ? s.u : s.eu } : {}) };
+    for (const s of activeSwaps(h.recipe.i)) if (!s.rest && lines[s.i]?.n === s.from[locale]) lines[s.i] = { n: s.to[locale], s: s.a !== undefined, ...(s.a !== undefined ? { a: (s.a * data.servings) / s.base, u: locale === 'bg' ? s.u : s.eu } : {}) };
     const rows = [...h.missing.map((g) => ({ g, on: true })), ...h.unsure.map((g) => ({ g, on: false }))].flatMap(({ g, on }) => g.pos.map((pos) => ({ pos, cb: el('input', { type: 'checkbox', className: 'ing-check', checked: on }), text: el('span'), on })));
     const out = el('output', { className: 'pan-portions' }), paint = () => { out.textContent = tPantry.n(locale, 'portions', servings); less.disabled = servings <= 1; more.disabled = servings >= MAX_SERVINGS; for (const r of rows) r.text.textContent = ingredientLine(locale, lines[r.pos], servings / data.servings); };
     const less = button('−', () => { servings--; paint(); }, 'round-btn', x('less')), more = button('+', () => { servings++; paint(); }, 'round-btn', x('morePortions'));

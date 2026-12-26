@@ -36,7 +36,7 @@ export const knowRecipe = (r: RecipeData): void => { known.set(r.id, Promise.res
 export const useSwaps = (recipeId: string, list: readonly Swap[]): void => { swaps.set(recipeId, [...list]); };
 
 /** Замените за рецептата по номер на съставката */
-const swapsOf = (data: RecipeData): Map<number, Swap> => new Map((swaps.get(data.id) ?? forShopping(activeSwaps(data.id), data.servings)).map((x) => [x.i, x]));
+const swapsOf = (data: RecipeData): Map<number, Swap> => new Map((swaps.get(data.id) ?? forShopping(activeSwaps(data.id), data.servings, data.lines.bg)).map((x) => [x.i, x]));
 const index = (x: number | Swap): number => (typeof x === 'number' ? x : x.i);
 
 class Missing extends Error {}
