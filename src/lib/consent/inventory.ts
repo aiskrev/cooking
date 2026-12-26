@@ -60,6 +60,12 @@ export const inventory: StorageItem[] = [
     when: { bg: 'Когато отворите режим „готвене“ в рецепта', en: 'When you open cooking mode in a recipe' },
   },
   {
+    name: 'pantry', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Продуктите, които сте написали в „Какво имам в хладилника“, и кои основни продукти не се броят.', en: 'The ingredients you typed in “What’s in my fridge” and which basics are not counted.' },
+    duration: { bg: 'Докато махнете отметката „Запомни в този браузър“ или изтриете данните в браузъра', en: 'Until you untick “Remember in this browser” or clear the browser data' },
+    when: { bg: 'Само ако сложите отметка „Запомни в този браузър“', en: 'Only if you tick “Remember in this browser”' },
+  },
+  {
     name: 'shopping-extra', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
     purpose: { bg: 'Продуктите, които сте написали сами в списъка за пазаруване, редовете, които сте поправили или скрили, и избраният изглед („По рецепти“ или „Общо“).', en: 'Items you typed into the shopping list yourself, lines you changed or hid, and the chosen view (“By recipe” or “Combined”).' },
     duration: untilCleared,
