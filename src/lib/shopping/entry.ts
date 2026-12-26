@@ -7,8 +7,9 @@ import type { RawItem } from './needs.ts';
 /** Съставка от рецептата (както в JSON на страницата, src/i18n/ingredients.ts) */
 export interface Ing { a?: number; u?: string; n: string; o?: string; s: boolean }
 export interface RecipeData { id: string; servings: number; titles: Partial<Record<Lang, string>>; lines: Partial<Record<Lang, Ing[]>> }
-/** Заменен продукт на мястото на съставка i (F08). Количеството е за порциите в рецептата; u и eu са мярката на двата езика. */
-export interface Swap { i: number; bg: string; en?: string; a?: number; u?: string; eu?: string; o?: string; eo?: string; s?: boolean }
+/** Заменен продукт на мястото на съставка i (F08). Количеството е за порциите в рецептата; u и eu са мярката на двата езика.
+ *  rest – частта от оригинала, която пак трябва („половината масло“): тогава редовете са два. */
+export interface Swap { i: number; bg: string; en?: string; a?: number; u?: string; eu?: string; o?: string; eo?: string; s?: boolean; rest?: number }
 export interface Format { line: (l: Lang, ing: Ing, factor: number) => string; nice: (v: number, unit: string) => number }
 export const MAX_SERVINGS = 99;
 const LANGS = ['bg', 'en'] as const;
@@ -25,7 +26,9 @@ export function makeEntry(r: RecipeData, o: { servings: number; items?: readonly
     const en = r.lines.en?.[i];
     if (typeof x === 'number') return [{ i, bg: own, en, was: undefined as Names | undefined }];
     const s = x.s ?? own.s;
-    return [{ i, bg: { n: x.bg, a: x.a, u: x.u, o: x.o, s } as Ing, en: { n: x.en ?? x.bg, a: x.a, u: x.eu ?? x.u, o: x.eo, s } as Ing, was: { bg: own.n, en: en?.n ?? own.n } }];
+    const part = (o: Ing): Ing => (o.a === undefined ? o : { ...o, a: o.a * x.rest! });
+    const left = x.rest && x.rest > 0 && x.rest < 1 ? [{ i, bg: part(own), en: en && part(en), was: undefined as Names | undefined }] : [];
+    return [...left, { i, bg: { n: x.bg, a: x.a, u: x.u, o: x.o, s } as Ing, en: { n: x.en ?? x.bg, a: x.a, u: x.eu ?? x.u, o: x.eo, s } as Ing, was: { bg: own.n, en: en?.n ?? own.n } }];
   });
   const e: Entry = {
     slug: r.id, servings: portions(o.servings), titles: Object.fromEntries(LANGS.flatMap((l) => (r.titles[l] ? [[l, r.titles[l]!]] : []))), items: [], at: now,

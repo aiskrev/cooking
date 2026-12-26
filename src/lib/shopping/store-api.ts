@@ -9,13 +9,15 @@
 //   • source с sourceKey ('menu', '2027-01-04:dinner') е отделна партида; същият ключ я обновява, дори рецептата да е друга.
 //     Ключът е от латински букви, цифри и „.:~_-“. label {bg,en} се показва до рецептата („Понеделник, вечеря“).
 //   • replaceSource('menu', '2027-W01', [...]) – цялото меню наведнъж: каквото вече не е в него, се маха от списъка.
-//   • Заменен продукт (F08): вместо номер – { i, bg, en, a, u, eu } (количество за порциите в рецептата), или useSwaps(recipeId, [...]) веднъж
-//     на страницата: тогава всички добавяния от нея ползват замяната.
+//   • Заменен продукт (F08): личните замени на човека (src/scripts/swap-store.ts) се прилагат сами при всяко добавяне. refreshRecipe(recipeId)
+//     обновява вече добавените партиди след промяна. Друг източник подава вместо номер { i, bg, en, a, u, eu } или useSwaps(recipeId, [...]).
 //   • Отметнатото като купено се пази. При повече порции в „Общо“ се вижда какво остава.
 //   • Резултатът казва истината: ok е вярно само ако списъкът е записан в браузъра.
 import { ingredientLine, nice } from '../../i18n/ingredients';
 import { paintCounts } from '../../scripts/confirm';
 import { loadEntries, loadState, updateState } from '../../scripts/shopping-local';
+import { activeSwaps, swapsReady } from '../../scripts/swap-store';
+import { forShopping } from '../swap/index';
 import { carryOver, itemsByName, itemsOf, makeEntry, type Format, type RecipeData, type Swap } from './entry';
 import { rowsOf } from './combine';
 import { idOf, type Entry, type Extra, type Names } from './merge';
@@ -32,6 +34,10 @@ const known = new Map<string, Promise<RecipeData>>(), swaps = new Map<string, Sw
 /** Страница, която вече има данните на рецептата, ги подава, за да няма заявка */
 export const knowRecipe = (r: RecipeData): void => { known.set(r.id, Promise.resolve(r)); };
 export const useSwaps = (recipeId: string, list: readonly Swap[]): void => { swaps.set(recipeId, [...list]); };
+
+/** Замените за рецептата по номер на съставката */
+const swapsOf = (data: RecipeData): Map<number, Swap> => new Map((swaps.get(data.id) ?? forShopping(activeSwaps(data.id), data.servings, data.lines.bg)).map((x) => [x.i, x]));
+const index = (x: number | Swap): number => (typeof x === 'number' ? x : x.i);
 
 class Missing extends Error {}
 /** Съставките на рецептата на двата езика с оригиналните количества: /kitchen/<рецепта>.json */
@@ -57,11 +63,11 @@ const batchId = (r: AddRequest): string => (r.sourceKey ? `${r.source ?? 'recipe
 function put(s: ListState, r: AddRequest, data: RecipeData, now: number): { state: ListState; result: AddResult } {
   let id = batchId(r);
   if (r.batch === 'new') { let n = 2; while (s.entries.some((e) => idOf(e) === `${r.recipeId}~${n}`)) n++; if (s.entries.some((e) => idOf(e) === r.recipeId)) id = `${r.recipeId}~${n}`; }
-  const old = s.entries.find((e) => idOf(e) === id), swap = new Map((swaps.get(r.recipeId) ?? []).map((x) => [x.i, x]));
+  const old = s.entries.find((e) => idOf(e) === id), swap = swapsOf(data);
   const all = (data.lines.bg ?? data.lines.en ?? []).map((_, i) => i);
   let items: (number | Swap)[] = (r.items ?? all).map((x) => (typeof x === 'number' ? swap.get(x) ?? x : x));
   if (old && r.source === 'pantry' && !r.sourceKey && old.slug === r.recipeId) {
-    const has = itemsOf(old) ?? itemsByName(old, data), index = (x: number | Swap) => (typeof x === 'number' ? x : x.i), mine = new Set(items.map(index));
+    const has = (itemsOf(old) ?? itemsByName(old, data)).map((x) => swap.get(index(x)) ?? x), mine = new Set(items.map(index));
     items = [...has.filter((x) => !mine.has(index(x))), ...items].sort((a, b) => index(a) - index(b));
   }
   const next = makeEntry(data, { servings: r.servings, items, id, label: r.label }, now, format), lines = next.items.length;
@@ -90,7 +96,7 @@ function commit(fn: Parameters<typeof updateState>[0]): boolean {
 export async function addToList(r: AddRequest): Promise<AddResult> {
   const fail = (reason: AddResult['reason']): AddResult => ({ ok: false, status: 'failed', id: batchId(r), lines: 0, reason });
   let data: RecipeData;
-  try { data = await recipeData(r.recipeId); } catch (e) { return fail(e instanceof Missing ? 'missing' : 'network'); }
+  try { [data] = await Promise.all([recipeData(r.recipeId), swapsReady]); } catch (e) { return fail(e instanceof Missing ? 'missing' : 'network'); }
   let out = fail('missing');
   const saved = commit((s) => { const x = put(s, r, data, Date.now()); out = x.result; return x.state; });
   return out.ok && !saved ? fail('storage') : out;
@@ -100,7 +106,7 @@ export async function addToList(r: AddRequest): Promise<AddResult> {
 export async function replaceSource(source: ListSource, prefix: string, list: readonly (Omit<AddRequest, 'source' | 'batch'> & { sourceKey: string })[]): Promise<{ ok: boolean; results: AddResult[]; removed: number; reason?: AddResult['reason'] }> {
   const reqs = list.map((r): AddRequest => ({ ...r, source, sourceKey: !prefix || r.sourceKey.startsWith(`${prefix}:`) ? r.sourceKey : `${prefix}:${r.sourceKey}` }));
   let data: RecipeData[];
-  try { data = await Promise.all(reqs.map((r) => recipeData(r.recipeId))); } catch (e) { return { ok: false, results: [], removed: 0, reason: e instanceof Missing ? 'missing' : 'network' }; }
+  try { data = await Promise.all(reqs.map((r) => recipeData(r.recipeId))); await swapsReady; } catch (e) { return { ok: false, results: [], removed: 0, reason: e instanceof Missing ? 'missing' : 'network' }; }
   let results: AddResult[] = [], removed = 0;
   const start = prefix ? `${source}:${cleanKey(prefix)}:` : `${source}:`, keep = new Set(reqs.map(batchId));
   const saved = commit((s) => {
@@ -109,6 +115,24 @@ export async function replaceSource(source: ListSource, prefix: string, list: re
     return reqs.reduce((acc, r, i) => { const x = put(acc, r, data[i], Date.now()); results.push(x.result); return x.state; }, { ...s, entries: left });
   });
   return saved ? { ok: results.every((r) => r.ok), results, removed } : { ok: false, results: [], removed: 0, reason: 'storage' };
+}
+
+/** След избрана или върната замяна: партидите на рецептата, които вече са в списъка, получават новия продукт или пак оригинала. Порциите и купеното остават. */
+export async function refreshRecipe(recipeId: string): Promise<{ ok: boolean; updated: number }> {
+  if (!inList(recipeId).length) return { ok: true, updated: 0 };
+  let data: RecipeData, updated = 0;
+  try { [data] = await Promise.all([recipeData(recipeId), swapsReady]); } catch { return { ok: false, updated: 0 }; }
+  const ok = commit((s) => {
+    const swap = swapsOf(data), now = Date.now(); let checked = s.checked; updated = 0;
+    const entries = s.entries.map((e) => {
+      if (e.slug !== recipeId) return e;
+      const items = [...new Set((itemsOf(e) ?? itemsByName(e, data)).map(index))].sort((a, b) => a - b).map((i) => swap.get(i) ?? i); if (!items.length) return e;
+      const c = carryOver(e, makeEntry(data, { servings: e.servings, items, id: idOf(e), label: e.label }, now, format), checked);
+      checked = c.checked; updated++; return c.entry;
+    });
+    return { ...s, entries, checked };
+  });
+  return { ok, updated: ok ? updated : 0 };
 }
 
 /** Маха партида по нейния номер (idOf); true – беше в списъка и промяната е записана */

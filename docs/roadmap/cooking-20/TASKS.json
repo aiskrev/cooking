@@ -1312,75 +1312,197 @@
    "deps": [
     "F03"
    ],
-   "status": "TODO",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "„С какво да замените“ беше само текст в края на рецептата: продуктите, списъкът за пазаруване и режимът „готвене“ не знаеха за замяната.",
+   "promise": "До продукта има „Замени“ с преглед преди и след, източник, алергени и стъпките, които още споменават стария продукт. Изборът е личен, влиза в списъка за пазаруване, „Какво имам“ и „готвене“ и се връща с един бутон. Непроверените предложения са ясно отбелязани.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "N/A",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/swap/swaps.json",
+    "src/lib/swap/index.ts",
+    "src/lib/swap/rules.ts",
+    "src/lib/swap/view.ts",
+    "src/lib/swap/line.ts",
+    "src/scripts/swap-store.ts",
+    "src/scripts/swap-ui.ts",
+    "src/components/SwapPanel.astro",
+    "src/styles/swap.css",
+    "src/i18n/features/swap.ts",
+    "src/views/RecipePage.astro",
+    "src/scripts/recipe-tools.ts",
+    "src/scripts/cook-mode.ts",
+    "src/scripts/pantry.ts",
+    "src/lib/shopping/store-api.ts",
+    "src/lib/shopping/entry.ts",
+    "src/lib/consent/inventory.ts",
+    "docs/SWAPS.md"
+   ],
    "criteria": [
     {
      "id": "F08.01",
      "text": "Добави редакторски управляван справочник с изходен продукт, допустим заместител, приложима техника, пропорция с единици, ограничения, вкус, текстура, ефект върху технологията, известни алергени, източник и дата на проверка.",
-     "tests": []
+     "tests": [
+      "F08-unit"
+     ]
     },
     {
      "id": "F08.02",
      "text": "Един заместител може да е подходящ за сотиране и неподходящ за тесто.",
-     "tests": []
+     "tests": [
+      "F08-unit",
+      "F08-e2e-chromium",
+      "F08-e2e-firefox",
+      "F08-e2e-webkit"
+     ]
     },
     {
      "id": "F08.03",
      "text": "Добави „Замени“, предварителен преглед и „Върни оригинала“.",
-     "tests": []
+     "tests": [
+      "F08-e2e-chromium",
+      "F08-e2e-firefox",
+      "F08-e2e-webkit"
+     ]
     },
     {
      "id": "F08.04",
      "text": "Съхранявай избора като лична промяна.",
-     "tests": []
+     "tests": [
+      "F08-unit",
+      "F08-e2e-chromium",
+      "F08-e2e-firefox",
+      "F08-e2e-webkit"
+     ]
     },
     {
      "id": "F08.05",
      "text": "Обновявай пазаруване, липсващи продукти, хранителни стойности и цена само при налични данни.",
-     "tests": []
+     "tests": [
+      "F08-unit",
+      "F08-e2e-chromium",
+      "F08-e2e-firefox",
+      "F08-e2e-webkit"
+     ]
     },
     {
      "id": "F08.06",
      "text": "Изписвай предупреждение, ако инструкцията все още споменава стария продукт.",
-     "tests": []
+     "tests": [
+      "F08-unit",
+      "F08-e2e-chromium",
+      "F08-e2e-firefox",
+      "F08-e2e-webkit"
+     ]
     },
     {
      "id": "F08.07",
      "text": "Не променяй оригиналния текст.",
-     "tests": []
+     "tests": [
+      "F08-e2e-chromium",
+      "F08-e2e-firefox",
+      "F08-e2e-webkit"
+     ]
     },
     {
      "id": "F08.08",
      "text": "При липса на надежден заместител го кажи.",
-     "tests": []
+     "tests": [
+      "F08-unit",
+      "F08-e2e-chromium",
+      "F08-e2e-firefox",
+      "F08-e2e-webkit"
+     ]
     },
     {
      "id": "F08.09",
      "text": "Тествай различни техники, промяна на порции след замяна, обратна операция, избор с алерген, циклични замени и смяна на езика.",
-     "tests": []
+     "tests": [
+      "F08-unit",
+      "F08-e2e-chromium",
+      "F08-e2e-firefox",
+      "F08-e2e-webkit"
+     ]
     },
     {
      "id": "F08.10",
      "text": "Разграничи проверени записи от демонстрационни примери.",
-     "tests": []
+     "tests": [
+      "F08-unit",
+      "F08-e2e-chromium",
+      "F08-e2e-firefox",
+      "F08-e2e-webkit"
+     ]
     }
    ],
-   "tests": [],
+   "tests": [
+    {
+     "id": "F08-unit",
+     "title": "Справочник, техники, алергени, стъпки, избор и връщане, кръгови замени, порции, списък за пазаруване, „Какво имам“",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/swap.test.mjs tests/shopping-combine.test.mjs tests/shopping-merge.test.mjs tests/consent-inventory.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/swap.test.mjs",
+      "tools/c20/swap-lib.mjs",
+      "tests/shopping-combine.test.mjs",
+      "tests/shopping-merge.test.mjs",
+      "tests/consent-inventory.test.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F08-e2e-chromium",
+     "title": "17 стъпки със сглобения сайт в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f08-swaps.mjs chromium",
+     "expected": "17/17, код 0",
+     "inputs": [
+      "tools/c20/e2e/f08-swaps.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F08-e2e-firefox",
+     "title": "17 стъпки със сглобения сайт в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f08-swaps.mjs firefox",
+     "expected": "17/17, код 0",
+     "inputs": [
+      "tools/c20/e2e/f08-swaps.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F08-e2e-webkit",
+     "title": "17 стъпки със сглобения сайт в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f08-swaps.mjs webkit",
+     "expected": "17/17, код 0",
+     "inputs": [
+      "tools/c20/e2e/f08-swaps.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    }
+   ],
    "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "next": "Редактор преглежда предложенията по docs/SWAPS.md (сега няма нито едно „проверено“). F05 и F09 четат activeSwaps(recipeId): стойности и цена се преизчисляват само когато замяната има количество.",
+   "verified": null,
+   "surfaceNotes": {
+    "cms": "справочникът е файл в репото (src/lib/swap/swaps.json) с проверка в тестовете; екран в администрацията не е искан",
+    "android": "мобилният експорт е същият байт по байт",
+    "ios": "както Android",
+    "production": "качване само с отделно разрешение"
+   }
   },
   {
    "id": "F09",
@@ -2025,70 +2147,236 @@
    "title": "Произход и статус на рецептата",
    "stage": "B",
    "deps": [],
-   "status": "TODO",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Имаше три отделни бележки (статус, илюстративни снимки, превод) и нямаше къде да се запише истинска проба. Промяна в количествата след проба не личеше, а разликата между кадър и текст беше скрита сред съветите.",
+   "promise": "Блокът „За тази рецепта“ казва откъде е текстът, готвили ли сме го, кога е редактиран и как е преведен; предупрежденията за снимките остават винаги видими. В администрацията се записва истинска проба, а съществена промяна след нея иска нова.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "PASS",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/origin/index.ts",
+    "src/lib/origin/read.ts",
+    "src/lib/origin/view.ts",
+    "src/i18n/features/origin.ts",
+    "src/components/AboutRecipe.astro",
+    "src/styles/origin.css",
+    "src/views/RecipePage.astro",
+    "cms/migrations/009_trials.sql",
+    "cms/lib/origin-store.mjs",
+    "cms/lib/origin.mjs",
+    "cms/routes/origin.mjs",
+    "cms/public/origin.js",
+    "cms/public/editor.js",
+    "cms/app.mjs",
+    "cms/lib/rbac.mjs",
+    "cms/views/ui.mjs",
+    "cms/lib/recipes.mjs",
+    "cms/lib/publish.mjs",
+    "cms/lib/lifecycle.mjs"
+   ],
    "criteria": [
     {
      "id": "F16.01",
      "text": "Запази разграничението между publication, status, review, verified, reconstruction, incomplete, translation.status и translation.reviewed според актуалната схема.",
-     "tests": []
+     "tests": [
+      "F16-unit",
+      "F16-e2e-chromium",
+      "F16-e2e-firefox",
+      "F16-e2e-webkit"
+     ]
     },
     {
      "id": "F16.02",
      "text": "В този проект verified по източник не доказва реално приготвяне.",
-     "tests": []
+     "tests": [
+      "F16-unit",
+      "F16-cms",
+      "F16-e2e-chromium",
+      "F16-e2e-firefox",
+      "F16-e2e-webkit"
+     ]
     },
     {
      "id": "F16.03",
      "text": "Добави независим запис за действителна кулинарна проба с дата, версия и редакторско основание.",
-     "tests": []
+     "tests": [
+      "F16-cms",
+      "F16-cms-e2e",
+      "F16-states"
+     ]
     },
     {
      "id": "F16.04",
      "text": "При промяна на съществени количества или техника маркирай необходимостта от повторна проверка.",
-     "tests": []
+     "tests": [
+      "F16-unit",
+      "F16-cms",
+      "F16-cms-e2e",
+      "F16-states"
+     ]
     },
     {
      "id": "F16.05",
      "text": "Покажи кратко обяснение на произхода, последна съдържателна редакция, статус на превода, реално тестване и илюстративни AI кадри, когато е приложимо.",
-     "tests": []
+     "tests": [
+      "F16-unit",
+      "F16-states",
+      "F16-e2e-chromium",
+      "F16-e2e-firefox",
+      "F16-e2e-webkit"
+     ]
     },
     {
      "id": "F16.06",
      "text": "Не излагай вътрешни бележки, лични данни или непублични източници.",
-     "tests": []
+     "tests": [
+      "F16-unit",
+      "F16-cms",
+      "F16-states",
+      "F16-e2e-chromium",
+      "F16-e2e-firefox",
+      "F16-e2e-webkit"
+     ]
     },
     {
      "id": "F16.07",
      "text": "Поддържай сигнал за разлика между кадър и текст.",
-     "tests": []
+     "tests": [
+      "F16-unit",
+      "F16-cms",
+      "F16-cms-e2e",
+      "F16-states",
+      "F16-e2e-chromium",
+      "F16-e2e-firefox",
+      "F16-e2e-webkit"
+     ]
     },
     {
      "id": "F16.08",
      "text": "Използвай петте мексикански рецепти от PR #155 като регресионни случаи след проверка на текущото съдържание.",
-     "tests": []
+     "tests": [
+      "F16-unit",
+      "F16-e2e-chromium",
+      "F16-e2e-firefox",
+      "F16-e2e-webkit"
+     ]
     },
     {
      "id": "F16.09",
      "text": "Не присъждай награди или чужда сертификация.",
-     "tests": []
+     "tests": [
+      "F16-unit",
+      "F16-e2e-chromium",
+      "F16-e2e-firefox",
+      "F16-e2e-webkit"
+     ]
     }
    ],
-   "tests": [],
+   "tests": [
+    {
+     "id": "F16-unit",
+     "title": "Отпечатък на същественото, състояние на пробата, безопасен публичен запис, петте мексикански рецепти, целият каталог",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/origin.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/origin.test.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F16-cms",
+     "title": "Записване на проба, повторна проба, бележка за снимка, права, CSRF, журнал, кошче, публикуване, миграция 009 без 008 и с по-късна 008",
+     "kind": "cms",
+     "cmd": "CMS_TEST_IMAGE=recipes-cms:lenta-kuhni bash tools/run-cms-tests.sh cms/test/origin.test.mjs cms/test/rbac.test.mjs cms/test/ui-permissions.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "cms/test/origin.test.mjs",
+      "cms/test/rbac.test.mjs",
+      "cms/test/ui-permissions.test.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F16-e2e-chromium",
+     "title": "10 стъпки със сглобения сайт в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f16-origin.mjs chromium",
+     "expected": "10/10, код 0",
+     "inputs": [
+      "tools/c20/e2e/f16-origin.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F16-e2e-firefox",
+     "title": "10 стъпки със сглобения сайт в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f16-origin.mjs firefox",
+     "expected": "10/10, код 0",
+     "inputs": [
+      "tools/c20/e2e/f16-origin.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F16-e2e-webkit",
+     "title": "10 стъпки със сглобения сайт в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f16-origin.mjs webkit",
+     "expected": "10/10, код 0",
+     "inputs": [
+      "tools/c20/e2e/f16-origin.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F16-cms-e2e",
+     "title": "Редакторът в браузър: проба, промяна и „нужна е повторна проба“, потвърждение, оттегляне, бележка за снимка, списък, axe",
+     "kind": "e2e",
+     "cmd": "CMS_TEST_IMAGE=recipes-cms:lenta-kuhni bash tools/c20/f16-cms.sh",
+     "expected": "6/6, код 0",
+     "inputs": [
+      "tools/c20/f16-cms.sh",
+      "tools/c20/f16-cms-server.mjs",
+      "tools/c20/e2e/f16-cms.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F16-states",
+     "title": "Страницата при записани проби (тестови данни в отделен том): сготвена, уточнена, за повторна проба, повреден запис – в трите браузъра",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f16-states.sh all",
+     "expected": "6/6 във всеки браузър, код 0",
+     "inputs": [
+      "tools/c20/f16-states.sh",
+      "tools/c20/f16-fixture.mjs",
+      "tools/c20/e2e/f16-states.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    }
+   ],
    "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "next": "Първите истински проби се записват от редактор в администрацията; качване заедно (сайт и CMS) след разрешение.",
+   "verified": null,
+   "surfaceNotes": {
+    "cms": "проверено с тестовете на сървъра и с истински вход в редактора (Chromium, измислена рецепта)",
+    "android": "мобилният експорт не е променен",
+    "ios": "както Android",
+    "production": "качване само с отделно разрешение; сайтът и CMS се качват заедно (миграция 009)"
+   }
   },
   {
    "id": "F17",
@@ -2539,8 +2827,12 @@
    "id": "T03",
    "text": "Избери заместител и после го върни. Оригиналната рецепта в CMS, мобилния експорт и публичния HTML остава непроменена. Личният списък и стойностите се връщат коректно.",
    "status": "NOT_RUN",
-   "reason": "още не е изпълнен",
-   "tests": []
+   "reason": "Замяната, връщането, HTML, мобилният износ и списъкът са проверени (тестовете по-долу минават). Остава частта със стойностите: чака F05 и F09.",
+   "tests": [
+    "F08-e2e-chromium",
+    "F08-e2e-firefox",
+    "F08-e2e-webkit"
+   ]
   },
   {
    "id": "T04",

@@ -1,6 +1,7 @@
 // Редактор на рецепти: основни данни, съставки и стъпки с подреждане, снимки (качване, подреждане, изрязване), публикуване, ревизии.
 import { api, ApiError, toast, confirmDialog, promptDialog, el } from '/admin/assets/admin.js';
 import { mountGallery } from '/admin/assets/gallery.js';
+import { originSection } from '/admin/assets/origin.js';
 
 const P = JSON.parse(document.getElementById('page-data').textContent);
 const root = document.getElementById('editor-root');
@@ -575,6 +576,7 @@ async function saveNow({ quiet = false } = {}) {
     const r = await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}`, { method: 'PUT', json: { data: S.d, body: S.body, expectedMtime: S.docMtime } });
     S.mtime = S.docMtime = r.mtime; done?.();
     if (edits === at) { S.dirty = false; clearDraft(); clearAuto(); } else stashDraft(); // писано по време на записа – остава незаписано
+    document.dispatchEvent(new Event('recipe:saved'));
     S.blockers = r.publishBlockers; if (S.d.publication === 'published' || S.siteState === 'live') S.siteState = 'pending';
     S.revisions = (await api(`/admin/api/recipes/${encodeURIComponent(S.slug)}/revisions`, { method: 'GET' })).revisions; sidePanel();
     if (!quiet) toast(r.warnings?.length ? 'Запазено. ' + r.warnings.map((w) => w.msg).join(' ') : 'Запазено.');
@@ -631,7 +633,8 @@ async function restore(rev) {
 // ---------- Сглобяване на страницата ----------
 const main = el('div', { id: 'ed-main' }, errBox);
 if (P.building) main.append(el('div', { class: 'notice warn', role: 'status' }, 'В момента тече публикуване на сайта – записът е временно заключен.'));
-const sections = [basics(), ingredients(), steps(), photos(), advice()];
+const sections = [basics(), ingredients(), steps(), photos(), advice(),
+  originSection({ slug: S.slug, isNew: S.isNew, canWrite: CAN.write, isDirty: () => S.dirty, photoLabel: (f) => S.d.photos[f]?.caption || f, thumb: (f) => thumbUrl(f) })];
 if (CAN.write) main.append(...sections);
 else main.append(el('div', { class: 'notice', role: 'status' }, 'Само за преглед: ролята ви не позволява редакция на рецептата.'), el('fieldset', { class: 'ro', disabled: true }, ...sections));
 const bar = el('div', { class: 'sticky-bar' },

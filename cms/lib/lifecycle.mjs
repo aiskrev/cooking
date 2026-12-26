@@ -12,6 +12,7 @@ import {
 import { readRegistry, writeRegistry } from './cuisine-store.mjs';
 import { setRecipeCuisines } from './cuisines.mjs';
 import { clearWorkflow, rowOf } from './workflow.mjs';
+import { moveOrigin, dropOrigin } from './origin.mjs';
 import { moveSync } from './util.mjs';
 import { currentRelease, currentManifest, metaOf, siteState } from './publish.mjs';
 import { readTranslation } from './translations.mjs';
@@ -68,6 +69,7 @@ export function trashRecipe(ctx, slug, { userId = null, email = 'admin' } = {}) 
       clearWorkflow(ctx, slug);
       ctx.db.run('DELETE FROM recipe_autosaves WHERE slug = ?', slug);
     });
+    moveOrigin(ctx, slug, id); // записите за проба чакат в кошчето заедно с рецептата
     if (reg?.assignments?.[slug]) { delete reg.assignments[slug]; writeRegistry(ctx, reg); }
   } catch (e) {
     moveSync(dest, path.join(ctx.config.contentDir, slug)); // нищо не се губи: връща се на мястото си
@@ -133,6 +135,7 @@ export function restoreRecipe(ctx, id, { userId = null, email = 'admin', newSlug
       const ok = note.cuisines.filter((cid) => reg.cuisines.some((c) => c.id === cid && c.status === 'active'));
       if (ok.length) { reg.assignments[slug] = ok; writeRegistry(ctx, reg); }
     }
+    moveOrigin(ctx, id, slug);
     recordRevision(ctx, slug, 'trash-restore', d, body, userId);
   } catch (e) {
     return fail('Рецептата е върната, но не всичко е възстановено: ' + e.message, { slug });
@@ -158,6 +161,7 @@ export function purgeRecipe(ctx, id, { confirm, email = 'admin' } = {}) {
     fs.rmSync(p, { force: true }); removed.push(m.file);
   }
   fs.rmSync(dir, { recursive: true, force: true });
+  dropOrigin(ctx, id);
   if (!slugs(ctx).includes(ent.slug) && !listTrashedRecipes(ctx).some((o) => o.slug === ent.slug)) ctx.db.run('DELETE FROM recipe_revisions WHERE slug = ?', ent.slug);
   ctx.audit(email, 'recipe.purge', ent.slug, { id, originalsRemoved: removed.length, originalsKept: kept.length }, null);
   return { ok: true, originalsRemoved: removed.length, originalsKept: kept.length, note: 'Резервните копия, направени преди изтриването, още съдържат рецептата според политиката им за пазене.' };

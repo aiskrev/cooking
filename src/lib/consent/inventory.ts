@@ -64,6 +64,10 @@ export const inventory: StorageItem[] = [
     purpose: { bg: 'Последните предложения от „Изненадай ме“, за да не се повтарят (до 40 рецепти).', en: 'The latest suggestions from “Surprise me”, so that they do not repeat (up to 40 recipes).' },
     duration: untilCleared,
     when: { bg: 'Когато поискате предложение от „Изненадай ме“', en: 'When you ask “Surprise me” for a suggestion' },
+    name: 'recipe-swaps:*', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Помни кои продукти сте заменили в рецептата. Отделен запис за всяка рецепта; ако сте влезли в профил, името съдържа номера му.', en: 'Remembers which ingredients you swapped in the recipe. One entry per recipe; if you are signed in, the name contains your account number.' },
+    duration: { bg: 'Докато върнете оригинала или изтриете данните в браузъра', en: 'Until you restore the original or clear the browser data' },
+    when: { bg: 'Когато замените продукт в рецепта', en: 'When you swap an ingredient in a recipe' },
   },
   {
     name: 'pantry', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,

@@ -1,0 +1,54 @@
+---
+// „За тази рецепта“: статус, произход, проба в кухня, последна редакция и превод в един сгъваем блок. Предупрежденията за снимките
+// и за машинния превод остават винаги видими над него; алергените са на мястото си в края на рецептата.
+import type { Recipe } from '../lib/recipes';
+import type { OriginView } from '../lib/origin/view';
+import { formatDate, t, type Locale } from '../i18n';
+import { tOrigin } from '../i18n/features/origin';
+import '../styles/origin.css';
+interface Props { locale: Locale; recipe: Recipe; other?: Recipe; view: OriginView }
+const { locale, recipe, other, view } = Astro.props;
+const bg = recipe.bg, tr = recipe.translation ?? other?.translation;
+const T = (key: string, params?: Record<string, string | number>) => tOrigin(locale, key as never, params).replace('г..', 'г.'); // датата завършва с „г.“ – без втора точка в края
+const day = (d: Date) => formatDate(locale, d);
+const state = bg.review ? t(locale, `status.${bg.status}` as never) : T(`state.${bg.status}`);
+// Обяснението идва от самата рецепта, когато я има; рецепта с посочен източник не се нарича „възстановена по снимките“
+const why = bg.status === 'verified' ? [T('text.verified')]
+  : view.origin.length ? [...view.origin, ...(bg.review && !view.origin.some((s) => /ориентировъчни|approximate/i.test(s)) ? [T('text.pending')] : [])]
+  : bg.review || bg.status === 'incomplete' ? [t(locale, `status.${bg.status}.text` as never)] : [];
+const s = view.trial;
+const list = new Intl.ListFormat(locale === 'bg' ? 'bg' : 'en-GB', { type: 'conjunction' });
+const trial = s.kind === 'none' ? T('trial.none') : T(`trial.${s.kind}`, {
+  date: day(new Date(s.trial.on + 'T00:00:00Z')), portions: tOrigin.n(locale, 'portions', s.trial.servings),
+  ...(s.kind === 'stale' ? { parts: list.format(s.changed.map((p) => T(`part.${p}`))) } : {}),
+});
+const translation = tr ? [T(tr.reviewed ? 'tr.reviewed' : 'tr.ai'), tr.updated && T('tr.date', { date: day(tr.updated) })].filter(Boolean).join(' ') : T('tr.none');
+const rows = [
+  { k: 'origin', h: T('row.origin'), t: why.join(' ') },
+  { k: 'trial', h: T('row.trial'), t: trial },
+  { k: 'edited', h: T('row.edited'), t: view.everEdited ? day(view.edited) : T('edited.never', { date: day(view.edited) }) },
+  { k: 'translation', h: T('row.translation'), t: translation },
+  { k: 'photos', h: T('row.photos'), t: view.photoNotes.join(' ') },
+].filter((r) => r.t);
+---
+<div class="notice about" data-about data-pagefind-ignore>
+  {bg.illustrative && (
+    <div class="about-note illustrative" role="note">
+      <strong>{t(locale, 'recipe.illustrative')}</strong>
+      <p>{t(locale, 'recipe.illustrativeText')}</p>
+    </div>
+  )}
+  {view.diffs.length > 0 && (
+    <div class="about-note" role="note" data-photo-diff>
+      <strong>{T('diff.title')}</strong>
+      {view.diffs.map((x) => <p>{x.photo?.caption && `${T('diff.photo', { caption: x.photo.caption.replace(/\.$/, '') })} `}{x.text}</p>)}
+    </div>
+  )}
+  {recipe.translation && !recipe.translation.reviewed && <p class="about-note small-notice" role="note">{t(locale, 'recipe.translationNote')}</p>}
+  <details class="about-more">
+    <summary><span>{T('title')}</span><span class="about-state">{state}</span></summary>
+    <dl>
+      {rows.map((r) => <div data-about-row={r.k} {...(r.k === 'trial' ? { 'data-trial': s.kind } : {})}><dt>{r.h}</dt><dd>{r.t}</dd></div>)}
+    </dl>
+  </details>
+</div>

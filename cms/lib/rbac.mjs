@@ -82,6 +82,8 @@ export const ROUTES = [
   R('*', /^\/admin\/api\/backups(\/.*)?$/, 'backup.create'),
   // справки и SEO проверка (само четене)
   R('GET', /^\/admin\/(reports|seo|translations)$/, 'recipes.read'),
+  // кулинарни проби: списъкът; записът е по рецепта (/admin/api/recipes/<адрес>/trials|photo-notes) и е recipes.write
+  R('GET', /^\/admin\/trials$/, 'recipes.read'),
   // дубликати на снимки
   R('GET', /^\/admin\/duplicates$/, 'media.read'),
   R('GET', /^\/admin\/api\/duplicates$/, 'media.read'),

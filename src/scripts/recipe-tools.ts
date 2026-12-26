@@ -3,10 +3,16 @@ import { tc, locale } from '../i18n/client';
 import { tShop } from '../i18n/features/shopping';
 import { ingredientLine, type Ing } from '../i18n/ingredients';
 import { confirmOn } from './confirm';
+import { swapLine } from '../lib/swap/line';
 import { base, getChecks, getServings, recipeId, root, setServings } from './recipe-state';
+import { activeSwaps, swapsReady } from './swap-store';
 
 type IngData = { titles: Record<string, string | undefined>; lines: Record<string, Ing[] | undefined> };
 const ingData: IngData | null = (() => { try { return JSON.parse(document.getElementById('ing-data')?.textContent || 'null'); } catch { return null; } })();
+
+/** Общият списък за пазаруване с данните на тази рецепта – ползва го и „Замени“ */
+let api: Promise<typeof import('../lib/shopping/store-api')> | null = null;
+export let shop: () => Promise<typeof import('../lib/shopping/store-api')> = () => import('../lib/shopping/store-api');
 
 if (root) {
   const ings = [...root.querySelectorAll<HTMLElement>('[data-ing]')];
@@ -21,10 +27,12 @@ if (root) {
   const render = () => {
     const servings = getServings(), k = servings / base;
     const changed: HTMLElement[] = [];
+    const swaps = new Map(activeSwaps(recipeId).map((x) => [x.i, x]));
     ings.forEach((li, idx) => {
-      const ing = mine[idx];
-      if (!ing || !ing.s) return;
-      const text = li.querySelector<HTMLElement>('.ing-text')!, line = ingredientLine(locale, ing, k);
+      const ing = mine[idx], swap = swaps.get(idx);
+      if (!ing || (!ing.s && !swap && !li.classList.contains('is-swapped'))) return;
+      li.classList.toggle('is-swapped', !!swap);
+      const text = li.querySelector<HTMLElement>('.ing-text')!, line = swap ? swapLine(locale, swap, ing, servings, base) : ingredientLine(locale, ing, k);
       if (text.textContent === line) return;
       text.textContent = line;
       changed.push(text);
@@ -38,6 +46,8 @@ if (root) {
   root.querySelector('[data-plus]')?.addEventListener('click', () => setServings(getServings() + 1));
   reset?.addEventListener('click', () => setServings(base));
   document.addEventListener('recipe:scaled', render);
+  document.addEventListener('recipe:swapped', render);
+  void swapsReady.then(render);
 
   // Избрани (отметнатите) или всички съставки – по индекс, за да може същият избор да се запише и на двата езика
   const selected = () => {
@@ -57,8 +67,7 @@ if (root) {
   });
   // ---------- списък за пазаруване ----------
   // Общата логика се зарежда чак при нужда: страницата на рецептата не я чака.
-  let api: Promise<typeof import('../lib/shopping/store-api')> | null = null;
-  const shop = () => (api ??= import('../lib/shopping/store-api').then((m) => {
+  shop = () => (api ??= import('../lib/shopping/store-api').then((m) => {
     if (ingData) m.knowRecipe({ id: recipeId, servings: base, titles: { ...ingData.titles, [locale]: ingData.titles[locale] ?? (document.querySelector('h1')?.textContent ?? recipeId).trim() }, lines: ingData.lines });
     return m;
   }).catch((e) => { api = null; throw e; }));

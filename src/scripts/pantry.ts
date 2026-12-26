@@ -6,11 +6,14 @@ import { ingredientLine } from '../i18n/ingredients';
 import type { KitchenIndex } from '../lib/kitchen/index-build';
 import { addItems, DEFAULT_IGNORED, findRecipes, MAX_ITEMS, splitList, STAPLES, suggest, suggestions, translateItems, type Group, type Hit } from '../lib/kitchen/pantry';
 import { fold } from '../lib/kitchen/words';
+import { tSwap } from '../i18n/features/swap';
+import { withSwaps } from '../lib/swap/index';
 import { MAX_SERVINGS } from '../lib/shopping/entry';
 import { addToList, recipeData } from '../lib/shopping/store-api';
 import { confirmOn } from './confirm';
 import { keepDel, keepGet, keepSet } from './keep';
 import { loadKitchen } from './kitchen-data';
+import { activeSwaps, swapsReady } from './swap-store';
 
 const root = document.querySelector<HTMLElement>('[data-pantry]')!;
 const $ = <T extends HTMLElement = HTMLElement>(s: string) => root.querySelector<T>(s)!;
@@ -111,7 +114,8 @@ function sender(h: Hit): HTMLElement {
     note.textContent = x('loading'); box.replaceChildren(note);
     let data; try { data = await recipeData(h.recipe.i); } catch { note.textContent = x('offline'); box.append(button(x('retry'), () => { void load(); }, 'btn small secondary')); return; }
     note.textContent = '';
-    let servings = data.servings; const lines = data.lines[locale] ?? data.lines.bg ?? [];
+    let servings = data.servings; const lines = [...(data.lines[locale] ?? data.lines.bg ?? [])];
+    for (const s of activeSwaps(h.recipe.i)) if (!s.rest && lines[s.i]?.n === s.from[locale]) lines[s.i] = { n: s.to[locale], s: s.a !== undefined, ...(s.a !== undefined ? { a: (s.a * data.servings) / s.base, u: locale === 'bg' ? s.u : s.eu } : {}) };
     const rows = [...h.missing.map((g) => ({ g, on: true })), ...h.unsure.map((g) => ({ g, on: false }))].flatMap(({ g, on }) => g.pos.map((pos) => ({ pos, cb: el('input', { type: 'checkbox', className: 'ing-check', checked: on }), text: el('span'), on })));
     const out = el('output', { className: 'pan-portions' }), paint = () => { out.textContent = tPantry.n(locale, 'portions', servings); less.disabled = servings <= 1; more.disabled = servings >= MAX_SERVINGS; for (const r of rows) r.text.textContent = ingredientLine(locale, lines[r.pos], servings / data.servings); };
     const less = button('−', () => { servings--; paint(); }, 'round-btn', x('less')), more = button('+', () => { servings++; paint(); }, 'round-btn', x('morePortions'));
@@ -129,10 +133,11 @@ function sender(h: Hit): HTMLElement {
   void load(); return box;
 }
 function card(h: Hit): HTMLLIElement {
-  const r = h.recipe, img = r.im && el('img', { src: r.im[0], width: r.im[1], height: r.im[2], alt: '', loading: 'lazy', decoding: 'async' });
+  const r = h.recipe, swapped = activeSwaps(r.i), img = r.im && el('img', { src: r.im[0], width: r.im[1], height: r.im[2], alt: '', loading: 'lazy', decoding: 'async' });
   const [why, whyBox] = toggle(x('why'), x('why.for', { title: r.n }), () => whyList(h)), send = h.missing.length + h.unsure.length > 0 ? toggle(x(h.missing.length ? 'toList' : 'toList.some'), `${x(h.missing.length ? 'toList' : 'toList.some')}: ${r.n}`, () => sender(h)) : null;
   const li = el('li', { className: 'pan-card' }, img ? el('div', { className: 'pan-img' }, img) : null, el('div', { className: 'pan-body' },
     el('h3', {}, el('a', { href: r.u, textContent: r.n })), el('p', { className: 'muted small', textContent: `${r.c} · ${duration(r.m)}` }),
+    swapped.length ? el('p', { className: 'muted small', textContent: tSwap(locale, 'pantry', { list: swapped.map((s) => tSwap(locale, 'mine.item', { to: s.to[locale], from: s.from[locale] })).join(', ') }) }) : null,
     line('is-yes', x('yes'), h.found), line('is-maybe', x('maybe'), h.unsure), h.missing.length ? line('is-no', x('no'), h.missing) : el('p', { className: 'pan-line', textContent: x('allThere') }),
     el('p', { className: 'muted small', textContent: [x('score', { yes: h.found.length, total: h.total }), h.skipped.length ? x('score.skip', { list: h.skipped.join(', ') }) : ''].filter(Boolean).join(' ') }),
     el('div', { className: 'pan-actions' }, send?.[0], why), send?.[1], whyBox));
@@ -153,9 +158,12 @@ remember.addEventListener('change', () => { if (remember.checked) say(x(save() ?
 $('[data-reset]').addEventListener('click', () => { setEditing(-1); input.value = ''; change([], x('resetDone'), true); input.focus(); });
 undoBtn.addEventListener('click', () => { if (undo) { setEditing(-1); change(undo, ''); input.focus(); } });
 
+// Личните замени (F08) важат и тук: търси се новият продукт
+let raw: KitchenIndex | null = null;
+document.addEventListener('recipe:swapped', () => { if (raw) { ix = withSwaps(raw, locale, activeSwaps); paintResults(); } });
 async function load(): Promise<void> {
   retry.hidden = true; paintResults();
-  try { ix = await loadKitchen(); pool = suggestions(ix); } catch { retry.hidden = false; message.hidden = true; say(x('fail')); return; }
+  try { [raw] = await Promise.all([loadKitchen(), swapsReady]); ix = withSwaps(raw, locale, activeSwaps); pool = suggestions(ix); } catch { retry.hidden = false; message.hidden = true; say(x('fail')); return; }
   if (status.textContent === x('fail')) say('');
   // запазеното на другия език се превежда по самите рецепти; без връзка остава, както е написано
   if (saved && saved.l !== locale && items.length) { try { const from = await fetch(`/${saved.l}/kitchen.json`).then((r) => (r.ok ? (r.json() as Promise<KitchenIndex>) : Promise.reject(new Error(String(r.status))))); items = translateItems(items, from, ix); save(); paintChips(); } catch { /* */ } }
