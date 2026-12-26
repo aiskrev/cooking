@@ -11,7 +11,8 @@ const open = async (u = '/bg/') => { await t.go(u); if (/tursene|search/.test(u)
 const mood = async (m, on = true) => { await loc(`.surprise input[value="${m}"]`).setChecked(on); await P().waitForTimeout(60); };
 const extra = async (s) => { await loc('#surprise-extra').fill(s); await P().waitForTimeout(550); };
 const recent = () => P().evaluate(() => JSON.parse(localStorage.getItem('surprise-recent') ?? '[]')), wipe = () => P().evaluate(() => localStorage.clear());
-const axe = async (n) => { await P().evaluate(AXE); eq(await P().evaluate(async () => (await axe.run('.surprise', { resultTypes: ['violations'] })).violations.map((v) => `${v.id}: ${v.nodes.slice(0, 2).map((x) => x.target).join(' | ')}`)), [], `axe ${n}`); };
+// картата се появява за 200 ms: контрастът се мери, след като анимацията свърши
+const axe = async (n) => { await P().evaluate(() => Promise.all([...document.querySelectorAll('.surprise-card')].flatMap((c) => c.getAnimations()).map((a) => a.finished.catch(() => {})))); await P().evaluate(AXE); eq(await P().evaluate(async () => (await axe.run('.surprise', { resultTypes: ['violations'] })).violations.map((v) => `${v.id}: ${v.nodes.slice(0, 2).map((x) => x.target).join(' | ')}`)), [], `axe ${n}`); };
 /** Обикаля предложенията; връща различните */
 const tour = async (n = 12) => { const seen = [await id()].filter(Boolean); for (let k = 0; k < n && seen.length && !(await loc('[data-next]').isDisabled()); k++) { await loc('[data-next]').click(); seen.push(await id()); } return seen; };
 let bg;
