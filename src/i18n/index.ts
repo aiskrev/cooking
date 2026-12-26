@@ -30,8 +30,8 @@ export const routeSegments = {
     pantry: 'what-i-have', menu: 'weekly-menu', plan: 'cooking-plan', worldmap: 'world-map', bgmap: 'map-of-bulgaria', seasons: 'seasonal-calendar', diary: 'cooking-diary', products: 'ingredients', techniques: 'techniques',
   },
 } as const;
-/** Лични и служебни страници: noindex и извън картата на сайта (вход, профил, модерация, любими) */
-export const privateRoutes: RouteKey[] = ['favorites', 'login', 'register', 'forgot', 'reset', 'verify', 'account', 'moderation', 'ebag', 'menu', 'plan', 'diary'];
+/** Лични и служебни страници: noindex и извън картата на сайта (вход, профил, модерация, любими, личен списък) */
+export const privateRoutes: RouteKey[] = ['favorites', 'shopping', 'login', 'register', 'forgot', 'reset', 'verify', 'account', 'moderation', 'ebag', 'menu', 'plan', 'diary'];
 export type RouteKey = keyof (typeof routeSegments)['bg'];
 
 /** /bg/ , /en/recipes/ , /en/recipes/<slug>/  – винаги с наклонена черта накрая (trailingSlash: 'always') */

@@ -7,7 +7,7 @@ import { INLINE_STYLES } from './src/lib/inline-styles.mjs';
 // Публичният адрес на сайта се задава при сборка: SITE_URL=https://recepti.вашдомейн.bg
 const site = (process.env.SITE_URL || 'http://localhost:8080').replace(/\/+$/, '');
 // Лични и служебни страници (същият списък като privateRoutes в src/i18n/index.ts)
-const PRIVATE = /^\/(bg|en)\/(lyubimi|favorites|vhod|sign-in|registratsia|register|zabravena-parola|forgot-password|nova-parola|reset-password|potvarzhdenie|verify-email|profil|account|moderatsia|moderation|ebag-kolichka|ebag-cart|sedmichno-menyu|weekly-menu|plan-za-gotvene|cooking-plan|dnevnik|cooking-diary)\/$/;
+const PRIVATE = /^\/(bg|en)\/(lyubimi|favorites|spisak|shopping-list|vhod|sign-in|registratsia|register|zabravena-parola|forgot-password|nova-parola|reset-password|potvarzhdenie|verify-email|profil|account|moderatsia|moderation|ebag-kolichka|ebag-cart|sedmichno-menyu|weekly-menu|plan-za-gotvene|cooking-plan|dnevnik|cooking-diary)\/$/;
 
 export default defineConfig({
   site,
@@ -22,7 +22,7 @@ export default defineConfig({
   image: { service: { entrypoint: './src/lib/watermark/astro-service.mjs', config: { webp: { quality: 72, effort: 5 }, avif: { quality: 45, effort: 4 } } } },
   compressHTML: true,
   // В карта на сайта: всички публикувани страници и на двата езика (/bg/…, /en/…). Не влизат: корен „/“ (само пренасочване),
-  // „Любими“ (/bg/lyubimi/, /en/favorites/ – лични, noindex), страниците на профила (вход, регистрация, нова парола, потвърждаване,
+  // „Любими“ и „Списък“ (/bg/lyubimi/, /bg/spisak/ – лични, noindex), страниците на профила (вход, регистрация, нова парола, потвърждаване,
   // профил, модерация – noindex) и 404. Връзките между езиците са в <head> (hreflang), само за реални двойки.
   integrations: [
     sitemap({
