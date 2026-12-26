@@ -1,0 +1,13 @@
+---
+// Вход към седмичното меню от началната, любимите и списъка за пазаруване
+import { href, type Locale } from '../i18n';
+import { tMenu } from '../i18n/features/menu';
+interface Props { locale: Locale; place: 'home' | 'favorites' | 'shopping' }
+const { locale, place } = Astro.props;
+---
+<p class:list={['menu-link', place === 'home' && 'wrap']} data-menu-link><a href={href(locale, 'menu')}>{tMenu(locale, `link.${place}`)}</a></p>
+<style>
+  .menu-link { margin-block: 0.25rem 0; }
+  .menu-link a { display: inline-flex; align-items: center; min-height: 44px; }
+  @media print { .menu-link { display: none; } }
+</style>

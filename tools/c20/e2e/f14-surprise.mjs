@@ -48,8 +48,14 @@ await t.step('„Запази“ ползва съществуващите лю�
   await loc('[data-save]').click(); eq(await P().evaluate(() => JSON.parse(localStorage.getItem('favorites'))), []); await loc('[data-save]').click(); await t.go('/bg/lyubimi/'); await loc(`[data-slug="${i}"]`).first().waitFor();
 });
 await t.step('„Добави в менюто“ се вижда само когато функцията е налична', async () => {
-  await open(); eq(await loc('[data-to-menu]').isVisible(), false); await P().evaluate(() => { document.documentElement.setAttribute('data-menu-add', ''); document.addEventListener('menu:add', (e) => { window.got = e.detail; }); });
-  await loc('[data-next]').click(); await loc('[data-to-menu]').click(); eq(await P().evaluate(() => window.got), { id: await id() });
+  await open(); await P().evaluate(() => document.documentElement.removeAttribute('data-menu-add')); await loc('[data-next]').click(); eq(await loc('[data-to-menu]').isVisible(), false);
+  await P().evaluate(() => document.documentElement.setAttribute('data-menu-add', '')); await loc('[data-next]').click(); ok(await loc('[data-to-menu]').isVisible());
+});
+await t.step('„Добави в менюто“: ден и хранене, рецептата остава в седмичното меню; прозорецът под него не се затваря', async () => {
+  await wipe(); await open(); const r = await id(); await loc('[data-to-menu]').click(); const box = loc('dialog[data-mn-adder]'); await box.waitFor();
+  const day = await box.locator('select[name="day"] option').nth(2).getAttribute('value'); await box.locator('select[name="day"]').selectOption(day); await box.locator('select[name="meal"]').selectOption('lunch'); await box.locator('input[name="people"]').fill('5'); await box.locator('button[type="submit"]').click();
+  await box.locator('[role="status"]', { hasText: 'Добавено в менюто' }).waitFor(); eq(await P().evaluate((k) => JSON.parse(localStorage.getItem('week-menu')).slots[k], `${day}.lunch`), { r, n: 5 });
+  await P().keyboard.press('Escape'); await box.waitFor({ state: 'detached' }); eq(await loc('.surprise').evaluate((d) => d.open), true); eq(await P().evaluate(() => document.activeElement?.hasAttribute('data-to-menu')), true);
 });
 await t.step('клавиатура: отваряне, избор, Esc връща фокуса на бутона', async () => {
   await t.go('/bg/'); await loc('[data-surprise-open] button').focus(); await P().keyboard.press('Enter'); await card().waitFor(); eq(await P().evaluate(() => document.activeElement?.id), 'surprise-title');

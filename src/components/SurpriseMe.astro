@@ -1,6 +1,7 @@
 ---
 // „Изненадай ме“: бутон и прозорец. Рецептите се зареждат чак при отваряне (src/scripts/surprise-open.ts → surprise.ts).
 import { t, type Locale } from '../i18n';
+import MenuAdd from './MenuAdd.astro';
 import { tSurprise } from '../i18n/features/surprise';
 import { MOODS } from '../lib/search/surprise.ts';
 import { searchCuisines } from '../lib/search/index-build';
@@ -10,6 +11,7 @@ interface Props { locale: Locale; place: 'home' | 'search' }
 const { locale, place } = Astro.props;
 const cuisines = await searchCuisines(locale);
 ---
+<MenuAdd />
 <p class:list={['surprise-open', place === 'home' && 'wrap']} data-surprise-open hidden><button class="btn secondary" type="button" aria-haspopup="dialog">{tSurprise(locale, 'open')}</button></p>
 <dialog class="surprise" data-surprise data-fail={tSurprise(locale, 'fail')} data-traditional={t(locale, 'collection.traditional.name')} aria-labelledby="surprise-title">
   <div class="surprise-head"><h2 id="surprise-title" tabindex="-1">{tSurprise(locale, 'title')}</h2><button class="btn secondary small" type="button" data-close>{tSurprise(locale, 'close')}</button></div>

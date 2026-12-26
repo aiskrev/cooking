@@ -60,6 +60,12 @@ export const inventory: StorageItem[] = [
     when: { bg: 'Когато отворите режим „готвене“ в рецепта', en: 'When you open cooking mode in a recipe' },
   },
   {
+    name: 'week-menu', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Вашето седмично меню: кои рецепти, за кой ден и хранене и за колко души.', en: 'Your weekly menu: which recipes, for which day and meal, and for how many people.' },
+    duration: { bg: 'Дните, по-стари от 120 дни, се махат; иначе докато изтриете данните в браузъра', en: 'Days older than 120 days are removed; otherwise until you clear the browser data' },
+    when: { bg: 'Когато добавите или промените нещо в менюто', en: 'When you add or change something in the menu' },
+  },
+  {
     name: 'surprise-recent', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
     purpose: { bg: 'Последните предложения от „Изненадай ме“, за да не се повтарят (до 40 рецепти).', en: 'The latest suggestions from “Surprise me”, so that they do not repeat (up to 40 recipes).' },
     duration: untilCleared,

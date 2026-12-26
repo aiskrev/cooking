@@ -5,6 +5,7 @@ import { getRecipes } from '../lib/recipes';
 import { te } from '../i18n/ebag';
 import { ebagEnabled } from '../lib/features';
 import PantryLink from '../components/PantryLink.astro';
+import MenuLink from '../components/MenuLink.astro';
 import Cost from '../components/Cost.astro';
 import { tShop } from '../i18n/features/shopping';
 import '../styles/shopping.css';
@@ -53,6 +54,7 @@ const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) :
       <p class="empty" data-empty hidden>{t(locale, 'shopping.empty')}</p>
     </div>
     <PantryLink locale={locale} place="shopping" />
+    <MenuLink locale={locale} place="shopping" />
     <noscript><p>{t(locale, 'shopping.noscript')}</p></noscript>
   </div>
 </Base>

@@ -5,11 +5,13 @@ import type { Locale } from '../i18n';
 import { tCook } from '../i18n/features/cook';
 import PantryLink from './PantryLink.astro';
 import SurpriseMe from './SurpriseMe.astro';
+import MenuLink from './MenuLink.astro';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 ---
 <PantryLink locale={locale} place="home" />
 <SurpriseMe locale={locale} place="home" />
+<MenuLink locale={locale} place="home" />
 <section class="wrap home-kitchen" aria-labelledby="h-resume" data-home-resume hidden>
   <div class="notice">
     <h2 id="h-resume" class="home-kitchen-title">{tCook(locale, 'home.title')}</h2>
