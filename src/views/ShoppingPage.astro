@@ -7,7 +7,7 @@ const { locale } = Astro.props;
 // Кои рецепти имат публикуван превод на английски – за правилните връзки в списъка
 const translated = locale === 'en' ? (await getRecipes('en')).map((r) => r.id) : [];
 ---
-<Base locale={locale} title={t(locale, 'shopping.title')} description={t(locale, 'shopping.description')} alt={{ bg: href('bg', 'shopping'), en: href('en', 'shopping') }}>
+<Base locale={locale} title={t(locale, 'shopping.title')} description={t(locale, 'shopping.description')} noindex alt={{ bg: href('bg', 'shopping'), en: href('en', 'shopping') }}>
   <div class="wrap">
     <div class="page-head">
       <h1>{t(locale, 'shopping.title')}</h1>

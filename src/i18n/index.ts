@@ -28,8 +28,8 @@ export const routeSegments = {
     account: 'account', moderation: 'moderation', privacy: 'privacy', cookies: 'cookies', bgxmas: 'bulgarian-christmas-table', intlxmas: 'international-christmas-table', app: 'app',
   },
 } as const;
-/** Лични и служебни страници: noindex и извън картата на сайта (вход, профил, модерация, любими) */
-export const privateRoutes: RouteKey[] = ['favorites', 'login', 'register', 'forgot', 'reset', 'verify', 'account', 'moderation'];
+/** Лични и служебни страници: noindex и извън картата на сайта (вход, профил, модерация, любими, личен списък) */
+export const privateRoutes: RouteKey[] = ['favorites', 'shopping', 'login', 'register', 'forgot', 'reset', 'verify', 'account', 'moderation'];
 export type RouteKey = keyof (typeof routeSegments)['bg'];
 
 /** /bg/ , /en/recipes/ , /en/recipes/<slug>/  – винаги с наклонена черта накрая (trailingSlash: 'always') */
