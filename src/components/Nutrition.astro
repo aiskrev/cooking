@@ -1,0 +1,19 @@
+---
+// „Хранителна стойност“ (F05): сгъваем блок под продуктите. Числата се смятат в браузъра от данните в страницата (порции и замени);
+// без JavaScript блокът не се показва. Не влиза в структурираните данни, докато съпоставките не са потвърдени от редактор.
+import type { Locale } from '../i18n';
+import { tNutri } from '../i18n/features/nutrition';
+import { pageNutrition } from '../lib/nutrition/view';
+import type { Recipe } from '../lib/recipes';
+import { jsonForScript } from '../lib/text';
+import '../styles/panel.css';
+interface Props { locale: Locale; recipe: Recipe; other?: Recipe }
+const { locale, recipe, other } = Astro.props;
+const data = await pageNutrition(locale, recipe, other);
+---
+<details class="panel" data-nutri data-pagefind-ignore hidden>
+  <summary>{tNutri(locale, 'title')}</summary>
+  <div class="panel-body" data-nutri-body></div>
+</details>
+<script type="application/json" id="nutrition-data" set:html={jsonForScript(data)} />
+<script>import '../scripts/nutrition';</script>

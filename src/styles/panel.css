@@ -1,0 +1,20 @@
+/* Сгъваемите блокове под продуктите: „Хранителна стойност“ (F05) и „Себестойност“ (F09) */
+.panel { margin: 1rem 0 0; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface); }
+.panel[hidden] { display: none; }
+.panel > summary { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; min-height: 48px; padding: 0 1rem; cursor: pointer; list-style: none; }
+.panel > summary::-webkit-details-marker { display: none; }
+.panel > summary::after { content: '▾'; color: var(--muted); }
+.panel[open] > summary::after { transform: rotate(180deg); }
+.panel > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.panel-body { padding: 0 1rem 1rem; overflow-wrap: anywhere; }
+.panel-body h3 { margin: 1rem 0 0.35rem; font-size: 1rem; }
+.panel-body p { margin: 0.5rem 0; }
+.panel-body ul { margin: 0.35rem 0; padding-left: 1.1rem; }
+.panel-body table { width: 100%; margin: 0.5rem 0; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: var(--fs-sm); }
+.panel-body th, .panel-body td { padding: 0.4rem 0.25rem; border-bottom: 1px solid var(--line); text-align: right; font-weight: 400; vertical-align: top; overflow-wrap: normal; }
+.panel-body th:first-child { text-align: left; }
+.panel-body thead th { color: var(--copper); }
+.panel-body td { white-space: nowrap; }
+.panel-warn { padding-left: 0.7rem; border-left: 2px solid var(--copper); }
+.panel-notes { font-size: var(--fs-sm); color: var(--muted); }
+@media print { .panel:not([open]) { display: none; } }
