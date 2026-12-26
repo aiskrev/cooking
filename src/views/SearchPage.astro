@@ -1,24 +1,34 @@
 ---
 import Base from '../layouts/Base.astro';
 import { href, t, type Locale } from '../i18n';
+import { tSearch } from '../i18n/features/search';
+import { searchCuisines } from '../lib/search/index-build';
+import { jsonForScript } from '../lib/text';
+import '../styles/search.css';
 import PantryLink from '../components/PantryLink.astro';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag'] as const;
+const cuisines = await searchCuisines(locale); // за да се познават „италианска“, „по японски“ още преди данните за рецептите
 ---
 <Base locale={locale} title={t(locale, 'search.title')} description={t(locale, 'search.description')} alt={{ bg: href('bg', 'search'), en: href('en', 'search') }}>
   <div class="wrap">
     <div class="page-head">
       <h1>{t(locale, 'search.title')}</h1>
-      <p>{t(locale, 'search.lead')}</p>
+      <p>{tSearch(locale, 'lead')}</p>
     </div>
     <form class="search-form" role="search" action={href(locale, 'search')} method="get" data-search-form>
       <label for="q">{t(locale, 'search.label')}</label>
-      <input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder={t(locale, 'search.placeholder')} />
+      <input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" maxlength="200" placeholder={tSearch(locale, 'placeholder')} />
       <button class="btn" type="submit">{t(locale, 'search.button')}</button>
       <button class="btn secondary" type="button" id="search-clear" hidden>{t(locale, 'search.clear')}</button>
     </form>
     <PantryLink locale={locale} place="search" />
+    <div class="search-terms" id="search-terms" hidden>
+      <h2 class="search-terms-title" id="search-terms-title">{tSearch(locale, 'chips')}</h2>
+      <ul class="search-chips" id="search-chips" aria-labelledby="search-terms-title"></ul>
+    </div>
+    <div class="search-asks" id="search-asks" hidden></div>
     <details class="filters-panel" id="filters-panel" open>
       <summary><span>{t(locale, 'search.filters')}</span> <span class="filters-count" id="filters-count"></span></summary>
     <fieldset class="search-filters" id="search-filters">
@@ -34,177 +44,13 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
     </details>
     <p class="muted search-status" id="search-status" role="status" aria-live="polite"></p>
     <p class="notice" id="search-without" role="note" hidden></p>
+    <div class="notice search-zero" id="search-zero" hidden></div>
     <ol class="results" id="search-results"></ol>
+    <script is:inline type="application/json" id="search-cuisines" set:html={jsonForScript(cuisines)} />
     <noscript><p set:html={t(locale, 'search.noscript', { recipes: href(locale, 'recipes'), categories: href(locale, 'categories') })} /></noscript>
   </div>
 </Base>
 
 <script>
-  import { tc, locale } from '../i18n/client';
-  import { termLabel } from '../i18n';
-  import { parseWithout } from '../lib/allergens.mjs';
-  import { flip } from '../scripts/flip';
-  const form = document.querySelector<HTMLFormElement>('[data-search-form]')!;
-  const input = form.querySelector<HTMLInputElement>('#q')!;
-  const clearBtn = document.getElementById('search-clear') as HTMLButtonElement;
-  const box = document.getElementById('search-filters') as HTMLFieldSetElement;
-  const panel = document.getElementById('filters-panel') as HTMLDetailsElement;
-  const countEl = document.getElementById('filters-count')!;
-  // На широк екран филтрите са отворени; на телефон са сгънати под „Филтри“, за да не избутват резултатите.
-  // Състоянието преди скрипта е в CSS (.filters-panel), за да не подскача страницата.
-  panel.open = window.matchMedia('(min-width: 48rem)').matches;
-  panel.dataset.ready = '';
-  const resetBtn = document.getElementById('filters-reset') as HTMLButtonElement;
-  const selects = [...box.querySelectorAll<HTMLSelectElement>('select[data-filter]')];
-  const status = document.getElementById('search-status')!;
-  const list = document.getElementById('search-results')!;
-  const withoutNote = document.getElementById('search-without')!;
-  const PAGE = 30;
-  const TIME_ORDER = ['search.time.1', 'search.time.2', 'search.time.3', 'search.time.4'].map((k) => tc(k as any));
-
-  let pagefind: any = null;
-  let allFilters: Record<string, Record<string, number>> = {};
-  let timer: number | undefined;
-  let seq = 0; // отхвърля закъснели отговори
-
-  async function load() {
-    if (pagefind) return pagefind;
-    try {
-      const url = '/pagefind/pagefind.js';
-      pagefind = await import(/* @vite-ignore */ url);
-      // Отделен индекс за всеки език: български заявки търсят в българския текст, английски – в английския
-      await pagefind.options({ baseUrl: '/', language: locale });
-      // Индексът на филтрите се зарежда отделно – без това първото търсене връща празни филтри.
-      allFilters = await pagefind.filters();
-    } catch {
-      pagefind = null;
-      status.textContent = tc('search.unavailable');
-      list.dataset.ready = '';
-    }
-    return pagefind;
-  }
-
-  // Само <mark> и текст от откъса; всичко останало се игнорира.
-  function excerptNodes(html: string): Node[] {
-    const doc = new DOMParser().parseFromString(html, 'text/html');
-    const out: Node[] = [];
-    doc.body.childNodes.forEach((n) => {
-      if (n.nodeType === Node.TEXT_NODE) out.push(document.createTextNode(n.textContent ?? ''));
-      else if ((n as Element).tagName === 'MARK') {
-        const m = document.createElement('mark');
-        m.textContent = n.textContent;
-        out.push(m);
-      } else out.push(document.createTextNode(n.textContent ?? ''));
-    });
-    return out;
-  }
-
-  const activeFilters = () => Object.fromEntries(selects.filter((s) => s.value).map((s) => [s.dataset.filter!, s.value]));
-
-  /** Попълва падащите списъкове с налични стойности и брой рецепти; запазва избора. */
-  function fillFilters(avail: Record<string, Record<string, number>>, keep: Record<string, string>) {
-    for (const s of selects) {
-      const name = s.dataset.filter!;
-      const own = avail[name] && Object.keys(avail[name]).length ? avail[name] : allFilters[name] ?? {};
-      const values = Object.entries(own).filter(([, n]) => n > 0);
-      if (name === 'time') values.sort((a, b) => TIME_ORDER.indexOf(a[0]) - TIME_ORDER.indexOf(b[0]));
-      else values.sort((a, b) => a[0].localeCompare(b[0], locale));
-      const cur = keep[name] ?? '';
-      s.replaceChildren(new Option(tc('search.filter.any'), ''));
-      for (const [v, n] of values) s.add(new Option(`${v} (${n})`, v));
-      if (cur && !values.some(([v]) => v === cur)) s.add(new Option(cur, cur)); // избор без резултати остава видим
-      s.value = cur;
-      s.closest('.search-filter')!.toggleAttribute('hidden', values.length === 0 && !cur);
-    }
-  }
-
-  function syncUrl(q: string, f: Record<string, string>) {
-    const p = new URLSearchParams();
-    if (q) p.set('q', q);
-    for (const [k, v] of Object.entries(f)) p.set(k, v);
-    const qs = p.toString();
-    history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
-  }
-
-  function card(d: any) {
-    const li = document.createElement('li');
-    li.className = 'result';
-    li.dataset.url = d.url;
-    // Рамка като в Photo.astro
-    const media = document.createElement('span'), photo = document.createElement('span');
-    media.className = 'result-media frame frame-card'; media.dataset.frame = 'card';
-    photo.className = 'photo';
-    media.append(photo);
-    const img = document.createElement('img');
-    img.alt = '';
-    img.width = 96; img.height = 96;
-    img.loading = 'lazy';
-    if (d.meta?.image) img.src = d.meta.image; else media.hidden = true;
-    photo.append(img);
-    const body = document.createElement('div');
-    const h = document.createElement('h2');
-    const a = document.createElement('a');
-    a.href = d.url;
-    a.textContent = d.meta?.title ?? d.url;
-    h.appendChild(a);
-    const facts = [d.meta?.category, d.meta?.time, d.meta?.difficulty].filter(Boolean);
-    body.append(h);
-    if (facts.length) {
-      const m = document.createElement('p');
-      m.className = 'result-meta';
-      m.textContent = facts.join(' · ');
-      body.append(m);
-    }
-    if (d.excerpt) {
-      const p = document.createElement('p');
-      p.append(...excerptNodes(d.excerpt));
-      body.append(p);
-    }
-    li.append(media, body);
-    return li;
-  }
-
-  async function run(opts: { sync?: boolean } = {}) {
-    const q = input.value.trim();
-    const f = activeFilters();
-    clearBtn.hidden = !q;
-    if (opts.sync !== false) syncUrl(q, f);
-    const my = ++seq;
-    const pf = await load();
-    if (!pf) return;
-    status.textContent = tc('search.loading');
-    // Без дума – азбучен списък по заглавие; с дума – по значимост. Филтрите се прилагат и в двата случая.
-    // „без глутен“ не се търси като думи: рецептите с посочен или разпознат алерген се скриват.
-    const { rest, without } = parseWithout(q);
-    const filters = without.length ? { ...f, not: { any: without.map((allergen) => ({ allergen })) } } : f;
-    const res = await pf.search(rest || null, { filters, ...(rest ? {} : { sort: { title: 'asc' } }) });
-    if (my !== seq) return;
-    const active = Object.keys(f).length;
-    countEl.textContent = active ? `(${active})` : '';
-    if (active) panel.open = true; // избраните филтри (напр. от споделен адрес) винаги се виждат
-    fillFilters(res.filters ?? {}, f);
-    const total = res.results.length;
-    const data = await Promise.all(res.results.slice(0, PAGE).map((r: any) => r.data()));
-    if (my !== seq) return;
-    flip(() => list.querySelectorAll<HTMLElement>(':scope > li'), (li) => li.dataset.url!, () => list.replaceChildren(...data.map(card)));
-    list.dataset.ready = '';
-    withoutNote.hidden = !without.length;
-    withoutNote.textContent = without.length ? tc('search.without', { names: without.map((a) => termLabel(locale, 'allergen', a) ?? a).join(', ').toLocaleLowerCase(locale) }) : '';
-    if (!total) status.textContent = Object.keys(f).length ? tc('search.none.filters') : q ? tc('search.none', { q }) : tc('search.browse');
-    else status.textContent = total > PAGE ? tc('search.showing', { shown: PAGE, n: total }) : tc('search.found', { n: total });
-  }
-
-  form.addEventListener('submit', (e) => { e.preventDefault(); run(); });
-  input.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(run, 250); });
-  clearBtn.addEventListener('click', () => { input.value = ''; run(); input.focus(); });
-  for (const s of selects) s.addEventListener('change', () => run());
-  resetBtn.addEventListener('click', () => { for (const s of selects) s.value = ''; run(); });
-
-  // Начално състояние от адреса (споделяне на връзка): ?q=…&category=…&difficulty=…
-  const params = new URLSearchParams(location.search);
-  const initial = params.get('q') ?? '';
-  for (const s of selects) { const v = params.get(s.dataset.filter!); if (v) { s.add(new Option(v, v)); s.value = v; } }
-  if (initial) input.value = initial;
-  // Страницата показва филтрите и пълния списък веднага щом индексът е наличен.
-  run({ sync: false });
+  import '../scripts/search-page';
 </script>
