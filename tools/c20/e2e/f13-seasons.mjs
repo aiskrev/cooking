@@ -74,6 +74,16 @@ await t.step('320–1440 px, светла и тъмна тема, намален
   }
   await P().setViewportSize({ width: 390, height: 844 }); await at('2026-12-26T10:00:00Z', '/bg/'); await home().scrollIntoViewIfNeeded(); await P().clock.runFor(3000); await t.shot('mobile');
 });
+await t.step('без проблясване и разместване: при остарял (кеширан) HTML периодът е сменен още при четенето на страницата', async () => {
+  await P().addInitScript(() => {
+    window.__first = null; window.__cls = 0;
+    // първият миг, в който след раздела вече има съдържание: още преди модулите и преди зареждането да е приключило
+    new MutationObserver((_, o) => { const s = document.querySelector('.season-home'); if (s?.nextElementSibling) { window.__first = [document.readyState, s.querySelector('[data-season-for]:not([hidden]) h2')?.textContent]; o.disconnect(); } }).observe(document, { childList: true, subtree: true });
+    try { new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput && e.sources?.some((x) => x.node?.closest?.('.season-home'))) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); } catch {}
+  });
+  await at('2027-07-01T08:00:00Z', '/bg/'); eq(await P().evaluate(() => window.__first), ['loading', 'Лятна трапеза']);
+  await home().scrollIntoViewIfNeeded(); await P().waitForTimeout(500); eq(await P().evaluate(() => window.__cls), 0);
+});
 await t.step('без JavaScript: един смислен период на началната и целият календар', async () => {
   const b = await P().context().browser(); const c = b ? await b.newContext({ javaScriptEnabled: false, viewport: { width: 390, height: 844 } }) : null;
   const own = c ?? (await (await import('playwright'))[BROWSER].launchPersistentContext(fs.mkdtempSync('/tmp/nojs-'), { javaScriptEnabled: false }));
