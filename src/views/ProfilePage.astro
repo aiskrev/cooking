@@ -1,4 +1,5 @@
 ---
+import { tDiary } from '../i18n/features/diary';
 // Личен профил (noindex): преглед, любими, сготвени, оценки, коментари, списък за пазаруване, настройки.
 // Страницата е статична; данните идват от /api/account/* само след вход. Публични профили няма.
 import Base from '../layouts/Base.astro';
@@ -58,6 +59,7 @@ const sections = [
 
       <section id="sgotveni" class="profile-sec" data-sec aria-labelledby="h-sgotveni" hidden>
         <h2 id="h-sgotveni">{t(locale, 'profile.cooked')}</h2>
+        <p class="small"><a href={href(locale, 'diary')}>{tDiary(locale, 'link')}</a></p>
         <p class="muted" data-empty hidden>{t(locale, 'profile.empty.cooked')}</p>
         <ol class="plist" data-list></ol>
         <button type="button" class="btn small secondary" data-more hidden>{t(locale, 'profile.more')}</button>

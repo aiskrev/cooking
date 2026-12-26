@@ -375,7 +375,6 @@ export const bg = {
   'recipe.cookedAgain': 'Сготвих я отново',
   'recipe.cookedRate': 'Оценете рецептата',
   'recipe.cookedAddNote': 'Добави бележка',
-  'recipe.cookedSignIn': 'Влезте в профила си, за да пазите история на сготвеното.',
   'recipe.share': 'Сподели',
   'recipe.shareCopied': 'Връзката е копирана.',
   'recipe.shareFail': 'Копирайте адреса от адресната лента на браузъра.',

@@ -1,5 +1,7 @@
 // Действия на влезлите посетители: любими, история „Сготвих“, оценки, коментари, жалби – и модерация от модератори/администратори.
 // Всяка заявка се проверява на сървъра: кой е потребителят, дали записът е негов (без чужди идентификатори → 404), роля за модерацията.
+import { randomUUID } from 'node:crypto';
+import { deleteRow } from './diary.mjs';
 import { sha256 } from './crypto.mjs';
 import { allow, isPublished, isBlocked, moderate, dismissReports, STATUS_BG } from './community.mjs';
 import { actorOfUser } from './members.mjs';
@@ -68,9 +70,10 @@ export function addCookEvent(ctx, userId, slug, body = {}) {
   if (v.error) return { status: 400, error: v.error };
   if (!allow(ctx, 'cook:' + userId, 30, 3600e3)) return { status: 429, error: 'Твърде много заявки.' };
   const t = Date.now();
-  const id = ctx.db.run('INSERT INTO cook_events (user_id, recipe_slug, cooked_at, servings, note, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)',
-    userId, slug, v.value.cookedAt ?? t, v.value.servings ?? null, v.value.note ?? null, t, t).id;
-  return { ok: true, id };
+  const uid = randomUUID();
+  const id = ctx.db.run('INSERT INTO cook_events (user_id, uid, recipe_slug, cooked_at, servings, note, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
+    userId, uid, slug, v.value.cookedAt ?? t, v.value.servings ?? null, v.value.note ?? null, t, t).id;
+  return { ok: true, id, uid };
 }
 
 export function updateCookEvent(ctx, userId, id, body = {}) {
@@ -81,14 +84,16 @@ export function updateCookEvent(ctx, userId, id, body = {}) {
   const sets = [], args = [];
   if ('servings' in v.value) { sets.push('servings = ?'); args.push(v.value.servings); }
   if ('note' in v.value) { sets.push('note = ?'); args.push(v.value.note); }
-  if ('cookedAt' in v.value) { sets.push('cooked_at = ?'); args.push(v.value.cookedAt); }
+  if ('cookedAt' in v.value) { sets.push('cooked_at = ?', 'cooked_on = NULL'); args.push(v.value.cookedAt); }
   if (sets.length) ctx.db.run(`UPDATE cook_events SET ${sets.join(', ')}, updated_at = ? WHERE id = ? AND user_id = ?`, ...args, Date.now(), ev.id, userId);
   return { ok: true };
 }
 
 export function deleteCookEvent(ctx, userId, id) {
-  const r = ctx.db.run('DELETE FROM cook_events WHERE id = ? AND user_id = ?', Number(id), userId);
-  return r.changes ? { ok: true } : { status: 404, error: 'Записът не е намерен.' };
+  const row = ctx.db.get('SELECT id, uid FROM cook_events WHERE id = ? AND user_id = ?', Number(id), userId);
+  if (!row) return { status: 404, error: 'Записът не е намерен.' };
+  deleteRow(ctx, userId, row); // заедно със снимките от дневника
+  return { ok: true };
 }
 
 export function listCookEvents(ctx, userId, { page: p = 1, per = 20 } = {}) {

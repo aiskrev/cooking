@@ -43,7 +43,16 @@ test('всяка бисквитка, която кодът задава, е оп
   for (const [f, s] of code) if (/document\.cookie\s*=/.test(s)) assert.equal(f, 'src/lib/consent/manager.ts');
 });
 test('няма други начини за съхранение или проследяване', () => {
-  for (const [f, s] of code) assert.ok(!/indexedDB|serviceWorker\.register|caches\.open|sendBeacon|googletagmanager|google-analytics|connect\.facebook|doubleclick|hotjar|clarity\.ms/.test(s), f);
+  for (const [f, s] of code) assert.ok(!/serviceWorker\.register|caches\.open|sendBeacon|googletagmanager|google-analytics|connect\.facebook|doubleclick|hotjar|clarity\.ms/.test(s), f);
+});
+// IndexedDB е позволено само за снимките в личния дневник; всяка отворена база трябва да е описана
+test('IndexedDB: само описаните бази, само на едно място', () => {
+  for (const [f, s] of code) if (/indexedDB\s*\./.test(s)) {
+    assert.equal(f, 'src/scripts/diary-photos.ts', f);
+    const names = [...s.matchAll(/indexedDB\.open\(\s*'([^']+)'/g)].map((m) => m[1]);
+    assert.equal(names.length, s.match(/indexedDB\s*\./g).length, `${f}: името на базата трябва да е изписано`);
+    for (const name of names) assert.ok(known('indexedDB', name), `${f}: „${name}“ липсва в inventory.ts`);
+  }
 });
 test('премахнатите записи не се създават и се изтриват', () => {
   for (const r of retired) assert.ok(!known(r.kind, r.name), r.name);

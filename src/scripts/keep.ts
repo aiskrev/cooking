@@ -15,6 +15,13 @@ export function keepGet<T = unknown>(name: string, sub?: string): T | undefined 
   try { return JSON.parse(raw) as T; } catch { return undefined; }
 }
 
+/** Непрочетеният низ – за да се отличи повреден запис от липсващ */
+export function keepRaw(name: string): string | undefined {
+  let raw: string | null | undefined;
+  try { raw = localStorage.getItem(name); } catch { /* без съхранение */ }
+  return memory.get(name) ?? raw ?? undefined;
+}
+
 /** true – записано е в браузъра; false – само до затваряне на страницата */
 export function keepSet(name: string, sub: string | undefined, value: unknown): boolean {
   const k = full(name, sub), raw = JSON.stringify(value);

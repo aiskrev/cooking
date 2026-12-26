@@ -1,6 +1,7 @@
 import { tc, tnc, intl, num, hrefc } from '../i18n/client';
-import { api, getMe, localFavorites, setLocalFavorites, ApiError } from './account';
+import { api, getMe, hasSessionHint, localFavorites, setLocalFavorites, ApiError } from './account';
 import { confirmOn, paintCounts } from './confirm';
+import { getServings } from './recipe-state';
 // Оценки, коментари, „Сготвих“, любими и „Сподели“ на страницата на рецепта.
 // Четенето е за всички. Оценки, коментари, сигнали и история „Сготвих“ – само за влезли (коментари и оценки – с потвърден имейл).
 // Любими: за гости – в браузъра (както досега); за влезли – в профила (оптимистично, с връщане при грешка).
@@ -220,10 +221,10 @@ function renderCooked(c: Cooked) {
 }
 
 const actionsStatus = () => document.querySelector<HTMLElement>('[data-actions-status]');
-function say(text: string, link?: { href: string; label: string }) {
+function say(text: string, ...links: { href: string; label: string }[]) {
   const s = actionsStatus(); if (!s) return;
   s.replaceChildren(text);
-  if (link) { const a = document.createElement('a'); a.href = link.href; a.textContent = link.label; s.append(' ', a); }
+  for (const link of links) { const a = document.createElement('a'); a.href = link.href; a.textContent = link.label; s.append(' ', a); }
 }
 
 async function load() {
@@ -276,19 +277,30 @@ form?.addEventListener('submit', async (e) => {
 });
 
 document.querySelectorAll<HTMLButtonElement>('[data-cooked-toggle]').forEach((b) => b.addEventListener('click', async () => {
-  if (!me().signedIn) { say(tc('recipe.cookedSignIn'), { href: loginHref(''), label: tc('community.signIn') }); return; }
   b.disabled = true;
   try {
+    // без профил записът отива в личния дневник в този браузър (F17); кодът му се зарежда чак сега
+    if (!me().signedIn && !(hasSessionHint() && (await getMe()).user)) {
+      const r = await (await import('./diary-quick')).recordGuest(slug, recipeTitle(), getServings());
+      b.setAttribute('aria-pressed', 'true'); b.textContent = tc('recipe.cookedAgain'); confirmOn(b); say(r.text, r.link); return;
+    }
     await getMe();
-    const r = await api(`/api/account/recipes/${slug}/cooked`, 'POST', {});
+    const r = await api(`/api/account/recipes/${slug}/cooked`, 'POST', { servings: getServings() });
     if (state) state.cooked = r.cooked;
     renderCooked(r.cooked);
     confirmOn(b);
     // кратко потвърждение + предложение за оценка
-    say(tc('recipe.cookedSaved'), me().verified && !state?.rating.mine ? { href: '#ocenki', label: tc('recipe.cookedRate') } : { href: `${hrefc('account')}#sgotveni`, label: tc('recipe.cookedAddNote') });
+    say(tc('recipe.cookedSaved'), ...(me().verified && !state?.rating.mine ? [{ href: '#ocenki', label: tc('recipe.cookedRate') }] : []), { href: `${hrefc('diary')}#e-${r.uid}`, label: tc('recipe.cookedAddNote') });
   } catch (e) { say(msg(e)); }
   finally { b.disabled = false; }
 }));
+
+// краят на режим „Готвене“ (F04) предлага запис в дневника
+const recipeTitle = () => document.querySelector('h1')?.textContent?.trim() || slug;
+document.addEventListener('cook:finished', (e) => {
+  const d = (e as CustomEvent<{ id: string; servings: number }>).detail, box = actionsStatus();
+  if (box) void import('./diary-quick').then((m) => m.offer(box, d.id, recipeTitle(), d.servings));
+});
 
 // ---------- Любими ----------
 function paintFav() {

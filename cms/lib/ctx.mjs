@@ -5,7 +5,7 @@ import { openDb, migrate } from './db.mjs';
 import { loadSecret, hmac } from './crypto.mjs';
 
 export function createContext() {
-  for (const d of [config.dataDir, paths.originals, paths.thumbs, paths.trash, paths.logs, paths.backups]) fs.mkdirSync(d, { recursive: true });
+  for (const d of [config.dataDir, paths.originals, paths.diary, paths.thumbs, paths.trash, paths.logs, paths.backups]) fs.mkdirSync(d, { recursive: true });
   const secret = loadSecret(paths.secret);
   const db = openDb(paths.db);
   const applied = migrate(db);

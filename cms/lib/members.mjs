@@ -1,6 +1,7 @@
 // Профили на посетителите: регистрация, потвърждаване на имейл, вход/изход, сесии, нова парола, настройки, изтриване и износ на данни.
 // Без собствена криптография: Argon2id (@node-rs/argon2) за паролите, node:crypto за случайните кодове и хешовете.
 // Отговорите не разкриват дали даден имейл е регистриран (регистрация, забравена парола, вход).
+import { exportDiary, purgeDiary, removeUserFiles } from './diary.mjs';
 import { hashPassword, verifyPassword, validatePassword, lockedUntil, recordFailure, clearFailures } from './auth.mjs';
 import { sha256, randomToken } from './crypto.mjs';
 import { allow } from './community.mjs';
@@ -153,6 +154,7 @@ export const destroyUserSessions = (ctx, userId, exceptSid = null) => ctx.db.run
 export const sessionCount = (ctx, userId) => ctx.db.get('SELECT COUNT(*) AS n FROM user_sessions WHERE user_id = ?', userId).n;
 
 export function purgeMembers(ctx) {
+  purgeDiary(ctx);
   const t = Date.now();
   ctx.db.run('DELETE FROM ebag_oauth_states WHERE expires_at < ?', t);
   ctx.db.run('DELETE FROM ebag_applies WHERE created_at < ?', t - 86400e3);
@@ -249,6 +251,7 @@ export async function deleteAccount(ctx, user, { password, ip, beforeDelete }) {
     // оценки, любими, история, сесии и кодове се изтриват каскадно
     ctx.db.run('DELETE FROM users WHERE id = ?', u.id);
   });
+  removeUserFiles(ctx, u.id); // личните снимки от дневника; редовете са изтрити каскадно
   ctx.audit('system', 'user.deleted', String(u.id), null, ip);
   return { ok: true };
 }
@@ -260,6 +263,7 @@ export function exportData(ctx, user) {
     profile: publicUser(u),
     favorites: ctx.db.all('SELECT recipe_slug AS recipe, created_at AS createdAt FROM favorites WHERE user_id = ? ORDER BY created_at', u.id),
     cooked: ctx.db.all('SELECT recipe_slug AS recipe, cooked_at AS cookedAt, servings, note FROM cook_events WHERE user_id = ? ORDER BY cooked_at', u.id),
+    diary: exportDiary(ctx, u.id), // дневникът с оценките, бележките, колекциите и снимките (base64)
     ratings: ctx.db.all("SELECT recipe_slug AS recipe, score, created_at AS createdAt, updated_at AS updatedAt FROM ratings WHERE user_id = ?", u.id),
     comments: ctx.db.all("SELECT recipe_slug AS recipe, body, status, created_at AS createdAt, edited_at AS editedAt FROM comments WHERE user_id = ? AND status != 'deleted' ORDER BY created_at", u.id),
     reports: ctx.db.all('SELECT comment_id AS commentId, category, reason, created_at AS createdAt FROM comment_reports WHERE reporter_user_id = ?', u.id),

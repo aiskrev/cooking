@@ -1,5 +1,5 @@
 // Заглавка: „Вход“ за гости; за влезли – бутон с менюто на профила (разкриващ се списък: aria-expanded, Escape, клик извън менюто).
-import { tc, hrefc } from '../i18n/client';
+import { locale, tc, hrefc } from '../i18n/client';
 import { getMe, signOut, type Me } from './account';
 
 const link = document.querySelector<HTMLAnchorElement>('[data-account-link]');
@@ -35,6 +35,7 @@ function menuFor(me: Me) {
   add(tc('profile.title'), hrefc('account'));
   add(tc('profile.favorites'), hrefc('account') + '#lyubimi');
   add(tc('profile.cooked'), hrefc('account') + '#sgotveni');
+  add(locale === 'bg' ? 'Моят дневник' : 'My diary', hrefc('diary'));
   add(tc('profile.settings'), hrefc('account') + '#nastroyki');
   if (me.role === 'moderator' || me.role === 'admin') add(tc('account.moderation'), hrefc('moderation'));
   add(tc('account.signOut'), undefined, async () => { await signOut(); location.href = hrefc(); });
