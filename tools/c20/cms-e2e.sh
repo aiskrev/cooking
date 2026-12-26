@@ -2,7 +2,7 @@
 # Сценарий в браузър срещу изолирана администрация: bash tools/c20/cms-e2e.sh tools/c20/e2e/<сценарий>.mjs [chromium|firefox|webkit|all]
 # За всеки браузър – нов контейнер с временни данни (копие на малкия набор и сглобения сайт от тома), случайна парола и без отворен порт към хоста.
 set -euo pipefail; . "$(dirname "$0")/env.sh"; SPEC="$1"; WHICH="${2:-chromium}"; [ "$WHICH" = all ] && WHICH="chromium firefox webkit"
-RUN="${C20_RUN:-$(date -u +%Y%m%dT%H%M%SZ)}"; NAME="$(basename "$SPEC" .mjs)"; OUT="$C20_ROOT/reports/cooking-20/$RUN/$NAME"; mkdir -p "$OUT"; CMS="c20-cms-$C20_TAG"; rc=0
+RUN="${C20_RUN:-$(date -u +%Y%m%dT%H%M%SZ)}"; NAME="$(basename "$SPEC" .mjs)"; OUT="$C20_ROOT/reports/cooking-20/$RUN/$NAME"; mkdir -p "$OUT"; CMS="c20-cms-$C20_TAG-$NAME-${WHICH%% *}-$$"; rc=0 # отделно име: няколко браузъра вървят едновременно
 GOT="$(docker run --rm -v "c20-dist-$C20_TAG:/d:ro" "$C20_IMG" cat /d/mark 2>/dev/null || true)"; [ "$GOT" = "$(code_mark)" ] || { echo "Сглобеният сайт е от друг код. Първо: bash tools/c20/build.sh mini"; exit 4; }
 trap 'docker rm -f "$CMS" >/dev/null 2>&1 || true' EXIT
 for b in $WHICH; do
