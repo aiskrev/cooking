@@ -5,6 +5,7 @@ import RecipeCard from '../components/RecipeCard.astro';
 import RecipeFeature from '../components/RecipeFeature.astro';
 import CategoryTiles from '../components/CategoryTiles.astro';
 import ChristmasTiles from '../components/discovery/ChristmasTiles.astro';
+import SeasonHome from '../components/SeasonHome.astro';
 import Photo from '../components/Photo.astro';
 import HomeHeroRecipe from '../components/HomeHeroRecipe.astro';
 import HomeKitchen from '../components/HomeKitchen.astro';
@@ -100,6 +101,8 @@ const jsonLd = {
       <div class="disc disc-part" data-christmas-tiles data-locale={locale} data-src={`${href(locale)}christmas-tables.json`}><ChristmasTiles locale={locale} tiles={xmasTiles} single /></div>
     </section>
   )}
+
+  <SeasonHome locale={locale} />
 
   {categories.length > 0 && (
     <section class="section wrap" aria-labelledby="h-cats">

@@ -1,0 +1,20 @@
+/* Сезонен календар (F13): разделът на началната и страницата. */
+.season-home [hidden], .season-year [hidden] { display: none !important; }
+.season-picks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 0 2rem; list-style: none; margin: 0; padding: 0; }
+.season-picks a { display: flex; flex-direction: column; justify-content: center; gap: 0.25rem; min-height: 4.5rem; padding: 0.9rem 0; border-top: 1px solid var(--line); color: var(--text); text-decoration: none; height: 100%; box-sizing: border-box; }
+.season-picks a:hover .season-pick-title { text-decoration: underline; text-underline-offset: 0.25em; }
+.season-pick-title { font-family: var(--font-head); font-size: 1.15rem; line-height: 1.3; }
+.season-pick-meta { font-size: var(--fs-sm); color: var(--muted); }
+.season-now { min-height: 44px; margin: 0 0 1.5rem; }
+.season-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 0 2rem; }
+.season-list a { display: flex; flex-direction: column; justify-content: center; gap: 0.15rem; min-height: 4rem; padding: 0.7rem 0.75rem; border-top: 1px solid var(--line); color: var(--text); text-decoration: none; height: 100%; box-sizing: border-box; }
+.season-list a[aria-current] { border-inline-start: 3px solid var(--accent); background: var(--surface-2); }
+.season-list a:hover .season-list-title { text-decoration: underline; text-underline-offset: 0.25em; }
+.season-list-title { font-family: var(--font-head); font-size: 1.15rem; }
+.season-list-when { font-size: var(--fs-sm); color: var(--muted); }
+.season-block { scroll-margin-top: 6rem; }
+.season-lead { margin: 0 0 0.5rem; max-width: 40rem; }
+.season-note { max-width: 46rem; margin: 0 0 1.5rem; }
+.season-sources { margin-top: 0.75rem; }
+.season-sources summary { min-height: 44px; display: inline-flex; align-items: center; cursor: pointer; }
+.season-sources a { overflow-wrap: anywhere; }

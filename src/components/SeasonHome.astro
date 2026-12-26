@@ -1,0 +1,35 @@
+---
+// „Сезонен календар“ на началната страница: един спокоен раздел за текущия период. Всички периоди са в HTML-а;
+// вграденият скрипт показва този за днешния ден в София (src/lib/seasons/switch-script.mjs). Без JavaScript – този от сглобяването.
+import '../styles/seasons.css';
+import { getSeasons } from '../lib/seasons/site';
+import { SEASON_SCRIPT } from '../lib/seasons/switch-script.mjs';
+import { tSeasons, type SeasonKey } from '../i18n/features/seasons';
+import { formatMinutes, href, type Locale } from '../i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { seasons, current, schedule } = await getSeasons(locale);
+const tx = (k: string) => tSeasons(locale, k as SeasonKey);
+---
+<section class="section wrap season-home" data-season-schedule={schedule} data-season-now={current} data-season-hide hidden={!current}>
+  {seasons.map(({ period, recipes }) => (
+    <div data-season-for={period.id} hidden={period.id !== current}>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">{tx('eyebrow')}</p>
+          <h2 class="h-display underlined">{tx(`${period.id}.title`)}</h2>
+          <p class="muted">{tx(`${period.id}.lead`)}</p>
+        </div>
+        <a class="more-link" href={`${href(locale, 'seasons')}#season-${period.id}`}>{tx('all')}</a>
+      </div>
+      {recipes.length > 0 && (
+        <ul class="season-picks">
+          {recipes.slice(0, 3).map((r) => (
+            <li><a href={href(locale, 'recipes', r.id)}><span class="season-pick-title">{r.data.title}</span><span class="season-pick-meta">{r.data.category} · {formatMinutes(locale, r.data.prepTime + r.data.cookTime + r.data.restTime)}</span></a></li>
+          ))}
+        </ul>
+      )}
+    </div>
+  ))}
+  <script is:inline set:html={SEASON_SCRIPT}></script>
+</section>
