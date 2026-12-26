@@ -360,3 +360,18 @@ dialog.cmdk { width: min(640px, 94vw); padding: 0; border-radius: 14px; }
 .rc-pick{position:absolute;top:.4rem;left:.4rem;background:rgba(255,255,255,.9);border-radius:6px;padding:.25rem .4rem;z-index:1}
 .rc-chk,.rt-chk{width:1.25rem;height:1.25rem}
 .pend-group{margin:.8rem 0}.pend-group h3{margin:.2rem 0}.pend-group ul{margin:.3rem 0 0 1.2rem}
+
+/* Контрол на качеството */
+.q-stat { text-decoration: none; color: var(--ink); display: grid; } .q-stat .n { font: 400 2rem/1.1 var(--font); }
+.q-run { margin: 1rem 0; } .q-run[hidden] { display: none; } .q-run progress { width: 100%; height: 10px; accent-color: var(--accent); margin: .25rem 0 .75rem; }
+.q-form { margin-top: 1rem; } .q-form fieldset { border: 1px solid var(--line); border-radius: var(--radius); margin: 0 0 .75rem; padding: .75rem 1rem; }
+.q-mods { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .1rem 1rem; }
+.q-filter { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 0 1rem; align-items: end; } .q-filter .field, .q-filter > .btn-row { margin-bottom: .75rem; min-width: 0; } .q-filter :is(input, select) { width: 100%; }
+.q-form .check, .q-filter label, .q-issues th { font-weight: 400; }
+.q-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; } .q-bar p { margin: 0; }
+.q-issues td { vertical-align: top; overflow-wrap: anywhere; } .q-issues td:nth-child(3) { min-width: 16rem; } .q-slug { overflow-wrap: anywhere; }
+.q-more summary { cursor: pointer; color: var(--muted); font-size: .85rem; min-height: 28px; } .q-more code { overflow-wrap: anywhere; font-size: .8rem; }
+@media (max-width: 720px) {
+  .q-issues table, .q-issues tbody, .q-issues tr, .q-issues td { display: block; } .q-issues thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .q-issues tr { padding: .75rem 0; border-bottom: 1px solid var(--line); } .q-issues td { border: 0; padding: .15rem 0; } .q-issues td:nth-child(3) { min-width: 0; } .q-issues td:first-child br { display: none; }
+}

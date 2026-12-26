@@ -65,12 +65,15 @@ export const checks = [
         const where = `съставки, група ${i.gi + 1}, ред ${i.ii + 1}`, unit = canonUnit(i.unit), row = [i.amount, i.unit, i.name].filter((x) => x !== undefined && x !== '').join(' ');
         if (i.unit && !unit) emit({ code: 'unknown-unit', severity: 'warning', certainty: 'proven', lang: 'bg', slug, locus: `${i.name}:${i.unit}`, cause: `Непозната мерна единица „${i.unit}“ при „${i.name}“`, evidence: `${where}: „${row}“; общият речник е src/lib/kitchen/units.ts`, expected: 'единица от общия речник, за да се преизчислява и събира в списъка за пазаруване', actual: `„${i.unit}“` });
         else if (i.unit && !(i.amount > 0)) emit({ code: 'unit-without-amount', severity: 'warning', certainty: 'proven', lang: 'bg', slug, locus: i.name, cause: `Единица без количество при „${i.name}“`, evidence: `${where}: „${row}“`, expected: 'число пред единицата или ред без единица', actual: `„${i.unit}“ без число` });
-        if (i.amount > 0 && unit && servings >= 1) {
+        // „300“ + „г кисело мляко“: единицата е останала в името и не се преизчислява и превежда
+        const glued = i.amount > 0 && !i.unit && /^(г|гр|кг|мл|л|с\. ?л\.|ч\. ?л\.)\s+(?=\S)/i.exec(i.name)?.[1];
+        if (glued) emit({ code: 'unit-in-name', severity: 'warning', certainty: 'proven', lang: 'bg', slug, locus: i.name, cause: `Мерната единица „${glued}“ е част от името на съставката`, evidence: `${where}: количество ${i.amount}, единица няма, име „${i.name}“`, expected: `единица „${glued}“ в своето поле`, actual: `име „${i.name}“` });
+        if (i.amount > 0 && unit && !glued && servings >= 1) {
           const per = i.amount * unit[1] / servings;
           if (per > LIMIT[unit[0]]) emit({ code: 'amount-outlier', severity: 'warning', certainty: 'suspect', lang: 'bg', slug, locus: i.name, cause: `Необичайно голямо количество „${i.name}“ за порция`, evidence: `${where}: „${row}“ за ${servings} порции`, expected: `най-много около ${LIMIT[unit[0]]} ${i.unit || 'бр.'} на порция`, actual: `${num(per)} на порция` });
         }
         const same = `${i.gi}|${i.name.toLowerCase().trim()}|${i.unit ?? ''}`;
-        if (i.name && seen.has(same)) emit({ code: 'duplicate-ingredient', severity: 'warning', certainty: 'suspect', lang: 'bg', slug, locus: i.name, cause: `„${i.name}“ е два пъти в една група`, evidence: `${where} и ред ${seen.get(same)}`, expected: 'един ред за продукт в групата', actual: 'два реда с еднаква единица' });
+        if (i.name && seen.has(same)) emit({ code: 'duplicate-ingredient', severity: 'info', certainty: 'suspect', lang: 'bg', slug, locus: i.name, cause: `„${i.name}“ е два пъти в една група`, evidence: `${where} и ред ${seen.get(same)}`, expected: 'един ред за продукт в групата', actual: 'два реда с еднаква единица' });
         seen.set(same, i.ii + 1);
       }
       if (servings > 24) emit({ code: 'servings-outlier', severity: 'info', certainty: 'suspect', lang: 'bg', slug, cause: 'Необичайно много порции', evidence: `servings: ${servings}`, expected: 'до 24 порции или бройката е наистина за парчета', actual: `${servings} порции` });

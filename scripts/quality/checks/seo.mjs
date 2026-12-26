@@ -49,7 +49,7 @@ export const checks = [
   {
     id: 'seo-head', module: 'seo', title: 'Заглавия, описания и споделяне', scope: 'global', needs: ['dist'],
     async run(ctx, emit) {
-      const s = await site(ctx), out = at(s, emit); let n = 0;
+      const s = await site(ctx), out = at(s, emit), short = new Map(); let n = 0;
       for (const [url, f] of s.pages) {
         const k = s.kind.get(url); if (k.cls === 'technical') continue; n++;
         const own = f.title.split(' | ')[0];
@@ -61,6 +61,7 @@ export const checks = [
         if (!k.index) continue;
         if (own.length > 75) out(url, { code: 'title-long', severity: 'info', certainty: 'suspect', cause: 'Дълго заглавие – вероятно ще се съкрати в резултатите', evidence: `„${own}“`, expected: 'до около 75 знака без името на сайта', actual: `${own.length} знака` });
         if (!f.description) out(url, { code: 'description-missing', severity: 'error', certainty: 'proven', cause: 'Няма описание', evidence: 'meta description е празно', expected: 'кратко описание на страницата', actual: 'няма' });
+        else if (f.description.length < 50 && k.cls === 'archive') short.set(`${k.lang}:${k.route}`, [...(short.get(`${k.lang}:${k.route}`) ?? []), url]); // общ шаблон: един проблем, не по един на етикет
         else if (f.description.length < 50) out(url, { code: 'description-short', severity: 'info', certainty: 'suspect', cause: 'Много кратко описание', evidence: `„${f.description}“`, expected: 'поне 50 знака', actual: `${f.description.length} знака` });
         if (f.words < 60 && k.cls !== 'search') out(url, { code: 'thin-page', severity: 'warning', certainty: 'suspect', cause: 'Почти празна страница', evidence: `${f.words} думи в основното съдържание`, expected: 'собствено полезно съдържание или noindex', actual: `${f.words} думи` });
         const no = ['title', 'description', 'url', 'image', 'image:width', 'image:height', 'type', 'locale'].filter((x) => !f.og[x]);
@@ -68,6 +69,7 @@ export const checks = [
         if (f.og.url && f.canonicals[0] && f.og.url !== f.canonicals[0]) out(url, { code: 'og-url', severity: 'warning', certainty: 'proven', cause: 'og:url е различен от canonical', evidence: `${f.og.url} ≠ ${f.canonicals[0]}`, expected: f.canonicals[0], actual: f.og.url });
         const img = pathOf(f.og.image); if (img && f.og.image.startsWith(s.origin) && !fs.existsSync(path.join(ctx.distDir, decodeURIComponent(img)))) out(url, { code: 'og-image-missing', severity: 'error', certainty: 'proven', cause: 'Снимката за споделяне липсва', evidence: f.og.image, expected: 'съществуващ файл', actual: 'няма такъв файл' });
       }
+      for (const urls of short.values()) out(urls[0], { code: 'description-short-template', severity: 'info', certainty: 'suspect', url: urls[0].split('/').slice(0, 3).join('/') + '/', cause: 'Шаблонът на архива дава много кратко описание', evidence: `„${s.pages.get(urls[0]).description}“: ${first(urls)}`, expected: 'поне 50 знака', actual: `${urls.length} страници` });
       for (const [what, get, sev] of [['title', (f) => f.title, 'warning'], ['description', (f) => f.description, 'warning']]) for (const [v, urls] of dupes(s, get)) {
         out(urls[0], { code: `${what}-duplicate`, severity: sev, certainty: 'proven', cause: what === 'title' ? 'Едно и също заглавие на няколко страници' : 'Едно и също описание на няколко страници', evidence: `„${v.slice(0, 120)}“: ${first(urls)}`, expected: 'различно за всяка страница', actual: `${urls.length} страници` });
       }

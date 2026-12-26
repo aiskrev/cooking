@@ -53,7 +53,8 @@ export function missingProducts(d) {
   (d.steps ?? []).forEach((s, i) => {
     const t = words(s?.text);
     t.forEach((w, k) => {
-      if (w.length < 3 || NOT_FOOD.test(w) || !ruled(w)) return;
+      // „не добавяйте бакпулвер“, „без масло“, „вместо сметана“ не са пропуснат продукт
+      if (w.length < 3 || NOT_FOOD.test(w) || t.slice(Math.max(0, k - 4), k).some((x) => /^(?:не|без|вместо|нито|като)$/.test(x)) || !ruled(w)) return;
       // „кисело мляко“, „черен пипер“: по-точното име е с думата преди
       const p = (k && ruled(`${t[k - 1]} ${w}`)) || ruled(w), f = familyOf.get(p.key);
       if (have.has(p.key) || (f !== undefined && fam.has(f)) || rawTokens.some((x) => x.startsWith(stem(w))) || out.has(p.key)) return;
@@ -67,6 +68,7 @@ export function missingProducts(d) {
 export function overlap(a, b) {
   const set = (s) => new Set(words(s).filter((w) => w.length > 3 && !WEAK.has(w)).map(stem)), x = set(a), y = set(b);
   if (!x.size || !y.size) return null;
-  let n = 0; for (const w of x) if (y.has(w)) n++;
+  // „картофи“ и „картофите“ имат основа с различна дължина: стига едната да е начало на другата
+  let n = 0; for (const w of x) if (y.has(w) || [...y].some((v) => v.startsWith(w) || w.startsWith(v))) n++;
   return n / Math.min(x.size, y.size);
 }

@@ -144,7 +144,7 @@ export async function runQuality({ contentDir = null, distDir = null, appDir = p
   if (old && !Object.keys(cache.pages).length) cache.pages = old.pages; if (old) cache.photos = { ...old.photos, ...cache.photos };
   ctx.stats.recipesChecked = ctx.changed?.size ?? 0;
   const issues = collect(found);
-  return { v: 1, mode: old ? 'changed' : 'full', startedAt: started, finishedAt: Date.now(), modules, deep, issues, coverage, metrics: ctx.metrics, stats: ctx.stats, summary: summary(issues), failed: coverage.filter((x) => x.status === 'failed').map((x) => x.id), cache };
+  return { v: 1, mode: old ? 'changed' : 'full', startedAt: started, finishedAt: Date.now(), modules, deep, issues, coverage, metrics: ctx.metrics, stats: ctx.stats, summary: summary(issues), hidden: ctx.items().filter((i) => !ctx.published().includes(i)).map((i) => i.slug), failed: coverage.filter((x) => x.status === 'failed').map((x) => x.id), cache };
 }
 
 /** Срещу файла с познатите: нови, стари и изчезнали. Изчезнало е само това, чиято проверка наистина е минала. */
@@ -152,9 +152,9 @@ export function againstBaseline(result, baseline) {
   const known = new Map(Object.entries(baseline?.known ?? {})), ran = new Set(result.coverage.filter((c) => c.status === 'ran').map((c) => c.id)), now = new Set(result.issues.map((i) => i.key));
   return { fresh: result.issues.filter((i) => !known.has(i.key)), known: result.issues.filter((i) => known.has(i.key)), gone: [...known].filter(([k, c]) => !now.has(k) && ran.has(c)).map(([k]) => k) };
 }
-/** Подреден и дребен: ключ → проверка. Добавя се към предишния само за минали проверки, за да може да се прави на части (съдържание, dist). */
+/** Файлът е в публичното хранилище: непубликуваните рецепти не влизат в него. Подреден и дребен: ключ → проверка. Добавя се към предишния само за минали проверки, за да може да се прави на части (съдържание, dist). */
 export function makeBaseline(result, prev = null, { utc = new Date().toISOString() } = {}) {
   const ran = new Set(result.coverage.filter((c) => c.status === 'ran').map((c) => c.id));
-  const known = Object.fromEntries([...Object.entries(prev?.known ?? {}).filter(([, c]) => !ran.has(c)), ...result.issues.map((i) => [i.key, i.check])].sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0)));
+  const known = Object.fromEntries([...Object.entries(prev?.known ?? {}).filter(([, c]) => !ran.has(c)), ...result.issues.filter((i) => !i.slug || !result.hidden.includes(i.slug)).map((i) => [i.key, i.check])].sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0)));
   return { _: 'Познатите отклонения. Обновява се с node scripts/quality/cli.mjs … --write-baseline; ново отклонение извън списъка се отчита като ново.', utc, known };
 }
