@@ -16,6 +16,9 @@ const EXACT = {
   'Невалидна заявка.': 'Invalid request.',
   'Заявката е от друг произход.': 'The request comes from a different origin.',
   'Очаква се JSON.': 'JSON is expected.',
+  'Няма такъв период.': 'There is no such period.',
+  'Въведете и двете дати във формата ММ-ДД (например 02-01), или оставете и двете празни.': 'Enter both dates as MM-DD (for example 02-01), or leave both empty.',
+  'Най-много 40 адреса в едно поле.': 'At most 40 addresses in one field.',
   'Невалиден JSON.': 'Invalid JSON.',
   'Рецептата не е намерена.': 'The recipe was not found.',
   'Проверката срещу автоматични съобщения не успя.': 'The anti-spam check failed.',
@@ -106,6 +109,7 @@ const EXACT = {
 
 // Съобщения с числа
 const PATTERNS = [
+  [/^Няма публикувана рецепта със снимка с адрес „(.+)“\.$/, (m) => `There is no published recipe with a photo at the address “${m[1]}”.`],
   [/^Паролата трябва да е поне (\d+) знака\.$/, (m) => `The password must be at least ${m[1]} characters long.`],
   [/^Действието не е позволено за коментар със статус „(.+)“\.$/, () => 'This action is not allowed for a comment with this status.'],
   [/^Името трябва да е между 2 и (\d+) знака\.$/, (m) => `The name must be between 2 and ${m[1]} characters.`],
