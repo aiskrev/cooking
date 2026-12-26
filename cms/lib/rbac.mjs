@@ -89,6 +89,9 @@ export const ROUTES = [
   // сезонен календар: прегледът е четене; ръчната корекция – като настройките на сайта
   R('GET', /^\/admin\/seasons$/, 'recipes.read'),
   R('POST', /^\/admin\/api\/seasons\/[a-z]+$/, 'settings.write'),
+  // кулинарни области: опашката е четене; потвърждаването – редакция на рецепти
+  R('GET', /^\/admin\/regions$/, 'recipes.read'),
+  R('POST', /^\/admin\/api\/regions$/, 'recipes.write'),
   // контрол на качеството: всичко е четене; отделно право само за пускане и прекратяване
   R('GET', /^\/admin\/quality(\/compare|\/runs\/[^/]+)?$/, 'quality.read'),
   R('GET', /^\/admin\/api\/quality\/(status|export\.json|export\.csv)$/, 'quality.read'),
