@@ -179,13 +179,19 @@ const RULES: Rule[] = [
 ];
 
 const SKIP = w('вода|лед|ледена вода|water|ice');
-const NOT_WATER = /содена|розова|портокалова|минерална|тоник/;
+const NOT_WATER = /кокосова|содена|розова|портокалова|минерална|тоник/;
 // Думи за вид, рязане и състояние – не помагат на търсенето
 const NOISE = new RegExp(`${S}(?:прясно|ситно|едро|фино|тънко|дребно|леко|добре|много|предварително|домашн[аои]|смлян[аои]?|млян[аои]?|счукан[аои]?|нарязан[аои]?|настърган[аои]?|накълцан[аои]?|смачкан[аои]?|обелен[аои]?|почистен[аои]?|отцеден[аои]?|разтопен[аои]?|омекнал[аои]?|студен[аои]?|топъл|топл[аои]|горещ[аои]?|фин[аои]?|едр[аои]|средн[аои]|голям[аои]?|големи|малк[аои]|малък|зрял|зрел[аои]|пресен|пресн[аои]|прясна|свеж[аои]?|качествен[аои]?|неподсолен[аои]?|несолен[аои]?|безсолн[аои]|изцеден|стайна температура|на вкус|по вкус|за сервиране|за поднасяне|за пържене|за гарнитура|по желание|около|приблизително|extra-virgin|spanish|freshly|ground|fine|dried|fresh|whole)${E}`, 'g');
 
+/** Частта с името: без скоби и без уточненията след запетая. „1,2–1,5 кг лук“ е цяло; „Качествен, напълно сготвен foie gras“ – първата част с име */
+function mainPart(low: string): string {
+  const parts = low.replace(/\([^)]*\)/g, ' ').split(/(?<!\d),|,(?!\d)/);
+  return ` ${parts.find((p) => strip(p)) ?? parts[0]} `;
+}
 /** Името без скоби, уточнения след запетая, тегла и думи за нарязване */
-export function cleanName(name: string): string {
-  let s = ` ${name.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/,.*$/, ' ').replace(/ (?:по|около|приблизително) (?:около )?\d.*$/, ' ').replace(/\d+(?:[.,–-]\d+)*\s*(?:%|г|g|мл|ml|кг|kg|см|мм)?/g, ' ')} `;
+export const cleanName = (name: string): string => strip(mainPart(name.toLowerCase()));
+function strip(part: string): string {
+  let s = ` ${part.trim().replace(/ (?:по|около|приблизително) (?:около )?\d.*$/, ' ').replace(/\d+(?:[.,–-]\d+)*\s*(?:%|г|g|мл|ml|кг|kg|см|мм)?/g, ' ')} `;
   for (let i = 0; i < 3; i++) s = s.replace(NOISE, ' ');
   return s.replace(/[^а-яa-zà-ÿ -]/g, ' ').replace(/\s+/g, ' ').trim();
 }
@@ -263,7 +269,7 @@ export function buildNeeds(items: readonly RawItem[]): Need[] {
     }
     if (!name || /^ *за .*: *$/.test(low) || (SKIP.test(` ${name} `) && !NOT_WATER.test(low) && name.split(' ').length <= 2)) continue;
     // правилата важат за името без уточненията; „свеж“/„пресен“ се гледат в целия ред (кориандър, зелен лук)
-    const head = low.replace(/целина(?:, | \()корен\)?/, 'корен целина').replace(/\([^)]*\)/g, ' ').replace(/,.*$/, ' ');
+    const head = mainPart(low.replace(/целина(?:, | \()корен\)?/, 'корен целина'));
     add(it, RULES.find((r) => r.r.test(head)), name);
   }
   return [...map.values()].sort((a, b) => Number(a.pantry) - Number(b.pantry));
@@ -289,7 +295,7 @@ export interface Product { key: string; bg: string; en: string; pantry: boolean 
 export function productOf(name: string, en?: string): Product | null {
   const low = ` ${name.toLowerCase()} `, clean = cleanName(name);
   if (!clean || /^ *за .*: *$/.test(low) || (SKIP.test(` ${clean} `) && !NOT_WATER.test(low) && clean.split(' ').length <= 2)) return null;
-  const head = low.replace(/целина(?:, | \()корен\)?/, 'корен целина').replace(/\([^)]*\)/g, ' ').replace(/,.*$/, ' ');
+  const head = mainPart(low.replace(/целина(?:, | \()корен\)?/, 'корен целина'));
   const rule = RULES.find((r) => r.r.test(head));
   return { key: rule?.k ?? `x:${clean}`, bg: rule ? rule.label ?? rule.q : clean, en: label({ n: name, e: en }, rule, clean), pantry: rule?.pantry === true };
 }
