@@ -33,7 +33,7 @@
 .wm-list p { margin: 0 0 0.25rem; }
 .wm-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
 .wm-links a { display: inline-flex; align-items: center; min-height: 44px; }
-.wm details summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; }
+.wm details summary { box-sizing: border-box; min-height: 44px; padding: 0.6rem 0; cursor: pointer; }
 .wm details ul { margin: 0; padding: 0; list-style: none; }
 .wm details li a { display: flex; align-items: center; min-height: 44px; }
 .wm-note { max-width: 46rem; margin-top: 1.5rem; }

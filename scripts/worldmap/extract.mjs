@@ -40,7 +40,7 @@ const project = ([lon, lat]) => [((lon + 180) * 1000) / 360, ((90 - lat) * 1000)
 // Отвъдморски части, които не бива да се оцветяват като кухнята на метрополията: остават фон без код.
 const HOME = { FR: ([lon, lat]) => lon > -10 && lon < 15 && lat > 40 };
 const PARTS = { Europe: 'europe', Asia: 'asia', Africa: 'africa', 'North America': 'americas', 'South America': 'americas', Oceania: 'oceania' };
-const countries = [];
+const countries = [], sizes = new Map();
 for (const f of geo.features) {
   const p = f.properties, code = /^[A-Z]{2}$/.test(p.ISO_A2_EH) ? p.ISO_A2_EH : null;
   if (p.CONTINENT === 'Antarctica') continue;
@@ -56,7 +56,14 @@ for (const f of geo.features) {
   const entry = { d: d(main), x: r1(label[0]), y: r1(label[1]), part: PARTS[p.CONTINENT] ?? null };
   if (code) entry.c = code;
   if (area(main[0]) < 40) entry.small = 1;
-  countries.push(entry);
+  // Няколко обекта с един код (острови и територии): един запис, маркерът стои при най-голямата част.
+  const size = area(main[0]), same = code && countries.find((x) => x.c === code);
+  if (!same) { countries.push(entry); sizes.set(entry, size); }
+  else {
+    const d0 = same.d + entry.d;
+    if (size > sizes.get(same)) { sizes.set(same, size); Object.assign(same, entry); if (!entry.small) delete same.small; }
+    same.d = d0;
+  }
   if (away.length) countries.push({ d: d(shape(away)) });
 }
 fs.writeFileSync(path.join(root, 'public/geo/world.json'), JSON.stringify({ meta, box: [0, 15, 1000, 390], countries }) + '\n');

@@ -31,6 +31,7 @@ function init(root: HTMLElement) {
     if (!svg) return;
     svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`);
     svg.classList.toggle('wm-zoomed', view.w < full.w - 0.5);
+    svg.querySelector('pattern')!.setAttribute('patternTransform', `rotate(45) scale(${perPx()})`); // щриховката е еднаква при всяко увеличение
     drawMarks();
   }
   function drawMarks() {
@@ -64,7 +65,7 @@ function init(root: HTMLElement) {
   function build(geo: { box: number[]; countries: { c?: string; d: string; x?: number; y?: number; small?: number }[] }) {
     full = { x: geo.box[0], y: geo.box[1], w: geo.box[2], h: geo.box[3] };
     const s = el('svg', { viewBox: geo.box.join(' '), class: 'wm-svg', role: 'group', 'aria-label': document.getElementById('wm-map-h')!.textContent!, 'aria-describedby': 'wm-help' }) as SVGSVGElement;
-    const defs = el('defs'), pat = el('pattern', { id: 'wm-hatch', width: 5, height: 5, patternUnits: 'userSpaceOnUse', patternTransform: 'rotate(45)' });
+    const defs = el('defs'), pat = el('pattern', { id: 'wm-hatch', width: 5, height: 5, patternUnits: 'userSpaceOnUse' });
     pat.append(el('rect', { width: 5, height: 5, class: 'wm-hatch-bg' }), el('line', { x1: 0, y1: 0, x2: 0, y2: 5, class: 'wm-hatch-line' }));
     defs.append(pat); s.append(defs);
     const land = el('g'), active = el('g'), marks = el('g', { 'aria-hidden': 'true' });

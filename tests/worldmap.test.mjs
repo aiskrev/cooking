@@ -15,6 +15,10 @@ test('всяка посочена държава я има в геометрия
   for (const [id, p] of Object.entries(places.cuisines)) assert.ok(!p.region !== !p.countries && (!p.region || places.regions[p.region]), id);
 });
 
+test('един запис за всеки код на държава', () => {
+  assert.equal(geo.countries.filter((c) => c.c).length, codes.size);
+});
+
 test('малките острови и държави са в геометрията и са отбелязани', () => {
   for (const c of ['SG', 'JM', 'LB']) assert.equal(codes.get(c)?.small, 1, c);
 });
@@ -64,4 +68,12 @@ test('увеличаването остава в картата и има тав
 test('докосване близо до малък остров го уцелва, далеч – не', () => {
   const pts = [{ code: 'A', x: 10, y: 10 }, { code: 'B', x: 30, y: 10 }];
   assert.equal(nearest(pts, 14, 12, 8).code, 'A'); assert.equal(nearest(pts, 27, 10, 8).code, 'B'); assert.equal(nearest(pts, 100, 100, 8), null);
+});
+
+test('проверката на качеството казва коя кухня е само в списъка', async () => {
+  const { checks } = await import('../scripts/quality/extensions/worldmap.mjs');
+  const reg = { cuisines: [{ id: 'french', bg: 'Френска', status: 'active', visible: true }, { id: 'mediterranean', bg: 'Средиземноморска', status: 'active', visible: true }, { id: 'thai', bg: 'Тайландска', status: 'active', visible: true }], assignments: { a: ['french', 'mediterranean'] } };
+  const found = [], ctx = { appDir: new URL('..', import.meta.url).pathname, json: () => reg, published: () => [{ slug: 'a' }] };
+  assert.deepEqual(checks[0].run(ctx, (x) => found.push(x)), { checked: 2 });
+  assert.deepEqual(found.map((f) => [f.code, f.locus]), [['worldmap-unplaced', 'mediterranean']]);
 });
