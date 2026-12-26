@@ -1822,7 +1822,7 @@
    "deps": [
     "F03"
    ],
-   "status": "PARTIAL",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
    "before": "Сайтът не смяташе цени.",
    "promise": "Въведените от посетителя цени дават стойност на използваното, сума за цели опаковки и цена на порция – на рецептата и в списъка „Общо“; непълното е „известна междинна сума“.",
@@ -1903,7 +1903,10 @@
       "F09-unit",
       "F09-e2e-chromium",
       "F09-e2e-firefox",
-      "F09-e2e-webkit"
+      "F09-e2e-webkit",
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
      ]
     },
     {
@@ -2043,8 +2046,8 @@
      "required": true
     }
    ],
-   "blocker": "Цената на седмица чака седмичното меню (F02).",
-   "next": "F02 подава нуждите на седмицата към needsOf/estimate.",
+   "blocker": "",
+   "next": "Качване след одобрение.",
    "verified": null,
    "surfaceNotes": {
     "cms": "екран в администрацията не е искан",
