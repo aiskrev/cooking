@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { href, t, type Locale } from '../i18n';
+import PantryLink from '../components/PantryLink.astro';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag'] as const;
@@ -17,6 +18,7 @@ const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag
       <button class="btn" type="submit">{t(locale, 'search.button')}</button>
       <button class="btn secondary" type="button" id="search-clear" hidden>{t(locale, 'search.clear')}</button>
     </form>
+    <PantryLink locale={locale} place="search" />
     <details class="filters-panel" id="filters-panel" open>
       <summary><span>{t(locale, 'search.filters')}</span> <span class="filters-count" id="filters-count"></span></summary>
     <fieldset class="search-filters" id="search-filters">

@@ -15,7 +15,7 @@ const { ebagConfig } = await import('../lib/config.mjs');
 const { hashPassword } = await import('../lib/auth.mjs');
 const adapter = await import('../lib/ebag/adapter.mjs');
 const { quantityFor, rank, relevance, validQuantity } = await import('../lib/ebag/match.mjs');
-const { cleanEntry } = await import('../lib/shopping.mjs');
+const { cleanEntry, cleanExtra } = await import('../lib/shopping.mjs');
 const PW = 'дълга-тестова-парола-42', hash = await hashPassword(PW);
 test.after(cleanup);
 void memoryOutbox;
@@ -253,6 +253,25 @@ test('списъкът в профила: версии, чужд профил, �
   assert.deepEqual((await other.req('GET', '/api/account/shopping')).data.entries, []);
   assert.equal((await b.req('PUT', '/api/account/shopping', { rev: 1, entries: Array(61).fill(e) })).status, 413);
   assert.equal(cleanEntry({ slug: 'a', items: ['x'], at: Date.now() + 1e9 }, 1000).at, 1000, 'бъдеща дата не печели завинаги');
+});
+
+test('списъкът в профила: партиди, оригинални количества, купено и ръчни редове; старата страница не ги губи', async () => {
+  const { app } = site(), b = await member(app), old = { slug: 'musaka', servings: 4, titles: { bg: 'Мусака' }, items: ['1 кг картофи'], itemsByLang: {}, at: 5 };
+  const line = { slug: 'musaka', servings: 6, titles: { bg: 'Мусака', en: 'Moussaka' }, items: ['1,5 кг картофи'], itemsByLang: { bg: ['1,5 кг картофи'], en: ['1.5 kg potatoes'] }, raw: [{ n: 'картофи', e: 'potatoes', a: 1.5, u: 'кг' }], base: 4, lines: [{ i: 2, a: 1, eu: 'kg', o: 'обелени', eo: 'peeled', s: 1 }], got: { 0: 1000 }, at: 6 };
+  const second = { ...line, id: 'musaka~2' }, menu = { ...line, id: 'menu:2027-W01:mon', label: { bg: 'Понеделник', en: 'Monday' } }, extra = { v: 1, m: { a: { t: 'Кафе', at: 3 }, b: { x: 1, at: 4 } }, e: { 'butter|g': { h: 1, at: 2 } } };
+  const put = (body) => b.req('PUT', '/api/account/shopping', body);
+  const r = await put({ rev: 0, entries: [line, second, menu, { ...line, id: 'x y<script>' }], extra: { ...extra, m: { ...extra.m, ['__proto__x']: 5, '': { t: 'x' } }, лошо: 1 } });
+  // последният запис е с негоден номер на партида: пропуска се, без да пипа другите
+  assert.deepEqual(r.data.entries, [line, second, menu]); assert.deepEqual(r.data.extra, extra);
+  assert.deepEqual((await b.req('GET', '/api/account/shopping')).data, { rev: 1, entries: [line, second, menu], extra });
+  // страница отпреди промяната: праща само entries и не познава extra
+  const o = await put({ rev: 1, entries: [old] }); assert.deepEqual(o.data.entries, [old]); assert.deepEqual(o.data.extra, extra, 'ръчните редове остават');
+  const stale = await put({ rev: 1, entries: [] }); assert.equal(stale.status, 409); assert.deepEqual(stale.data.extra, extra);
+  assert.deepEqual((await put({ rev: 2, entries: [old], extra: { m: {}, e: {} } })).data, { ok: true, rev: 3, entries: [old] });
+  assert.deepEqual(JSON.parse(ctx.db.get('SELECT data FROM shopping_lists WHERE user_id = ?', b.id).data), [old], 'без ръчни редове записът е точно в стария вид');
+  // негодни количества и несъответстващ брой редове отпадат, рецептата остава
+  const bad = cleanEntry({ ...line, lines: [], got: { 0: -1, x: 2 }, base: 1e9 }); assert.ok(!('lines' in bad) && !('got' in bad) && !('base' in bad) && bad.raw);
+  assert.equal(Object.keys(cleanExtra({ m: Object.fromEntries(Array.from({ length: 300 }, (_, i) => [`k${i}`, { t: 'а'.repeat(400), at: i }])) }).m).length, 200);
 });
 
 // ---------- чиста логика ----------
