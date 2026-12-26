@@ -10,7 +10,7 @@ import { appRelease } from '../lib/app-release';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const bg = locale === 'bg';
-const updated = formatDate(locale, new Date(appRelease && appRelease.date > '2026-12-26' ? appRelease.date : '2026-12-26'));
+const updated = formatDate(locale, new Date(appRelease && appRelease.date > '2026-12-27' ? appRelease.date : '2026-12-27'));
 ---
 <Base locale={locale} title={t(locale, 'privacy.title')} description={t(locale, 'privacy.description')} alt={{ bg: href('bg', 'privacy'), en: href('en', 'privacy') }}>
   <article class="wrap narrow prose-page">
