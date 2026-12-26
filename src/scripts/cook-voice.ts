@@ -7,16 +7,26 @@ import { AFTER_SPEECH_MS, createGate } from '../lib/voice/gate';
 import type { CookControls } from './cook-mode';
 import { canListen, createListener, installLocal, localState, type ListenFail } from './voice/listen';
 import { createSpeaker } from './voice/speak';
-import '../styles/voice.css';
+import cssUrl from '../styles/voice.css?url';
 
 const CONFIRM_MS = 15000;
 type Key = Parameters<typeof tVoice>[1];
 const tv = (k: Key, p?: Record<string, string | number>) => tVoice(locale, k, p);
 const TAG = locale === 'bg' ? 'bg-BG' : 'en-US';
 
-let ui: ReturnType<typeof create> | null = null;
+let ui: ReturnType<typeof create> | null = null, styles: Promise<void> | null = null;
 
-export function toggleVoice(cook: CookControls, button: HTMLElement): void {
+/** Стилът се добавя чак тук (не с import): иначе Astro го вгражда във всяка рецепта */
+function style(): Promise<void> {
+  return (styles ??= new Promise((done) => {
+    const link = document.createElement('link');
+    link.rel = 'stylesheet'; link.href = cssUrl; link.onload = link.onerror = () => done();
+    document.head.appendChild(link);
+  }));
+}
+
+export async function toggleVoice(cook: CookControls, button: HTMLElement): Promise<void> {
+  await style();
   if (!cook.dialog || !cook.open) return;
   ui ??= create(cook, cook.dialog);
   ui.toggle(button);
@@ -81,6 +91,8 @@ function create(cook: CookControls, dlg: HTMLDialogElement) {
     },
   });
   function listen(): void {
+    // езиковият пакет може да се тегли дълго: ако междувременно разделът е скрит или режимът затворен, микрофонът не тръгва
+    if (!cook.open || box.hidden || document.visibilityState === 'hidden') return;
     agreed = true; $('.cv-ask').hidden = true;
     cook.prime(); // звукът на таймера: позволен е само след натискане
     gate.reset(); msg(tv('on')); listener.start(onDevice);
