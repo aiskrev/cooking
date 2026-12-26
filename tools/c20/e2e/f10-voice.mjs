@@ -1,45 +1,12 @@
 // F10 „Гласово управление“: режим „Готвене“ с ПОДМЕНЕНИ SpeechRecognition и speechSynthesis. Проверява поведението на сайта
 // (съгласие, команди, потвърждения, спиране, собствен глас), но НЕ доказва, че браузър разпознава глас от микрофон: истински микрофон и глас не са пробвани.
 import { eq, ok, start, BASE } from './lib.mjs';
-import fs from 'node:fs'; import { createRequire } from 'node:module';
+import fs from 'node:fs'; import { fakeSpeech } from './f10-fake.mjs'; import { createRequire } from 'node:module';
 const AXE = fs.readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf8');
 const R = 'agneshki-kar-s-bilkova-korichka', BG = `/bg/recepti/${R}/`, EN = `/en/recipes/${R}/`, KEY = `cook-session:guest:${R}`;
 const t = await start('f10-voice');
 
-/** Подмяната: настройките са в localStorage „f10-cfg“, дневникът – в window.__v */
-await t.context.addInitScript(() => {
-  let cfg = {}; try { cfg = JSON.parse(localStorage.getItem('f10-cfg') || '{}'); } catch { /* */ }
-  const v = (window.__v = { cfg, spoken: [], cancels: 0, starts: 0, aborts: 0, installs: 0, speakMs: 40, rec: null, recs: [] });
-  class Utterance { constructor(text) { this.text = text; } }
-  let timer;
-  const synth = {
-    getVoices: () => (cfg.voices ?? [{ lang: 'bg-BG', localService: true }, { lang: 'en-US', localService: true }]),
-    speak(u) { v.spoken.push(u.text); timer = setTimeout(() => u.onend?.(), v.speakMs); },
-    cancel() { v.cancels++; clearTimeout(timer); },
-    addEventListener() {}, removeEventListener() {},
-  };
-  Object.defineProperty(window, 'speechSynthesis', { value: synth, configurable: true });
-  Object.defineProperty(window, 'SpeechSynthesisUtterance', { value: Utterance, configurable: true, writable: true });
-  class Rec {
-    static async available() { return cfg.local ?? 'unavailable'; }
-    static async install() { v.installs++; return cfg.install !== false; }
-    start() {
-      v.starts++; v.rec = this; v.recs.push(this); this.results = []; this.dead = false;
-      if (cfg.fail) setTimeout(() => { this.onerror?.({ error: cfg.fail }); this.onend?.(); }, 20);
-    }
-    abort() { v.aborts++; this.dead = true; if (v.rec === this) v.rec = null; setTimeout(() => this.onend?.(), 0); }
-    stop() { this.abort(); }
-  }
-  for (const name of ['SpeechRecognition', 'webkitSpeechRecognition']) Object.defineProperty(window, name, { value: cfg.none ? undefined : Rec, configurable: true, writable: true });
-  /** Една разпозната фраза; twice – браузърът повтаря същия резултат и после го дава като нов */
-  window.__say = (text, confidence = 0.92, twice = false) => {
-    const r = v.rec; if (!r) return false;
-    const item = Object.assign([{ transcript: text, confidence }], { isFinal: true });
-    const at = r.results.push(item) - 1; r.onresult?.({ resultIndex: at, results: r.results });
-    if (twice) { r.onresult?.({ resultIndex: at, results: r.results }); const again = r.results.push(item) - 1; r.onresult?.({ resultIndex: again, results: r.results }); }
-    return true;
-  };
-});
+await t.context.addInitScript(fakeSpeech);
 
 const P = () => t.page, L = (s) => P().locator(s), vis = (s) => L(s).isVisible(), txt = async (s) => (await L(s).first().textContent()).trim();
 const v = (k) => P().evaluate((k) => window.__v[k], k);
