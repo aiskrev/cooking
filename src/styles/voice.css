@@ -1,6 +1,6 @@
 /* Гласовият панел в режим „готвене“ – тегли се заедно с src/scripts/cook-voice.ts */
 .cook.has-voice[open] { grid-template-rows: auto auto auto minmax(0, 1fr) auto; }
-.cv { padding: 0.6rem 1rem; border-bottom: 1px solid var(--line); background: var(--surface); max-height: 45dvh; overflow: hidden auto; display: grid; gap: 0.4rem; }
+.cv { padding: 0.6rem 1rem; border-bottom: 1px solid var(--line); background: var(--surface); max-height: 34dvh; overflow: hidden auto; display: grid; gap: 0.4rem; }
 .cv[hidden], .cv [hidden] { display: none; }
 .cv p { margin: 0; }
 .cv h3 { margin: 0 0 0.3rem; font-size: 1.1rem; font-weight: 400; }

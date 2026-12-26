@@ -235,7 +235,7 @@ function setup(data: CookData): CookControls {
       <div class="ck-top"><div><p class="ck-recipe"></p><p class="ck-progress" aria-live="polite"></p><p class="ck-alert sr-only" role="status"></p></div>
         <div class="ck-top-btns"><button type="button" class="ck-btn ck-running" hidden></button><button type="button" class="ck-btn ck-voice" aria-expanded="false" aria-controls="ck-voice-panel"></button><button type="button" class="ck-btn ck-ing-toggle" aria-expanded="false"></button><button type="button" class="ck-btn ck-close"></button></div></div>
       <div class="ck-bar"><div class="ck-bar-fill"></div></div>
-      <div class="ck-main"><div class="ck-page"><div class="ck-step"><h2 class="ck-title"></h2><p class="ck-text"></p><div class="ck-notes"></div>
+      <div class="ck-main" tabindex="0"><div class="ck-page"><div class="ck-step"><h2 class="ck-title"></h2><p class="ck-text"></p><div class="ck-notes"></div>
         <div class="ck-timer" hidden><span class="ck-clock" role="timer"></span><button type="button" class="ck-btn ck-start"></button><button type="button" class="ck-btn ck-reset"></button><span class="ck-done" role="status"></span></div></div>
         <div class="ck-photo"></div></div>
         <aside class="ck-panel" hidden><h3></h3><ul class="ck-ings"></ul></aside></div>

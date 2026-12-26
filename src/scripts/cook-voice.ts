@@ -104,7 +104,7 @@ function create(cook: CookControls, dlg: HTMLDialogElement) {
   // ---------- Команди ----------
   function clearPending(): void { pending = null; clearTimeout(pendingTimer); $('.cv-confirm').hidden = true; }
   function question(text: string, run: () => void): void {
-    clearPending(); pending = run; msg(text); $('.cv-confirm').hidden = false;
+    clearPending(); pending = run; msg(text); $('.cv-confirm').hidden = false; $('.cv-confirm').scrollIntoView({ block: 'nearest' });
     pendingTimer = window.setTimeout(() => { clearPending(); msg(tv('cancelled')); }, CONFIRM_MS);
   }
   function answer(yes: boolean): void {
