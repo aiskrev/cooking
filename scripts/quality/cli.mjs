@@ -1,7 +1,7 @@
 // Проверка на качеството от командния ред и в CI. Същото ядро като „Контрол на качеството“ в администрацията; само чете.
 //   node scripts/quality/cli.mjs [run] [--content src/content/recipes] [--dist dist] [--modules recipes,seo] [--deep] [--changed --cache .quality-cache.json]
 //        [--baseline scripts/quality/baseline.json] [--write-baseline] [--json f] [--csv f] [--fail-on new-error|new|error|never] [--limit 20] [--threads 4]
-//   node scripts/quality/cli.mjs live --base https://… [--max 30] [--json f]      извадка от работещ сайт, само GET
+//   node scripts/quality/cli.mjs live --base https://… [--max 30] [--json f] [--fail-on never]      извадка от работещ сайт, само GET
 //   node scripts/quality/cli.mjs list                                             какво се проверява
 import fs from 'node:fs';
 import path from 'node:path';
@@ -25,7 +25,7 @@ if (cmd === 'live') {
   if (o.json) write(o.json, toJson(r));
   for (const i of r.issues) console.log(line(i));
   console.log(`\nИзвадка: ${r.requests} адреса, отклонения: ${r.issues.length}. ${r.note}`);
-  process.exit(r.issues.some((i) => i.severity === 'error') ? 1 : 0);
+  process.exit(o['fail-on'] !== 'never' && r.issues.some((i) => i.severity === 'error') ? 1 : 0);
 }
 if (cmd !== 'run') usage(`Непозната команда: ${cmd}`);
 

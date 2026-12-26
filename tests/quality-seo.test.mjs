@@ -85,4 +85,7 @@ test('извадка от сайта: само GET, до 30 адреса, до 4
   };
   const r = await checkLive({ base: O, routes, max: 500, fetcher }); assert.ok(calls.length <= LIVE.max); assert.ok(peak <= LIVE.parallel); assert.ok(calls.every(([m, u, a]) => m === 'GET' && u.startsWith(`${O}/`) && a === LIVE.agent));
   const c = r.issues.map((i) => `${i.code} ${i.url}`); assert.ok(c.includes('live-404 /bg/nyama-takava-stranitsa/')); assert.ok(c.includes('live-private-indexable /bg/lyubimi/')); assert.match(r.note, /не доказва/);
+  // сайт, сглобен с noindex: едно отклонение вместо по едно на страница
+  const shut = async (u, o) => { const p = new URL(u).pathname, r = await fetcher(u, o); if (p === '/robots.txt') return new Response('User-agent: *\nDisallow: /\n', { status: 200 }); return /^\/..\//.test(p) && r.status === 200 && !p.includes('nyama') ? new Response((await r.text()).replace('index, follow', 'noindex, nofollow'), { status: 200, headers: { 'content-type': 'text/html' } }) : r; };
+  const s = await checkLive({ base: O, routes, fetcher: shut }), sc = s.issues.map((i) => i.code); assert.equal(sc.filter((x) => x === 'live-closed').length, 1); assert.ok(!s.issues.some((i) => /noindex/.test(i.evidence))); assert.ok(!sc.includes('live-private-indexable'));
 });
