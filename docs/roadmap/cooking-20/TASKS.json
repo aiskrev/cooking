@@ -2586,7 +2586,6 @@
     "cms/views/ui.mjs",
     "cms/app.mjs",
     "docs/QUALITY-CENTER.md",
-    ".github/workflows/checks.yml",
     "tools/ci/mini-publish.sh",
     "package.json",
     "tools/c20/quality.sh",

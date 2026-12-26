@@ -375,3 +375,4 @@ dialog.cmdk { width: min(640px, 94vw); padding: 0; border-radius: 14px; }
   .q-issues table, .q-issues tbody, .q-issues tr, .q-issues td { display: block; } .q-issues thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .q-issues tr { padding: .75rem 0; border-bottom: 1px solid var(--line); } .q-issues td { border: 0; padding: .15rem 0; } .q-issues td:nth-child(3) { min-width: 0; } .q-issues td:first-child br { display: none; } .q-issues td:first-child .badge { margin-right: .5rem; }
 }
+.q-filter, .q-form { color-scheme: light dark; }
