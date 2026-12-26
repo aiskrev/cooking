@@ -221,10 +221,10 @@ function renderCooked(c: Cooked) {
 }
 
 const actionsStatus = () => document.querySelector<HTMLElement>('[data-actions-status]');
-function say(text: string, link?: { href: string; label: string }) {
+function say(text: string, ...links: { href: string; label: string }[]) {
   const s = actionsStatus(); if (!s) return;
   s.replaceChildren(text);
-  if (link) { const a = document.createElement('a'); a.href = link.href; a.textContent = link.label; s.append(' ', a); }
+  for (const link of links) { const a = document.createElement('a'); a.href = link.href; a.textContent = link.label; s.append(' ', a); }
 }
 
 async function load() {
@@ -290,7 +290,7 @@ document.querySelectorAll<HTMLButtonElement>('[data-cooked-toggle]').forEach((b)
     renderCooked(r.cooked);
     confirmOn(b);
     // кратко потвърждение + предложение за оценка
-    say(tc('recipe.cookedSaved'), me().verified && !state?.rating.mine ? { href: '#ocenki', label: tc('recipe.cookedRate') } : { href: `${hrefc('diary')}#e-${r.uid}`, label: tc('recipe.cookedAddNote') });
+    say(tc('recipe.cookedSaved'), ...(me().verified && !state?.rating.mine ? [{ href: '#ocenki', label: tc('recipe.cookedRate') }] : []), { href: `${hrefc('diary')}#e-${r.uid}`, label: tc('recipe.cookedAddNote') });
   } catch (e) { say(msg(e)); }
   finally { b.disabled = false; }
 }));

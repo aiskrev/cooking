@@ -6,7 +6,7 @@
 .diary textarea { resize: vertical; }
 .diary label.diary-tick { flex-direction: row; align-items: center; gap: 0.6rem; min-height: 44px; cursor: pointer; }
 .diary-tick .ing-check { margin: 0; }
-.diary-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 0.6rem 0.9rem; align-items: end; margin-bottom: 0.75rem; }
+.diary-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 0.6rem 0.9rem; align-items: end; margin-bottom: 0.75rem; }
 .diary-filters[hidden], .diary-col[hidden] { display: none; }
 .diary-filters > button { justify-self: start; min-height: 44px; }
 .diary-col { display: flex; flex-wrap: wrap; align-items: end; gap: 0.5rem 0.75rem; margin-bottom: 0.75rem; }
