@@ -2285,70 +2285,317 @@
    "title": "Сезонен кулинарен календар",
    "stage": "C",
    "deps": [],
-   "status": "TODO",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Имаше само две коледни страници и плочки; нямаше сезонен календар, периоди с дати, нито преглед по дата в администрацията.",
+   "promise": "Календар с девет периода (сезони и български празници) с колекции от истински рецепти; разделът на началната следва деня в София без ежедневно сглобяване; администраторът преглежда всяка дата и коригира периодите.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "PASS",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/seasons/core.ts",
+    "src/lib/seasons/periods.json",
+    "src/lib/seasons/switch-script.mjs",
+    "src/lib/seasons/site.ts",
+    "src/components/SeasonHome.astro",
+    "src/views/SeasonsPage.astro",
+    "src/i18n/features/seasons.ts",
+    "src/styles/seasons.css",
+    "src/pages/bg/sezonen-kalendar.astro",
+    "src/pages/en/seasonal-calendar.astro",
+    "src/views/HomePage.astro",
+    "astro.config.mjs",
+    "cms/lib/seasons-store.mjs",
+    "cms/routes/seasons.mjs",
+    "cms/app.mjs",
+    "cms/lib/rbac.mjs",
+    "cms/views/ui.mjs",
+    "cms/lib/i18n.mjs",
+    "scripts/quality/extensions/seasons.mjs",
+    "tests/seasons.test.mjs",
+    "tests/seasons-quality.test.mjs",
+    "cms/test/seasons.test.mjs",
+    "cms/test/ui-permissions.test.mjs",
+    "tools/c20/e2e/f13-seasons.mjs",
+    "tools/c20/e2e/f13-seasons-cms.mjs"
+   ],
    "criteria": [
     {
      "id": "F13.01",
      "text": "Направи управлявани от данни периоди с начало, край, приоритет, колекция, ръчна корекция и резервна селекция.",
-     "tests": []
+     "tests": [
+      "F13-unit",
+      "F13-cms",
+      "F13-cms-e2e-chromium",
+      "F13-cms-e2e-firefox",
+      "F13-cms-e2e-webkit"
+     ]
     },
     {
      "id": "F13.02",
      "text": "Включи зимна кухня, Трифон Зарезан, пролет, Великден, Гергьовден, лятна трапеза, есенни продукти, Бъдни вечер и Коледа.",
-     "tests": []
+     "tests": [
+      "F13-unit",
+      "F13-e2e-chromium",
+      "F13-e2e-firefox",
+      "F13-e2e-webkit"
+     ]
     },
     {
      "id": "F13.03",
      "text": "Провери източниците за датите, различните традиции и подвижните празници.",
-     "tests": []
+     "tests": [
+      "F13-unit"
+     ]
     },
     {
      "id": "F13.04",
      "text": "Изчислявай българските календарни дни по Europe/Sofia.",
-     "tests": []
+     "tests": [
+      "F13-unit",
+      "F13-e2e-chromium",
+      "F13-e2e-firefox",
+      "F13-e2e-webkit"
+     ]
     },
     {
      "id": "F13.05",
      "text": "Запази UTC правилата на съществуващите ротации.",
-     "tests": []
+     "tests": [
+      "F13-unit"
+     ]
     },
     {
      "id": "F13.06",
      "text": "Осигури администраторски преглед към избрана дата без промяна на системния часовник.",
-     "tests": []
+     "tests": [
+      "F13-cms",
+      "F13-cms-e2e-chromium",
+      "F13-cms-e2e-firefox",
+      "F13-cms-e2e-webkit"
+     ]
     },
     {
      "id": "F13.07",
      "text": "За статичен Astro сайт реализирай работещо превключване и без ежедневен ръчен build, включително при браузър, останал отворен през полунощ.",
-     "tests": []
+     "tests": [
+      "F13-e2e-chromium",
+      "F13-e2e-firefox",
+      "F13-e2e-webkit",
+      "F13-unit"
+     ]
     },
     {
      "id": "F13.08",
      "text": "Провери кеш, смяна на година, високосна година, лятно часово време, припокриване, липсваща колекция и поне три сверени години за подвижните празници.",
-     "tests": []
+     "tests": [
+      "F13-unit",
+      "F13-e2e-chromium",
+      "F13-e2e-firefox",
+      "F13-e2e-webkit"
+     ]
     },
     {
      "id": "F13.09",
      "text": "Не премахвай постоянните адреси на празничните страници.",
-     "tests": []
+     "tests": [
+      "F13-e2e-chromium",
+      "F13-e2e-firefox",
+      "F13-e2e-webkit"
+     ]
     }
    ],
-   "tests": [],
+   "tests": [
+    {
+     "id": "F13-unit",
+     "title": "Дати, Великден, София, припокриване, колекции, скриптът, проверката за качество",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/seasons.test.mjs tests/seasons-quality.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/seasons.test.mjs",
+      "tests/seasons-quality.test.mjs",
+      "src/lib/seasons/core.ts",
+      "src/lib/seasons/periods.json",
+      "src/lib/seasons/switch-script.mjs",
+      "scripts/quality/extensions/seasons.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F13-cms",
+     "title": "Администрация: преглед, права, CSRF, вход, одит",
+     "kind": "unit",
+     "cmd": "CMS_TEST_IMAGE=recipes-cms:lenta-kuhni bash tools/run-cms-tests.sh cms/test/seasons.test.mjs cms/test/ui-permissions.test.mjs cms/test/rbac.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "cms/test/seasons.test.mjs",
+      "cms/test/ui-permissions.test.mjs",
+      "cms/lib/seasons-store.mjs",
+      "cms/routes/seasons.mjs",
+      "cms/app.mjs",
+      "cms/lib/rbac.mjs",
+      "cms/views/ui.mjs",
+      "cms/lib/i18n.mjs",
+      "scripts/quality/extensions/seasons.mjs",
+      "src/lib/seasons/core.ts",
+      "src/lib/seasons/periods.json",
+      "src/lib/seasons/switch-script.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F13-e2e-chromium",
+     "title": "12 стъпки със сглобения сайт в chromium: часовник, часова зона, полунощ, без JavaScript, axe",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f13-seasons.mjs chromium",
+     "expected": "12/12, код 0",
+     "inputs": [
+      "tools/c20/e2e/f13-seasons.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "src/lib/seasons/core.ts",
+      "src/lib/seasons/periods.json",
+      "src/lib/seasons/switch-script.mjs",
+      "src/lib/seasons/site.ts",
+      "src/components/SeasonHome.astro",
+      "src/views/SeasonsPage.astro",
+      "src/i18n/features/seasons.ts",
+      "src/styles/seasons.css",
+      "src/pages/bg/sezonen-kalendar.astro",
+      "src/pages/en/seasonal-calendar.astro",
+      "src/views/HomePage.astro",
+      "astro.config.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F13-e2e-firefox",
+     "title": "12 стъпки със сглобения сайт в firefox: часовник, часова зона, полунощ, без JavaScript, axe",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f13-seasons.mjs firefox",
+     "expected": "12/12, код 0",
+     "inputs": [
+      "tools/c20/e2e/f13-seasons.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "src/lib/seasons/core.ts",
+      "src/lib/seasons/periods.json",
+      "src/lib/seasons/switch-script.mjs",
+      "src/lib/seasons/site.ts",
+      "src/components/SeasonHome.astro",
+      "src/views/SeasonsPage.astro",
+      "src/i18n/features/seasons.ts",
+      "src/styles/seasons.css",
+      "src/pages/bg/sezonen-kalendar.astro",
+      "src/pages/en/seasonal-calendar.astro",
+      "src/views/HomePage.astro",
+      "astro.config.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F13-e2e-webkit",
+     "title": "12 стъпки със сглобения сайт в webkit: часовник, часова зона, полунощ, без JavaScript, axe",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f13-seasons.mjs webkit",
+     "expected": "12/12, код 0",
+     "inputs": [
+      "tools/c20/e2e/f13-seasons.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "src/lib/seasons/core.ts",
+      "src/lib/seasons/periods.json",
+      "src/lib/seasons/switch-script.mjs",
+      "src/lib/seasons/site.ts",
+      "src/components/SeasonHome.astro",
+      "src/views/SeasonsPage.astro",
+      "src/i18n/features/seasons.ts",
+      "src/styles/seasons.css",
+      "src/pages/bg/sezonen-kalendar.astro",
+      "src/pages/en/seasonal-calendar.astro",
+      "src/views/HomePage.astro",
+      "astro.config.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F13-cms-e2e-chromium",
+     "title": "5 стъпки в изолирана администрация в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/cms-e2e.sh tools/c20/e2e/f13-seasons-cms.mjs chromium",
+     "expected": "5/5, код 0",
+     "inputs": [
+      "tools/c20/e2e/f13-seasons-cms.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "cms/lib/seasons-store.mjs",
+      "cms/routes/seasons.mjs",
+      "cms/app.mjs",
+      "cms/lib/rbac.mjs",
+      "cms/views/ui.mjs",
+      "cms/lib/i18n.mjs",
+      "scripts/quality/extensions/seasons.mjs",
+      "src/lib/seasons/core.ts",
+      "src/lib/seasons/periods.json",
+      "src/lib/seasons/switch-script.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F13-cms-e2e-firefox",
+     "title": "5 стъпки в изолирана администрация в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/cms-e2e.sh tools/c20/e2e/f13-seasons-cms.mjs firefox",
+     "expected": "5/5, код 0",
+     "inputs": [
+      "tools/c20/e2e/f13-seasons-cms.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "cms/lib/seasons-store.mjs",
+      "cms/routes/seasons.mjs",
+      "cms/app.mjs",
+      "cms/lib/rbac.mjs",
+      "cms/views/ui.mjs",
+      "cms/lib/i18n.mjs",
+      "scripts/quality/extensions/seasons.mjs",
+      "src/lib/seasons/core.ts",
+      "src/lib/seasons/periods.json",
+      "src/lib/seasons/switch-script.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F13-cms-e2e-webkit",
+     "title": "5 стъпки в изолирана администрация в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/cms-e2e.sh tools/c20/e2e/f13-seasons-cms.mjs webkit",
+     "expected": "5/5, код 0",
+     "inputs": [
+      "tools/c20/e2e/f13-seasons-cms.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "cms/lib/seasons-store.mjs",
+      "cms/routes/seasons.mjs",
+      "cms/app.mjs",
+      "cms/lib/rbac.mjs",
+      "cms/views/ui.mjs",
+      "cms/lib/i18n.mjs",
+      "scripts/quality/extensions/seasons.mjs",
+      "src/lib/seasons/core.ts",
+      "src/lib/seasons/periods.json",
+      "src/lib/seasons/switch-script.mjs"
+     ],
+     "required": true
+    }
+   ],
    "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "next": "Качване с разрешение. След качване: сверяване на датите веднъж годишно и при нови рецепти с етикет за празник.",
+   "verified": null,
+   "surfaceNotes": {
+    "android": "календарът е функция на сайта; apps/mobile не е променяно",
+    "ios": "както Android",
+    "production": "качване само с отделно разрешение"
+   }
   },
   {
    "id": "F14",
