@@ -8,6 +8,7 @@ import { DEPARTMENTS, departmentOf } from '../src/lib/shopping/departments.ts';
 import { canScale, carryOver, itemsByName, itemsOf, makeEntry, withServings } from '../src/lib/shopping/entry.ts';
 import { identify, plainName } from '../src/lib/shopping/identity.ts';
 import { emptyExtra, extraSince, idOf, mergeExtra, mergeLists, readExtra, sameExtra } from '../src/lib/shopping/merge.ts';
+import { revert } from '../src/lib/shopping/undo.ts';
 import { parseLine } from '../src/lib/shopping/needs.ts';
 import { realRecipes } from './helpers/recipes.mjs';
 
@@ -133,6 +134,14 @@ test('за търсене в магазин: само некупеното и н
   assert.deepEqual(r.items, [{ n: 'масло', e: 'butter', a: 250, u: 'г', slug: 'a' }, { n: 'ориз', e: 'rice', a: 150, u: 'г', slug: 'a' }, { n: 'айрян', a: 2, u: 'л' }]); assert.equal(r.skipped, true);
   // купеното в повече за една рецепта покрива друга
   const less = [withServings(t.entries[0], 2, NOW, f), add(recipe('b', 1, ['масло', 'butter', 300, 'г']))]; assert.deepEqual(openItems(less, t.checked, emptyExtra()).items.filter((x) => x.n === 'масло').map((x) => x.a), [50]);
+});
+test('„Отмени“ връща само промененото и не пипа добавеното междувременно от друг раздел', () => {
+  const a = add(recipe('a', 4, ['масло', 'butter', 200, 'г'])), b = add(recipe('b', 4, ['ориз', 'rice', 100, 'г'])), c = add(recipe('c', 4, ['мед', 'honey', 10, 'г']));
+  const before = { entries: [a, b], checked: new Set(['a::0']), extra: { v: 1, m: { x: { t: 'Кафе', at: 1 } }, e: { k: { h: 1, at: 1 } } } }, after = { entries: [b], checked: new Set(), extra: { v: 1, m: { x: { x: 1, at: 2 } }, e: { k: { at: 2 } } } };
+  const now = { entries: [b, c], checked: new Set(['c::0']), extra: { v: 1, m: { x: { x: 1, at: 2 }, y: { t: 'Чай', at: 3 } }, e: { k: { at: 2 } } } }, r = revert(now, before, after, 9);
+  assert.deepEqual(r.entries.map((e) => [idOf(e), e.at === 9]), [['a', true], ['b', false], ['c', false]]); assert.deepEqual([...r.checked].sort(), ['a::0', 'c::0']);
+  assert.deepEqual(r.extra, { v: 1, m: { x: { t: 'Кафе', at: 9 }, y: { t: 'Чай', at: 3 } }, e: { k: { h: 1, at: 9 } } });
+  const added = revert({ entries: [a, b], checked: new Set(), extra: emptyExtra() }, { entries: [a], checked: new Set(), extra: emptyExtra() }, { entries: [a, b], checked: new Set(), extra: emptyExtra() }, 9); assert.deepEqual(added.entries.map(idOf), ['a']);
 });
 test('отдели: познати, непознати и английски ръчни редове', () => {
   const cases = { produce: ['лук', 'лимон', 'гъби шийтаке', 'пресен кориандър', 'зелено грозде без семки'], dairy: ['масло', 'яйца', 'кисело мляко'], meat: ['свинска плешка без кост', 'кайма'], fish: ['сьомга', 'октопод'], dry: ['брашно', 'ориз'], spices: ['сол', 'прясно смлян черен пипер'], oils: ['зехтин', 'рибен сос'], drinks: ['сухо бяло вино', 'кокосова вода'], water: ['ледена вода', 'лед'], other: ['канап', 'За плънката:'] };

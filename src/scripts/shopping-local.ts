@@ -13,6 +13,7 @@ function readEntry(v: any): Entry[] {
   if (!v || typeof v !== 'object' || typeof v.slug !== 'string' || !v.slug) return [];
   const byLang = v.itemsByLang && typeof v.itemsByLang === 'object' ? Object.fromEntries(Object.entries(v.itemsByLang).filter(([, a]) => Array.isArray(a)).map(([l, a]) => [l, strings(a)])) : undefined;
   const items = Array.isArray(v.items) ? strings(v.items) : byLang?.bg ?? byLang?.en ?? [];
+  if (!items.length && !byLang?.bg?.length && !byLang?.en?.length) return [];
   const { raw, lines, got, ...rest } = v, okRaw = Array.isArray(raw) && raw.every((r) => r && typeof r.n === 'string');
   return [{
     ...rest, servings: Number(v.servings) > 0 ? Number(v.servings) : 1, items, ...(byLang ? { itemsByLang: byLang } : {}),
