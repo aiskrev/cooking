@@ -1,0 +1,102 @@
+---
+// „Кулинарна карта на света“ (/bg/karta-na-sveta/, /en/world-map/). Списъкът е пълният вариант и работи без JavaScript;
+// картата е добавка: геометрията (public/geo/world.json, Natural Earth) се зарежда от скрипта, когато е нужна.
+import '../styles/worldmap.css';
+import Base from '../layouts/Base.astro';
+import places from '../lib/worldmap/places.json';
+import { placeOf, PARTS, type Places } from '../lib/worldmap/core';
+import { discoveryUrl, getDiscovery } from '../lib/discovery';
+import { tWorld, type WorldKey } from '../i18n/features/worldmap';
+import { href, t, tn, localeInfo, type Locale } from '../i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const tx = (k: string) => tWorld(locale, k as WorldKey);
+const d = await getDiscovery(locale);
+const intl = localeInfo[locale].intl;
+const names = (lang: string) => new Intl.DisplayNames([lang], { type: 'region' });
+const own = names(intl), bgNames = names('bg'), enNames = names('en');
+const title = new Map(d.records.map((r) => [r.i, r.n]));
+const items = d.facets.cuisine
+  .map((o) => {
+    const p = placeOf(places as Places, o.id);
+    const recipes = d.records.filter((r) => r.f.cuisine.includes(o.id)).map((r) => ({ id: r.i, url: r.u, title: title.get(r.i)! })).sort((a, b) => a.title.localeCompare(b.title, intl));
+    const countries = p.countries.map((c) => own.of(c)!);
+    const region = p.region ? tx(`region.${p.region}`) : '';
+    const text = [o.label, ...p.countries.flatMap((c) => [bgNames.of(c), enNames.of(c)]), region].join(' ');
+    return { ...o, p, recipes, countries, region, text };
+  })
+  .sort((a, b) => a.label.localeCompare(b.label, intl));
+const usedParts = PARTS.filter((x) => items.some((i) => i.p.parts.includes(x)));
+const codeNames = Object.fromEntries(items.flatMap((i) => i.p.countries.map((c, n) => [c, i.countries[n]])));
+const other = locale === 'bg' ? 'en' : 'bg';
+const page = new URL(href(locale, 'worldmap'), Astro.site).href;
+const jsonLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: t(locale, 'breadcrumb.home'), item: new URL(href(locale), Astro.site).href },
+  { '@type': 'ListItem', position: 2, name: tx('title'), item: page },
+] };
+---
+<Base locale={locale} title={tx('title')} description={tx('description')} alt={{ bg: href('bg', 'worldmap'), en: href('en', 'worldmap') }} fallback={href(other, 'worldmap')} jsonLd={jsonLd}>
+  <div class="wrap wm" data-wm data-wm-geo="/geo/world.json" data-wm-names={JSON.stringify(codeNames)} data-wm-found-one={tx('found.one')} data-wm-found-other={tx('found.other')} data-wm-none={tx('none')} data-wm-choose={tx('choose')}>
+    <nav class="breadcrumb" aria-label={t(locale, 'breadcrumb.label')}>
+      <ol><li><a href={href(locale)}>{t(locale, 'breadcrumb.home')}</a></li><li><a href={href(locale, 'categories')}>{t(locale, 'nav.categories')}</a></li><li aria-current="page">{tx('title')}</li></ol>
+    </nav>
+    <div class="page-head"><h1>{tx('title')}</h1><p>{tx('lead')}</p></div>
+
+    <form class="wm-filters" role="search" aria-label={tx('filters')} data-wm-form hidden>
+      <label>{tx('q')}<input type="search" name="q" maxlength="60" autocomplete="off" enterkeyhint="search" /></label>
+      <label>{tx('part')}<select name="part"><option value="">{tx('part.all')}</option>{usedParts.map((x) => <option value={x}>{tx(`part.${x}`)}</option>)}</select></label>
+      <label>{tx('kind')}<select name="kind"><option value="">{tx('kind.all')}</option><option value="country">{tx('kind.country')}</option><option value="region">{tx('kind.region')}</option></select></label>
+      <button type="button" class="btn secondary" data-wm-reset>{tx('reset')}</button>
+    </form>
+    <p class="wm-status" role="status" data-wm-status></p>
+
+    <section class="wm-picked" aria-labelledby="wm-picked-h" data-wm-picked hidden tabindex="-1">
+      <h2 id="wm-picked-h">{tx('selected')}</h2>
+      <div data-wm-picked-body></div>
+      <button type="button" class="btn secondary" data-wm-clear>{tx('clear')}</button>
+    </section>
+
+    <section class="wm-map" aria-labelledby="wm-map-h" data-wm-map hidden>
+      <h2 id="wm-map-h" class="sr-only">{tx('map')}</h2>
+      <div class="wm-tools">
+        <button type="button" class="btn secondary" data-wm-zoom="in">{tx('zoomIn')}</button>
+        <button type="button" class="btn secondary" data-wm-zoom="out">{tx('zoomOut')}</button>
+        <button type="button" class="btn secondary" data-wm-zoom="reset">{tx('zoomReset')}</button>
+      </div>
+      <div class="wm-frame" data-wm-frame>
+        <p class="wm-wait" data-wm-wait>{tx('loading')}</p>
+        <p class="wm-fail" data-wm-fail hidden>{tx('failed')} <button type="button" class="btn secondary" data-wm-retry>{tx('retry')}</button></p>
+      </div>
+      <p class="muted wm-help" id="wm-help">{tx('mapHelp')}</p>
+      <p class="muted">{tx('legend')}</p>
+    </section>
+
+    <section aria-labelledby="wm-list-h">
+      <h2 id="wm-list-h" class="h-display underlined">{tx('list')}</h2>
+      <ul class="wm-list">
+        {items.map((i) => (
+          <li id={`kuhnya-${i.id}`} data-wm-item={i.id} data-wm-countries={i.p.countries.join(' ')} data-wm-parts={i.p.parts.join(' ')} data-wm-kind={i.p.kind} data-wm-text={i.text}>
+            <h3 data-wm-name>{i.label}</h3>
+            <p class="muted" data-wm-where>
+              {i.p.kind === 'region' ? `${tx('region')}: ${i.region}${i.countries.length ? ` (${i.countries.join(', ')})` : ''}` : i.p.kind === 'country' ? `${tx(i.countries.length > 1 ? 'countries' : 'country')}: ${i.countries.join(', ')}` : tx('noCountry')}
+            </p>
+            <p class="wm-count" data-wm-count>{tn(locale, 'category.count', i.count)}</p>
+            <p class="wm-links">
+              <a class="more-link" href={`?cuisine=${i.id}`} data-wm-pick hidden>{tx('show')}<span class="sr-only">: {i.label}</span></a>
+              <a class="more-link" href={discoveryUrl(locale, { cuisine: [i.id] })} data-wm-all>{tx('allRecipes')}<span class="sr-only">: {i.label}</span></a>
+            </p>
+            <details>
+              <summary>{tx('recipes')}<span class="sr-only">: {i.label}</span></summary>
+              <ul>{i.recipes.map((r) => <li><a href={r.url}>{r.title}</a></li>)}</ul>
+            </details>
+          </li>
+        ))}
+      </ul>
+    </section>
+    <p class="muted wm-note">{tx('note')}</p>
+    <p><a class="more-link" href={href(locale, 'categories')}>{tx('toCategories')}</a></p>
+  </div>
+</Base>
+<script>
+  import '../scripts/worldmap';
+</script>

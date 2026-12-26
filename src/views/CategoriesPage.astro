@@ -16,6 +16,7 @@ import { getChristmasTiles } from '../lib/christmas-tiles';
 import { editorialCollections, getTilePicks, tileKey, tileWidths, type TileFacet } from '../lib/category-tiles';
 import { href, t, tn, type Locale, type UiKey } from '../i18n';
 import { tGuides } from '../i18n/features/guides';
+import { tWorld } from '../i18n/features/worldmap';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -117,7 +118,7 @@ const jsonLd = [
     {cuisineCards.length > 0 && (
       <section class="dsec" aria-labelledby="dk-title">
         <div class="wrap">
-          <div class="dsec-head" data-reveal><h2 id="dk-title">{t(locale, 'disc.cui.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.cui.lead')}</p></div>
+          <div class="dsec-head" data-reveal><h2 id="dk-title">{t(locale, 'disc.cui.heading')}</h2><p class="dsec-lead">{t(locale, 'disc.cui.lead')}</p><a class="dlink" href={href(locale, 'worldmap')}>{tWorld(locale, 'title')}<span class="btn-arrow" aria-hidden="true">→</span></a></div>
           <ul class="dcuis" data-reveal-group data-tile-rotation>
             {cuisineCards.map(({ o, key, id, photo }) => <li data-tile={key} data-recipe-id={id}><DCard locale={locale} size="md" href={discoveryUrl(locale, { cuisine: [o.id] })} title={o.label} count={count(o.count)} photo={photo} sizes="(min-width: 64rem) 20vw, 45vw" /></li>)}
           </ul>
