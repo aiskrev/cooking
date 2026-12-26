@@ -7,6 +7,7 @@ import places from '../lib/worldmap/places.json';
 import { placeOf, PARTS, type Places } from '../lib/worldmap/core';
 import { discoveryUrl, getDiscovery } from '../lib/discovery';
 import { tWorld, type WorldKey } from '../i18n/features/worldmap';
+import { tBg } from '../i18n/features/bgmap';
 import { href, t, tn, localeInfo, type Locale } from '../i18n';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -94,7 +95,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', it
       </ul>
     </section>
     <p class="muted wm-note">{tx('note')}</p>
-    <p><a class="more-link" href={href(locale, 'categories')}>{tx('toCategories')}</a></p>
+    <p class="wm-links"><a class="more-link" href={href(locale, 'bgmap')}>{tBg(locale, 'title')}</a><a class="more-link" href={href(locale, 'categories')}>{tx('toCategories')}</a></p>
   </div>
 </Base>
 <script>

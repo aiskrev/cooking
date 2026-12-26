@@ -1,0 +1,85 @@
+---
+// „Кулинарна карта на България“ (/bg/karta-na-balgariya/[област]/, /en/map-of-bulgaria/[region]/). Без скрипт.
+// Рецепта се показва към област само когато редактор е потвърдил връзката (_regions.json) и рецептата е публикувана.
+import '../styles/bgmap.css';
+import Base from '../layouts/Base.astro';
+import RecipeCard from '../components/RecipeCard.astro';
+import BulgariaMap from '../components/BulgariaMap.astro';
+import { readDecisions, REGIONS, SOURCES } from '../lib/bulgaria/site';
+import { confirmed, hasRegion, KINDS } from '../lib/bulgaria/core';
+import { getRecipes } from '../lib/recipes';
+import { tBg, type BgKey } from '../i18n/features/bgmap';
+import { href, localeInfo, t, type Locale } from '../i18n';
+interface Props { locale: Locale; region?: string }
+const { locale, region: id } = Astro.props;
+const tx = (k: string, p?: Record<string, string>) => tBg(locale, k as BgKey, p);
+const region = REGIONS.find((r) => r.id === id), unknown = id === 'unspecified';
+const recipes = await getRecipes(locale), byId = new Map(recipes.map((r) => [r.id, r])), decisions = readDecisions();
+const linked = region ? confirmed(decisions, region.id, byId.keys()) : null;
+const none = linked && KINDS.every((k) => !linked[k].length);
+const open = unknown ? recipes.filter((r) => r.bg.cuisine === 'Българска' && !hasRegion(decisions, r.id)).sort((a, b) => a.data.title.localeCompare(b.data.title, localeInfo[locale].intl)) : [];
+const day = (iso: string) => new Intl.DateTimeFormat(locale === 'bg' ? 'bg-BG' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`));
+const title = region ? `${region[locale]} – ${tx('title')}` : unknown ? `${tx('unknown')} – ${tx('title')}` : tx('title');
+const slug = id ?? '';
+const other = locale === 'bg' ? 'en' : 'bg';
+const crumbs = [[t(locale, 'breadcrumb.home'), href(locale)], [tx('title'), href(locale, 'bgmap')], ...(id ? [[region ? region[locale] : tx('unknown'), href(locale, 'bgmap', id)]] : [])];
+const jsonLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, url], i) => ({ '@type': 'ListItem', position: i + 1, name, item: new URL(url, Astro.site).href })) };
+---
+<Base locale={locale} title={title} description={region ? region.summary[locale] : unknown ? tx('unknownLead') : tx('description')} alt={{ bg: href('bg', 'bgmap', slug), en: href('en', 'bgmap', slug) }} fallback={href(other, 'bgmap', slug)} jsonLd={jsonLd}>
+  <div class="wrap bgm">
+    <nav class="breadcrumb" aria-label={t(locale, 'breadcrumb.label')}>
+      <ol>{crumbs.map(([name, url], i) => <li aria-current={i === crumbs.length - 1 ? 'page' : undefined}>{i === crumbs.length - 1 ? name : <a href={url}>{name}</a>}</li>)}</ol>
+    </nav>
+    <div class="page-head">
+      {region && <p class="eyebrow">{tx('eyebrow')}</p>}
+      <h1>{region ? region[locale] : unknown ? tx('unknown') : tx('title')}</h1>
+      <p>{region ? region.summary[locale] : unknown ? tx('unknownLead') : tx('lead')}</p>
+    </div>
+
+    {!unknown && <BulgariaMap locale={locale} current={region?.id} />}
+    {!unknown && <p class="muted bgm-note">{tx('note')} {tx('outline')}</p>}
+
+    {!region && !unknown && (
+      <section aria-labelledby="bgm-list-h">
+        <h2 id="bgm-list-h" class="h-display underlined">{tx('list')}</h2>
+        <ul class="bgm-list">
+          {REGIONS.map((r) => <li><a href={href(locale, 'bgmap', r.id)}><span class="bgm-name">{r[locale]}</span><span class="muted">{r.dishes.slice(0, 3).map((d) => d[locale]).join(', ')}</span></a></li>)}
+          <li><a href={href(locale, 'bgmap', 'unspecified')}><span class="bgm-name">{tx('unknown')}</span></a></li>
+        </ul>
+        <p class="muted">{tx('kinds')}</p>
+        <p class="bgm-links"><a class="more-link" href={href(locale, 'worldmap')}>{tx('worldmap')}</a><a class="more-link" href={href(locale, 'categories')}>{tx('toCategories')}</a></p>
+      </section>
+    )}
+
+    {region && linked && (
+      <>
+        <div class="bgm-facts">
+          <section aria-labelledby="bgm-pr"><h2 id="bgm-pr">{tx('products')}</h2><ul>{region.products[locale].map((x) => <li>{x}</li>)}</ul></section>
+          <section aria-labelledby="bgm-te"><h2 id="bgm-te">{tx('techniques')}</h2><ul>{region.techniques[locale].map((x) => <li>{x}</li>)}</ul></section>
+          <section aria-labelledby="bgm-di"><h2 id="bgm-di">{tx('dishes')}</h2><ul>{region.dishes.map((x) => <li>{x[locale]}</li>)}</ul></section>
+        </div>
+        {'note' in region && region.note && <p class="bgm-note">{region.note[locale]}</p>}
+
+        <section class="section" aria-labelledby="bgm-re">
+          <h2 id="bgm-re" class="h-display underlined">{tx('recipes')}</h2>
+          {none ? <p data-bgm-empty>{tx('empty')}</p> : <p class="muted">{tx('kinds')}</p>}
+          {KINDS.filter((k) => linked[k].length).map((k) => (
+            <div data-bgm-kind={k}>
+              <h3>{tx(`kind.${k}`)}</h3>
+              <ul class="grid">{linked[k].map((s) => <li><RecipeCard recipe={byId.get(s)!} locale={locale} /></li>)}</ul>
+            </div>
+          ))}
+        </section>
+
+        <section aria-labelledby="bgm-so">
+          <h2 id="bgm-so">{tx('sources')}</h2>
+          <ul class="bgm-sources">{region.sources.map((k) => <li><a href={SOURCES[k].url} rel="noopener noreferrer" target="_blank">{SOURCES[k][locale]}</a> <span class="muted">({tx('checked', { date: day(SOURCES[k].checked) })})</span></li>)}</ul>
+        </section>
+      </>
+    )}
+
+    {unknown && (open.length ? <ul class="bgm-unknown">{open.map((r) => <li><a href={href(locale, 'recipes', r.id)}>{r.data.title}</a></li>)}</ul> : <p>{tx('unknownNone')}</p>)}
+
+    {id && <p class="bgm-links"><a class="more-link" href={href(locale, 'bgmap')}>{tx('all')}</a></p>}
+  </div>
+</Base>

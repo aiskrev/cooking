@@ -1,0 +1,25 @@
+/* „Кулинарна карта на България“ (F12). Избраната област се различава по пунктиран дебел контур и квадратен знак, не само по цвят. */
+.bgm-map { max-width: 52rem; margin: 0 0 0.5rem; }
+.bgm-map svg { display: block; width: 100%; height: auto; }
+.bgm-land { fill: var(--surface); stroke: none; }
+.bgm-edge { fill: none; stroke: var(--text); stroke-width: 2; vector-effect: non-scaling-stroke; pointer-events: none; }
+.bgm-area { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.bgm-map a text { fill: var(--text); font-size: 26px; paint-order: stroke; stroke: var(--surface); stroke-width: 6px; stroke-linejoin: round; }
+.bgm-map a:hover .bgm-area, .bgm-map a:focus-visible .bgm-area { stroke: var(--text); stroke-width: 3; }
+.bgm-map a:focus { outline: none; }
+.bgm-map a:focus-visible text { text-decoration: underline; }
+.bgm-map a[aria-current] .bgm-area { stroke: var(--accent); stroke-width: 4; stroke-dasharray: 8 4; }
+.bgm-map a[aria-current] text { text-decoration: underline; }
+.bgm-pin { fill: var(--text); }
+@media (max-width: 40rem) { .bgm-map a text { font-size: 40px; stroke-width: 9px; } }
+.bgm-note { max-width: 46rem; }
+.bgm-list, .bgm-unknown, .bgm-sources { list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.bgm-list, .bgm-unknown { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0 2rem; }
+.bgm-list a, .bgm-unknown a { display: flex; flex-direction: column; justify-content: center; gap: 0.15rem; min-height: 3.5rem; height: 100%; box-sizing: border-box; padding: 0.5rem 0; border-top: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.bgm-list a:hover .bgm-name, .bgm-unknown a:hover { text-decoration: underline; text-underline-offset: 0.25em; }
+.bgm-name { font-family: var(--font-head); font-size: 1.15rem; }
+.bgm-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 0 2rem; margin: 1.5rem 0; }
+.bgm-facts h2, .bgm-sources + h2 { font-size: 1.28rem; }
+.bgm-facts ul { margin: 0; padding-inline-start: 1.1rem; }
+.bgm-sources a { display: inline-flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; }
+.bgm-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
