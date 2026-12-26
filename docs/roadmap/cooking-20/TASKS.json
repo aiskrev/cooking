@@ -2099,85 +2099,278 @@
    "deps": [
     "F04"
    ],
-   "status": "TODO",
+   "status": "PARTIAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Режимът „Готвене“ се управляваше само с ръка: без четене на глас и без гласови команди; заглавката Permissions-Policy забраняваше микрофона на целия сайт.",
+   "promise": "Бутон „Глас“ в „Готвене“: прочитане на стъпката без микрофон и гласови команди на български и английски след обяснение и изрично включване, с видим индикатор, потвърждение при съмнение и спиране при затваряне, скрит раздел и напускане.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "N/A",
     "android": "NOT_RUN",
     "ios": "NOT_RUN",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/voice/commands.ts",
+    "src/lib/voice/gate.ts",
+    "src/lib/voice/speech.ts",
+    "src/scripts/voice/speak.ts",
+    "src/scripts/voice/listen.ts",
+    "src/scripts/cook-voice.ts",
+    "src/styles/voice.css",
+    "src/i18n/features/voice.ts",
+    "src/scripts/cook-mode.ts",
+    "src/i18n/features/cook.ts",
+    "src/styles/global.css",
+    "src/views/PrivacyPage.astro",
+    "astro.config.mjs",
+    "deploy/Caddyfile.prod",
+    "deploy/Caddyfile.cms",
+    "deploy/Caddyfile.container",
+    "deploy/Caddyfile.snippet",
+    "tools/qa/caddy-cache.sh"
+   ],
    "criteria": [
     {
      "id": "F10.01",
      "text": "Добави изрично включване в режим „Готвене“, видим индикатор за слушане, стоп и обяснение на обработката на гласа.",
-     "tests": []
+     "tests": [
+      "F10-e2e-chromium",
+      "F10-e2e-firefox",
+      "F10-e2e-webkit"
+     ]
     },
     {
      "id": "F10.02",
      "text": "Провери възможностите на браузъра и дали разпознаването изпраща аудио извън устройството.",
-     "tests": []
+     "tests": [
+      "F10-e2e-chromium",
+      "F10-e2e-firefox",
+      "F10-e2e-webkit"
+     ],
+     "why": "Проверено по спецификацията и MDN (27.12.2026): processLocally, available(), install(). Без тях сайтът не твърди, че разпознаването е на устройството. Мрежовият трафик на истински браузър не е наблюдаван."
     },
     {
      "id": "F10.03",
      "text": "Без скрито слушане, записване или изпращане без информиран избор.",
-     "tests": []
+     "tests": [
+      "F10-e2e-chromium",
+      "F10-e2e-firefox",
+      "F10-e2e-webkit",
+      "F10-headers"
+     ]
     },
     {
      "id": "F10.04",
      "text": "Спирай при затваряне на режима.",
-     "tests": []
+     "tests": [
+      "F10-e2e-chromium",
+      "F10-e2e-firefox",
+      "F10-e2e-webkit"
+     ]
     },
     {
      "id": "F10.05",
      "text": "Поддържай BG/EN команди за следваща/предишна стъпка, повторение, прочитане, показване на продукти, старт, пауза и отмяна на таймер с разпознаване на числови и словесни минути.",
-     "tests": []
+     "tests": [
+      "F10-unit",
+      "F10-e2e-chromium",
+      "F10-e2e-firefox",
+      "F10-e2e-webkit"
+     ]
     },
     {
      "id": "F10.06",
      "text": "Потвърди двусмислени команди.",
-     "tests": []
+     "tests": [
+      "F10-unit",
+      "F10-e2e-chromium",
+      "F10-e2e-firefox",
+      "F10-e2e-webkit"
+     ]
     },
     {
      "id": "F10.07",
      "text": "Не позволявай синтезираният глас да командва сам приложението.",
-     "tests": []
+     "tests": [
+      "F10-unit",
+      "F10-e2e-chromium",
+      "F10-e2e-firefox",
+      "F10-e2e-webkit"
+     ]
     },
     {
      "id": "F10.08",
      "text": "Осигури пълноценно ръчно управление.",
-     "tests": []
+     "tests": [
+      "F10-e2e-chromium",
+      "F10-e2e-firefox",
+      "F10-e2e-webkit"
+     ]
     },
     {
      "id": "F10.09",
      "text": "Провери разпознаването и синтеза отделно.",
-     "tests": []
+     "tests": [
+      "F10-e2e-chromium",
+      "F10-e2e-firefox",
+      "F10-e2e-webkit",
+      "F10-manual-mic"
+     ]
     },
     {
      "id": "F10.10",
      "text": "Тествай отказан микрофон, липса на поддръжка, шум, дублиран резултат, неправилен език и прекъсване.",
-     "tests": []
+     "tests": [
+      "F10-unit",
+      "F10-e2e-chromium",
+      "F10-e2e-firefox",
+      "F10-e2e-webkit",
+      "F10-manual-mic"
+     ]
     },
     {
      "id": "F10.11",
      "text": "Запиши по браузър и ОС кое е проверено с истински микрофон.",
-     "tests": []
+     "tests": [
+      "F10-manual-mic"
+     ],
+     "why": "Нито един браузър и ОС не е проверен с истински микрофон."
     },
     {
      "id": "F10.12",
      "text": "Тест на текстовия parser не доказва гласова команда.",
-     "tests": []
+     "tests": [],
+     "why": "Правило за отчитане: F10-unit проверява само текст, а сценарият ползва подменено разпознаване; гласова команда не е доказана."
     }
    ],
-   "tests": [],
-   "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "tests": [
+    {
+     "id": "F10-unit",
+     "title": "Разбор на команди BG/EN, минути, потвърждение, шум, повторения, собствен глас, избор на глас",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/voice-commands.test.mjs tests/feature-texts.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/voice-commands.test.mjs",
+      "tests/feature-texts.test.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F10-headers",
+     "title": "Permissions-Policy: микрофон само на публичните страници",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/permissions-policy.test.mjs",
+     "expected": "3/3, код 0",
+     "inputs": [
+      "tests/permissions-policy.test.mjs",
+      "cms/lib/http.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F10-e2e-chromium",
+     "title": "25 стъпки с подменени микрофон и глас в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f10-voice.mjs chromium",
+     "expected": "25/25, код 0",
+     "inputs": [
+      "tools/c20/e2e/f10-voice.mjs",
+      "tools/c20/e2e/f10-fake.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F10-e2e-firefox",
+     "title": "25 стъпки с подменени микрофон и глас в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f10-voice.mjs firefox",
+     "expected": "25/25, код 0",
+     "inputs": [
+      "tools/c20/e2e/f10-voice.mjs",
+      "tools/c20/e2e/f10-fake.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F10-e2e-webkit",
+     "title": "25 стъпки с подменени микрофон и глас в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f10-voice.mjs webkit",
+     "expected": "25/25, код 0",
+     "inputs": [
+      "tools/c20/e2e/f10-voice.mjs",
+      "tools/c20/e2e/f10-fake.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "T04-e2e-chromium",
+     "title": "T04: продължаване на EN и след затворен раздел, отказан микрофон и недостъпна услуга в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/t04-resume.mjs chromium",
+     "expected": "5/5, код 0",
+     "inputs": [
+      "tools/c20/e2e/t04-resume.mjs",
+      "tools/c20/e2e/f10-fake.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "T04-e2e-firefox",
+     "title": "T04: продължаване на EN и след затворен раздел, отказан микрофон и недостъпна услуга в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/t04-resume.mjs firefox",
+     "expected": "5/5, код 0",
+     "inputs": [
+      "tools/c20/e2e/t04-resume.mjs",
+      "tools/c20/e2e/f10-fake.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "T04-e2e-webkit",
+     "title": "T04: продължаване на EN и след затворен раздел, отказан микрофон и недостъпна услуга в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/t04-resume.mjs webkit",
+     "expected": "5/5, код 0",
+     "inputs": [
+      "tools/c20/e2e/t04-resume.mjs",
+      "tools/c20/e2e/f10-fake.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F10-manual-mic",
+     "title": "Ръчна проба с истински микрофон и глас по браузър и ОС",
+     "kind": "manual",
+     "cmd": "ръчно: „Готвене“ → „Глас“ → „Гласови команди“ → „Включи микрофона“; изречете командите от „Какво можете да кажете“",
+     "expected": "командите се разпознават; отказът и четенето работят",
+     "inputs": [],
+     "required": true,
+     "result": "BLOCKED",
+     "reason": "В средата няма микрофон и човек, който да говори."
+    }
+   ],
+   "blocker": "Не е пробвано с истински микрофон и истински глас в никой браузър и ОС (F10.09–F10.11): в средата няма микрофон, а подменените услуги не доказват разпознаване.",
+   "next": "Човек да пробва на живо/локално с микрофон: Chrome и Edge на Windows, Chrome на Android, Safari на iPhone и macOS – BG и EN команди, четене на глас, отказ на микрофона; резултатът да се запише по браузър и ОС.",
+   "verified": null,
+   "surfaceNotes": {
+    "web-bg": "Само с подменени SpeechRecognition и speechSynthesis (Chromium, Firefox, WebKit в контейнер с Linux). Истински микрофон и глас не са пробвани.",
+    "web-en": "Както при web-bg.",
+    "cms": "Администрацията не се пипа; микрофонът там остава забранен (F10-headers).",
+    "android": "Мобилното приложение няма гласово управление.",
+    "ios": "Мобилното приложение няма гласово управление.",
+    "production": "Не е качено. Трябва новият Caddyfile; без него заглавката microphone=() спира гласовите команди."
+   }
   },
   {
    "id": "F11",
@@ -4661,9 +4854,13 @@
   {
    "id": "T04",
    "text": "Започни готвене на BG, премини към EN, затвори таба и отвори отново. Провери снимка, стъпка, количества и два таймера. Повтори при отказан микрофон и недостъпна външна услуга.",
-   "status": "NOT_RUN",
-   "reason": "Чака гласовото управление (F10) за отказания микрофон; останалото се проверява от F04.",
-   "tests": []
+   "status": "PASS",
+   "reason": "Започнато на BG, продължено на EN и след затворен раздел: същите кадър, стъпка, количества за 6 порции и два таймера; повторено при отказан микрофон и недостъпна услуга за разпознаване (подменени – не истински микрофон).",
+   "tests": [
+    "T04-e2e-chromium",
+    "T04-e2e-firefox",
+    "T04-e2e-webkit"
+   ]
   },
   {
    "id": "T05",
