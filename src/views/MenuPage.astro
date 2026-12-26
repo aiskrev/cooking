@@ -1,0 +1,105 @@
+---
+import Base from '../layouts/Base.astro';
+import { href, localeInfo, type Locale } from '../i18n';
+import { tMenu } from '../i18n/features/menu';
+import { MEALS } from '../lib/menu/model';
+import { EXTRA_DISH } from '../lib/menu/generate';
+import { getDiscovery } from '../lib/discovery';
+import '../styles/menu.css';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const x = (k: Parameters<typeof tMenu>[1], p?: Record<string, string | number>) => tMenu(locale, k, p);
+const dish = (await getDiscovery(locale)).facets.dish;
+const dishName = (id: string) => dish.find((d) => d.id === id)?.label;
+// 1–7 януари 2024 г. е седмица, започваща в понеделник
+const weekdayName = (d: number) => new Intl.DateTimeFormat(localeInfo[locale].intl, { weekday: 'long', timeZone: 'UTC' }).format(Date.UTC(2024, 0, d || 7));
+---
+<Base locale={locale} title={x('title')} description={x('description')} noindex alt={{ bg: href('bg', 'menu'), en: href('en', 'menu') }}>
+  <div class="wrap mn" data-mn>
+    <div class="page-head"><h1>{x('title')}</h1><p>{x('lead')}</p></div>
+    <noscript><p>{x('noscript')}</p></noscript>
+    <div class="mn-bar">
+      <div class="mn-nav" role="group" aria-label={x('view.week')}>
+        <button type="button" class="round-btn" data-mn-prev aria-label={x('week.prev')}>‹</button>
+        <h2 class="mn-week" data-mn-week aria-live="polite"></h2>
+        <button type="button" class="round-btn" data-mn-next aria-label={x('week.next')}>›</button>
+        <button type="button" class="link-btn" data-mn-this>{x('week.this')}</button>
+      </div>
+      <div class="mn-opts">
+        <label>{x('start')}<select data-mn-start>{[1, 2, 3, 4, 5, 6, 0].map((d) => <option value={d}>{weekdayName(d)}</option>)}</select></label>
+        <div class="mn-seg" role="group" aria-label={x('view')}>
+          <button type="button" data-mn-view="week" aria-pressed="true">{x('view.week')}</button>
+          <button type="button" data-mn-view="day" aria-pressed="false">{x('view.day')}</button>
+        </div>
+        <label data-mn-daywrap hidden>{x('day.pick')}<select data-mn-day></select></label>
+      </div>
+      <details class="mn-people">
+        <summary>{x('people.default')}</summary>
+        <div>
+          {MEALS.map((m) => <label data-mn-pm={m}>{x(`meal.${m}`)}<input type="number" min="1" max="24" inputmode="numeric" data-mn-default={m} /></label>)}
+          <label class="mn-tick"><input type="checkbox" class="ing-check" data-mn-extra /><span>{x('extra.on')}</span></label>
+          <p class="muted small">{x('people.note')}</p>
+        </div>
+      </details>
+    </div>
+    <div class="mn-status"><p role="status" aria-live="polite" data-mn-status></p><button type="button" class="link-btn" data-mn-undo hidden>{x('undo')}</button></div>
+    <p class="notice" data-mn-warn hidden></p>
+    <p class="notice" data-mn-fail hidden>{x('fail')} <button type="button" class="btn small" data-mn-retry>{x('retry')}</button></p>
+    <div class="mn-days" data-mn-days></div>
+    <p class="muted small mn-draghint">{x('drag.hint')}</p>
+
+    <details class="mn-panel" data-mn-gen>
+      <summary>{x('gen')}</summary>
+      <form data-mn-genform novalidate>
+        <p class="muted small">{x('gen.lead')}</p>
+        <fieldset><legend>{x('gen.meals')}</legend>
+          <div class="mn-ticks">{MEALS.map((m) => <label class="mn-tick" data-mn-pm={m}><input type="checkbox" class="ing-check" name="meal" value={m} checked={m === 'lunch' || m === 'dinner'} /><span>{x(`meal.${m}`)}</span></label>)}</div>
+        </fieldset>
+        <div class="mn-fields">
+          <label data-mn-pm="extra">{x('gen.extra')}<select name="extraDish">{EXTRA_DISH.filter(dishName).map((d) => <option value={d}>{dishName(d)}</option>)}</select></label>
+          <label class="mn-wide">{x('gen.pref')}<input type="text" name="pref" maxlength="200" autocomplete="off" placeholder={x('gen.pref.hint')} /></label>
+          <label>{x('gen.time')}<select name="time"><option value="">{x('gen.time.any')}</option>{[20, 30, 45, 60, 90].map((n) => <option value={n}>{x('gen.time.t', { t: locale === 'bg' ? `${n} мин` : `${n} min` })}</option>)}</select></label>
+        </div>
+        <label class="mn-tick"><input type="checkbox" class="ing-check" name="pantry" /><span>{x('gen.pantry')}</span></label>
+        <div class="mn-fields" data-mn-pantryopts hidden>
+          <label>{x('gen.pantry.miss')}<select name="miss"><option>0</option><option selected>2</option><option>4</option></select></label>
+          <p class="muted small" data-mn-pantrynone hidden>{x('gen.pantry.none')} <a href={href(locale, 'pantry')}>{x('gen.pantry.link')}</a></p>
+        </div>
+        <div class="mn-fields">
+          <label>{x('gen.budget')}<input type="text" name="budget" inputmode="decimal" autocomplete="off" aria-describedby="mn-budget-note" /></label>
+          <p class="muted small" id="mn-budget-note" data-mn-budgetnote>{x('gen.budget.note')}</p>
+        </div>
+        <button type="submit" class="btn">{x('gen.go')}</button>
+        <div data-mn-genout role="status" aria-live="polite"></div>
+      </form>
+    </details>
+
+    <section class="mn-sum" aria-labelledby="mn-sum-h">
+      <h2 id="mn-sum-h">{x('sum.title')}</h2>
+      <p class="notice" data-mn-changed hidden>{x('changed')}</p>
+      <div class="actions">
+        <button type="button" class="btn" data-mn-send>{x('send')}</button>
+        <button type="button" class="btn secondary" data-mn-list aria-expanded="false" aria-controls="mn-list">{x('sum.show')}</button>
+        <button type="button" class="btn secondary" data-mn-print>{x('print')}</button>
+        <a class="small" href={href(locale, 'shopping')}>{x('send.open')}</a>
+      </div>
+      <p role="status" aria-live="polite" data-mn-sendout></p>
+      <div id="mn-list" data-mn-listbox hidden></div>
+      <div data-mn-cost hidden><h3>{x('cost.title')}</h3><p data-mn-costtext></p><p class="muted small">{x('cost.note')}</p></div>
+    </section>
+
+    <div class="mn-sheet" data-mn-sheet></div>
+
+    <dialog class="mn-dialog" data-mn-picker aria-labelledby="mn-pick-h">
+      <div class="mn-dialog-head"><h2 id="mn-pick-h">{x('pick.title')}</h2><button type="button" class="link-btn" data-mn-close>{x('close')}</button></div>
+      <p class="muted" data-mn-pickslot></p>
+      <label>{x('pick.search')}<input type="search" data-mn-q maxlength="200" autocomplete="off" placeholder={x('pick.hint')} /></label>
+      <label class="mn-tick"><input type="checkbox" class="ing-check" data-mn-fav /><span>{x('pick.fav')}</span></label>
+      <p class="muted small" role="status" aria-live="polite" data-mn-pickmsg></p>
+      <ul class="mn-picks" data-mn-picks></ul>
+    </dialog>
+  </div>
+</Base>
+<script>
+  import '../scripts/menu-page';
+</script>

@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import { href, type Locale } from '../i18n';
+import { tPlan } from '../i18n/features/plan';
+import '../styles/plan.css';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const x = (k: Parameters<typeof tPlan>[1]) => tPlan(locale, k);
+---
+<Base locale={locale} title={x('title')} description={x('description')} noindex alt={{ bg: href('bg', 'plan'), en: href('en', 'plan') }}>
+  <div class="wrap pl" data-pl>
+    <div class="page-head"><h1>{x('title')}</h1><p>{x('lead')}</p></div>
+    <noscript><p>{x('noscript')}</p></noscript>
+    <p class="notice" data-pl-warn hidden></p>
+    <p class="pl-status" role="status" aria-live="polite" data-pl-status></p>
+
+    <section aria-labelledby="pl-dishes">
+      <h2 id="pl-dishes">{x('dishes')}</h2>
+      <ul class="pl-dishes" data-pl-dishes></ul>
+      <p class="muted" data-pl-nodishes>{x('dishes.none')}</p>
+      <div class="pl-add">
+        <label>{x('search')}<input type="search" data-pl-q maxlength="200" autocomplete="off" placeholder={x('search.hint')} /></label>
+        <button type="button" class="btn small secondary" data-pl-fav aria-pressed="false">{x('fav')}</button>
+      </div>
+      <p class="muted small" role="status" aria-live="polite" data-pl-found></p>
+      <ul class="pl-results" data-pl-results></ul>
+      <div class="pl-add" data-pl-fromday>
+        <label>{x('fromday')}<select data-pl-day></select></label>
+        <button type="button" class="btn small secondary" data-pl-addday>{x('fromday.add')}</button>
+      </div>
+      <p class="muted small" data-pl-noday hidden>{x('fromday.none')} <a href={href(locale, 'menu')}>{tPlan(locale, 'fromday')}</a></p>
+    </section>
+
+    <section aria-labelledby="pl-kitchen">
+      <h2 id="pl-kitchen">{x('kitchen')}</h2>
+      <form class="pl-fields" data-pl-kitchen novalidate>
+        <label class="pl-serve">{x('serve')}<input type="datetime-local" name="serve" /></label>
+        <label>{x('cooks')}<input type="number" name="cooks" min="1" max="6" inputmode="numeric" /></label>
+        <label>{x('ovens')}<input type="number" name="ovens" min="0" max="4" inputmode="numeric" /></label>
+        <label>{x('burners')}<input type="number" name="burners" min="0" max="8" inputmode="numeric" /></label>
+        <label>{x('vessels')}<input type="number" name="vessels" min="1" max="20" inputmode="numeric" /></label>
+      </form>
+    </section>
+
+    <section aria-labelledby="pl-tasks" data-pl-taskbox hidden>
+      <h2 id="pl-tasks">{x('tasks')}</h2>
+      <p class="muted small">{x('tasks.note')}</p>
+      <div data-pl-tasks></div>
+      <button type="button" class="btn" data-pl-make>{x('make')}</button>
+    </section>
+
+    <section aria-labelledby="pl-plan" data-pl-planbox hidden>
+      <h2 id="pl-plan">{x('plan')}</h2>
+      <div data-pl-notes></div>
+      <div class="actions">
+        <button type="button" class="btn" data-pl-late>{x('late')}</button>
+        <button type="button" class="btn secondary" data-pl-remake>{x('remake')}</button>
+      </div>
+      <p class="muted small">{x('timer.note')}</p>
+      <div data-pl-timeline></div>
+      <p class="sr-only" role="alert" data-pl-alert></p>
+      <details class="pl-log"><summary>{x('log')}</summary><ol data-pl-log></ol></details>
+    </section>
+
+    <section data-pl-shopbox hidden>
+      <div class="actions">
+        <button type="button" class="btn secondary" data-pl-shop>{x('shop')}</button>
+        <a class="small" href={href(locale, 'shopping')}>{x('shop.open')}</a>
+      </div>
+      <p class="muted small">{x('shop.note')}</p>
+      <p role="status" aria-live="polite" data-pl-shopout></p>
+      <button type="button" class="link-btn" data-pl-clear>{x('clear')}</button>
+    </section>
+  </div>
+</Base>
+<script>
+  import '../scripts/plan-page';
+</script>

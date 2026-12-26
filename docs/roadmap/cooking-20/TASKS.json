@@ -264,85 +264,225 @@
     "F03",
     "F01"
    ],
-   "status": "TODO",
+   "status": "PARTIAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Нямаше седмично меню; маршрутите /bg/sedmichno-menyu/ и /en/weekly-menu/ бяха запазени без страници.",
+   "promise": "Посетителят подрежда храненията за седмицата с бутони или влачене, попълва празните места без да нарушава изключенията си, изпраща продуктите в общия списък без дубликати и отпечатва менюто.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "N/A",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/menu/dates.ts",
+    "src/lib/menu/model.ts",
+    "src/lib/menu/generate.ts",
+    "src/lib/menu/send.ts",
+    "src/views/MenuPage.astro",
+    "src/scripts/menu-page.ts",
+    "src/scripts/menu-add.ts",
+    "src/scripts/menu-entry.ts",
+    "src/scripts/menu-store.ts",
+    "src/components/MenuAdd.astro",
+    "src/components/MenuLink.astro",
+    "src/styles/menu.css",
+    "src/styles/menu-entry.css",
+    "src/i18n/features/menu.ts",
+    "src/pages/bg/sedmichno-menyu.astro",
+    "src/pages/en/weekly-menu.astro",
+    "src/views/RecipePage.astro",
+    "src/views/FavoritesPage.astro",
+    "src/views/ShoppingPage.astro",
+    "src/components/HomeKitchen.astro",
+    "src/components/SurpriseMe.astro",
+    "src/lib/consent/inventory.ts"
+   ],
    "criteria": [
     {
      "id": "F02.01",
      "text": "Направи седемдневен календар с начало на седмицата, брой хора и отделни хранения.",
-     "tests": []
+     "tests": [
+      "F02-unit",
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ]
     },
     {
      "id": "F02.02",
      "text": "Добавяй от рецепта, любими и търсене.",
-     "tests": []
+     "tests": [
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ]
     },
     {
      "id": "F02.03",
      "text": "Позволи преместване, копиране, размяна, премахване, отмяна и заключване на избраните хранения.",
-     "tests": []
+     "tests": [
+      "F02-unit",
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ]
     },
     {
      "id": "F02.04",
      "text": "Осигури алтернатива на drag-and-drop за телефон и клавиатура.",
-     "tests": []
+     "tests": [
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ]
     },
     {
      "id": "F02.05",
      "text": "Реализирай автоматичен подбор по време, предпочитания, изключени продукти, наличности и бюджет само при надеждни цени.",
-     "tests": []
+     "tests": [
+      "F02-unit",
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ]
     },
     {
      "id": "F02.06",
      "text": "Пази заключените позиции.",
-     "tests": []
+     "tests": [
+      "F02-unit",
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ]
     },
     {
      "id": "F02.07",
      "text": "При липса на съвпадение покажи кое условие ограничава избора.",
-     "tests": []
+     "tests": [
+      "F02-unit",
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ]
     },
     {
      "id": "F02.08",
      "text": "Не разхлабвай тихо изключенията.",
-     "tests": []
+     "tests": [
+      "F02-unit",
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ]
     },
     {
      "id": "F02.09",
      "text": "Избягвай повторения, освен при съзнателно планиране на остатъци.",
-     "tests": []
+     "tests": [
+      "F02-unit",
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ]
     },
     {
      "id": "F02.10",
      "text": "Съхрани локално, а при разрешена синхронизация и в профила.",
-     "tests": []
+     "tests": [
+      "F02-unit",
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ],
+     "why": "Локалният запис е проверен. Частта „в профила“ не е направена: сървърът няма място за меню без нова миграция."
     },
     {
      "id": "F02.11",
      "text": "Добави общ списък, преглед по дни и печат/PDF с кирилица, порции и линкове.",
-     "tests": []
+     "tests": [
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ]
     },
     {
      "id": "F02.12",
      "text": "Тествай 7 дни с 14 хранения, смяна на месец и година, различни порции в два дни, генериране само на празни позиции и повторно изпращане към F03 без дубликати.",
-     "tests": []
+     "tests": [
+      "F02-unit",
+      "F02-e2e-chromium",
+      "F02-e2e-firefox",
+      "F02-e2e-webkit"
+     ]
     }
    ],
-   "tests": [],
-   "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "tests": [
+    {
+     "id": "F02-unit",
+     "title": "Дати (ISO 52/53/1, лятно време), промени и заключване, остатъци, подбор със семе, партиди за списъка",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/menu.test.mjs tests/consent-inventory.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/menu.test.mjs",
+      "tests/consent-inventory.test.mjs",
+      "src/lib/menu/dates.ts",
+      "src/lib/menu/model.ts",
+      "src/lib/menu/generate.ts",
+      "src/lib/menu/send.ts"
+     ],
+     "required": true
+    },
+    {
+     "id": "F02-e2e-chromium",
+     "title": "29 стъпки със сглобения сайт в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f02-menu.mjs chromium",
+     "expected": "29/29, код 0",
+     "inputs": [
+      "tools/c20/e2e/f02-menu.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F02-e2e-firefox",
+     "title": "29 стъпки със сглобения сайт в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f02-menu.mjs firefox",
+     "expected": "29/29, код 0",
+     "inputs": [
+      "tools/c20/e2e/f02-menu.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F02-e2e-webkit",
+     "title": "29 стъпки със сглобения сайт в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f02-menu.mjs webkit",
+     "expected": "29/29, код 0",
+     "inputs": [
+      "tools/c20/e2e/f02-menu.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    }
+   ],
+   "blocker": "Синхронизацията на менюто в профила: сървърът няма място за меню – нужни са нова миграция и API (забранени в тази задача). Менюто се пази само в браузъра (localStorage „week-menu“).",
+   "next": "При разрешена миграция: таблица за меню по потребител и API по образец на shopping_lists.",
+   "verified": null,
+   "surfaceNotes": {
+    "cms": "Функцията е само в публичния сайт.",
+    "android": "Приложението не се променя.",
+    "ios": "Приложението не се променя.",
+    "production": "Не е качвано."
+   }
   },
   {
    "id": "F03",
@@ -2214,7 +2354,7 @@
    "deps": [
     "F06"
    ],
-   "status": "PARTIAL",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
    "before": "На сайта нямаше случаен избор на рецепта.",
    "promise": "С едно натискане посетителят получава подходяща рецепта със снимка и обяснение, може да поиска друга, да я запази и да зададе ограничения; изключен продукт никога не се предлага.",
@@ -2245,7 +2385,10 @@
     "src/lib/search/describe.ts",
     "src/lib/search/types.ts",
     "src/lib/search/index-core.ts",
-    "src/lib/search/index-build.ts"
+    "src/lib/search/index-build.ts",
+    "src/components/MenuAdd.astro",
+    "src/scripts/menu-entry.ts",
+    "src/scripts/menu-add.ts"
    ],
    "criteria": [
     {
@@ -2341,10 +2484,10 @@
     },
     {
      "id": "F14-e2e-chromium",
-     "title": "20 стъпки със сглобения сайт в chromium",
+     "title": "21 стъпки със сглобения сайт в chromium",
      "kind": "e2e",
      "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f14-surprise.mjs chromium",
-     "expected": "20/20, код 0",
+     "expected": "21/21, код 0",
      "inputs": [
       "tools/c20/e2e/f14-surprise.mjs",
       "tools/c20/e2e/lib.mjs"
@@ -2353,10 +2496,10 @@
     },
     {
      "id": "F14-e2e-firefox",
-     "title": "20 стъпки със сглобения сайт в firefox",
+     "title": "21 стъпки със сглобения сайт в firefox",
      "kind": "e2e",
      "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f14-surprise.mjs firefox",
-     "expected": "20/20, код 0",
+     "expected": "21/21, код 0",
      "inputs": [
       "tools/c20/e2e/f14-surprise.mjs",
       "tools/c20/e2e/lib.mjs"
@@ -2365,10 +2508,10 @@
     },
     {
      "id": "F14-e2e-webkit",
-     "title": "20 стъпки със сглобения сайт в webkit",
+     "title": "21 стъпки със сглобения сайт в webkit",
      "kind": "e2e",
      "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f14-surprise.mjs webkit",
-     "expected": "20/20, код 0",
+     "expected": "21/21, код 0",
      "inputs": [
       "tools/c20/e2e/f14-surprise.mjs",
       "tools/c20/e2e/lib.mjs"
@@ -2376,8 +2519,8 @@
      "required": true
     }
    ],
-   "blocker": "„Добави в менюто“ чака F02: бутонът е скрит, докато страницата няма <html data-menu-add>.",
-   "next": "В F02: сложете data-menu-add на <html> и слушайте document „menu:add“ ({detail:{id}}); после повторете сценария и сменете статуса.",
+   "blocker": "",
+   "next": "Преглед и сливане.",
    "verified": null,
    "surfaceNotes": {
     "cms": "Функцията е само в публичния сайт.",
@@ -2394,75 +2537,198 @@
     "F03",
     "F04"
    ],
-   "status": "TODO",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Нямаше график за готвене; маршрутите /bg/plan-za-gotvene/ и /en/cooking-plan/ бяха запазени без страници.",
+   "promise": "От няколко рецепти посетителят получава график по часове за желания час според готвачите, фурните, котлоните и съдовете; вижда конфликтите и най-ранния постижим час, отбелязва готовото и преизчислява при закъснение.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "N/A",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/plan/tasks.ts",
+    "src/lib/plan/schedule.ts",
+    "src/lib/plan/state.ts",
+    "src/pages/plan/[slug].json.ts",
+    "src/views/PlanPage.astro",
+    "src/scripts/plan-page.ts",
+    "src/styles/plan.css",
+    "src/i18n/features/plan.ts",
+    "src/pages/bg/plan-za-gotvene.astro",
+    "src/pages/en/cooking-plan.astro",
+    "src/components/MenuLink.astro",
+    "src/views/RecipePage.astro",
+    "src/scripts/menu-page.ts",
+    "src/lib/consent/inventory.ts"
+   ],
    "criteria": [
     {
      "id": "F15.01",
      "text": "Създай план от няколко рецепти с желан час на сервиране, налични фурни, котлони, съдове и брой хора, които готвят.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.02",
      "text": "Реализирай зависимости между стъпките, активна работа, печене, охлаждане, мариноване, почивка и загряване.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.03",
      "text": "Не приемай автоматично, че steps.time е цялата продължителност на работата.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.04",
      "text": "При липсваща информация предложи ръчна настройка с ясно обозначена оценка.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.05",
      "text": "Осигури обратно планиране, списък по часове, преместване, „Готово“, „Закъснявам с 10 минути“, преизчисление на оставащото, история на промените и свързани таймери.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.06",
      "text": "Избягвай едновременно възлагане на ръчна работа на един човек и несъвместими температури в една фурна.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.07",
      "text": "При невъзможен график покажи най-ранния постижим час и причината.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.08",
      "text": "Не съкращавай автоматично критични технологични времена.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.09",
      "text": "Тест — салата, основно и десерт за 19:00 с една фурна, после с две.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.10",
      "text": "Провери конфликт, циклична зависимост, старт предния ден, промяна след започване, рестарт, вече приключени стъпки и споделен списък за покупки.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     }
    ],
-   "tests": [],
+   "tests": [
+    {
+     "id": "F15-unit",
+     "title": "Задачи от стъпките, обратно планиране, една и две фурни, цикъл, предния ден, „Готово“, закъснение, запис",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/plan.test.mjs tests/consent-inventory.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/plan.test.mjs",
+      "tests/consent-inventory.test.mjs",
+      "src/lib/plan/tasks.ts",
+      "src/lib/plan/schedule.ts",
+      "src/lib/plan/state.ts"
+     ],
+     "required": true
+    },
+    {
+     "id": "F15-e2e-chromium",
+     "title": "23 стъпки със сглобения сайт в chromium (вкл. T05)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f15-plan.mjs chromium",
+     "expected": "23/23, код 0",
+     "inputs": [
+      "tools/c20/e2e/f15-plan.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F15-e2e-firefox",
+     "title": "23 стъпки със сглобения сайт в firefox (вкл. T05)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f15-plan.mjs firefox",
+     "expected": "23/23, код 0",
+     "inputs": [
+      "tools/c20/e2e/f15-plan.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F15-e2e-webkit",
+     "title": "23 стъпки със сглобения сайт в webkit (вкл. T05)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f15-plan.mjs webkit",
+     "expected": "23/23, код 0",
+     "inputs": [
+      "tools/c20/e2e/f15-plan.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    }
+   ],
    "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "next": "Преглед и сливане. Видът и времето на задачите се разпознават по текста на стъпките и са предложение, което човекът проверява.",
+   "verified": null,
+   "surfaceNotes": {
+    "cms": "Функцията е само в публичния сайт.",
+    "android": "Приложението не се променя.",
+    "ios": "Приложението не се променя.",
+    "production": "Не е качвано."
+   }
   },
   {
    "id": "F16",

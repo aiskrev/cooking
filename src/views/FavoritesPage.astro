@@ -4,6 +4,8 @@
 // Ключът е стабилният идентификатор на рецептата – любимите се запазват при смяна на езика. Страницата съдържа всички рецепти скрити и показва избраните.
 import Base from '../layouts/Base.astro';
 import RecipeCard from '../components/RecipeCard.astro';
+import MenuAdd from '../components/MenuAdd.astro';
+import MenuLink from '../components/MenuLink.astro';
 import { getRecipes } from '../lib/recipes';
 import { href, t, type Locale } from '../i18n';
 interface Props { locale: Locale }
@@ -16,6 +18,8 @@ const recipes = await getRecipes(locale);
       <h1>{t(locale, 'favorites.title')}</h1>
       <p class="muted" data-fav-lead>{t(locale, 'favorites.lead')}</p>
     </div>
+    <MenuLink locale={locale} place="favorites" />
+    <MenuAdd />
     <p class="small" role="status" aria-live="polite" data-fav-status></p>
     <p class="empty" data-fav-empty hidden>{t(locale, 'favorites.empty')}</p>
     <ul class="grid section" data-fav-grid>

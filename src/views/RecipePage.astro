@@ -13,6 +13,9 @@ import AboutRecipe from '../components/AboutRecipe.astro';
 import SwapPanel from '../components/SwapPanel.astro';
 import Nutrition from '../components/Nutrition.astro';
 import Cost from '../components/Cost.astro';
+import MenuAdd from '../components/MenuAdd.astro';
+import { tMenu } from '../i18n/features/menu';
+import { tPlan } from '../i18n/features/plan';
 import { englishIngredients, getRecipes, getPhotos, getRelated, categoryName, type Photo as PhotoT, type Recipe } from '../lib/recipes';
 import { ogImage, schemaImages, stepImageUrl, thumbUrl } from '../lib/images';
 import { isoDuration, jsonForScript, slugify } from '../lib/text';
@@ -194,6 +197,8 @@ const origin = originView(recipe, photos);
           <a class="btn" href="#sastavki">{t(locale, 'recipe.toIngredients')}</a>
           <button type="button" class="btn secondary" data-cook-open>{t(locale, 'recipe.cookMode')}</button>
           <button type="button" class="btn secondary" data-fav-toggle aria-pressed="false">{t(locale, 'favorites.add')}</button>
+          <button type="button" class="btn secondary" data-menu-open={recipe.id}>{tMenu(locale, 'add.open')}</button><MenuAdd />
+          <a class="btn secondary" href={`${href(locale, 'plan')}#dish=${recipe.id}`}>{tPlan(locale, 'link.recipe')}</a>
           <button type="button" class="btn secondary" data-cooked-toggle aria-pressed="false">{t(locale, 'recipe.cooked')}</button>
           <button type="button" class="btn secondary" data-print>{t(locale, 'recipe.print')}</button>
           <button type="button" class="btn secondary" data-share data-share-title={d.title}>{t(locale, 'recipe.share')}</button>
