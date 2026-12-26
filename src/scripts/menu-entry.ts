@@ -1,6 +1,5 @@
 // Входовете „Добави в менюто“: бутонът на рецептата, „Изненадай ме“ (събитието menu:add), любимите и резултатите от търсенето.
 // Прозорецът и данните се зареждат чак при натискане.
-import { locale } from '../i18n/client';
 
 document.documentElement.setAttribute('data-menu-add', '');
 const open = (id: string) => void import('./menu-add').then((m) => m.openAdd(id));
@@ -12,7 +11,8 @@ document.addEventListener('click', (e) => {
 
 const idFrom = (a: HTMLAnchorElement | null) => (a ? new URL(a.href).pathname.split('/').filter(Boolean).pop() : undefined);
 async function decorate(list: Element, item: string, link: string): Promise<void> {
-  const { tMenu } = await import('../i18n/features/menu'); // текстовете трябват само в любимите и търсенето
+  // текстовете и езикът трябват само в любимите и търсенето; началната и рецептата не ги теглят
+  const [{ tMenu }, { locale }] = await Promise.all([import('../i18n/features/menu'), import('../i18n/client')]);
   const run = () => list.querySelectorAll<HTMLElement>(item).forEach((li) => {
     if (li.querySelector('[data-menu-open]')) return;
     const a = li.querySelector<HTMLAnchorElement>(link), id = idFrom(a);

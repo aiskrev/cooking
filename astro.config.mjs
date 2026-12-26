@@ -17,6 +17,9 @@ export default defineConfig({
   outDir: process.env.ASTRO_OUT_DIR || './dist',
   trailingSlash: 'always',
   build: { format: 'directory' },
+  // Малките стилове на една страница (до 8 KB) са вградени: отделната заявка бави първото показване повече от байтовете.
+  // menu.css се тегли с прозореца „Добави в менюто“ (src/scripts/menu-add.ts) и остава файл: CSP не допуска data: стилове.
+  vite: { build: { assetsInlineLimit: (file, content) => (file.endsWith('/menu.css') ? false : file.endsWith('.css') && content.length < 8192 ? true : undefined) } },
   // ВСЯКА публична снимка минава през услугата с вграден watermark (src/lib/watermark/astro-service.mjs, docs/image-protection/).
   // Кодиране на снимките: същата резолюция, по-малко байтове (пести място на сървъра). AVIF е основният формат; WebP е само резервен.
   // Проверено на 1:1 срещу оригинала – разликата не се вижда. Смяна на тези числа изисква изчистване на кеша на изображенията.

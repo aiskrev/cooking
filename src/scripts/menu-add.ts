@@ -6,12 +6,21 @@ import { addDays, dateText, today } from '../lib/menu/dates';
 import { MEALS, keyOf, put, type Meal } from '../lib/menu/model';
 import { byId, loadKitchen } from './kitchen-data';
 import { loadMenu, saveMenu } from './menu-store';
-import '../styles/menu.css';
+import menuCss from '../styles/menu.css?url';
+
+/** Стиловете на прозореца идват с него, а не с всяка страница: иначе бавят първото показване */
+const styled = new Promise<void>((done) => {
+  if ([...document.styleSheets].some((s) => s.href && new URL(s.href).pathname === new URL(menuCss, location.href).pathname)) return done();
+  const l = document.createElement('link');
+  l.rel = 'stylesheet'; l.href = menuCss; l.onload = l.onerror = () => done();
+  document.head.append(l);
+});
 
 const x = (k: Parameters<typeof tMenu>[1], p?: Record<string, string | number>) => tMenu(locale, k, p);
 const el = <K extends keyof HTMLElementTagNameMap>(tag: K, props: Partial<HTMLElementTagNameMap[K]> = {}, ...kids: (Node | string)[]) => { const n = Object.assign(document.createElement(tag), props) as HTMLElementTagNameMap[K]; n.append(...kids); return n; };
 
-export function openAdd(id: string): void {
+export async function openAdd(id: string): Promise<void> {
+  await styled;
   document.querySelector('[data-mn-adder]')?.remove();
   const back = document.activeElement as HTMLElement | null, { menu } = loadMenu(), start = today();
   const day = el('select', { name: 'day' }, ...Array.from({ length: 14 }, (_, i) => { const d = addDays(start, i); return el('option', { value: d, textContent: dateText(d, localeInfo[locale].intl) }); }));
