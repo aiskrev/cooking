@@ -9,6 +9,7 @@ import RecipeCard from '../components/RecipeCard.astro';
 import RecipeTools from '../components/RecipeTools.astro';
 import Community from '../components/Community.astro';
 import AboutRecipe from '../components/AboutRecipe.astro';
+import SwapPanel from '../components/SwapPanel.astro';
 import { englishIngredients, getRecipes, getPhotos, getRelated, categoryName, type Photo as PhotoT, type Recipe } from '../lib/recipes';
 import { ogImage, schemaImages, stepImageUrl, thumbUrl } from '../lib/images';
 import { isoDuration, jsonForScript, slugify } from '../lib/text';
@@ -235,6 +236,7 @@ const origin = originView(recipe, photos);
       <section class="ingredients" id="sastavki" aria-labelledby="h-sastavki">
         <h2 id="h-sastavki">{t(locale, 'recipe.ingredients')}</h2>
         <RecipeTools locale={locale} servings={d.servings} canScale={canScale} />
+        <SwapPanel locale={locale} recipe={recipe} other={otherRecipe} />
         {ingGroups.map((g) => (
           <>
             {g.title && <h3>{g.title}</h3>}

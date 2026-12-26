@@ -179,6 +179,8 @@ function setup(data: CookData): CookControls {
       const b = document.createElement('strong'); b.textContent = label + ': ';
       p.append(b, v); notes.appendChild(p);
     }
+    // личните замени: същата бележка като под стъпката на страницата
+    document.querySelectorAll(`#stapka-${s.n} .swap-note`).forEach((x) => { const p = document.createElement('p'); p.className = 'ck-note'; p.textContent = x.textContent; notes.appendChild(p); });
     drawTimer();
     const img = document.querySelector<HTMLImageElement>(`#stapka-${s.n} .step-photo img:not(.lqip)`);
     const ph = $('.ck-photo'); ph.replaceChildren();
@@ -342,6 +344,7 @@ function setup(data: CookData): CookControls {
 
   document.addEventListener('recipe:scaled', () => { save(); if (dlg?.open && !$('.ck-panel').hidden) syncIngredients(); });
   document.addEventListener('recipe:checked', () => save());
+  document.addEventListener('recipe:swapped', () => { if (dlg?.open && !$('.ck-panel').hidden) syncIngredients(); });
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') save(); else { if (dlg?.open) void lock(); beat(); } });
   window.addEventListener('pagehide', () => save());
   window.addEventListener('pageshow', (e) => { if (e.persisted) { adopt(); beat(); } });

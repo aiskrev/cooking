@@ -60,6 +60,12 @@ export const inventory: StorageItem[] = [
     when: { bg: 'Когато отворите режим „готвене“ в рецепта', en: 'When you open cooking mode in a recipe' },
   },
   {
+    name: 'recipe-swaps:*', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Помни кои продукти сте заменили в рецептата. Отделен запис за всяка рецепта; ако сте влезли в профил, името съдържа номера му.', en: 'Remembers which ingredients you swapped in the recipe. One entry per recipe; if you are signed in, the name contains your account number.' },
+    duration: { bg: 'Докато върнете оригинала или изтриете данните в браузъра', en: 'Until you restore the original or clear the browser data' },
+    when: { bg: 'Когато замените продукт в рецепта', en: 'When you swap an ingredient in a recipe' },
+  },
+  {
     name: 'pantry', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
     purpose: { bg: 'Продуктите, които сте написали в „Какво имам в хладилника“, и кои основни продукти не се броят.', en: 'The ingredients you typed in “What’s in my fridge” and which basics are not counted.' },
     duration: { bg: 'Докато махнете отметката „Запомни в този браузър“ или изтриете данните в браузъра', en: 'Until you untick “Remember in this browser” or clear the browser data' },
