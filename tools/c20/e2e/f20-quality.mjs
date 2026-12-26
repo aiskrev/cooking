@@ -7,8 +7,8 @@ const login = async (page, email) => { await page.goto(`${BASE}/admin/login`); a
 // CSP на администрацията забранява вграден код: axe се слага през отделен свят на Playwright (evaluate), не като <script>
 const axe = async (name) => { await P().evaluate(AXE); eq(await P().evaluate(async () => (await axe.run(document, { resultTypes: ['violations'] })).violations.filter((v) => ['serious', 'critical'].includes(v.impact)).map((v) => `${v.id}: ${v.nodes.slice(0, 2).map((n) => n.target).join(' ')}`)), [], `axe (${name})`); };
 const finish = async () => { await P().waitForFunction(() => document.querySelector('[data-quality-progress]')?.hidden && document.readyState === 'complete', null, { timeout: 120_000 }); };
-const status = () => P().evaluate((u) => fetch(u).then((r) => r.json()), `${API}/status`);
-const done = async (id) => { for (let i = 0; i < 400; i++) { const s = await status(); if (!s.active && s.last?.id >= id) break; await new Promise((r) => setTimeout(r, 300)); } await P().goto(BASE + Q); await finish(); };
+const status = async () => (await t.context.request.get(`${BASE}${API}/status`)).json(); // не през страницата: тя се презарежда сама в края
+const done = async (id) => { for (let i = 0; i < 400; i++) { const s = await status(); if (!s.active && s.last?.id >= id) break; await new Promise((r) => setTimeout(r, 300)); } await P().waitForTimeout(1500); await P().goto(BASE + Q); await finish(); };
 
 await t.step('без вход: екранът води към входа, данните и пускането се отказват', async () => {
   await t.go(Q); ok(P().url().includes('/admin/login'), P().url());
