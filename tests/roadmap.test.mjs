@@ -38,3 +38,4 @@ test('пропуснат задължителен тест, критерий б�
   has(copy(undefined, (r) => { const f = results(r), e = JSON.parse(fs.readFileSync(f)); fs.writeFileSync(f, JSON.stringify({ ...e, exit: 1 })); }), /PASS при код 1/);
 });
 test('сценарий с PASS без доказан тест; PARTIAL без причина', () => { has(copy((g) => { g.scenarios[0].status = 'PASS'; }), /T01: PASS без тест/); has(copy((g) => { Object.assign(g.tasks[0], { status: 'PARTIAL', before: 'a', promise: 'b', files: ['src/'] }); }), /PARTIAL без посочена причина/); });
+test('критерий без списък tests се съобщава, а проверката не спира', () => { const r = copy((g) => { delete g.tasks[8].criteria[0].tests; }); has(r, /F09\.01: липсва списък tests/); has(r, /^F01: TODO/, 'open'); });

@@ -60,6 +60,8 @@ export function check(root) {
   const errors = [], open = [];
   let reg, master;
   try { ({ reg, master } = load(root)); } catch (e) { return { errors: [`регистърът не се чете: ${e.message}`], open, reg: null }; }
+  // повреден запис се съобщава, а проверката продължава (иначе обобщението остава старо)
+  for (const t of reg.tasks) for (const c of t.criteria ?? []) if (!Array.isArray(c.tests)) { errors.push(`${c.id}: липсва списък tests (празен, ако има само обяснение)`); c.tests = []; }
   const ids = reg.tasks.map((t) => t.id), want = Object.keys(master.tasks);
   for (let n = 1; n <= 20; n++) { const id = `F${String(n).padStart(2, '0')}`; if (!ids.includes(id)) errors.push(`${id}: липсва в TASKS.json`); if (!want.includes(id)) errors.push(`${id}: липсва в MASTER_BG.md`); }
   for (const id of new Set(ids)) if (ids.filter((x) => x === id).length > 1) errors.push(`${id}: повторен ID`);

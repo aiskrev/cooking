@@ -36,7 +36,7 @@ await t.step('порции 4 → 6 → 4; след презареждане це
   await fill(BEANS, { price: '2,50', have: '200' }); eq(await sum('used-EUR'), '3,00 €'); eq(await sum('buy-EUR'), '2,50 €'); ok(/имате 200 г/.test(await row(BEANS).textContent()));
 });
 await t.step('изтекла цена не се ползва и това се казва', async () => {
-  await fill(BEANS, { date: '2020-01-01', until: '2020-01-31' }); eq(await row(BEANS).getAttribute('data-status'), 'expired'); eq(await L('[data-cost] [data-sum]').count(), 0); ok(/не се ползва/.test(await row(BEANS).textContent()));
+  await fill(BEANS, { date: '2020-01-01', until: '2020-01-31' }); eq(await row(BEANS).getAttribute('data-cost-state'), 'expired'); eq(await L('[data-cost] [data-sum]').count(), 0); ok(/не се ползва/.test(await row(BEANS).textContent()));
   await fill(BEANS, { date: '2026-12-01', until: '', price: '2,00', have: '' }); eq(await sum('used-EUR'), '2,40 €');
 });
 let other;
@@ -60,6 +60,7 @@ await t.step('списък „Общо“: същата цена, две пар�
   await t.go('/bg/spisak/'); await L('[data-view-btn="total"]').click(); await open();
   // 2 × 600 г = 1200 г → 3 пакета по 500 г за 2,00; използвани 4,80
   eq(await sum('used-EUR'), '4,80 €'); eq(await sum('buy-EUR'), '6,00 €'); eq(await L('[data-cost] [data-sum^="portion"]').count(), 0);
+  eq(await L('[data-status]').count(), 1, 'съобщенията на списъка имат един ред; блокът с цени не ползва неговия атрибут');
 });
 await t.step('износ, изтриване с потвърждение, внос; повреден файл не променя нищо', async () => {
   const kept = await saved(), [dl] = await Promise.all([P().waitForEvent('download'), L('[data-cost-export]').click()]);

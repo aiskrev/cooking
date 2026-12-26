@@ -72,7 +72,7 @@ function setup(box: HTMLDetailsElement, body: HTMLElement, mode: 'recipe' | 'lis
     const result = l.status === 'ok'
       ? `${x('used', { sum: money(l.used!, l.cur!) })} · ${l.packs ? tCost.n(locale, 'buy', l.packs, { sum: money(l.buy!, l.cur!) }) : x('buy.none')}`
       : x(l.unit === '?' ? 'st.manual' : (`st.${l.status}` as K), l.price?.until ? { date: day(l.price.until) } : {});
-    const li = el('li', { className: 'cost-row', data: { key: l.key, status: l.status } },
+    const li = el('li', { className: 'cost-row', data: { key: l.key, costState: l.status } },
       el('span', { className: 'cost-name', textContent: l.name }),
       parts.length ? el('span', { className: 'small muted', textContent: parts.join(' · ') }) : null,
       el('span', { className: l.status === 'ok' ? 'cost-result' : 'cost-result muted', textContent: result }));
