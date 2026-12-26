@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sources": {
+    "easter": { "url": "https://www.timeanddate.com/holidays/cyprus/orthodox-easter-sunday", "checked": "2026-12-26" },
+    "easter2": { "url": "https://www.officeholidays.com/religious/orthodox/orthodox_easter.php", "checked": "2026-12-26" },
+    "holidays": { "url": "https://en.wikipedia.org/wiki/Public_holidays_in_Bulgaria", "checked": "2026-12-26" },
+    "trifon-calendar": { "url": "https://en.wikipedia.org/wiki/Trifon_Zarezan", "checked": "2026-12-26" },
+    "trifon-food": { "url": "https://www.bulgarianpod101.com/blog/?p=2265", "checked": "2026-12-26" },
+    "easter-food": { "url": "https://bg.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B4%D0%B5%D0%BD", "checked": "2026-12-26" },
+    "georgi-food": { "url": "https://bg.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%B3%D1%8C%D0%BE%D0%B2%D0%B4%D0%B5%D0%BD", "checked": "2026-12-26" },
+    "eve-food": { "url": "https://bntnews.bg/news/it-39s-christmas-eve-traditions-and-family-celebrations-in-bulgaria-1371081news.html", "checked": "2026-12-26" },
+    "seasons": { "url": "https://en.wikipedia.org/wiki/Season#Meteorological", "checked": "2026-12-26" }
+  },
+  "periods": [
+    { "id": "winter", "start": { "md": "12-01" }, "end": { "md": "02-29" }, "priority": 10, "tags": ["зима"], "exclude": ["коледа", "българска коледна трапеза"],
+      "slugs": ["bob-chorba", "zelevi-sarmi", "svinsko-s-kiselo-zele-i-cherven-piper", "teleshka-supa", "supa-topcheta", "pileshka-supa-sas-zastroyka-i-fide", "bob-s-nadenitsa"],
+      "fallback": ["bob-chorba", "teleshka-supa", "supa-topcheta"], "sources": ["seasons"] },
+    { "id": "trifon", "start": { "md": "02-01" }, "end": { "md": "02-14" }, "priority": 40, "tags": [], "exclude": [],
+      "slugs": ["pechena-kokoshka-s-bulgur-i-drebolii", "svinska-kavarma", "vinen-kebap", "banski-chomlek-s-teleshko-kartofi-luk-i-cherveno-vino", "svinski-buzi-s-cherveno-vino-i-luk", "petel-vav-vino-kok-o-ven", "govezhdo-burginyon", "pile-s-mnogo-chesan"],
+      "fallback": ["svinska-kavarma", "teleshki-gyuvech-s-kartofi-i-morkovi", "bob-chorba"], "sources": ["trifon-calendar", "trifon-food"] },
+    { "id": "spring", "start": { "md": "03-01" }, "end": { "md": "05-31" }, "priority": 10, "tags": ["пролет"], "exclude": ["коледа"],
+      "slugs": ["kopriveva-chorba", "agneshko-sas-zeleni-prolet-bilki", "proleten-grah-s-pushena-rikota-konserviran-limon-i-grahov-bulon", "zeleni-asperzhi-s-shamfastak-konserviran-limon-i-div-chesan", "ravioli-s-rikota-i-spanak-s-maslo-i-gradinski-chay", "byala-asperzha-sas-smurchkuli", "agneshko-file-s-artishok-proleten-grah-i-rozmarinov-sos", "yagodi-s-bazilik-i-byal-shokolad"],
+      "fallback": ["kopriveva-chorba", "ravioli-s-rikota-i-grah", "tarator"], "sources": ["seasons"] },
+    { "id": "easter", "start": { "easter": -6 }, "end": { "easter": 2 }, "priority": 60, "tags": ["великден"], "exclude": [],
+      "slugs": ["kozunak", "agneshko-s-drob-sarma", "yaytsa-po-panagyurski", "agneshko-pecheno-klasichesko", "agneshko-sas-zeleni-prolet-bilki", "rodopsko-agneshko-s-bulgur-i-dzhodzhen"],
+      "fallback": ["kozunak", "agneshko-pecheno-klasichesko"], "sources": ["easter", "easter2", "holidays", "easter-food"] },
+    { "id": "georgi", "start": { "md": "05-05" }, "end": { "md": "05-06" }, "priority": 70, "tags": ["гергьовден"], "exclude": [],
+      "slugs": ["agneshko-pecheno-klasichesko", "agneshko-s-drob-sarma", "agneshko-butche-na-shish-nad-zhar-s-morska-sol", "bavno-pecheno-agneshko-butche-s-chesan-i-dzhodzhen", "agneshko-sas-zeleni-prolet-bilki", "rodopsko-agneshko-s-bulgur-i-dzhodzhen"],
+      "fallback": ["agneshko-pecheno-klasichesko", "agneshko-s-drob-sarma"], "sources": ["holidays", "georgi-food"] },
+    { "id": "summer", "start": { "md": "06-01" }, "end": { "md": "08-31" }, "priority": 10, "tags": ["лято"], "exclude": ["коледа"],
+      "slugs": ["tarator", "gaspacho-andaluski", "mish-mash", "nasledstveni-domati-s-dinya-feta-cherna-maslina-i-domatena-voda", "parzheni-tikvichki-s-yogurtov-dip", "meshana-skara-s-kyufte-kebapche-parzhola-i-nadenitsa", "syomga-na-skara-s-limon-kopar-i-pecheni-kartofi", "karamelizirani-praskovi-s-granita-ot-varbinka-i-bademov-tuil"],
+      "fallback": ["tarator", "mish-mash", "gaspacho-andaluski"], "sources": ["seasons"] },
+    { "id": "autumn", "start": { "md": "09-01" }, "end": { "md": "11-30" }, "priority": 10, "tags": ["есен"], "exclude": ["коледа"],
+      "slugs": ["pechena-tikva-s-konte-salviya-i-krokant", "tikvenik", "govezhdi-medalyoni-s-gabi-i-mashterka", "pileshko-file-s-gaben-sos-i-oriz", "lakirana-patitsa-sas-slivi", "pechena-dyulya-s-orehi-i-med", "kesten-s-krusha-krushova-rakiya-gorchiv-karamel-i-krem-fresh", "svinski-file-s-yabalka-i-gorchichno-zrno"],
+      "fallback": ["tikvenik", "pecheni-yabalki-s-orehi-i-med", "pileshko-s-gabenen-krem-sos"], "sources": ["seasons"] },
+    { "id": "eve", "start": { "md": "12-20" }, "end": { "md": "12-24" }, "priority": 80, "tags": [], "exclude": [],
+      "slugs": ["badna-pogacha", "postni-zelevi-sarmi-s-gabi-i-oriz", "balgarski-postni-palneni-chushki-s-bob-i-orehi", "postni-lozovi-sarmi-s-bulgur-i-orehi", "pechen-bob-v-garne", "balgarski-tikvenik-za-badni-vecher-s-orehi-i-kanela", "postna-leshta-s-chesan-i-chubritsa", "machkan-bob-s-dzhodzhen"],
+      "fallback": ["slivov-pestil-s-orehi", "pecheni-yabalki-s-orehi-i-med", "susheni-slivi-s-orehi-i-med"], "sources": ["holidays", "eve-food"] },
+    { "id": "christmas", "start": { "md": "12-25" }, "end": { "md": "01-01" }, "priority": 80, "tags": ["коледа", "българска коледна трапеза"], "exclude": [],
+      "slugs": ["koledno-pecheno-prasentse", "koledna-puyka-s-kesteni-i-oriz", "balgarska-koledna-kapama-sas-svinsko-teleshko-i-kiselo-zele", "domashna-svinska-nadenitsa-s-praz", "koledna-patitsa-s-yabalki-orehi-i-slivi", "koledno-svinsko-rulo-s-gabi-i-praz"],
+      "fallback": ["pechen-svinski-dzholan-s-chesan-i-chubritsa", "svinsko-s-kiselo-zele-i-cherven-piper", "zelevi-sarmi"], "sources": ["holidays"] }
+  ]
+}

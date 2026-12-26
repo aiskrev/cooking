@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { createHash } from 'node:crypto';
 import { INLINE_STYLES } from './src/lib/inline-styles.mjs';
+import { SEASON_SCRIPT } from './src/lib/seasons/switch-script.mjs';
 
 // Публичният адрес на сайта се задава при сборка: SITE_URL=https://recepti.вашдомейн.bg
 const site = (process.env.SITE_URL || 'http://localhost:8080').replace(/\/+$/, '');
@@ -35,7 +36,11 @@ export default defineConfig({
   security: {
     csp: {
       // 'wasm-unsafe-eval' – нужно на търсачката Pagefind (WebAssembly)
-      scriptDirective: { resources: ["'self'", "'wasm-unsafe-eval'"] },
+      scriptDirective: {
+        resources: ["'self'", "'wasm-unsafe-eval'"],
+        // Единственият вграден скрипт на сезонния календар (src/lib/seasons/switch-script.mjs)
+        hashes: [`sha256-${createHash('sha256').update(SEASON_SCRIPT).digest('base64')}`],
+      },
       // Точните отпечатъци на двата стила в <head> (Base.astro) – без 'unsafe-inline'
       styleDirective: { hashes: INLINE_STYLES.map((css) => /** @type {const} */ (`sha256-${createHash('sha256').update(css).digest('base64')}`)) },
       directives: [
