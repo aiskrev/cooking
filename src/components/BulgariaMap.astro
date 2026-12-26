@@ -10,7 +10,7 @@ const { locale, current } = Astro.props;
 const list = [...REGIONS].sort((a, b) => Number(a.id === current) - Number(b.id === current)); // избраната се чертае отгоре
 ---
 <div class="bgm-map">
-  <svg viewBox={`-10 -10 ${outline.width + 20} ${outline.height + 20}`} role="group" aria-label={tBg(locale, 'map')}>
+  <svg viewBox={`-30 -10 ${outline.width + 60} ${outline.height + 20}`} role="group" aria-label={tBg(locale, 'map')}>
     <defs>
       <clipPath id="bgm-clip"><path d={outline.d} /></clipPath>
     </defs>
@@ -18,13 +18,18 @@ const list = [...REGIONS].sort((a, b) => Number(a.id === current) - Number(b.id 
     {list.map((r) => {
       const [x, y] = project(outline, r.label), here = r.id === current;
       return (
-        <a href={href(locale, 'bgmap', r.id)} aria-current={here ? 'page' : undefined} data-bgm={r.id}>
+        <a href={href(locale, 'bgmap', r.id)} aria-current={here ? 'page' : undefined} aria-label={r[locale]} data-bgm={r.id}>
           <path class="bgm-area" d={pathOf(outline, r.shape)} clip-path="url(#bgm-clip)" />
           {here && <path class="bgm-pin" d={`M${x - 14} ${y - 54}h28v28h-28Z`} />}
-          <text x={x} y={y} text-anchor="middle">{r[locale]}</text>
+          {/* широка невидима цел под надписа */}
+          <rect class="bgm-hit" x={x - 60} y={y - 40} width="120" height="60" />
         </a>
       );
     })}
     <path class="bgm-edge" d={outline.d} />
+    {/* надписите са отгоре, за да не ги закрива съседна област; имената за четеца са на връзките */}
+    <g aria-hidden="true">
+      {REGIONS.map((r) => { const [x, y] = project(outline, r.label); return <text class={r.id === current ? 'bgm-current' : undefined} x={x} y={y} text-anchor="middle">{r[locale]}</text>; })}
+    </g>
   </svg>
 </div>

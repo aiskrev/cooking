@@ -2349,65 +2349,258 @@
    "deps": [
     "F16"
    ],
-   "status": "TODO",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Нямаше изглед по кулинарни области и връзка рецепта ↔ област.",
+   "promise": "Осем ориентировъчни кулинарни области с продукти, техники, ястия и източници; на сайта се виждат само връзките, потвърдени от редактор в /admin/regions, разделени на традиционни, регионални варианти и авторски интерпретации; останалото е с неуточнен произход.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "PASS",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/bulgaria/regions.json",
+    "src/lib/bulgaria/core.ts",
+    "src/lib/bulgaria/site.ts",
+    "src/lib/worldmap/bulgaria-outline.json",
+    "src/i18n/features/bgmap.ts",
+    "src/components/BulgariaMap.astro",
+    "src/views/BulgariaMapPage.astro",
+    "src/styles/bgmap.css",
+    "src/pages/bg/karta-na-balgariya/index.astro",
+    "src/pages/bg/karta-na-balgariya/[region].astro",
+    "src/pages/en/map-of-bulgaria/index.astro",
+    "src/pages/en/map-of-bulgaria/[region].astro",
+    "cms/lib/regions-store.mjs",
+    "cms/routes/regions.mjs",
+    "cms/app.mjs",
+    "cms/lib/rbac.mjs",
+    "cms/views/ui.mjs",
+    "scripts/quality/extensions/regions.mjs",
+    "src/views/CategoriesPage.astro",
+    "src/views/WorldMapPage.astro",
+    "tools/c20/content-set.json"
+   ],
    "criteria": [
     {
      "id": "F12.01",
      "text": "Направи отделен изглед за Родопите, Тракия, Шоплука, Добруджа, Пиринския край, Странджа, Северозапада и Черноморието с възможност за разширяване.",
-     "tests": []
+     "tests": [
+      "F12-unit",
+      "F12-e2e-chromium",
+      "F12-e2e-firefox",
+      "F12-e2e-webkit"
+     ]
     },
     {
      "id": "F12.02",
      "text": "Използвай редакторски утвърдени връзки между рецепти и региони, множество региони и „неуточнен произход“.",
-     "tests": []
+     "tests": [
+      "F12-unit",
+      "F12-cms",
+      "F12-e2e-chromium",
+      "F12-e2e-firefox",
+      "F12-e2e-webkit",
+      "F12-cms-e2e-chromium",
+      "F12-cms-e2e-firefox",
+      "F12-cms-e2e-webkit"
+     ]
     },
     {
      "id": "F12.03",
      "text": "Не представяй съвременни административни граници като точни исторически кулинарни граници.",
-     "tests": []
+     "tests": [
+      "F12-e2e-chromium",
+      "F12-e2e-firefox",
+      "F12-e2e-webkit"
+     ]
     },
     {
      "id": "F12.04",
      "text": "За всеки регион поддържай кратко описание, източници, продукти, техники и свързани ястия.",
-     "tests": []
+     "tests": [
+      "F12-unit",
+      "F12-e2e-chromium",
+      "F12-e2e-firefox",
+      "F12-e2e-webkit"
+     ]
     },
     {
      "id": "F12.05",
      "text": "Раздели традиционна рецепта, регионален вариант и авторска интерпретация.",
-     "tests": []
+     "tests": [
+      "F12-unit",
+      "F12-cms",
+      "F12-e2e-chromium",
+      "F12-e2e-firefox",
+      "F12-e2e-webkit",
+      "F12-cms-e2e-chromium",
+      "F12-cms-e2e-firefox",
+      "F12-cms-e2e-webkit"
+     ]
     },
     {
      "id": "F12.06",
      "text": "Не създавай фалшива история за запълване на карта.",
-     "tests": []
+     "tests": [
+      "F12-unit",
+      "F12-e2e-chromium",
+      "F12-e2e-firefox",
+      "F12-e2e-webkit"
+     ]
     },
     {
      "id": "F12.07",
      "text": "Реализирай редакторска опашка за неясните случаи.",
-     "tests": []
+     "tests": [
+      "F12-cms",
+      "F12-cms-e2e-chromium",
+      "F12-cms-e2e-firefox",
+      "F12-cms-e2e-webkit"
+     ]
     },
     {
      "id": "F12.08",
      "text": "Провери двуезичност, дублирани ID, директен URL и коректно скриване на непубликувани записи.",
-     "tests": []
+     "tests": [
+      "F12-unit",
+      "F12-cms",
+      "F12-e2e-chromium",
+      "F12-e2e-firefox",
+      "F12-e2e-webkit"
+     ]
     }
    ],
-   "tests": [],
+   "tests": [
+    {
+     "id": "F12-unit",
+     "title": "Области, източници, предложения от текста, решения, видимост",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/bgmap.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/bgmap.test.mjs",
+      "src/lib/bulgaria/core.ts",
+      "src/lib/bulgaria/regions.json"
+     ],
+     "required": true
+    },
+    {
+     "id": "F12-cms",
+     "title": "Администрация: опашка, права, CSRF, запис, одит, проверка на качеството",
+     "kind": "cms",
+     "cmd": "CMS_TEST_IMAGE=recipes-cms:lenta-kuhni bash tools/run-cms-tests.sh cms/test/regions.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "cms/test/regions.test.mjs",
+      "cms/lib/regions-store.mjs",
+      "cms/routes/regions.mjs",
+      "cms/lib/rbac.mjs",
+      "scripts/quality/extensions/regions.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F12-e2e-chromium",
+     "title": "9 стъпки с тестови решения в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f12-states.sh chromium",
+     "expected": "9/9, код 0",
+     "inputs": [
+      "tools/c20/e2e/f12-bulgaria.mjs",
+      "tools/c20/f12-fixture.mjs",
+      "src/lib/bulgaria/core.ts",
+      "src/lib/bulgaria/regions.json",
+      "src/views/BulgariaMapPage.astro",
+      "src/components/BulgariaMap.astro",
+      "src/styles/bgmap.css"
+     ],
+     "required": true
+    },
+    {
+     "id": "F12-e2e-firefox",
+     "title": "9 стъпки с тестови решения в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f12-states.sh firefox",
+     "expected": "9/9, код 0",
+     "inputs": [
+      "tools/c20/e2e/f12-bulgaria.mjs",
+      "tools/c20/f12-fixture.mjs",
+      "src/lib/bulgaria/core.ts",
+      "src/lib/bulgaria/regions.json",
+      "src/views/BulgariaMapPage.astro",
+      "src/components/BulgariaMap.astro",
+      "src/styles/bgmap.css"
+     ],
+     "required": true
+    },
+    {
+     "id": "F12-e2e-webkit",
+     "title": "9 стъпки с тестови решения в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f12-states.sh webkit",
+     "expected": "9/9, код 0",
+     "inputs": [
+      "tools/c20/e2e/f12-bulgaria.mjs",
+      "tools/c20/f12-fixture.mjs",
+      "src/lib/bulgaria/core.ts",
+      "src/lib/bulgaria/regions.json",
+      "src/views/BulgariaMapPage.astro",
+      "src/components/BulgariaMap.astro",
+      "src/styles/bgmap.css"
+     ],
+     "required": true
+    },
+    {
+     "id": "F12-cms-e2e-chromium",
+     "title": "8 стъпки в изолирана администрация в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/build.sh mini && bash tools/c20/cms-e2e.sh tools/c20/e2e/f12-regions-cms.mjs chromium",
+     "expected": "8/8, код 0",
+     "inputs": [
+      "tools/c20/e2e/f12-regions-cms.mjs",
+      "cms/routes/regions.mjs",
+      "cms/lib/regions-store.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F12-cms-e2e-firefox",
+     "title": "8 стъпки в изолирана администрация в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/build.sh mini && bash tools/c20/cms-e2e.sh tools/c20/e2e/f12-regions-cms.mjs firefox",
+     "expected": "8/8, код 0",
+     "inputs": [
+      "tools/c20/e2e/f12-regions-cms.mjs",
+      "cms/routes/regions.mjs",
+      "cms/lib/regions-store.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F12-cms-e2e-webkit",
+     "title": "8 стъпки в изолирана администрация в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/build.sh mini && bash tools/c20/cms-e2e.sh tools/c20/e2e/f12-regions-cms.mjs webkit",
+     "expected": "8/8, код 0",
+     "inputs": [
+      "tools/c20/e2e/f12-regions-cms.mjs",
+      "cms/routes/regions.mjs",
+      "cms/lib/regions-store.mjs"
+     ],
+     "required": true
+    }
+   ],
    "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "next": "Редактор да прегледа предложенията в /admin/regions (без това областите на сайта са без рецепти); после публикуване след разрешение.",
+   "verified": null,
+   "surfaceNotes": {
+    "android": "Приложението няма карти в обхвата на F12.",
+    "ios": "Приложението няма карти в обхвата на F12."
+   }
   },
   {
    "id": "F13",

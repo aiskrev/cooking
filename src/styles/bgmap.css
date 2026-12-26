@@ -4,14 +4,16 @@
 .bgm-land { fill: var(--surface); stroke: none; }
 .bgm-edge { fill: none; stroke: var(--text); stroke-width: 2; vector-effect: non-scaling-stroke; pointer-events: none; }
 .bgm-area { fill: var(--surface-2); stroke: var(--line-strong); stroke-width: 1; vector-effect: non-scaling-stroke; }
-.bgm-map a text { fill: var(--text); font-size: 26px; paint-order: stroke; stroke: var(--surface); stroke-width: 6px; stroke-linejoin: round; }
+.bgm-hit { fill: transparent; }
+.bgm-map text { pointer-events: none;  fill: var(--text); font-size: 26px; paint-order: stroke; stroke: var(--surface); stroke-width: 6px; stroke-linejoin: round; }
 .bgm-map a:hover .bgm-area, .bgm-map a:focus-visible .bgm-area { stroke: var(--text); stroke-width: 3; }
 .bgm-map a:focus { outline: none; }
-.bgm-map a:focus-visible text { text-decoration: underline; }
+
 .bgm-map a[aria-current] .bgm-area { stroke: var(--accent); stroke-width: 4; stroke-dasharray: 8 4; }
-.bgm-map a[aria-current] text { text-decoration: underline; }
+.bgm-map text.bgm-current { text-decoration: underline; }
 .bgm-pin { fill: var(--text); }
-@media (max-width: 40rem) { .bgm-map a text { font-size: 40px; stroke-width: 9px; } }
+@media (max-width: 40rem) { .bgm-hit { fill: transparent; }
+.bgm-map text { pointer-events: none;  font-size: 40px; stroke-width: 9px; } }
 .bgm-note { max-width: 46rem; }
 .bgm-list, .bgm-unknown, .bgm-sources { list-style: none; margin: 0 0 1.5rem; padding: 0; }
 .bgm-list, .bgm-unknown { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0 2rem; }
