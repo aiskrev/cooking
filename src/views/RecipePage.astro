@@ -11,6 +11,8 @@ import RecipeGuides from '../components/RecipeGuides.astro';
 import Community from '../components/Community.astro';
 import AboutRecipe from '../components/AboutRecipe.astro';
 import SwapPanel from '../components/SwapPanel.astro';
+import Nutrition from '../components/Nutrition.astro';
+import Cost from '../components/Cost.astro';
 import { englishIngredients, getRecipes, getPhotos, getRelated, categoryName, type Photo as PhotoT, type Recipe } from '../lib/recipes';
 import { ogImage, schemaImages, stepImageUrl, thumbUrl } from '../lib/images';
 import { isoDuration, jsonForScript, slugify } from '../lib/text';
@@ -255,6 +257,8 @@ const origin = originView(recipe, photos);
           </>
         ))}
         {canScale && <p class="muted small">{t(locale, 'recipe.scaleNote')}</p>}
+        <Nutrition locale={locale} recipe={recipe} other={otherRecipe} />
+        <Cost locale={locale} mode="recipe" />
         {d.mise.length > 0 && (
           <div class="mise">
             <h3>{t(locale, 'recipe.mise')}</h3>

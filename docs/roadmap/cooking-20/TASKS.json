@@ -918,95 +918,250 @@
    "title": "Хранителна стойност",
    "stage": "B",
    "deps": [],
-   "status": "TODO",
+   "status": "PARTIAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Рецептите нямаха никакви хранителни стойности.",
+   "promise": "На рецептата има сгъваем блок с приблизителни стойности за цялото ястие и за порция по USDA; когато не могат да се оценят надеждно, се казва защо.",
    "surfaces": {
     "web-bg": "NOT_RUN",
     "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "cms": "N/A",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/nutrition/engine.ts",
+    "src/lib/nutrition/match.ts",
+    "src/lib/nutrition/swapped.ts",
+    "src/lib/nutrition/view.ts",
+    "src/lib/nutrition/format.ts",
+    "src/lib/nutrition/map.json",
+    "src/lib/nutrition/foods.json",
+    "src/components/Nutrition.astro",
+    "src/scripts/nutrition.ts",
+    "src/scripts/el.ts",
+    "src/styles/panel.css",
+    "src/i18n/features/nutrition.ts",
+    "src/views/RecipePage.astro",
+    "scripts/nutrition/extract.py",
+    "scripts/nutrition/report.mjs",
+    "docs/NUTRITION.md",
+    "tools/c20/content-set.json"
+   ],
    "criteria": [
     {
      "id": "F05.01",
      "text": "Добави слой за съответствие между продукт, хранителен запис, единица, ядлива част, сурово/сготвено състояние и източник.",
-     "tests": []
+     "tests": [
+      "F05-unit"
+     ]
     },
     {
      "id": "F05.02",
      "text": "Сверявай лиценз, версия и единици на разрешените данни.",
-     "tests": []
+     "tests": [
+      "F05-unit"
+     ]
     },
     {
      "id": "F05.03",
      "text": "Поддържай редакторско потвърждение и преглед на несъответствията.",
-     "tests": []
+     "tests": [
+      "F05-unit"
+     ]
     },
     {
      "id": "F05.04",
      "text": "Не генерирай стойности от езиков модел.",
-     "tests": []
+     "tests": [
+      "F05-unit"
+     ]
     },
     {
      "id": "F05.05",
      "text": "Показвай приблизителни kcal, белтъчини, въглехидрати, мазнини, фибри и сол за цялото ястие и порция.",
-     "tests": []
+     "tests": [
+      "F05-unit",
+      "F05-e2e-chromium"
+     ]
     },
     {
      "id": "F05.06",
      "text": "Разграничи сол от натрий.",
-     "tests": []
+     "tests": [
+      "F05-unit",
+      "F05-e2e-chromium"
+     ]
     },
     {
      "id": "F05.07",
      "text": "Не показвай стойности за 100 g готово ястие без надеждно крайно тегло.",
-     "tests": []
+     "tests": [
+      "F05-e2e-chromium"
+     ]
     },
     {
      "id": "F05.08",
      "text": "Липсващи стойности не стават нули.",
-     "tests": []
+     "tests": [
+      "F05-unit"
+     ]
     },
     {
      "id": "F05.09",
      "text": "При непълен съществен състав обозначи невъзможността за надеждна оценка.",
-     "tests": []
+     "tests": [
+      "F05-unit",
+      "F05-e2e-chromium"
+     ]
     },
     {
      "id": "F05.10",
      "text": "Поддържай видим произход и дата.",
-     "tests": []
+     "tests": [
+      "F05-e2e-chromium"
+     ]
     },
     {
      "id": "F05.11",
      "text": "Приемане — провери изчисленията с независимо пресметнати контролни примери.",
-     "tests": []
+     "tests": [
+      "F05-unit",
+      "F05-e2e-chromium"
+     ]
     },
     {
      "id": "F05.12",
      "text": "Удвояване на цялата рецепта и порциите удвоява общите хранителни стойности и запазва стойността за порция.",
-     "tests": []
+     "tests": [
+      "F05-unit",
+      "F05-e2e-chromium"
+     ]
     },
     {
      "id": "F05.13",
      "text": "Провери замени, неизвестни количества, липсващи източници и реален дял покрити рецепти.",
-     "tests": []
+     "tests": [
+      "F05-unit",
+      "F05-e2e-chromium"
+     ]
     },
     {
      "id": "F05.14",
      "text": "Отчети отделно двигателя и попълването на каталога.",
-     "tests": []
+     "tests": [
+      "F05-unit"
+     ]
     }
    ],
-   "tests": [],
-   "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "tests": [
+    {
+     "id": "F05-unit",
+     "title": "Хранителна стойност – логика",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/nutrition.test.mjs",
+     "expected": "всички минават, код 0",
+     "inputs": [
+      "src/lib/nutrition/engine.ts",
+      "src/lib/nutrition/match.ts",
+      "src/lib/nutrition/swapped.ts",
+      "src/lib/nutrition/view.ts",
+      "src/lib/nutrition/format.ts",
+      "src/lib/nutrition/map.json",
+      "src/lib/nutrition/foods.json",
+      "src/components/Nutrition.astro",
+      "src/scripts/nutrition.ts",
+      "src/scripts/el.ts",
+      "src/styles/panel.css",
+      "src/i18n/features/nutrition.ts",
+      "src/views/RecipePage.astro",
+      "tests/nutrition.test.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F05-e2e-chromium",
+     "title": "Хранителна стойност – браузър (chromium)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f05-nutrition.mjs chromium",
+     "expected": "всички стъпки минават, код 0",
+     "inputs": [
+      "src/lib/nutrition/engine.ts",
+      "src/lib/nutrition/match.ts",
+      "src/lib/nutrition/swapped.ts",
+      "src/lib/nutrition/view.ts",
+      "src/lib/nutrition/format.ts",
+      "src/lib/nutrition/map.json",
+      "src/lib/nutrition/foods.json",
+      "src/components/Nutrition.astro",
+      "src/scripts/nutrition.ts",
+      "src/scripts/el.ts",
+      "src/styles/panel.css",
+      "src/i18n/features/nutrition.ts",
+      "src/views/RecipePage.astro",
+      "tools/c20/e2e/f05-nutrition.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F05-e2e-firefox",
+     "title": "Хранителна стойност – браузър (firefox)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f05-nutrition.mjs firefox",
+     "expected": "всички стъпки минават, код 0",
+     "inputs": [
+      "src/lib/nutrition/engine.ts",
+      "src/lib/nutrition/match.ts",
+      "src/lib/nutrition/swapped.ts",
+      "src/lib/nutrition/view.ts",
+      "src/lib/nutrition/format.ts",
+      "src/lib/nutrition/map.json",
+      "src/lib/nutrition/foods.json",
+      "src/components/Nutrition.astro",
+      "src/scripts/nutrition.ts",
+      "src/scripts/el.ts",
+      "src/styles/panel.css",
+      "src/i18n/features/nutrition.ts",
+      "src/views/RecipePage.astro",
+      "tools/c20/e2e/f05-nutrition.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F05-e2e-webkit",
+     "title": "Хранителна стойност – браузър (webkit)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f05-nutrition.mjs webkit",
+     "expected": "всички стъпки минават, код 0",
+     "inputs": [
+      "src/lib/nutrition/engine.ts",
+      "src/lib/nutrition/match.ts",
+      "src/lib/nutrition/swapped.ts",
+      "src/lib/nutrition/view.ts",
+      "src/lib/nutrition/format.ts",
+      "src/lib/nutrition/map.json",
+      "src/lib/nutrition/foods.json",
+      "src/components/Nutrition.astro",
+      "src/scripts/nutrition.ts",
+      "src/scripts/el.ts",
+      "src/styles/panel.css",
+      "src/i18n/features/nutrition.ts",
+      "src/views/RecipePage.astro",
+      "tools/c20/e2e/f05-nutrition.mjs"
+     ],
+     "required": true
+    }
+   ],
+   "blocker": "Сценарият в WebKit още не е пускан (Docker беше спрян). Покритието на каталога е ниско: оценка имат 21 от 549 рецепти; 0 от 247 съпоставки са потвърдени от редактор.",
+   "next": "Пуснете f05-nutrition в WebKit и unit.sh; после редакторска проверка на съпоставките и още тегла за бройки.",
+   "verified": null,
+   "surfaceNotes": {
+    "cms": "екран в администрацията не е искан",
+    "android": "мобилните приложения не са променяни",
+    "ios": "както Android",
+    "production": "качване само с отделно разрешение"
+   }
   },
   {
    "id": "F06",
@@ -1511,85 +1666,216 @@
    "deps": [
     "F03"
    ],
-   "status": "TODO",
+   "status": "PARTIAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Сайтът не смяташе цени.",
+   "promise": "Въведените от посетителя цени дават стойност на използваното, сума за цели опаковки и цена на порция – на рецептата и в списъка „Общо“; непълното е „известна междинна сума“.",
    "surfaces": {
     "web-bg": "NOT_RUN",
     "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "cms": "N/A",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/cost/index.ts",
+    "src/lib/cost/needs.ts",
+    "src/components/Cost.astro",
+    "src/scripts/cost.ts",
+    "src/i18n/features/cost.ts",
+    "src/styles/panel.css",
+    "src/views/RecipePage.astro",
+    "src/views/ShoppingPage.astro",
+    "src/scripts/shopping-page.ts",
+    "src/lib/consent/inventory.ts",
+    "docs/COOKIE-INVENTORY.md"
+   ],
    "criteria": [
     {
      "id": "F09.01",
      "text": "Използвай утвърден източник с разрешение или ръчни цени.",
-     "tests": []
+     "tests": [
+      "F09-unit",
+      "F09-e2e-chromium"
+     ]
     },
     {
      "id": "F09.02",
      "text": "Реализирай въвеждане и редакция на цена за опаковка, количество, единица, валута, магазин, дата и валидност.",
-     "tests": []
+     "tests": [
+      "F09-e2e-chromium"
+     ]
     },
     {
      "id": "F09.03",
      "text": "Използвай десетична аритметика или цели парични единици с правилно закръгляне.",
-     "tests": []
+     "tests": [
+      "F09-unit"
+     ]
     },
     {
      "id": "F09.04",
      "text": "Не комбинирай различни валути без определен курс и дата.",
-     "tests": []
+     "tests": [
+      "F09-unit",
+      "F09-e2e-chromium"
+     ]
     },
     {
      "id": "F09.05",
      "text": "Не извличай цени през забранени методи.",
-     "tests": []
+     "why": "Няма код, който взема цени отвън; всички цени са въведени от посетителя."
     },
     {
      "id": "F09.06",
      "text": "Не представяй връзка към eBag като доказателство за цена или наличност.",
-     "tests": []
+     "why": "Блокът не ползва eBag и не показва връзки или наличности от магазини."
     },
     {
      "id": "F09.07",
      "text": "Показвай отделно стойност на използваното количество и сума за цели опаковки, цена на порция и на седмица.",
-     "tests": []
+     "tests": [
+      "F09-unit",
+      "F09-e2e-chromium"
+     ]
     },
     {
      "id": "F09.08",
      "text": "Събирай общите нужди преди закръгляне към опаковки.",
-     "tests": []
+     "tests": [
+      "F09-unit",
+      "F09-e2e-chromium"
+     ]
     },
     {
      "id": "F09.09",
      "text": "Отчитай налични продукти само според заявеното количество.",
-     "tests": []
+     "tests": [
+      "F09-unit",
+      "F09-e2e-chromium"
+     ]
     },
     {
      "id": "F09.10",
      "text": "При непълни данни давай известна междинна сума и липсващи позиции, без фалшива гаранция за бюджет.",
-     "tests": []
+     "tests": [
+      "F09-unit",
+      "F09-e2e-chromium"
+     ]
     },
     {
      "id": "F09.11",
      "text": "Контролен тест с измислени тестови данни — 600 g от пакет 500 g на цена 2,00 означава 2,40 използвано и 4,00 за покупка.",
-     "tests": []
+     "tests": [
+      "F09-unit",
+      "F09-e2e-chromium"
+     ]
     },
     {
      "id": "F09.12",
      "text": "Провери 2 × 200 g от същия пакет, промоция с изтекла дата, ръчна корекция, смяна на порции и непълна кошница.",
-     "tests": []
+     "tests": [
+      "F09-unit",
+      "F09-e2e-chromium"
+     ]
     }
    ],
-   "tests": [],
-   "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "tests": [
+    {
+     "id": "F09-unit",
+     "title": "Себестойност и бюджет – логика",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/cost.test.mjs",
+     "expected": "всички минават, код 0",
+     "inputs": [
+      "src/lib/cost/index.ts",
+      "src/lib/cost/needs.ts",
+      "src/components/Cost.astro",
+      "src/scripts/cost.ts",
+      "src/i18n/features/cost.ts",
+      "src/styles/panel.css",
+      "src/views/RecipePage.astro",
+      "src/views/ShoppingPage.astro",
+      "src/scripts/shopping-page.ts",
+      "src/lib/consent/inventory.ts",
+      "tests/cost.test.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F09-e2e-chromium",
+     "title": "Себестойност и бюджет – браузър (chromium)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f09-cost.mjs chromium",
+     "expected": "всички стъпки минават, код 0",
+     "inputs": [
+      "src/lib/cost/index.ts",
+      "src/lib/cost/needs.ts",
+      "src/components/Cost.astro",
+      "src/scripts/cost.ts",
+      "src/i18n/features/cost.ts",
+      "src/styles/panel.css",
+      "src/views/RecipePage.astro",
+      "src/views/ShoppingPage.astro",
+      "src/scripts/shopping-page.ts",
+      "src/lib/consent/inventory.ts",
+      "tools/c20/e2e/f09-cost.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F09-e2e-firefox",
+     "title": "Себестойност и бюджет – браузър (firefox)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f09-cost.mjs firefox",
+     "expected": "всички стъпки минават, код 0",
+     "inputs": [
+      "src/lib/cost/index.ts",
+      "src/lib/cost/needs.ts",
+      "src/components/Cost.astro",
+      "src/scripts/cost.ts",
+      "src/i18n/features/cost.ts",
+      "src/styles/panel.css",
+      "src/views/RecipePage.astro",
+      "src/views/ShoppingPage.astro",
+      "src/scripts/shopping-page.ts",
+      "src/lib/consent/inventory.ts",
+      "tools/c20/e2e/f09-cost.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F09-e2e-webkit",
+     "title": "Себестойност и бюджет – браузър (webkit)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f09-cost.mjs webkit",
+     "expected": "всички стъпки минават, код 0",
+     "inputs": [
+      "src/lib/cost/index.ts",
+      "src/lib/cost/needs.ts",
+      "src/components/Cost.astro",
+      "src/scripts/cost.ts",
+      "src/i18n/features/cost.ts",
+      "src/styles/panel.css",
+      "src/views/RecipePage.astro",
+      "src/views/ShoppingPage.astro",
+      "src/scripts/shopping-page.ts",
+      "src/lib/consent/inventory.ts",
+      "tools/c20/e2e/f09-cost.mjs"
+     ],
+     "required": true
+    }
+   ],
+   "blocker": "Непроверено: Docker беше спрян. Тестът на логиката не е пускан след последната поправка (предишно пускане: 2 неуспеха, и двата поправени); сглобяване, сценарий в трите браузъра, axe и снимки не са правени. „На седмица“ е сумата на списъка „Общо“; седмичното меню (F02) още не подава нуждите си.",
+   "next": "Пуснете tests/cost.test.mjs и consent-inventory, build.sh mini и f09-cost в трите браузъра; F02 да вика needsOf/estimate.",
+   "verified": null,
+   "surfaceNotes": {
+    "cms": "екран в администрацията не е искан",
+    "android": "мобилните приложения не са променяни",
+    "ios": "както Android",
+    "production": "качване само с отделно разрешение"
+   }
   },
   {
    "id": "F10",
@@ -3228,11 +3514,17 @@
    "id": "T03",
    "text": "Избери заместител и после го върни. Оригиналната рецепта в CMS, мобилния експорт и публичния HTML остава непроменена. Личният списък и стойностите се връщат коректно.",
    "status": "NOT_RUN",
-   "reason": "Замяната, връщането, HTML, мобилният износ и списъкът са проверени (тестовете по-долу минават). Остава частта със стойностите: чака F05 и F09.",
+   "reason": "Замяната, връщането, HTML, мобилният износ и списъкът са проверени (тестовете по-долу минават). Частта със стойностите: хранителните са проверени в Chromium и Firefox; WebKit за F05 и целият сценарий за цената (f09-cost) още не са пускани.",
    "tests": [
     "F08-e2e-chromium",
     "F08-e2e-firefox",
-    "F08-e2e-webkit"
+    "F08-e2e-webkit",
+    "F05-e2e-chromium",
+    "F05-e2e-firefox",
+    "F05-e2e-webkit",
+    "F09-e2e-chromium",
+    "F09-e2e-firefox",
+    "F09-e2e-webkit"
    ]
   },
   {

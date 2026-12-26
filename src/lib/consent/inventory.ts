@@ -72,6 +72,12 @@ export const inventory: StorageItem[] = [
     when: { bg: 'Когато замените продукт в рецепта', en: 'When you swap an ingredient in a recipe' },
   },
   {
+    name: 'prices', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Цените на продуктите, които сте въвели за „Себестойност и бюджет“, и колко от тях имате вкъщи.', en: 'The ingredient prices you entered for “Cost and budget” and how much of them you have at home.' },
+    duration: { bg: 'Докато ги изтриете от блока „Себестойност“ или изтриете данните в браузъра', en: 'Until you delete them in the “Cost” panel or clear the browser data' },
+    when: { bg: 'Само когато запазите цена или внесете цени', en: 'Only when you save or import a price' },
+  },
+  {
     name: 'pantry', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
     purpose: { bg: 'Продуктите, които сте написали в „Какво имам в хладилника“, и кои основни продукти не се броят.', en: 'The ingredients you typed in “What’s in my fridge” and which basics are not counted.' },
     duration: { bg: 'Докато махнете отметката „Запомни в този браузър“ или изтриете данните в браузъра', en: 'Until you untick “Remember in this browser” or clear the browser data' },
