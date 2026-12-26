@@ -79,6 +79,7 @@ export const paths = {
   db: path.join(config.dataDir, 'cms.sqlite'),
   secret: path.join(config.dataDir, 'secret.key'),
   originals: path.join(config.dataDir, 'originals'),
+  diary: path.join(config.dataDir, 'diary'), // личните снимки от дневника (F17) – никога в сайта
   thumbs: path.join(config.dataDir, 'thumbs'),
   trash: path.join(config.dataDir, 'trash'),
   logs: path.join(config.dataDir, 'logs'),

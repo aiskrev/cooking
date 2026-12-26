@@ -1,7 +1,7 @@
 // F17 „Личен кулинарен дневник“ – чиста логика без браузър. Един и същ вид запис за гост (localStorage) и за профил (API).
 // Стабилен UUID, време на промяна и белег за изтрито – за бъдещо синхронизиране (F19). Личната оценка остава само тук.
 
-export const MAX = { entries: 2000, note: 2000, changes: 1000, collections: 10, collection: 40, title: 200, photos: 4, servings: 48 } as const;
+export const MAX = { entries: 2000, note: 500, changes: 500, collections: 10, collection: 40, title: 200, photos: 4, servings: 48 } as const;
 /** Второ натискане на „Сготвих“ за същата рецепта в този прозорец не прави нов запис */
 export const REPEAT_GUARD_MS = 10_000;
 

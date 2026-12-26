@@ -27,6 +27,8 @@ export function createBackup(ctx, { withOriginals = false, withContent = false, 
   fs.chmodSync(path.join(dir, 'secret.key'), 0o600);
   if (withOriginals && fs.existsSync(ctx.paths.originals)) fs.cpSync(ctx.paths.originals, path.join(dir, 'originals'), { recursive: true });
   if (withContent) fs.cpSync(ctx.config.contentDir, path.join(dir, 'content'), { recursive: true });
+  // Личните снимки от дневника вървят с базата, която ги описва (иначе възстановяването губи снимките на хората).
+  if (fs.existsSync(ctx.paths.diary) && fs.readdirSync(ctx.paths.diary).length) fs.cpSync(ctx.paths.diary, path.join(dir, 'diary'), { recursive: true });
   // Кошчето (изтрити рецепти и снимки) е част от възстановимото съдържание: без него възстановяването губи „изтритите, но възстановими“.
   if (withContent && fs.existsSync(ctx.paths.trash)) fs.cpSync(ctx.paths.trash, path.join(dir, 'trash'), { recursive: true });
   const files = walk(dir).filter((f) => f !== 'manifest.json' && f !== 'secret.key');
@@ -145,7 +147,7 @@ export function createOffsite(ctx) {
   const known = new Set(shaLines(path.join(root, 'known-sha')));
   const files = { 'cms.sqlite': { sha256: sha(path.join(stage, 'cms.sqlite')), bytes: fs.statSync(path.join(stage, 'cms.sqlite')).size } };
   const fresh = new Map();
-  for (const [top, dir] of [['content', ctx.config.contentDir], ['trash', ctx.paths.trash], ['originals', ctx.paths.originals]]) {
+  for (const [top, dir] of [['content', ctx.config.contentDir], ['trash', ctx.paths.trash], ['originals', ctx.paths.originals], ['diary', ctx.paths.diary]]) {
     if (!fs.existsSync(dir)) continue;
     for (const f of walk(dir)) {
       const src = path.join(dir, f);
@@ -253,6 +255,8 @@ export function restoreContent(ctx, dir, { recoveryStamp = 'recovery-' + Date.no
     for (const [f, info] of Object.entries(v.manifest.files)) if (f.startsWith('content/') && fs.statSync(path.join(fresh, f.slice(8))).size !== info.bytes) throw new Error('непълно копиран файл: ' + f);
     // Кошчето се допълва (без да трие по-нови записи); по-старите копия нямат папка trash/.
     if (fs.existsSync(path.join(dir, 'trash'))) fs.cpSync(path.join(dir, 'trash'), ctx.paths.trash, { recursive: true });
+    // Снимките от дневника също само се допълват: базата не се връща от тази команда.
+    if (fs.existsSync(path.join(dir, 'diary'))) fs.cpSync(path.join(dir, 'diary'), ctx.paths.diary, { recursive: true, force: false });
     swapping = true;
     moveAll(live, old);
     fs.writeFileSync(mark, '');

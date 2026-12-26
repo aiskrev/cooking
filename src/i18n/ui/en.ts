@@ -376,7 +376,6 @@ export const en: Record<UiKey, string> = {
   'recipe.cookedAgain': 'I cooked it again',
   'recipe.cookedRate': 'Rate the recipe',
   'recipe.cookedAddNote': 'Add a note',
-  'recipe.cookedSignIn': 'Sign in to your account to keep a cooking history.',
   'recipe.share': 'Share',
   'recipe.shareCopied': 'Link copied.',
   'recipe.shareFail': 'Copy the address from the address bar.',

@@ -38,7 +38,7 @@ export function createApp(ctx) {
   app.use('*', async (c, next) => {
     const p = c.req.path;
     securityHeaders(c, { admin: p.startsWith('/admin') });
-    if (p.startsWith('/api/')) c.header('Cache-Control', 'no-store');
+    if (p.startsWith('/api/')) c.header('Cache-Control', 'no-store'); // снимките от дневника задават и „private“
     // бисквитка от времето преди профилите – вече не е нужна и се изтрива от браузъра
     if (getCookie(c, 'rguest')) deleteCookie(c, 'rguest', { path: '/', secure: isHttps(ctx, c) });
     await next();

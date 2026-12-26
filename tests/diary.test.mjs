@@ -39,7 +39,7 @@ test('повреден запис: не спира, брои се, годнит�
 });
 
 test('граници: оценка 1–5, порции 1–48, дължини, снимки и колекции', () => {
-  const e = make({ rating: 9, servings: 0, note: 'а'.repeat(5000), collections: ' Коледа, коледа ,Неделя,, ' });
+  const e = make({ rating: 9, servings: 0, note: 'а'.repeat(900), collections: ' Коледа, коледа ,Неделя,, ' });
   assert.equal(e.rating, null);
   assert.equal(e.servings, null);
   assert.equal(e.note.length, MAX.note);

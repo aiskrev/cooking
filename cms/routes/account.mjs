@@ -12,6 +12,7 @@ import {
   listFavorites, setFavorite, mergeFavorites, addCookEvent, updateCookEvent, deleteCookEvent, listCookEvents, recipeCookStats,
   setUserRating, deleteUserRating, listUserRatings, addUserComment, editUserComment, withdrawUserComment, listUserComments, reportUserComment,
 } from '../lib/social.mjs';
+import { listDiary, saveEntry, deleteEntry, savePhoto, readPhoto, deletePhoto } from '../lib/diary.mjs';
 import { ratingStats } from '../lib/community.mjs';
 import { actorOfUser } from '../lib/members.mjs';
 import { registerEbag } from './ebag.mjs';
@@ -181,7 +182,7 @@ export function registerAccount(app, ctx) {
     const [e, s, b] = await writeJson(c); if (e) return e;
     const slug = c.req.param('slug');
     const r = addCookEvent(ctx, s.id, slug, b);
-    return r.ok ? c.json({ ok: true, id: r.id, cooked: recipeCookStats(ctx, slug, s.id) }, 201) : fail(c, r);
+    return r.ok ? c.json({ ok: true, id: r.id, uid: r.uid, cooked: recipeCookStats(ctx, slug, s.id) }, 201) : fail(c, r);
   });
   app.patch('/api/account/cooked/:id', small, async (c) => {
     const [e, s, b] = await writeJson(c); if (e) return e;
@@ -192,6 +193,36 @@ export function registerAccount(app, ctx) {
     const [e, s] = await writeJson(c); if (e) return e;
     const r = deleteCookEvent(ctx, s.id, c.req.param('id'));
     return r.ok ? c.json(r) : fail(c, r);
+  });
+
+  // ---------- Личен дневник (F17): само на собственика; снимките не са публични файлове ----------
+  const photoBody = bodyLimit({ maxSize: 4.5 * 1024 * 1024, onError: (c) => c.json({ error: 'Снимката е твърде голяма.' }, 413) });
+  const done = (c, r) => (r.ok ? c.json(r) : fail(c, r));
+  app.get('/api/account/diary', async (c) => {
+    const s = await member(c); if (s instanceof Response) return s;
+    return c.json({ entries: listDiary(ctx, s.id) });
+  });
+  app.put('/api/account/diary/:id', small, async (c) => {
+    const [e, s, b] = await writeJson(c); if (e) return e;
+    return done(c, saveEntry(ctx, s.id, c.req.param('id'), b));
+  });
+  app.delete('/api/account/diary/:id', async (c) => {
+    const [e, s] = await writeJson(c); if (e) return e;
+    return done(c, deleteEntry(ctx, s.id, c.req.param('id')));
+  });
+  app.put('/api/account/diary/:id/photos/:photo', photoBody, async (c) => {
+    const [e, s, b] = await writeJson(c); if (e) return e;
+    return done(c, await savePhoto(ctx, s.id, c.req.param('id'), c.req.param('photo'), b));
+  });
+  app.get('/api/account/diary/photos/:photo', async (c) => {
+    const s = await member(c); if (s instanceof Response) return s;
+    const data = readPhoto(ctx, s.id, c.req.param('photo'));
+    if (!data) return c.json({ error: 'Записът не е намерен.' }, 404);
+    return c.body(data, 200, { 'Content-Type': 'image/webp', 'Cache-Control': 'private, no-store' });
+  });
+  app.delete('/api/account/diary/photos/:photo', async (c) => {
+    const [e, s] = await writeJson(c); if (e) return e;
+    return done(c, deletePhoto(ctx, s.id, c.req.param('photo')));
   });
 
   // ---------- Оценки ----------
