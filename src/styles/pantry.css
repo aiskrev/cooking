@@ -1,0 +1,50 @@
+/* „Какво имам в хладилника“ (src/views/PantryPage.astro) */
+.pan { padding-bottom: 3rem; }
+.pan h2 { font-size: var(--fs-xl); margin: 0 0 0.5rem; }
+.pan-form { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; max-width: 44rem; }
+.pan-form > label, .pan-form > p { flex: 1 0 100%; margin: 0; }
+.pan-field { position: relative; flex: 1 1 14rem; min-width: 0; }
+.pan-field input { width: 100%; min-height: 48px; padding: 0.5rem 0.8rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--paper); color: var(--text); font: inherit; }
+.pan-field ul { position: absolute; z-index: 5; left: 0; right: 0; top: calc(100% + 2px); max-height: 18rem; overflow: auto; margin: 0; padding: 0.25rem 0; list-style: none; background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--radius-sm); box-shadow: var(--shadow-lift); }
+.pan-field ul[hidden] { display: none; }
+.pan-field li { display: flex; align-items: center; min-height: 44px; padding: 0.25rem 0.8rem; cursor: pointer; }
+.pan-field li:hover { background: var(--surface-2); }
+.pan-field li[aria-selected='true'] { background: var(--accent); color: var(--accent-text); }
+.pan-status { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.9rem; min-height: 44px; }
+.pan-status p { margin: 0; overflow-wrap: anywhere; }
+.pan-have { margin-bottom: 0.75rem; }
+.pan-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+.pan-chips li { display: flex; max-width: 100%; border: 1px solid var(--accent); border-radius: var(--radius-pill); background: var(--accent-soft); overflow: hidden; }
+.pan-chips li.is-editing { border-style: dashed; }
+.pan-chips button { min-height: 44px; border: 0; background: transparent; color: var(--text); font: inherit; cursor: pointer; }
+.pan-chips button:focus-visible { outline-offset: -3px; border-radius: var(--radius-pill); }
+.pan-name { min-width: 0; padding: 0 0.2rem 0 1rem; overflow-wrap: anywhere; text-align: left; }
+.pan-del { flex: none; width: 44px; color: var(--accent); font-size: 1.2rem; }
+.pan-options { max-width: 44rem; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.pan-options p { margin: 0 0 0.6rem; }
+.pan fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.pan legend { padding: 0; font-family: var(--font-head); font-size: var(--fs-lg); }
+.pan-ticks { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+.pan-tick { display: flex; align-items: center; gap: 0.6rem; min-height: 44px; cursor: pointer; }
+.pan-tick .ing-check { margin: 0; }
+.pan-tick small { display: block; color: var(--muted); }
+.pan-filters { display: grid; gap: 0.75rem 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+.pan-filters select { display: block; width: 100%; min-height: 44px; margin-top: 0.25rem; padding: 0 0.6rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--paper); color: var(--text); font: inherit; }
+.pan-results { margin-top: 2rem; min-height: 60vh; }
+.pan-cards { margin: 1rem 0; padding: 0; list-style: none; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr)); align-items: start; }
+.pan-card { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1rem; padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.pan-card > .pan-body:first-child { grid-column: 1 / -1; }
+.pan-img img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius-sm); }
+.pan-card h3 { margin: 0; font-size: var(--fs-lg); font-weight: 400; }
+.pan-card h3 a { color: var(--text); text-decoration: none; }
+.pan-card h3 a:hover { color: var(--accent); text-decoration: underline; }
+.pan-card p { margin: 0.15rem 0; }
+.pan-line { overflow-wrap: anywhere; }
+.is-yes .pan-label { color: var(--success); }
+.is-maybe .pan-label { color: var(--copper); }
+.is-no .pan-label { color: var(--accent); }
+.pan-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.6rem; }
+.pan-why { margin: 0.75rem 0 0; padding-left: 1.1rem; font-size: var(--fs-sm); }
+.pan-send { margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.pan .pan-portions { font: inherit; font-size: 1rem; min-width: 7rem; }
+@media (max-width: 30rem) { .pan-card { grid-template-columns: minmax(0, 1fr); } .pan-img img { aspect-ratio: 16 / 9; } }

@@ -168,7 +168,7 @@ const sections = [
     sgotveni: once('sgotveni', () => loadCooked(1)),
     otsenki: once('otsenki', loadRatings),
     komentari: once('komentari', () => loadComments(1)),
-    spisak: () => { let n = 0; try { n = JSON.parse(localStorage.getItem('shopping-list') || '[]').length; } catch { /* */ } $('[data-shop-count]').textContent = tnc('profile.shoppingCount', n); },
+    spisak: () => { let n = 0; try { n = new Set(JSON.parse(localStorage.getItem('shopping-list') || '[]').map((e: { slug?: string }) => e?.slug)).size; } catch { /* */ } $('[data-shop-count]').textContent = tnc('profile.shoppingCount', n); },
     nastroyki: () => { ($('#s-name') as HTMLInputElement).value = me.displayName; ($('#s-lang') as HTMLSelectElement).value = me.locale; loadEbag(); },
   };
 

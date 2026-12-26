@@ -296,9 +296,12 @@ export function productOf(name: string, en?: string): Product | null {
 
 /** Ред от стар запис в списъка („200 г масло (меко)“) → съставка */
 export function parseLine(line: string): RawItem {
-  const m = /^\s*(\d+(?:[.,]\d+)?|[½¼¾⅓⅔])?\s*(кг|г|мл|л|с\. ?л\.|ч\. ?л\.|щипк[аи]|скилидк[аи]|стрък[а-я]*|връзк[аи]|глав[аи]|бр\.|листа?|филии|филия)?(?![а-я])\s*(.+)$/iu.exec(line.trim());
-  if (!m) return { n: line.trim() };
+  const text = line.trim();
+  // „2–3 скилидки“ не е точно количество: редът остава с целия си текст
+  if (/^[\d½¼¾⅓⅔.,]+\s*(?:[–—-]|до)\s*[\d½¼¾⅓⅔]/u.test(text)) return { n: text };
+  const m = /^(\d+(?:[.,]\d+)?)?\s*([½¼¾⅓⅔])?\s*(кг|г|мл|л|с\. ?л\.|ч\. ?л\.|щипк[аи]|скилидк[аи]|стрък[а-я]*|връзк[аи]|глав[аи]|бр\.|листа?|филии|филия)?(?![а-я])\s*(.+)$/iu.exec(text);
+  if (!m) return { n: text };
   const frac: Record<string, number> = { '½': 0.5, '¼': 0.25, '¾': 0.75, '⅓': 1 / 3, '⅔': 2 / 3 };
-  const a = m[1] ? frac[m[1]] ?? Number(m[1].replace(',', '.')) : undefined;
-  return { n: m[3].trim(), ...(a ? { a } : {}), ...(m[2] ? { u: m[2].replace(/\. ?л\./, '. л.') } : {}) };
+  const a = (m[1] ? Number(m[1].replace(',', '.')) : 0) + (m[2] ? frac[m[2]] : 0);
+  return { n: m[4].trim(), ...(a ? { a } : {}), ...(m[3] ? { u: m[3].replace(/\. ?л\./, '. л.') } : {}) };
 }

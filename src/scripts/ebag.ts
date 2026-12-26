@@ -2,9 +2,11 @@
 // Нищо не се променя в eBag, преди потребителят да натисне „Добави в eBag количката“ на екрана с промените.
 import { intl, locale, num } from '../i18n/client';
 import { te, type EbagKey } from '../i18n/ebag';
-import { buildNeeds, parseLine, type Need, type RawItem } from '../lib/shopping/needs';
+import { manualRows, openItems, titleOf } from '../lib/shopping/combine';
+import { buildNeeds, type Need, type RawItem } from '../lib/shopping/needs';
 import { ApiError, api, getMe } from './account';
-import { isChecked, loadChecked, loadEntries, syncShopping } from './shopping-store';
+import { loadState } from './shopping-local';
+import { syncShopping } from './shopping-store';
 
 interface Product { id: string; name: string; pack: string | null; size: { dim: 'g' | 'ml' | 'pcs'; n: number } | null; price: number | null; unit: 'pcs' | 'kg'; step: number; min: number; max: number | null; available: boolean; url: string | null; quantity: number; basis: 'fit' | 'one'; capped: boolean; covers: number | null; sure: boolean }
 interface CartItem { id: string; name: string; pack: string | null; unit: 'pcs' | 'kg'; quantity: number; price: number | null }
@@ -54,16 +56,11 @@ const validQty = (q: number, p: Product) => Number.isFinite(q) && q >= p.min - 1
 
 // ---------- списъкът ----------
 let titles = new Map<string, string>();
-/** Неотметнатите съставки на български: търсенето в магазина е по българските имена */
+/** Некупеното на български: търсенето в магазина е по българските имена. При частично купен продукт – остатъкът. */
 function listItems(): { items: RawItem[]; ticked: boolean; any: boolean } {
-  const set = loadChecked(), entries = loadEntries(); let ticked = false;
-  titles = new Map(entries.map((e) => [e.slug, e.titles?.[locale] ?? e.titles?.bg ?? e.title ?? e.slug]));
-  const items = entries.flatMap((e) => {
-    const lines = e.itemsByLang?.bg ?? e.items;
-    const raw = e.raw?.length === lines.length ? e.raw : lines.map(parseLine);
-    return raw.filter((_, i) => { const off = isChecked(set, e, i, e.items[i]); ticked ||= off; return !off; }).map((r) => ({ ...r, slug: e.slug }));
-  });
-  return { items, ticked, any: entries.length > 0 };
+  const { entries, checked, extra } = loadState(), { items, skipped } = openItems(entries, checked, extra);
+  titles = new Map(entries.map((e) => [e.slug, titleOf(e, locale)]));
+  return { items, ticked: skipped, any: entries.length > 0 || manualRows(extra).length > 0 };
 }
 
 // ---------- предложения ----------

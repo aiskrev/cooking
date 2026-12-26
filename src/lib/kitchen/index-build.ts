@@ -3,9 +3,11 @@
 import { getDiscovery, type FacetKey } from '../discovery';
 import { englishIngredients, type Recipe } from '../recipes';
 import { ingredientNames, possibleAllergens } from '../allergens.mjs';
+import { isHeading } from '../shopping/departments';
+import { identify } from '../shopping/identity';
 import { productOf } from '../shopping/needs';
 import { canonUnit, type UnitKey } from './units';
-import type { Locale } from '../../i18n';
+import { localeInfo, type Locale } from '../../i18n';
 
 /** Продукт: k – общ ключ BG/EN, n – име на езика на индекса, p – обичайно го има вкъщи */
 export interface KitchenProduct { k: string; n: string; p?: 1 }
@@ -14,22 +16,35 @@ export type KitchenLine = [number, number, UnitKey | '', 0 | 1] | null;
 export interface KitchenRecipe {
   i: string; u: string; n: string; c: string; s: number; m: number; pr: number; ck: number; rs: number; d: string;
   im?: [string, number, number]; f: Record<FacetKey, string[]>; x: string[]; l: KitchenLine[];
+  k: number[]; // успоредно на l: номер в names; –1 – подзаглавие
 }
-export interface KitchenIndex { v: 1; locale: Locale; products: KitchenProduct[]; recipes: KitchenRecipe[] }
+/** names – имената на съставките с малки букви (както в мобилното приложение); ids – успоредно: еднакъв номер = същият продукт за купуване; aliases – близки думи */
+export interface KitchenIndex { v: 1; locale: Locale; products: KitchenProduct[]; names: string[]; ids: number[]; aliases: string[][]; recipes: KitchenRecipe[] }
 
 export async function buildKitchen(locale: Locale): Promise<KitchenIndex> {
   const disc = await getDiscovery(locale);
   const rec = new Map(disc.records.map((r) => [r.i, r]));
   const products: KitchenProduct[] = [], at = new Map<string, number>();
   const recipes: KitchenRecipe[] = [];
+  const names: string[] = [], ids: number[] = [], nameAt = new Map<string, number>(), idAt = new Map<string, number>();
   for (const r of disc.recipes) {
     const x = rec.get(r.id)!;
     recipes.push({
       i: r.id, u: x.u, n: x.n, c: x.c, s: r.data.servings, m: x.m, pr: r.data.prepTime, ck: r.data.cookTime, rs: r.data.restTime, d: x.d,
       ...(x.im ? { im: x.im } : {}), f: x.f,
       x: possibleAllergens(r.bg.allergens, ingredientNames(r.bg.ingredients), ingredientNames(await englishIngredients(r.id))),
-      l: lines(r, await englishIngredients(r.id)),
+      l: lines(r, await englishIngredients(r.id)), k: nameNumbers(r),
     });
+  }
+  function nameNumbers(r: Recipe): number[] {
+    return r.bg.ingredients.flatMap((g, gi) => g.items.map((it, ii): number => {
+      const bgName = typeof it === 'string' ? it : it.name, own = r.data.ingredients[gi]?.items[ii] ?? it;
+      if (isHeading(bgName)) return -1;
+      const name = (typeof own === 'string' ? own : own.name).toLocaleLowerCase(localeInfo[locale].intl).trim(), key = identify(bgName, typeof it !== 'string' && !!it.amount && !it.unit).key;
+      let id = idAt.get(key); if (id === undefined) idAt.set(key, (id = idAt.size));
+      let n = nameAt.get(`${name}|${id}`); if (n === undefined) { n = names.push(name) - 1; ids.push(id); nameAt.set(`${name}|${id}`, n); }
+      return n;
+    }));
   }
   function lines(r: Recipe, en: Recipe['bg']['ingredients'] | undefined): KitchenLine[] {
     return r.bg.ingredients.flatMap((g, gi) => g.items.map((it, ii): KitchenLine => {
@@ -43,5 +58,5 @@ export async function buildKitchen(locale: Locale): Promise<KitchenIndex> {
       return [n, amount ? (u ? amount * u[1] : amount) : 0, amount && u ? u[0] : '', typeof it !== 'string' && it.scale && amount ? 1 : 0];
     }));
   }
-  return { v: 1, locale, products, recipes };
+  return { v: 1, locale, products, names, ids, aliases: disc.aliases, recipes };
 }
