@@ -19,6 +19,7 @@ import { loadEntries, loadState, updateState } from '../../scripts/shopping-loca
 import { carryOver, itemsByName, itemsOf, makeEntry, type Format, type RecipeData, type Swap } from './entry';
 import { rowsOf } from './combine';
 import { idOf, type Entry, type Extra, type Names } from './merge';
+import type { ListState } from './undo';
 
 export type { RecipeData, Swap } from './entry';
 export type ListSource = 'recipe' | 'pantry' | 'menu' | 'plan';
@@ -53,7 +54,7 @@ const cleanKey = (k: string) => k.replace(/[^\w.:~-]/g, '_').replace(/:{2,}/g, '
 const batchId = (r: AddRequest): string => (r.sourceKey ? `${r.source ?? 'recipe'}:${cleanKey(r.sourceKey)}` : r.recipeId);
 
 /** Партидата в състоянието: нова, обновена или втора. Чиста промяна – записът е отделно. */
-function put(s: { entries: Entry[]; checked: Set<string>; extra: Extra }, r: AddRequest, data: RecipeData, now: number): { state: typeof s; result: AddResult } {
+function put(s: ListState, r: AddRequest, data: RecipeData, now: number): { state: ListState; result: AddResult } {
   let id = batchId(r);
   if (r.batch === 'new') { let n = 2; while (s.entries.some((e) => idOf(e) === `${r.recipeId}~${n}`)) n++; if (s.entries.some((e) => idOf(e) === r.recipeId)) id = `${r.recipeId}~${n}`; }
   const old = s.entries.find((e) => idOf(e) === id), swap = new Map((swaps.get(r.recipeId) ?? []).map((x) => [x.i, x]));
@@ -72,7 +73,7 @@ function put(s: { entries: Entry[]; checked: Set<string>; extra: Extra }, r: Add
 }
 
 /** Скрит или поправен ред, който вече не идва от никоя рецепта, се забравя: иначе следващата рецепта със същия продукт ще го скрие неочаквано */
-export function pruneEdits(s: { entries: Entry[]; checked: Set<string>; extra: Extra }, now: number): Extra {
+export function pruneEdits(s: ListState, now: number): Extra {
   const keys = new Set(rowsOf(s.entries, s.checked, s.extra, 'bg').map((r) => r.key));
   return { ...s.extra, e: Object.fromEntries(Object.entries(s.extra.e).map(([k, v]) => [k, keys.has(k) || (!v.t && !v.h) ? v : { at: now }])) };
 }

@@ -1,9 +1,10 @@
 // Списъкът за пазаруване в този браузър: рецепти („shopping-list“), отметки („shopping-checked“), ръчни, поправени и скрити редове („shopping-extra“).
 // Всяка промяна чете наново от браузъра, прилага се и се записва наведнъж – така втори раздел не връща старо състояние.
 import { idOf, mergeExtra, readExtra, type Entry, type Extra } from '../lib/shopping/merge';
+import type { ListState } from '../lib/shopping/undo';
 import { keepGet, keepSet, onKeepChange } from './keep';
 
-export interface ListState { entries: Entry[]; checked: Set<string>; extra: Extra }
+export type { ListState } from '../lib/shopping/undo';
 export type ListView = 'recipes' | 'total';
 
 const strings = (v: unknown): string[] => (Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : []);
