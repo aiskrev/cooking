@@ -73,7 +73,7 @@ function setup(data: CookData): CookControls {
   /** Звукът е позволен само след действие на посетителя – затова се подготвя при „Старт“ */
   const unmute = () => { try { audio ??= new AudioContext(); audio.resume().catch(() => {}); } catch { audio = null; } };
   function ring(): void {
-    try { navigator.vibrate?.([300, 150, 300]); } catch { /* */ }
+    try { if (navigator.userActivation?.hasBeenActive !== false) navigator.vibrate?.([300, 150, 300]); } catch { /* */ }
     if (!audio || audio.state !== 'running') return;
     for (let i = 0; i < 3; i++) {
       const o = audio.createOscillator(), g = audio.createGain(), at = audio.currentTime + i * 0.4;
@@ -118,7 +118,9 @@ function setup(data: CookData): CookControls {
     if (own) {
       const sec = secondsLeft(own, now);
       $('.ck-clock').textContent = clock(sec);
-      $('.ck-start').textContent = tc(isRunning(own) ? 'cook.pause' : sec > 0 && sec < own.total ? 'cook.resume' : 'cook.start');
+      // само при промяна: ако текстът се подмени между натискане и пускане, Safari не отчита докосването
+      const label = tc(isRunning(own) ? 'cook.pause' : sec > 0 && sec < own.total ? 'cook.resume' : 'cook.start');
+      if ($('.ck-start').textContent !== label) $('.ck-start').textContent = label;
       ($('.ck-start') as HTMLButtonElement).disabled = !isRunning(own) && sec <= 0;
       const done = own.up ? tc('cook.timeUp') : '';
       if ($('.ck-done').textContent !== done) $('.ck-done').textContent = done;

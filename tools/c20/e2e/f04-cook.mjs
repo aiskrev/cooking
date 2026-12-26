@@ -19,7 +19,8 @@ await t.step('спиране на друга стъпка, 6 порции, от�
   await P().locator('[data-cook-open]').first().click();
   const goTo = async (i) => { for (let k = 0; k < 40 && (await stepNo()) !== i + 1; k++) { await P().keyboard.press((await stepNo()) < i + 1 ? 'ArrowRight' : 'ArrowLeft'); } };
   await goTo(timerSteps[0]); await P().locator('.ck-page:not(.is-old) .ck-start').click();
-  await goTo(timerSteps[1]); await P().locator('.ck-page:not(.is-old) .ck-start').click(); await P().waitForTimeout(1500); await P().locator('.ck-page:not(.is-old) .ck-start').click();
+  await goTo(timerSteps[1]); await P().locator('.ck-page:not(.is-old) .ck-start').click();
+  ok(await P().evaluate(async () => { const b = document.querySelector('.ck-page:not(.is-old) .ck-start'), n = b.firstChild; await new Promise((r) => setTimeout(r, 1500)); return b.firstChild === n; }), 'бутонът „Пауза“ не бива да се преписва, докато таймерът тече (Safari губи докосването)'); await P().locator('.ck-page:not(.is-old) .ck-start').click();
   await goTo(S); const s = await stored(); eq(s.step, S); eq(s.servings, 6); eq(s.checks, [1]); ok(s.timers[timerSteps[0]].end > Date.now()); eq(s.timers[timerSteps[1]].end, undefined); await t.shot('dialog');
 });
 let paused, endAt;
