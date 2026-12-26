@@ -38,7 +38,7 @@ export function registerEbag(app, ctx, { guard, fetch } = {}) {
   const ebag = createEbag(ctx, { fetch });
   const { member, writeJson } = guard;
   const small = bodyLimit({ maxSize: 32 * 1024, onError: (c) => c.json({ error: 'Заявката е твърде голяма.' }, 413) });
-  const list = bodyLimit({ maxSize: 512 * 1024, onError: (c) => c.json({ error: 'Списъкът е твърде голям.' }, 413) });
+  const list = bodyLimit({ maxSize: 1024 * 1024, onError: (c) => c.json({ error: 'Списъкът е твърде голям.' }, 413) });
   const fail = (c, r) => c.json({ error: r.error, code: r.code, ...(r.cart ? { cart: r.cart } : {}) }, r.status ?? 400);
   /** Грешките на eBag стават разбираеми съобщения; в журнала – само видът им, без данни */
   const guarded = (fn) => async (c) => {
