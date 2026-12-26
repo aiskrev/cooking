@@ -18,6 +18,7 @@ import { registerAccount } from './routes/account.mjs';
 import { registerModeration } from './routes/mod.mjs';
 import { registerAccess } from './routes/access.mjs';
 import { registerCuisines } from './routes/cuisines.mjs';
+import { registerOrigin } from './routes/origin.mjs';
 import { registerOps } from './routes/ops.mjs';
 import { registerProtection } from './routes/protection.mjs';
 import { registerWorkflow } from './routes/workflow.mjs';
@@ -117,6 +118,7 @@ export function createApp(ctx) {
   registerApi(app, ctx);
   registerAccess(app, ctx);
   registerCuisines(app, ctx);
+  registerOrigin(app, ctx);
   registerOps(app, ctx);
   registerProtection(app, ctx);
   registerWorkflow(app, ctx);

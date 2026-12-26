@@ -5,6 +5,7 @@ import path from 'node:path';
 import YAML from 'yaml';
 import { sha256 } from './crypto.mjs';
 import { assignmentsOf } from './cuisine-store.mjs';
+import { originPart } from './origin-store.mjs';
 import { normalizeOverride } from '../../src/lib/watermark/config.mjs';
 
 export const SLUG_RE = /^[a-z0-9]+(-[a-z0-9]+)*$/;
@@ -62,6 +63,7 @@ export function contentHash(ctx, slug) {
   for (const f of listPhotoFiles(ctx, slug)) parts.push(f + ':' + fs.statSync(path.join(photoDir(ctx, slug), f)).size);
   const cu = assignmentsOf(ctx, slug); // кухните са част от рецептата: промяната им също „чака публикуване“
   if (cu.length) parts.push('CU:' + [...cu].sort().join(','));
+  const or = originPart(ctx, slug); if (or) parts.push('OR:' + or); // записана проба и бележки „кадърът показва друго“
   return sha256(parts.join('\n')).slice(0, 20);
 }
 
