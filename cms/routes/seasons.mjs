@@ -40,7 +40,7 @@ ${notice('', 'Датите са календарни дни в България 
 <section class="card" aria-labelledby="s-prev"><h2 id="s-prev">Преглед към дата</h2>
 ${asked && valid === null ? notice('bad', 'Невалидна дата. Показан е днешният ден.') : ''}
 <form action="/admin/seasons" method="get"><div class="field"><label for="s-date">Дата</label><input id="s-date" type="date" name="date" value="${isoOf(day)}" min="1900-01-01" max="2099-12-31"></div><button class="btn secondary" type="submit">Покажи</button></form>
-<p class="muted small">${esc(fmt(day))}. Показват се запазените корекции, и още непубликуваните.</p>${preview}</section>
+<p class="muted small">${esc(fmt(day))} Взети са предвид запазените корекции, включително непубликуваните.</p>${preview}</section>
 <section class="card"><h2>Периоди</h2>${table(['Период', 'Следващи дати', 'Приоритет', 'Състояние', 'Рецепти'], rows)}</section>
 ${s.periods.map(form).join('\n')}`;
     return render(c, { title: 'Сезонен календар', body });
