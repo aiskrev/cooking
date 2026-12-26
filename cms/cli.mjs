@@ -106,6 +106,8 @@ try {
       const r = restoreDatabase(ctx, dir, { recoveryStamp, allowNoManifest: !!opts['no-manifest'], allowNoKey: !!opts['no-key'] });
       if (!r.hasKey) out('ВНИМАНИЕ: ключът не е върнат от копието. Ако вторият фактор не работи, изключете го с disable-mfa и го настройте наново.');
       if (fs.existsSync(path.join(dir, 'originals'))) fs.cpSync(path.join(dir, 'originals'), ctx.paths.originals, { recursive: true });
+      // личните снимки от дневника вървят с базата, която ги описва
+      if (fs.existsSync(path.join(dir, 'diary'))) fs.cpSync(path.join(dir, 'diary'), ctx.paths.diary, { recursive: true });
       out('Възстановено. Предишната база е в ' + r.recovery + '. Стартирайте услугата: docker compose start cms');
       process.exit(0);
     }

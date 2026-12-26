@@ -3581,75 +3581,279 @@
    "deps": [
     "F04"
    ],
-   "status": "TODO",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "„Сготвих“ пазеше само за профил дата, по желание порции и бележка (история в профила). Гост получаваше подкана за вход; нямаше оценка, снимки, колекции, износ и дневник.",
+   "promise": "Личен дневник за гост (в браузъра) и за профил (частен): дата, порции, лична оценка, бележки, промени, колекции, семеен белег, снимки, филтри, редакция, изтриване с отмяна, износ и повторен внос.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "PASS",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/diary/model.ts",
+    "src/scripts/diary-page.ts",
+    "src/scripts/diary-store.ts",
+    "src/scripts/diary-photos.ts",
+    "src/scripts/diary-quick.ts",
+    "src/scripts/community.ts",
+    "src/views/DiaryPage.astro",
+    "src/i18n/features/diary.ts",
+    "src/styles/diary.css",
+    "src/pages/bg/dnevnik.astro",
+    "src/pages/en/cooking-diary.astro",
+    "src/lib/consent/inventory.ts",
+    "src/views/PrivacyPage.astro",
+    "cms/lib/diary.mjs",
+    "cms/migrations/010_diary.sql",
+    "cms/routes/account.mjs",
+    "cms/lib/social.mjs",
+    "cms/lib/members.mjs",
+    "cms/lib/backup.mjs"
+   ],
    "criteria": [
     {
      "id": "F17.01",
      "text": "Използвай съществуващото „Сготвих“ като отправна точка.",
-     "tests": []
+     "tests": [
+      "F17-e2e-chromium",
+      "F17-e2e-firefox",
+      "F17-e2e-webkit",
+      "F17-account-chromium",
+      "F17-account-firefox",
+      "F17-account-webkit"
+     ]
     },
     {
      "id": "F17.02",
      "text": "Добави отделни събития с дата, порции, лична оценка, бележки, промени и собствени снимки.",
-     "tests": []
+     "tests": [
+      "F17-unit",
+      "F17-cms",
+      "F17-e2e-chromium",
+      "F17-e2e-firefox",
+      "F17-e2e-webkit",
+      "F17-account-chromium",
+      "F17-account-firefox",
+      "F17-account-webkit"
+     ]
     },
     {
      "id": "F17.03",
      "text": "Поддържай повторно готвене, филтри, колекции, семейни записи, редакция, експорт и изтриване.",
-     "tests": []
+     "tests": [
+      "F17-unit",
+      "F17-cms",
+      "F17-e2e-chromium",
+      "F17-e2e-firefox",
+      "F17-e2e-webkit",
+      "F17-account-chromium",
+      "F17-account-firefox",
+      "F17-account-webkit"
+     ]
     },
     {
      "id": "F17.04",
      "text": "Два клика върху едно действие не трябва да удвоят записа.",
-     "tests": []
+     "tests": [
+      "F17-unit",
+      "F17-cms",
+      "F17-e2e-chromium",
+      "F17-e2e-firefox",
+      "F17-e2e-webkit",
+      "F17-account-chromium",
+      "F17-account-firefox",
+      "F17-account-webkit"
+     ]
     },
     {
      "id": "F17.05",
      "text": "Лична оценка не се публикува като общ рейтинг.",
-     "tests": []
+     "tests": [
+      "F17-cms",
+      "F17-e2e-chromium",
+      "F17-e2e-firefox",
+      "F17-e2e-webkit",
+      "F17-account-chromium",
+      "F17-account-firefox",
+      "F17-account-webkit"
+     ]
     },
     {
      "id": "F17.06",
      "text": "За гости реализирай локално съхранение с ясни ограничения и износ на данни.",
-     "tests": []
+     "tests": [
+      "F17-unit",
+      "F17-e2e-chromium",
+      "F17-e2e-firefox",
+      "F17-e2e-webkit"
+     ]
     },
     {
      "id": "F17.07",
      "text": "За лични снимки използвай подходящо файлово хранилище, ограничени размери, проверка на типа, преоразмеряване и премахване на ненужни EXIF данни.",
-     "tests": []
+     "tests": [
+      "F17-unit",
+      "F17-cms",
+      "F17-e2e-chromium",
+      "F17-e2e-firefox",
+      "F17-e2e-webkit"
+     ]
     },
     {
      "id": "F17.08",
      "text": "Не поставяй снимки в публичния Astro build.",
-     "tests": []
+     "tests": [
+      "F17-cms",
+      "F17-e2e-chromium",
+      "F17-e2e-firefox",
+      "F17-e2e-webkit"
+     ]
     },
     {
      "id": "F17.09",
      "text": "Провери изчерпано място, прекъснат запис, смяна на профил, изтриване и повторно импортиране.",
-     "tests": []
+     "tests": [
+      "F17-unit",
+      "F17-cms",
+      "F17-e2e-chromium",
+      "F17-e2e-firefox",
+      "F17-e2e-webkit",
+      "F17-account-chromium",
+      "F17-account-firefox",
+      "F17-account-webkit"
+     ]
     },
     {
      "id": "F17.10",
      "text": "Не допускай достъп на втори потребител до бележки или снимки на първия.",
-     "tests": []
+     "tests": [
+      "F17-cms",
+      "F17-account-chromium",
+      "F17-account-firefox",
+      "F17-account-webkit"
+     ]
     }
    ],
-   "tests": [],
+   "tests": [
+    {
+     "id": "F17-unit",
+     "title": "Чиста логика: събития, двоен клик, повреден запис, износ/внос, тип на снимка; описани записи в браузъра",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/diary.test.mjs tests/consent-inventory.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/diary.test.mjs",
+      "tests/consent-inventory.test.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F17-cms",
+     "title": "CMS: собственик, CSRF, повторяемост, снимки без EXIF, изтриване, износ, резервно копие, миграция 010",
+     "kind": "unit",
+     "cmd": "CMS_TEST_IMAGE=recipes-cms:lenta-kuhni bash tools/run-cms-tests.sh cms/test/diary.test.mjs",
+     "expected": "10/10, код 0",
+     "inputs": [
+      "cms/test/diary.test.mjs",
+      "cms/test/helpers.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F17-e2e-chromium",
+     "title": "Гост: 15 стъпки със сглобения сайт в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f17-diary.mjs chromium",
+     "expected": "15/15, код 0",
+     "inputs": [
+      "tools/c20/e2e/f17-diary.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F17-e2e-firefox",
+     "title": "Гост: 15 стъпки със сглобения сайт в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f17-diary.mjs firefox",
+     "expected": "15/15, код 0",
+     "inputs": [
+      "tools/c20/e2e/f17-diary.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F17-e2e-webkit",
+     "title": "Гост: 15 стъпки със сглобения сайт в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f17-diary.mjs webkit",
+     "expected": "15/15, код 0",
+     "inputs": [
+      "tools/c20/e2e/f17-diary.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F17-account-chromium",
+     "title": "Двама измислени потребители с истинската администрация в chromium: 9 стъпки",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f17-account.sh chromium",
+     "expected": "9/9, код 0",
+     "inputs": [
+      "tools/c20/e2e/f17-diary-account.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "tools/c20/f17-account.sh",
+      "tools/c20/f17-seed.mjs",
+      "tools/c20/f17-proxy.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F17-account-firefox",
+     "title": "Двама измислени потребители с истинската администрация в firefox: 9 стъпки",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f17-account.sh firefox",
+     "expected": "9/9, код 0",
+     "inputs": [
+      "tools/c20/e2e/f17-diary-account.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "tools/c20/f17-account.sh",
+      "tools/c20/f17-seed.mjs",
+      "tools/c20/f17-proxy.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F17-account-webkit",
+     "title": "Двама измислени потребители с истинската администрация в webkit: 9 стъпки",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f17-account.sh webkit",
+     "expected": "9/9, код 0",
+     "inputs": [
+      "tools/c20/e2e/f17-diary-account.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "tools/c20/f17-account.sh",
+      "tools/c20/f17-seed.mjs",
+      "tools/c20/f17-proxy.mjs"
+     ],
+     "required": true
+    }
+   ],
    "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "next": "Преглед от собственика на текста в политиката за поверителност. Не е проверявано на истински телефон (камера, HEIC). Качване с отделно разрешение.",
+   "verified": null,
+   "surfaceNotes": {
+    "android": "приложението не е променяно; синхронизацията е F19",
+    "ios": "както Android",
+    "production": "качване само с отделно разрешение; миграция 010 се прилага при старт – преди това резервно копие",
+    "cms": "миграция 010 и частен API; без нов административен екран"
+   }
   },
   {
    "id": "F18",

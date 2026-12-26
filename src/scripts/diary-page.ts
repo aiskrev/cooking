@@ -97,7 +97,7 @@ function view(e: Entry): HTMLElement[] {
 
 async function removeEntry(e: Entry): Promise<void> {
   const photos: [string, Blob][] = [];
-  for (const id of e.photos) { const b = await store.photo(id).catch(() => null); if (b) photos.push([id, b]); }
+  for (const id of e.photos) { const b = await store.photo(id); if (b) photos.push([id, b]); } // без връзка не трием: отмяната щеше да върне записа без снимките
   const from = store;
   await from.remove(e.id);
   entries = entries.filter((x) => x.id !== e.id);
@@ -187,28 +187,33 @@ retryBtn.addEventListener('click', () => void open());
 
 /** Записи и снимки от един източник в текущото хранилище; повторно пускане не удвоява нищо */
 async function takeIn(incoming: Entry[], photo: (id: string) => Promise<Blob | null>): Promise<{ added: number; updated: number; same: number }> {
-  const plan = planImport(entries, incoming);
+  const to = store, plan = planImport(entries, incoming);
+  // смяна на профила по средата спира всичко: нищо не отива в друго хранилище и нищо не се маха от браузъра
+  const same = () => { if (store !== to) throw new Error(tx('err.storage')); };
   const writing = new Set(plan.write.map((e) => e.id));
   for (const inc of incoming) {
+    same();
     const have = entries.find((e) => e.id === inc.id);
     let cur = have ?? inc;
     if (writing.has(inc.id)) { cur = { ...inc, photos: have?.photos ?? [] }; await save(cur); replace(cur); }
     for (const id of inc.photos) {
       if (cur.photos.length >= MAX.photos || (cur.photos.includes(id) && (await store.photo(id)))) continue;
       const blob = await photo(id);
-      if (blob) { cur = await store.addPhoto(cur, id, blob); replace(cur); }
+      if (blob) { same(); cur = await to.addPhoto(cur, id, blob); replace(cur); }
     }
   }
+  same();
   return plan;
 }
 
 $('[data-diary-export]').addEventListener('click', () => void act(async () => {
   say(tx('busy'));
   const photos: PhotoData[] = [];
-  for (const id of entries.flatMap((e) => e.photos)) { const b = await store.photo(id).catch(() => null); if (b) photos.push({ id, type: b.type, data: await toBase64(b) }); }
+  let missing = 0;
+  for (const id of entries.flatMap((e) => e.photos)) { const b = await store.photo(id).catch(() => null); if (b) photos.push({ id, type: b.type, data: await toBase64(b) }); else missing++; }
   const a = el('a', { href: URL.createObjectURL(new Blob([JSON.stringify(makeFile(entries, photos, Date.now()))], { type: 'application/json' })), download: `${locale === 'bg' ? 'dnevnik' : 'cooking-diary'}-${dayOf(Date.now())}.json` });
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10_000);
-  say(tx('export.done'));
+  say(tx(missing ? 'export.part' : 'export.done'));
 }));
 $<HTMLInputElement>('[data-diary-import]').addEventListener('change', (ev) => {
   const input = ev.target as HTMLInputElement, f = input.files?.[0];
