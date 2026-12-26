@@ -30,6 +30,8 @@
 .mn-add, .mn-pick { min-height: 44px; border: 0; background: transparent; color: var(--accent); font: inherit; text-align: left; cursor: pointer; text-decoration: underline; padding: 0; }
 .mn-people-row { display: flex; align-items: center; gap: 0.5rem; }
 .mn-people-row output { min-width: 1.5rem; text-align: center; }
+
+.mn-plan { display: inline-flex; align-items: center; min-height: 44px; }
 .mn-note { font-size: var(--fs-sm); color: var(--muted); }
 .mn-warn { color: var(--warning); }
 .mn-acts { display: flex; flex-wrap: wrap; gap: 0.4rem; }

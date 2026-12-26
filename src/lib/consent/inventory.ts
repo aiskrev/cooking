@@ -66,6 +66,12 @@ export const inventory: StorageItem[] = [
     when: { bg: 'Когато добавите или промените нещо в менюто', en: 'When you add or change something in the menu' },
   },
   {
+    name: 'cooking-plan', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Графикът за готвене: ястията, часът на сервиране, кухнята, задачите, започнатото и приключеното.', en: 'The cooking plan: the dishes, serving time, kitchen, tasks, and what has been started and finished.' },
+    duration: { bg: 'Докато изчистите графика или данните в браузъра', en: 'Until you clear the plan or the browser data' },
+    when: { bg: 'Когато добавите ястие в графика', en: 'When you add a dish to the plan' },
+  },
+  {
     name: 'surprise-recent', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
     purpose: { bg: 'Последните предложения от „Изненадай ме“, за да не се повтарят (до 40 рецепти).', en: 'The latest suggestions from “Surprise me”, so that they do not repeat (up to 40 recipes).' },
     duration: untilCleared,

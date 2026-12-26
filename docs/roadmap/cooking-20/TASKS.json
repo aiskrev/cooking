@@ -2537,75 +2537,198 @@
     "F03",
     "F04"
    ],
-   "status": "TODO",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Нямаше график за готвене; маршрутите /bg/plan-za-gotvene/ и /en/cooking-plan/ бяха запазени без страници.",
+   "promise": "От няколко рецепти посетителят получава график по часове за желания час според готвачите, фурните, котлоните и съдовете; вижда конфликтите и най-ранния постижим час, отбелязва готовото и преизчислява при закъснение.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "N/A",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/plan/tasks.ts",
+    "src/lib/plan/schedule.ts",
+    "src/lib/plan/state.ts",
+    "src/pages/plan/[slug].json.ts",
+    "src/views/PlanPage.astro",
+    "src/scripts/plan-page.ts",
+    "src/styles/plan.css",
+    "src/i18n/features/plan.ts",
+    "src/pages/bg/plan-za-gotvene.astro",
+    "src/pages/en/cooking-plan.astro",
+    "src/components/MenuLink.astro",
+    "src/views/RecipePage.astro",
+    "src/scripts/menu-page.ts",
+    "src/lib/consent/inventory.ts"
+   ],
    "criteria": [
     {
      "id": "F15.01",
      "text": "Създай план от няколко рецепти с желан час на сервиране, налични фурни, котлони, съдове и брой хора, които готвят.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.02",
      "text": "Реализирай зависимости между стъпките, активна работа, печене, охлаждане, мариноване, почивка и загряване.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.03",
      "text": "Не приемай автоматично, че steps.time е цялата продължителност на работата.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.04",
      "text": "При липсваща информация предложи ръчна настройка с ясно обозначена оценка.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.05",
      "text": "Осигури обратно планиране, списък по часове, преместване, „Готово“, „Закъснявам с 10 минути“, преизчисление на оставащото, история на промените и свързани таймери.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.06",
      "text": "Избягвай едновременно възлагане на ръчна работа на един човек и несъвместими температури в една фурна.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.07",
      "text": "При невъзможен график покажи най-ранния постижим час и причината.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.08",
      "text": "Не съкращавай автоматично критични технологични времена.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.09",
      "text": "Тест — салата, основно и десерт за 19:00 с една фурна, после с две.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     },
     {
      "id": "F15.10",
      "text": "Провери конфликт, циклична зависимост, старт предния ден, промяна след започване, рестарт, вече приключени стъпки и споделен списък за покупки.",
-     "tests": []
+     "tests": [
+      "F15-unit",
+      "F15-e2e-chromium",
+      "F15-e2e-firefox",
+      "F15-e2e-webkit"
+     ]
     }
    ],
-   "tests": [],
+   "tests": [
+    {
+     "id": "F15-unit",
+     "title": "Задачи от стъпките, обратно планиране, една и две фурни, цикъл, предния ден, „Готово“, закъснение, запис",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/plan.test.mjs tests/consent-inventory.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/plan.test.mjs",
+      "tests/consent-inventory.test.mjs",
+      "src/lib/plan/tasks.ts",
+      "src/lib/plan/schedule.ts",
+      "src/lib/plan/state.ts"
+     ],
+     "required": true
+    },
+    {
+     "id": "F15-e2e-chromium",
+     "title": "23 стъпки със сглобения сайт в chromium (вкл. T05)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f15-plan.mjs chromium",
+     "expected": "23/23, код 0",
+     "inputs": [
+      "tools/c20/e2e/f15-plan.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F15-e2e-firefox",
+     "title": "23 стъпки със сглобения сайт в firefox (вкл. T05)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f15-plan.mjs firefox",
+     "expected": "23/23, код 0",
+     "inputs": [
+      "tools/c20/e2e/f15-plan.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F15-e2e-webkit",
+     "title": "23 стъпки със сглобения сайт в webkit (вкл. T05)",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f15-plan.mjs webkit",
+     "expected": "23/23, код 0",
+     "inputs": [
+      "tools/c20/e2e/f15-plan.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    }
+   ],
    "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "next": "Преглед и сливане. Видът и времето на задачите се разпознават по текста на стъпките и са предложение, което човекът проверява.",
+   "verified": null,
+   "surfaceNotes": {
+    "cms": "Функцията е само в публичния сайт.",
+    "android": "Приложението не се променя.",
+    "ios": "Приложението не се променя.",
+    "production": "Не е качвано."
+   }
   },
   {
    "id": "F16",

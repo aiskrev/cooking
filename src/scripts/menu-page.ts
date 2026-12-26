@@ -2,6 +2,7 @@
 import { localeInfo, formatMinutes } from '../i18n';
 import { hrefc, locale } from '../i18n/client';
 import { tMenu } from '../i18n/features/menu';
+import { tPlan } from '../i18n/features/plan';
 import { departmentName } from '../i18n/features/shopping';
 import { estimate, parseMoney, readStore, type Currency, type Estimate } from '../lib/cost/index';
 import { needsOf } from '../lib/cost/needs';
@@ -127,7 +128,8 @@ function render(focus?: string): void {
   days.classList.toggle('is-day', view === 'day');
   days.replaceChildren(...(view === 'day' ? [day] : all).map((d) => el('section', { className: 'mn-day', 'data-mn-date': d },
     el('h3', {}, dayName(d), d === today() && el('span', { className: 'mn-today', textContent: ` · ${x('today')}` })),
-    el('ul', {}, ...meals().map((m) => slotNode(keyOf(d, m)))))));
+    el('ul', {}, ...meals().map((m) => slotNode(keyOf(d, m)))),
+    cookings(menu, [d]).length > 0 && el('a', { className: 'mn-plan', href: `${hrefc('plan')}#day=${d}`, textContent: tPlan(locale, 'link.menu'), 'aria-label': `${tPlan(locale, 'link.menu')}: ${dayName(d)}` }))));
   const has = cookings(menu, all).length > 0, sent = wasSent(menu, all), changed = changedSinceSent(menu, all);
   $<HTMLButtonElement>('[data-mn-send]').disabled = !has && !sent;
   $('[data-mn-send]').textContent = x(changed ? 'resend' : 'send');

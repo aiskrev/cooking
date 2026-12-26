@@ -4,7 +4,7 @@ import { BASE, BROWSER, OUT, eq, ok, start } from './lib.mjs';
 import { createRequire } from 'node:module'; import fs from 'node:fs';
 const AXE = fs.readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf8');
 const t = await start('f02-menu', { bypassCSP: false });
-const P = () => t.page, loc = (s) => P().locator(s), txt = async (s) => (await loc(s).first().innerText()).trim();
+const P = () => t.page, loc = (s, o) => P().locator(s, o), txt = async (s) => (await loc(s).first().innerText()).trim();
 const URL_BG = '/bg/sedmichno-menyu/';
 const menu = () => P().evaluate(() => JSON.parse(localStorage.getItem('week-menu') ?? 'null'));
 const slots = async () => (await menu())?.slots ?? {};

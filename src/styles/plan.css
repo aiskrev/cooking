@@ -1,0 +1,38 @@
+/* „График за готвене“ (src/views/PlanPage.astro) */
+.pl { padding-bottom: 3rem; }
+.pl section { margin-top: 2rem; max-width: 52rem; }
+.pl h2 { font-size: var(--fs-xl); margin: 0 0 0.6rem; }
+.pl h3 { font-size: var(--fs-lg); font-weight: 400; margin: 1.25rem 0 0.4rem; }
+.pl input[type='search'], .pl input[type='number'], .pl input[type='datetime-local'], .pl select { display: block; width: 100%; max-width: 100%; min-width: 0; min-height: 44px; margin-top: 0.25rem; padding: 0 0.6rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--paper); color: var(--text); font: inherit; }
+.pl ul, .pl ol { margin: 0; padding: 0; list-style: none; }
+.pl [hidden] { display: none !important; }
+.pl summary { min-height: 44px; padding-top: 0.6rem; cursor: pointer; }
+.pl-status { margin: 0; overflow-wrap: anywhere; }
+.pl-dishes li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1rem; padding: 0.5rem 0; border-top: 1px solid var(--line); }
+.pl-dishes a { flex: 1 1 14rem; min-width: 0; overflow-wrap: anywhere; color: var(--text); }
+.pl-dishes label { display: flex; align-items: center; gap: 0.4rem; }
+.pl-dishes input[type='number'] { width: 5rem; margin: 0; }
+.pl-add, .pl-fields { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0.75rem 1rem; margin-top: 0.75rem; }
+.pl-add label { flex: 1 1 14rem; min-width: 0; }
+.pl-fields label { flex: 1 1 7rem; min-width: 0; }
+.pl-fields .pl-serve { flex-basis: 16rem; }
+.pl-results li { border-top: 1px solid var(--line); }
+.pl-pick { min-height: 44px; border: 0; padding: 0; background: transparent; color: var(--accent); font: inherit; text-align: left; text-decoration: underline; cursor: pointer; }
+.pl-task { padding: 0.6rem 0; border-top: 1px solid var(--line); }
+.pl-task p { margin: 0 0 0.4rem; overflow-wrap: anywhere; }
+.pl-task-fields { display: flex; flex-wrap: wrap; gap: 0.5rem 0.75rem; align-items: flex-end; }
+.pl-task-fields label { flex: 1 1 6rem; min-width: 0; font-size: var(--fs-sm); }
+.pl-task-fields .pl-wide { flex-basis: 14rem; }
+.pl-full summary { font-size: var(--fs-sm); color: var(--muted); }
+.pl-src { font-size: var(--fs-sm); color: var(--muted); }
+.pl-src.is-guess { color: var(--warning); }
+.pl-row { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 0.2rem 1rem; padding: 0.75rem 0; border-top: 1px solid var(--line); }
+.pl-time { font-variant-numeric: tabular-nums; color: var(--copper); }
+.pl-row p { margin: 0 0 0.25rem; overflow-wrap: anywhere; }
+.pl-row .pl-acts { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.pl-row.is-done .pl-text { color: var(--muted); text-decoration: line-through; }
+.pl-row.is-run { border-left: 3px solid var(--accent); padding-left: 0.6rem; }
+.pl-dish-name { font-size: var(--fs-sm); color: var(--muted); }
+.pl-problems { border-color: var(--danger); }
+.pl-log li { padding: 0.15rem 0; font-size: var(--fs-sm); }
+@media (max-width: 30rem) { .pl-row { grid-template-columns: minmax(0, 1fr); } }
