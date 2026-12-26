@@ -9,7 +9,8 @@ const P = () => t.page, L = (s) => P().locator(s), txt = async (s) => (await L(s
 const NOW = '.ck-page:not(.is-old)';
 const stored = () => P().evaluate((k) => JSON.parse(localStorage.getItem(k)), KEY);
 const stepNo = async () => Number(/\d+/.exec(await txt('.ck-progress'))[0]);
-const photo = () => L(`${NOW} .ck-photo img`).getAttribute('src').then((s) => new URL(s, BASE).pathname);
+// един и същ кадър идва като avif или webp и в различна ширина: сравнява се самият файл
+const photo = () => L(`${NOW} .ck-photo img`).getAttribute('src').then((s) => new URL(s, BASE).pathname.replace(/_[^_/]+\.(avif|webp|jpe?g)$/, ''));
 const amounts = async () => (await L('[data-ing] .ing-text').allTextContents()).map((s) => (s.match(/\d+([.,]\d+)?/) ?? [''])[0]);
 const goTo = async (i) => { for (let k = 0; k < 40 && (await stepNo()) !== i + 1; k++) await L((await stepNo()) < i + 1 ? '.ck-next' : '.ck-prev').click(); };
 /** Затворен раздел: нова страница в същия профил */
