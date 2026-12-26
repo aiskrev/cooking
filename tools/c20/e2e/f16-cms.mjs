@@ -1,7 +1,7 @@
 // F16 в редактора: проба, повторна проба след промяна, потвърждение, оттегляне, бележка за снимка, списъкът „Кулинарни проби“, достъпност. Пуска се с tools/c20/f16-cms.sh.
 import { createRequire } from 'node:module'; import fs from 'node:fs';
 import { BASE, eq, ok, start } from './lib.mjs';
-const axe = fs.readFileSync(createRequire('/e/package.json').resolve('axe-core/axe.min.js'), 'utf8'), ED = '/admin/recipes/edna-supa';
+const axe = fs.readFileSync(createRequire('/e/package.json').resolve('axe-core/axe.min.js'), 'utf8'), ED = '/admin/recipes/edna-supa/edit';
 const t = await start('f16-cms', { bypassCSP: true }); const P = () => t.page, L = (s) => P().locator(s), state = (s) => L(`#proba [data-state="${s}"]`).waitFor(), txt = async (s) => (await L(s).first().textContent()).replace(/\s+/g, ' ').trim();
 await t.step('вход и раздел „Проба в кухня“: празно по подразбиране', async () => {
   await t.go('/admin/login'); await L('[name=email]').fill('owner@example.invalid'); await L('[name=password]').fill('Силна-парола-2026!'); await L('form button[type=submit]').click(); await P().waitForURL((u) => !u.pathname.endsWith('/login'));
