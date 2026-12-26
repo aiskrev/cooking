@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { addDays, isoWeek, today, weekDays, weekStart, weekday } from '../src/lib/menu/dates.ts';
 import { MEALS, changedSinceSent, cookings, copy, emptyMenu, isLeftover, keyOf, leftover, move, prune, put, readMenu, remove, setPeople, swap, toggleLock } from '../src/lib/menu/model.ts';
-import { generate, candidates, MEAL_DISH } from '../src/lib/menu/generate.ts';
+import { generate, candidates, mergeFilled, MEAL_DISH } from '../src/lib/menu/generate.ts';
 import { batchId, batches, markSent } from '../src/lib/menu/send.ts';
 
 const WEEK = weekDays('2027-01-04');
@@ -141,4 +141,15 @@ test('изпращане: стабилни партиди по ISO седмиц�
   assert.deepEqual(plan.map((p) => p.week), ['2027-W01', '2027-W02']);
   assert.ok(plan[0].items.some((c) => c.key === out));
   assert.ok(!plan[0].items.some((c) => c.key === keyOf('2027-01-06', 'lunch')));
+});
+
+test('промяна, докато подборът тече, не се губи: махнатото не се връща, добавеното не се презаписва, без повторение', async () => {
+  const a = keyOf(WEEK[0], 'lunch'), b = keyOf(WEEK[1], 'lunch'), was = ok(put(emptyMenu(), a, 'staro', 2));
+  const result = await generate(was, WEEK, ['lunch'], 'desserts', { recipes: ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7'].map((id) => ({ id, dish: ['mains'], minutes: 10 })) }, 7);
+  assert.equal(result.filled.length, 6);
+  const taken = result.menu.slots[keyOf(WEEK[2], 'lunch')].r; // същото ястие човекът сам слага другаде
+  const now = ok(put(ok(remove(was, a)), b, taken, 5)), got = mergeFilled(now, result, WEEK);
+  assert.equal(got.menu.slots[a], undefined); assert.deepEqual(got.menu.slots[b], now.slots[b]);
+  assert.equal(got.filled.length, 4); assert.equal(new Set(Object.values(got.menu.slots).map((v) => v.r)).size, Object.keys(got.menu.slots).length);
+  assert.deepEqual(mergeFilled(was, result, WEEK).menu.slots, result.menu.slots);
 });

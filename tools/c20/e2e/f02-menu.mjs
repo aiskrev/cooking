@@ -100,6 +100,16 @@ await t.step('подбор: само празните, заключената о
   for (const v of Object.values(s)) ok(recipes.get(v.r).f.dish.some((d) => d === 'mains' || d === 'soups'), v.r);
   await loc('[data-mn-send]').click(); await loc('[data-mn-sendout]', { hasText: 'в списъка' }).waitFor(); eq((await list()).filter((x) => x.id.includes('W53')).length, 14); await loc('[data-mn-send]').click(); await P().waitForTimeout(600); eq((await list()).filter((x) => x.id.includes('W53')).length, 14);
 });
+await t.step('промяна, докато подборът или изпращането тече, не се губи; двойно натискане не пуска втори подбор', async () => {
+  const a = `${W1[0]}.lunch`; await seed({ [a]: { r: A.i, n: 3 } });
+  let hold; const wait = new Promise((r) => { hold = r; }); await P().route('**/bg/search.json', async (r) => { await wait; await r.continue(); });
+  await loc('[data-mn-gen] summary').click(); const go = loc('[data-mn-genform] button[type="submit"]'); await go.click(); await go.click();
+  await act(a, 'remove'); eq(Object.keys(await slots()).length, 0); hold(); await loc('[data-mn-genout]', { hasText: 'Попълнихме' }).waitFor(); await P().unroute('**/bg/search.json');
+  const s = await slots(); eq(s[a], undefined, 'махнатото ястие не се връща'); eq(Object.keys(s).length, 13);
+  let free; const until = new Promise((r) => { free = r; }); await P().route('**/kitchen/*.json', async (r) => { await until; await r.continue(); });
+  await P().reload(); await ready(); await loc('[data-mn-send]').click(); const b = `${W1[1]}.dinner`; await act(b, 'remove'); free(); await loc('[data-mn-sendout]', { hasText: 'в списъка' }).waitFor(); await P().unroute('**/kitchen/*.json');
+  eq((await slots())[b], undefined); ok(await loc('[data-mn-changed]').isVisible(), 'промяната след изпращането се брои за неизпратена');
+});
 await t.step('изключен продукт не се разхлабва; ограничаващото условие се назовава; непрочетена дума спира подбора', async () => {
   await seed({}); await loc('[data-mn-gen] summary').click(); const go = () => loc('[data-mn-genform] button[type="submit"]').click();
   await loc('[name="pref"]').fill('без лук'); await go(); await loc('[data-mn-genout]', { hasText: /Попълнихме|Не намерихме/ }).waitFor(); ok(/алергия/.test(await txt('[data-mn-genout]')));

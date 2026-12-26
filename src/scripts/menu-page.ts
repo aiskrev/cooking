@@ -8,7 +8,7 @@ import { estimate, parseMoney, readStore, type Currency, type Estimate } from '.
 import { needsOf } from '../lib/cost/needs';
 import { findRecipes } from '../lib/kitchen/pantry';
 import { addDays, dateText, isoWeek, today, weekDays, weekStart } from '../lib/menu/dates';
-import { generate, type Failure, type Rules } from '../lib/menu/generate';
+import { generate, mergeFilled, type Failure, type Rules } from '../lib/menu/generate';
 import { MEALS, changedSinceSent, cookings, copy, isLeftover, keyOf, leftover, move, parseKey, put, remove, setPeople, swap, toggleLock, wasSent, type Change, type Meal, type Menu } from '../lib/menu/model';
 import { batches, markSent } from '../lib/menu/send';
 import { parse } from '../lib/search/parse';
@@ -193,10 +193,17 @@ async function print(): Promise<void> {
 }
 
 // ---------- към списъка за пазаруване ----------
+let sending = false;
 async function send(): Promise<void> {
+  if (sending) return;
+  sending = true;
+  try { await sendNow(); } finally { sending = false; }
+}
+async function sendNow(): Promise<void> {
+  const sent = menu; // изпраща се това меню; промяна, направена междувременно, се брои за неизпратена
   const out = $('[data-mn-sendout]'), all = dates(), listed = new Set(loadEntries().map(idOf));
   if (!ix) return void (out.textContent = x('send.fail'));
-  const plan = batches(menu, all, listed), label = (key: string) => {
+  const plan = batches(sent, all, listed), label = (key: string) => {
     const p = parseKey(key)!, one = (l: 'bg' | 'en') => tMenu(l, 'slot.name', { day: dateText(p.date, localeInfo[l].intl, { weekday: 'long', day: 'numeric', month: 'long' }), meal: tMenu(l, `meal.${p.meal}`) });
     return { bg: one('bg'), en: one('en') };
   };
@@ -208,7 +215,7 @@ async function send(): Promise<void> {
     // същото ястие от графика за готвене не остава втори път в списъка
     if (r.ok) for (const c of items) removeFromList(`plan:${c.date}:${c.r}`);
   }
-  if (ok) { menu = markSent(menu, all); saveMenu(menu); render(); }
+  if (ok) { menu = { ...menu, sent: markSent(sent, all).sent }; saveMenu(menu); render(); }
   out.textContent = x(!ok ? 'send.fail' : count ? 'sent' : 'sent.removed');
 }
 
@@ -257,11 +264,18 @@ const form = $<HTMLFormElement>('[data-mn-genform]'), genOut = $('[data-mn-genou
 const field = <T extends HTMLInputElement | HTMLSelectElement>(n: string) => form.elements.namedItem(n) as T;
 const pantrySaved = () => { const v = keepGet<{ items?: string[]; ignore?: string[] }>('pantry'); return v && Array.isArray(v.items) && v.items.length ? { items: v.items.filter((s) => typeof s === 'string'), ignore: Array.isArray(v.ignore) ? v.ignore : undefined } : null; };
 field<HTMLInputElement>('pantry').addEventListener('change', () => { const on = field<HTMLInputElement>('pantry').checked; $('[data-mn-pantryopts]').hidden = !on; $('[data-mn-pantrynone]').hidden = !!pantrySaved(); });
+let filling = false;
 async function fill(e: Event): Promise<void> {
   e.preventDefault();
+  if (filling) return; // второ натискане не пуска втори подбор
+  filling = true;
+  try { await pick(); } finally { filling = false; }
+}
+async function pick(): Promise<void> {
+  const days = dates(), was = menu;
   const lines = (...t: string[]) => genOut.replaceChildren(...t.filter(Boolean).map((s) => el('p', { textContent: s })));
   const chosenMeals = MEALS.filter((m) => meals().includes(m) && form.querySelector<HTMLInputElement>(`input[name="meal"][value="${m}"]`)!.checked);
-  const free = dates().flatMap((d) => chosenMeals.map((m) => keyOf(d, m))).filter((k) => !menu.slots[k]);
+  const free = days.flatMap((d) => chosenMeals.map((m) => keyOf(d, m))).filter((k) => !menu.slots[k]);
   if (!free.length) return lines(x('gen.nothing'));
   lines(x('loading'));
   let data: Awaited<ReturnType<typeof loadSearch>>;
@@ -292,16 +306,17 @@ async function fill(e: Event): Promise<void> {
     const cache = new Map<string, Promise<Entry[]>>();
     const entry = (c: { id: string; portions: number }) => { const k = `${c.id}:${c.portions}`; let v = cache.get(k); if (!v) cache.set(k, (v = entriesFor([{ r: c.id, portions: c.portions }]))); return v; };
     const sumOf = async (list: readonly { id: string; portions: number }[]) => estimate(needsOf((await Promise.all(list.map(entry))).flat().map((en, i) => ({ ...en, id: `b${i}` })), locale), store, today());
-    const now = cookings(menu, dates()).map((c) => ({ id: c.r, portions: c.portions }));
+    const now = cookings(was, days).map((c) => ({ id: c.r, portions: c.portions }));
     if (now.length) { const s = await sumOf(now); if (!s.complete) return no(s.sums.length > 1 ? x('why.mixed') : x('why.current', { list: missingText(s) })); }
     rules.fits = async (id, portions, chosen) => { const s = await sumOf([...chosen, { id, portions }]); return s.complete && s.sums[0].buy <= budget; };
   }
   let result;
-  try { result = await generate(menu, dates(), chosenMeals, field('extraDish').value, rules, Date.now()); } catch { return lines(x('fail')); }
+  try { result = await generate(was, days, chosenMeals, field('extraDish').value, rules, Date.now()); } catch { return lines(x('fail')); }
   const why = new Map<string, Set<Meal>>();
   for (const f of result.failed as Failure[]) why.set(f.stage, (why.get(f.stage) ?? new Set()).add(parseKey(f.key)!.meal));
-  if (result.filled.length) commit(result.menu, x(result.failed.length ? 'gen.part' : 'gen.done'));
-  lines(x(!result.filled.length ? 'gen.zero' : result.failed.length ? 'gen.part' : 'gen.done'), read ? x('gen.read', { list: read }) : '',
+  const got = mergeFilled(menu, result, days), part = result.failed.length || got.filled.length < result.filled.length;
+  if (got.filled.length) commit(got.menu, x(part ? 'gen.part' : 'gen.done'));
+  lines(x(!got.filled.length ? 'gen.zero' : part ? 'gen.part' : 'gen.done'), read ? x('gen.read', { list: read }) : '',
     ...[...why].map(([stage, m]) => x(`stage.${stage as Failure['stage']}`, { meals: [...m].map((v) => x(`meal.${v}`)).join(', '), list: read })),
     p.exclude?.length || p.diet ? x('gen.allergy') : '');
 }

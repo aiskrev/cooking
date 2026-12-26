@@ -63,3 +63,15 @@ export async function generate(menu: Menu, dates: readonly string[], meals: read
   }
   return { menu: { ...menu, slots }, filled, failed };
 }
+
+/** Докато подборът тече, човек може да е променил менюто: влиза само избраното за позиция, която и сега е празна, и без повторение на ястие от тези дни */
+export function mergeFilled(now: Menu, result: Generated, dates: readonly string[]): { menu: Menu; filled: string[] } {
+  const slots = { ...now.slots }, filled: string[] = [];
+  const used = new Set(Object.entries(slots).filter(([k]) => dates.includes(k.slice(0, 10))).map(([, v]) => v.r));
+  for (const key of result.filled) {
+    const v = result.menu.slots[key];
+    if (slots[key] || used.has(v.r)) continue;
+    slots[key] = v; used.add(v.r); filled.push(key);
+  }
+  return { menu: { ...now, slots }, filled };
+}
