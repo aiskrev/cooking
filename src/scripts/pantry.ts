@@ -95,7 +95,7 @@ const duration = (m: number) => (m < 60 ? x('min', { n: m }) : m % 60 ? x('hourM
 const named = (l: Group[]) => { const n = l.map((g) => g.names[0]); return n.join(n.some((s) => s.includes(',')) ? '; ' : ', '); };
 const line = (cls: string, label: string, list: Group[]) => list.length > 0 && el('p', { className: `pan-line ${cls}` }, el('span', { className: 'pan-label', textContent: `${label}: ` }), named(list));
 function whyList(h: Hit): HTMLElement {
-  const rows = [...h.found, ...h.unsure, ...h.missing].flatMap((g) => (g.why.length ? g.why.map((w) => x(`why.${w.how}`, { name: g.names.find((n) => fold(n) === fold(w.have)) ?? g.names[0], have: w.have })) : [x('why.no', { name: g.names.join('“, „') })]));
+  const rows = [...h.found, ...h.unsure, ...h.missing].flatMap((g) => (g.why.length ? g.why.map((w) => x(`why.${w.how}`, { name: g.names.find((n) => fold(n) === fold(w.have)) ?? g.names[0], have: w.have })) : [x('why.no', { name: g.names.join(locale === 'bg' ? '“, „' : '”, “') })]));
   return el('ul', { className: 'pan-why' }, ...rows.map((t) => el('li', { textContent: t })), el('li', { textContent: x('why.amount') }));
 }
 let seq = 0;

@@ -16,7 +16,7 @@ const all = async () => { for (let i = 0; i < 40 && (await vis('[data-more]')); 
 const axe = async (name) => { await P().evaluate(AXE); eq(await P().evaluate(async () => (await axe.run('main', { resultTypes: ['violations'] })).violations.map((v) => `${v.id}: ${v.nodes.slice(0, 2).map((n) => n.target).join(' | ')}`)), [], `axe ${name}`); };
 
 await t.step('вход от началната страница, търсенето и списъка за пазаруване, на двата езика', async () => {
-  for (const [from, to] of [['/bg/', L], ['/bg/tursene/', L], ['/bg/spisak/', L], ['/en/', EN], ['/en/search/', EN], ['/en/shopping-list/', EN]]) { await t.go(from); const a = loc('[data-pantry-link] a'); eq(await a.count(), 1, from); eq(await a.getAttribute('href'), to); ok(await a.isVisible(), from); }
+  for (const [from, to] of [['/bg/', L], ['/bg/tursene/', L], ['/bg/spisak/', L], ['/en/', EN], ['/en/search/', EN], ['/en/shopping-list/', EN]]) { await t.go(from); await P().waitForLoadState('networkidle'); const a = loc('[data-pantry-link] a'); eq(await a.count(), 1, from); eq(await a.getAttribute('href'), to); ok(await a.isVisible(), from); }
   await loc('[data-pantry-link] a').click(); await loc('[data-pantry][data-ready]').waitFor(); eq(new URL(P().url()).pathname, EN);
 });
 await t.step('празно начало и празен вход', async () => { await wipe(); await open(); ok(/Добавете продукт/.test(await txt('[data-message]'))); ok(!(await vis('[data-have]'))); await loc('[data-submit]').click(); ok(/поне един/.test(await status())); await type(' ;, '); ok(/поне един/.test(await status())); eq(await items(), []); });
