@@ -83,7 +83,7 @@ await t.step('неделна седмица засяга две ISO седмиц
 await t.step('общ списък и цена: без цени – казва го; с пълни цени – сума; бюджетът ги ползва', async () => {
   await seed({ [`${W1[0]}.dinner`]: { r: A.i, n: 2 } }); await loc('[data-mn-list]').click(); await loc('[data-mn-listbox] li').first().waitFor(); ok(/нямате въведени цени/i.test(await txt('[data-mn-costtext]')));
   await loc('[data-mn-gen] summary').click(); await loc('[name="budget"]').fill('100'); await loc('[data-mn-genform] button[type="submit"]').click(); await loc('[data-mn-genout]', { hasText: /Бюджетът не може.*въведени цени/ }).waitFor(); eq(Object.keys(await slots()).length, 1);
-  await loc('[data-mn-send]').click(); await loc('[data-mn-sendout]', { hasText: 'списък' }).waitFor(); await t.go('/bg/spisak/'); await loc('.cost-row').first().waitFor({ state: 'attached' });
+  await loc('[data-mn-send]').click(); await loc('[data-mn-sendout]', { hasText: 'списък' }).waitFor(); await t.go('/bg/spisak/'); await loc('[data-view-btn="total"]').click(); await loc('[data-cost] > summary').click(); await loc('[data-cost] .cost-row').first().waitFor();
   const keys = await loc('.cost-row').evaluateAll((l) => l.map((x) => x.getAttribute('data-key')));
   await P().evaluate((ks) => localStorage.setItem('prices', JSON.stringify({ v: 1, have: {}, prices: Object.fromEntries(ks.map((k) => [k, { qty: 1000000, unit: k.slice(k.lastIndexOf('|') + 1), cents: 100, cur: 'EUR', date: '2026-12-01' }])) })), keys);
   await open(); await loc('[data-mn-cost][data-mn-complete="true"]').waitFor(); ok(/Използвани продукти:.*€.*За купуване/.test(await txt('[data-mn-costtext]')), await txt('[data-mn-costtext]'));

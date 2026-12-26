@@ -2594,7 +2594,7 @@
      "id": "F12-cms-e2e-chromium",
      "title": "8 стъпки в изолирана администрация в chromium",
      "kind": "e2e",
-     "cmd": "bash tools/c20/build.sh mini && bash tools/c20/cms-e2e.sh tools/c20/e2e/f12-regions-cms.mjs chromium",
+     "cmd": "bash tools/c20/cms-e2e.sh tools/c20/e2e/f12-regions-cms.mjs chromium",
      "expected": "8/8, код 0",
      "inputs": [
       "tools/c20/e2e/f12-regions-cms.mjs",
@@ -2607,7 +2607,7 @@
      "id": "F12-cms-e2e-firefox",
      "title": "8 стъпки в изолирана администрация в firefox",
      "kind": "e2e",
-     "cmd": "bash tools/c20/build.sh mini && bash tools/c20/cms-e2e.sh tools/c20/e2e/f12-regions-cms.mjs firefox",
+     "cmd": "bash tools/c20/cms-e2e.sh tools/c20/e2e/f12-regions-cms.mjs firefox",
      "expected": "8/8, код 0",
      "inputs": [
       "tools/c20/e2e/f12-regions-cms.mjs",
@@ -2620,7 +2620,7 @@
      "id": "F12-cms-e2e-webkit",
      "title": "8 стъпки в изолирана администрация в webkit",
      "kind": "e2e",
-     "cmd": "bash tools/c20/build.sh mini && bash tools/c20/cms-e2e.sh tools/c20/e2e/f12-regions-cms.mjs webkit",
+     "cmd": "bash tools/c20/cms-e2e.sh tools/c20/e2e/f12-regions-cms.mjs webkit",
      "expected": "8/8, код 0",
      "inputs": [
       "tools/c20/e2e/f12-regions-cms.mjs",
