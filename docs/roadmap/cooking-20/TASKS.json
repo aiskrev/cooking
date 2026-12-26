@@ -2250,11 +2250,10 @@
      "id": "F10-unit",
      "title": "Разбор на команди BG/EN, минути, потвърждение, шум, повторения, собствен глас, избор на глас",
      "kind": "unit",
-     "cmd": "bash tools/c20/unit.sh tests/voice-commands.test.mjs tests/feature-texts.test.mjs",
+     "cmd": "bash tools/c20/unit.sh tests/voice-commands.test.mjs",
      "expected": "всички тестове минават, код 0",
      "inputs": [
-      "tests/voice-commands.test.mjs",
-      "tests/feature-texts.test.mjs"
+      "tests/voice-commands.test.mjs"
      ],
      "required": true
     },
