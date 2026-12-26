@@ -41,6 +41,6 @@ export function classify(input, routes) {
   if (routes.privateRoutes.includes(route)) return out('private', x);
   if (route === 'recipes') return out(slug ? 'recipe' : 'list', x);
   if (route === 'categories' || route === 'tags') return out(slug ? 'archive' : 'list', x);
-  if (route === 'products' || route === 'techniques') return out('guide', x);
+  if (route === 'products' || route === 'techniques') return out(slug ? 'guide' : 'list', x);
   return out(route === 'search' ? 'search' : 'page', x);
 }

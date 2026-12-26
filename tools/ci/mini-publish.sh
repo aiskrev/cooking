@@ -16,4 +16,6 @@ docker run --rm -u 0 -v "$W/tools/ci:/app/tools/ci:ro" -v "$W/src/content/recipe
   grep -q "data-type=\"garnituri\"" bg/index.html && ! grep -q "data-type=\"garnituri\"" en/index.html || { echo "плочката за непреведената категория не е както трябва"; exit 1; }
   # каталогът за мобилното приложение: верни отпечатъци, същите рецепти и нито един липсващ файл със снимка
   (cd /app && node scripts/mobile/check-export.mjs /releases/current/mobile/v1 src/content/recipes --dist /releases/current)
+  # обход на сглобения сайт: връзки, адреси, hreflang, карта, лични страници (docs/QUALITY-CENTER.md)
+  (cd /app && node --disable-warning=ExperimentalWarning scripts/quality/cli.mjs run --dist /releases/current --modules seo,performance --baseline scripts/quality/baseline.json --fail-on new-error --limit 10)
   echo "Пробното публикуване е успешно."'

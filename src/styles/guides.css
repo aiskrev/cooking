@@ -13,3 +13,4 @@
 .guide-quotes p { margin: 0; }
 .guide-quotes li a { display: inline-flex; align-items: center; min-height: 32px; margin-top: 0.2rem; font-size: var(--fs-sm); }
 .guide-more { margin-top: 1.75rem; }
+.guide-body.section { padding-top: clamp(1rem, 0.6rem + 1.5vw, 2rem); }
