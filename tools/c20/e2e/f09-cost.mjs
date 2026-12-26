@@ -55,6 +55,7 @@ await t.step('английски: същите суми, без българск
 });
 await t.step('списък „Общо“: същата цена, две партиди се събират преди закръгляне към опаковки', async () => {
   await t.go(bg(Y)); await L('[data-add-list]').click(); await P().waitForFunction(() => localStorage.getItem('shopping-list'));
+  await P().waitForFunction(() => /добавени/.test(document.querySelector('[data-tools-status]').textContent)); await L('[data-add-list]').click(); // второ натискане: вече е в списъка, предлага се още една партида
   await L('[data-add-batch]:not([hidden])').click(); await P().waitForFunction(() => JSON.parse(localStorage.getItem('shopping-list')).length === 2);
   await t.go('/bg/spisak/'); await L('[data-view-btn="total"]').click(); await open();
   // 2 × 600 г = 1200 г → 3 пакета по 500 г за 2,00; използвани 4,80
