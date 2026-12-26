@@ -1,7 +1,7 @@
 /* „Изненадай ме“ (F14) */
 .surprise-open { margin-block: 0.5rem 0; }
 .surprise-open[hidden], .surprise [hidden] { display: none; }
-.surprise { width: min(38rem, calc(100vw - 1.5rem)); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 0; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); overflow: auto; overscroll-behavior: contain; }
+.surprise { width: min(38rem, calc(100vw - 1.5rem)); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 0; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); overflow: auto; overscroll-behavior: contain; scroll-padding-block: 4.5rem 8.5rem; }
 .surprise::backdrop { background: var(--overlay); }
 .surprise-head { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.75rem 1.1rem; border-bottom: 1px solid var(--line); background: var(--bg); }
 .surprise-head h2 { margin: 0; font-size: 1.35rem; font-weight: 400; outline: none; }
@@ -18,6 +18,9 @@
 .surprise #surprise-extra:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .surprise-status { min-height: 1.65em; margin: 1rem 0 0.6rem; }
 .surprise-card { height: auto; }
+.surprise-card .photo { aspect-ratio: 16 / 9; }
+/* действията са винаги пред очите, а не под снимката */
+.surprise-actions { position: sticky; bottom: 0; z-index: 2; margin: 0.75rem -1.1rem 0; padding: 0.7rem 1.1rem; border-top: 1px solid var(--line); background: var(--bg); }
 .surprise-card .photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .surprise-why { margin: 0.25rem 0 0; }
 .surprise-why-label { margin-right: 0.35em; color: var(--subtle); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }

@@ -1013,75 +1013,197 @@
    "title": "Търсене на естествен език",
    "stage": "A",
    "deps": [],
-   "status": "TODO",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Търсенето намираше само думи в Pagefind; единственото разпознато условие беше „без <алерген>“.",
+   "promise": "Човек пише цяло изречение на български или английски, вижда как е разбрано като махаеми етикети и получава само рецепти, които отговарят, с обяснение защо. „Без“ никога не се маха само.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "N/A",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/search/concepts.ts",
+    "src/lib/search/concept-text.ts",
+    "src/lib/search/words.ts",
+    "src/lib/search/vocab.ts",
+    "src/lib/search/parse.ts",
+    "src/lib/search/match.ts",
+    "src/lib/search/describe.ts",
+    "src/lib/search/types.ts",
+    "src/lib/search/index-core.ts",
+    "src/lib/search/index-build.ts",
+    "src/pages/bg/search.json.ts",
+    "src/pages/en/search.json.ts",
+    "src/scripts/search-page.ts",
+    "src/scripts/search-data.ts",
+    "src/scripts/search-state.ts",
+    "src/views/SearchPage.astro",
+    "src/views/RecipePage.astro",
+    "src/styles/search.css",
+    "src/i18n/features/search.ts",
+    "src/lib/shopping/needs.ts"
+   ],
    "criteria": [
     {
      "id": "F06.01",
      "text": "Надгради Pagefind и настоящите филтри с локално разпознаване на време, порции, включени и изключени продукти, кухня, трудност, метод и тип ястие.",
-     "tests": []
+     "tests": [
+      "F06-unit",
+      "F06-e2e-chromium",
+      "F06-e2e-firefox",
+      "F06-e2e-webkit"
+     ]
     },
     {
      "id": "F06.02",
      "text": "Запази директното текстово търсене и параметрите за Back/Forward.",
-     "tests": []
+     "tests": [
+      "F06-e2e-chromium",
+      "F06-e2e-firefox",
+      "F06-e2e-webkit"
+     ]
     },
     {
      "id": "F06.03",
      "text": "Показвай разпознатите ограничения като махаеми етикети.",
-     "tests": []
+     "tests": [
+      "F06-unit",
+      "F06-e2e-chromium",
+      "F06-e2e-firefox",
+      "F06-e2e-webkit"
+     ]
     },
     {
      "id": "F06.04",
      "text": "При несигурност предложи уточнение.",
-     "tests": []
+     "tests": [
+      "F06-unit",
+      "F06-e2e-chromium",
+      "F06-e2e-firefox",
+      "F06-e2e-webkit"
+     ]
     },
     {
      "id": "F06.05",
      "text": "При нула резултати не премахвай тихо „без“.",
-     "tests": []
+     "tests": [
+      "F06-unit",
+      "F06-e2e-chromium",
+      "F06-e2e-firefox",
+      "F06-e2e-webkit"
+     ]
     },
     {
      "id": "F06.06",
      "text": "Създай независим набор от поне 30 BG и 30 EN заявки с очаквани ограничения, включително „пиле до 30 минути без гъби“, „вечеря за 6 души“, „постно без орехи“, „chicken under 30 minutes without mushrooms“, правописни грешки, тирета и отрицания.",
-     "tests": []
+     "tests": [
+      "F06-unit"
+     ]
     },
     {
      "id": "F06.07",
      "text": "Провери върху реални ID защо първите пет резултата отговарят.",
-     "tests": []
+     "tests": [
+      "F06-unit"
+     ]
     },
     {
      "id": "F06.08",
      "text": "Разграничи „под 30“ от „до 30“.",
-     "tests": []
+     "tests": [
+      "F06-unit",
+      "F06-e2e-chromium",
+      "F06-e2e-firefox",
+      "F06-e2e-webkit"
+     ]
     },
     {
      "id": "F06.09",
      "text": "Не обещавай липса на алерген при непълни данни.",
-     "tests": []
+     "tests": [
+      "F06-unit",
+      "F06-e2e-chromium",
+      "F06-e2e-firefox",
+      "F06-e2e-webkit"
+     ]
     },
     {
      "id": "F06.10",
      "text": "Провери съвместимост с ръчните филтри, бързо писане и бавна мрежа.",
-     "tests": []
+     "tests": [
+      "F06-e2e-chromium",
+      "F06-e2e-firefox",
+      "F06-e2e-webkit"
+     ]
     }
    ],
-   "tests": [],
+   "tests": [
+    {
+     "id": "F06-unit",
+     "title": "Разбор на 49 BG и 42 EN заявки, условията и първите пет резултата върху истинските рецепти",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/search-parse.test.mjs tests/search-match.test.mjs tests/search-real.test.mjs tests/shopping-needs.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/search-parse.test.mjs",
+      "tests/search-match.test.mjs",
+      "tests/search-real.test.mjs",
+      "tests/shopping-needs.test.mjs",
+      "tests/fixtures/search-queries.json",
+      "tests/helpers/catalog.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F06-e2e-chromium",
+     "title": "23 стъпки със сглобения сайт в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f06-search.mjs chromium",
+     "expected": "23/23, код 0",
+     "inputs": [
+      "tools/c20/e2e/f06-search.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F06-e2e-firefox",
+     "title": "23 стъпки със сглобения сайт в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f06-search.mjs firefox",
+     "expected": "23/23, код 0",
+     "inputs": [
+      "tools/c20/e2e/f06-search.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F06-e2e-webkit",
+     "title": "23 стъпки със сглобения сайт в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f06-search.mjs webkit",
+     "expected": "23/23, код 0",
+     "inputs": [
+      "tools/c20/e2e/f06-search.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    }
+   ],
    "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "next": "Качване заедно с останалите функции; след това проверка на живия сайт.",
+   "verified": null,
+   "surfaceNotes": {
+    "cms": "Функцията е само в публичния сайт.",
+    "android": "Приложението има собствено търсене; правилата му не са променяни.",
+    "ios": "Приложението има собствено търсене; правилата му не са променяни.",
+    "production": "Не е качвано."
+   }
   },
   {
    "id": "F07",
@@ -1645,65 +1767,177 @@
    "deps": [
     "F06"
    ],
-   "status": "TODO",
+   "status": "PARTIAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "На сайта нямаше случаен избор на рецепта.",
+   "promise": "С едно натискане посетителят получава подходяща рецепта със снимка и обяснение, може да поиска друга, да я запази и да зададе ограничения; изключен продукт никога не се предлага.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "N/A",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/search/surprise.ts",
+    "src/scripts/surprise.ts",
+    "src/scripts/surprise-open.ts",
+    "src/components/SurpriseMe.astro",
+    "src/components/HomeKitchen.astro",
+    "src/views/SearchPage.astro",
+    "src/styles/surprise.css",
+    "src/i18n/features/surprise.ts",
+    "src/lib/consent/inventory.ts",
+    "src/lib/search/concepts.ts",
+    "src/lib/search/concept-text.ts",
+    "src/lib/search/words.ts",
+    "src/lib/search/vocab.ts",
+    "src/lib/search/parse.ts",
+    "src/lib/search/match.ts",
+    "src/lib/search/describe.ts",
+    "src/lib/search/types.ts",
+    "src/lib/search/index-core.ts",
+    "src/lib/search/index-build.ts"
+   ],
    "criteria": [
     {
      "id": "F14.01",
      "text": "Добави действие на началната страница и при търсене.",
-     "tests": []
+     "tests": [
+      "F14-e2e-chromium",
+      "F14-e2e-firefox",
+      "F14-e2e-webkit"
+     ]
     },
     {
      "id": "F14.02",
      "text": "Предложи „До 20 минути“, „Традиционно“, „Нещо ново“, „Десерт“ и „За гости“.",
-     "tests": []
+     "tests": [
+      "F14-unit",
+      "F14-e2e-chromium",
+      "F14-e2e-firefox",
+      "F14-e2e-webkit"
+     ]
     },
     {
      "id": "F14.03",
      "text": "Потребителят може да избере повече ограничения, да получи друга рецепта, да я запази или да я добави в менюто.",
-     "tests": []
+     "tests": [
+      "F14-e2e-chromium",
+      "F14-e2e-firefox",
+      "F14-e2e-webkit"
+     ]
     },
     {
      "id": "F14.04",
      "text": "Обясни защо е подходяща.",
-     "tests": []
+     "tests": [
+      "F14-e2e-chromium",
+      "F14-e2e-firefox",
+      "F14-e2e-webkit"
+     ]
     },
     {
      "id": "F14.05",
      "text": "Избирай само от реални публикувани записи в текущия език и пази последните предложения локално, за да намалиш повторенията.",
-     "tests": []
+     "tests": [
+      "F14-unit",
+      "F14-e2e-chromium",
+      "F14-e2e-firefox",
+      "F14-e2e-webkit"
+     ]
     },
     {
      "id": "F14.06",
      "text": "Никога не заобикаляй изключени съставки.",
-     "tests": []
+     "tests": [
+      "F14-unit",
+      "F14-e2e-chromium",
+      "F14-e2e-firefox",
+      "F14-e2e-webkit"
+     ]
     },
     {
      "id": "F14.07",
      "text": "Тествай празен набор, една рецепта, изчерпване на набора и възпроизводим подбор с контролиран генератор в тестове.",
-     "tests": []
+     "tests": [
+      "F14-unit",
+      "F14-e2e-chromium",
+      "F14-e2e-firefox",
+      "F14-e2e-webkit"
+     ]
     },
     {
      "id": "F14.08",
      "text": "Кратката анимация спазва настройките за намалено движение и не забавя действието.",
-     "tests": []
+     "tests": [
+      "F14-e2e-chromium",
+      "F14-e2e-firefox",
+      "F14-e2e-webkit"
+     ]
     }
    ],
-   "tests": [],
-   "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "tests": [
+    {
+     "id": "F14-unit",
+     "title": "Определенията, подбор с управляема случайност, изчерпване и изключени продукти върху истинските рецепти",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/surprise.test.mjs tests/consent-inventory.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/surprise.test.mjs",
+      "tests/consent-inventory.test.mjs",
+      "tests/helpers/catalog.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F14-e2e-chromium",
+     "title": "20 стъпки със сглобения сайт в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f14-surprise.mjs chromium",
+     "expected": "20/20, код 0",
+     "inputs": [
+      "tools/c20/e2e/f14-surprise.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F14-e2e-firefox",
+     "title": "20 стъпки със сглобения сайт в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f14-surprise.mjs firefox",
+     "expected": "20/20, код 0",
+     "inputs": [
+      "tools/c20/e2e/f14-surprise.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F14-e2e-webkit",
+     "title": "20 стъпки със сглобения сайт в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f14-surprise.mjs webkit",
+     "expected": "20/20, код 0",
+     "inputs": [
+      "tools/c20/e2e/f14-surprise.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    }
+   ],
+   "blocker": "„Добави в менюто“ чака F02: бутонът е скрит, докато страницата няма <html data-menu-add>.",
+   "next": "В F02: сложете data-menu-add на <html> и слушайте document „menu:add“ ({detail:{id}}); после повторете сценария и сменете статуса.",
+   "verified": null,
+   "surfaceNotes": {
+    "cms": "Функцията е само в публичния сайт.",
+    "android": "Приложението не се променя.",
+    "ios": "Приложението не се променя.",
+    "production": "Не е качвано."
+   }
   },
   {
    "id": "F15",

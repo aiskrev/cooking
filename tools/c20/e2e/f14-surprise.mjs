@@ -69,6 +69,7 @@ await t.step('без мрежа за данните: съобщение и „О
 await t.step('английски', async () => { await open('/en/'); const en = await load('en'), r = en.get(await id()); ok(r); await mood('guests'); ok(en.get(await id()).s >= 6); await extra('no mushrooms'); for (const i of await tour(4)) ok(!en.get(i).lines.some((x) => /mushroom|morel|porcini|truffle/i.test(x)), i); ok(!/[а-я]/i.test(await txt('.surprise'))); await axe('en'); });
 for (const [w, h] of [[320, 640], [390, 844], [768, 1024], [1024, 768], [1440, 900]]) await t.step(`${w} px: събира се, целите са поне 44 px`, async () => {
   await P().setViewportSize({ width: w, height: h }); await open(); ok(await loc('.surprise').evaluate((d) => { const b = d.getBoundingClientRect(); return b.left >= 0 && b.right <= innerWidth + 0.5 && b.bottom <= innerHeight + 0.5 && d.scrollWidth <= d.clientWidth + 1; })); ok(await P().evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  ok(await loc('[data-next]').evaluate((x) => { const b = x.getBoundingClientRect(), d = x.closest('dialog').getBoundingClientRect(); return b.top > 0 && b.bottom <= d.bottom + 0.5; }), 'действията се виждат без превъртане');
   ok(await loc('.surprise button:visible, .surprise a.btn:visible, .surprise-moods label').evaluateAll((l) => l.every((x) => x.getBoundingClientRect().height >= 43.5)));
 });
 await t.step('намалено движение без анимация; иначе е кратка и действията са готови веднага; теми и axe', async () => {
