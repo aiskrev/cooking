@@ -1,0 +1,16 @@
+/* Гласовият панел в режим „готвене“ – тегли се заедно с src/scripts/cook-voice.ts */
+.cook.has-voice[open] { grid-template-rows: auto auto auto minmax(0, 1fr) auto; }
+.cv { padding: 0.6rem 1rem; border-bottom: 1px solid var(--line); background: var(--surface); max-height: 34dvh; overflow: hidden auto; display: grid; gap: 0.4rem; }
+.cv[hidden], .cv [hidden] { display: none; }
+.cv:has(.cv-ask:not([hidden])) { max-height: 62dvh; }
+.cv p { margin: 0; }
+.cv h3 { margin: 0 0 0.3rem; font-size: 1.1rem; font-weight: 400; }
+.cv-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+.cv-ask { display: grid; gap: 0.5rem; max-width: 46rem; }
+.cv-state { display: inline-flex; align-items: center; gap: 0.5rem; }
+.cv-dot { width: 0.75rem; height: 0.75rem; border-radius: 50%; background: var(--accent); animation: cv-pulse 1.4s ease-in-out infinite; }
+.cv-state.is-held .cv-dot { background: transparent; border: 1px solid var(--accent); animation: none; }
+.cv-where, .cv-note { color: var(--muted); font-size: 0.95rem; }
+.cv-msg:empty { display: none; }
+.cv-help summary { display: flex; align-items: center; min-height: 44px; cursor: pointer; color: var(--muted); }
+@keyframes cv-pulse { 50% { opacity: 0.35; } }

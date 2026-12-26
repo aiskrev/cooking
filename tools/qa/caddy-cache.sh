@@ -17,6 +17,8 @@ for f in "${FILES[@]}"; do
     got=$(head -1 <<< "$out" | cut -d' ' -f2); cc=$(sed -n 's/^[Cc]ache-[Cc]ontrol: //p' <<< "$out" | paste -sd'|' -)
     for h in x-content-type-options x-frame-options content-security-policy referrer-policy permissions-policy cross-origin-opener-policy; do n=$(grep -ci "^$h:" <<< "$out" || true); [ "$n" = 1 ] || { echo "FAIL $f $url: $h се среща $n пъти"; bad=1; }; done
     grep -qi '^server:' <<< "$out" && { echo "FAIL $f $url: издава Server"; bad=1; }
+    # микрофонът е позволен само за самия сайт и никога за страницата за грешка
+    mic="microphone=(self)"; [ "$status" = 404 ] && mic="microphone=()"; [[ "$out" == *"$mic"* ]] || { echo "FAIL $f $url: очаква се $mic"; bad=1; }
     if [ "$got" = "$status" ] && [[ "$cc" == $want ]]; then echo "ok   $f $url $got $cc"; else echo "FAIL $f $url: $got „$cc“, очаква се $status $want"; bad=1; fi
   done <<'E'
 /_astro/a.css 200 public,*immutable

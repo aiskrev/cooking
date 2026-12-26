@@ -21,6 +21,10 @@ export interface CookControls {
   readonly open: boolean; readonly step: number; readonly steps: readonly Step[]; readonly dialog: HTMLDialogElement | null;
   start(): void; close(): void; next(): void; prev(): void; go(i: number): void; ingredients(show?: boolean): void;
   timer(action: 'start' | 'pause' | 'reset', minutes?: number): boolean;
+  /** Пуснатите, спрените на пауза и изтеклите таймери по стъпки */
+  timers(): { step: number; running: boolean; paused: boolean; up: boolean }[];
+  /** Подготвя звука на таймера; вика се от натискане на бутон */
+  prime(): void;
 }
 export let cook: CookControls | null = null;
 
@@ -229,9 +233,9 @@ function setup(data: CookData): CookControls {
     dlg.setAttribute('aria-label', tc('cook.label', { title: data.title }));
     dlg.innerHTML = `
       <div class="ck-top"><div><p class="ck-recipe"></p><p class="ck-progress" aria-live="polite"></p><p class="ck-alert sr-only" role="status"></p></div>
-        <div class="ck-top-btns"><button type="button" class="ck-btn ck-running" hidden></button><button type="button" class="ck-btn ck-ing-toggle" aria-expanded="false"></button><button type="button" class="ck-btn ck-close"></button></div></div>
+        <div class="ck-top-btns"><button type="button" class="ck-btn ck-running" hidden></button><button type="button" class="ck-btn ck-voice" aria-expanded="false" aria-controls="ck-voice-panel"></button><button type="button" class="ck-btn ck-ing-toggle" aria-expanded="false"></button><button type="button" class="ck-btn ck-close"></button></div></div>
       <div class="ck-bar"><div class="ck-bar-fill"></div></div>
-      <div class="ck-main"><div class="ck-page"><div class="ck-step"><h2 class="ck-title"></h2><p class="ck-text"></p><div class="ck-notes"></div>
+      <div class="ck-main" tabindex="0"><div class="ck-page"><div class="ck-step"><h2 class="ck-title"></h2><p class="ck-text"></p><div class="ck-notes"></div>
         <div class="ck-timer" hidden><span class="ck-clock" role="timer"></span><button type="button" class="ck-btn ck-start"></button><button type="button" class="ck-btn ck-reset"></button><span class="ck-done" role="status"></span></div></div>
         <div class="ck-photo"></div></div>
         <aside class="ck-panel" hidden><h3></h3><ul class="ck-ings"></ul></aside></div>
@@ -239,6 +243,12 @@ function setup(data: CookData): CookControls {
     document.body.appendChild(dlg);
     $('.ck-recipe').textContent = data.title;
     $('.ck-ing-toggle').textContent = tc('cook.ingredients');
+    $('.ck-voice').textContent = tCook(locale, 'voice.open');
+    // четенето и гласовите команди (F10) се теглят чак тук
+    $('.ck-voice').addEventListener('click', (e) => {
+      const button = e.currentTarget as HTMLElement;
+      void import('./cook-voice').then((m) => m.toggleVoice(api, button)).catch(() => { $('.ck-ask').textContent = tCook(locale, 'voice.fail'); });
+    });
     $('.ck-close').textContent = tc('cook.close');
     $('.ck-reset').textContent = tc('cook.reset');
     $('.ck-prev').textContent = tc('cook.prev');
@@ -378,7 +388,7 @@ function setup(data: CookData): CookControls {
   if (owner === null) void getMe().then((r) => setOwner(r.user?.id ?? null));
   adopt();
 
-  return {
+  const api: CookControls = {
     get open() { return !!dlg?.open; }, get step() { return idx; }, steps: data.steps, get dialog() { return dlg; },
     start: () => resume(), close: () => dlg?.close(), next: () => { if (idx < total - 1) show(idx + 1); }, prev: () => show(idx - 1), go: show,
     ingredients: (v) => { if (dlg?.open) panel(v); },
@@ -392,5 +402,8 @@ function setup(data: CookData): CookControls {
       if (isRunning(t) || t.left <= 0) return false;
       unmute(); setTimer(idx, runTimer(t, now)); return true;
     },
+    timers: () => Object.entries(timers()).map(([k, t]) => ({ step: Number(k), running: isRunning(t), paused: !isRunning(t) && !t.up, up: !!t.up })),
+    prime: unmute,
   };
+  return api;
 }

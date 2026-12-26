@@ -10,7 +10,7 @@ import { appRelease } from '../lib/app-release';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const bg = locale === 'bg';
-const updated = formatDate(locale, new Date(appRelease && appRelease.date > '2026-12-26' ? appRelease.date : '2026-12-26'));
+const updated = formatDate(locale, new Date(appRelease && appRelease.date > '2026-12-27' ? appRelease.date : '2026-12-27'));
 ---
 <Base locale={locale} title={t(locale, 'privacy.title')} description={t(locale, 'privacy.description')} alt={{ bg: href('bg', 'privacy'), en: href('en', 'privacy') }}>
   <article class="wrap narrow prose-page">
@@ -24,6 +24,7 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
 
         <h2>Без профил</h2>
         <p>Можете да четете, търсите и филтрирате рецепти, да ползвате режим „готвене“, любими и списък за пазаруване без регистрация. Тогава любимите, списъкът за пазаруване и темата се пазят само в браузъра ви (localStorage) и не се изпращат на сървъра. Същото важи за личния кулинарен дневник: записите (дата, порции, лична оценка, бележки, колекции) са в localStorage, а снимките към тях – в IndexedDB на браузъра. Изтривате ги от самата страница на дневника или с данните на браузъра; оттам можете и да свалите копие. Към профил се прехвърлят само ако сами изберете това. Сайтът не използва бисквитки за проследяване, рекламни мрежи или външни услуги за статистика.</p>
+        <p>В режим „Готвене“ можете сами да включите четене на глас и гласови команди. Микрофонът е изключен, докато не го включите. Разпознаването на гласа го прави Вашият браузър: при повечето браузъри звукът се изпраща към услуга на доставчика на браузъра и може да напусне устройството Ви, а някои браузъри могат да разпознават на самото устройство. За тази обработка важат правилата на доставчика на браузъра. Сайтът не получава и не записва звук, а разпознатите думи не се изпращат към нас и не се пазят. Ако браузърът чете с глас от услуга на доставчика си, текстът на стъпката се изпраща там.</p>
 
         <h2>Журнал на сървъра</h2>
         <p>При всяко посещение сървърът записва в технически журнал IP адреса, държавата според адреса, вида на браузъра (User-Agent), отворената страница, страницата, от която идвате, датата и часа. Съдържанието на бисквитките не се записва. Журналът ни трябва, за да откриваме грешки и атаки, и не се свързва с профила ви. Файловете се сменят, когато се напълнят, и се изтриват до 30 дни след това.</p>
@@ -112,6 +113,7 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
 
         <h2>Without an account</h2>
         <p>You can read, search and filter recipes, use cooking mode, favourites and the shopping list without signing up. Your favourites, shopping list and theme are then kept only in your browser (localStorage) and are not sent to the server. The same applies to your cooking diary: entries (date, servings, your own rating, notes, collections) are in localStorage and their photos in the browser’s IndexedDB. You delete them on the diary page itself or by clearing the browser data, and you can download a copy there. They are moved to an account only if you choose so. The site does not use tracking cookies, advertising networks or third-party analytics.</p>
+        <p>In cooking mode you can choose to turn on reading aloud and voice commands. The microphone is off until you turn it on. Your browser does the speech recognition: in most browsers the audio is sent to a service run by the browser’s maker and may leave your device, and some browsers can recognise speech on the device itself. That processing is covered by the browser maker’s own terms. The site does not receive or record audio, and the recognised words are not sent to us or kept. If your browser reads aloud with a voice from its maker’s service, the text of the step is sent there.</p>
 
         <h2>Server log</h2>
         <p>On every visit the server writes to a technical log your IP address, the country it belongs to, the type of browser (User-Agent), the page you opened, the page you came from, and the date and time. The content of cookies is not recorded. We need the log to find errors and attacks, and it is not linked to your account. Log files are replaced when they fill up and deleted within 30 days after that.</p>
