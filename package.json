@@ -17,6 +17,8 @@
     "translations:report": "node scripts/translations.mjs report",
     "translations:check": "node scripts/translations.mjs check",
     "test:security": "node --test tests/json-in-script.test.mjs",
+    "quality": "node --disable-warning=ExperimentalWarning scripts/quality/cli.mjs run --baseline scripts/quality/baseline.json",
+    "test:quality": "node --disable-warning=ExperimentalWarning --test tests/quality.test.mjs tests/quality-site.test.mjs tests/quality-seo.test.mjs tests/guides.test.mjs",
     "test:hero": "node --test tests/hero-rotation.test.mjs tests/featured-rotation.test.mjs tests/bulgarian-christmas.test.mjs",
     "test:consent": "node --test tests/consent-state.test.mjs tests/consent-inventory.test.mjs",
     "translations:export": "node scripts/translations.mjs export",

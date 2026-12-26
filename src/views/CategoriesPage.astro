@@ -15,6 +15,7 @@ import { jsonForScript } from '../lib/text';
 import { getChristmasTiles } from '../lib/christmas-tiles';
 import { editorialCollections, getTilePicks, tileKey, tileWidths, type TileFacet } from '../lib/category-tiles';
 import { href, t, tn, type Locale, type UiKey } from '../i18n';
+import { tGuides } from '../i18n/features/guides';
 
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -151,6 +152,7 @@ const jsonLd = [
               <ul class="dtech-list" data-reveal-group>
                 {techs.map((o) => <li><a href={discoveryUrl(locale, { technique: [o.id] })}><span>{o.label}</span><span class="dtech-c">{o.count}</span></a></li>)}
               </ul>
+              <p class="dtech-more">{tGuides(locale, 'more')} <a href={href(locale, 'products')}>{tGuides(locale, 'products')}</a>, <a href={href(locale, 'techniques')}>{tGuides(locale, 'techniques')}</a></p>
             </div>
           </div>
         </div>

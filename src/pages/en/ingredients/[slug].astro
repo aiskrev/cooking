@@ -1,0 +1,10 @@
+---
+import GuidePage from '../../../views/GuidePage.astro';
+import { getGuides } from '../../../lib/guides/catalog';
+
+export async function getStaticPaths() {
+  return (await getGuides('en')).list.product.map((g) => ({ params: { slug: g.slug }, props: { subject: g.key } }));
+}
+const { subject } = Astro.props;
+---
+<GuidePage locale="en" kind="product" subject={subject} />

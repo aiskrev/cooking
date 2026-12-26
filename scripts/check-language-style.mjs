@@ -1,7 +1,7 @@
 // Езикова проверка на рецептите (BG/EN): единен запис на градусите, липса на клишета и
 // един етикет на български за един и същ английски етикет.
 // Не променя нищо; код ≠ 0 при грешка. Влиза в `npm run check`.
-//   node scripts/check-language-style.mjs [папка-с-рецепти]
+//   node scripts/check-language-style.mjs [папка-с-рецепти] [--json <файл>]
 import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
@@ -84,6 +84,7 @@ for (const [enTag, bgTags] of enFromBg) {
   }
 }
 
+if (process.argv.includes('--json')) fs.writeFileSync(process.argv[process.argv.indexOf('--json') + 1], JSON.stringify(errors));
 if (errors.length) {
   console.error(errors.join('\n'));
   console.error(`\nЕзикова проверка: ${errors.length} грешки`);
