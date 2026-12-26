@@ -364,7 +364,7 @@ dialog.cmdk { width: min(640px, 94vw); padding: 0; border-radius: 14px; }
 /* Контрол на качеството */
 .q-stat { text-decoration: none; color: var(--ink); display: grid; } .q-stat .n { font: 400 2rem/1.1 var(--font); }
 .q-run { margin: 1rem 0; } .q-run[hidden] { display: none; } .q-run progress { width: 100%; height: 10px; accent-color: var(--accent); margin: .25rem 0 .75rem; }
-.q-form { margin-top: 1rem; } .q-form fieldset { border: 1px solid var(--line); border-radius: var(--radius); margin: 0 0 .75rem; padding: .75rem 1rem; }
+.q-form, .kv + .notice { margin-top: 1rem; } .q-form fieldset { border: 1px solid var(--line); border-radius: var(--radius); margin: 0 0 .75rem; padding: .75rem 1rem; }
 .q-mods { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .1rem 1rem; }
 .q-filter { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 0 1rem; align-items: end; } .q-filter .field, .q-filter > .btn-row { margin-bottom: .75rem; min-width: 0; } .q-filter :is(input, select) { width: 100%; }
 .q-form .check, .q-filter label, .q-issues th { font-weight: 400; }
@@ -373,5 +373,5 @@ dialog.cmdk { width: min(640px, 94vw); padding: 0; border-radius: 14px; }
 .q-more summary { cursor: pointer; color: var(--muted); font-size: .85rem; min-height: 28px; } .q-more code { overflow-wrap: anywhere; font-size: .8rem; }
 @media (max-width: 720px) {
   .q-issues table, .q-issues tbody, .q-issues tr, .q-issues td { display: block; } .q-issues thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-  .q-issues tr { padding: .75rem 0; border-bottom: 1px solid var(--line); } .q-issues td { border: 0; padding: .15rem 0; } .q-issues td:nth-child(3) { min-width: 0; } .q-issues td:first-child br { display: none; }
+  .q-issues tr { padding: .75rem 0; border-bottom: 1px solid var(--line); } .q-issues td { border: 0; padding: .15rem 0; } .q-issues td:nth-child(3) { min-width: 0; } .q-issues td:first-child br { display: none; } .q-issues td:first-child .badge { margin-right: .5rem; }
 }

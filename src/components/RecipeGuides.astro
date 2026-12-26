@@ -1,0 +1,10 @@
+---
+// „Продукти и техники в тази рецепта“: връзки само към страници, които съществуват на езика на рецептата
+import { tGuides } from '../i18n/features/guides';
+import type { Locale } from '../i18n';
+import { guidesOf } from '../lib/guides/catalog';
+import type { Recipe } from '../lib/recipes';
+interface Props { recipe: Recipe; locale: Locale }
+const { recipe, locale } = Astro.props, g = await guidesOf(recipe, locale), all = [...g.products, ...g.techniques];
+---
+{all.length > 0 && <section class="tags" aria-labelledby="h-guides"><h2 id="h-guides">{tGuides(locale, 'block')}</h2><ul class="chips">{all.map((x) => <li><a href={x.url}>{x.name}</a></li>)}</ul></section>}

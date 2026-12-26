@@ -1,0 +1,66 @@
+---
+// Страница за продукт или техника (F18): само сметнатото от каталога и дословни редове от рецептите, всеки с връзка към своята.
+import '../styles/guides.css';
+import Base from '../layouts/Base.astro';
+import RecipeCard from '../components/RecipeCard.astro';
+import { formatMinutes, href, t, termLabel, type Locale } from '../i18n';
+import { tGuides } from '../i18n/features/guides';
+import { discoveryUrl, getDiscovery } from '../lib/discovery';
+import { getGuides, routeOf, shown, type GuideKind } from '../lib/guides/catalog';
+import { formatQty } from '../lib/kitchen/units';
+
+interface Props { locale: Locale; kind: GuideKind; subject: string }
+const { locale, kind, subject } = Astro.props, other = locale === 'bg' ? 'en' : 'bg', L = (k: Parameters<typeof tGuides>[1], p?: Record<string, string>) => tGuides(locale, k, p);
+const guides = await getGuides(locale), g = guides.get(kind, subject)!, twin = (await getGuides(other)).get(kind, subject), f = g.facts, route = routeOf(kind);
+const d = await getDiscovery(locale), byId = new Map(g.recipes.map((r) => [r.id, r]));
+const range = (a: string, b: string) => (a === b ? L('about', { n: a }) : L('range', { from: a, to: b }));
+const qty = (n: number) => { const u = f.perServing!.unit, s = formatQty(locale, n, u); return u === 'pcs' ? L('pcs', { n: s }) : s; };
+const facts = [
+  ...(f.perServing ? [[L('per'), range(qty(f.perServing.from), qty(f.perServing.to))]] : []),
+  ...(f.minutes ? [[L('time'), range(formatMinutes(locale, f.minutes.from), formatMinutes(locale, f.minutes.to))]] : []),
+];
+const products = f.products.flatMap((k) => guides.get('product', k) ?? []);
+const methods = f.methods.map((m) => ({ name: termLabel(locale, 'method', m) ?? m, url: guides.get('technique', m)?.url }));
+const inCuisine = new Map<string, number>(); for (const r of g.recipes) for (const c of d.facetsOf.get(r.id)?.cuisine ?? []) if (c !== 'asian') inCuisine.set(c, (inCuisine.get(c) ?? 0) + 1);
+const cuisines = [...inCuisine].filter(([, n]) => n >= 2).sort((a, b) => b[1] - a[1]).slice(0, 8).flatMap(([id]) => { const o = d.facets.cuisine.find((x) => x.id === id); return o ? [{ name: o.label, url: discoveryUrl(locale, { cuisine: [id] }) }] : []; });
+const product = kind === 'product';
+const lists = ([[product ? 'with' : 'with.technique', products], [product ? 'how' : 'how.technique', methods], ['cuisines', cuisines]] as const).filter(([, l]) => l.length > 0);
+const quotes = ((product ? ['tips', 'steps', 'cues', 'avoid', 'swaps'] : ['steps', 'cues', 'tips', 'avoid']) as (keyof typeof f.quotes)[]).filter((k) => f.quotes[k].length > 0);
+const cards = shown(g), abs = (u: string) => (Astro.site ? new URL(u, Astro.site).href : u), title = L(`${kind}.title`, { name: g.name }), description = L(`${kind}.description`, { name: g.name });
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [[t(locale, 'breadcrumb.home'), href(locale)], [L(route), href(locale, route)], [g.name, g.url]].map(([name, u], i) => ({ '@type': 'ListItem', position: i + 1, name, item: abs(u!) })) },
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: abs(g.url), inLanguage: locale, mainEntity: { '@type': 'ItemList', itemListElement: cards.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r.data.title, url: abs(href(locale, 'recipes', r.id)) })) } },
+];
+---
+<Base locale={locale} title={title} description={description} alt={{ [locale]: g.url, ...(twin ? { [other]: twin.url } : {}) }} fallback={href(other, 'categories')} jsonLd={jsonLd}>
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label={t(locale, 'breadcrumb.label')}>
+      <ol><li><a href={href(locale)}>{t(locale, 'breadcrumb.home')}</a></li><li><a href={href(locale, route)}>{L(route)}</a></li><li aria-current="page">{g.name}</li></ol>
+    </nav>
+    <div class="page-head"><h1>{g.name}</h1><p>{L(`${kind}.lead`)}</p></div>
+    <div class="guide-body section">
+      {facts.length > 0 && (
+        <section aria-labelledby="g-facts">
+          <h2 id="g-facts">{L('facts')}</h2>
+          <dl class="guide-facts">{facts.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
+          <p class="guide-note">{L('facts.note')}</p>
+        </section>
+      )}
+      <div class="guide-links">
+        {lists.map(([k, l]) => <section aria-labelledby={`g-${k}`}><h2 id={`g-${k}`}>{L(k)}</h2><ul class="chips">{l.map((x) => <li>{x.url ? <a href={x.url}>{x.name}</a> : <span>{x.name}</span>}</li>)}</ul></section>)}
+      </div>
+      <div class="guide-quotes">
+        {quotes.map((k) => (
+          <section aria-labelledby={`g-${k}`}><h2 id={`g-${k}`}>{L(`q.${k}`)}</h2>
+            <ul>{f.quotes[k].map((q) => <li><p>{q.text}</p><a href={href(locale, 'recipes', q.id)}>{byId.get(q.id)!.data.title}</a></li>)}</ul>
+          </section>
+        ))}
+      </div>
+    </div>
+    <section class="section" aria-labelledby="g-recipes">
+      <h2 id="g-recipes">{L(`recipes.${kind}`)}</h2>
+      <ul class="grid">{cards.map((r) => <li><RecipeCard recipe={r} locale={locale} level={3} /></li>)}</ul>
+      {g.recipes.length > cards.length && <p class="guide-more"><a class="btn" href={product ? `${href(locale, 'search')}?q=${encodeURIComponent(g.name.replace(/ \(.*/, '').toLocaleLowerCase(locale))}` : discoveryUrl(locale, { technique: d.facets.technique.filter((o) => o.label === g.name).map((o) => o.id) })}>{L('all')}</a></p>}
+    </section>
+  </div>
+</Base>

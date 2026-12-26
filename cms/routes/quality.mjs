@@ -10,6 +10,7 @@ import { toCsv, toJson } from '../../scripts/quality/export.mjs';
 
 const PER = 50, EXPORT_MAX = 50_000;
 const STATUS = { running: ['Тече', 'info'], succeeded: ['Завършена', 'ok'], cancelled: ['Прекратена', 'warn'], failed: ['Неуспешна', 'bad'] };
+const MANY = { error: 'Грешки', warning: 'Предупреждения', info: 'За сведение', proven: 'Доказани', suspect: 'Съмнения' };
 const SEV = { error: 'bad', warning: 'warn', info: '' };
 const secs = (r) => (r.finished_at ? `${Math.max(1, Math.round((r.finished_at - r.started_at) / 1000))} s` : '—');
 const modeLabel = (r) => `${r.mode === 'changed' ? 'само променените' : 'пълна'}${r.deep ? ', сходни кадри' : ''}`;
@@ -48,7 +49,7 @@ ${!active && last && last.status !== 'succeeded' ? notice(last.status === 'faile
 <form action="${A}/run" method="post" data-quality-run class="q-form"${active ? ' hidden' : ''}><fieldset><legend>Какво да се провери</legend><div class="q-mods">${Object.entries(MODULES).map(([k, l]) => `<label class="check"><input type="checkbox" name="modules" value="${k}" checked> ${esc(l)}</label>`).join('')}</div></fieldset>
 <label class="check"><input type="checkbox" name="deep"> И сходни кадри (първия път отнема няколко минути)</label>
 <div class="btn-row"><button type="submit" class="btn" name="mode" value="changed">Провери само променените</button><button type="submit" class="btn secondary" name="mode" value="full">Пълна проверка</button></div></form></section>
-<section class="stats" aria-label="Отворени проблеми">${Object.entries(SEVERITIES).map(([k, l]) => stat(n.severity[k], l, { severity: k })).join('')}${Object.entries(CERTAINTY).map(([k, l]) => stat(n.certainty[k], l, { certainty: k })).join('')}</section>
+<section class="stats" aria-label="Отворени проблеми">${Object.keys(SEVERITIES).map((k) => stat(n.severity[k], MANY[k], { severity: k })).join('')}${Object.keys(CERTAINTY).map((k) => stat(n.certainty[k], MANY[k], { certainty: k })).join('')}</section>
 <section class="card" id="problemi" aria-labelledby="q-list"><h2 id="q-list">Проблеми</h2>
 <form method="get" action="/admin/quality#problemi" class="q-filter">
 <div class="field"><label for="f-state">Състояние</label><select id="f-state" name="state">${options(STATES, f.state)}</select></div>
@@ -56,7 +57,7 @@ ${!active && last && last.status !== 'succeeded' ? notice(last.status === 'faile
 <div class="field"><label for="f-certainty">Вид</label><select id="f-certainty" name="certainty">${options(CERTAINTY, f.certainty, 'Всички')}</select></div>
 <div class="field"><label for="f-module">Модул</label><select id="f-module" name="module">${options(MODULES, f.module, 'Всички')}</select></div>
 <div class="field"><label for="f-lang">Език</label><select id="f-lang" name="lang">${options({ bg: 'Български', en: 'Английски' }, f.lang, 'Всички')}</select></div>
-<div class="field"><label for="f-slug">Рецепта (адрес)</label><input id="f-slug" name="slug" value="${esc(f.slug)}" autocomplete="off" spellcheck="false" placeholder="shopska-salata"></div>
+<div class="field"><label for="f-slug">Рецепта (адрес)</label><input type="text" id="f-slug" name="slug" value="${esc(f.slug)}" autocomplete="off" spellcheck="false" placeholder="shopska-salata"></div>
 <div class="field"><label for="f-from">Видян от</label><input type="date" id="f-from" name="from" value="${esc(f.from)}"></div>
 <div class="field"><label for="f-to">Видян до</label><input type="date" id="f-to" name="to" value="${esc(f.to)}"></div>
 <div class="btn-row"><button class="btn small" type="submit">Филтрирай</button>${filtered ? '<a class="btn small ghost" href="/admin/quality#problemi">Изчисти</a>' : ''}</div></form>

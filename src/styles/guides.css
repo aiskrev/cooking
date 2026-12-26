@@ -1,0 +1,15 @@
+/* Страници за продукти и техники (F18) */
+.guide-body { display: grid; gap: clamp(1.75rem, 1.2rem + 2vw, 3rem); }
+.guide-body h2 { margin: 0 0 0.9rem; font-size: var(--fs-lg); }
+.guide-facts { display: grid; gap: 0.9rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), max-content)); margin: 0; }
+.guide-facts dt { color: var(--muted); font-size: var(--fs-sm); }
+.guide-facts dd { margin: 0.15rem 0 0; font-size: var(--fs-lg); }
+.guide-note { margin: 0.9rem 0 0; color: var(--muted); font-size: var(--fs-sm); max-width: 42rem; }
+.guide-links { display: grid; gap: 1.75rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.guide-links .chips > li > span { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.25rem; color: var(--muted); }
+.guide-quotes { display: grid; gap: clamp(1.75rem, 1.2rem + 2vw, 3rem) 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); align-items: start; }
+.guide-quotes ul { list-style: none; margin: 0; padding: 0; }
+.guide-quotes li { padding: 0.9rem 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.guide-quotes p { margin: 0; }
+.guide-quotes li a { display: inline-flex; align-items: center; min-height: 32px; margin-top: 0.2rem; font-size: var(--fs-sm); }
+.guide-more { margin-top: 1.75rem; }

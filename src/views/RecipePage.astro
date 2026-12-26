@@ -7,6 +7,7 @@ import Carousel from '../components/Carousel.astro';
 import Lightbox from '../components/Lightbox.astro';
 import RecipeCard from '../components/RecipeCard.astro';
 import RecipeTools from '../components/RecipeTools.astro';
+import RecipeGuides from '../components/RecipeGuides.astro';
 import Community from '../components/Community.astro';
 import { englishIngredients, getRecipes, getPhotos, getRelated, categoryName, type Photo as PhotoT, type Recipe } from '../lib/recipes';
 import { ogImage, schemaImages, stepImageUrl, thumbUrl } from '../lib/images';
@@ -345,6 +346,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
         </ul>
       </section>
     )}
+    <RecipeGuides recipe={recipe} locale={locale} />
 
     <p class="print-only">{t(locale, 'recipe.printFrom', { name: text.name, url })}</p>
   </article>
