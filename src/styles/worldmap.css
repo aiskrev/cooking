@@ -11,8 +11,9 @@
 .wm-tools { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 0.5rem; }
 .wm-tools .btn, .wm-filters .btn, .wm-picked .btn { min-height: 44px; min-width: 44px; }
 .wm-frame { position: relative; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2); overflow: hidden; aspect-ratio: 1000 / 390; }
+@media (max-width: 40rem) { .wm-frame { aspect-ratio: 4 / 3; } }
 .wm-wait, .wm-fail { position: absolute; inset: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; justify-content: center; text-align: center; padding: 0.5rem; margin: 0; font-size: var(--fs-sm); overflow: auto; }
-.wm-svg { display: block; width: 100%; height: 100%; touch-action: pan-y pinch-zoom; }
+.wm-svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; touch-action: pan-y pinch-zoom; }
 .wm-svg.wm-zoomed { touch-action: none; cursor: grab; }
 .wm-svg path { vector-effect: non-scaling-stroke; }
 .wm-land { fill: var(--surface); stroke: var(--line); stroke-width: 0.6; }

@@ -23,6 +23,9 @@ function init(root: HTMLElement) {
   const NS = 'http://www.w3.org/2000/svg';
   const el = (name: string, attrs: Record<string, string | number> = {}) => { const e = document.createElementNS(NS, name); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, String(v)); return e; };
   interface Spot { code: string; x: number; y: number; small: boolean; path: SVGElement; mark: SVGElement }
+  let land0 = [0, 0, 1000, 500];
+  // Изгледът следва съотношението на рамката (на телефон тя е по-висока); светът стои по средата.
+  const fitFrame = (): Box => { const [x, y, w, h] = land0, high = frame.clientWidth ? (w * frame.clientHeight) / frame.clientWidth : h; return { x, y: y + h / 2 - high / 2, w, h: high }; };
   let svg: SVGSVGElement | null = null, full: Box = { x: 0, y: 0, w: 1000, h: 500 }, view: Box = full, spots: Spot[] = [], focusCode = '';
   const perPx = () => (svg && svg.clientWidth ? view.w / svg.clientWidth : 1);
 
@@ -63,8 +66,8 @@ function init(root: HTMLElement) {
     } catch { wait.hidden = true; fail.hidden = false; }
   }
   function build(geo: { box: number[]; countries: { c?: string; d: string; x?: number; y?: number; small?: number }[] }) {
-    full = { x: geo.box[0], y: geo.box[1], w: geo.box[2], h: geo.box[3] };
-    const s = el('svg', { viewBox: geo.box.join(' '), class: 'wm-svg', role: 'group', 'aria-label': document.getElementById('wm-map-h')!.textContent!, 'aria-describedby': 'wm-help' }) as SVGSVGElement;
+    land0 = geo.box; full = fitFrame();
+    const s = el('svg', { viewBox: `${full.x} ${full.y} ${full.w} ${full.h}`, class: 'wm-svg', role: 'group', 'aria-label': document.getElementById('wm-map-h')!.textContent!, 'aria-describedby': 'wm-help' }) as SVGSVGElement;
     const defs = el('defs'), pat = el('pattern', { id: 'wm-hatch', width: 5, height: 5, patternUnits: 'userSpaceOnUse' });
     pat.append(el('rect', { width: 5, height: 5, class: 'wm-hatch-bg' }), el('line', { x1: 0, y1: 0, x2: 0, y2: 5, class: 'wm-hatch-line' }));
     defs.append(pat); s.append(defs);
@@ -213,7 +216,11 @@ function init(root: HTMLElement) {
   for (const b of root.querySelectorAll<HTMLButtonElement>('[data-wm-zoom]')) b.addEventListener('click', () => (b.dataset.wmZoom === 'reset' ? setView(full) : zoom(b.dataset.wmZoom === 'in' ? 1.6 : 1 / 1.6)));
   $('[data-wm-retry]').addEventListener('click', load);
   addEventListener('popstate', restore);
-  addEventListener('resize', drawMarks);
+  addEventListener('resize', () => {
+    if (!svg) return;
+    const next = fitFrame();
+    if (Math.abs(next.h - full.h) > 1) { full = next; setView(clampBox(view, full)); } else drawMarks();
+  });
 
   restore();
   // Геометрията се тегли едва когато картата е близо до екрана.
