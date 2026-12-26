@@ -60,6 +60,12 @@ export const inventory: StorageItem[] = [
     when: { bg: 'Когато отворите режим „готвене“ в рецепта', en: 'When you open cooking mode in a recipe' },
   },
   {
+    name: 'surprise-recent', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
+    purpose: { bg: 'Последните предложения от „Изненадай ме“, за да не се повтарят (до 40 рецепти).', en: 'The latest suggestions from “Surprise me”, so that they do not repeat (up to 40 recipes).' },
+    duration: untilCleared,
+    when: { bg: 'Когато поискате предложение от „Изненадай ме“', en: 'When you ask “Surprise me” for a suggestion' },
+  },
+  {
     name: 'pantry', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
     purpose: { bg: 'Продуктите, които сте написали в „Какво имам в хладилника“, и кои основни продукти не се броят.', en: 'The ingredients you typed in “What’s in my fridge” and which basics are not counted.' },
     duration: { bg: 'Докато махнете отметката „Запомни в този браузър“ или изтриете данните в браузъра', en: 'Until you untick “Remember in this browser” or clear the browser data' },

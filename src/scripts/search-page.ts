@@ -123,6 +123,7 @@ function fillFilters(avail: Record<string, Record<string, number>>, keep: Manual
     s.value = cur;
     s.closest('.search-filter')!.toggleAttribute('hidden', values.length === 0 && !cur);
   }
+  panel.hidden = selects.every((s) => s.closest('.search-filter')!.hasAttribute('hidden')); // при нула резултати няма какво да се избира
 }
 
 /** Нова заявка от бутон на страницата */

@@ -1,0 +1,25 @@
+/* „Изненадай ме“ (F14) */
+.surprise-open { margin-block: 0.5rem 0; }
+.surprise-open[hidden], .surprise [hidden] { display: none; }
+.surprise { width: min(38rem, calc(100vw - 1.5rem)); max-width: none; max-height: calc(100dvh - 1.5rem); padding: 0; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); overflow: auto; overscroll-behavior: contain; }
+.surprise::backdrop { background: var(--overlay); }
+.surprise-head { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.75rem 1.1rem; border-bottom: 1px solid var(--line); background: var(--bg); }
+.surprise-head h2 { margin: 0; font-size: 1.35rem; font-weight: 400; outline: none; }
+.surprise-body { padding: 0.9rem 1.1rem 1.1rem; }
+.surprise-lead, .surprise-hint { margin: 0; color: var(--muted); font-size: 0.95rem; }
+.surprise-moods { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; padding: 0; border: 0; }
+.surprise-moods legend, .surprise-label { padding: 0; margin-bottom: 0.4rem; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--subtle); }
+.surprise-moods label { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 0.9rem 0 0.7rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface); cursor: pointer; }
+.surprise-moods label:has(:checked) { border-color: var(--accent); }
+.surprise-moods label:has(:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+.surprise-moods input { width: 1.1rem; height: 1.1rem; margin: 0; accent-color: var(--accent); }
+.surprise-label { display: block; }
+.surprise #surprise-extra { width: 100%; min-height: 48px; margin-bottom: 0.35rem; padding: 0 0.9rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); font: inherit; }
+.surprise #surprise-extra:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.surprise-status { min-height: 1.65em; margin: 1rem 0 0.6rem; }
+.surprise-card { height: auto; }
+.surprise-card .photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.surprise-why { margin: 0.25rem 0 0; }
+.surprise-why-label { margin-right: 0.35em; color: var(--subtle); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+@media (max-width: 30rem) { .surprise-actions .btn { flex: 1 1 calc(50% - 0.6rem); padding-inline: 0.75rem; } }
+@media print { .surprise, .surprise-open { display: none !important; } }

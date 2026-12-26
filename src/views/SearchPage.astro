@@ -6,6 +6,7 @@ import { searchCuisines } from '../lib/search/index-build';
 import { jsonForScript } from '../lib/text';
 import '../styles/search.css';
 import PantryLink from '../components/PantryLink.astro';
+import SurpriseMe from '../components/SurpriseMe.astro';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const filterNames = ['category', 'cuisine', 'difficulty', 'method', 'time', 'tag'] as const;
@@ -24,6 +25,7 @@ const cuisines = await searchCuisines(locale); // за да се познава�
       <button class="btn secondary" type="button" id="search-clear" hidden>{t(locale, 'search.clear')}</button>
     </form>
     <PantryLink locale={locale} place="search" />
+    <SurpriseMe locale={locale} place="search" />
     <div class="search-terms" id="search-terms" hidden>
       <h2 class="search-terms-title" id="search-terms-title">{tSearch(locale, 'chips')}</h2>
       <ul class="search-chips" id="search-chips" aria-labelledby="search-terms-title"></ul>
