@@ -10,16 +10,16 @@ import { DIET_BANS, makeMatcher } from '../src/lib/search/match.ts';
 
 const fixture = JSON.parse(readFileSync(new URL('./fixtures/search-queries.json', import.meta.url), 'utf8'));
 // продукт → [сигурно го съдържа (за „с“), всеки възможен знак (за „без“)]; широкото е нарочно по-широко от кода
-const MEAT = 'телешк|говежд|свинск|пилешк|пиле|агнешк|патешк|патиц|патиче|пуеш|пуйк|гъш|гъск|заешк|еленск|дивеч|фазан|гълъб|пъдпъдъц|токачк|бекон|шунка|прошут|хамон|панчета|гуанчале|салам|наденич|суджук|луканка|кайма|шкембе|черен дроб|фоа гра|\\b(?:beef|veal|pork|chicken|lamb|duck|turkey|goose|rabbit|venison|bacon|ham|prosciutto|jam[oó]n|pancetta|guanciale|chorizo|sausage|oxtail|foie gras|minced meat)\\b';
-const FISH = 'кокоч|kokotxa|branzino|риба|рибен|рибно|сьомга|пъстърва|лаврак|ципура|треска|хек|калкан|скумрия|аншоа|сардин|тон\\b|паламуд|змиорка|барбун|\\b(?:fish|salmon|trout|sea bass|cod|hake|turbot|mackerel|anchov|sardine|tuna|eel)';
-const SEA = 'скарид|омар|краб|раци|миди|стрид|калмар|октопод|сепия|гребенк|лангустин|\\b(?:shrimp|prawn|lobster|crab|mussel|clam|oyster|squid|octopus|cuttlefish|scallop|langoustine)';
+const MEAT = 'телешк|говежд|свинск|пилешк|пиле|агнешк|патешк|патиц|патиче|пуеш|пуйк|гъш|гъск|заешк|еленск|дивеч|фазан|гълъб|пъдпъдъц|токачк|бекон|шунка|прошут|хамон|панчета|гуанчале|салам(?!ур)|наденич|суджук|луканка|кайма|шкембе|черен дроб|фоа гра|\\b(?:beef|veal|pork|chicken|lamb|duck|turkey|goose|rabbit|venison|bacon|ham|prosciutto|jam[oó]n|pancetta|guanciale|chorizo|sausage|oxtail|foie gras|minced meat)\\b';
+const FISH = 'кокоч|kokotxa|branzino|риба(?!й)|рибен|рибно|сьомга|пъстърва|лаврак|ципура|треска|хек|калкан|скумрия|аншоа|сардин|тон\\b|паламуд|змиорка|барбун|\\b(?:fish|salmon|trout|sea bass|cod|hake|turbot|mackerel|anchov|sardine|tuna|eel)';
+const SEA = 'скарид|омар|краб|\\bраци\\b|миди|стрид|калмар|октопод|сепия|гребенк|лангустин|\\b(?:shrimp|prawn|lobster|crab|mussel|clam|oyster|squid|octopus|cuttlefish|scallop|langoustine)';
 const DAIRY = 'мляко|сметана|сирене|кашкавал|пармезан|пекорино|моцарела|рикота|маскарпоне|извара|краве масло|\\b(?:milk|cream|cheese|parmesan|pecorino|mozzarella|ricotta|mascarpone|butter|yogh?urt)\\b';
 const EGG = 'яйц|жълтък|жълтъц|белтък|белтъц|\\b(?:eggs?|yolks?)\\b', NUT = 'орех|бадем|лешник|кашу|шамфъстък|фъстък|пекан|\\b(?:walnut|almond|hazelnut|cashew|pistachio|peanut|pecan)';
 const P = {
   mushrooms: ['гъби|печурк|манатарк|шийтаке|кладниц|смръчкул|mushroom|porcini|shiitake|morel'], onion: ['\\bлук\\b|лукчета|шалот|\\bonion|shallot'], garlic: ['чесън|чеснов|garlic'],
-  chicken: ['пиле|пилешк|chicken'], beef: ['t-bone|рибай|телешк|говежд|вагю|beef|veal|wagyu'], pork: ['свинск|прасе|бекон|панчета|гуанчале|шунка|прошут|хамон|pork|bacon|pancetta|guanciale|prosciutto|jam[oó]n|pig'], lamb: ['агнешк|агне|lamb'], duck: ['патешк|патиц|duck'], turkey: ['пуеш|пуйк|turkey'],
+  chicken: ['пиле|пилешк|chicken'], beef: ['t-bone|рибай|телешк|говежд|вагю|beef|veal|wagyu'], pork: ['свинск|прасе|бекон|панчета|гуанчале|шунка|прошут|хамон|pork|bacon|pancetta|guanciale|prosciutto|jam[oó]n|pig(?!eon)'], lamb: ['агнешк|агне|lamb'], duck: ['патешк|патиц|duck'], turkey: ['пуеш|пуйк|turkey'],
   fish: [FISH], salmon: ['сьомга|salmon'], seafood: [SEA], rice: ['ориз|арборио|карнароли|басмати|rice|arborio|carnaroli|basmati'], pasta: ['букатини|трофие|тръфи|bucatini|trofie|паста|спагети|талятели|макарони|нудли|фиде|лазаня|равиоли|юфка|папардели|тальолини|лингуини|ригатони|удон|соба|рамен|pasta|spaghetti|noodle|tagliatelle|macaroni|ravioli|linguine|rigatoni|vermicelli|udon|soba|pappardelle'], potato: ['картоф|potato|papas'], beans: ['боб|фасул|beans?|fabes'],
-  eggs: [EGG], dairy: [DAIRY], cheese: ['сирене|кашкавал|пармезан|пекорино|моцарела|рикота|маскарпоне|извара|фета|cheese|parmesan|pecorino|mozzarella|ricotta|mascarpone|feta'], cream: ['сметана|\\bcream\\b'], nuts: [NUT], walnuts: ['\\bорех|walnut'], peanuts: ['фъстък|фъстъч|фъстъц|peanut'],
+  eggs: [EGG], dairy: [DAIRY], cheese: ['сирене|кашкавал|пармезан|пекорино|моцарела|рикота|маскарпоне|извара|фета|cheese|parmesan|pecorino|mozzarella|ricotta|mascarpone|feta'], cream: ['сметана|\\bcream\\b(?! cheese)'], nuts: [NUT], walnuts: ['\\bорех|walnut'], peanuts: ['фъстък|фъстъч|фъстъц|peanut'],
   gluten: ['пшенич|брашно тип|галета|хляб|спагети|бутер тесто|wheat|bread|spaghetti|puff pastry'], flour: ['брашно|\\bflour'], sugar: ['захар|sugar'], celery: ['целина|celery|celeriac'], wine: ['\\bвино|шампанско|\\bwine|champagne'], meat: [MEAT], chili: ['чили|люта чушк|лют пипер|халапеньо|chill?i|jalape|cayenne|кайен'], coriander: ['кориандър|cilantro|coriander'],
   'ягоди': ['ягод|strawberr'], 'тиква': ['тиква|pumpkin'], pumpkin: ['тиква|pumpkin'], 'fish sauce': ['рибен сос|fish sauce'],
 };
@@ -76,6 +76,14 @@ else for (const l of ['bg', 'en']) {
     const missed = kitchen.filter((r) => !got.has(r.i) && !breaks(raw.get(r.i), x, new Set()).length && !(x.cuisine?.length && !CUISINE[x.cuisine[0]].test(raw.get(r.i).bg.cuisine ?? '')));
     ctx.diagnostic(`резултати ${hits.length}, пропуснати ${missed.length}`);
     if (process.env.WHY) for (const r of missed) ctx.diagnostic(`  пропусната: ${r.n} ${[...p.exclude, ...(p.diet ? DIET_BANS[p.diet].map((id) => ({ id })) : [])].map((t) => [t.id, m.presence(r, t)]).filter(([, y]) => y.level > 1).map(([id, y]) => `${id}: ${y.line ?? r.x}`)} ${p.include.flat().map((t) => [t.id, m.presence(r, t)]).filter(([, y]) => y.level < 3).map(([id, y]) => `${id} ${y.level}: ${y.line}`)}`);
+  });
+  test(`${l}: „без …“ важи за ВСИЧКИ резултати, не само за първите пет`, () => {
+    const bad = [];
+    for (const id of ['onion', 'garlic', 'mushrooms', 'eggs', 'nuts', 'walnuts', 'pork', 'fish', 'seafood', 'celery', 'meat', 'cream', 'cheese']) {
+      const hits = m.search({ exclude: [{ id, label: id }] }); assert.ok(hits.length, id);
+      bad.push(...hits.filter((h) => h.v.sure).flatMap((h) => signs(raw.get(h.r.i), id).map((s) => `${id}: ${h.r.n}: ${s}`)));
+    }
+    assert.deepEqual(bad, []);
   });
   test(`${l}: при нула предложенията наистина водят до рецепти, а „без“ е последно и отделно`, () => {
     let zero = 0;

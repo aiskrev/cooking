@@ -50,6 +50,10 @@ test('прочит на съставки: производни, приличащ
   assert.equal(lv('съдове (Не се добавят захар, мед, желатин.)', 'sugar', 'jars (No sugar, honey or gelatin are added.)'), 0); assert.equal(lv('индийско орехче', 'walnuts', 'nutmeg'), 0);
   assert.equal(lv('масло или зехтин', 'butter', 'butter or olive oil'), 1); assert.equal(lv('бульон', 'meat'), 1); assert.equal(lv('праз лук', 'onion', 'leek'), 1);
 });
+test('„без лук“ хваща и редовете, в които името не е на първо място', () => {
+  const m = M(make('кг', ['1,2–1,5 кг лук']), make('foie', ['Качествен, напълно сготвен foie gras de canard, подходящ за нарязване']), make('чиста', ['ориз']));
+  assert.deepEqual(ids(m.search({ exclude: [T('onion')] })).sort(), ['foie', 'чиста'].sort()); assert.deepEqual(ids(m.search({ exclude: [T('meat')] })).sort(), ['кг', 'чиста']); assert.deepEqual(ids(m.search({ exclude: [T('duck')] })).sort(), ['кг', 'чиста']);
+});
 test('няма данни за рецептата → не се показва в резултат с условия', () => { const a = make('a', ['лук']), b = make('b', ['лук']); const m = makeMatcher(buildIndex('bg', [a.raw], []), [a.facts, b.facts]); assert.deepEqual(ids(m.search({ exclude: [T('mushrooms')] })), ['a']); });
 test('ръчните филтри се комбинират с условията, броячите са за показаното', () => {
   const m = M(make('a', ['лук'], { methods: ['Варене'], tags: ['зима'] }), make('b', ['лук'], { methods: ['Печене'] }), make('c', ['гъби'], { methods: ['Варене'] }));

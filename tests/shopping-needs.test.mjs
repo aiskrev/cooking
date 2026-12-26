@@ -1,7 +1,7 @@
 // Съставки → нужди за пазаруване: node --test tests/shopping-needs.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildNeeds, cleanName, needIn, parseLine } from '../src/lib/shopping/needs.ts';
+import { buildNeeds, cleanName, needIn, parseLine, productOf } from '../src/lib/shopping/needs.ts';
 
 const one = (n, a, u) => buildNeeds([{ n, a, u }])[0];
 test('разпознаване: еднакъв продукт под различни имена', () => {
@@ -51,4 +51,11 @@ test('английски имена: за познатите продукти и
   const l = buildNeeds([{ n: 'дафинов лист', e: 'bay leaves', a: 2 }, { n: 'студено масло, на кубчета', e: 'cold butter, cubed', a: 100, u: 'г' }, { n: 'прясно филе от треска (без кожа)', e: 'fresh cod fillet (skinless), portioned', a: 400, u: 'г' }, { n: 'нещо непреведено' }]);
   assert.deepEqual(l.map((n) => n.labelEn).sort(), ['bay leaf', 'butter', 'fresh cod fillet', 'нещо непреведено'].sort());
   assert.ok(l.every((n) => !/[a-z]/i.test(n.q)), 'търси се на български');
+});
+test('десетична запетая и уточнение пред името не губят продукта', () => {
+  assert.equal(productOf('1,2–1,5 кг лук')?.key, productOf('лук')?.key); assert.equal(buildNeeds([{ n: '1,2–1,5 кг лук' }])[0]?.key, 'onion');
+  const f = productOf('Качествен, напълно сготвен foie gras de canard, подходящ за нарязване и студено сервиране'); assert.match(f?.key ?? '', /foie/); assert.equal(buildNeeds([{ n: 'Качествен, напълно сготвен foie gras de canard, подходящ за нарязване' }]).length, 1);
+  assert.equal(productOf('около 2 кг кисело зеле')?.key, 'sauerkraut');
+  assert.equal(productOf('кокосова вода')?.key, 'x:кокосова вода'); // продукт, а не вода от чешмата
+  for (const n of ['вода', 'Топла вода, приблизително 60 °C', 'топла вода, от 70 до 90 ml', '1 мл вода', 'За плънката:', 'лед']) assert.equal(productOf(n), null, n);
 });
