@@ -73,7 +73,8 @@ export type Fit = { kind: 'same'; step: number } | { kind: 'changed'; step: numb
  * тогава продължаването би показало друга стъпка и се предлага само започване отначало.
  */
 export function fit(s: CookSession, r: CookRecipe): Fit {
-  if (s.rev === r.rev) return { kind: 'same', step: s.step };
+  // приложението няма отпечатък на цялата рецепта (rev е празен): тогава решават отпечатъците на стъпките
+  if (s.rev === r.rev || (!s.rev && s.keys.join() === r.keys.join())) return { kind: 'same', step: s.step };
   const key = s.keys[s.step], first = r.keys.indexOf(key);
   return { kind: 'changed', step: first >= 0 && first === r.keys.lastIndexOf(key) ? first : null };
 }

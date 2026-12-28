@@ -2,6 +2,7 @@
 // Сесията е в HttpOnly бисквитка (недостъпна за скриптовете). Бисквитката-подсказка „mstate“ казва само, че има вход –
 // без нея страниците не питат сървъра (гостите не правят никакви заявки за профил).
 import { locale, tc } from '../i18n/client';
+import { syncFlag } from './sync-flag';
 
 export type Role = 'user' | 'moderator' | 'admin';
 export interface Me { id: number; email: string; displayName: string; role: Role; locale: 'bg' | 'en'; emailVerified: boolean; createdAt: number }
@@ -47,7 +48,11 @@ export function setSession(r: MeResponse) {
 
 export async function signOut() {
   await getMe();
+  // F19: опит да се изпрати чакащото, после опашката спира и данните на профила излизат от браузъра
+  const sync = syncFlag()?.ok ? await import('./sync-run').catch(() => null) : null;
+  await sync?.leave();
   try { await api('/api/account/logout', 'POST', {}); } catch { /* бисквитките се изчистват и при грешка */ }
+  await sync?.isolate();
   mePromise = Promise.resolve({ user: null });
   document.dispatchEvent(new CustomEvent('account:change', { detail: null }));
 }
@@ -74,7 +79,10 @@ export async function mergeLocalFavorites(userId: number): Promise<number> {
 }
 
 /** При изтриване на профила: следата кои любими са били прехвърлени в него вече не е нужна. */
-export const forgetAccount = (userId: number) => { try { localStorage.removeItem(`${SYNCED}:${userId}`); localStorage.removeItem('shopping-sync'); } catch { /* */ } };
+export async function forgetAccount(userId: number): Promise<void> {
+  if (syncFlag()?.u === userId) await import('./sync-run').then((m) => m.isolate(true)).catch(() => {});
+  try { localStorage.removeItem(`${SYNCED}:${userId}`); localStorage.removeItem('shopping-sync'); } catch { /* */ }
+}
 
 /** Безопасна цел след вход: само относителен адрес на този сайт (/bg/… или /en/…), никога външен (без „отворено пренасочване“). */
 export function safeNext(raw: string | null, fallback: string): string {

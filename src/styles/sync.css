@@ -1,0 +1,15 @@
+/* „Синхронизация“ в профила (src/components/SyncPanel.astro) */
+.snc fieldset { min-width: 0; margin: 0 0 0.75rem; padding: 0; border: 0; }
+.snc legend { padding: 0; margin-bottom: 0.35rem; }
+.snc h4 { margin: 1.25rem 0 0.5rem; font-size: var(--fs-base); }
+.snc-tick { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 0.6rem; min-height: 44px; padding-block: 0.3rem; cursor: pointer; }
+.snc-tick .ing-check { margin: 0; }
+.snc-tick .small { grid-column: 2; }
+.snc-review { margin-block: 1rem; padding: 1rem 1.25rem; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface); }
+.snc-review[hidden] { display: none; }
+.snc-review h4 { margin-top: 0; }
+.snc-scroll { overflow-x: auto; }
+.snc table { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); }
+.snc :is(th, td) { padding: 0.4rem 0.6rem 0.4rem 0; border-bottom: 1px solid var(--line); text-align: left; }
+.snc td { font-variant-numeric: tabular-nums; }
+.snc .plist li { overflow-wrap: anywhere; }

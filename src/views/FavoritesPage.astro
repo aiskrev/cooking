@@ -33,7 +33,8 @@ const recipes = await getRecipes(locale);
 
 <script>
   import { tc } from '../i18n/client';
-  import { api, getMe, localFavorites, setLocalFavorites } from '../scripts/account';
+  import { api, ApiError, getMe, localFavorites, setLocalFavorites } from '../scripts/account';
+  import { syncOn } from '../scripts/sync-flag';
   import { paintCounts } from '../scripts/confirm';
   import { flip } from '../scripts/flip';
   import { still } from '../scripts/motion-pref';
@@ -57,7 +58,9 @@ const recipes = await getRecipes(locale);
     const before = server;
     server = server.filter((x) => x !== slug); rearrange(); // оптимистично
     try { await api(`/api/account/favorites/${slug}`, 'DELETE'); }
-    catch { server = before; render(); status.textContent = tc('favorites.error'); li.querySelector<HTMLElement>('.fav-remove')?.focus(); }
+    catch (e) {
+      if (!(e instanceof ApiError) && syncOn('favorites') && (await import('../scripts/sync-run')).queue('favorite', slug, null)) return; // F19: чака връзка
+      server = before; render(); status.textContent = tc('favorites.error'); li.querySelector<HTMLElement>('.fav-remove')?.focus(); }
   }
 
   /** Останалите карти се плъзгат до новите си места */

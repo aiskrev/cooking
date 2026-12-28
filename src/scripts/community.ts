@@ -1,5 +1,6 @@
 import { tc, tnc, intl, num, hrefc } from '../i18n/client';
 import { api, getMe, hasSessionHint, localFavorites, setLocalFavorites, ApiError } from './account';
+import { syncOn } from './sync-flag';
 import { confirmOn, paintCounts } from './confirm';
 import { getServings } from './recipe-state';
 // Оценки, коментари, „Сготвих“, любими и „Сподели“ на страницата на рецепта.
@@ -325,7 +326,11 @@ document.querySelectorAll<HTMLButtonElement>('[data-fav-toggle]').forEach((b) =>
   state!.me.favorite = next; paintFav(); // оптимистично
   b.setAttribute('aria-busy', 'true');
   try { await getMe(); await api(`/api/account/favorites/${slug}`, next ? 'PUT' : 'DELETE', next ? {} : undefined); if (next) confirmOn(b); }
-  catch { state!.me.favorite = !next; paintFav(); say(tc('favorites.error')); }
+  catch (e) {
+    // F19: без връзка и с включена синхронизация промяната чака в опашката
+    if (!(e instanceof ApiError) && syncOn('favorites') && (await import('./sync-run')).queue('favorite', slug, next ? { added: Date.now() } : null)) { if (next) confirmOn(b); return; }
+    state!.me.favorite = !next; paintFav(); say(tc('favorites.error'));
+  }
   finally { b.removeAttribute('aria-busy'); }
 }));
 paintFav();
