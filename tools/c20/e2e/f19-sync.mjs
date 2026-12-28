@@ -41,7 +41,7 @@ await t.step('последна стъпка: минава на втората с
   const u = (await A.get('profile-sync')).u, k = `cook-session:u${u}:${R}`; await until(async () => (await A.get(k))?.step === 2, 'стъпка 3'); await A.go('/bg/recepti/'); const s = await A.get(k); await A.set(k, { ...s, at: Date.now(), timers: { 1: { total: 3600, left: 3600, end: Date.now() + 3600e3 } } }); await A.go('/bg/spisak/'); await A.fresh(); await B.fresh();
   const [l] = await A.server('last'); eq([l.id, l.data.step], [R, 2]); ok(!/timer|"end"/.test(JSON.stringify(l))); const b = await B.get(k); eq([b.step, b.timers], [2, {}]); ok(Object.keys((await A.get(k)).timers).length === 1);
 });
-await t.step('без връзка: любима, меню и дневник чакат; състоянието го казва; след връзката се пращат веднъж', async () => {
+await t.step('без връзка: отбелязана любима влиза в опашката и се праща след връщане на връзката', async () => {
   await A.go(`/bg/recepti/${R2}/`); await until(() => A.page.locator('[data-fav-toggle], [data-fav]').first().isVisible(), 'бутон за любими'); await A.offline(true); await A.page.locator('[data-fav-toggle], [data-fav]').first().click();
   await until(async () => Object.keys((await A.get(`profile-sync-data:${(await A.get('profile-sync')).u}`)).mine).includes(`favorite/${R2}`), 'любимата е в опашката'); await A.offline(false); await A.fresh(); eq((await A.server('favorite')).map((f) => f.id), [R2]);
 });
