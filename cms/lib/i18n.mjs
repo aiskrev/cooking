@@ -116,6 +116,21 @@ const EXACT = {
   'Количката в eBag се е променила. Прегледайте я отново и потвърдете.': 'Your eBag cart has changed. Please review it and confirm again.',
   'Списъкът е твърде голям.': 'The list is too large.',
   'Списъкът е променен от друго устройство.': 'The list was changed on another device.',
+  'Достигнат е броят на устройствата. Премахнете някое от профила си.': 'You have reached the maximum number of devices. Remove one from your account.',
+  'Устройството не е намерено.': 'The device was not found.',
+  'Устройството е премахнато.': 'The device has been removed.',
+  'Непознат вид запис.': 'Unknown record type.',
+  'Невалиден курсор.': 'Invalid cursor.',
+  'Нужно е пълно сравнение.': 'A full comparison is needed.',
+  'Липсва съдържание.': 'The content is missing.',
+  'Този вид се записва по друг начин.': 'This type of record is saved in a different way.',
+  'Този вид не се изтрива – изпратете празно съдържание.': 'This type cannot be deleted – send empty content instead.',
+  'Достигнат е лимитът за този вид записи.': 'You have reached the limit for this type of record.',
+  'Невалидни данни за този вид запис.': 'Invalid data for this type of record.',
+  'Липсва ключ на операцията.': 'The operation key is missing.',
+  'Невалиден идентификатор.': 'Invalid identifier.',
+  'Ключът вече е ползван за друга операция.': 'This key has already been used for another operation.',
+  'Твърде много операции в една заявка.': 'Too many operations in one request.',
 };
 
 // Съобщения с числа

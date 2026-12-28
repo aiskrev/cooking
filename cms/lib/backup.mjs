@@ -108,6 +108,8 @@ export function restoreDatabase({ paths }, dir, { recoveryStamp = 'recovery-' + 
     if (fs.existsSync(src + '-wal')) fs.copyFileSync(src + '-wal', staged + '-wal'); // последните промени на база, която не е била затворена
     const db = new DatabaseSync(staged);
     db.exec('PRAGMA journal_mode = DELETE'); // слива WAL в основния файл
+    // F19: след връщане номерата на промените тръгват отново; новата епоха кара всяко устройство да сравни всичко, вместо да пропусне промени
+    if (db.prepare("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'sync_state'").get()) db.exec('UPDATE sync_state SET epoch = lower(hex(randomblob(8)))');
     db.close();
     const bad = checkDb(staged);
     if (bad.length) throw new Error(bad.join('; '));

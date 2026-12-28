@@ -167,6 +167,7 @@ try {
       ctx.db.tx(() => {
         ctx.db.run('UPDATE users SET role = ?, updated_at = ? WHERE id = ?', role, Date.now(), u.id);
         ctx.db.run('DELETE FROM user_sessions WHERE user_id = ?', u.id); // новата роля важи от следващия вход
+        ctx.db.run('DELETE FROM sync_devices WHERE user_id = ?', u.id);
       });
       ctx.audit('system', 'user.role', String(u.id), { from: u.role, to: role, via: 'cli' });
       out(`Ролята е „${role}“. Потребителят трябва да влезе отново.`);

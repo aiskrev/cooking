@@ -189,7 +189,8 @@ test('миграция 010 върху база с данни; заявките �
   migrate(db, old);
   db.run("INSERT INTO users (id, email, display_name, password_hash, created_at, updated_at) VALUES (1, 'm@example.invalid', 'М', 'x', 1, 1)");
   for (const at of [1700000000000, 1710000000000]) db.run("INSERT INTO cook_events (user_id, recipe_slug, cooked_at, servings, note, created_at, updated_at) VALUES (1, 'testova-supa', ?, 4, 'стара', ?, ?)", at, at, at);
-  assert.deepEqual(migrate(db, src), ['010_diary.sql']);
+  fs.copyFileSync(path.join(src, '010_diary.sql'), path.join(old, '010_diary.sql')); // само тя: следващите миграции имат свои тестове
+  assert.deepEqual(migrate(db, old), ['010_diary.sql']);
   const rows = db.all('SELECT * FROM cook_events ORDER BY cooked_at');
   assert.deepEqual(rows.map((r) => [r.cooked_at, r.note, r.cooked_on, r.family]), [[1700000000000, 'стара', null, 0], [1710000000000, 'стара', null, 0]]);
   for (const r of rows) assert.match(r.uid, /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/);

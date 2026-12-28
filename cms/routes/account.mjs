@@ -16,6 +16,8 @@ import { listDiary, saveEntry, deleteEntry, savePhoto, readPhoto, deletePhoto } 
 import { ratingStats } from '../lib/community.mjs';
 import { actorOfUser } from '../lib/members.mjs';
 import { registerEbag } from './ebag.mjs';
+import { registerSync } from './sync.mjs';
+import { revokeDevices } from '../lib/devices.mjs';
 
 export function registerAccount(app, ctx) {
   const small = bodyLimit({ maxSize: 16 * 1024, onError: (c) => c.json({ error: 'Заявката е твърде голяма.' }, 413) });
@@ -49,6 +51,8 @@ export function registerAccount(app, ctx) {
   };
   const me = (s) => ({ user: publicUser(s), csrf: s.csrf_token });
   const ebag = registerEbag(app, ctx, { guard: { member, writeJson }, fetch: ctx.ebagFetch }); // null, когато е изключено
+
+  registerSync(app, ctx, { guard: { member, writeJson, readJson } });
 
   // ---------- Сесия ----------
   app.get('/api/account/me', (c) => {
@@ -134,6 +138,7 @@ export function registerAccount(app, ctx) {
   app.post('/api/account/sessions/revoke-others', small, async (c) => {
     const [e, s] = await writeJson(c); if (e) return e;
     destroyUserSessions(ctx, s.id, s.sid);
+    revokeDevices(ctx, s.id); // и приложението на телефоните
     return c.json({ ok: true, message: 'Излязохте от другите устройства.' });
   });
 
