@@ -4483,7 +4483,7 @@
     "F16",
     "F18"
    ],
-   "status": "PARTIAL",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
    "before": "Проверките бяха отделни скриптове с изход само в конзолата; в администрацията нямаше обща картина, история и сравнение.",
    "promise": "Едно ядро проверява рецепти, снимки, преводи, съдържание, SEO, мобилен каталог, производителност и нови функции – от командния ред, в CI и в администрацията, с обхват, напредък, прекратяване, история, сравнение, филтри и износ. Само чете.",
@@ -4526,7 +4526,12 @@
     "tools/c20/quality.sh",
     "tools/c20/cms-e2e.sh",
     "tools/c20/cms-seed.mjs",
-    "scripts/quality/extensions/data-coverage.mjs"
+    "scripts/quality/extensions/data-coverage.mjs",
+    "tools/c20/t08-releases.sh",
+    "tools/c20/t08-content.mjs",
+    "tools/c20/t08-check.mjs",
+    "tools/c20/e2e/t08-releases.mjs",
+    "src/scripts/gone.ts"
    ],
    "criteria": [
     {
@@ -4869,6 +4874,28 @@
       "src/lib/swap/swaps.json"
      ],
      "required": true
+    },
+    {
+     "id": "T08-releases",
+     "title": "T08: две издания през истинското публикуване (нова, редактирана, спряна рецепта), счупено публикуване и повреден манифест; после посетител със запазени рецепти в трите браузъра",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/t08-releases.sh all",
+     "expected": "всички сверки PASS и 7/7 във всеки браузър, код 0",
+     "inputs": [
+      "tools/c20/t08-releases.sh",
+      "tools/c20/t08-content.mjs",
+      "tools/c20/t08-check.mjs",
+      "tools/c20/e2e/t08-releases.mjs",
+      "src/scripts/gone.ts",
+      "src/views/FavoritesPage.astro",
+      "src/scripts/home-resume.ts",
+      "src/scripts/diary-page.ts",
+      "src/scripts/shopping-page.ts",
+      "cms/lib/publish.mjs",
+      "scripts/mobile/check-export.mjs",
+      "apps/mobile/src/core/contract.ts"
+     ],
+     "required": true
     }
    ],
    "blocker": null,
@@ -4969,9 +4996,11 @@
   {
    "id": "T08",
    "text": "В изолиран каталог добави, редактирай и отпубликувай рецепта между версии A и B. Свери индекса, картите, сезонните секции, сайт, мобилен пакет, любими и F20. Повреди копие на манифеста. Последната валидна версия трябва да остане използваема.",
-   "status": "NOT_RUN",
-   "reason": "още не е изпълнен",
-   "tests": []
+   "status": "PASS",
+   "reason": "Две издания през cms/cli.mjs build в отделен том: индекси, двете карти, сезони, карта на сайта, мобилен каталог и F20 следват промените; провалено публикуване оставя B; повреден манифест се отказва от кода на приложението. Смяната на каталога в самото приложение (сценарий 19 на емулатор) се отчита към F19. WebKit: един провал на „Сготвих“ при първото пускане, 0 от 44 повторения.",
+   "tests": [
+    "T08-releases"
+   ]
   },
   {
    "id": "T09",
