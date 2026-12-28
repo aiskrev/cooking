@@ -136,6 +136,8 @@ export function menuFrom(objs: Record<string, Data>, was: Menu = emptyMenu()): M
   for (const [id, d] of Object.entries(objs)) { if (parseKey(id)) out.slots[id] = d as Slot; else if (id.startsWith('sent.')) out.sent[id.slice(5)] = d.mark; }
   return out;
 }
+/** Знаело ли е устройството нещо за този вид от профила – тогава и празното е отговор (изтрито другаде), а не липса на сведения */
+export const heard = (s: State, kind: Kind): boolean => [...Object.keys(s.objs), ...Object.keys(s.mine)].some((k) => k.startsWith(`${kind}/`));
 export const menuDay = (id: string): string => (id.startsWith('sent.') ? id.slice(5) : id).slice(0, 10);
 
 // ---------- последна стъпка ----------

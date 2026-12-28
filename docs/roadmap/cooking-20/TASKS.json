@@ -264,7 +264,7 @@
     "F03",
     "F01"
    ],
-   "status": "PARTIAL",
+   "status": "VERIFIED_LOCAL",
    "publish": "NOT_DEPLOYED",
    "before": "Нямаше седмично меню; маршрутите /bg/sedmichno-menyu/ и /en/weekly-menu/ бяха запазени без страници.",
    "promise": "Посетителят подрежда храненията за седмицата с бутони или влачене, попълва празните места без да нарушава изключенията си, изпраща продуктите в общия списък без дубликати и отпечатва менюто.",
@@ -396,9 +396,11 @@
       "F02-unit",
       "F02-e2e-chromium",
       "F02-e2e-firefox",
-      "F02-e2e-webkit"
-     ],
-     "why": "Локалният запис е проверен. Частта „в профила“ не е направена: сървърът няма място за меню без нова миграция."
+      "F02-e2e-webkit",
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit"
+     ]
     },
     {
      "id": "F02.11",
@@ -510,11 +512,11 @@
      "required": true
     }
    ],
-   "blocker": "Синхронизацията на менюто в профила: сървърът няма място за меню – нужни са нова миграция и API (забранени в тази задача). Менюто се пази само в браузъра (localStorage „week-menu“).",
-   "next": "При разрешена миграция: таблица за меню по потребител и API по образец на shopping_lists.",
+   "blocker": "",
+   "next": "Менюто в приложението – с част 2 на F19. Качване с отделно разрешение.",
    "verified": null,
    "surfaceNotes": {
-    "cms": "Функцията е само в публичния сайт.",
+    "cms": "Без административен екран; при включена синхронизация менюто се пази в профила (F19, миграция 011).",
     "android": "Приложението не се променя.",
     "ios": "Приложението не се променя.",
     "production": "Не е качвано."
@@ -4300,120 +4302,386 @@
     "F04",
     "F17"
    ],
-   "status": "TODO",
+   "status": "PARTIAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "Любимите, дневникът и (само при включен eBag) списъкът се пазеха в профила през отделни маршрути без версии, белези за изтрито и опашка. Менюто, последната стъпка и колекциите от приложението бяха само на устройството; приложението няма вход.",
+   "promise": "Влезлият избира по категории какво да се пази и в профила, вижда преглед преди първото включване и работи без връзка; промените от две устройства се събират, без да се губи бележка и без да възкръсва изтрито. Клиентът в приложението е част 2.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "PASS",
     "android": "NOT_RUN",
     "ios": "NOT_RUN",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "docs/roadmap/cooking-20/SYNC_BG.md",
+    "cms/migrations/011_sync.sql",
+    "cms/rollback/011_sync.md",
+    "cms/lib/sync.mjs",
+    "cms/lib/devices.mjs",
+    "cms/routes/sync.mjs",
+    "cms/routes/account.mjs",
+    "cms/lib/members.mjs",
+    "cms/lib/diary.mjs",
+    "cms/lib/backup.mjs",
+    "src/lib/sync/core.ts",
+    "src/scripts/sync-run.ts",
+    "src/scripts/sync-diary.ts",
+    "src/scripts/sync-panel.ts",
+    "src/scripts/sync-flag.ts",
+    "src/scripts/shopping-store.ts",
+    "src/scripts/account.ts",
+    "src/scripts/header-account.ts",
+    "src/scripts/community.ts",
+    "src/scripts/diary-page.ts",
+    "src/scripts/keep.ts",
+    "src/lib/cook/session.ts",
+    "src/components/SyncPanel.astro",
+    "src/views/ProfilePage.astro",
+    "src/views/DiaryPage.astro",
+    "src/views/FavoritesPage.astro",
+    "src/views/PrivacyPage.astro",
+    "src/i18n/features/sync.ts",
+    "src/styles/sync.css",
+    "src/lib/consent/inventory.ts"
+   ],
    "criteria": [
     {
      "id": "F19.01",
      "text": "Това е разширение на сегашната локална мобилна версия.",
-     "tests": []
+     "tests": [
+      "F19-unit",
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit"
+     ]
     },
     {
      "id": "F19.02",
      "text": "Преди разработката документирай текущата схема на уеб профилите, сесиите, CMS API, shopping-store, мобилния SQLite и миграциите.",
-     "tests": []
+     "tests": [],
+     "why": "Документ: SYNC_BG.md, раздел 1 (профили, сесии, CMS API, списък, мобилен SQLite, миграции)."
     },
     {
      "id": "F19.03",
      "text": "Не въвеждай задължителен вход.",
-     "tests": []
+     "tests": [
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit"
+     ]
     },
     {
      "id": "F19.04",
      "text": "Не синхронизирай лични данни през публичния /mobile/v1, sitemap или статичен CDN.",
-     "tests": []
+     "tests": [
+      "F19-unit",
+      "F19-cms"
+     ]
     },
     {
      "id": "F19.05",
      "text": "Създай изолиран, версиониран частен API и реални клиенти за web и Expo.",
-     "tests": []
+     "tests": [
+      "F19-cms",
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit"
+     ],
+     "why": "Частният API и уеб клиентът са готови; клиентът за Expo липсва (част 2)."
     },
     {
      "id": "F19.06",
      "text": "Използвай установените механизми за удостоверяване на проекта и подходящо защитено съхранение.",
-     "tests": []
+     "tests": [
+      "F19-cms",
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit"
+     ],
+     "why": "Сървър и уеб: сесия и CSRF, код на устройство само като хеш, със срок и отмяна. Защитеното хранилище на телефона е за част 2."
     },
     {
      "id": "F19.07",
      "text": "Разделяй потребителите при всяка операция.",
-     "tests": []
+     "tests": [
+      "F19-cms",
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit",
+      "T07-e2e-chromium",
+      "T07-e2e-firefox",
+      "T07-e2e-webkit"
+     ]
     },
     {
      "id": "F19.08",
      "text": "Добави видим избор какво да се синхронизира — любими, колекции, списък, меню, история, бележки и последна стъпка.",
-     "tests": []
+     "tests": [
+      "F19-unit",
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit"
+     ]
     },
     {
      "id": "F19.09",
      "text": "Снимките са отделен изричен избор.",
-     "tests": []
+     "tests": [
+      "F19-unit",
+      "F19-cms",
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit"
+     ]
     },
     {
      "id": "F19.10",
      "text": "При първо включване покажи преглед на локалните и отдалечените записи, без тихо презаписване.",
-     "tests": []
+     "tests": [
+      "F19-unit",
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit"
+     ]
     },
     {
      "id": "F19.11",
      "text": "Поддържай стабилни идентификатори, версии, повторяеми заявки без дублиране, офлайн опашка, ограничени повторения, конфликти, записи за изтрити елементи и синхронизиране след дълго отсъствие.",
-     "tests": []
+     "tests": [
+      "F19-unit",
+      "F19-cms",
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit",
+      "T07-e2e-chromium",
+      "T07-e2e-firefox",
+      "T07-e2e-webkit"
+     ]
     },
     {
      "id": "F19.12",
      "text": "Не губи едновременно редактирани бележки.",
-     "tests": []
+     "tests": [
+      "F19-unit",
+      "F19-cms",
+      "T07-e2e-chromium",
+      "T07-e2e-firefox",
+      "T07-e2e-webkit"
+     ]
     },
     {
      "id": "F19.13",
      "text": "Не дублирай аларми на два телефона.",
-     "tests": []
+     "tests": [
+      "F19-unit",
+      "F19-cms",
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit"
+     ],
+     "why": "Проверено между два браузъра и на сървъра; два телефона – след част 2."
     },
     {
      "id": "F19.14",
      "text": "При изход спри опашката и изолирай частните данни.",
-     "tests": []
+     "tests": [
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit",
+      "T07-e2e-chromium",
+      "T07-e2e-firefox",
+      "T07-e2e-webkit"
+     ]
     },
     {
      "id": "F19.15",
      "text": "Подготви миграция, резервно копие, rollback и съвместимост със старата локална версия.",
-     "tests": []
+     "tests": [
+      "F19-cms",
+      "F19-unit"
+     ]
     },
     {
      "id": "F19.16",
      "text": "Използвай два собствени тестови профила и две изолирани клиентски среди.",
-     "tests": []
+     "tests": [
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit",
+      "T07-e2e-chromium",
+      "T07-e2e-firefox",
+      "T07-e2e-webkit"
+     ]
     },
     {
      "id": "F19.17",
      "text": "Провери web → Android, Android → web, iOS при наличност, едновременна офлайн промяна, изтриване, изтекла сесия, прекъсната заявка и забрана за достъп през друг тестов акаунт.",
-     "tests": []
+     "tests": [
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit",
+      "T07-e2e-chromium",
+      "T07-e2e-firefox",
+      "T07-e2e-webkit"
+     ],
+     "why": "Едновременна промяна без връзка, изтриване, изтекла сесия, прекъсната заявка и чужд профил са проверени уеб ↔ уеб. Уеб → Android, Android → уеб и iOS не са: клиентът в приложението липсва."
     },
     {
      "id": "F19.18",
      "text": "Преди публично включване подготви актуализации на поверителността, store декларациите и управлението на акаунт.",
-     "tests": []
+     "tests": [
+      "F19-unit",
+      "F19-e2e-chromium",
+      "F19-e2e-firefox",
+      "F19-e2e-webkit"
+     ],
+     "why": "Политиката (BG и EN) и списъкът с устройства са готови; store декларациите са проект в SYNC_BG.md, раздел 9, без подаване."
     },
     {
      "id": "F19.19",
      "text": "Не заявявай завършена междуплатформена синхронизация само с API тестове.",
-     "tests": []
+     "tests": [],
+     "why": "Не се заявява: статусът е PARTIAL, android и ios са NOT_RUN."
     }
    ],
-   "tests": [],
-   "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "tests": [
+    {
+     "id": "F19-unit",
+     "title": "Чиста логика: чакащи промени, повторен пакет, конфликти, изтрито, пълно сравнение, меню, последна стъпка; няма лични данни в публичните файлове",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/sync.test.mjs tests/cook-session.test.mjs tests/shopping-merge.test.mjs tests/consent-inventory.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "tests/sync.test.mjs",
+      "tests/cook-session.test.mjs",
+      "tests/shopping-merge.test.mjs",
+      "tests/consent-inventory.test.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F19-cms",
+     "title": "CMS: собственик на всяка граница, CSRF, кодове на устройства, повторения, конфликти, изтрито, курсор, лимити, износ, журнал, миграция 011 и връщане назад",
+     "kind": "cms",
+     "cmd": "CMS_TEST_IMAGE=recipes-cms:lenta-kuhni bash tools/run-cms-tests.sh cms/test/sync.test.mjs cms/test/diary.test.mjs",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "cms/test/sync.test.mjs",
+      "cms/test/diary.test.mjs",
+      "cms/test/helpers.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F19-e2e-chromium",
+     "title": "Два измислени профила, две среди, истинската администрация в chromium: 20 стъпки",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f19-account.sh f19-sync chromium",
+     "expected": "20/20, код 0",
+     "inputs": [
+      "tools/c20/e2e/f19-sync.mjs",
+      "tools/c20/e2e/f19-lib.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "tools/c20/f19-account.sh",
+      "tools/c20/f17-seed.mjs",
+      "tools/c20/f17-proxy.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F19-e2e-firefox",
+     "title": "Два измислени профила, две среди, истинската администрация в firefox: 20 стъпки",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f19-account.sh f19-sync firefox",
+     "expected": "20/20, код 0",
+     "inputs": [
+      "tools/c20/e2e/f19-sync.mjs",
+      "tools/c20/e2e/f19-lib.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "tools/c20/f19-account.sh",
+      "tools/c20/f17-seed.mjs",
+      "tools/c20/f17-proxy.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F19-e2e-webkit",
+     "title": "Два измислени профила, две среди, истинската администрация в webkit: 20 стъпки",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f19-account.sh f19-sync webkit",
+     "expected": "20/20, код 0",
+     "inputs": [
+      "tools/c20/e2e/f19-sync.mjs",
+      "tools/c20/e2e/f19-lib.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "tools/c20/f19-account.sh",
+      "tools/c20/f17-seed.mjs",
+      "tools/c20/f17-proxy.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "T07-e2e-chromium",
+     "title": "T07 уеб ↔ уеб: списък и бележка без интернет, обратен ред, повторени заявки в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f19-account.sh t07-two-clients chromium",
+     "expected": "8/8, код 0",
+     "inputs": [
+      "tools/c20/e2e/t07-two-clients.mjs",
+      "tools/c20/e2e/f19-lib.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "tools/c20/f19-account.sh",
+      "tools/c20/f17-seed.mjs",
+      "tools/c20/f17-proxy.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "T07-e2e-firefox",
+     "title": "T07 уеб ↔ уеб: списък и бележка без интернет, обратен ред, повторени заявки в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f19-account.sh t07-two-clients firefox",
+     "expected": "8/8, код 0",
+     "inputs": [
+      "tools/c20/e2e/t07-two-clients.mjs",
+      "tools/c20/e2e/f19-lib.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "tools/c20/f19-account.sh",
+      "tools/c20/f17-seed.mjs",
+      "tools/c20/f17-proxy.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "T07-e2e-webkit",
+     "title": "T07 уеб ↔ уеб: списък и бележка без интернет, обратен ред, повторени заявки в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f19-account.sh t07-two-clients webkit",
+     "expected": "8/8, код 0",
+     "inputs": [
+      "tools/c20/e2e/t07-two-clients.mjs",
+      "tools/c20/e2e/f19-lib.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "tools/c20/f19-account.sh",
+      "tools/c20/f17-seed.mjs",
+      "tools/c20/f17-proxy.mjs"
+     ],
+     "required": true
+    }
+   ],
+   "blocker": "Клиентът в приложението (Expo) не е направен: без него няма уеб ↔ Android и iOS. За защитено пазене на кода е нужна библиотека (expo-secure-store) – решение на част 2.",
+   "next": "Част 2: клиент в apps/mobile по SYNC_BG.md, раздел 10; после T07 уеб ↔ Android. Собственикът преглежда текста в политиката и проекта за store декларациите.",
+   "verified": null,
+   "surfaceNotes": {
+    "web-bg": "проверено уеб ↔ уеб в две отделни браузърни среди",
+    "web-en": "разделът в профила и текстовете; логиката е същата",
+    "cms": "миграция 011 и частен API /api/account/sync/v1; без нов административен екран",
+    "android": "клиентът в Expo е част 2 – договорът е в SYNC_BG.md, раздел 10; входът с код на устройство е проверен само откъм сървъра",
+    "ios": "както Android; няма физически iPhone",
+    "production": "качване само с отделно разрешение; миграция 011 се прилага при старт – преди това резервно копие"
+   }
   },
   {
    "id": "F20",
@@ -4882,9 +5150,13 @@
   {
    "id": "T07",
    "text": "Два тестови клиента сменят списък и бележка без интернет. Върни връзката в обратен ред, повтори заявките и провери за загуба, дубликат, възстановен изтрит запис и видимост за чужд профил.",
-   "status": "NOT_RUN",
-   "reason": "още не е изпълнен",
-   "tests": []
+   "status": "PASS",
+   "reason": "Проверено само уеб ↔ уеб: две отделни браузърни среди и истинският сървър. Без загуба и дубликат; двете бележки са запазени; изтритият запис не се връща; чуждият профил не вижда нищо. С приложението (уеб ↔ Android, iOS) не е изпълнено – клиентът му е част 2 на F19.",
+   "tests": [
+    "T07-e2e-chromium",
+    "T07-e2e-firefox",
+    "T07-e2e-webkit"
+   ]
   },
   {
    "id": "T08",

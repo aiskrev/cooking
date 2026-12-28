@@ -2,7 +2,7 @@ import { texts } from './text';
 export const tMenu = texts({
   bg: {
     'title': 'Седмично меню', 'description': 'Подредете храненията за седмицата, изпратете продуктите в списъка за пазаруване и отпечатайте менюто.',
-    'lead': 'Подредете какво ще се готви през седмицата. Менюто се пази само в този браузър.', 'noscript': 'За менюто е нужен JavaScript.',
+    'lead': 'Подредете какво ще се готви през седмицата. Менюто се пази в този браузър, а при включена синхронизация – и в профила Ви.', 'noscript': 'За менюто е нужен JavaScript.',
     'link.home': 'Подредете седмично меню', 'link.favorites': 'Към седмичното меню', 'link.shopping': 'Към седмичното меню',
     'week.prev': 'Предишна седмица', 'week.next': 'Следваща седмица', 'week.this': 'Тази седмица', 'week.of': '{from} – {to}', 'start': 'Седмицата започва в',
     'view': 'Изглед', 'view.week': 'Седмица', 'view.day': 'По дни', 'day.pick': 'Ден', 'today': 'днес',
@@ -46,7 +46,7 @@ export const tMenu = texts({
   },
   en: {
     'title': 'Weekly menu', 'description': 'Arrange the meals for the week, send the ingredients to your shopping list and print the menu.',
-    'lead': 'Arrange what you will cook this week. The menu is kept only in this browser.', 'noscript': 'The menu needs JavaScript.',
+    'lead': 'Arrange what you will cook this week. The menu is kept in this browser and, if you turn on sync, in your account too.', 'noscript': 'The menu needs JavaScript.',
     'link.home': 'Plan a weekly menu', 'link.favorites': 'Go to the weekly menu', 'link.shopping': 'Go to the weekly menu',
     'week.prev': 'Previous week', 'week.next': 'Next week', 'week.this': 'This week', 'week.of': '{from} – {to}', 'start': 'The week starts on',
     'view': 'View', 'view.week': 'Week', 'view.day': 'By day', 'day.pick': 'Day', 'today': 'today',

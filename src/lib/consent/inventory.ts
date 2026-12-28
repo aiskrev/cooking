@@ -55,7 +55,7 @@ export const inventory: StorageItem[] = [
   },
   {
     name: 'cook-session:*', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
-    purpose: { bg: 'Помни докъде сте стигнали в режим „готвене“: стъпка, порции, отметнати продукти и таймери. Отделен запис за всяка рецепта; ако сте влезли в профил, името съдържа номера му.', en: 'Remembers where you are in cooking mode: step, servings, ticked ingredients and timers. One entry per recipe; if you are signed in, the name contains your account number.' },
+    purpose: { bg: 'Помни докъде сте стигнали в режим „готвене“: стъпка, порции, отметнати продукти и таймери. Към профила се изпраща само ако включите синхронизацията, и то без таймерите. Отделен запис за всяка рецепта; ако сте влезли в профил, името съдържа номера му.', en: 'Remembers where you are in cooking mode: step, servings, ticked ingredients and timers. It is sent to your account only if you turn on sync, and without the timers. One entry per recipe; if you are signed in, the name contains your account number.' },
     duration: { bg: 'До „Завърши“, най-много 30 дни от последната промяна', en: 'Until you select “Finish”, at most 30 days after the last change' },
     when: { bg: 'Когато отворите режим „готвене“ в рецепта', en: 'When you open cooking mode in a recipe' },
   },
@@ -91,7 +91,7 @@ export const inventory: StorageItem[] = [
   },
   {
     name: 'week-menu', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
-    purpose: { bg: 'Вашето седмично меню: кои рецепти, за кой ден и хранене и за колко души.', en: 'Your weekly menu: which recipes, for which day and meal, and for how many people.' },
+    purpose: { bg: 'Вашето седмично меню: кои рецепти, за кой ден и хранене и за колко души. Изпраща се към профила Ви само ако включите синхронизацията.', en: 'Your weekly menu: which recipes, for which day and meal, and for how many people. It is sent to your account only if you turn on sync.' },
     duration: { bg: 'Дните, по-стари от 120 дни, се махат; иначе докато изтриете данните в браузъра', en: 'Days older than 120 days are removed; otherwise until you clear the browser data' },
     when: { bg: 'Когато добавите или промените нещо в менюто', en: 'When you add or change something in the menu' },
   },

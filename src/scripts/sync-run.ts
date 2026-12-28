@@ -1,7 +1,7 @@
 // F19: синхронизацията на този браузър с профила. Зарежда се само когато човекът я е включил (header-account.ts) или от страницата на профила.
 // Менюто, списъкът и започнатото готвене си остават в старите си записи и страниците им не знаят за нея; тук се сравнява какво е
 // променено, праща се и се прилага полученото. Чистата логика е в src/lib/sync/core.ts, протоколът – в SYNC_BG.md.
-import { absorb, change, compare, diff, emptyState, finishFull, keepKinds, kindsOf, keyOf, lastOf, menuDay, menuFrom, menuObjects, nextBatch, pending, readState, running, same, sessionFrom, settle, view, waitFor,
+import { absorb, change, compare, diff, emptyState, finishFull, heard, keepKinds, kindsOf, keyOf, lastOf, menuDay, menuFrom, menuObjects, nextBatch, pending, readState, running, same, sessionFrom, settle, view, waitFor,
   type Category, type Change, type Count, type Data, type Kind, type Result, type State } from '../lib/sync/core';
 import { newId } from '../lib/diary/model';
 import { parseSession, type CookSession } from '../lib/cook/session';
@@ -53,7 +53,7 @@ export function collect(): void {
     let out = s;
     if (f.on.includes('menu') && keepGet('week-menu') !== undefined) {
       const { menu, damaged } = loadMenu(), t = now();
-      if (!damaged) out = diff(out, 'menu', menuObjects(menu), () => t, oldDay());
+      if (!damaged) out = diff(out, 'menu', menuObjects(menu), () => (s.seq || s.cursor ? t : 1), oldDay()); // без сведения от профила (повредено състояние) неговото е по-ново
     }
     if (f.on.includes('last')) {
       const all = sessions(f.u), t = now();
@@ -65,26 +65,42 @@ export function collect(): void {
 }
 
 // ---------- от състоянието към браузъра ----------
-function apply(f: SyncFlag): void {
-  collect(); // каквото е променено, докато чакахме, първо влиза в състоянието – иначе щеше да бъде презаписано
-  const s = load(f.u);
+/** Последните стъпки от профила; местният таймер остава, а чужд не идва */
+function writeLast(u: number, s: State, objs: Record<string, Data>): boolean {
+  const here = sessions(u);
+  let good = true;
+  for (const [id, d] of Object.entries(objs)) {
+    if (here[id] && same(lastOf(here[id]), d)) continue;
+    const next = parseSession(sessionFrom(id, d, s.mine[keyOf('last', id)]?.at ?? s.objs[keyOf('last', id)]?.at ?? now(), here[id] ?? null), id, now());
+    if (next) { good = keepSet('cook-session', `u${u}:${id}`, next) && good; tell(`cook-session:u${u}:${id}`); }
+  }
+  return good;
+}
+function show(f: SyncFlag, was: State, s: State): boolean {
+  let good = true;
+  if (f.on.includes('menu') && (heard(was, 'menu') || heard(s, 'menu'))) {
+    const { menu, damaged } = loadMenu(), old = oldDay();
+    const next = menuFrom(Object.fromEntries(Object.entries(view(s, 'menu')).filter(([id]) => !old(id))), menu);
+    if (!damaged && !same(menuObjects(next), menuObjects(menu))) { good = saveMenu(next); tell('week-menu'); }
+  }
+  if (f.on.includes('last')) {
+    const objs = view(s, 'last');
+    good = writeLast(f.u, s, objs) && good;
+    for (const [id, x] of Object.entries(sessions(f.u))) if (!objs[id] && !running(x.timers, now())) { keepDel('cook-session', `u${f.u}:${id}`); tell(`cook-session:u${f.u}:${id}`); }
+  }
+  return good;
+}
+/**
+ * Полученото от профила се прилага наведнъж, без изчакване по средата: първо се прибира каквото човекът е променил дотук, после се
+ * записва в браузъра и накрая – в състоянието. Обратният ред е опасен: състояние, което е пред браузъра, изглежда като
+ * изтриване тук и би махнало полученото от профила. Така прекъсване по средата най-много повтаря нещо вече известно.
+ */
+function commit(f: SyncFlag, fn: (s: State) => State): void {
+  collect();
+  const was = load(f.u), next = fn(was);
   applying = true;
-  try {
-    if (f.on.includes('menu')) {
-      const { menu, damaged } = loadMenu(), objs = view(s, 'menu'), old = oldDay();
-      const next = menuFrom(Object.fromEntries(Object.entries(objs).filter(([id]) => !old(id))), menu);
-      if (!damaged && Object.keys(objs).length && !same(menuObjects(next), menuObjects(menu))) { stored = saveMenu(next) && stored; tell('week-menu'); }
-    }
-    if (f.on.includes('last')) {
-      const here = sessions(f.u), objs = view(s, 'last');
-      for (const [id, d] of Object.entries(objs)) {
-        if (here[id] && same(lastOf(here[id]), d)) continue;
-        const next = parseSession(sessionFrom(id, d, s.mine[keyOf('last', id)]?.at ?? s.objs[keyOf('last', id)]?.at ?? now(), here[id] ?? null), id, now());
-        if (next) { keepSet('cook-session', `u${f.u}:${id}`, next); tell(`cook-session:u${f.u}:${id}`); }
-      }
-      for (const [id, x] of Object.entries(here)) if (!objs[id] && !running(x.timers, now())) { keepDel('cook-session', `u${f.u}:${id}`); tell(`cook-session:u${f.u}:${id}`); }
-    }
-  } finally { applying = false; }
+  try { if (!show(f, was, next)) throw new Stop('storage'); } finally { applying = false; }
+  if (next !== was) stored = keepSet('profile-sync-data', String(f.u), next);
 }
 
 // ---------- мрежа ----------
@@ -101,7 +117,7 @@ async function push(f: SyncFlag): Promise<'limit' | 'invalid' | undefined> {
     if (!s.send.length) return problem;
     const r = await api<{ now: number; results: Result[] }>(`${V}/ops`, 'POST', { owner: f.u, ops: s.send });
     still();
-    mutate(f.u, (x) => { const d = settle(x, r.results, now()); problem ??= d.problem; return { ...d.state, skew: r.now - now() }; });
+    commit(f, (x) => { const d = settle(x, r.results, now()); problem ??= d.problem; return { ...d.state, skew: r.now - now() }; });
     if (r.results.some((x) => x.status === 'retry')) throw new ApiError('rate', 429, 'rate');
   }
   return problem;
@@ -114,7 +130,7 @@ async function pushPhotos(f: SyncFlag): Promise<'limit' | undefined> {
     const blob = await photoGet(`u${f.u}:${id}`).catch(() => null);
     let drop = !blob, hold = 0;
     if (blob) {
-      try { const r = await api<{ status: string }>(`${V}/photos/${id}`, 'PUT', { owner: f.u, entry: p.entry, data: await toBase64(blob) }); drop = true; if (r.status === 'ok') mutate(f.u, (s) => ({ ...s, objs: { ...s.objs, [keyOf('photo', id)]: { ver: 0, at: now(), data: { entry: p.entry, bytes: blob.size } } } })); }
+      try { const r = await api<{ status: string }>(`${V}/photos/${id}`, 'PUT', { owner: f.u, entry: p.entry, data: await toBase64(blob) }); still(); drop = true; if (r.status === 'ok') mutate(f.u, (s) => ({ ...s, objs: { ...s.objs, [keyOf('photo', id)]: { ver: 0, at: now(), data: { entry: p.entry, bytes: blob.size } } } })); }
       catch (e) { if (!(e instanceof ApiError) || e.code === 'owner' || ![404, 409, 413, 415].includes(e.status)) throw e; if (e.status === 404) drop = true; else { hold = now(); problem = 'limit'; } }
     }
     mutate(f.u, (s) => { const { [id]: _, ...rest } = s.photos; return { ...s, photos: drop ? rest : { ...rest, [id]: { ...p, hold } } }; });
@@ -137,13 +153,14 @@ async function pull(f: SyncFlag): Promise<void> {
     owner(f, p.user); still();
     for (const c of p.changes) if (c.deleted) seen.delete(keyOf(c.kind, c.id)); else seen.add(keyOf(c.kind, c.id));
     cursor = p.cursor;
-    mutate(f.u, (s) => { const next = absorb(s, p.changes); return p.more ? next : { ...(full ? finishFull(next, seen) : next), cursor, seq: p.seq, skew: p.now - now() }; });
+    commit(f, (s) => { const next = absorb(s, p.changes); return p.more ? next : { ...(full ? finishFull(next, seen) : next), cursor, seq: p.seq, skew: p.now - now() }; });
     if (!p.more) return;
   }
 }
 const list = (f: SyncFlag, looking = false): Transport => {
   const get = async (): Promise<Remote> => { const p = await api<Page>(`${V}/changes?kinds=list`), c = p.changes[0]; owner(f, p.user); if (!looking) still(); return { rev: c?.ver ?? 0, entries: c?.data?.entries ?? [], extra: c?.data?.extra }; };
   return { get, async put(r) {
+    still(); // след изход списъкът тук е празен: празното не бива да стигне до профила като изтриване
     const res = (await api<{ results: Result[] }>(`${V}/ops`, 'POST', { owner: f.u, ops: [{ key: newId(), op: 'put', kind: 'list', id: 'main', base: r.rev, at: now(), data: { entries: r.entries, extra: r.extra } }] })).results[0]!;
     if (res.status === 'conflict') throw new ApiError('stale', 409, 'stale');
     if (res.status !== 'ok' && res.status !== 'same') throw new Stop('limit');
@@ -174,7 +191,6 @@ async function once(): Promise<void> {
   if (f.on.includes('list')) { applying = true; try { const r = await syncShopping(list(f)); if (r === 'off') throw new Stop('signin'); if (r.changed) for (const k of ['shopping-list', 'shopping-checked', 'shopping-extra']) tell(k); } finally { applying = false; } }
   const latest = syncFlag();
   if (!latest?.ok || latest.u !== f.u) throw new Stop('off');
-  apply(latest);
   mutate(f.u, (s) => ({ ...s, done: now(), fail: { n: 0, next: 0 } }));
   changed();
   say(!stored ? 'storage' : a || b ? 'limit' : 'done');
@@ -324,13 +340,16 @@ export async function enable(p: Preview, on: Category[], prefer: 'profile' | 'br
   const u = p.user, was = syncFlag();
   if (was?.ok && was.u !== u) await isolate();
   const mine = prefer === 'browser', left = load(u), t = now();
+  // махната категория с непратени промени: първо да стигнат до профила, иначе биха се загубили
+  if (pending(left) > pending(keepKinds(left, kindsOf(on)))) throw new Stop('wait');
   applying = true;
   try {
-    let s = keepKinds({ ...p.remote, mine: left.mine, send: left.send, photos: left.photos }, kindsOf(on));
+    let s = keepKinds({ ...p.remote, mine: left.mine, send: left.send, photos: left.photos, skew: left.send.length ? left.skew : p.remote.skew }, kindsOf(on));
     if (on.includes('menu')) {
       const { menu, damaged } = loadMenu(), there = view(s, 'menu'), here = keepGet('week-menu') === undefined || damaged ? {} : menuObjects(menu);
       if (!saveMenu(menuFrom(mine ? { ...there, ...here } : { ...here, ...there }, menu))) throw new Stop('storage');
     }
+    if (on.includes('last')) { const there = view(s, 'last'), here = sessions(u); if (!writeLast(u, s, mine ? Object.fromEntries(Object.entries(there).filter(([id]) => !here[id])) : there)) throw new Stop('storage'); }
     if (on.includes('list')) {
       const at = new Map(p.list.entries.map((e) => [idOf(e), e]));
       if (!(was?.ok && was.on.includes('list'))) { keepDel('shopping-sync'); saveEntries(loadEntries().map((e) => { const r = at.get(idOf(e)); return r && !same(bare(localList().find((x) => idOf(x) === idOf(e)) ?? e), bare(r)) ? { ...e, at: mine ? t : 0 } : e; })); }

@@ -121,3 +121,9 @@ test('кодът на синхронизацията не влиза в обик
   const heavy = /^\s*import (?!type)[^;]*['"][^'"]*\/(sync-run|sync-panel|sync-diary)(\.ts)?['"]/m;
   for (const f of files) if (!/sync-(run|panel|diary)\.ts$/.test(f)) assert.ok(!heavy.test(fs.readFileSync(path.join(dir, f), 'utf8')), `${f} внася направо кода на синхронизацията`);
 });
+
+test('празен отговор от профила: различава се „изтрито другаде“ от „нищо не се знае“', () => {
+  assert.equal(S.heard(S.emptyState(), 'menu'), false);
+  assert.equal(S.heard(known({ 'menu/a': { ver: 3, at: 1, data: null } }), 'menu'), true);
+  assert.equal(S.heard(known({ 'last/a': { ver: 3, at: 1, data: null } }), 'menu'), false);
+});
