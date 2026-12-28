@@ -2610,7 +2610,8 @@
     "scripts/quality/extensions/regions.mjs",
     "src/views/CategoriesPage.astro",
     "src/views/WorldMapPage.astro",
-    "tools/c20/content-set.json"
+    "tools/c20/content-set.json",
+    "tools/c20/e2e/t06-maps.mjs"
    ],
    "criteria": [
     {
@@ -2818,6 +2819,60 @@
       "tools/c20/e2e/f12-regions-cms.mjs",
       "cms/routes/regions.mjs",
       "cms/lib/regions-store.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "T06-e2e-chromium",
+     "title": "T06: област → кухня → случайна рецепта → дневник само с клавиатура в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f12-states.sh chromium t06-maps",
+     "expected": "4/4, код 0",
+     "inputs": [
+      "tools/c20/e2e/t06-maps.mjs",
+      "tools/c20/f12-states.sh",
+      "tools/c20/f12-fixture.mjs",
+      "src/lib/bulgaria/core.ts",
+      "src/lib/worldmap/core.ts",
+      "src/views/BulgariaMapPage.astro",
+      "src/scripts/diary-quick.ts",
+      "src/scripts/diary-page.ts"
+     ],
+     "required": true
+    },
+    {
+     "id": "T06-e2e-firefox",
+     "title": "T06: област → кухня → случайна рецепта → дневник само с клавиатура в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f12-states.sh firefox t06-maps",
+     "expected": "4/4, код 0",
+     "inputs": [
+      "tools/c20/e2e/t06-maps.mjs",
+      "tools/c20/f12-states.sh",
+      "tools/c20/f12-fixture.mjs",
+      "src/lib/bulgaria/core.ts",
+      "src/lib/worldmap/core.ts",
+      "src/views/BulgariaMapPage.astro",
+      "src/scripts/diary-quick.ts",
+      "src/scripts/diary-page.ts"
+     ],
+     "required": true
+    },
+    {
+     "id": "T06-e2e-webkit",
+     "title": "T06: област → кухня → случайна рецепта → дневник само с клавиатура в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f12-states.sh webkit t06-maps",
+     "expected": "4/4, код 0",
+     "inputs": [
+      "tools/c20/e2e/t06-maps.mjs",
+      "tools/c20/f12-states.sh",
+      "tools/c20/f12-fixture.mjs",
+      "src/lib/bulgaria/core.ts",
+      "src/lib/worldmap/core.ts",
+      "src/views/BulgariaMapPage.astro",
+      "src/scripts/diary-quick.ts",
+      "src/scripts/diary-page.ts"
      ],
      "required": true
     }
@@ -4470,7 +4525,8 @@
     "package.json",
     "tools/c20/quality.sh",
     "tools/c20/cms-e2e.sh",
-    "tools/c20/cms-seed.mjs"
+    "tools/c20/cms-seed.mjs",
+    "scripts/quality/extensions/data-coverage.mjs"
    ],
    "criteria": [
     {
@@ -4567,7 +4623,8 @@
      "id": "F20.12",
      "text": "Нови функции — покритие на хранителни данни, източници, валидност на цените, регионални връзки, замени, празни колекции и статус на тестовете.",
      "tests": [
-      "F20-unit"
+      "F20-unit",
+      "F20-coverage"
      ]
     },
     {
@@ -4688,7 +4745,8 @@
       "scripts/quality/checks/seo.mjs",
       "scripts/quality/checks/mobile.mjs",
       "scripts/quality/checks/performance.mjs",
-      "scripts/quality/checks/features.mjs"
+      "scripts/quality/checks/features.mjs",
+      "scripts/quality/extensions/data-coverage.mjs"
      ],
      "required": true
     },
@@ -4793,10 +4851,28 @@
       "scripts/roadmap/check.mjs"
      ],
      "required": true
+    },
+    {
+     "id": "F20-coverage",
+     "title": "Покритие на новите данни върху всички публикувани рецепти",
+     "kind": "content",
+     "cmd": "bash tools/c20/quality.sh --full-content --modules features --quiet --fail-on error",
+     "expected": "няма грешки в данните, код 0",
+     "inputs": [
+      "scripts/quality/extensions/data-coverage.mjs",
+      "scripts/quality/extensions/regions.mjs",
+      "scripts/quality/extensions/seasons.mjs",
+      "scripts/quality/extensions/worldmap.mjs",
+      "scripts/quality/checks/features.mjs",
+      "src/lib/nutrition/map.json",
+      "src/lib/nutrition/foods.json",
+      "src/lib/swap/swaps.json"
+     ],
+     "required": true
     }
    ],
-   "blocker": "F20.12: покритието на хранителни данни, източници, цени, региони и замени чака F05, F08, F09, F12, F13 и F16. Точката за включване работи и е проверена; дотогава проверките стоят „пропуснато“ с причина.",
-   "next": "Всяка от тези функции добавя файл в scripts/quality/extensions/ с registerCoverage(); после F20.12 се проверява с истинските данни.",
+   "blocker": null,
+   "next": "Измереното покритие (547 публикувани): хранителна оценка 21, източник или проба 61, заместител 395, потвърдена област 0 от 130 български; цените са само в браузъра на посетителя.",
    "verified": {
     "base": "cb752b32",
     "utc": "2026-12-26"
@@ -4875,9 +4951,13 @@
   {
    "id": "T06",
    "text": "Избери регион от България, после кухня от картата на света. Свери броя с реалните списъци, отвори случайна рецепта, запиши в дневника и провери достъпността без мишка.",
-   "status": "NOT_RUN",
-   "reason": "още не е изпълнен",
-   "tests": []
+   "status": "PASS",
+   "reason": "Област с тестови потвърждения → кухня „Френска“ (броят съвпада със списъка и с филтрите в търсенето) → случайна рецепта → „Сготвих“ → запис в дневника; само с Tab и Enter, axe без сериозни нарушения на петте страници. В истинските данни още няма потвърдени области.",
+   "tests": [
+    "T06-e2e-chromium",
+    "T06-e2e-firefox",
+    "T06-e2e-webkit"
+   ]
   },
   {
    "id": "T07",

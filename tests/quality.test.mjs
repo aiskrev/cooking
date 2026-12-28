@@ -80,9 +80,13 @@ test('разширения: нова проверка и покритие се �
   assert.throws(() => registerCheck({ ...base, module: 'nyama' }), /непознат модул/); assert.throws(() => registerCheck({ ...base, id: 'recipes-times' }), /вече е регистрирана/);
   t.after(registerCheck(base));
   const before = await run(dir, { modules: ['features'] }); assert.equal(before.issues.filter((i) => i.code === 'probe').length, 2);
-  assert.equal(before.coverage.find((c) => c.id === 'features-nutrition').status, 'skipped');
-  t.after(registerCoverage({ id: 'nutrition', items: (ctx) => ctx.published().map(({ slug }, i) => ({ slug, ok: !i, reason: 'няма данни (проба)' })) }));
-  const after = await run(dir, { modules: ['features'] }); assert.equal(after.issues.filter((i) => i.code === 'nutrition-coverage').length, 1); assert.deepEqual(after.metrics.coverage.nutrition, { ok: 1, all: 2 });
+  assert.throws(() => registerCoverage({ id: 'nutrition', items: () => [] }), /вече е регистрирано/); assert.throws(() => registerCoverage({ id: 'x' }), /нужни са/);
+  assert.equal(before.coverage.find((c) => c.id === 'features-prices').status, 'skipped');
+  // всяка непокрита рецепта е точно един ред; покрити + непокрити = публикувани
+  for (const id of ['nutrition', 'sources', 'substitutions']) {
+    const c = before.metrics.coverage[id], open = before.issues.filter((i) => i.code === `${id}-coverage`); console.log(id, JSON.stringify(c), open.map((i) => i.evidence).join(' | '));
+    assert.equal(c.all, 2); assert.equal(open.length, c.all - c.ok, id); assert.equal(new Set(open.map((i) => i.key)).size, open.length);
+  }
   assert.throws(() => makeIssue('x', { module: 'seo', code: 'x', severity: 'error', certainty: 'proven', cause: 'а', evidence: '', expected: 'в', actual: 'г' }), /липсва evidence/);
   assert.equal(listChecks().filter((c) => 'fix' in c).length, 0);
 });

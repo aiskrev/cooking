@@ -1,5 +1,5 @@
 // Нови функции: покритие на данните им, празни колекции и статус на тестовете.
-// Модулите още се правят. Всеки регистрира покритието си с registerCoverage() от файл в scripts/quality/extensions/;
+// Всеки модул регистрира покритието си с registerCoverage() от файл в scripts/quality/extensions/;
 // докато го няма, редът стои „пропуснато“ с причина, а не „наред“.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -8,7 +8,8 @@ export const EXPECTED = {
   nutrition: 'Хранителни данни', sources: 'Източници и произход', prices: 'Валидност на цените', regions: 'Регионални връзки', substitutions: 'Замени',
 };
 const providers = new Map();
-/** { id, title?, items(ctx) → [{ slug, ok, severity?, reason, expected?, actual?, edit? }] } – ok: false е непокрита рецепта; броят идва от списъка */
+/** { id, title?, items(ctx) → [{ slug, ok, severity?, reason, expected?, actual?, edit? }] } – ok: false е непокрита рецепта; броят идва от списъка.
+ *  Вместо списък може { skipped: причина } – когато няма какво да се проверява. */
 export function registerCoverage(p) {
   if (!/^[a-z0-9-]+$/.test(p?.id ?? '') || typeof p.items !== 'function') throw new Error('registerCoverage: нужни са id и items(ctx)');
   if (providers.has(p.id)) throw new Error(`Покритието „${p.id}“ вече е регистрирано`);
@@ -19,6 +20,7 @@ const coverageCheck = (id, title) => ({
   async run(ctx, emit) {
     const p = providers.get(id); if (!p) return { skipped: 'модулът още не е добавен; закача се с registerCoverage()' };
     const list = await p.items(ctx);
+    if (!Array.isArray(list)) return { skipped: list?.skipped || 'модулът не даде списък' }; // неприложимо – с причина
     for (const x of list) if (!x.ok) emit({ code: `${id}-coverage`, severity: x.severity ?? 'info', certainty: 'proven', slug: x.slug ?? '', locus: x.locus, edit: x.edit, cause: `${title}: ${x.reason}`, evidence: x.evidence ?? x.reason, expected: x.expected ?? 'попълнени и проверени данни', actual: x.actual ?? 'няма' });
     ctx.metrics.coverage = { ...ctx.metrics.coverage, [id]: { ok: list.filter((x) => x.ok).length, all: list.length } };
     return { checked: list.length };
