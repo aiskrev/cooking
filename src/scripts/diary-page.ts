@@ -5,6 +5,7 @@ import { cleanEntry, collectionsOf, dayOf, filterEntries, isDay, makeEntry, make
 import { getMe, hasSessionHint, type Me } from './account';
 import { DiaryError, fromBase64, preparePhoto, toBase64 } from './diary-photos';
 import { accountStore, guestStore, onGuestChange, type DiaryStore } from './diary-store';
+import { goneTitle } from './gone';
 import { byId, loadKitchen, type KitchenRecipe } from './kitchen-data';
 
 const root = document.querySelector<HTMLElement>('[data-diary]')!;
@@ -78,7 +79,8 @@ const focusIn = (id: string, sel: string) => list.querySelector<HTMLElement>(`[d
 
 function view(e: Entry): HTMLElement[] {
   const r = recipes.get(e.recipe);
-  const head = el('h3', {}, el('a', { href: r?.u ?? hrefc('recipes', e.recipe), textContent: title(e) }));
+  // индексът е зареден, а рецептата я няма в него: спряна е от публикуване – остава името, без връзка към липсваща страница
+  const head = el('h3', {}, !r && recipes.size ? goneTitle(title(e)) : el('a', { href: r?.u ?? hrefc('recipes', e.recipe), textContent: title(e) }));
   const meta = [fmt.format(new Date(`${e.date}T12:00:00Z`)), ...(e.servings ? [tDiary.n(locale, 'servingsN', e.servings)] : []), ...(e.rating ? [tx('mine', { n: e.rating })] : []), ...(e.family ? [tx('family.badge')] : [])];
   const out: HTMLElement[] = [head, el('p', { className: 'muted small' }, el('time', { dateTime: e.date, textContent: meta[0] }), meta.length > 1 ? ` · ${meta.slice(1).join(' · ')}` : '')];
   for (const [k, v] of [['note', e.note], ['changes', e.changes]] as const) if (v) out.push(el('p', { className: 'diary-text' }, el('span', { className: 'muted', textContent: `${tx(k)}: ` }), v));

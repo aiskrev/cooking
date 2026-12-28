@@ -24,6 +24,7 @@ const recipes = await getRecipes(locale);
     <MenuAdd />
     <p class="small" role="status" aria-live="polite" data-fav-status></p>
     <p class="empty" data-fav-empty hidden>{t(locale, 'favorites.empty')}</p>
+    <p class="notice" data-fav-gone hidden><span></span> <button type="button" class="link-btn">{t(locale, 'favorites.goneRemove')}</button></p>
     <ul class="grid section" data-fav-grid>
       {recipes.map((r) => <li data-fav-item hidden><RecipeCard recipe={r} locale={locale} level={2} /></li>)}
     </ul>
@@ -40,6 +41,15 @@ const recipes = await getRecipes(locale);
   const grid = document.querySelector<HTMLElement>('[data-fav-grid]')!;
   const empty = document.querySelector<HTMLElement>('[data-fav-empty]')!;
   const status = document.querySelector<HTMLElement>('[data-fav-status]')!;
+  const gone = document.querySelector<HTMLElement>('[data-fav-gone]')!;
+  const known = new Set([...grid.querySelectorAll<HTMLElement>('[data-slug]')].map((n) => n.dataset.slug));
+  let goneList: string[] = [];
+  gone.querySelector('button')!.addEventListener('click', async () => {
+    const drop = goneList;
+    if (!member) setLocalFavorites(localFavorites().filter((s) => !drop.includes(s)));
+    else for (const s of drop) { try { await api(`/api/account/favorites/${s}`, 'DELETE'); server = server.filter((v) => v !== s); } catch { status.textContent = tc('favorites.error'); break; } }
+    render(); paintCounts();
+  });
   let member = false;
   let server: string[] = [];
   const current = () => new Set(member ? server : localFavorites());
@@ -78,7 +88,10 @@ const recipes = await getRecipes(locale);
         li.querySelector('.card-body')?.append(b);
       }
     });
-    empty.hidden = shown > 0;
+    // любима, която я няма на страницата, не изчезва мълчаливо
+    goneList = [...favs].filter((s) => !known.has(s));
+    gone.hidden = !goneList.length; gone.querySelector('span')!.textContent = goneList.length ? tc('favorites.gone', { n: goneList.length }) : '';
+    empty.hidden = shown > 0 || goneList.length > 0;
   }
   render();
 

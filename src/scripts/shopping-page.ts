@@ -9,6 +9,7 @@ import { EXTRA_MAX, idOf, oneLine, type Entry } from '../lib/shopping/merge';
 import { format, pruneEdits } from '../lib/shopping/store-api';
 import { revert } from '../lib/shopping/undo';
 import { paintCounts } from './confirm';
+import { unlinkGone } from './gone';
 import { loadState, loadView, onListChange, saveView, updateState, type ListState, type ListView } from './shopping-local';
 
 const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector<T>(s)!;
@@ -123,6 +124,8 @@ function render(focus?: string): void {
   }
   document.dispatchEvent(new Event('shopping:render'));
   if (key) { const same = [...document.querySelectorAll<HTMLElement>('main [data-f]')].find((n) => n.dataset.f === key && !(n as HTMLButtonElement).disabled); if (same) same.focus({ preventScroll: !focus }); else if (!undoBtn.hidden) undoBtn.focus({ preventScroll: true }); }
+  // рецепта, спряна от публикуване: продуктите и името остават, връзката – не
+  unlinkGone(box, 'h2 a'); unlinkGone(rowsBox, '.shop-parts a');
 }
 
 // ---------- бутони ----------

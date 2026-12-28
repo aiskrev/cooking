@@ -4,6 +4,7 @@ import { tCook } from '../i18n/features/cook';
 import { parseSession } from '../lib/cook/session';
 import { getMe, hasSessionHint } from './account';
 import { keepAll, onKeepChange } from './keep';
+import { isGone } from './gone';
 
 const box = document.querySelector<HTMLElement>('[data-home-resume]'), list = box?.querySelector<HTMLElement>('[data-home-resume-list]');
 if (box && list) {
@@ -23,6 +24,8 @@ if (box && list) {
       li.append(a, ' ', step); return li;
     }));
     box.hidden = !items.length;
+    // рецептата може да е спряна от публикуване: картата не бива да води към липсваща страница
+    list.querySelectorAll('a').forEach((a) => void isGone(a.href).then((gone) => { if (gone && a.isConnected) { a.closest('li')!.remove(); box.hidden = !list.childElementCount; } }));
   };
   onKeepChange('cook-session', draw);
   document.addEventListener('account:change', (e) => { const id = (e as CustomEvent<{ id: number } | null>).detail?.id; owner = id ? `u${id}` : 'guest'; draw(); });
