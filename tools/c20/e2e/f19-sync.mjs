@@ -97,7 +97,7 @@ await t.step('първият отново: всичко се връща от п�
   await A.logout(); await A.login(ONE); await A.go('/bg/sedmichno-menyu/'); await until(async () => Object.keys(await slots(A)).length === 3, 'менюто'); await until(async () => (await A.list()).slugs.length === 1, 'списъкът');
 });
 await t.step('изход без връзка: непратеното не се вижда, но се праща след вход със същия профил', async () => {
-  await A.go('/bg/sedmichno-menyu/'); await A.done(); await A.t.context.route('**/sync/v1/**', (r) => r.abort('internetdisconnected')); const m = await A.get('week-menu'); m.slots[`${D2}.breakfast`] = { r: R, n: 2 }; await A.set('week-menu', m); await A.logout(); eq(Object.keys(await slots(A)).length, 0); await A.t.context.unroute('**/sync/v1/**');
+  await A.go('/bg/sedmichno-menyu/'); await A.done(); await A.t.context.route('**/sync/v1/**', (r) => r.abort('internetdisconnected')); const m = await A.get('week-menu'); m.slots[`${D2}.breakfast`] = { r: R, n: 2 }; await A.set('week-menu', m); let atLogout = -1; await A.t.context.route('**/api/account/logout', async (r) => { atLogout = Object.keys(await slots(A)).length; return r.continue(); }); await A.logout(); await A.t.context.unroute('**/api/account/logout'); eq(atLogout, 0, 'менюто е махнато още преди отговора за изход'); eq(Object.keys(await slots(A)).length, 0); await A.t.context.unroute('**/sync/v1/**');
   await A.login(ONE); await A.go('/bg/sedmichno-menyu/'); await A.fresh(); ok((await A.server('menu')).some((x) => x.id === `${D2}.breakfast`)); ok((await slots(A))[`${D2}.breakfast`]);
 });
 await t.step('няма място в браузъра: казва се, профилът е непокътнат', async () => {

@@ -11,7 +11,7 @@ export async function client(name, opt) {
     api: (url, method = 'GET', body, headers = {}) => P().evaluate(async ([u, m, b, h]) => { const me = await (await fetch('/api/account/me')).json(); const r = await fetch(u, { method: m, headers: { ...(b === undefined ? {} : { 'content-type': 'application/json' }), ...(me.csrf ? { 'x-csrf-token': me.csrf } : {}), ...h }, ...(b === undefined ? {} : { body: JSON.stringify(b) }) }); return { status: r.status, body: await r.json().catch(() => null) }; }, [url, method, body, headers]),
     login: async (email) => { await c.go('/bg/recepti/'); eq((await c.api('/api/account/login', 'POST', { email, password: PW })).status, 200, 'вход'); },
     /** Изход с бутона в менюто на профила – както го прави човек */
-    logout: async () => { await c.go('/bg/recepti/'); await P().locator('.account-btn').click(); await P().locator('.account-menu').getByRole('button', { name: 'Изход' }).click(); await until(() => P().evaluate(() => !/(^|; )mstate=/.test(document.cookie)), 'изход'); },
+    logout: async () => { await c.go('/bg/recepti/'); await P().locator('.account-btn').click(); const home = P().waitForURL(BASE + '/bg/'); await P().locator('.account-menu').getByRole('button', { name: 'Изход' }).click(); await until(() => P().evaluate(() => !/(^|; )mstate=/.test(document.cookie)), 'изход').catch((e) => { if (!/navigation|destroyed/.test(e.message)) throw e; }); await home; await P().waitForLoadState('load'); },
     get: (k) => P().evaluate((x) => JSON.parse(localStorage.getItem(x) ?? 'null'), k),
     set: (k, v) => P().evaluate(([x, y]) => localStorage.setItem(x, JSON.stringify(y)), [k, v]),
     raw: () => P().evaluate(() => JSON.stringify({ ...localStorage })),

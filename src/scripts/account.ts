@@ -51,8 +51,9 @@ export async function signOut() {
   // F19: опит да се изпрати чакащото, после опашката спира и данните на профила излизат от браузъра
   const sync = syncFlag()?.ok ? await import('./sync-run').catch(() => null) : null;
   await sync?.leave();
+  await sync?.isolate(); // преди заявката: разделът може да бъде затворен, докато чака отговор
   try { await api('/api/account/logout', 'POST', {}); } catch { /* бисквитките се изчистват и при грешка */ }
-  await sync?.isolate();
+  await sync?.isolate(); // ако друг раздел е успял да я поднови междувременно
   mePromise = Promise.resolve({ user: null });
   document.dispatchEvent(new CustomEvent('account:change', { detail: null }));
 }
