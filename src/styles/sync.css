@@ -19,3 +19,4 @@
 .snc :is(th, td) { padding: 0.4rem 0.6rem 0.4rem 0; border-bottom: 1px solid var(--line); text-align: left; }
 .snc td { font-variant-numeric: tabular-nums; }
 .snc .plist li { overflow-wrap: anywhere; }
+.snc-review [data-snc-note] { margin-top: 0.75rem; }

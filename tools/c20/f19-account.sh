@@ -14,6 +14,6 @@ for b in $WHICH; do
   for i in $(seq 60); do docker logs "$CMS" 2>&1 | grep -q 'слуша на порт' && break; sleep 1; done
   echo "== $NAME / $b"
   docker run --rm --ipc=host --network "container:$CMS" -e E2E_PW -e BASE=http://localhost:8080 -e BROWSER="$b" -e OUT=/out -v "$C20_ROOT/tools:/t:ro" -v "c20-dist-$C20_TAG:/d:ro" -v "$OUT:/out" c20-e2e bash -c '
-    cp -r /t/c20/e2e /e/s && node /t/c20/serve.mjs /d/dist 8081 & node /t/c20/f17-proxy.mjs & sleep 1.5; cd /e/s && node '"$NAME"'.mjs' || { rc=1; docker logs "$CMS" 2>&1 | tail -5; }
+    cp -r /t/c20/e2e /e/s; node /t/c20/serve.mjs /d/dist 8081 & node /t/c20/f17-proxy.mjs & sleep 1.5; cd /e/s && node '"$NAME"'.mjs' || { rc=1; docker logs "$CMS" 2>&1 | tail -5; }
 done
 exit $rc
