@@ -125,11 +125,14 @@ const clip = (v) => (typeof v === 'string' ? v.replace(/\r\n?/g, '\n').trim() : 
 
 /** Другата версия на бележката остава отделно, докато човекът не избере какво да прави с нея */
 function keepCopy(ctx, userId, op, incoming, why, from) {
-  const e = getEntry(ctx, userId, op.id);
+  const e = getEntry(ctx, userId, op.id), status = why === 'deleted' ? 'deleted' : 'copied';
+  // два раздела на един браузър могат да пратят един и същи текст с различни ключове: пази се веднъж
+  const twin = ctx.db.all("SELECT id, data FROM sync_objects WHERE user_id = ? AND kind = 'copy' AND deleted = 0", userId).find((r) => { const d = JSON.parse(r.data); return d.entry === op.id && d.note === incoming.note && d.changes === incoming.changes; });
+  if (twin) return { status, copy: twin.id };
   if (full(ctx, userId, 'copy')) return LIMIT; // клиентът запазва своята версия и опитва пак
   store(ctx, userId, 'copy', op.key, { entry: op.id, recipe: e?.recipe ?? (slug(op.data?.recipe) ? op.data.recipe : ''), date: e?.date ?? '', ...incoming, why, from });
   setAt(ctx, userId, 'copy', op.key, op.at);
-  return { status: why === 'deleted' ? 'deleted' : 'copied', copy: op.key };
+  return { status, copy: op.key };
 }
 
 function saveDiary(ctx, userId, id, current, patch, at) {
