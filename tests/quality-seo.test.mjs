@@ -49,6 +49,13 @@ test('дефектен сайт: точно известните отклоне�
   assert.match(r.issues.find((i) => i.code === 'schema-differs').evidence, /стъпки.*порции/); assert.equal(r.issues.find((i) => i.code === 'schema-invented').slug, 'probna-supa');
 });
 
+test('„#dish=<рецепта>“ за страницата с плана не е котва: проверява се рецептата, а друг параметър остава грешка', async (t) => {
+  const at = async (body) => { const pages = clean(); pages[2].body += body; return codes(await run(write(t, pages))); };
+  assert.deepEqual(await at('<a href="/bg/#dish=probna-supa">x</a>'), []);
+  assert.deepEqual(await at('<a href="/bg/#dish=nyama-takava">x</a>'), [`anchor-missing ${R.bg}`]);
+  assert.deepEqual(await at('<a href="/bg/#drugo=probna-supa">x</a>'), [`anchor-missing ${R.bg}`]);
+});
+
 test('dateModified се сверява със записаната дата на промяна', async (t) => {
   const src = fs.mkdtempSync(path.join(os.tmpdir(), 'src-')); t.after(() => fs.rmSync(src, { recursive: true, force: true })); fs.mkdirSync(path.join(src, 'probna-supa'));
   fs.writeFileSync(path.join(src, 'probna-supa/index.md'), `---\ntitle: Пробна супа\nservings: 4\nupdated: 2026-03-04\nsteps: [{ text: Сварете водата. }]\n---\n`);

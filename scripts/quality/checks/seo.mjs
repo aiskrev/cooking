@@ -79,7 +79,7 @@ export const checks = [
   {
     id: 'seo-links', module: 'seo', title: 'Връзки, файлове и страници без вътрешни връзки', scope: 'global', needs: ['dist'],
     async run(ctx, emit) {
-      const s = await site(ctx), out = at(s, emit), incoming = new Map(), broken = new Map(); let links = 0;
+      const s = await site(ctx), out = at(s, emit), incoming = new Map(), broken = new Map(); let links = 0, slugs;
       const miss = (key, from, x) => { const b = broken.get(key); if (b) b.from.push(from); else broken.set(key, { from: [from], x }); };
       const file = (p) => { try { return fs.statSync(path.join(ctx.distDir, decodeURIComponent(p))).isFile(); } catch { return false; } };
       for (const [url, f] of s.pages) {
@@ -90,7 +90,9 @@ export const checks = [
             else if (!file(clean) && !/^\/(?:api|admin)\//.test(clean)) miss(`page ${key}`, url, { code: 'link-broken', severity: 'error', cause: 'Счупена връзка', expected: 'съществуваща страница или файл', actual: `${clean} липсва`, locus: key });
           } else {
             if (clean !== url) incoming.set(clean, (incoming.get(clean) ?? 0) + 1);
-            if (hash && hash !== 'rezultati' && !target.ids.includes(decodeURIComponent(hash))) miss(`anchor ${key}#${hash}`, url, { code: 'anchor-missing', severity: 'warning', cause: 'Котвата на връзката я няма в страницата', expected: `елемент с id="${hash}" в ${clean}`, actual: 'няма такъв елемент', locus: `${key}#${hash}` });
+            // „#dish=<рецепта>“ отваря рецептата в плана за готвене; скриптът го чете, елемент с такова id няма
+            const dish = /^dish=([a-z0-9-]+)$/.exec(hash ?? '')?.[1], opens = dish && (slugs ??= new Set([...s.pages.keys()].map((u) => u.split('/').at(-2)))).has(dish);
+            if (hash && !opens && hash !== 'rezultati' && !target.ids.includes(decodeURIComponent(hash))) miss(`anchor ${key}#${hash}`, url, { code: 'anchor-missing', severity: 'warning', cause: 'Котвата на връзката я няма в страницата', expected: `елемент с id="${hash}" в ${clean}`, actual: 'няма такъв елемент', locus: `${key}#${hash}` });
           }
           const params = [...new URLSearchParams(p.split('?')[1] ?? '').keys()];
           if (params.length > 2) miss(`params ${key}`, url, { code: 'link-many-params', severity: 'info', certainty: 'suspect', cause: 'Връзка към съчетание от много филтри', expected: 'в HTML се води най-много към един-два филтъра', actual: `${params.length} параметъра: ${params.join(', ')}`, locus: key });

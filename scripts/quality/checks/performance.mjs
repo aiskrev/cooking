@@ -19,7 +19,7 @@ export function pageWeight(dist, url, cache = new Map()) {
   for (const m of html.matchAll(/<script\b[^>]*\ssrc="(\/[^"]+)"/g)) walk(m[1]);
   const inline = [...html.matchAll(/<script\b(?![^>]*\ssrc=)(?![^>]*type="application\/)[^>]*>([\s\S]*?)<\/script>/g)].reduce((n, m) => n + Buffer.byteLength(m[1]), 0);
   for (const m of html.matchAll(/<script\b(?![^>]*\ssrc=)(?![^>]*type="application\/)[^>]*>([\s\S]*?)<\/script>/g)) for (const x of m[1].matchAll(/(?:from|import)\s*"(\/[^"]+\.js)"/g)) walk(x[1]);
-  const css = [...html.matchAll(/<link\b[^>]*rel="stylesheet"[^>]*>/g)].map((m) => attrs(m[0]).href).filter((h) => h?.startsWith('/')), imgs = [...html.matchAll(/<img\b[^>]*>/g)].map((m) => attrs(m[0])), eager = imgs.filter((i) => i.loading !== 'lazy');
+  const css = [...html.matchAll(/<link\b[^>]*rel="stylesheet"[^>]*>/g)].map((m) => attrs(m[0]).href).filter((h) => h?.startsWith('/')), imgs = [...html.matchAll(/<img\b[^>]*>/g)].map((m) => attrs(m[0])).filter((i) => !i.src?.startsWith('data:')) /* вграденото не се тегли отделно */, eager = imgs.filter((i) => i.loading !== 'lazy');
   const sum = (list) => list.reduce((n, u) => n + (file(u)?.gzip ?? 0), 0);
   return { html: gzipSync(html).length, htmlRaw: Buffer.byteLength(html), js: sum([...js]), jsFiles: js.size, inline, css: sum(css), images: imgs.length, eager: eager.length, requests: 1 + js.size + css.length + eager.length };
 }

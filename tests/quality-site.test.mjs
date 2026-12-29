@@ -50,6 +50,7 @@ test('производителност: без предишни размери �
   const same = await run({ previousMetrics: first.metrics }); assert.deepEqual(same.issues, []);
   put(path.join(distDir, '_astro/b.js'), randomBytes(20_000).toString('base64')); const grown = await run({ previousMetrics: first.metrics }); assert.deepEqual(codes(grown), ['js-regression bg ']); assert.equal(grown.issues[0].certainty, 'proven');
   put(path.join(distDir, 'bg/index.html'), page('', '<img src="/x.webp" alt="x">'.repeat(50))); assert.deepEqual(codes(await run()), ['eager-images bg ', 'requests bg ']);
+  put(path.join(distDir, 'bg/index.html'), page('', '<img src="data:image/webp;base64,AA" alt="">'.repeat(50))); assert.deepEqual(codes(await run()), [], 'вградените заместители не са заявки');
   assert.deepEqual(codes(await run({ modules: ['performance'], env: { builds: [500, 200, 210, 190].map((seconds) => ({ seconds })) } })).filter((x) => x.startsWith('build')), ['build-slow  ']);
 });
 
