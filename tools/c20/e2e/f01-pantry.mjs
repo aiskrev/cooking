@@ -8,7 +8,8 @@ const t = await start('f01-pantry', { bypassCSP: false });
 const P = () => t.page, loc = (s) => P().locator(s), txt = async (s) => (await loc(s).first().innerText()).trim(), vis = (s) => loc(s).first().isVisible();
 const urls = []; P().on('request', (r) => urls.push(r.url()));
 const get = (k) => P().evaluate((x) => JSON.parse(localStorage.getItem(x)), k), wipe = () => P().evaluate(() => localStorage.clear());
-const open = async (u = L) => { await t.go(u); await loc('[data-pantry][data-ready]').waitFor(); };
+const settings = (p = P()) => p.evaluate(() => { document.querySelector('.pan-settings').open = true; });
+const open = async (u = L) => { await t.go(u); await loc('[data-pantry][data-ready]').waitFor(); await settings(); };
 const type = async (s) => { await loc('#pan-q').fill(s); await loc('[data-submit]').click(); };
 const items = () => loc('.pan-name').allInnerTexts(), status = () => txt('[data-status]');
 const card = (id) => loc(`.pan-card[data-id="${id}"]`), line = async (id, c) => ((await card(id).locator(`.pan-line.${c}`).count()) ? (await card(id).locator(`.pan-line.${c}`).innerText()).replace(/^[^:]*: /, '').split(', ') : []);
@@ -20,6 +21,10 @@ await t.step('вход от началната страница, търсене�
   await loc('[data-pantry-link] a').click(); await loc('[data-pantry][data-ready]').waitFor(); eq(new URL(P().url()).pathname, EN);
 });
 await t.step('празно начало и празен вход', async () => { await wipe(); await open(); ok(/Добавете продукт/.test(await txt('[data-message]'))); ok(!(await vis('[data-have]'))); await loc('[data-submit]').click(); ok(/поне един/.test(await status())); await type(' ;, '); ok(/поне един/.test(await status())); eq(await items(), []); });
+await t.step('бързи бутони: добавят с едно докосване, второто махва, натиснатото се вижда', async () => {
+  await open(); const b = loc('[data-quick="яйца"]'); ok(!(await vis('[data-filters]'))); await b.click(); eq(await items(), ['яйца']); eq(await b.getAttribute('aria-pressed'), 'true'); ok((await loc('.pan-card').count()) > 0); ok(await vis('[data-filters]')); ok(await loc('.pan-badge').first().isVisible());
+  await b.click(); eq(await items(), []); eq(await b.getAttribute('aria-pressed'), 'false'); await type('яйца'); eq(await b.getAttribute('aria-pressed'), 'true', 'и написаното натиска бутона'); await loc('[data-reset]').click();
+});
 await t.step('автодовършване само с клавиатура: стрелки, избор, Esc, латиница', async () => {
   const q = loc('#pan-q'); await q.click(); await q.pressSequentially('масл'); await loc('#pan-list li').first().waitFor(); eq(await q.getAttribute('aria-expanded'), 'true'); eq(await loc('#pan-list li').first().innerText(), 'масло');
   await P().keyboard.press('ArrowDown'); eq(await q.getAttribute('aria-activedescendant'), 'pan-o0'); eq(await loc('#pan-o0').getAttribute('aria-selected'), 'true'); await P().keyboard.press('Enter'); eq(await items(), ['масло']); eq(await q.inputValue(), ''); eq(await q.getAttribute('aria-expanded'), 'false');
@@ -53,7 +58,7 @@ await t.step('изпращат се само избраните; „провер
 });
 await t.step('всяко съвпадение е обяснено; „масло“ не потвърждава друго масло; без твърдение за количество', async () => {
   const c = card(DISH); await c.locator('.pan-actions button').last().click(); const w = await c.locator('.pan-why').innerText(); ok(/„лук“ е точно както го написахте/.test(w), w); ok(/„свинско бон филе“ съдържа „свинско“\. Проверете/.test(w), w); ok(/Сравняваме само имената/.test(w)); ok(!/%/.test(await c.innerText()), 'без процент');
-  const m = (await c.locator('.pan-body > .small').nth(1).innerText()).match(/: (\d+) от (\d+)/), n = await Promise.all(['is-yes', 'is-maybe', 'is-no'].map(async (k) => (await line(DISH, k)).length)); eq([Number(m[1]), Number(m[2])], [n[0], n[0] + n[1] + n[2]], 'знаменателят е сборът на трите групи');
+  const m = w.match(/: (\d+) от (\d+)/), n = await Promise.all(['is-yes', 'is-maybe', 'is-no'].map(async (k) => (await line(DISH, k)).length)); eq([Number(m[1]), Number(m[2])], [n[0], n[0] + n[1] + n[2]], 'знаменателят е сборът на трите групи');
 });
 await t.step('подредба: първо най-малко липсващи, после най-много сигурни; филтър 0, 1, 2', async () => {
   await loc('[data-reset]').click(); await type(HAVE); const r = await all(); ok(r.length > 5, `${r.length}`); for (let i = 1; i < r.length; i++) ok(r[i - 1].missing < r[i].missing || (r[i - 1].missing === r[i].missing && r[i - 1].yes >= r[i].yes), `${JSON.stringify(r[i - 1])} преди ${JSON.stringify(r[i])}`);
@@ -61,12 +66,12 @@ await t.step('подредба: първо най-малко липсващи, �
   await loc('[data-missing]').selectOption('');
 });
 await t.step('основните продукти се виждат и могат да се включат; само изключени продукти', async () => {
-  await all(); ok(/Не броим: .*сол/.test(await card(DISH).innerText())); await loc('[data-staples] input[value="salt"]').uncheck(); await all(); ok((await line(DISH, 'is-no')).some((x) => /^сол/.test(x))); await loc('[data-staples] input[value="salt"]').check();
+  await all(); await card(DISH).locator('.pan-actions button').last().click(); ok(/Не броим: .*сол/.test(await card(DISH).innerText())); await loc('[data-staples] input[value="salt"]').uncheck(); await all(); ok((await line(DISH, 'is-no')).some((x) => /^сол/.test(x))); await loc('[data-staples] input[value="salt"]').check();
   await loc('[data-reset]').click(); await type('вода'); if (!(await loc('.pan-card').count())) ok(/не броим/.test(await txt('[data-message]')), await txt('[data-message]')); await loc('[data-reset]').click(); await type('измислен продукт'); ok(/Няма рецепта с тези/.test(await txt('[data-message]')));
 });
 await t.step('без отметка нищо не се записва и не влиза в адреса; с отметка се пази, превежда се и се изтрива', async () => {
   urls.length = 0; await loc('[data-reset]').click(); await type('масло, яйца, чесън, моя тайна'); eq(await get('pantry'), null); eq(new URL(P().url()).search + new URL(P().url()).hash, ''); await P().reload(); await loc('[data-pantry][data-ready]').waitFor(); eq(await items(), []);
-  await type('масло, яйца, чесън, моя тайна'); await loc('[data-remember]').check(); ok(/се пазят/.test(await status())); await loc('[data-staples] input[value="oil"]').check(); await P().reload(); await loc('[data-pantry][data-ready]').waitFor(); eq(await items(), ['масло', 'яйца', 'чесън', 'моя тайна']); ok(await loc('[data-remember]').isChecked()); ok(await loc('[data-staples] input[value="oil"]').isChecked());
+  await type('масло, яйца, чесън, моя тайна'); await settings(); await loc('[data-remember]').check(); ok(/се пазят/.test(await status())); await loc('[data-staples] input[value="oil"]').check(); await P().reload(); await loc('[data-pantry][data-ready]').waitFor(); eq(await items(), ['масло', 'яйца', 'чесън', 'моя тайна']); ok(await loc('[data-remember]').isChecked()); ok(await loc('[data-staples] input[value="oil"]').isChecked());
   await open(EN); eq(await items(), ['butter', 'eggs', 'garlic', 'моя тайна']); ok((await loc('.pan-card').count()) > 0); ok(!/[Ѐ-ӿ]/.test((await loc('main').innerText()).replace(/моя тайна/g, '')), 'кирилица в английската страница'); await t.shot('en');
   await open(); eq(await items(), ['масло', 'яйца', 'чесън', 'моя тайна']); await loc('[data-remember]').uncheck(); eq(await get('pantry'), null); await P().reload(); eq(await items(), []);
   const leaked = urls.map((u) => decodeURIComponent(u)).filter((u) => /тайна|масло|butter/.test(u) || /\/api\//.test(u)); eq(leaked, [], 'заявки с продукти или към сървъра');
@@ -74,7 +79,7 @@ await t.step('без отметка нищо не се записва и не в
 await t.step('повреден запис и непозволено хранилище', async () => {
   for (const bad of ['{лошо', '[]', '7', JSON.stringify({ v: 1, items: [null, 5, '<img src=x onerror=alert(1)>', 'масло'], ignore: 'x' })]) { await P().evaluate((b) => localStorage.setItem('pantry', b), bad); await open(); ok(await vis('[data-pantry]')); }
   eq(await items(), ['<img src=x onerror=alert(1)>', 'масло']); eq(await loc('main img[src="x"]').count(), 0); await wipe();
-  const p = await t.context.newPage(); await p.addInitScript(() => { Storage.prototype.setItem = function () { throw new DOMException('пълно', 'QuotaExceededError'); }; }); await p.goto(BASE + L); await p.locator('[data-pantry][data-ready]').waitFor(); await p.locator('[data-remember]').check(); ok(/не позволява запис/.test(await p.locator('[data-status]').innerText()));
+  const p = await t.context.newPage(); await p.addInitScript(() => { Storage.prototype.setItem = function () { throw new DOMException('пълно', 'QuotaExceededError'); }; }); await p.goto(BASE + L); await p.locator('[data-pantry][data-ready]').waitFor(); await settings(p); await p.locator('[data-remember]').check(); ok(/не позволява запис/.test(await p.locator('[data-status]').innerText()));
   await p.locator('#pan-q').fill('масло'); await p.keyboard.press('Enter'); ok((await p.locator('.pan-card').count()) > 0); await p.close();
 });
 await t.step('рецептите не се зареждат: съобщение, нов опит, написаното остава', async () => {

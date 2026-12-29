@@ -3,7 +3,7 @@ export const tPlan = texts({
   bg: {
     'title': 'График за готвене', 'description': 'Подредете няколко ястия така, че да са готови за един час: фурна, котлони, съдове и колко души готвят.',
     'lead': 'Изберете ястията и часа на сервиране. Графикът се пази само в този браузър.', 'noscript': 'За графика е нужен JavaScript.',
-    'link.recipe': 'В графика', 'link.home': 'Приготвяне на цяло меню по часове', 'link.favorites': 'График за готвене', 'link.shopping': 'График за готвене', 'link.menu': 'График за деня',
+    'link.recipe': 'В графика', 'home.hint': 'Кога да започнете, за да е готово всичко навреме.', 'link.home': 'Меню по часове', 'link.favorites': 'График за готвене', 'link.shopping': 'График за готвене', 'link.menu': 'График за деня',
     'dishes': 'Ястия', 'dishes.none': 'Още няма ястия. Потърсете рецепта или ги вземете от седмичното меню.', 'search': 'Добавете рецепта', 'search.hint': 'Напишете име или продукт', 'search.none': 'Няма рецепта за това търсене.',
     'fav': 'От любимите', 'fromday': 'От седмичното меню', 'fromday.pick': 'Изберете ден', 'fromday.add': 'Добави ястията', 'fromday.none': 'В седмичното меню няма ястия от днес нататък.',
     'portions': 'Порции: {title}', 'portions.label': 'Порции', 'remove': 'Махни', 'remove.of': 'Махни: {title}', 'max': 'Най-много 8 ястия в един график.', 'added': '{title} е в графика.', 'exists': '{title} вече е в графика.', 'removed': '{title} е махнато.',
@@ -34,7 +34,7 @@ export const tPlan = texts({
   en: {
     'title': 'Cooking plan', 'description': 'Arrange several dishes so that they are all ready at one time: ovens, burners, pans and how many people cook.',
     'lead': 'Choose the dishes and the serving time. The plan is kept only in this browser.', 'noscript': 'The plan needs JavaScript.',
-    'link.recipe': 'To the plan', 'link.home': 'Cook a whole menu by the clock', 'link.favorites': 'Cooking plan', 'link.shopping': 'Cooking plan', 'link.menu': 'Plan for the day',
+    'link.recipe': 'To the plan', 'home.hint': 'When to start so that everything is ready on time.', 'link.home': 'Menu by the hour', 'link.favorites': 'Cooking plan', 'link.shopping': 'Cooking plan', 'link.menu': 'Plan for the day',
     'dishes': 'Dishes', 'dishes.none': 'No dishes yet. Search for a recipe or take them from the weekly menu.', 'search': 'Add a recipe', 'search.hint': 'Type a name or an ingredient', 'search.none': 'No recipe matches this search.',
     'fav': 'From favourites', 'fromday': 'From the weekly menu', 'fromday.pick': 'Choose a day', 'fromday.add': 'Add the dishes', 'fromday.none': 'The weekly menu has no dishes from today on.',
     'portions': 'Servings: {title}', 'portions.label': 'Servings', 'remove': 'Remove', 'remove.of': 'Remove: {title}', 'max': 'At most 8 dishes in one plan.', 'added': '{title} is in the plan.', 'exists': '{title} is already in the plan.', 'removed': '{title} removed.',
