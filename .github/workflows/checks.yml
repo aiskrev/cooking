@@ -38,11 +38,16 @@ jobs:
       - name: Тестове на администрацията
         run: bash tools/run-cms-tests.sh
       - name: Тестове на сайта
-        run: docker run --rm -v "$PWD/tests:/app/tests:ro" -v "$PWD/src/content/recipes:/app/src/content/recipes:ro" -w /app recipes-cms:ci sh -c 'node --test tests/*.test.mjs'
+        # Тестовете четат и tools/, deploy/, docs/ и целия src/: качва се цялото копие, само за четене; зависимостите са от образа
+        run: docker run --rm -u 0 -v "$PWD:/repo:ro" -w /repo recipes-cms:ci sh -c 'ln -s /app/node_modules /node_modules && node --test tests/*.test.mjs'
       - name: Рецепти, превод и език
         run: |
           docker run --rm -v "$PWD/src/content/recipes:/app/src/content/recipes:ro" -w /app recipes-cms:ci \
             sh -c 'node scripts/validate-recipes.mjs && node scripts/translations.mjs check && node scripts/check-language-style.mjs'
+      - name: Контрол на качеството (спира само при нова доказана грешка)
+        run: |
+          docker run --rm -v "$PWD/src/content/recipes:/app/src/content/recipes:ro" -v "$PWD/scripts/quality:/app/scripts/quality:ro" -w /app recipes-cms:ci \
+            node --disable-warning=ExperimentalWarning scripts/quality/cli.mjs run --modules recipes,photos,translations,content --baseline scripts/quality/baseline.json --fail-on new-error --limit 10
       - name: Заглавки на Caddy
         run: bash tools/qa/caddy-cache.sh
       - name: Скриптове за сървъра

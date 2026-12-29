@@ -8,7 +8,7 @@ IMG="${CMS_TEST_IMAGE:-recipes-cms:prod}"
 OUT="${QA_OUT:-qa-output/admin-v6-audit}"; mkdir -p "$OUT"
 N="${QA_PREFIX:-acs-qa}"; CP="${QA_PORT:-3100}"; SP="${QA_SITE_PORT:-3101}"   # отделен набор (имена и портове) за паралелни изпълнения
 PWF="$PWD/$OUT/.qa-password"   # тестова парола (в qa-output, извън Git)
-MOUNTS=(-v "${CMS_DIR:-$PWD/cms}:/app/cms:ro" -v "$PWD/scripts:/app/scripts:ro" -v "$PWD/tools:/app/tools:ro" -v "$PWD/src/content.config.ts:/app/src/content.config.ts:ro" -v "$PWD/src/lib:/app/src/lib:ro"
+MOUNTS=(-v "${CMS_DIR:-$PWD/cms}:/app/cms:ro" -v "$PWD/scripts:/app/scripts:ro" -v "$PWD/tools:/app/tools:ro" -v "$PWD/src/content.config.ts:/app/src/content.config.ts:ro" -v "$PWD/src/lib:/app/src/lib:ro" -v "$PWD/src/i18n:/app/src/i18n:ro"
   -v $N-data:/data -v $N-releases:/releases -v $N-content:/app/src/content/recipes -v "$PWD/$OUT:/qa-out")
 ENVS=(-e DATA_DIR=/data -e RELEASES_DIR=/releases -e CMS_COOKIE_SECURE=0 -e SITE_URL=http://localhost:$SP -e MAIL_TRANSPORT=disabled)
 case "${1:-}" in

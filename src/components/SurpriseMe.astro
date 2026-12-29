@@ -1,0 +1,42 @@
+---
+// „Изненадай ме“: бутон и прозорец. Рецептите се зареждат чак при отваряне (src/scripts/surprise-open.ts → surprise.ts).
+import { t, type Locale } from '../i18n';
+import MenuAdd from './MenuAdd.astro';
+import { tSurprise } from '../i18n/features/surprise';
+import { MOODS } from '../lib/search/surprise.ts';
+import { searchCuisines } from '../lib/search/index-build';
+import { jsonForScript } from '../lib/text';
+import '../styles/surprise.css';
+interface Props { locale: Locale; place: 'home' | 'search' }
+const { locale, place } = Astro.props;
+const cuisines = await searchCuisines(locale);
+---
+<MenuAdd />
+<p class:list={['surprise-open', place === 'home' && 'wrap']} data-surprise-open hidden><button class="btn secondary" type="button" aria-haspopup="dialog">{tSurprise(locale, 'open')}</button></p>
+<dialog class="surprise" data-surprise data-fail={tSurprise(locale, 'fail')} data-traditional={t(locale, 'collection.traditional.name')} aria-labelledby="surprise-title">
+  <div class="surprise-head"><h2 id="surprise-title" tabindex="-1">{tSurprise(locale, 'title')}</h2><button class="btn secondary small" type="button" data-close>{tSurprise(locale, 'close')}</button></div>
+  <form class="surprise-body" data-form novalidate>
+    <p class="surprise-lead">{tSurprise(locale, 'lead')}</p>
+    <fieldset class="surprise-moods"><legend>{tSurprise(locale, 'moods')}</legend>
+      {MOODS.map((m) => <label><input type="checkbox" name="mood" value={m} /><span>{tSurprise(locale, `m.${m}`)}</span></label>)}
+    </fieldset>
+    <label class="surprise-label" for="surprise-extra">{tSurprise(locale, 'extra')}</label>
+    <input id="surprise-extra" type="text" maxlength="200" autocomplete="off" enterkeyhint="done" aria-describedby="surprise-hint surprise-read" />
+    <p class="surprise-hint" id="surprise-hint">{tSurprise(locale, 'extra.hint')}</p>
+    <p class="surprise-hint" id="surprise-read" data-read hidden></p>
+    <p class="surprise-status" role="status" aria-live="polite" data-status></p>
+    <div data-card></div>
+    <div class="actions surprise-actions" data-actions hidden>
+      <button class="btn" type="button" data-next>{tSurprise(locale, 'next')}</button>
+      <a class="btn secondary" data-view>{tSurprise(locale, 'view')}</a>
+      <button class="btn secondary" type="button" aria-pressed="false" data-save>{tSurprise(locale, 'save')}</button>
+      <button class="btn secondary" type="button" data-to-menu hidden>{tSurprise(locale, 'menu')}</button>
+    </div>
+    <div class="actions" data-help hidden></div>
+    <p class="surprise-hint" data-allergy hidden>{tSurprise(locale, 'allergy')}</p>
+  </form>
+  <script is:inline type="application/json" data-cuisines set:html={jsonForScript(cuisines)} />
+</dialog>
+<script>
+  import '../scripts/surprise-open';
+</script>

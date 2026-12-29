@@ -1,0 +1,9 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Синхронизирай и изчакай да няма чакащо"
+---
+- openLink: modernkitchenpreview:///profile
+- extendedWaitUntil: { visible: { id: profile-sync, enabled: true }, timeout: 40000 }
+- tapOn: { id: profile-sync }
+- waitForAnimationToEnd: { timeout: 1500 }
+- extendedWaitUntil: { visible: { id: profile-status, text: "Синхронизирано в.*" }, timeout: 40000 }
+- assertNotVisible: { id: profile-waiting }

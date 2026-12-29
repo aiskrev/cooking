@@ -18,10 +18,15 @@ import { registerAccount } from './routes/account.mjs';
 import { registerModeration } from './routes/mod.mjs';
 import { registerAccess } from './routes/access.mjs';
 import { registerCuisines } from './routes/cuisines.mjs';
+import { registerOrigin } from './routes/origin.mjs';
 import { registerOps } from './routes/ops.mjs';
 import { registerProtection } from './routes/protection.mjs';
 import { registerWorkflow } from './routes/workflow.mjs';
 import { registerPhotoOps } from './routes/photos.mjs';
+import { registerQuality } from './routes/quality.mjs';
+import { registerSeasons } from './routes/seasons.mjs';
+import { registerRegions } from './routes/regions.mjs';
+import { registerAssist } from './routes/assist.mjs';
 
 export function createApp(ctx) {
   const app = new Hono();
@@ -34,7 +39,7 @@ export function createApp(ctx) {
   app.use('*', async (c, next) => {
     const p = c.req.path;
     securityHeaders(c, { admin: p.startsWith('/admin') });
-    if (p.startsWith('/api/')) c.header('Cache-Control', 'no-store');
+    if (p.startsWith('/api/')) c.header('Cache-Control', 'no-store'); // снимките от дневника задават и „private“
     // бисквитка от времето преди профилите – вече не е нужна и се изтрива от браузъра
     if (getCookie(c, 'rguest')) deleteCookie(c, 'rguest', { path: '/', secure: isHttps(ctx, c) });
     await next();
@@ -117,11 +122,16 @@ export function createApp(ctx) {
   registerApi(app, ctx);
   registerAccess(app, ctx);
   registerCuisines(app, ctx);
+  registerOrigin(app, ctx);
   registerOps(app, ctx);
+  registerQuality(app, ctx);
+  registerSeasons(app, ctx);
+  registerRegions(app, ctx);
   registerProtection(app, ctx);
   registerWorkflow(app, ctx);
   registerPublic(app, ctx);
   registerAccount(app, ctx);
+  registerAssist(app, ctx);
   registerModeration(app, ctx);
 
   app.notFound((c) => (c.req.path.startsWith('/api/') || c.req.path.startsWith('/admin/api/') ? c.json({ error: 'Не е намерено.' }, 404) : c.text('Не е намерено.', 404)));

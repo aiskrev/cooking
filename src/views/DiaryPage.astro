@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import { href, type Locale } from '../i18n';
+import { tDiary } from '../i18n/features/diary';
+import '../styles/diary.css';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const x = (k: Parameters<typeof tDiary>[1], p?: Record<string, number>) => tDiary(locale, k, p);
+---
+<Base locale={locale} title={x('title')} description={x('description')} noindex alt={{ bg: href('bg', 'diary'), en: href('en', 'diary') }}>
+  <div class="wrap diary" data-diary>
+    <div class="page-head"><h1>{x('title')}</h1><p>{x('lead')}</p></div>
+    <noscript><p>{x('noscript')}</p></noscript>
+    <p class="muted small" data-diary-where></p>
+    <div data-snc-diary hidden><p class="muted small" role="status" data-snc-line></p><div data-snc-copies hidden></div></div>
+    <p class="notice" data-diary-warn hidden></p>
+    <div class="notice" data-diary-move hidden>
+      <p data-diary-move-q></p>
+      <div class="actions"><button type="button" class="btn small" data-diary-move-yes>{x('move.yes')}</button><button type="button" class="btn small secondary" data-diary-move-no>{x('move.no')}</button></div>
+    </div>
+    <form class="diary-filters" data-diary-filters role="search" aria-label={x('filters')} hidden>
+      <label>{x('f.q')}<input type="search" name="q" maxlength="80" /></label>
+      <label>{x('f.collection')}<select name="collection"><option value="">{x('f.any')}</option></select></label>
+      <label>{x('f.rating')}<select name="rating"><option value="">{x('f.any')}</option>{[5, 4, 3, 2, 1].map((n) => <option value={n}>{x('f.rating.min', { n })}</option>)}</select></label>
+      <label>{x('f.year')}<select name="year"><option value="">{x('f.any')}</option></select></label>
+      <label class="diary-tick"><input type="checkbox" class="ing-check" name="family" /><span>{x('f.family')}</span></label>
+      <button type="reset" class="link-btn">{x('f.clear')}</button>
+    </form>
+    <div class="diary-col" data-diary-col hidden>
+      <label>{x('col.rename')}<input type="text" maxlength="40" data-diary-col-name /></label>
+      <button type="button" class="btn small secondary" data-diary-col-save>{x('col.save')}</button>
+      <button type="button" class="btn small secondary" data-diary-col-remove>{x('col.remove')}</button>
+      <span class="muted small">{x('col.removeNote')}</span>
+    </div>
+    <div class="diary-status"><p role="status" aria-live="polite" data-diary-status>{x('loading')}</p><button type="button" class="link-btn" data-diary-undo hidden>{x('undo')}</button><button type="button" class="link-btn" data-diary-retry hidden>{x('retry')}</button></div>
+    <p data-diary-empty hidden><span></span> <a href={href(locale, 'recipes')}>{x('browse')}</a></p>
+    <ol class="diary-list" data-diary-list aria-label={x('list')}></ol>
+    <section class="diary-data" aria-labelledby="diary-data-h">
+      <h2 id="diary-data-h">{x('data')}</h2>
+      <p class="muted small">{x('data.note')}</p>
+      <div class="actions">
+        <button type="button" class="btn secondary" data-diary-export>{x('export')}</button>
+        <label class="btn secondary diary-file">{x('import')}<input type="file" accept="application/json,.json" data-diary-import /></label>
+      </div>
+    </section>
+  </div>
+  <script>import '../scripts/diary-page';</script>
+</Base>

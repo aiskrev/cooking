@@ -7,7 +7,16 @@ import Carousel from '../components/Carousel.astro';
 import Lightbox from '../components/Lightbox.astro';
 import RecipeCard from '../components/RecipeCard.astro';
 import RecipeTools from '../components/RecipeTools.astro';
+import RecipeGuides from '../components/RecipeGuides.astro';
 import Community from '../components/Community.astro';
+import AboutRecipe from '../components/AboutRecipe.astro';
+import SwapPanel from '../components/SwapPanel.astro';
+import Nutrition from '../components/Nutrition.astro';
+import Cost from '../components/Cost.astro';
+import Assist from '../components/Assist.astro';
+import MenuAdd from '../components/MenuAdd.astro';
+import { tMenu } from '../i18n/features/menu';
+import { tPlan } from '../i18n/features/plan';
 import { englishIngredients, getRecipes, getPhotos, getRelated, categoryName, type Photo as PhotoT, type Recipe } from '../lib/recipes';
 import { ogImage, schemaImages, stepImageUrl, thumbUrl } from '../lib/images';
 import { isoDuration, jsonForScript, slugify } from '../lib/text';
@@ -15,6 +24,9 @@ import { siteText, authorName } from '../site.config';
 import { href, t, tn, formatMinutes, formatDate, portionsLabel, localeInfo, termLabel, type Locale } from '../i18n';
 import { ingredientLine, type Ing } from '../i18n/ingredients';
 import { ingredientNames, possibleAllergens } from '../lib/allergens.mjs';
+import { recipeMarks } from '../lib/cook/session';
+import { originView } from '../lib/origin/view';
+import { tCook } from '../i18n/features/cook';
 
 interface Props { locale: Locale; recipe: Recipe; all: Recipe[]; otherRecipe?: Recipe }
 const { locale, recipe, all, otherRecipe } = Astro.props;
@@ -29,7 +41,6 @@ const heroPhoto: PhotoT | undefined = (d.hero && photos.get(d.hero)) || cover;
 const socialPhoto: PhotoT | undefined = (d.social && photos.get(d.social)) || cover;
 const total = d.prepTime + d.cookTime + d.restTime;
 const url = new URL(Astro.url.pathname, Astro.site).href;
-const statusKey = recipe.bg.status;
 
 // ---- Снимки: една заглавна (най-силният кадър на готовото ястие) + карусел с всички кадри на рецептата ----
 // Каруселът започва със заглавната снимка (представянето на ястието), после следват кадрите в подредената последователност
@@ -109,7 +120,9 @@ const crumbs = {
   ],
 };
 const related = getRelated(recipe, all, 3);
-const cookData = d.steps.map((s, i) => ({ n: i + 1, title: s.title ?? '', text: s.text, why: s.why ?? '', cue: s.cue ?? '', avoid: s.avoid ?? '', time: s.time ?? 0 }));
+const cookData = d.steps.map((s, i) => ({ n: i + 1, title: s.title ?? '', text: s.text, why: s.why ?? '', cue: s.cue ?? '', avoid: s.avoid ?? '', time: s.time ?? 0, ...(s.photo ? { photo: s.photo } : {}) }));
+// Отпечатъците са от българския оригинал: започнатото готвене е едно и също на двата езика
+const cookPayload = { id: recipe.id, title: d.title, titles: ingData.titles, ...recipeMarks(recipe.bg), steps: cookData };
 const chef = [
   d.technique && { h: t(locale, 'recipe.technique'), t: d.technique },
   d.temperature && { h: t(locale, 'recipe.temperature'), t: d.temperature },
@@ -117,7 +130,7 @@ const chef = [
 ].filter(Boolean) as { h: string; t: string }[];
 const catName = categoryName(locale, recipe);
 const alt = { bg: href('bg', 'recipes', recipe.id), ...(locale === 'en' || otherRecipe ? { en: href('en', 'recipes', recipe.id) } : {}) };
-const showNote = locale === 'en' && recipe.translation && !recipe.translation.reviewed;
+const origin = originView(recipe, photos);
 ---
 <Base
   locale={locale}
@@ -134,6 +147,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
 >
   <div class="read-line" data-read-line aria-hidden="true"></div>
   <article class="wrap recipe" data-pagefind-body data-recipe data-base-servings={d.servings}>
+    <span hidden data-pagefind-filter="id[data-v]" data-v={recipe.id}></span>{/* търсене само сред рецептите, които отговарят на условията (src/scripts/search-page.ts) */}
     <span hidden data-pagefind-filter="category[data-v]" data-v={d.category}></span>
     {d.difficulty && <span hidden data-pagefind-filter="difficulty[data-v]" data-v={d.difficulty}></span>}
     {d.cuisine && <span hidden data-pagefind-filter="cuisine[data-v]" data-v={d.cuisine}></span>}
@@ -154,13 +168,6 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
         <li aria-current="page">{d.title}</li>
       </ol>
     </nav>
-
-    {d.review && (
-      <div class="notice" role="note">
-        <strong>{t(locale, `status.${statusKey}` as any)}</strong>
-        <p>{t(locale, `status.${statusKey}.text` as any)}</p>
-      </div>
-    )}
 
     <header class="recipe-head">
       <div class="recipe-intro">
@@ -191,9 +198,23 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
           <a class="btn" href="#sastavki">{t(locale, 'recipe.toIngredients')}</a>
           <button type="button" class="btn secondary" data-cook-open>{t(locale, 'recipe.cookMode')}</button>
           <button type="button" class="btn secondary" data-fav-toggle aria-pressed="false">{t(locale, 'favorites.add')}</button>
+          <button type="button" class="btn secondary" data-menu-open={recipe.id}>{tMenu(locale, 'add.open')}</button><MenuAdd />
+          <a class="btn secondary" href={`${href(locale, 'plan')}#dish=${recipe.id}`}>{tPlan(locale, 'link.recipe')}</a>
           <button type="button" class="btn secondary" data-cooked-toggle aria-pressed="false">{t(locale, 'recipe.cooked')}</button>
           <button type="button" class="btn secondary" data-print>{t(locale, 'recipe.print')}</button>
           <button type="button" class="btn secondary" data-share data-share-title={d.title}>{t(locale, 'recipe.share')}</button>
+        </div>
+        {/* Започнато готвене (src/scripts/cook-mode.ts): показва се само ако има запис в този браузър */}
+        <div class="notice cook-resume" data-cook-resume role="region" aria-label={tCook(locale, 'resume.label')} tabindex="-1" hidden>
+          <p data-resume-lead></p>
+          <p class="muted small" data-resume-at></p>
+          <p class="cook-resume-timers" data-resume-timers hidden></p>
+          <p class="muted small" data-resume-note hidden>{tCook(locale, 'timer.note')}</p>
+          <div class="actions">
+            <button type="button" class="btn small" data-resume-go></button>
+            <button type="button" class="btn small secondary" data-resume-restart>{tCook(locale, 'resume.restart')}</button>
+            <button type="button" class="btn small secondary" data-resume-finish>{tCook(locale, 'resume.finish')}</button>
+          </div>
         </div>
         <p class="muted small" data-cooked-count hidden></p>
         <p class="small" role="status" aria-live="polite" data-actions-status></p>
@@ -207,14 +228,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
       )}
     </header>
 
-    {d.illustrative && (
-      <div class="notice illustrative" role="note">
-        <strong>{t(locale, 'recipe.illustrative')}</strong>
-        <p>{t(locale, 'recipe.illustrativeText')}</p>
-      </div>
-    )}
-
-    {showNote && <p class="notice small-notice" role="note">{t(locale, 'recipe.translationNote')}</p>}
+    <AboutRecipe locale={locale} recipe={recipe} other={otherRecipe} view={origin} />
 
     <nav class="page-nav" aria-label={t(locale, 'recipe.pageNav')}>
       <ul>
@@ -232,6 +246,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
       <section class="ingredients" id="sastavki" aria-labelledby="h-sastavki">
         <h2 id="h-sastavki">{t(locale, 'recipe.ingredients')}</h2>
         <RecipeTools locale={locale} servings={d.servings} canScale={canScale} />
+        <SwapPanel locale={locale} recipe={recipe} other={otherRecipe} />
         {ingGroups.map((g) => (
           <>
             {g.title && <h3>{g.title}</h3>}
@@ -248,6 +263,9 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
           </>
         ))}
         {canScale && <p class="muted small">{t(locale, 'recipe.scaleNote')}</p>}
+        <Nutrition locale={locale} recipe={recipe} other={otherRecipe} />
+        <Cost locale={locale} mode="recipe" />
+        <Assist locale={locale} recipe={recipe} other={otherRecipe} />
         {d.mise.length > 0 && (
           <div class="mise">
             <h3>{t(locale, 'recipe.mise')}</h3>
@@ -290,11 +308,11 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
       </section>
     )}
 
-    {(d.tips.length > 0 || d.mistakes.length > 0 || d.substitutions.length > 0) && (
+    {(origin.tips.length > 0 || d.mistakes.length > 0 || d.substitutions.length > 0) && (
       <section class="advice" aria-labelledby="h-tips" data-reveal>
         <h2 id="h-tips">{t(locale, 'recipe.advice')}</h2>
         <div class="chef-grid">
-          {d.tips.length > 0 && <div class="chef-card"><h3>{t(locale, 'recipe.tips')}</h3><ul>{d.tips.map((x) => <li>{x}</li>)}</ul></div>}
+          {origin.tips.length > 0 && <div class="chef-card"><h3>{t(locale, 'recipe.tips')}</h3><ul>{origin.tips.map((x) => <li>{x}</li>)}</ul></div>}
           {d.mistakes.length > 0 && <div class="chef-card"><h3>{t(locale, 'recipe.mistakes')}</h3><ul>{d.mistakes.map((x) => <li>{x}</li>)}</ul></div>}
           {d.substitutions.length > 0 && <div class="chef-card"><h3>{t(locale, 'recipe.substitutions')}</h3><ul>{d.substitutions.map((x) => <li>{x}</li>)}</ul></div>}
         </div>
@@ -312,7 +330,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
       </section>
     )}
 
-    {d.context && <p class="notice small-notice" role="note"><strong>{t(locale, 'recipe.note')}</strong> {d.context}</p>}
+    {origin.note && <p class="notice small-notice" role="note"><strong>{t(locale, 'recipe.note')}</strong> {origin.note}</p>}
 
     <section class="notes-md" aria-label={t(locale, 'recipe.notes')}><Content /></section>
 
@@ -328,6 +346,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
         </ul>
       </section>
     )}
+    <RecipeGuides recipe={recipe} locale={locale} />
 
     <p class="print-only">{t(locale, 'recipe.printFrom', { name: text.name, url })}</p>
   </article>
@@ -349,7 +368,7 @@ const showNote = locale === 'en' && recipe.translation && !recipe.translation.re
     <button type="button" data-cook-open>{t(locale, 'recipe.quickCook')}</button>
   </nav>
 
-  <script type="application/json" id="cook-data" set:html={jsonForScript({ title: d.title, steps: cookData })} />
+  <script type="application/json" id="cook-data" set:html={jsonForScript(cookPayload)} />
   <script type="application/json" id="ing-data" set:html={jsonForScript(ingData)} />
   <Lightbox />
 </Base>

@@ -20,6 +20,8 @@
 //   users.manage      потребители и роли на администрацията, прекратяване на чужди сесии
 //   settings.read     системни настройки (без тайни)
 //   settings.write    настройки на сайта (име, описание, автор)
+//   quality.read      контрол на качеството: проблеми, история, сравнение, износ
+//   quality.run       пускане и прекратяване на проверка (само чете съдържанието)
 export const ROLES = {
   owner: 'Собственик',
   admin: 'Администратор',
@@ -32,7 +34,7 @@ export const ROLES = {
 const ALL = [
   'recipes.read', 'recipes.write', 'recipes.publish', 'recipes.delete', 'recipes.purge', 'media.read', 'media.write', 'translations.write',
   'taxonomy.read', 'taxonomy.write', 'site.read', 'site.publish', 'community.moderate', 'audit.read', 'backup.create',
-  'backup.restore', 'users.manage', 'settings.read', 'settings.write',
+  'backup.restore', 'users.manage', 'settings.read', 'settings.write', 'quality.read', 'quality.run',
 ];
 
 export const ROLE_PERMISSIONS = {
@@ -40,10 +42,10 @@ export const ROLE_PERMISSIONS = {
   // администраторът управлява съдържанието и сайта; потребителите и възстановяването са само на собственика
   admin: ALL.filter((p) => !['users.manage', 'backup.restore', 'recipes.purge'].includes(p)),
   // редакторът създава и редактира; публикуването (на рецепта и на сайта) се дава поотделно чрез can_publish
-  editor: ['recipes.read', 'recipes.write', 'media.read', 'media.write', 'translations.write', 'taxonomy.read', 'site.read'],
-  translator: ['recipes.read', 'media.read', 'translations.write', 'taxonomy.read', 'site.read'],
+  editor: ['recipes.read', 'recipes.write', 'media.read', 'media.write', 'translations.write', 'taxonomy.read', 'site.read', 'quality.read'],
+  translator: ['recipes.read', 'media.read', 'translations.write', 'taxonomy.read', 'site.read', 'quality.read'],
   moderator: ['community.moderate', 'site.read'],
-  viewer: ['recipes.read', 'media.read', 'taxonomy.read', 'site.read', 'audit.read', 'settings.read'],
+  viewer: ['recipes.read', 'media.read', 'taxonomy.read', 'site.read', 'audit.read', 'settings.read', 'quality.read'],
 };
 
 /** Правата на потребителя: от ролята, плюс правото за публикуване, ако е дадено поотделно. */
@@ -82,6 +84,18 @@ export const ROUTES = [
   R('*', /^\/admin\/api\/backups(\/.*)?$/, 'backup.create'),
   // справки и SEO проверка (само четене)
   R('GET', /^\/admin\/(reports|seo|translations)$/, 'recipes.read'),
+  // кулинарни проби: списъкът; записът е по рецепта (/admin/api/recipes/<адрес>/trials|photo-notes) и е recipes.write
+  R('GET', /^\/admin\/trials$/, 'recipes.read'),
+  // сезонен календар: прегледът е четене; ръчната корекция – като настройките на сайта
+  R('GET', /^\/admin\/seasons$/, 'recipes.read'),
+  R('POST', /^\/admin\/api\/seasons\/[a-z]+$/, 'settings.write'),
+  // кулинарни области: опашката е четене; потвърждаването – редакция на рецепти
+  R('GET', /^\/admin\/regions$/, 'recipes.read'),
+  R('POST', /^\/admin\/api\/regions$/, 'recipes.write'),
+  // контрол на качеството: всичко е четене; отделно право само за пускане и прекратяване
+  R('GET', /^\/admin\/quality(\/compare|\/runs\/[^/]+)?$/, 'quality.read'),
+  R('GET', /^\/admin\/api\/quality\/(status|export\.json|export\.csv)$/, 'quality.read'),
+  R('POST', /^\/admin\/api\/quality\/(run|cancel)$/, 'quality.run'),
   // дубликати на снимки
   R('GET', /^\/admin\/duplicates$/, 'media.read'),
   R('GET', /^\/admin\/api\/duplicates$/, 'media.read'),

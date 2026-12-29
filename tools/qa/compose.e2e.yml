@@ -13,6 +13,7 @@ services:
       - ${E2E_CONTENT:?}:/app/src/content/recipes
       - ./cms:/app/cms:ro
       - ./src/lib:/app/src/lib:ro
+      - ./src/i18n:/app/src/i18n:ro
       - ./scripts:/app/scripts:ro
     environment:
       SITE_URL: http://localhost:8080

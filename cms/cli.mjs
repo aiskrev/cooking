@@ -106,6 +106,8 @@ try {
       const r = restoreDatabase(ctx, dir, { recoveryStamp, allowNoManifest: !!opts['no-manifest'], allowNoKey: !!opts['no-key'] });
       if (!r.hasKey) out('ВНИМАНИЕ: ключът не е върнат от копието. Ако вторият фактор не работи, изключете го с disable-mfa и го настройте наново.');
       if (fs.existsSync(path.join(dir, 'originals'))) fs.cpSync(path.join(dir, 'originals'), ctx.paths.originals, { recursive: true });
+      // личните снимки от дневника вървят с базата, която ги описва
+      if (fs.existsSync(path.join(dir, 'diary'))) fs.cpSync(path.join(dir, 'diary'), ctx.paths.diary, { recursive: true });
       out('Възстановено. Предишната база е в ' + r.recovery + '. Стартирайте услугата: docker compose start cms');
       process.exit(0);
     }
@@ -165,6 +167,7 @@ try {
       ctx.db.tx(() => {
         ctx.db.run('UPDATE users SET role = ?, updated_at = ? WHERE id = ?', role, Date.now(), u.id);
         ctx.db.run('DELETE FROM user_sessions WHERE user_id = ?', u.id); // новата роля важи от следващия вход
+        ctx.db.run('DELETE FROM sync_devices WHERE user_id = ?', u.id);
       });
       ctx.audit('system', 'user.role', String(u.id), { from: u.role, to: role, via: 'cli' });
       out(`Ролята е „${role}“. Потребителят трябва да влезе отново.`);

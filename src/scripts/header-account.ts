@@ -1,6 +1,7 @@
 // Заглавка: „Вход“ за гости; за влезли – бутон с менюто на профила (разкриващ се списък: aria-expanded, Escape, клик извън менюто).
-import { tc, hrefc } from '../i18n/client';
-import { getMe, signOut, type Me } from './account';
+import { locale, tc, hrefc } from '../i18n/client';
+import { getMe, hasSessionHint, signOut, type Me } from './account';
+import { syncFlag } from './sync-flag';
 
 const link = document.querySelector<HTMLAnchorElement>('[data-account-link]');
 const wrap = document.querySelector<HTMLElement>('[data-account]');
@@ -35,6 +36,7 @@ function menuFor(me: Me) {
   add(tc('profile.title'), hrefc('account'));
   add(tc('profile.favorites'), hrefc('account') + '#lyubimi');
   add(tc('profile.cooked'), hrefc('account') + '#sgotveni');
+  add(locale === 'bg' ? 'Моят дневник' : 'My diary', hrefc('diary'));
   add(tc('profile.settings'), hrefc('account') + '#nastroyki');
   if (me.role === 'moderator' || me.role === 'admin') add(tc('account.moderation'), hrefc('moderation'));
   add(tc('account.signOut'), undefined, async () => { await signOut(); location.href = hrefc(); });
@@ -58,4 +60,8 @@ function guest() {
 }
 
 getMe().then((r) => (r.user ? menuFor(r.user) : guest()));
+// F19: кодът на синхронизацията се тегли само ако е включена в този браузър и има вход
+const sync = () => { if (syncFlag() && hasSessionHint()) void import('./sync-run').then((m) => m.start()).catch(() => {}); };
+sync();
+document.addEventListener('account:change', sync);
 document.addEventListener('account:change', (e) => { const u = (e as CustomEvent<Me | null>).detail; if (u) menuFor(u); else guest(); });

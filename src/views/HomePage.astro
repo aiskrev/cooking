@@ -5,8 +5,10 @@ import RecipeCard from '../components/RecipeCard.astro';
 import RecipeFeature from '../components/RecipeFeature.astro';
 import CategoryTiles from '../components/CategoryTiles.astro';
 import ChristmasTiles from '../components/discovery/ChristmasTiles.astro';
+import SeasonHome from '../components/SeasonHome.astro';
 import Photo from '../components/Photo.astro';
 import HomeHeroRecipe from '../components/HomeHeroRecipe.astro';
+import HomeKitchen from '../components/HomeKitchen.astro';
 import { getRecipes, getCategories, getPhotos } from '../lib/recipes';
 import { recipeFacets } from '../lib/discovery';
 import { featureMeta } from '../lib/feature-meta';
@@ -84,6 +86,8 @@ const jsonLd = {
     </div>
   </section>
 
+  <HomeKitchen locale={locale} />
+
   {featured.length > 0 && (
     <section class="section wrap" aria-labelledby="h-feat">
       <div class="section-head" data-reveal><h2 id="h-feat" class="h-display underlined">{t(locale, 'home.featured')}</h2><a class="more-link" href={href(locale, 'recipes')}>{t(locale, 'home.allLink')}</a></div>
@@ -97,6 +101,8 @@ const jsonLd = {
       <div class="disc disc-part" data-christmas-tiles data-locale={locale} data-src={`${href(locale)}christmas-tables.json`}><ChristmasTiles locale={locale} tiles={xmasTiles} single /></div>
     </section>
   )}
+
+  <SeasonHome locale={locale} />
 
   {categories.length > 0 && (
     <section class="section wrap" aria-labelledby="h-cats">

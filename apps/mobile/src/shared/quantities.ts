@@ -1,4 +1,4 @@
-// ГЕНЕРИРАН ФАЙЛ от src/i18n/index.ts и src/i18n/ingredients.ts – не се редактира тук. Обновяване: npm run shared
+// ГЕНЕРИРАН ФАЙЛ от src/i18n/amounts.ts и src/i18n/ingredients.ts – не се редактира тук. Обновяване: npm run shared
 export type Locale = 'bg' | 'en';
 
 export function formatAmount(locale: Locale, n: number): string {

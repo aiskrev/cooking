@@ -1,6 +1,7 @@
 // Ред със съставка на конкретен език + преоразмеряване на порциите. Ползва се и от сървъра (първоначален текст),
 // и от браузъра (смяна на порциите, списък за пазаруване) – еднаква логика на двете места.
-import { formatAmount, unitLabel, type Locale } from './index';
+import { formatAmount, unitLabel } from './amounts.ts';
+import type { Locale } from './index';
 
 /** Съкратен запис на съставка (за JSON в страницата) */
 export interface Ing {

@@ -1,0 +1,19 @@
+---
+// „Въпрос за рецептата“ (F07): помощ по правила и търсене в текста на рецептата. Данните са от същата страница; кодът се зарежда при първото отваряне (редът за това е в src/scripts/cook-mode.ts, за да няма още един файл за всяка рецепта).
+import type { Locale } from '../i18n';
+import { tAssist } from '../i18n/features/assist';
+import { assistPage } from '../lib/assist/page';
+import type { Recipe } from '../lib/recipes';
+import { jsonForScript } from '../lib/text';
+import { assistEnabled } from '../lib/features';
+import { tAssistAi } from '../i18n/features/assist-ai';
+import '../styles/panel.css';
+interface Props { locale: Locale; recipe: Recipe; other?: Recipe }
+const { locale, recipe, other } = Astro.props;
+const data = await assistPage(locale, recipe, other);
+---
+<details class="panel assist" data-assist data-fail={tAssist(locale, 'load.fail')} data-pagefind-ignore hidden>
+  <summary>{tAssist(locale, 'title')}</summary>
+  <div class="panel-body" data-assist-body data-about={assistEnabled ? tAssistAi(locale, 'about') : undefined}></div>
+</details>
+<script type="application/json" id="assist-data" set:html={jsonForScript(data)} />

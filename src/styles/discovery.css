@@ -219,3 +219,4 @@
 .disc .dbtn-primary { color: var(--d-on-accent); }
 .disc .dlink { color: var(--d-accent); }
 @media (max-width: 30rem) { .dsearch-icon { display: none; } .dsearch-field { padding-left: 1.1rem; } .dsearch-submit { padding: 0 1.1rem; } }
+.dtech-more { margin: 1.25rem 0 0; font-size: var(--fs-sm); }

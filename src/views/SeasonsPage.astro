@@ -1,0 +1,68 @@
+---
+// „Сезонен кулинарен календар“ (/bg/sezonen-kalendar/, /en/seasonal-calendar/): текущият период, годината накратко и колекциите.
+// Датите и изборът са в src/lib/seasons/periods.json; ръчните корекции – от администрацията (_seasons.json).
+import '../styles/seasons.css';
+import Base from '../layouts/Base.astro';
+import RecipeCard from '../components/RecipeCard.astro';
+import { getSeasons, SOURCES } from '../lib/seasons/site';
+import { SEASON_SCRIPT } from '../lib/seasons/switch-script.mjs';
+import { isoOf, orthodoxEaster } from '../lib/seasons/core';
+import { tSeasons, type SeasonKey } from '../i18n/features/seasons';
+import { href, t, type Locale } from '../i18n';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const { seasons, current, schedule, year } = await getSeasons(locale);
+const tx = (k: string, p?: Record<string, string>) => tSeasons(locale, k as SeasonKey, p);
+const day = (iso: string, o: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'long' }) => new Intl.DateTimeFormat(locale === 'bg' ? 'bg-BG' : 'en-GB', { ...o, timeZone: 'UTC' }).format(new Date(`${iso}T00:00:00Z`));
+const when = (s: (typeof seasons)[number]) => (s.datesChanged ? `${day(`2028-${s.period.start.md}`)} – ${day(`2028-${s.period.end.md}`)}` : tx(`${s.period.id}.when`));
+const easterDates = [year, year + 1, year + 2].map((y) => day(isoOf(orthodoxEaster(y)), { day: 'numeric', month: 'long', year: 'numeric' })).join('; ');
+const xmasPage = { eve: 'bgxmas', christmas: 'intlxmas' } as const;
+const other = locale === 'bg' ? 'en' : 'bg';
+const page = new URL(href(locale, 'seasons'), Astro.site).href;
+const jsonLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: t(locale, 'breadcrumb.home'), item: new URL(href(locale), Astro.site).href },
+  { '@type': 'ListItem', position: 2, name: tx('title'), item: page },
+] };
+---
+<Base locale={locale} title={tx('title')} description={tx('description')} alt={{ bg: href('bg', 'seasons'), en: href('en', 'seasons') }} fallback={href(other, 'seasons')} jsonLd={jsonLd}>
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label={t(locale, 'breadcrumb.label')}>
+      <ol><li><a href={href(locale)}>{t(locale, 'breadcrumb.home')}</a></li><li aria-current="page">{tx('title')}</li></ol>
+    </nav>
+    <div class="page-head"><h1>{tx('title')}</h1><p>{tx('lead')}</p></div>
+
+    <div class="season-year" data-season-schedule={schedule} data-season-now={current}>
+      <p class="season-now">
+        {seasons.map(({ period }) => <span data-season-for={period.id} hidden={period.id !== current}>{tx('now')}: <a class="more-link" href={`#season-${period.id}`}>{tx(`${period.id}.title`)}</a></span>)}
+      </p>
+      <h2 class="h-display underlined">{tx('calendar')}</h2>
+      <ol class="season-list">
+        {seasons.map((s) => (
+          <li><a href={`#season-${s.period.id}`} data-season-link={s.period.id} aria-current={s.period.id === current ? 'date' : undefined}>
+            <span class="season-list-title">{tx(`${s.period.id}.title`)}</span><span class="season-list-when">{when(s)}</span>
+          </a></li>
+        ))}
+      </ol>
+      <script is:inline set:html={SEASON_SCRIPT}></script>
+    </div>
+
+    {seasons.map((s) => {
+      const id = s.period.id, xmas = xmasPage[id as keyof typeof xmasPage];
+      return (
+        <section class="section season-block" id={`season-${id}`} aria-labelledby={`h-season-${id}`}>
+          <p class="eyebrow">{when(s)}</p>
+          <h2 id={`h-season-${id}`} class="h-display underlined">{tx(`${id}.title`)}</h2>
+          <p class="season-lead">{tx(`${id}.lead`)}</p>
+          <p class="muted season-note">{tx(`${id}.note`)} {id === 'easter' && tx('easterDates', { dates: easterDates })} {tx('note.editorial')}</p>
+          {s.fallback && <p class="muted">{tx('fallback')}</p>}
+          {s.recipes.length > 0 ? <ul class="grid">{s.recipes.map((r) => <li><RecipeCard recipe={r} locale={locale} /></li>)}</ul> : <p class="muted">{tx('soon')}</p>}
+          {xmas && <p><a class="more-link" href={href(locale, xmas)}>{t(locale, `${xmas}.title`)}</a></p>}
+          <details class="season-sources">
+            <summary>{tx('sources')}<span class="sr-only"> – {tx(`${id}.title`)}</span></summary>
+            <ul>{s.period.sources.map((k) => <li><a href={SOURCES[k].url} rel="noopener noreferrer" target="_blank">{tx(`src.${k}`)}</a> <span class="muted">({tx('checked', { date: day(SOURCES[k].checked, { day: 'numeric', month: 'long', year: 'numeric' }) })})</span></li>)}</ul>
+          </details>
+        </section>
+      );
+    })}
+  </div>
+</Base>

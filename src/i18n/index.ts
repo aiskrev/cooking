@@ -21,15 +21,17 @@ export const routeSegments = {
     recipes: 'recepti', categories: 'kategorii', tags: 'etiketi', search: 'tursene', favorites: 'lyubimi', shopping: 'spisak',
     login: 'vhod', register: 'registratsia', forgot: 'zabravena-parola', reset: 'nova-parola', verify: 'potvarzhdenie',
     account: 'profil', moderation: 'moderatsia', privacy: 'poveritelnost', cookies: 'biskvitki', ebag: 'ebag-kolichka', bgxmas: 'balgarska-koledna-trapeza', intlxmas: 'mezhdunarodna-koledna-trapeza', app: 'prilozhenie',
+    pantry: 'kakvo-imam', menu: 'sedmichno-menyu', plan: 'plan-za-gotvene', worldmap: 'karta-na-sveta', bgmap: 'karta-na-balgariya', seasons: 'sezonen-kalendar', diary: 'dnevnik', products: 'produkti', techniques: 'tehniki',
   },
   en: {
     recipes: 'recipes', categories: 'categories', tags: 'tags', search: 'search', favorites: 'favorites', shopping: 'shopping-list',
     login: 'sign-in', register: 'register', forgot: 'forgot-password', reset: 'reset-password', verify: 'verify-email',
     account: 'account', moderation: 'moderation', privacy: 'privacy', cookies: 'cookies', ebag: 'ebag-cart', bgxmas: 'bulgarian-christmas-table', intlxmas: 'international-christmas-table', app: 'app',
+    pantry: 'what-i-have', menu: 'weekly-menu', plan: 'cooking-plan', worldmap: 'world-map', bgmap: 'map-of-bulgaria', seasons: 'seasonal-calendar', diary: 'cooking-diary', products: 'ingredients', techniques: 'techniques',
   },
 } as const;
-/** Лични и служебни страници: noindex и извън картата на сайта (вход, профил, модерация, любими) */
-export const privateRoutes: RouteKey[] = ['favorites', 'login', 'register', 'forgot', 'reset', 'verify', 'account', 'moderation', 'ebag'];
+/** Лични и служебни страници: noindex и извън картата на сайта (вход, профил, модерация, любими, личен списък) */
+export const privateRoutes: RouteKey[] = ['favorites', 'shopping', 'login', 'register', 'forgot', 'reset', 'verify', 'account', 'moderation', 'ebag', 'menu', 'plan', 'diary'];
 export type RouteKey = keyof (typeof routeSegments)['bg'];
 
 /** /bg/ , /en/recipes/ , /en/recipes/<slug>/  – винаги с наклонена черта накрая (trailingSlash: 'always') */
@@ -77,18 +79,6 @@ export function formatDate(locale: Locale, d: Date): string {
 
 export const portionsLabel = (locale: Locale, n: number) => tn(locale, 'recipe.portions', n);
 
-/** Количество с дроби: 1.5 -> „1½“ (bg: 0,4 / en: 0.4 за десетични) */
-export function formatAmount(locale: Locale, n: number): string {
-  const frac = [[0.25, '¼'], [0.5, '½'], [0.75, '¾'], [0.333, '⅓'], [0.667, '⅔']] as const;
-  const whole = Math.floor(n + 1e-9);
-  const rest = n - whole;
-  if (rest < 0.04) return String(whole);
-  for (const [v, ch] of frac) if (Math.abs(rest - v) < 0.04) return (whole ? String(whole) : '') + ch;
-  if (rest > 0.96) return String(whole + 1);
-  const s = String(Math.round(n * 10) / 10);
-  return locale === 'bg' ? s.replace('.', ',') : s;
-}
-
 /** Нормализира текст за търсене/филтър */
 export const norm = (locale: Locale, s: string) => s.toLocaleLowerCase(localeInfo[locale].intl).normalize('NFC');
 
@@ -103,10 +93,5 @@ export function termLabel(locale: Locale, group: TaxGroup, bgValue: string): str
 export const hasTerm = (group: TaxGroup, bgValue: string) => bgValue in (taxonomy[group] ?? {});
 export const taxonomyKeys = (group: TaxGroup) => Object.keys(taxonomy[group] ?? {});
 
-const PLURAL_UNITS: Record<string, string> = { clove: 'cloves', bunch: 'bunches', head: 'heads', sprig: 'sprigs', pinch: 'pinches', slice: 'slices', leaf: 'leaves' };
-/** Показвана мерна единица: английските формати за „скилидка/връзка…“ се членуват по количество (1 clove, 2 cloves). */
-export function unitLabel(locale: Locale, unit: string | undefined, amount?: number): string {
-  if (!unit) return '';
-  if (locale === 'bg') return unit;
-  return amount !== undefined && Math.abs(amount - 1) > 1e-9 && unit in PLURAL_UNITS ? PLURAL_UNITS[unit] : unit;
-}
+/** Количества и мерни единици: в amounts.ts, за да се ползват и от сървъра без речниците */
+export { formatAmount, unitLabel } from './amounts.ts';

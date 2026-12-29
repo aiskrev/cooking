@@ -5,6 +5,7 @@ import path from 'node:path';
 import { spawn } from 'node:child_process';
 import { slugs, contentHash, readRecipe, listPhotoFiles } from './recipes.mjs';
 import { readRegistry } from './cuisine-store.mjs';
+import { syncOrigin } from './origin.mjs';
 import { readTranslation } from './translations.mjs';
 import { copyRelease } from './release-copy.mjs';
 
@@ -112,6 +113,7 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
   const stage = path.join(ctx.config.releasesDir, '.tmp-' + id);
   const logPath = path.join(ctx.paths.logs, `build-${id}.log`);
   const jobId = ctx.db.run('INSERT INTO build_jobs (status, stage, started_at, release_id, log_path, triggered_by) VALUES (?, ?, ?, ?, ?, ?)', 'running', 'старт', Date.now(), id, logPath, userId ?? null).id;
+  syncOrigin(ctx); // пробите и бележките за снимки – от базата, преди да се снеме съдържанието
   const manifest = currentManifest(ctx); // снимка на съдържанието в момента на стартиране
   const prevManifest = currentRelease(ctx)?.manifest ?? {};
   const actor = userId ? (ctx.db.get('SELECT email FROM admin_users WHERE id = ?', userId)?.email ?? 'admin') : 'system';
@@ -119,7 +121,7 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
   (async () => {
     fs.mkdirSync(ctx.config.releasesDir, { recursive: true });
     const logFd = fs.openSync(logPath, 'a');
-    const env = { ASTRO_OUT_DIR: tmp, SITE_URL: ctx.config.siteUrl, INDEXABLE: ctx.config.indexable ? '1' : '', MEDIA_PROTECTION_FILE: path.join(ctx.config.contentDir, '_media-protection.json') };
+    const env = { ASTRO_OUT_DIR: tmp, SITE_URL: ctx.config.siteUrl, INDEXABLE: ctx.config.indexable ? '1' : '', ENABLE_ASSIST: ctx.config.assist.enabled ? '1' : '', MEDIA_PROTECTION_FILE: path.join(ctx.config.contentDir, '_media-protection.json') };
     const bin = (n) => path.join(ctx.config.appDir, 'node_modules/.bin', n);
     const stages = ctx.buildStages ? ctx.buildStages({ tmp, env, bin }) : [
       ['проверка на рецептите', 'node', ['scripts/validate-recipes.mjs', ctx.config.contentDir]],

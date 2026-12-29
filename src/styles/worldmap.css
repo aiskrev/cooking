@@ -1,0 +1,40 @@
+/* „Кулинарна карта на света“ (F11). Избраното се различава по пунктиран дебел контур и квадратен знак, не само по цвят. */
+.wm [hidden] { display: none !important; }
+.wm-filters { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: end; margin: 0 0 0.5rem; }
+.wm-filters label { display: flex; flex-direction: column; gap: 0.25rem; font-size: var(--fs-sm); flex: 1 1 12rem; min-width: 0; }
+.wm-filters input, .wm-filters select { min-height: 44px; width: 100%; box-sizing: border-box; padding: 0.4rem 0.6rem; font: inherit; font-size: 1rem; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.wm-status { min-height: 1.5em; margin: 0 0 0.75rem; }
+.wm-picked { border: 2px dashed var(--accent); border-radius: 8px; padding: 1rem; margin: 0 0 1.5rem; scroll-margin-top: 6rem; }
+.wm-picked h2 { font-size: var(--fs-sm); color: var(--muted); margin: 0; font-weight: 400; }
+.wm-picked h3 { margin: 0.25rem 0; }
+.wm-map { margin: 0 0 2rem; }
+.wm-tools { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 0.5rem; }
+.wm-tools .btn, .wm-filters .btn, .wm-picked .btn { min-height: 44px; min-width: 44px; }
+.wm-frame { position: relative; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2); overflow: hidden; aspect-ratio: 1000 / 390; }
+@media (max-width: 40rem) { .wm-frame { aspect-ratio: 4 / 3; } }
+.wm-wait, .wm-fail { position: absolute; inset: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; justify-content: center; text-align: center; padding: 0.5rem; margin: 0; font-size: var(--fs-sm); overflow: auto; }
+.wm-svg { position: absolute; inset: 0; display: block; width: 100%; height: 100%; touch-action: pan-y pinch-zoom; }
+.wm-svg.wm-zoomed { touch-action: none; cursor: grab; }
+.wm-svg path { vector-effect: non-scaling-stroke; }
+.wm-land { fill: var(--surface); stroke: var(--line); stroke-width: 0.6; }
+.wm-hatch-bg { fill: var(--surface); }
+.wm-hatch-line { stroke: var(--accent); stroke-width: 2.4; }
+.wm-has { fill: url(#wm-hatch); stroke: var(--text); stroke-width: 0.8; cursor: pointer; }
+.wm-has:hover { stroke-width: 2; }
+.wm-has:focus { outline: none; }
+.wm-has:focus-visible { stroke: var(--text); stroke-width: 4; }
+.wm-has.wm-selected { fill: var(--accent); stroke: var(--text); stroke-width: 3; stroke-dasharray: 6 3; }
+.wm-mark { fill: var(--text); stroke: var(--surface); stroke-width: 1.5; pointer-events: none; }
+.wm-has.wm-dim, .wm-mark.wm-dim { opacity: 0.25; }
+.wm-help { margin-bottom: 0.25rem; }
+.wm-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0 2rem; align-items: start; }
+.wm-list > li { border-top: 1px solid var(--line); padding: 0.75rem 0; scroll-margin-top: 6rem; min-width: 0; overflow-wrap: anywhere; }
+.wm-list > li[aria-current] { border-top: 3px dashed var(--accent); }
+.wm-list h3 { margin: 0 0 0.25rem; font-size: 1.15rem; }
+.wm-list p { margin: 0 0 0.25rem; }
+.wm-links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.wm-links a { display: inline-flex; align-items: center; min-height: 44px; }
+.wm details summary { box-sizing: border-box; min-height: 44px; padding: 0.6rem 0; cursor: pointer; }
+.wm details ul { margin: 0; padding: 0; list-style: none; }
+.wm details li a { display: flex; align-items: center; min-height: 44px; }
+.wm-note { max-width: 46rem; margin-top: 1.5rem; }

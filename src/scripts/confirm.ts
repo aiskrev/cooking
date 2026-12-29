@@ -16,11 +16,13 @@ export function confirmOn(btn: HTMLElement | null, mark = '✓'): void {
   window.setTimeout(() => i.remove(), 1600);
 }
 
+/** Ръчните редове в списъка за пазаруване (src/scripts/shopping-local.ts) */
+const manualLength = () => { try { const m = JSON.parse(localStorage.getItem('shopping-extra') ?? 'null')?.m; return m && typeof m === 'object' ? Object.values(m).filter((x: any) => x?.t && !x.x).length : 0; } catch { return 0; } };
 const listLength = (key: string) => { try { const v = JSON.parse(localStorage.getItem(key) ?? '[]'); return Array.isArray(v) ? v.length : 0; } catch { return 0; } };
 /** Броячите до „Любими“ и „За пазаруване“ в менюто – от списъците в този браузър. */
 export function paintCounts(bump?: 'favorites' | 'shopping'): void {
   for (const [name, key] of [['favorites', 'favorites'], ['shopping', 'shopping-list']] as const) {
-    const n = listLength(key);
+    const n = listLength(key) + (name === 'shopping' ? manualLength() : 0);
     document.querySelectorAll<HTMLElement>(`[data-nav-count="${name}"]`).forEach((el) => {
       el.hidden = n === 0;
       el.textContent = String(n);

@@ -24,6 +24,9 @@ due();
 setInterval(due, 60e3).unref();
 console.log(`[cms] база: ${ctx.paths.db}; приложени миграции: ${ctx.applied.join(', ') || 'няма нови'}; писма: ${ctx.config.mail.transport}${mailEnabled(ctx) ? '' : ' (изключени – регистрацията не е налична)'}`);
 
+if (ctx.config.assist.asked && !ctx.config.assist.enabled) console.warn(`[assist] изключен – липсва или е невалидно: ${ctx.config.assist.missing.join(', ')}`);
+else if (ctx.config.assist.enabled) console.log(`[assist] включен: ${ctx.config.assist.model}, таван ${ctx.config.assist.monthly / 1e6} USD на месец и ${ctx.config.assist.daily / 1e6} USD на ден`);
+
 const app = createApp(ctx);
 const server = serve({ fetch: app.fetch, port: ctx.config.port, hostname: '0.0.0.0' }, (i) => console.log(`[cms] слуша на порт ${i.port}`));
 const stop = () => { server.close(); ctx.db.close(); process.exit(0); };

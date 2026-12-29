@@ -27,6 +27,10 @@ const NAV_GROUPS = [
   ]],
   ['Проверки', [
     ['/admin/reports', 'Справки', 'reports', 'recipes.read'],
+    ['/admin/trials', 'Кулинарни проби', 'trials', 'recipes.read'],
+    ['/admin/seasons', 'Сезонен календар', 'seasons', 'recipes.read'],
+    ['/admin/regions', 'Кулинарни области', 'regions', 'recipes.read'],
+    ['/admin/quality', 'Контрол на качеството', 'quality', 'quality.read'],
     ['/admin/seo', 'SEO проверка', 'seo', 'recipes.read'],
     ['/admin/duplicates', 'Дубликати на снимки', 'duplicates', 'media.read'],
   ]],

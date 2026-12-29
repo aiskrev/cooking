@@ -1,15 +1,15 @@
 // Проверка на съдържанието (изходните рецепти): дубликати, липсващи снимки, неописани снимки, подреждане, манифести.
-//   node scripts/validate-recipes.mjs [src/content/recipes]
+//   node scripts/validate-recipes.mjs [src/content/recipes] [--json <файл>]   (--json – същите находки като данни, за scripts/quality)
 import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
 import { ingredientNames, sureAllergens } from '../src/lib/allergens.mjs';
 import { coreTempNeed, coreTempGiven } from '../src/lib/food-safety.mjs';
 
-const root = path.resolve(process.argv[2] || 'src/content/recipes');
+const root = path.resolve(process.argv[2] || 'src/content/recipes'), jsonOut = process.argv.includes('--json') ? process.argv[process.argv.indexOf('--json') + 1] : null, found = [];
 let errors = 0, warnings = 0, allergenGaps = 0, coreTempGaps = 0, recipes = 0, photosTotal = 0;
-const err = (s, m) => { errors++; console.error(`ГРЕШКА  ${s}: ${m}`); };
-const warn = (s, m) => { warnings++; console.warn(`ПРЕДУПР. ${s}: ${m}`); };
+const err = (s, m) => { errors++; found.push(['error', s, m]); console.error(`ГРЕШКА  ${s}: ${m}`); };
+const warn = (s, m) => { warnings++; found.push(['warning', s, m]); console.warn(`ПРЕДУПР. ${s}: ${m}`); };
 
 const slugs = fs.readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name);
 if (new Set(slugs).size !== slugs.length) err('*', 'дублирани папки');
@@ -105,4 +105,5 @@ for (const slug of slugs) {
 for (const [sha, list] of globalSources) if (list.length > 1) warn(list[0].split('/')[0], `една и съща изходна снимка е използвана на няколко места: ${list.join(', ')}`);
 
 console.log(`\nПроверени рецепти: ${recipes}; файлове със снимки: ${photosTotal}; грешки: ${errors}; предупреждения: ${warnings}; вероятно пропуснати алергени: ${allergenGaps}; птиче и кайма без вътрешна температура: ${coreTempGaps}`);
+if (jsonOut) fs.writeFileSync(jsonOut, JSON.stringify({ recipes, found }));
 process.exit(errors ? 1 : 0);

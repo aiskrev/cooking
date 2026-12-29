@@ -1,0 +1,16 @@
+---
+// „Себестойност и бюджет“ (F09): сгъваем блок на рецептата и в списъка „Общо“. Цените се въвеждат от посетителя и остават в неговия браузър.
+import type { Locale } from '../i18n';
+import { tCost } from '../i18n/features/cost';
+import '../styles/panel.css';
+interface Props { locale: Locale; mode: 'recipe' | 'list' }
+const { locale, mode } = Astro.props;
+---
+<details class="panel cost" data-cost={mode} data-fail={tCost(locale, 'load.fail')} data-pagefind-ignore hidden>
+  <summary>{tCost(locale, 'title')}</summary>
+  <div class="panel-body" data-cost-body></div>
+</details>
+<script>
+  import { loadWhenOpened } from '../scripts/panel-load';
+  loadWhenOpened(document.querySelector('[data-cost]'), () => import('../scripts/cost'));
+</script>

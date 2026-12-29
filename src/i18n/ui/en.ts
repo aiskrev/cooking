@@ -327,6 +327,9 @@ export const en: Record<UiKey, string> = {
   'favorites.description': 'The recipes you have saved in this browser.',
   'favorites.lead': 'Saved in this browser – no sign-up. Clearing the site’s data removes them. Sign in to keep them on every device.',
   'favorites.leadMember': 'Your favourites are kept in your account and available on every device.',
+  'recipe.gone': 'no longer on the site',
+  'favorites.gone': 'Favourites that are not available in English or are no longer on the site: {n}. We keep your choice in case they return.',
+  'favorites.goneRemove': 'Remove them from favourites',
   'favorites.error': 'Cannot be saved right now. Please try again.',
   'favorites.empty': 'You have no favourite recipes yet. Open a recipe and press “♡ Save to favourites”.',
   'favorites.noscript': 'Favourite recipes need JavaScript.',
@@ -336,8 +339,8 @@ export const en: Record<UiKey, string> = {
 
   // ---- Shopping list ----
   'shopping.title': 'Shopping list',
-  'shopping.description': 'Your shopping list with ingredients from the selected recipes – saved only in your browser.',
-  'shopping.lead': 'Ingredients you add from recipes are kept only in your browser – no account and no server.',
+  'shopping.description': 'Your shopping list with ingredients from the selected recipes – kept in your browser, no account needed.',
+  'shopping.lead': 'Ingredients you add from recipes are kept in this browser, no account needed. Only if you sign in and turn on sync for the list does a copy go to your account.',
   'shopping.copyAll': 'Copy the whole list',
   'shopping.print': 'Print',
   'shopping.clear': 'Clear the list',
@@ -376,7 +379,6 @@ export const en: Record<UiKey, string> = {
   'recipe.cookedAgain': 'I cooked it again',
   'recipe.cookedRate': 'Rate the recipe',
   'recipe.cookedAddNote': 'Add a note',
-  'recipe.cookedSignIn': 'Sign in to your account to keep a cooking history.',
   'recipe.share': 'Share',
   'recipe.shareCopied': 'Link copied.',
   'recipe.shareFail': 'Copy the address from the address bar.',

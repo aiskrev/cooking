@@ -17,7 +17,7 @@ services:
     image: recipes-cms:prod
     environment:
       SITE_URL: https://recipes.ai-commercestudio.com
-      INDEXABLE: ""                 # сайтът остава неиндексируем (noindex), докато собственикът не реши друго
+      INDEXABLE: "1"                # собственикът реши сайтът да се появява в търсачките (2026-12-26); "" го скрива отново след ново публикуване
       CMS_COOKIE_SECURE: auto
       CMS_REQUIRE_MFA: "1"        # /admin е достъпен през интернет: без включена двустепенна защита администраторът вижда само „Настройки“
       RELEASES_KEPT: "2"            # пазят се последните 2 версии (по-малко място; връщане назад към предишната)
@@ -25,6 +25,15 @@ services:
       # Стойностите (с паролата за SMTP) се пазят в /opt/recipes/.env на сървъра – никога в Git.
       # Количка в eBag и списък за пазаруване в профила: "1" включва. Иска рестарт и ново сглобяване. Виж docs/EBAG-INTEGRATION.md
       ENABLE_EBAG_SYNC: ${ENABLE_EBAG_SYNC:-}
+      # Външен (AI) помощник в рецептата: работи само с пълна настройка; иначе адресът му е 404. Иска рестарт и ново сглобяване.
+      # Ключът е само в /opt/recipes/.env или във файл на сървъра – никога в Git. Виж docs/roadmap/cooking-20/ASSIST_BG.md
+      ENABLE_ASSIST: ${ENABLE_ASSIST:-}
+      ASSIST_PROVIDER: ${ASSIST_PROVIDER:-}
+      ASSIST_MODEL: ${ASSIST_MODEL:-}
+      ASSIST_API_KEY: ${ASSIST_API_KEY:-}
+      ASSIST_API_KEY_FILE: ${ASSIST_API_KEY_FILE:-}
+      ASSIST_MONTHLY_USD: ${ASSIST_MONTHLY_USD:-}
+      ASSIST_DAILY_USD: ${ASSIST_DAILY_USD:-}
       MAIL_TRANSPORT: ${MAIL_TRANSPORT:-disabled}
       MAIL_FROM: ${MAIL_FROM:-}
       MAIL_SMTP_HOST: ${MAIL_SMTP_HOST:-}

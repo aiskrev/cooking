@@ -1,0 +1,32 @@
+---
+// „Замени“: личните замени над продуктите и прозорецът за избор. Без JavaScript не се показва нищо – редовете остават както са в рецептата.
+import type { Locale } from '../i18n';
+import { tSwap } from '../i18n/features/swap';
+import { pageSwaps } from '../lib/swap/view';
+import type { Recipe } from '../lib/recipes';
+import { jsonForScript } from '../lib/text';
+import '../styles/swap.css';
+interface Props { locale: Locale; recipe: Recipe; other?: Recipe }
+const { locale, recipe, other } = Astro.props;
+const data = await pageSwaps(locale, recipe, other), T = (k: Parameters<typeof tSwap>[1]) => tSwap(locale, k);
+---
+<div class="swap" data-swap data-pagefind-ignore hidden>
+  <p class="swap-open"><span>{T('open.hint')}</span> <button type="button" class="link-btn" data-swap-open>{T('open')}</button></p>
+  <section class="swap-mine" data-swap-mine aria-labelledby="h-swap" hidden>
+    <h3 id="h-swap" tabindex="-1">{T('mine')}</h3>
+    <ul data-swap-list></ul>
+    <p data-swap-allergens hidden></p>
+    <p class="muted small">{T('mine.note')}</p>
+    <button type="button" class="link-btn" data-swap-undo-all hidden>{T('undoAll')}</button>
+  </section>
+  <p class="small swap-status" role="status" data-swap-status></p>
+  <dialog class="swap-dialog" aria-labelledby="h-swap-dlg" data-swap-dialog>
+    <div class="swap-head"><h2 id="h-swap-dlg">{T('title')}</h2><button type="button" class="round-btn" data-swap-close aria-label={T('close')}>×</button></div>
+    <label class="swap-pick">{T('product')}<select data-swap-product></select></label>
+    <div data-swap-body></div>
+    <p class="swap-warn" role="alert" data-swap-error></p>
+    <div class="swap-foot" data-swap-foot><button type="button" class="btn small" data-swap-use>{T('use')}</button><button type="button" class="btn small secondary" data-swap-undo hidden>{T('undo')}</button></div>
+  </dialog>
+</div>
+<script type="application/json" id="swap-data" set:html={jsonForScript(data)} />
+<script>import '../scripts/swap-ui';</script>
