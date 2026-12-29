@@ -262,10 +262,10 @@ export function parse(input: string, opts: ParseOptions): Parsed {
   // „бадемово мляко“ и „слънчогледово масло“ не са мляко и краве масло: изключва се ядката или само точният израз
   const FROM: ReadonlyArray<[RegExp, string]> = [[/^фъстъч/, 'peanuts'], [/^бадемов/, 'almonds'], [/^лешников/, 'hazelnuts'], [/^орехов/, 'walnuts'], [/^сусамов/, 'sesame'], [/^соев/, 'soy']];
   const PLANT = /^(?:овес|кокос|ориз|растител|веган|слънчоглед|маслин|царевич|рапич|тиквен|какаов|ленен|кашу|oat|coconut|rice|plant|vegan|cashew|cocoa|shea)/, HEAD = /^(?:butter|milk|stock|broth|oil|flour|sauce|powder|cream|paste|juice|cheese|bread|yogh?urt)$/;
-  const adjective = (w: string) => (CYR.test(w) ? /(?:[аоияе]|[нвк])$/.test(w) && !/не$/.test(w) : true);
+  const adjective = (w: string) => !CYR.test(w) || !/не$/.test(w);
   /** Определения, които сами не са продукт, макар да се срещат в съставките: „едър лук“, „стар кашкавал“, „full fat milk“ */
   const MOD = /^(?:(?:ед|ост|мок|доб|бист)(?:ър|р[аои])|стар[аои]?|прясн[аои]|пресен|прясно|ситно|едро|дребно|фино|тънко|прекалено|много|твърде|твърд[аои]?|чист[аои]?|бърз[аои]?|изцеден[аои]?|full|low|reduced|half|whole|skim(?:med)?|semi|fat|sugar(?=-)|freshly|squeezed|too|much|very|extra)$/;
-  const GRAIN = /^(?:пшениц|елд|ръж|ориз|овес|царевиц|лимец|ечемик|wheat|rye|oat|rice|corn|buckwheat|spelt|barley)/;
+  const GRAIN = /^(?:пшениц|елд|ръж|ориз|овес|царевиц|лимец|ечемик|нахут|wheat|rye|oat|rice|corn|buckwheat|spelt|barley|chickpea)/;
   /** „мляко от бадеми“, „сос от соя“: забранено е това, от което е направено */
   const MADE = /^(?:мляко|млека|масло|масла|сос|сосове|кайма|паста|пюре|сок|бульон|супа|крем|чипс|олио|milk|butter|oil|sauce|paste|juice|soup|stock|broth|cream|puree|mince)$/, NUTTY = new Set(['almonds', 'peanuts', 'hazelnuts', 'walnuts', 'sesame', 'soy', 'coconut', 'oats', 'rice', 'cashews', 'nuts', 'sunflower']);
   const at = (k: number): { v?: string; end: number } | undefined => look(W.PRODUCTS, k) ?? (vocab && word(k) !== undefined && !control(word(k)!) && vocab.product(word(k)!) ? { end: k + 1 } : undefined);
@@ -276,17 +276,22 @@ export function parse(input: string, opts: ParseOptions): Parsed {
     // „without a lot of sugar“
     let from = i; if (/^(?:lots?|bit|kind|type|amount|pieces?)$/.test(word(i) ?? '') && word(i + 1) === 'of') from = i + 2;
     const p = plain(from, loose), end = p?.end ?? (word(from) !== undefined && !control(word(from)!) ? from + 1 : undefined); if (end === undefined) return p;
-    const head = word(end - 1) ?? '', marked = MARK.test(word(end) ?? '') && /^(?:от|of|from)$/.test(word(end + 1) ?? ''), of = word(marked ? end + 1 : end), flour = /^(?:брашно|хляб|flour|bread)$/.test(head);
+    const head = word(end - 1) ?? '', marked = MARK.test(word(end) ?? '') && /^(?:от|of|from|with)$/.test(word(end + 1) ?? ''), of = word(marked ? end + 1 : end);
+    const cereal = /^(?:брашно|хляб|тесто|макарони|нишесте|flour|bread|dough|pasta|starch)$/.test(head), cheesy = /^(?:сирене|сиренце|кашкавал|cheese|yogh?urt)$/.test(head), dairy = /^(?:мляко|млека|масло|масла|крем|milk|butter|cream)$/.test(head);
     // само каквото наистина се прави от нещо: „яйца от телешко“, „ориз от пиле“ са продукт и отделно с какво е ястието
-    if ((of === 'от' || of === 'of' || of === 'from') && (marked || flour || MADE.test(head))) {
+    if (marked || ((of === 'от' || of === 'of' || of === 'from') && (cereal || cheesy || MADE.test(head)))) {
       // „сок от лимон“: при „направено от“ стига и продукт, познат само от рецептите
-      const from2 = (k: number): { v?: string; end: number } | undefined => (MADE.test(head) || marked || flour ? at(k) ?? (flour && GRAIN.test(word(k) ?? '') ? { end: k + 1 } : undefined) : look(W.PRODUCTS, k));
-      const start = end + (marked ? 2 : 1); let k = start; while (k < start + 3 && word(k) !== undefined && !control(word(k)!) && (MOD.test(word(k)!) || (!from2(k) && adjective(word(k)!)))) k++;
+      const from2 = (k: number): { v?: string; end: number } | undefined => at(k) ?? (cereal && GRAIN.test(word(k) ?? '') ? { end: k + 1 } : undefined);
+      const start = end + (marked ? 2 : 1); let k = start;
+      while (k < start + 3 && word(k) !== undefined && !control(word(k)!) && (MOD.test(word(k)!) || (!from2(k) && adjective(word(k)!)))) k++;
       const m = from2(k);
       if (m) {
-        const term: Term = m.v ? termOf(m.v) : { id: `w:${word(k)}`, label: word(k)! }, dairy = /^(?:мляко|млека|масло|масла|крем|milk|butter|cream)$/.test(head); // „мляко от гъби“ и „брашно от бадеми“ не са направени оттам: тогава второто си остава отделно условие
-        const made = marked || (dairy ? NUTTY.has(m.v ?? '') : flour ? GRAIN.test(word(k) ?? '') : true);
-        if (made) return { term, end: m.end, ask: { kind: 'broader', word: raw(range(from, m.end)), to: term.label } };
+        const term: Term = m.v ? termOf(m.v) : { id: `w:${word(k)}`, label: word(k)! }, grain = cereal && GRAIN.test(word(k) ?? ''), milk = cheesy && m.v === 'dairy';
+        const ask: Ask = { kind: 'broader', word: raw(range(from, m.end)), to: term.label };
+        // „брашно от пшеница“, „сирене от козе мляко“: забранени са и двете, иначе остава пшеничното брашно
+        if ((grain || milk) && p) return { term: p.term, end: m.end, ask: { ...ask, to: `${p.term.label}, ${term.label}` }, also: { term, at: start, sep: range(end, start) } };
+        // „мляко от гъби“ и „брашно от бадеми“ не са направени оттам: тогава второто си остава отделно условие
+        if (marked || (dairy ? NUTTY.has(m.v ?? '') : cereal ? grain : !cheesy)) return { term, end: m.end, ask };
       }
     }
     // „milk chocolate“, „pork sausage“: два продукта един до друг на английски – изключват се и двата

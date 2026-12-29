@@ -64,14 +64,16 @@ const CHECK = /^\s*(?:след (?:приблизително |около |общ
 // „още 30 минути, общо 2 часа и 30 минути“: второто число е сборът, а не още време
 const TOTAL = /общото (?:основно |финално )?време|общо(?:то)? време|още \d[^.]{0,40}[,(–] ?общо (?:приблизително |около )?\d/, MORE = /(?:^|[^а-я])още (?:приблизително |около |поне )?\d/;
 /** Почивката след печенето, казана в същото изречение, не е печене */
-const noRest = (s: string): string => s.replace(/през първите \d+(?:\s*[–-]\s*\d+)? (?:минути|часа)/g, ' ').replace(/(?:минимум |поне |около )?\d+(?:\s*[–-]\s*\d+)? (?:минути|часа) (?:почивка|да си почин|да почин)[а-я]*|(?:почине|починат|почивка)[^.]{0,40}\d+[^.]*/g, ' ');
+const noRest = (s: string): string => s.replace(/(?:минимум |поне |около )?\d+(?:\s*[–-]\s*\d+)? (?:минути|часа) (?:почивка|да си почин|да почин)[а-я]*|(?:почине|починат|почивка)[^.]{0,40}\d+[^.]*/g, ' ');
 /** Колко трае печенето или варенето: „още 30–45 минути“ се добавя, „общото време е…“ и проверките – не */
 function spanOf(sentences: readonly string[]): number {
   let sum = 0, more = 0, total = 0;
+  // „не отваряйте през първите 25 минути“ не е време, щом друго изречение казва колко се пече
+  const timed = sentences.some((x) => !/през първите/i.test(x) && !CHECK.test(x.toLowerCase()) && textMinutes(x) > 0);
   // „Печете 15 минути на 200 °C, след това 25–30 минути на 180 °C“ – двете части се събират
   for (const [k, raw] of sentences.flatMap((x) => [...x.split(/, (?:а )?(?:след това|после) (?=(?:печете |още )?(?:приблизително |около )?\d)/).entries()])) {
     const s = noRest(raw.toLowerCase()), n = textMinutes(s);
-    if (!n || CHECK.test(s) || IFFY.test(s)) continue;
+    if (!n || CHECK.test(s) || IFFY.test(s) || (timed && /през първите/.test(s))) continue;
     if (TOTAL.test(s)) total = Math.max(total, n); else if (k || MORE.test(s)) more += n; else sum = Math.max(sum, n);
   }
   return Math.min(sum ? Math.max(sum + more, total) : more || total, MAX_MINUTES);
