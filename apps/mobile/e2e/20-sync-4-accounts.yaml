@@ -5,18 +5,20 @@ tags: [account]
 - setAirplaneMode: enabled
 - openLink: modernkitchenpreview:///recipe/mekitsi
 - extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- waitForAnimationToEnd
 - tapOn: { id: favorite }
+- extendedWaitUntil: { visible: "Махни от любими", timeout: 10000 }
 - openLink: modernkitchenpreview:///profile
 - extendedWaitUntil: { visible: { id: profile-waiting }, timeout: 20000 }
-- setAirplaneMode: disabled
 - evalScript: ${http.get('http://localhost:8099/__api/down')}
+- setAirplaneMode: disabled
 - scrollUntilVisible: { element: { id: profile-logout }, direction: DOWN, timeout: 20000 }
 - tapOn: { id: profile-logout }
 - extendedWaitUntil: { visible: { id: logout-waiting }, timeout: 10000 }
 - takeScreenshot: evidence/20-logout
-- evalScript: ${http.get('http://localhost:8099/__api/ok')}
 - tapOn: { id: logout-later }
-- extendedWaitUntil: { visible: { id: profile-email }, timeout: 20000 }
+- extendedWaitUntil: { visible: { id: profile-email }, timeout: 40000 }
+- evalScript: ${http.get('http://localhost:8099/__api/ok')}
 - runFlow: { file: helpers/web.yaml, env: { STEP: kept-unsent } }
 # следващият човек не вижда нищо от предишния
 - openLink: modernkitchenpreview:///list
@@ -29,7 +31,9 @@ tags: [account]
 - runFlow: { file: helpers/web.yaml, env: { STEP: second } }
 - openLink: modernkitchenpreview:///recipe/tikvenik
 - extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- waitForAnimationToEnd
 - tapOn: { id: favorite }
+- extendedWaitUntil: { visible: "Махни от любими", timeout: 10000 }
 - runFlow: { file: helpers/login.yaml, env: { EMAIL: "vtori@example.invalid", SECRET: "${PW}" } }
 - extendedWaitUntil: { visible: "Профил: Пробен Втори", timeout: 30000 }
 - scrollUntilVisible: { element: { id: profile-look }, direction: DOWN, timeout: 20000 }
@@ -63,7 +67,9 @@ tags: [account]
 - runFlow: { file: helpers/web.yaml, env: { STEP: revoke } }
 - openLink: modernkitchenpreview:///recipe/mish-mash
 - extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- waitForAnimationToEnd
 - tapOn: { id: favorite }
+- extendedWaitUntil: { visible: "Махни от любими", timeout: 10000 }
 - openLink: modernkitchenpreview:///profile
 - extendedWaitUntil: { visible: "Входът е изтекъл или е отменен. Записите са на телефона.*", timeout: 40000 }
 - takeScreenshot: evidence/20-revoked

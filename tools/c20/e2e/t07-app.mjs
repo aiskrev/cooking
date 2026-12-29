@@ -41,8 +41,8 @@ const steps = {
   async 'kept-unsent'() { ok(!(await A.server('favorite')).some((f) => f.id === 'mekitsi'), 'непратеното още не е в профила'); },
   async returned() { await until(async () => (await A.server('favorite')).some((f) => f.id === 'mekitsi'), 'непратеното стигна'); eq((await A.server('favorite')).map((f) => f.id).sort(), ['banitsa-sas-sirene', 'mekitsi']); },
   async revoke() {
-    await A.go('/bg/profil/#nastroyki', tab.list); await tab.list.locator('[data-snc-devices] li').first().waitFor(); eq((await phones()).length, 1, 'излезлите устройства са махнати'); await tab.list.screenshot({ path: `${process.env.OUT}/devices-web.png`, fullPage: true });
-    await tab.list.locator('[data-snc-devices]').getByRole('button', { name: /^Премахни/ }).first().click(); const sure = tab.list.getByRole('button', { name: /^Премахни/ }); await tab.list.waitForTimeout(500); if ((await phones()).length) await sure.last().click(); await until(async () => (await phones()).length === 0, 'кодът е отменен');
+    await A.go('/bg/profil/#nastroyki', tab.list); await tab.list.locator('[data-snc-devices] li').first().waitFor(); eq((await phones()).length, 2, 'изход без връзка: старият код се маха оттук'); await tab.list.screenshot({ path: `${process.env.OUT}/devices-web.png`, fullPage: true });
+    for (let n = 2; n; n--) { await tab.list.locator('[data-snc-devices] li').first().getByRole('button').click(); await until(async () => (await phones()).length === n - 1, `остават ${n - 1}`); await until(async () => (await tab.list.locator('[data-snc-devices] li').count()) === n - 1, 'списъкът е обновен'); }
   },
   async resumed() { await until(async () => (await A.server('favorite')).some((f) => f.id === R2), 'промяната след нов вход'); eq((await phones()).length, 1); },
   async out() { await until(async () => (await phones()).length === 0, 'изходът е стигнал до сайта'); },
