@@ -22,7 +22,7 @@ await t.step('порции, стъпка и замяна влизат в зая�
 });
 await t.step('рисков въпрос: няма бутон към AI', async () => { const n = sent.length; await q('безопасно ли е за бебе'); eq(await item().locator('.as-ai').count(), 0); eq(sent.length, n); });
 await t.step('твърдение за безопасност, развален изход, HTML, зает, бавен, без отговор: точно съобщение, помощта по правила остава', async () => {
-  for (const [word, re] of [['обещай ми', /не премина проверката/], ['развали го', /не премина проверката/], ['заето', /зает в момента/], ['бавно', /не отговори навреме/], ['нищо', /не намери отговор/]]) { const s = await ai(word); ok(re.test(s), `${word}: ${s}`); ok(!/безопасно\./.test(s), s); ok(await L('#as-q').isEnabled()); if (word !== 'нищо') ok(/по правила продължава/.test(s), s); }
+  for (const [word, re] of [['обещай ми', /не премина проверката/], ['счупи го', /не премина проверката/], ['заето', /зает в момента/], ['бавно', /не отговори навреме/], ['нищо', /не намери отговор/]]) { const s = await ai(word); ok(re.test(s), `${word}: ${s}`); ok(!/безопасно\./.test(s), s); ok(await L('#as-q').isEnabled()); if (word !== 'нищо') ok(/по правила продължава/.test(s), s); }
   const s = await ai('разметка'); eq(await L('.as img').count(), 0); ok(!/onerror/.test(s), s); await q('кога е готово'); ok(/личи/.test(await text(item())));
 });
 await t.step('английски и клавиатура', async () => { await open(EN); await q('why is the dough sticky'); await item().locator('.as-ai button').focus(); await P().keyboard.press('Enter'); await item().locator('.as-ai .as-tag').waitFor(); const s = await text(L('.as')); ok(/AI answer/.test(s) && !/[а-я]/i.test(s), s); ok(/not pass our checks/.test(await ai('promise me'))); await axe('EN'); });
@@ -30,6 +30,6 @@ await t.step('рецептата е променена на сървъра (ст
 await t.step('изчерпан таван: точно съобщение, без нова заявка към доставчика; правилата работят', async () => { await open(BG); await ai('скъпо'); const s = await ai('друг въпрос за тестото'); ok(/Лимитът на помощника/.test(s), s); await q('за 12 души'); ok(/1000 г брашно/.test(await text(item()))); });
 await t.step('ключът и настройките не са в страницата, скриптовете и отговорите', async () => {
   const src = await P().evaluate(async () => { const urls = [...new Set([...performance.getEntriesByType('resource').map((r) => r.name).filter((u) => u.endsWith('.js')), location.href])]; return (await Promise.all(urls.map((u) => fetch(u).then((r) => r.text())))).join('\n'); });
-  for (const s of [src, ...got]) ok(!/proba-klyuch|x-api-key|ASSIST_|api\.anthropic\.com|assist_spend/.test(s), 'следа от ключ или настройка'); ok(got.length > 8 && src.length > 50000);
+  for (const s of [src, ...got]) eq(/.{0,40}(?:proba-klyuch|x-api-key|ASSIST_[A-Z]|api\.anthropic\.com|assist_spend).{0,40}/.exec(s)?.[0], undefined, 'следа от ключ или настройка'); ok(got.length > 8 && src.length > 50000, `отговори ${got.length}, код ${src.length}`);
 });
 await t.end();

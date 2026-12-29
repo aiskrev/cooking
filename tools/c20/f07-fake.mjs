@@ -5,7 +5,7 @@ f.reply = (body) => {
   const u = body.messages[0].content, r = JSON.parse(/<recipe>\n(.*)\n<\/recipe>/.exec(u)[1]), q = JSON.parse(/<question>\n(.*)\n<\/question>/.exec(u)[1]);
   const s = r.steps[1], quote = s.text.split('. ')[1] ?? s.text, bg = /[а-я]/i.test(r.title), good = { facts: [{ quote, source: s.id }], calculated: r.calculated.slice(0, 1).map((c) => c.id), suggestions: [{ text: bg ? 'По-топлата кухня помага на тестото.' : 'A warm kitchen helps the dough.', topic: 'technique' }], found: true };
   if (/обещай|promise/.test(q)) return f.message({ ...good, suggestions: [{ text: bg ? 'Ястието е напълно безопасно.' : 'It is safe to eat.', topic: 'other' }] });
-  if (/развали|break/.test(q)) return f.message('това не е JSON');
+  if (/счупи|break/.test(q)) return f.message('това не е JSON');
   if (/разметка|markup/.test(q)) return f.message({ ...good, suggestions: [{ text: '<img src=x onerror=alert(1)>', topic: 'other' }] });
   if (/бавно|slow/.test(q)) return { ...f.message(good), delay: 6000 };
   if (/заето|overload/.test(q)) return error(529, 'overloaded_error');
