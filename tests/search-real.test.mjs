@@ -56,6 +56,16 @@ else for (const l of ['bg', 'en']) {
   const { kitchen, index, raw } = catalog(l), known = new Set(index.cuisines.map((c) => c.id));
   const vocab = makeVocab(index, products(kitchen, raw, l), kitchen.map((r) => r.n)), m = makeMatcher(index, kitchen);
   const P2 = (q, o = {}) => parse(q, { locale: l, cuisines: index.cuisines, vocab, ...o });
+  // „без“ + определение или „направено от“: забраненото никога не става търсено
+  const NEG = {
+    bg: [['без мляко от бадеми', ['almonds']], ['без масло от фъстъци', ['peanuts']], ['без сос от соя', ['soy']], ['без кайма от свинско', ['pork']], ['без паста от домати', ['tomato']], ['без едър лук', ['onion']], ['без стар кашкавал', ['кашкавал']], ['без прясно изцеден лимон', ['лимон']], ['без сок от лимон', ['лимон']]],
+    en: [['without full fat milk', ['dairy']], ['without low fat milk', ['dairy']], ['without milk chocolate', ['dairy', 'chocolate']], ['without butter beans', ['butter', 'beans']], ['without pork sausage', ['pork', 'sausage']], ['without a lot of sugar', ['sugar']], ['without juice of lemon', ['lemon']]],
+  };
+  test(`${l}: „без“ с определение или „от“ изключва продукта и не търси нищо от него`, () => {
+    for (const [q, ids] of NEG[l]) { const p = P2(q, { mode: 'smart' }); assert.deepEqual(p.exclude.map((t) => (t.id.startsWith('w:') ? t.label : t.id)), ids, q); assert.deepEqual(p.include, [], q); assert.equal(p.text, '', q); }
+    if (l === 'bg') { const p = P2('без лешников десерт'); assert.deepEqual([p.exclude.map((t) => t.id), p.dish], [['hazelnuts'], ['desserts']]); assert.ok(P2('торта без мляко от бисквити').exclude.some((t) => t.id === 'dairy')); }
+    else { const p = P2('not spicy chicken'); assert.deepEqual([p.exclude.map((t) => t.id), p.include.flat().map((t) => t.id)], [['chili'], ['chicken']]); }
+  });
   test(`${l}: всяка рецепта има данни за съставките`, () => { assert.ok(kitchen.length > 500); for (const r of kitchen) { assert.ok(index.r[r.i][0].length, r.i); assert.ok(r.m > 0 && r.s > 0, r.i); } });
   for (const x of fixture[l]) test(`${l} върху рецептите: ${x.q}`, (ctx) => {
     if (x.cuisine?.some((c) => !known.has(c))) return ctx.skip('кухнята още няма рецепти');
