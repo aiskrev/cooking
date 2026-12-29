@@ -38,7 +38,8 @@ jobs:
       - name: Тестове на администрацията
         run: bash tools/run-cms-tests.sh
       - name: Тестове на сайта
-        run: docker run --rm -v "$PWD/tests:/app/tests:ro" -v "$PWD/apps/mobile:/app/apps/mobile:ro" -v "$PWD/src/content/recipes:/app/src/content/recipes:ro" -w /app recipes-cms:ci sh -c 'node --test tests/*.test.mjs'
+        # Тестовете четат и tools/, deploy/, docs/ и целия src/: качва се цялото копие, само за четене; зависимостите са от образа
+        run: docker run --rm -u 0 -v "$PWD:/repo:ro" -w /repo recipes-cms:ci sh -c 'ln -s /app/node_modules /node_modules && node --test tests/*.test.mjs'
       - name: Рецепти, превод и език
         run: |
           docker run --rm -v "$PWD/src/content/recipes:/app/src/content/recipes:ro" -w /app recipes-cms:ci \
