@@ -7,7 +7,6 @@ import type { Recipe } from '../lib/recipes';
 import { jsonForScript } from '../lib/text';
 import { assistEnabled } from '../lib/features';
 import { tAssistAi } from '../i18n/features/assist-ai';
-import AssistAi from './AssistAi.astro';
 import '../styles/panel.css';
 interface Props { locale: Locale; recipe: Recipe; other?: Recipe }
 const { locale, recipe, other } = Astro.props;
@@ -18,4 +17,3 @@ const data = await assistPage(locale, recipe, other);
   <div class="panel-body" data-assist-body data-about={assistEnabled ? tAssistAi(locale, 'about') : undefined}></div>
 </details>
 <script type="application/json" id="assist-data" set:html={jsonForScript(data)} />
-{assistEnabled && <AssistAi />}

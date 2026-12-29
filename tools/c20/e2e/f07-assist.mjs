@@ -51,7 +51,7 @@ await t.step('режим „готвене“: същият разговор, т
   await quick(1).click(); ok(/След стъпка 2 следва/.test(await last()), await last()); await t.shot('f07-cook'); await axe('dialog.cook', 'готвене');
   await item().locator('a[href^="#stapka-"]').first().click(); ok(/3/.test(await L('.ck-progress').innerText())); ok(!/#stapka/.test(P().url())); ok(/друго състояние/.test(await last()));
   const step = await L('.ck-progress').innerText(); await L('#as-q').press('ArrowRight'); eq(await L('.ck-progress').innerText(), step, 'стрелките в полето не сменят стъпката');
-  await L('.ck-voice').click(); await L('.cv').waitFor(); ok(await L('dialog.cook .as').isVisible()); if (await L('.ck-start').isVisible()) { await L('.ck-start').click(); await L('.ck-start').click(); }
+  await L('.ck-voice').click(); await L('.cv').waitFor(); ok(await L('dialog.cook .as').isVisible()); const start = L('.ck-page:not(.is-old) .ck-start'); if (await start.isVisible()) { await start.click(); await start.click(); }
   await L('.ck-close').click(); await L('[data-assist-body] .as').waitFor(); eq(await L('.as-item').count(), 2); await L('.recipe-head [data-cook-open]').click(); await L('.ck-assist').click(); await L('dialog.cook .as').waitFor(); await L('.ck-assist').click(); eq(await L('.ck-assist-panel').isVisible(), false); await L('.ck-close').click();
 });
 await t.step('английски: същото поведение, без български думи', async () => {

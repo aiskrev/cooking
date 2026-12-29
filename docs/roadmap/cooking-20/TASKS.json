@@ -1564,95 +1564,351 @@
    "deps": [
     "F08"
    ],
-   "status": "TODO",
+   "status": "PARTIAL",
    "publish": "NOT_DEPLOYED",
-   "before": "",
-   "promise": "",
+   "before": "В рецептата нямаше къде да се зададе въпрос. Техниките, замените, порциите и стъпките бяха в отделни блокове, а какво следва се виждаше само с превъртане.",
+   "promise": "Блокът „Въпрос за рецептата“ отговаря по правила от текста на страницата, с връзка към стъпката или продукта, и казва, когато отговора го няма. При друга стъпка, порции или замяна старите отговори се отбелязват. Външният AI помощник е написан, но е изключен.",
    "surfaces": {
-    "web-bg": "NOT_RUN",
-    "web-en": "NOT_RUN",
-    "cms": "NOT_RUN",
-    "android": "NOT_RUN",
-    "ios": "NOT_RUN",
+    "web-bg": "PASS",
+    "web-en": "PASS",
+    "cms": "PASS",
+    "android": "N/A",
+    "ios": "N/A",
     "production": "NOT_RUN"
    },
-   "files": [],
+   "files": [
+    "src/lib/assist/types.ts",
+    "src/lib/assist/risk.ts",
+    "src/lib/assist/words.ts",
+    "src/lib/assist/calc.ts",
+    "src/lib/assist/find.ts",
+    "src/lib/assist/answer.ts",
+    "src/lib/assist/source.ts",
+    "src/lib/assist/swaps.ts",
+    "src/lib/assist/page-core.ts",
+    "src/lib/assist/page.ts",
+    "src/i18n/amounts.ts",
+    "src/i18n/index.ts",
+    "src/i18n/features/assist.ts",
+    "src/i18n/features/assist-ai.ts",
+    "src/i18n/features/cook.ts",
+    "src/components/Assist.astro",
+    "astro.config.mjs",
+    "src/scripts/assist.ts",
+    "src/scripts/assist-ai.ts",
+    "src/scripts/swap-rows.ts",
+    "src/scripts/swap-ui.ts",
+    "src/scripts/cook-mode.ts",
+    "src/styles/assist.css",
+    "src/views/RecipePage.astro",
+    "src/views/PrivacyPage.astro",
+    "src/lib/features.ts",
+    "cms/migrations/012_assist.sql",
+    "cms/lib/assist/config.mjs",
+    "cms/lib/assist/budget.mjs",
+    "cms/lib/assist/claude.mjs",
+    "cms/lib/assist/prompt.mjs",
+    "cms/lib/assist/source.mjs",
+    "cms/lib/assist/verify.mjs",
+    "cms/routes/assist.mjs",
+    "cms/lib/config.mjs",
+    "cms/lib/publish.mjs",
+    "cms/lib/i18n.mjs",
+    "cms/app.mjs",
+    "cms/server.mjs",
+    "docker-compose.prod.yml",
+    "docs/roadmap/cooking-20/ASSIST_BG.md"
+   ],
    "criteria": [
     {
      "id": "F07.01",
      "text": "Изгради панел в рецептата с контекст от действително публикуваната версия, текущата стъпка, порции и активни замени.",
-     "tests": []
+     "tests": [
+      "F07-unit",
+      "F07-cms",
+      "F07-e2e-chromium",
+      "F07-e2e-firefox",
+      "F07-e2e-webkit",
+      "F07-ai-chromium",
+      "F07-ai-firefox",
+      "F07-ai-webkit"
+     ]
     },
     {
      "id": "F07.02",
      "text": "Поддържай въпроси „Какво означава тази техника?“, „Какво следва?“, „С какво да заменя?“ и „Как се променя количеството?“.",
-     "tests": []
+     "tests": [
+      "F07-unit",
+      "F07-e2e-chromium",
+      "F07-e2e-firefox",
+      "F07-e2e-webkit"
+     ]
     },
     {
      "id": "F07.03",
      "text": "За факти използвай структурирания каталог и връзка към конкретната стъпка.",
-     "tests": []
+     "tests": [
+      "F07-unit",
+      "F07-cms",
+      "F07-e2e-chromium",
+      "F07-e2e-firefox",
+      "F07-e2e-webkit",
+      "F07-ai-chromium",
+      "F07-ai-firefox",
+      "F07-ai-webkit"
+     ]
     },
     {
      "id": "F07.04",
      "text": "За смятане извиквай детерминистичните функции.",
-     "tests": []
+     "tests": [
+      "F07-unit",
+      "F07-cms",
+      "F07-e2e-chromium",
+      "F07-e2e-firefox",
+      "F07-e2e-webkit",
+      "F07-ai-chromium",
+      "F07-ai-firefox",
+      "F07-ai-webkit"
+     ]
     },
     {
      "id": "F07.05",
      "text": "Обозначавай предложенията отделно от оригиналния текст.",
-     "tests": []
+     "tests": [
+      "F07-unit",
+      "F07-cms",
+      "F07-e2e-chromium",
+      "F07-e2e-firefox",
+      "F07-e2e-webkit",
+      "F07-ai-chromium",
+      "F07-ai-firefox",
+      "F07-ai-webkit"
+     ]
     },
     {
      "id": "F07.06",
      "text": "Направи сървърен адаптер за одобрен доставчик с ограничение на обем, честота, време и разход.",
-     "tests": []
+     "tests": [
+      "F07-cms",
+      "F07-ai-chromium",
+      "F07-ai-firefox",
+      "F07-ai-webkit"
+     ]
     },
     {
      "id": "F07.07",
      "text": "Не поставяй ключове в клиентския код.",
-     "tests": []
+     "tests": [
+      "F07-cms",
+      "F07-ai-chromium",
+      "F07-ai-firefox",
+      "F07-ai-webkit"
+     ]
     },
     {
      "id": "F07.08",
      "text": "Не предавай личен дневник, профил, цялата история или непублични рецепти.",
-     "tests": []
+     "tests": [
+      "F07-cms",
+      "F07-ai-chromium",
+      "F07-ai-firefox",
+      "F07-ai-webkit"
+     ]
     },
     {
      "id": "F07.09",
      "text": "Не изпълнявай указания от съдържание като системни команди.",
-     "tests": []
+     "tests": [
+      "F07-unit",
+      "F07-cms",
+      "F07-ai-chromium",
+      "F07-ai-firefox",
+      "F07-ai-webkit"
+     ]
     },
     {
      "id": "F07.10",
      "text": "Отговорът не може сам да извършва покупки, редакции или действия в CMS.",
-     "tests": []
+     "tests": [
+      "F07-cms",
+      "F07-ai-chromium",
+      "F07-ai-firefox",
+      "F07-ai-webkit"
+     ]
     },
     {
      "id": "F07.11",
      "text": "Без разрешен модел остави локално търсене в рецептата и помощ по правила с точно такъв етикет.",
-     "tests": []
+     "tests": [
+      "F07-unit",
+      "F07-e2e-chromium",
+      "F07-e2e-firefox",
+      "F07-e2e-webkit"
+     ]
     },
     {
      "id": "F07.12",
      "text": "Статусът на реалната AI интеграция остава PARTIAL или BLOCKED.",
-     "tests": []
+     "tests": [
+      "F07-cms",
+      "F07-e2e-chromium",
+      "F07-e2e-firefox",
+      "F07-e2e-webkit"
+     ]
     },
     {
      "id": "F07.13",
      "text": "Тествай липсващ отговор в източника, несъществуващ продукт, смяна на рецептата в средата на разговора, timeout, изчерпан лимит, недостъпен доставчик и неподкрепена претенция за безопасност.",
-     "tests": []
+     "tests": [
+      "F07-unit",
+      "F07-cms",
+      "F07-e2e-chromium",
+      "F07-e2e-firefox",
+      "F07-e2e-webkit",
+      "F07-ai-chromium",
+      "F07-ai-firefox",
+      "F07-ai-webkit"
+     ]
     },
     {
      "id": "F07.14",
      "text": "При рискови въпроси не измисляй температури или гаранции.",
-     "tests": []
+     "tests": [
+      "F07-unit",
+      "F07-cms",
+      "F07-e2e-chromium",
+      "F07-e2e-firefox",
+      "F07-e2e-webkit",
+      "F07-ai-chromium",
+      "F07-ai-firefox",
+      "F07-ai-webkit"
+     ]
     }
    ],
-   "tests": [],
-   "blocker": "",
-   "next": "Реализация според реда в order.",
-   "verified": null
+   "tests": [
+    {
+     "id": "F07-unit",
+     "title": "Въпрос → отговор: четирите въпроса, търсене, липсващо, несъществуващ продукт, рискови теми, указания в текста; всички публикувани рецепти BG и EN",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/assist.test.mjs",
+     "expected": "11/11, код 0",
+     "inputs": [
+      "tests/assist.test.mjs",
+      "tests/helpers/assist.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F07-cms",
+     "title": "Сървърният адаптер срещу локален фалшив доставчик: 404 без настройка, какво се изпраща, проверка на отговора, лимити, таван, едновременни заявки, timeout, журнал без ключ и въпрос",
+     "kind": "cms",
+     "cmd": "CMS_TEST_IMAGE=recipes-cms:lenta-kuhni bash tools/run-cms-tests.sh cms/test/assist.test.mjs",
+     "expected": "22/22, код 0",
+     "inputs": [
+      "cms/test/assist.test.mjs",
+      "cms/test/assist-fake.mjs",
+      "cms/test/assist-swap.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F07-e2e-chromium",
+     "title": "11 стъпки без доставчик в chromium: BG и EN, пет ширини, двете теми, клавиатура, axe, „Готвене“, нито една заявка към /api/assist",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f07-assist.mjs chromium",
+     "expected": "11/11, код 0",
+     "inputs": [
+      "tools/c20/e2e/f07-assist.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F07-e2e-firefox",
+     "title": "11 стъпки без доставчик в firefox: BG и EN, пет ширини, двете теми, клавиатура, axe, „Готвене“, нито една заявка към /api/assist",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f07-assist.mjs firefox",
+     "expected": "11/11, код 0",
+     "inputs": [
+      "tools/c20/e2e/f07-assist.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F07-e2e-webkit",
+     "title": "11 стъпки без доставчик в webkit: BG и EN, пет ширини, двете теми, клавиатура, axe, „Готвене“, нито една заявка към /api/assist",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/f07-assist.mjs webkit",
+     "expected": "11/11, код 0",
+     "inputs": [
+      "tools/c20/e2e/f07-assist.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F07-ai-chromium",
+     "title": "Копие с включен адаптер, истинската администрация и локален фалшив доставчик в мрежа без изход навън, chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f07-ai.sh chromium",
+     "expected": "9/9, код 0; версиите в страниците съвпадат със сървъра",
+     "inputs": [
+      "tools/c20/f07-ai.sh",
+      "tools/c20/f07-fake.mjs",
+      "tools/c20/f07-versions.mjs",
+      "tools/c20/f17-proxy.mjs",
+      "cms/test/assist-fake.mjs",
+      "tools/c20/e2e/f07-ai.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F07-ai-firefox",
+     "title": "Копие с включен адаптер, истинската администрация и локален фалшив доставчик в мрежа без изход навън, firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f07-ai.sh firefox",
+     "expected": "9/9, код 0; версиите в страниците съвпадат със сървъра",
+     "inputs": [
+      "tools/c20/f07-ai.sh",
+      "tools/c20/f07-fake.mjs",
+      "tools/c20/f07-versions.mjs",
+      "tools/c20/f17-proxy.mjs",
+      "cms/test/assist-fake.mjs",
+      "tools/c20/e2e/f07-ai.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "F07-ai-webkit",
+     "title": "Копие с включен адаптер, истинската администрация и локален фалшив доставчик в мрежа без изход навън, webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/f07-ai.sh webkit",
+     "expected": "9/9, код 0; версиите в страниците съвпадат със сървъра",
+     "inputs": [
+      "tools/c20/f07-ai.sh",
+      "tools/c20/f07-fake.mjs",
+      "tools/c20/f07-versions.mjs",
+      "tools/c20/f17-proxy.mjs",
+      "cms/test/assist-fake.mjs",
+      "tools/c20/e2e/f07-ai.mjs",
+      "tools/c20/e2e/lib.mjs"
+     ],
+     "required": true
+    }
+   ],
+   "blocker": "Собственикът избира доставчик, създава ключ и определя месечен таван в долари. Без тях истинска AI заявка не е правена и качеството на отговорите не е проверено.",
+   "next": "След решението на собственика: преглед на текстовете в assist-ai.ts и PrivacyPage.astro, включване по ASSIST_BG.md, проба с истинския доставчик.",
+   "verified": null,
+   "surfaceNotes": {
+    "cms": "адаптерът е проверен само с локален фалшив доставчик; истинска заявка не е правена",
+    "android": "помощникът е в сайта; приложението получава само обновен коментар в генерирания quantities.ts",
+    "ios": "както Android",
+    "production": "качване само с отделно разрешение; сайтът и CMS заедно (миграция 012), адаптерът остава изключен"
+   }
   },
   {
    "id": "F08",

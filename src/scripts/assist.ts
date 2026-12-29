@@ -13,6 +13,7 @@ import { rowsOf, validSwaps } from './swap-rows';
 import { activeSwaps, swapsReady } from './swap-store';
 import cssUrl from '../styles/assist.css?url';
 
+declare const __ASSIST__: boolean; // astro.config.mjs: вярно само при ENABLE_ASSIST=1
 const KEEP = 12;
 type Key = Parameters<typeof tAssist>[1];
 const x = (k: Key, p?: Record<string, string | number>) => tAssist(locale, k, p);
@@ -25,8 +26,9 @@ const styles = new Promise<void>((done) => { const link = el('link', { rel: 'sty
 const page = read<AssistPage>('assist-data'), steps = read<{ steps: StepText[] }>('cook-data')?.steps, lines = read<{ lines: Partial<Record<'bg' | 'en', Ing[]>> }>('ing-data')?.lines, swap = read<PageSwaps>('swap-data') ?? { rows: [], al: [], labels: {} };
 const home = document.querySelector<HTMLElement>('[data-assist-body]');
 const ui = page && steps && lines?.[locale] && home ? setup(page, steps, lines[locale]!, home) : null;
+const extra = __ASSIST__ ? import('./assist-ai').catch(() => {}) : null; // при провал остава само помощта по правила
 /** Блокът се показва готов: със стила и с избраните замени на профила */
-export const ready: Promise<unknown> = ui ? Promise.all([styles, Promise.race([swapsReady, new Promise((r) => setTimeout(r, 1500))])]).then(() => ui.show()) : Promise.reject(new Error('assist'));
+export const ready: Promise<unknown> = ui ? Promise.all([styles, extra, Promise.race([swapsReady, new Promise((r) => setTimeout(r, 1500))])]).then(() => ui.show()) : Promise.reject(new Error('assist'));
 ready.catch(() => {});
 
 export async function toggleAssist(api: CookControls, button: HTMLElement): Promise<void> {
