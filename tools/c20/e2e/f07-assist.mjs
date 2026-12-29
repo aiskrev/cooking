@@ -1,5 +1,5 @@
 // F07 „Въпрос за рецептата“ без доставчик: помощ по правила и търсене в рецептата. Нито една заявка към /api/assist и нито дума за AI.
-import { eq, ok, start, BASE, BROWSER, OUT } from './lib.mjs';
+import { eq, ok, start, BASE } from './lib.mjs';
 import fs from 'node:fs'; import { createRequire } from 'node:module';
 const AXE = fs.readFileSync(createRequire('/e/package.json').resolve('axe-core/axe.min.js'), 'utf8');
 const BG = '/bg/recepti/mekitsi/', EN = '/en/recipes/mekitsi/', t = await start('f07-assist'), sent = [];
@@ -10,6 +10,9 @@ const quick = (n) => L('.as-quick').first().locator('button').nth(n), last = asy
 const q = async (s) => { await L('#as-q').fill(s); await L('#as-q').press('Enter'); };
 const axe = async (sel, name) => { await P().waitForTimeout(400); await P().evaluate(AXE); eq(await P().evaluate(async (s) => (await window.axe.run(s, { resultTypes: ['violations'] })).violations.filter((v) => ['serious', 'critical'].includes(v.impact)).map((v) => `${v.id}: ${v.nodes.slice(0, 3).map((n) => n.target).join(' | ')}`), sel), [], `axe ${name}`); };
 const noWide = async (name) => eq(await P().evaluate(() => document.documentElement.scrollWidth > innerWidth), false, `хоризонтално превъртане ${name}`);
+
+// Снимка на част от страницата през t.shot: в WebKit самото снимане вгражда стил, който CSP отказва, и t.shot не го брои за грешка на сайта
+const part = async (l, name) => { const clip = await l.evaluate((e) => { const r = e.getBoundingClientRect(); return { x: r.x + scrollX, y: r.y + scrollY, width: r.width, height: r.height }; }); await t.shot(name, { fullPage: true, clip }); };
 
 await t.step('кодът се зарежда чак при отваряне; етикетът е „Помощ по правила“ и никъде не пише AI', async () => {
   sent.length = 0; await t.go(BG); eq(sent.filter((r) => /assist/i.test(r)).length, 0, 'заявки преди отваряне');
@@ -64,7 +67,7 @@ await t.step('пет ширини и двете теми: без хоризон�
     await quick(3).click(); await q('с какво да заменя маята'); await q('може ли да се замрази'); await noWide(`${w} ${theme}`);
     eq(await P().evaluate(() => [...document.querySelectorAll('.as :is(button, input), .as li a')].filter((e) => e.offsetParent && e.getBoundingClientRect().height < 43.5).map((e) => e.outerHTML.slice(0, 80))), [], `ниски бутони ${w}`);
     eq(await P().evaluate(() => [...document.querySelectorAll('.as *')].filter((e) => Number(getComputedStyle(e).fontWeight) > 400).map((e) => e.className)), [], 'удебелен текст');
-    if (w === 390 || w === 1440) { await axe('[data-assist]', `${w} ${theme}`); await L('[data-assist]').scrollIntoViewIfNeeded(); await L('[data-assist]').screenshot({ path: `${OUT}/${BROWSER}-f07-${w}-${theme}.png` }).catch(() => {}); }
+    if (w === 390 || w === 1440) { await axe('[data-assist]', `${w} ${theme}`); await part(L('[data-assist]'), `f07-${w}-${theme}`); }
     if (w <= 390) { await L('.recipe-head [data-cook-open]').click(); await L('.ck-assist').click(); await L('dialog.cook .as').waitFor(); ok(await P().evaluate(() => { const d = document.querySelector('dialog.cook'); return d.scrollWidth <= d.clientWidth && [...d.querySelectorAll('.ck-top button')].filter((b) => b.offsetParent).every((b) => b.getBoundingClientRect().right <= innerWidth + 1); }), 'горните бутони излизат'); await t.shot(`f07-cook-${w}-${theme}`); await L('.ck-close').click(); }
   }
 });

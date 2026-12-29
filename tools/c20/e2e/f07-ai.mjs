@@ -1,5 +1,5 @@
 // F07 с включен адаптер срещу ЛОКАЛЕН фалшив доставчик (tools/c20/f07-ai.sh). Проверява пътя страница → сървър → доставчик → проверка → страница; не доказва качеството на истински модел.
-import { eq, ok, start, BROWSER } from './lib.mjs';
+import { eq, ok, start } from './lib.mjs';
 import fs from 'node:fs'; import { createRequire } from 'node:module';
 const AXE = fs.readFileSync(createRequire('/e/package.json').resolve('axe-core/axe.min.js'), 'utf8');
 const BG = '/bg/recepti/mekitsi/', EN = '/en/recipes/mekitsi/', t = await start('f07-ai'), sent = [], got = [];
@@ -11,9 +11,12 @@ const q = async (s) => { await L('#as-q').fill(s); await L('#as-q').press('Enter
 const ai = async (s) => { if (s) await q(s); await item().locator('.as-ai button').click(); await P().waitForFunction(() => { const o = document.querySelector('.as-item .as-ai-out'); return o?.textContent && !/отговаря…|answering…/.test(o.textContent); }, null, { timeout: 15000 }); return text(item().locator('.as-ai')); };
 const axe = async (name) => { await P().waitForTimeout(300); await P().evaluate(AXE); eq(await P().evaluate(async () => (await window.axe.run('[data-assist]', { resultTypes: ['violations'] })).violations.filter((v) => ['serious', 'critical'].includes(v.impact)).map((v) => `${v.id}: ${v.nodes[0].target}`)), [], `axe ${name}`); };
 
+// Снимка на част от страницата през t.shot: в WebKit самото снимане вгражда стил, който CSP отказва, и t.shot не го брои за грешка на сайта
+const part = async (l, name) => { const clip = await l.evaluate((e) => { const r = e.getBoundingClientRect(); return { x: r.x + scrollX, y: r.y + scrollY, width: r.width, height: r.height }; }); await t.shot(name, { fullPage: true, clip }); };
+
 await t.step('нищо не тръгва без натискане; първо е отговорът по правила', async () => { await open(BG); await q('защо тестото лепне'); await L('.as-quick button').nth(1).click(); await P().waitForTimeout(400); eq(sent.length, 0); ok(/Не пишете лични данни/.test(await text(item()))); });
 await t.step('отговор: цитат с връзка към стъпка, предложение отделно, етикет „Отговор от AI“', async () => {
-  const s = await ai('защо тестото за мекици лепне'); ok(/Отговор от AI/.test(s) && /може да греши/.test(s) && /Цитирано от рецептата/.test(s) && /извън рецептата/.test(s), s); eq(await item().locator('.as-ai a').first().getAttribute('href'), '#stapka-2'); await axe('BG'); await item().screenshot({ path: `/out/${BROWSER}-f07-ai.png` }).catch(() => {});
+  const s = await ai('защо тестото за мекици лепне'); ok(/Отговор от AI/.test(s) && /може да греши/.test(s) && /Цитирано от рецептата/.test(s) && /извън рецептата/.test(s), s); eq(await item().locator('.as-ai a').first().getAttribute('href'), '#stapka-2'); await axe('BG'); await part(item(), 'f07-ai');
   const b = JSON.parse(sent[0].body); eq(Object.keys(b).sort(), ['lang', 'q', 'servings', 'slug', 'step', 'swaps', 'v']); ok(!sent[0].headers.cookie, 'бисквитки'); eq([b.slug, b.lang, b.servings, b.step], ['mekitsi', 'bg', 6, null]);
 });
 await t.step('порции, стъпка и замяна влизат в заявката; сметнатото е от сайта; старият отговор се отбелязва', async () => {
