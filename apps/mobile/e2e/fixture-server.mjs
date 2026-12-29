@@ -1,5 +1,7 @@
 // Изолиран каталог за тестове: копие на експорта с промени в паметта. Живият сайт и рецептите не се пипат.
 // node e2e/fixture-server.mjs <експорт> <порт>   – режимът се сменя с GET /__mode/<име>, броячът се чете от /__stats
+// API=http://127.0.0.1:3000 – /api/ стига до истинската администрация в същата мрежа (tools/c20/f19-mobile.sh); GET /__api/<ok|down|lost>:
+// down – без отговор; lost – следващата промяна се записва, но отговорът ѝ се губи. Без API профил няма (404), както на стар сайт.
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -49,13 +51,29 @@ const releases = {
 };
 // Прекъсване по средата: българският индекс на новото издание се сваля, английският – не.
 releases.half = releases.b;
+const API = process.env.API; let api = 'ok'; const sent = []; // ключовете на операциите по заявки: повторената заявка е със същите
+if (API && !/^http:\/\/(127\.0\.0\.1|localhost):\d+$/.test(API)) throw new Error('API: само местен адрес');
+async function forward(req, res, url) {
+  const chunks = []; for await (const c of req) chunks.push(c);
+  const body = Buffer.concat(chunks);
+  if (!API) return send(res, 404, '{}');
+  if (api === 'down') return req.socket.destroy();
+  const { host: _h, connection: _c, 'content-length': _l, 'accept-encoding': _e, ...headers } = req.headers;
+  const r = await fetch(API + req.url, { method: req.method, headers, ...(body.length ? { body } : {}) }), text = await r.text();
+  if (url.endsWith('/ops')) sent.push({ keys: JSON.parse(body.toString()).ops.map((o) => o.key), lost: api === 'lost' });
+  if (api === 'lost' && url.endsWith('/ops')) { api = 'ok'; return req.socket.destroy(); }
+  return send(res, r.status, text, r.headers.get('content-type') ?? 'application/json', r.headers.has('retry-after') ? { 'retry-after': r.headers.get('retry-after') } : {});
+}
 let mode = 'base', stats = { requests: 0, bytes: 0, paths: {} };
 const send = (res, code, body, type = 'application/json', head = {}) => { const b = Buffer.from(body); stats.bytes += b.length; res.writeHead(code, { 'content-type': type, 'content-length': b.length, ...head }); res.end(b); };
 http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x').pathname;
   if (url.startsWith('/__mode/')) { mode = url.slice(8); return send(res, 200, mode); }
   if (url === '/__stats') { const s = JSON.stringify(stats); stats = { requests: 0, bytes: 0, paths: {} }; return send(res, 200, s); }
+  if (url.startsWith('/__api/')) { api = url.slice(7); return send(res, 200, api); }
+  if (url === '/__sent') return send(res, 200, JSON.stringify(sent));
   stats.requests++; stats.paths[url] = (stats.paths[url] ?? 0) + 1;
+  if (url.startsWith('/api/')) return forward(req, res, url).catch(() => req.socket.destroy());
   if (mode === 'down') return req.socket.destroy();
   if (mode === 'slow') await new Promise((r) => setTimeout(r, 4000));
   const now = releases[mode] ?? releases.base;

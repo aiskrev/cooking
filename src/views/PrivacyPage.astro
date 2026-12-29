@@ -60,8 +60,9 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
         {appRelease && (
           <>
             <h2 id="prilozhenie">Приложението за Android</h2>
-            <p>Приложението няма профили, реклами и проследяване. Любимите рецепти, колекциите, списъкът за пазаруване, историята и започнатото готвене се пазят само на устройството ви. Можете да ги изтриете от „Настройки“ или като премахнете приложението.</p>
-            <p>Приложението се свързва със сайта, за да вземе рецепти и снимки. Както при всяко отваряне на сайта, сървърът записва в техническия журнал IP адреса, държавата според него, вида на приложението, поискания файл, датата и часа. Любимите, списъкът и търсенето не се изпращат. Известията за таймерите се създават на самото устройство и не минават през нас.</p>
+            <p>Приложението работи без профил и няма реклами и проследяване. Без вход любимите рецепти, колекциите, списъкът за пазаруване, историята и започнатото готвене се пазят само на устройството ви. Можете да ги изтриете от „Настройки“ или като премахнете приложението.</p>
+            <p>Ако версията ви предлага „Профил и синхронизация“, можете да влезете с профила си от сайта и да изберете кое от изброеното да се пази и в него – при същите правила като „<a href="#sinhronizatsiya">Синхронизация по избор</a>“. Паролата не се пази на телефона; кодът за вход е в защитеното му хранилище. Можете да премахнете телефона и от профила си в сайта.</p>
+            <p>Приложението се свързва със сайта, за да вземе рецепти и снимки. Както при всяко отваряне на сайта, сървърът записва в техническия журнал IP адреса, държавата според него, вида на приложението, поискания файл, датата и часа. Търсенето не се изпраща, а любимите и списъкът – само ако сте включили синхронизацията. Известията за таймерите се създават на самото устройство и не минават през нас.</p>
             <p>Файлът за инсталиране се сваля от GitHub, Inc. (САЩ). При свалянето GitHub вижда IP адреса ви и обработва данните по своите правила.</p>
           </>
         )}
@@ -153,8 +154,9 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
         {appRelease && (
           <>
             <h2 id="prilozhenie">The Android app</h2>
-            <p>The app has no accounts, advertising or tracking. Favourite recipes, collections, the shopping list, history and cooking in progress are kept only on your device. You can delete them in Settings or by removing the app.</p>
-            <p>The app contacts the website to get recipes and photos. As with any visit to the website, the server writes the IP address, the country it belongs to, the type of app, the requested file, and the date and time to the technical log. Favourites, the shopping list and searches are not sent. Timer notifications are created on the device and do not pass through us.</p>
+            <p>The app works without an account and has no advertising or tracking. Unless you sign in, favourite recipes, collections, the shopping list, history and cooking in progress are kept only on your device. You can delete them in Settings or by removing the app.</p>
+            <p>If your version offers “Account and sync”, you can sign in with your website account and choose which of these are also kept there, under the same rules as “<a href="#sinhronizatsiya">Optional sync</a>”. The password is not stored on the phone; the sign-in code is in its protected storage. You can also remove the phone from your account on the website.</p>
+            <p>The app contacts the website to get recipes and photos. As with any visit to the website, the server writes the IP address, the country it belongs to, the type of app, the requested file, and the date and time to the technical log. Searches are not sent; favourites and the shopping list are sent only if you have turned sync on. Timer notifications are created on the device and do not pass through us.</p>
             <p>The installation file is downloaded from GitHub, Inc. (USA). GitHub then sees your IP address and processes the data under its own rules.</p>
           </>
         )}

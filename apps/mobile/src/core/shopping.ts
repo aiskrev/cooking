@@ -6,6 +6,7 @@ import { formatAmount, nice, unitLabel } from '../shared/quantities.ts';
 export interface Batch {
   id: string; recipeId: string; servings: number; base: number; portions: number; // portions: колко пъти е добавена (още една партида)
   titles: Partial<Record<Locale, string>>; lines: Partial<Record<Locale, Ingredient[]>>;
+  entry?: string; // само за партида от профила (F19), която не е главната за рецептата: „tarator~2“, „menu:…“
 }
 export interface Manual { id: string; text: string }
 /** Редакция на ред от собственика: пази се отделно и не се губи при промяна на порциите. */
@@ -17,19 +18,27 @@ const LABEL: Record<Locale, Record<string, [string, string]>> = { bg: { g: ['г'
 
 export const scaled = (i: Ingredient, factor: number): number | undefined => (i.a !== undefined && i.s && factor !== 1 ? nice(i.a * factor, i.u ?? '') : i.a);
 
+/**
+ * Редът на списъка, в който влиза съставка at. Без ключ или без количество („сол на вкус“): отделен ред за всяка рецепта.
+ * Единицата за ключа е винаги от един и същ език.
+ */
+export function rowKey(b: Batch, at: number, i: Ingredient): string {
+  const u = ((b.lines.bg ?? b.lines.en ?? [])[at] ?? i).u;
+  return i.k && i.a !== undefined ? `${i.k}|${UNIT[u ?? '']?.[0] ?? (u ?? '')}` : `${b.entry ?? b.recipeId}|${at}`;
+}
+
 interface Sum { key: string; name: string; note?: string; dim?: string; unit?: string; amount?: number; sources: Row['sources'] }
 export function rows(batches: readonly Batch[], manual: readonly Manual[], edits: Edits, locale: Locale): Row[] {
   const map = new Map<string, Sum>();
   for (const b of batches) {
     const lines = b.lines[locale] ?? b.lines.bg ?? b.lines.en ?? [];
-    const stable = b.lines.bg ?? lines; // единицата за ключа е винаги от един и същ език
+    const stable = b.lines.bg ?? lines;
     const source = { batchId: b.id, recipeId: b.recipeId, title: b.titles[locale] ?? b.titles.bg ?? b.titles.en ?? b.recipeId };
     lines.forEach((i, at) => {
       const u = (stable[at] ?? i).u;
       const dim = UNIT[u ?? ''];
       const amount = scaled(i, b.servings / b.base);
-      // Без ключ или без количество („сол на вкус“): отделен ред за всяка рецепта.
-      const key = i.k && amount !== undefined ? `${i.k}|${dim ? dim[0] : (u ?? '')}` : `${b.recipeId}|${at}`;
+      const key = rowKey(b, at, i);
       const add = amount === undefined ? undefined : amount * (dim ? dim[1] : 1) * b.portions;
       const s = map.get(key);
       if (s) { if (add !== undefined) s.amount = (s.amount ?? 0) + add; if (!s.sources.some((x) => x.batchId === b.id)) s.sources.push(source); } else map.set(key, { key, name: i.n, note: i.o, dim: dim?.[0], unit: i.u, amount: add, sources: [source] });

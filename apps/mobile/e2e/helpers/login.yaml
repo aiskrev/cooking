@@ -1,0 +1,12 @@
+appId: com.aicommercestudio.recipes.preview
+---
+- openLink: modernkitchenpreview:///profile
+- extendedWaitUntil: { visible: { id: profile-email }, timeout: 20000 }
+- tapOn: { id: profile-email }
+- eraseText: 60
+- inputText: ${EMAIL}
+- tapOn: { id: profile-password }
+- inputText: ${SECRET}
+- hideKeyboard
+- scrollUntilVisible: { element: { id: profile-login, enabled: true }, direction: DOWN, timeout: 15000 }
+- tapOn: { id: profile-login }

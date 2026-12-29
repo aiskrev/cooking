@@ -150,6 +150,9 @@ test('бележка, редактирана на две места: и двет
   assert.equal(second.status, 'copied'); assert.equal(second.current.data.note, 'от телефона');
   await a.ops(op); // повторение: без втора копия
   const copies = (await a.pull('?kinds=copy')).changes.filter((c) => c.data.entry === id);
+  // същият текст с нов ключ (два раздела на един браузър): човекът вижда една втора версия, не две еднакви
+  const again = await a.one({ kind: 'note', id, base: n.ver, data: { note: 'от компютъра', changes: 'без сол' } });
+  assert.deepEqual([again.status, again.copy, (await a.pull('?kinds=copy')).changes.filter((c) => c.data?.entry === id).length], ['copied', copies[0].id, 1]);
   assert.equal(copies.length, 1); assert.deepEqual([copies[0].data.note, copies[0].data.changes, copies[0].data.why, copies[0].data.recipe], ['от компютъра', 'без сол', 'edited', 'testova-supa']);
   // оценката има отделна версия и не пречи на бележката
   const d = await a.find('diary', id), n2 = await a.find('note', id);
@@ -162,6 +165,7 @@ test('бележка, редактирана на две места: и двет
   const late = await a.one({ kind: 'note', id, base: n2.ver, data: { note: 'написано без връзка', changes: '', recipe: 'testova-supa' } });
   assert.equal(late.status, 'deleted'); assert.ok(late.copy);
   assert.equal((await a.find('copy', late.copy)).data.note, 'написано без връзка'); assert.equal(await a.find('diary', id), undefined);
+  const twin = await a.one({ kind: 'note', id, base: n2.ver, data: { note: 'написано без връзка', changes: '', recipe: 'testova-supa' } }); assert.deepEqual([twin.status, twin.copy], ['deleted', late.copy]);
   assert.equal((await a.one({ op: 'delete', kind: 'copy', id: late.copy })).status, 'ok');
   assert.equal((await a.one({ kind: 'note', id, data: { note: 'x'.repeat(501), changes: '' } })).status, 'invalid');
 });

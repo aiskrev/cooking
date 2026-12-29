@@ -1,0 +1,4 @@
+appId: com.aicommercestudio.recipes.preview
+---
+- evalScript: ${output.web = http.get('http://localhost:8077/' + STEP)}
+- assertTrue: ${output.web.ok}

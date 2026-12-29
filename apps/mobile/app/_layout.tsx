@@ -12,6 +12,7 @@ import { fetchMissing, loadBundled, sync } from '../src/data/catalog';
 import { mark, timed } from '../src/data/config';
 import { migrate, onFull, touch } from '../src/data/db';
 import { getSession } from '../src/data/library';
+import { rest, wake, watch } from '../src/data/profile';
 import { initOffline, tidyOffline } from '../src/data/offline';
 import { announce, initNotifications, reconcile, settleTimers } from '../src/data/timers';
 import { Btn, snack, SnackHost, Txt } from '../src/ui/kit';
@@ -47,9 +48,9 @@ export default function Root() {
     if (ready !== 'ok') return;
     initNotifications().then(reconcile).catch(() => {});
     // Проверката за нови рецепти изчаква първия екран: тя чете целия каталог и на двата езика.
-    const first = setTimeout(refresh, 2500);
-    const sub = AppState.addEventListener('change', (s) => { if (s === 'active') { touch('timers'); reconcile().catch(() => {}); refresh(); } });
-    return () => { clearTimeout(first); sub.remove(); };
+    const first = setTimeout(() => { refresh(); wake(true); }, 2500), unwatch = watch();
+    const sub = AppState.addEventListener('change', (s) => { if (s === 'active') { touch('timers'); reconcile().catch(() => {}); refresh(); wake(); } else if (s === 'background') rest(); });
+    return () => { clearTimeout(first); unwatch(); sub.remove(); };
   }, [ready]);
   return (
     <GestureHandlerRootView style={{ flex: 1 }}><SafeAreaProvider><UiProvider>
