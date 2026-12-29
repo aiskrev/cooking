@@ -26,6 +26,7 @@ import { registerPhotoOps } from './routes/photos.mjs';
 import { registerQuality } from './routes/quality.mjs';
 import { registerSeasons } from './routes/seasons.mjs';
 import { registerRegions } from './routes/regions.mjs';
+import { registerAssist } from './routes/assist.mjs';
 
 export function createApp(ctx) {
   const app = new Hono();
@@ -130,6 +131,7 @@ export function createApp(ctx) {
   registerWorkflow(app, ctx);
   registerPublic(app, ctx);
   registerAccount(app, ctx);
+  registerAssist(app, ctx);
   registerModeration(app, ctx);
 
   app.notFound((c) => (c.req.path.startsWith('/api/') || c.req.path.startsWith('/admin/api/') ? c.json({ error: 'Не е намерено.' }, 404) : c.text('Не е намерено.', 404)));

@@ -2,11 +2,12 @@
 import { locale, intl } from '../i18n/client';
 import { tSwap } from '../i18n/features/swap';
 import { ingredientLine, type Ing } from '../i18n/ingredients';
-import { choose, refuse, stillValid, undo, type ActiveSwap, type Option, type RowOptions } from '../lib/swap/index';
+import { choose, refuse, stillValid, undo, type ActiveSwap } from '../lib/swap/index';
 import { swapLine } from '../lib/swap/line';
 import type { PageOption, PageRow, PageSwaps } from '../lib/swap/view';
 import { base, getServings, recipeId, root } from './recipe-state';
 import { shop } from './recipe-tools';
+import { option, rowsOf } from './swap-rows';
 import { activeSwaps, saveSwaps, swapsReady } from './swap-store';
 
 const box = document.querySelector<HTMLElement>('[data-swap]');
@@ -24,8 +25,7 @@ function setup(page: HTMLElement, box: HTMLElement, data: PageSwaps, mine: Ing[]
   const name = (i: number) => mine[i]?.n ?? '';
   const names = (i: number) => ({ bg: ings.bg?.[i]?.n ?? name(i), en: ings.en?.[i]?.n ?? name(i) });
   // Същият вид като при сглобяване: логиката за избор и проверка е обща
-  const option = (o: PageOption): Option => ({ id: o.id, to: o.to, state: o.st, al: o.al, maybe: o.may ?? [], q: o.q, share: o.share, notes: {} });
-  const rows: RowOptions[] = data.rows.map((r) => ({ i: r.i, from: { key: r.key, ...names(r.i) }, steps: { bg: [], en: [] }, al: r.al ?? [], opts: (r.opts ?? []).map(option), not: [] }));
+  const rows = rowsOf(data, names);
   const rowOf = (i: number) => rows.find((r) => r.i === i)!, pageRow = (i: number): PageRow => data.rows.find((r) => r.i === i)!;
   const lis = [...page.querySelectorAll<HTMLElement>('[data-ing]')], steps = [...page.querySelectorAll<HTMLElement>('[data-step]')];
   const dlg = $<HTMLDialogElement>('[data-swap-dialog]'), select = $<HTMLSelectElement>('[data-swap-product]'), body = $('[data-swap-body]'), error = $('[data-swap-error]');

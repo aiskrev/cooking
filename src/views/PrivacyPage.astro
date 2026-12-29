@@ -4,7 +4,7 @@
 import Base from '../layouts/Base.astro';
 import ControllerInfo from '../components/consent/ControllerInfo.astro';
 import { formatDate, href, t, type Locale } from '../i18n';
-import { ebagEnabled } from '../lib/features';
+import { assistEnabled, ebagEnabled } from '../lib/features';
 import { appRelease } from '../lib/app-release';
 
 interface Props { locale: Locale }
@@ -47,6 +47,14 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
         <p>Меню отпреди повече от 150 дни и последна стъпка отпреди 30 дни се изтриват сами. За изтрит запис пазим до 180 дни само вида, номера и датата му, за да не се върне от устройство, което дълго не е било свързано. За свързан телефон пазим името, което сте му дали, вида му, датите на свързване и последно ползване и хеш на кода му за достъп; кодът изтича след 90 дни без ползване и най-късно след 180 дни. Премахвате телефон от същата страница.</p>
         <p>Не искаме и не пазим телефон, адрес, дата на раждане или други данни, които не са нужни за профила.</p>
         <p>Данните получаваме от вас. Не сте длъжни да ги давате, но без имейл, име и парола не можем да създадем профил.</p>
+
+        {assistEnabled && ( /* НЕПРЕГЛЕДАН текст (F07): собственикът го преглежда, преди да включи ENABLE_ASSIST */
+          <>
+            <h2 id="ai-pomoshtnik">AI помощник в рецептата</h2>
+            <p>В блока „Въпрос за рецептата“ помощта по правила работи в браузъра ви и не изпраща нищо. Ако натиснете „Попитайте и AI помощника“, изпращаме до Anthropic (Claude) въпроса ви, публикувания текст на рецептата, номера на стъпката, порциите и избраните замени. Не изпращаме име, имейл, IP адрес, профил, дневник или предишни въпроси. Имейли, телефони и връзки във въпроса се махат, но не пишете лични или здравни данни.</p>
+            <p>Ние не записваме въпроса и отговора. За ограничаване на честотата пазим до 48 часа хеш на IP адреса, а за разхода – само сбор по дни. Anthropic обработва и пази заявката по своите правила, възможно и извън Европейския съюз. Отговорът се съставя от изкуствен интелект и може да греши.</p>
+          </>
+        )}
 
         {ebagEnabled && (
           <>
@@ -141,6 +149,14 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
         <p>Menus older than 150 days and last steps older than 30 days are deleted automatically. For a deleted record we keep only its type, number and date for up to 180 days, so that it does not come back from a device that has not been connected for a long time. For a connected phone we keep the name you gave it, its type, the dates it was connected and last used, and a hash of its access code; the code expires after 90 days without use and after 180 days at the latest. You remove a phone on the same page.</p>
         <p>We do not ask for or keep your phone number, address, date of birth or any other data that the account does not need.</p>
         <p>We receive the data from you. You are not obliged to provide it, but without an email address, a name and a password we cannot create an account.</p>
+
+        {assistEnabled && ( /* UNREVIEWED text (F07): the owner reviews it before turning on ENABLE_ASSIST */
+          <>
+            <h2 id="ai-pomoshtnik">AI assistant in recipes</h2>
+            <p>In “Ask about this recipe”, the rule-based help runs in your browser and sends nothing. If you press “Ask the AI assistant too”, we send Anthropic (Claude) your question, the published text of the recipe, the step number, the servings and the swaps you chose. We do not send your name, email address, IP address, account, diary or earlier questions. Email addresses, phone numbers and links are removed from the question, but please do not include personal or health details.</p>
+            <p>We do not keep the question or the answer. To limit how often the assistant is used we keep a hash of the IP address for up to 48 hours, and for the cost only a daily total. Anthropic processes and keeps the request under its own rules, possibly outside the European Union. The answer is written by artificial intelligence and may be wrong.</p>
+          </>
+        )}
 
         {ebagEnabled && (
           <>

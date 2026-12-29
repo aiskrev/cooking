@@ -13,6 +13,7 @@ import AboutRecipe from '../components/AboutRecipe.astro';
 import SwapPanel from '../components/SwapPanel.astro';
 import Nutrition from '../components/Nutrition.astro';
 import Cost from '../components/Cost.astro';
+import Assist from '../components/Assist.astro';
 import MenuAdd from '../components/MenuAdd.astro';
 import { tMenu } from '../i18n/features/menu';
 import { tPlan } from '../i18n/features/plan';
@@ -264,6 +265,7 @@ const origin = originView(recipe, photos);
         {canScale && <p class="muted small">{t(locale, 'recipe.scaleNote')}</p>}
         <Nutrition locale={locale} recipe={recipe} other={otherRecipe} />
         <Cost locale={locale} mode="recipe" />
+        <Assist locale={locale} recipe={recipe} other={otherRecipe} />
         {d.mise.length > 0 && (
           <div class="mise">
             <h3>{t(locale, 'recipe.mise')}</h3>
