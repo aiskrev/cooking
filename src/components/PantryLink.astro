@@ -5,7 +5,11 @@ import { tPantry } from '../i18n/features/pantry';
 interface Props { locale: Locale; place: 'home' | 'search' | 'shopping' }
 const { locale, place } = Astro.props;
 ---
-<p class:list={['pantry-link', place === 'home' && 'wrap']} data-pantry-link><a href={href(locale, 'pantry')}>{tPantry(locale, `link.${place}`)}</a></p>
+{place === 'home' ? (
+  <p class="tool-card" data-pantry-link><a href={href(locale, 'pantry')}><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M5 10h14M8.5 5.5v2M8.5 13v3"/></svg><span class="tool-title">{tPantry(locale, 'link.home')}</span><span class="tool-hint">{tPantry(locale, 'home.hint')}</span></a></p>
+) : (
+  <p class="pantry-link" data-pantry-link><a href={href(locale, 'pantry')}>{tPantry(locale, `link.${place}`)}</a></p>
+)}
 <style>
   .pantry-link { margin-block: 0.75rem 0; }
   .pantry-link a { display: inline-flex; align-items: center; min-height: 44px; }

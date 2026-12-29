@@ -5,6 +5,8 @@ import { tPantry } from '../i18n/features/pantry';
 import { ebagEnabled } from '../lib/features';
 import { STAPLES } from '../lib/kitchen/pantry';
 import '../styles/pantry.css';
+// Най-честите продукти: добавят се с едно докосване, без писане
+const QUICK = ['eggs', 'cheese', 'yellow', 'milk', 'yogurt', 'butter', 'potatoes', 'tomatoes', 'onion', 'garlic', 'peppers', 'carrots', 'mushrooms', 'rice', 'chicken', 'pork', 'beef', 'lemon'] as const;
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const x = (k: Parameters<typeof tPantry>[1]) => tPantry(locale, k);
@@ -13,37 +15,44 @@ const x = (k: Parameters<typeof tPantry>[1]) => tPantry(locale, k);
   <div class="wrap pan" data-pantry data-sync={ebagEnabled ? '' : undefined}>
     <div class="page-head"><h1>{x('title')}</h1><p>{x('lead')}</p></div>
     <noscript><p>{x('noscript')}</p></noscript>
-    <form class="pan-form" data-form novalidate>
-      <label for="pan-q">{x('add.label')}</label>
-      <div class="pan-field">
-        <input id="pan-q" type="text" role="combobox" aria-expanded="false" aria-controls="pan-list" aria-autocomplete="list" aria-describedby="pan-hint" autocomplete="off" autocapitalize="off" enterkeyhint="done" maxlength="600" placeholder={x('add.placeholder')} />
-        <ul id="pan-list" role="listbox" aria-label={x('suggest')} hidden></ul>
-        <p class="sr-only" role="status" data-suggest></p>
-      </div>
-      <button type="submit" class="btn" data-submit>{x('add')}</button>
-      <p class="muted small" id="pan-hint">{x('add.hint')}</p>
-    </form>
-    <div class="pan-status"><p class="muted" role="status" aria-live="polite" data-status></p><button type="button" class="link-btn" data-undo hidden>{x('undo')}</button></div>
-    <section class="pan-have" aria-labelledby="pan-have" data-have hidden>
-      <h2 id="pan-have">{x('have')}</h2>
-      <ul class="pan-chips" data-chips></ul>
-      <button type="button" class="link-btn" data-reset>{x('reset')}</button>
+    <section class="pan-step" aria-labelledby="pan-step1">
+      <h2 id="pan-step1"><span class="pan-num" aria-hidden="true">1</span>{x('step.have')}</h2>
+      <ul class="pan-quick" data-quick-list>{QUICK.map((k) => <li><button type="button" aria-pressed="false" data-quick={x(`q.${k}`)}>{x(`q.${k}`)}</button></li>)}</ul>
+      <form class="pan-form" data-form novalidate>
+        <label for="pan-q">{x('add.label')}</label>
+        <div class="pan-field">
+          <input id="pan-q" type="text" role="combobox" aria-expanded="false" aria-controls="pan-list" aria-autocomplete="list" aria-describedby="pan-hint" autocomplete="off" autocapitalize="off" enterkeyhint="done" maxlength="600" placeholder={x('add.placeholder')} />
+          <ul id="pan-list" role="listbox" aria-label={x('suggest')} hidden></ul>
+          <p class="sr-only" role="status" data-suggest></p>
+        </div>
+        <button type="submit" class="btn" data-submit>{x('add')}</button>
+        <p class="muted small" id="pan-hint">{x('add.hint')}</p>
+      </form>
+      <div class="pan-status"><p class="muted" role="status" aria-live="polite" data-status></p><button type="button" class="link-btn" data-undo hidden>{x('undo')}</button></div>
+      <section class="pan-have" aria-labelledby="pan-have" data-have hidden>
+        <h3 id="pan-have">{x('have')}</h3>
+        <ul class="pan-chips" data-chips></ul>
+        <button type="button" class="link-btn" data-reset>{x('reset')}</button>
+      </section>
     </section>
-    <div class="pan-options">
-      <label class="pan-tick"><input type="checkbox" class="ing-check" data-remember /><span>{x('remember')}</span></label>
-      <p class="muted small">{x('remember.note')}</p>
-      <fieldset data-staples>
-        <legend>{x('staples')}</legend>
-        <div class="pan-ticks">{STAPLES.map((s) => <label class="pan-tick"><input type="checkbox" class="ing-check" value={s.k} checked={s.on} /><span>{x(`st.${s.k}`)}</span></label>)}</div>
-        <p class="muted small">{x('staples.note')}</p>
-      </fieldset>
-      <div class="pan-filters">
+    <details class="pan-settings">
+      <summary>{x('settings')}</summary>
+      <div class="pan-options">
+        <fieldset data-staples>
+          <legend>{x('staples')}</legend>
+          <div class="pan-ticks">{STAPLES.map((s) => <label class="pan-tick"><input type="checkbox" class="ing-check" value={s.k} checked={s.on} /><span>{x(`st.${s.k}`)}</span></label>)}</div>
+          <p class="muted small">{x('staples.note')}</p>
+        </fieldset>
+        <label class="pan-tick"><input type="checkbox" class="ing-check" data-remember /><span>{x('remember')}</span></label>
+        <p class="muted small">{x('remember.note')}</p>
+      </div>
+    </details>
+    <section class="pan-results" aria-labelledby="pan-results">
+      <h2 id="pan-results"><span class="pan-num" aria-hidden="true">2</span>{x('results')}</h2>
+      <div class="pan-filters" data-filters hidden>
         <label>{x('f.missing')}<select data-missing><option value="">{x('f.any')}</option><option value="0">{x('f.0')}</option><option value="1">{x('f.1')}</option><option value="2">{x('f.2')}</option></select></label>
         <label>{x('f.time')}<select data-time><option value="">{x('f.any')}</option><option value="30">{x('f.t30')}</option><option value="60">{x('f.t60')}</option><option value="120">{x('f.t120')}</option></select></label>
       </div>
-    </div>
-    <section class="pan-results" aria-labelledby="pan-results">
-      <h2 id="pan-results">{x('results')}</h2>
       <p class="muted small" data-order hidden>{x('order')}</p>
       <p class="empty" data-message>{x('start')}</p>
       <button type="button" class="btn small" data-retry hidden>{x('retry')}</button>

@@ -12,7 +12,11 @@ const { locale, place } = Astro.props;
 const cuisines = await searchCuisines(locale);
 ---
 <MenuAdd />
-<p class:list={['surprise-open', place === 'home' && 'wrap']} data-surprise-open hidden><button class="btn secondary" type="button" aria-haspopup="dialog">{tSurprise(locale, 'open')}</button></p>
+{place === 'home' ? (
+  <p class="surprise-open tool-card" data-surprise-open hidden><button type="button" aria-haspopup="dialog"><svg class="tool-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8zM18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg><span class="tool-title">{tSurprise(locale, 'open')}</span><span class="tool-hint">{tSurprise(locale, 'home.hint')}</span></button></p>
+) : (
+  <p class="surprise-open" data-surprise-open hidden><button class="btn secondary" type="button" aria-haspopup="dialog">{tSurprise(locale, 'open')}</button></p>
+)}
 <dialog class="surprise" data-surprise data-fail={tSurprise(locale, 'fail')} data-traditional={t(locale, 'collection.traditional.name')} aria-labelledby="surprise-title">
   <div class="surprise-head"><h2 id="surprise-title" tabindex="-1">{tSurprise(locale, 'title')}</h2><button class="btn secondary small" type="button" data-close>{tSurprise(locale, 'close')}</button></div>
   <form class="surprise-body" data-form novalidate>

@@ -6,12 +6,19 @@ import { tCook } from '../i18n/features/cook';
 import PantryLink from './PantryLink.astro';
 import SurpriseMe from './SurpriseMe.astro';
 import MenuLink from './MenuLink.astro';
+import { tPantry } from '../i18n/features/pantry';
+import '../styles/home-tools.css';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 ---
-<PantryLink locale={locale} place="home" />
-<SurpriseMe locale={locale} place="home" />
-<MenuLink locale={locale} place="home" />
+<section class="wrap home-tools" aria-labelledby="h-tools">
+  <h2 id="h-tools" class="eyebrow">{tPantry(locale, 'home.heading')}</h2>
+  <div class="tool-grid">
+    <PantryLink locale={locale} place="home" />
+    <SurpriseMe locale={locale} place="home" />
+    <MenuLink locale={locale} place="home" />
+  </div>
+</section>
 <section class="wrap home-kitchen" aria-labelledby="h-resume" data-home-resume hidden>
   <div class="notice">
     <h2 id="h-resume" class="home-kitchen-title">{tCook(locale, 'home.title')}</h2>

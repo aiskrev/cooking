@@ -1,7 +1,7 @@
 import { texts } from './text';
 export const tSurprise = texts({
   bg: {
-    'open': 'Изненадай ме', 'title': 'Изненадай ме', 'lead': 'Избираме по случайност една рецепта от сайта според това, което отбележите.', 'close': 'Затвори',
+    'open': 'Изненадай ме', 'home.hint': 'Една случайна рецепта според настроението и времето Ви.', 'title': 'Изненадай ме', 'lead': 'Избираме по случайност една рецепта от сайта според това, което отбележите.', 'close': 'Затвори',
     'moods': 'Какво ви се готви?', 'm.quick': 'До 20 минути', 'm.traditional': 'Традиционно', 'm.new': 'Нещо ново', 'm.dessert': 'Десерт', 'm.guests': 'За гости',
     'extra': 'Още условия', 'extra.hint': 'Например: без гъби, до 60 минути, италианска кухня', 'conditions': 'Условия: {list}.', 'ignored': 'Тук не търсим по думи, затова не използваме „{word}“.', 'manual': 'Важат и избраните филтри от страницата.',
     'loading': 'Избираме рецепта…', 'why': 'Защо тази', 'next': 'Друга', 'save': '♡ Запази', 'saved': '♥ В любими', 'save.fail': 'Не успяхме да запазим промяната. Опитайте отново.', 'menu': 'Добави в менюто', 'view': 'Виж рецептата',
@@ -11,7 +11,7 @@ export const tSurprise = texts({
     'allergy': 'Проверката на съставките е автоматична и може да пропусне нещо. При алергия прегледайте рецептата.', 'fail': 'Рецептите не се заредиха.', 'retry': 'Опитай пак',
   },
   en: {
-    'open': 'Surprise me', 'title': 'Surprise me', 'lead': 'We pick one recipe from the site at random, based on what you tick.', 'close': 'Close',
+    'open': 'Surprise me', 'home.hint': 'One random recipe to suit your mood and time.', 'title': 'Surprise me', 'lead': 'We pick one recipe from the site at random, based on what you tick.', 'close': 'Close',
     'moods': 'What are you in the mood for?', 'm.quick': 'Up to 20 minutes', 'm.traditional': 'Traditional', 'm.new': 'Something new', 'm.dessert': 'Dessert', 'm.guests': 'For guests',
     'extra': 'More conditions', 'extra.hint': 'For example: no mushrooms, up to 60 minutes, Italian cuisine', 'conditions': 'Conditions: {list}.', 'ignored': 'We don’t search by words here, so “{word}” is not used.', 'manual': 'The filters chosen on the page apply too.',
     'loading': 'Picking a recipe…', 'why': 'Why this one', 'next': 'Another one', 'save': '♡ Save', 'saved': '♥ In favourites', 'save.fail': 'We could not save the change. Please try again.', 'menu': 'Add to menu', 'view': 'View recipe',

@@ -21,6 +21,7 @@ const x = (k: Parameters<typeof tPantry>[1], p?: Record<string, string | number>
 const form = $<HTMLFormElement>('[data-form]'), input = $<HTMLInputElement>('#pan-q'), listbox = $('#pan-list'), submit = $('[data-submit]'), chips = $('[data-chips]'), cards = $('[data-cards]');
 const status = $('[data-status]'), undoBtn = $<HTMLButtonElement>('[data-undo]'), remember = $<HTMLInputElement>('[data-remember]'), missingSel = $<HTMLSelectElement>('[data-missing]'), timeSel = $<HTMLSelectElement>('[data-time]'), moreBtn = $('[data-more]'), message = $('[data-message]'), retry = $('[data-retry]');
 const stapleBoxes = [...root.querySelectorAll<HTMLInputElement>('[data-staples] input')];
+const quick = [...root.querySelectorAll<HTMLButtonElement>('[data-quick]')];
 const PAGE = 12;
 
 let items: string[] = [], editing = -1, shown = PAGE, ix: KitchenIndex | null = null, pool: ReturnType<typeof suggestions> = [], hits: Hit[] = [], undo: string[] | null = null;
@@ -50,6 +51,8 @@ function setEditing(i: number): void {
 }
 function paintChips(): void {
   $('[data-have]').hidden = !items.length;
+  const have = new Set(items.map(fold));
+  for (const b of quick) b.setAttribute('aria-pressed', String(have.has(fold(b.dataset.quick!))));
   chips.replaceChildren(...items.map((name, i) => el('li', {},
     button(name, () => { setEditing(i); input.value = name; close(); input.focus(); input.select(); say(x('editing', { name })); }, 'pan-name', x('edit', { name })),
     button('×', () => { setEditing(-1); change(items.filter((_, n) => n !== i), x('removed', { name }), true); const next = chips.querySelectorAll<HTMLElement>('.pan-del')[Math.min(i, items.length - 1)]; (next ?? input).focus(); }, 'pan-del', x('del', { name })))));
@@ -63,6 +66,13 @@ function add(text: string): void {
   if (!fresh.length) { if (at >= 0) change(next, x('dup'), true); else say(x(items.length >= MAX_ITEMS ? 'full' : 'dup')); } else change(next, x('added', { list: fresh.join(', ') }));
   input.focus();
 }
+
+// с едно докосване: добавя, а при второ маха; полето не взима фокус, за да не изскача клавиатурата на телефона
+for (const b of quick) b.addEventListener('click', () => {
+  const name = b.dataset.quick!, rest = items.filter((n) => fold(n) !== fold(name));
+  setEditing(-1); input.value = ''; close();
+  if (rest.length < items.length) change(rest, x('removed', { name }), true); else if (items.length >= MAX_ITEMS) say(x('full')); else change(addItems(items, [name]), x('added', { list: name }));
+});
 
 // ---------- автодовършване ----------
 const hint = $('[data-suggest]');
@@ -100,7 +110,8 @@ const named = (l: Group[]) => { const n = l.map((g) => g.names[0]); return n.joi
 const line = (cls: string, label: string, list: Group[]) => list.length > 0 && el('p', { className: `pan-line ${cls}` }, el('span', { className: 'pan-label', textContent: `${label}: ` }), named(list));
 function whyList(h: Hit): HTMLElement {
   const rows = [...h.found, ...h.unsure, ...h.missing].flatMap((g) => (g.why.length ? g.why.map((w) => x(`why.${w.how}`, { name: g.names.find((n) => fold(n) === fold(w.have)) ?? g.names[0], have: w.have })) : [x('why.no', { name: g.names.join(locale === 'bg' ? '“, „' : '”, “') })]));
-  return el('ul', { className: 'pan-why' }, ...rows.map((t) => el('li', { textContent: t })), el('li', { textContent: x('why.amount') }));
+  const score = [x('score', { yes: h.found.length, total: h.total }), h.skipped.length ? x('score.skip', { list: h.skipped.join(', ') }) : ''].filter(Boolean).join(' ');
+  return el('ul', { className: 'pan-why' }, el('li', { textContent: score }), ...rows.map((t) => el('li', { textContent: t })), el('li', { textContent: x('why.amount') }));
 }
 let seq = 0;
 /** Бутон, който отваря и затваря панел; make се вика при първото отваряне */
@@ -138,15 +149,16 @@ function card(h: Hit): HTMLLIElement {
   const [why, whyBox] = toggle(x('why'), x('why.for', { title: r.n }), () => whyList(h)), send = h.missing.length + h.unsure.length > 0 ? toggle(x(h.missing.length ? 'toList' : 'toList.some'), `${x(h.missing.length ? 'toList' : 'toList.some')}: ${r.n}`, () => sender(h)) : null;
   const li = el('li', { className: 'pan-card' }, img ? el('div', { className: 'pan-img' }, img) : null, el('div', { className: 'pan-body' },
     el('h3', {}, el('a', { href: r.u, textContent: r.n })), el('p', { className: 'muted small', textContent: `${r.c} · ${duration(r.m)}` }),
+    el('p', { className: `pan-badge ${h.missing.length ? 'is-no' : h.unsure.length ? 'is-maybe' : 'is-yes'}`, textContent: h.missing.length ? tPantry.n(locale, 'badge.no', h.missing.length) : x(h.unsure.length ? 'badge.maybe' : 'badge.all') }),
     swapped.length ? el('p', { className: 'muted small', textContent: tSwap(locale, 'pantry', { list: swapped.map((s) => tSwap(locale, 'mine.item', { to: s.to[locale], from: s.from[locale] })).join(', ') }) }) : null,
-    line('is-yes', x('yes'), h.found), line('is-maybe', x('maybe'), h.unsure), h.missing.length ? line('is-no', x('no'), h.missing) : el('p', { className: 'pan-line', textContent: x('allThere') }),
-    el('p', { className: 'muted small', textContent: [x('score', { yes: h.found.length, total: h.total }), h.skipped.length ? x('score.skip', { list: h.skipped.join(', ') }) : ''].filter(Boolean).join(' ') }),
+    h.missing.length ? line('is-no', x('no'), h.missing) : el('p', { className: 'pan-line', textContent: x('allThere') }), line('is-maybe', x('maybe'), h.unsure), line('is-yes', x('yes'), h.found),
     el('div', { className: 'pan-actions' }, send?.[0], why), send?.[1], whyBox));
   li.dataset.id = r.i; li.dataset.no = String(h.missing.length); li.dataset.sure = String(h.found.length); return li;
 }
 function paintResults(): void {
   const lim = (s: HTMLSelectElement) => (s.value === '' ? undefined : Number(s.value)), o = { ignore: ignored(), maxMissing: lim(missingSel), maxMinutes: lim(timeSel) };
   hits = ix ? findRecipes(ix, items, o) : [];
+  $('[data-filters]').hidden = !items.length;
   cards.replaceChildren(...hits.slice(0, shown).map(card)); moreBtn.hidden = hits.length <= shown; $('[data-order]').hidden = !hits.length;
   message.hidden = hits.length > 0 || !retry.hidden;
   if (hits.length || !retry.hidden) return;

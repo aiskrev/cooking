@@ -1,7 +1,16 @@
 /* „Какво имам в хладилника“ (src/views/PantryPage.astro) */
 .pan { padding-bottom: 3rem; }
 .pan h2 { font-size: var(--fs-xl); margin: 0 0 0.5rem; }
-.pan-form { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; max-width: 44rem; }
+.pan h2 { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+.pan-num { display: inline-grid; place-items: center; flex: none; width: 2rem; height: 2rem; border: 1px solid var(--honey); border-radius: var(--radius-pill); font-family: var(--font-body); font-size: 1rem; color: var(--copper); }
+.pan-step { max-width: 52rem; padding: clamp(1rem, 0.5rem + 2vw, 1.75rem); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
+.pan-quick { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.25rem; padding: 0; list-style: none; }
+.pan-quick button { min-height: 44px; padding: 0 1.1rem; border: 1px solid var(--line-strong); border-radius: var(--radius-pill); background: var(--paper); color: var(--text); font: inherit; cursor: pointer; transition: background-color var(--dur-fast) var(--ease-out), border-color var(--dur-fast) var(--ease-out); }
+.pan-quick button:hover { border-color: var(--honey); }
+.pan-quick button::before { content: '+ '; color: var(--copper); }
+.pan-quick button[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--accent-text); }
+.pan-quick button[aria-pressed='true']::before { content: '✓ '; color: inherit; }
+.pan-form { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; }
 .pan-form > label, .pan-form > p { flex: 1 0 100%; margin: 0; }
 .pan-field { position: relative; flex: 1 1 14rem; min-width: 0; }
 .pan-field input { width: 100%; min-height: 48px; padding: 0.5rem 0.8rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--paper); color: var(--text); font: inherit; }
@@ -12,7 +21,8 @@
 .pan-field li[aria-selected='true'] { background: var(--accent); color: var(--accent-text); }
 .pan-status { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.9rem; min-height: 44px; }
 .pan-status p { margin: 0; overflow-wrap: anywhere; }
-.pan-have { margin-bottom: 0.75rem; }
+.pan-have { padding-top: 0.75rem; border-top: 1px solid var(--line); }
+.pan-have h3 { margin: 0 0 0.5rem; font-size: var(--fs-lg); font-weight: 400; }
 .pan-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
 .pan-chips li { display: flex; max-width: 100%; border: 1px solid var(--accent); border-radius: var(--radius-pill); background: var(--accent-soft); overflow: hidden; }
 .pan-chips li.is-editing { border-style: dashed; }
@@ -20,7 +30,11 @@
 .pan-chips button:focus-visible { outline-offset: -3px; border-radius: var(--radius-pill); }
 .pan-name { min-width: 0; padding: 0 0.2rem 0 1rem; overflow-wrap: anywhere; text-align: left; }
 .pan-del { flex: none; width: 44px; color: var(--accent); font-size: 1.2rem; }
-.pan-options { max-width: 44rem; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.pan-settings { max-width: 52rem; margin-top: 0.5rem; }
+.pan-settings summary { display: flex; align-items: center; gap: 0.5rem; min-height: 44px; color: var(--muted); cursor: pointer; }
+.pan-settings summary::before { content: '▸'; color: var(--copper); }
+.pan-settings[open] summary::before { content: '▾'; }
+.pan-options { padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
 .pan-options p { margin: 0 0 0.6rem; }
 .pan fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
 .pan legend { padding: 0; font-family: var(--font-head); font-size: var(--fs-lg); }
@@ -28,7 +42,8 @@
 .pan-tick { display: flex; align-items: center; gap: 0.6rem; min-height: 44px; cursor: pointer; }
 .pan-tick .ing-check { margin: 0; }
 .pan-tick small { display: block; color: var(--muted); }
-.pan-filters { display: grid; gap: 0.75rem 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+.pan-filters { display: grid; gap: 0.75rem 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); max-width: 34rem; margin-bottom: 0.75rem; }
+.pan-filters[hidden] { display: none; }
 .pan-filters select { display: block; width: 100%; min-height: 44px; margin-top: 0.25rem; padding: 0 0.6rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--paper); color: var(--text); font: inherit; }
 .pan-results { margin-top: 2rem; min-height: 60vh; }
 .pan-cards { margin: 1rem 0; padding: 0; list-style: none; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr)); align-items: start; }
@@ -40,6 +55,10 @@
 .pan-card h3 a:hover { color: var(--accent); text-decoration: underline; }
 .pan-card p { margin: 0.15rem 0; }
 .pan-line { overflow-wrap: anywhere; }
+.pan-card p.pan-badge { display: inline-block; margin: 0.35rem 0; padding: 0.15rem 0.7rem; border: 1px solid currentcolor; border-radius: var(--radius-pill); font-size: var(--fs-sm); }
+.pan-badge.is-yes { color: var(--success); }
+.pan-badge.is-maybe { color: var(--copper); }
+.pan-badge.is-no { color: var(--accent); }
 .is-yes .pan-label { color: var(--success); }
 .is-maybe .pan-label { color: var(--copper); }
 .is-no .pan-label { color: var(--accent); }
