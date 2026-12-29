@@ -33,7 +33,7 @@ export const PREHEAT_MINUTES = 15, ACTIVE_GUESS = 10, OVERNIGHT = 480, MAX_MINUT
 
 const has = (t: string, re: RegExp) => re.test(t);
 /** Изреченията за съхранение („приберете остатъка“, „може да престои до“) не са изчакване в графика */
-export const cooking = (text: string): string => text.split(/(?<=[.!?])\s+/).filter((s) => !/съхран(?!явайте[^.]*хладилник[^.]* за \d)|приготвя се до|може да се приготви (?:до|предварително)|остатък(?:а|ът)? в хладилник|консумирайте|размраз/i.test(s)).join(' ');
+export const cooking = (text: string): string => text.split(/(?<=[.!?])\s+/).filter((s) => !/съхран(?!явайте[^.]*хладилник[^.]* за \d)|приготвя се до|може да се приготви (?:до|предварително)|остатък(?:а|ът)? в хладилник|консумирайте/i.test(s) && !(/размраз/i.test(s) && !/^\s*размразете/i.test(text) && !/\d\s*(?:час|мин)/i.test(s)) && !(/^\s*съхранявайте/i.test(text) && /размраз|замраз/i.test(s))).join(' ');
 const OVEN = /фурн|реотан|\d{3}\s*(?:°|градуса)/;
 const BAKE = /(?:^|[^а-я])(?:печете|изпечете|запечете|допечете|опечете|пече се|печете се|да се изпече)/;
 const PREHEAT = /(?:за|на)грейте[^.]{0,30}фурн|фурната[^.]{0,30}(?:да (?:за|на)грее|предварително)|предварително (?:за|на)грята фурна[^.]{0,0}$/;
@@ -55,18 +55,40 @@ function intoOven(text: string): { before: string; after: string } | undefined {
     if (m && m.index < s.length && !IFFY.test(s) && !BAKE.test(ss.slice(0, i).join(' ').toLowerCase())) return { before: [...ss.slice(0, i), s.slice(0, m.index)].join(' ').trim(), after: [ss[i].slice(m.index), ...ss.slice(i + 1)].join(' ') };
   }
 }
-/** Печенето след слагането във фурната; „продължете още 30–45 минути“ се добавя, а не се губи */
-function ovenMinutes(after: string): number {
-  let sum = 0, more = 0;
-  for (const s of after.split(/(?<=[.!?])\s+/)) { const n = textMinutes(s); if (/(?:продължете|печете)[^.]{0,30} още/i.test(s) && !IFFY.test(s.toLowerCase())) more += n; else sum = Math.max(sum, n); }
-  return Math.min(sum + more, MAX_MINUTES);
+// „1 ч. л. сол“ и „30 мин. на слаб огън“ не са край на изречение
+const split = (text: string): string[] => text.split(/(?<=[.!?])(?<!(?:^|[^а-яА-Я])(?:ч|с|л|г|мин|бр)\.)\s+/);
+/** Кога се проверява, а не колко трае: „След 45 минути проверете…“, „Обръщайте на всеки 20 минути“ */
+const CHECK = /^\s*(?:след (?:приблизително |около |общо |първите |първия |още )?(?:\d|час|половин)|проверявайте|проверете|(?:обръщайте|обърнете|разбърквайте)[^.]*(?:на всеки|през|след) |започнете провер|започнете да провер|извадете [^.]*след |през първите)/;
+const TOTAL = /общото (?:основно |финално )?време|общо(?:то)? време/, MORE = /(?:^|[^а-я])още (?:приблизително |около |поне )?\d/;
+/** Почивката след печенето, казана в същото изречение, не е печене */
+const noRest = (s: string): string => s.replace(/(?:минимум |поне |около )?\d+(?:\s*[–-]\s*\d+)? (?:минути|часа) (?:почивка|да си почин|да почин)[а-я]*|(?:почине|починат|почивка)[^.]{0,40}\d+[^.]*/g, ' ');
+/** Колко трае печенето или варенето: „още 30–45 минути“ се добавя, „общото време е…“ и проверките – не */
+function spanOf(sentences: readonly string[]): number {
+  let sum = 0, more = 0, total = 0;
+  // „Печете 15 минути на 200 °C, след това 25–30 минути на 180 °C“ – двете части се събират
+  for (const [k, raw] of sentences.flatMap((x) => [...x.split(/, (?:а )?(?:след това|после) (?=(?:печете |още )?(?:приблизително |около )?\d)/).entries()])) {
+    const s = noRest(raw.toLowerCase()), n = textMinutes(s);
+    if (!n || CHECK.test(s) || IFFY.test(s)) continue;
+    if (TOTAL.test(s)) total = Math.max(total, n); else if (k || MORE.test(s)) more += n; else sum = Math.max(sum, n);
+  }
+  return Math.min(sum ? Math.max(sum + more, total) : more || total, MAX_MINUTES);
 }
+/** Печенето свършва, когато ястието отиде в тенджера или излезе от фурната; после идват котлонът или изстиването */
+const OUT = /(?:прехвърлете|изсипете|поставете|върнете)[^.]{0,80}(?:тенджера|касерола)|извадете[^.]{0,40}(?:фурната|тавата|тавите|формата|панетон|сладкиш|хляб)/;
+function ovenPhases(text: string): { oven: number; simmer: number; rest: number } {
+  const ss = split(text), from = ss.findIndex((s) => BAKE.test(s.toLowerCase()) || PUT.test(s.toLowerCase()) || /печенето/.test(s)), cut = /изключете фурната/i.test(text) ? -1 : ss.findIndex((s, i) => i > Math.max(from, 0) && OUT.test(s.toLowerCase()) && !/фурна(?:та)? (?:при|на|за)|във фурна/.test(s.toLowerCase()));
+  if (cut < 0) return { oven: spanOf(ss), simmer: 0, rest: 0 };
+  const tail = ss.slice(cut), hot = tail.filter((s) => SIMMER.test(s.toLowerCase()) || /гответе|кипене/i.test(s)), cold = tail.filter((s) => !hot.includes(s)).map(ownMinutes);
+  return { oven: spanOf(ss.slice(0, cut)), simmer: spanOf(hot), rest: Math.max(0, ...cold) };
+}
+/** Времето, казано за самата стъпка: без проверките и без условното („Ако…“); размразяването важи и когато е условно */
+export const ownMinutes = (text: string): number => Math.max(0, ...split(text.toLowerCase()).filter((s) => /размраз/.test(s) || (!CHECK.test(s) && !IFFY.test(s))).map(textMinutes));
 
 const WORDS: Record<string, number> = { един: 1, една: 1, два: 2, две: 2, три: 3, четири: 4, пет: 5, шест: 6, осем: 8, десет: 10, дванадесет: 12 };
 /** „1 час и 30 минути“ → „90 минути“, „час и половина“ → „90 минути“: иначе се вижда само по-голямото от двете числа */
 function joined(text: string): string {
   const num = (s: string) => Number(s.replace(',', '.')), min = (a: string, b: number) => `${Math.round(num(a) * 60 + b)} минути`;
-  return text.toLowerCase().replace(/\u00a0/g, ' ').replace(/след [^.,;]{0,25}(?:час|минут)[а-я]* (?:готвене|печене|варене)/g, ' ') // „запазва формата си и след пет часа готвене“
+  return text.toLowerCase().replace(/\u00a0/g, ' ').replace(/(\d)\s*½/g, '$1.5').replace(/½/g, '0.5').replace(/след [^.,;]{0,25}(?:час|минут)[а-я]* (?:готвене|печене|варене)/g, ' ') // „запазва формата си и след пет часа готвене“
     .replace(/(^|[^а-я])(един|една|два|две|три|четири|пет|шест|осем|десет|дванадесет)(?=\s+(?:час|минут|денонощ))/g, (_, p: string, w: string) => `${p}${WORDS[w]}`)
     .replace(/(^|[^а-я])половин час/g, '$130 минути')
     .replace(/(^|[^а-я\d]\s*|[^\d\s,.–-]\s+)час и половина/g, '$190 минути')
@@ -84,12 +106,12 @@ export function textMinutes(text: string): number {
   return Math.min(best, MAX_MINUTES);
 }
 /** „След 90 минути проверете цвета“: време от началото на печенето или варенето, а не още 90 минути работа */
-const ELAPSED = /^\s*след (?:приблизително |около |общо |първите |първия )?(?:\d|час|половин)/, TOTAL = /общото време/, MORE = / още (?:приблизително |около |поне )?\d/;
+const ELAPSED = /^\s*след (?:приблизително |около |общо |първите |първия )?(?:\d|час|половин)/;
 /** Стъпката продължава същото печене, варене или чакане */
 const same = (a: Kind, b: Kind) => a === b || a === 'active' || a === 'stove' || (PASSIVE_WAIT.includes(a) && PASSIVE_WAIT.includes(b));
 /** Дълга стъпка, в която готвачът не стои през цялото време */
-const LONG = 45, DIRECT = /жар|скара|шиш|тиган|грил/, COLD = /замразе|0–4 °|хладилник/, LOW = /сушете[^.]{0,60}\d{2,3}\s*°/;
-const WAIT = /ферментира|накиснете|да кисне|сушете|на топло|да се (?:оттек|стегн|охлажда)|оставете[^.]{0,80}(?:\d|час|нощ)/, COOK = /гответе|готвенето|задушава|кипене|77 °/;
+const LONG = 45, DIRECT = /(?:^|[^а-я])жар(?:та|ава)?(?![а-я])|скара|(?:на|върху) шиш|тиган|грил/, COLD = /замразе|0–4 °|хладилник/, LOW = /сушете[^.]{0,60}\d{2,3}\s*°/;
+const WAIT = /ферментира|накиснете|да кисне|сушете|на топло|да се (?:оттек|стегн|охлажда)|оставете[^.]{0,80}(?:\d|час|нощ)/, COOK = /гответе|готвенето|задушава|поширайте|варете|къкр|кипене|77 °/;
 const HOT = /на (?:умерен|силен|среден|слаб|тих) огън/;
 const AT_DEGREES = /(?:гответе|задушавайте|задушете)[^.]{0,80}\d{3}\s*(?:°|градуса)|гратинирайте/;
 /** Стъпка, която започва направо с печене или чакане – преди тях няма отделна ръчна работа */
@@ -101,7 +123,7 @@ function waitOf(t: string): Kind | null {
   if (CHILL.test(t)) return 'chill';
   return REST.test(t) ? 'rest' : null;
 }
-export function kindOf(text: string, minutes = textMinutes(cooking(text))): Kind {
+export function kindOf(text: string, minutes = ownMinutes(cooking(text))): Kind {
   const t = cooking(text).toLowerCase().trim();
   if (intoOven(cooking(text))) return 'oven';
   // „Загрейте фурната на 180°.“ – само загряване; дълга стъпка с друга работа не е
@@ -109,7 +131,7 @@ export function kindOf(text: string, minutes = textMinutes(cooking(text))): Kind
   if ((BAKE.test(t) && OVEN.test(t) && !(HOT.test(t) && temperature(t) === undefined)) || AT_DEGREES.test(t) || (/^(?:печете|изпечете|запечете)/.test(t) && !HOT.test(t) && !/тиган|скара/.test(t))) return 'oven';
   const wait = waitOf(t), hands = handsOf(t);
   // „Гответе 45–65 минути. Оставете да изстине.“: дългото е варенето, а не почивката
-  if (minutes >= LONG && !DIRECT.test(t) && t.split(/(?<=[.!?])\s+/).some((s) => /гответе/.test(s) && !ELAPSED.test(s) && textMinutes(s) === minutes)) return 'simmer';
+  if (minutes >= LONG && split(t).some((s) => COOK.test(s) && !CHECK.test(s) && !DIRECT.test(s) && !WAIT.test(s) && textMinutes(s) === minutes)) return PREHEAT.test(t) && !/котлон|огън|къкр|кипене|тенджера/.test(t) ? 'oven' : 'simmer';
   if (wait || hands === 'simmer' || minutes < LONG || ELAPSED.test(t)) return wait ?? hands;
   if (COLD.test(t)) return 'chill';
   if ((BAKE.test(t) || LOW.test(t) || /печенето|сушенето/.test(t)) && !DIRECT.test(t)) return 'oven';
@@ -127,17 +149,22 @@ export function tasksOf(r: PlanRecipe, dish: string = r.id): Task[] {
   const add = (t: Omit<Task, 'after' | 'dish'>) => { out.push({ ...t, dish, after: out.length ? [out[out.length - 1].id] : [] }); };
   let run: Kind | undefined, spent = 0; // текущото печене, варене или чакане и колко от него вече е в графика
   const RUNS: readonly Kind[] = ['oven', 'simmer', ...PASSIVE_WAIT];
+  let placed = -1; // стъпката, в която ястието само влиза във фурната
+  const goesOn = (k: Kind) => k === run || (run !== undefined && PASSIVE_WAIT.includes(k) && PASSIVE_WAIT.includes(run));
   steps.forEach((s, i) => {
-    const low = cooking(s.text).toLowerCase(), full = Math.max(textMinutes(low), s.time ?? 0);
-    let kind = kindOf(s.text, full);
+    const low = cooking(s.text).toLowerCase(), full = Math.max(textMinutes(low), s.time ?? 0), own = Math.max(ownMinutes(low), s.time ?? 0);
+    const kind = kindOf(s.text, own), cooks = spanOf(split(low).filter((x) => !TOTAL.test(x))); // cooks – собствено време на печене или варене в тази стъпка
     // „След 2 часа проверете“, „общото време е 3 часа“: в графика влиза само това, което още не е отброено
-    if (run && full >= LONG && !s.time && (TOTAL.test(low) || (ELAPSED.test(low) && !MORE.test(low))) && same(kind, run)) {
+    if (run && full >= LONG && !s.time && !cooks && (TOTAL.test(low) || ELAPSED.test(low)) && same(kind, run)) {
       const left = full - spent;
       if (left > 0) { out.push({ id: `${dish}:${i}`, dish, step: i, kind: run, minutes: left, src: 'text', ...(run === 'oven' ? { temp: oven } : {}), after: out.length ? [out[out.length - 1].id] : [] }); spent = full; return; }
       add({ id: `${dish}:${i}`, step: i, kind: handsOf(low), minutes: ACTIVE_GUESS, src: 'guess' }); return;
     }
     const put = kind === 'oven' ? intoOven(cooking(s.text)) : undefined, id = `${dish}:${i}`;
-    const said = (kind === 'oven' && ovenMinutes(put ? put.after : cooking(s.text))) || textMinutes(cooking(s.text)), here = (put && temperature(put.after)) ?? temperature(s.text);
+    const phases = kind === 'oven' ? ovenPhases(put ? put.after : cooking(s.text)) : undefined;
+    const told = phases ? phases.oven || (phases.simmer || phases.rest ? 0 : textMinutes(noRest(put ? put.after.toLowerCase() : low))) : (kind === 'simmer' && spanOf(split(low))) || ownMinutes(low) || (kind === 'active' || kind === 'stove' ? 0 : textMinutes(low)), here = (put && temperature(put.after)) ?? temperature(s.text);
+    // „Продължете…, общото време е 3 часа“: от общото се вади вече отброеното
+    const said = TOTAL.test(low) && RUNS.includes(kind) && goesOn(kind) && told > cooks ? Math.max(cooks, told - spent) : told;
     if (kind === 'oven' || kind === 'preheat') oven = here ?? oven;
     const best = (guess: number, from: Src = 'guess'): [number, Src] => (said > (s.time ?? 0) ? [said, 'text'] : s.time ? [s.time, 'step'] : [guess, from]);
     if (kind === 'preheat') { heated = oven; add({ id, step: i, kind, minutes: s.time ?? PREHEAT_MINUTES, src: s.time ? 'step' : 'guess', temp: oven }); return; }
@@ -146,13 +173,20 @@ export function tasksOf(r: PlanRecipe, dish: string = r.id): Task[] {
       const work = put ? put.before.length > 12 : !STRAIGHT.test(low), hands = put && !ELAPSED.test(put.before.toLowerCase()) ? textMinutes(put.before) : 0;
       if (kind === 'oven' && (heated === null || (oven !== undefined && heated !== oven))) { add({ id: `${id}h`, step: -1, kind: 'preheat', minutes: PREHEAT_MINUTES, src: 'guess', temp: oven }); heated = oven; }
       if (work) add({ id: `${id}a`, step: i, kind: handsOf(put ? put.before.toLowerCase() : low), minutes: hands || ACTIVE_GUESS, src: hands ? 'text' : 'guess' });
+      // „Поставете в студена фурна.“ и чак следващата стъпка казва колко: едно слагане, едно печене
+      const last = out.findLast((t) => t.kind === 'oven');
+      if (kind === 'oven' && last?.src === 'guess' && last.step === i - 1 && placed === i - 1 && (put || STRAIGHT.test(low)) && (oven === undefined || last.temp === undefined || last.temp === oven)) { last.kind = 'active'; last.minutes = ACTIVE_GUESS; delete last.temp; }
+      if (put && !said && !BAKE.test(low)) placed = i;
       const [minutes, src] = best(30);
-      add({ id, step: i, kind, minutes, src, ...(kind === 'oven' ? { temp: oven } : {}) }); spent = kind === run ? spent + minutes : minutes; run = kind; return;
+      add({ id, step: i, kind, minutes, src, ...(kind === 'oven' ? { temp: oven } : {}) }); spent = goesOn(kind) ? spent + minutes : minutes; run = kind;
+      if (phases && phases.simmer >= 10) add({ id: `${id}s`, step: i, kind: 'simmer', minutes: phases.simmer, src: 'text' });
+      if (phases && phases.rest >= LONG) add({ id: `${id}r`, step: i, kind: 'rest', minutes: phases.rest, src: 'text' });
+      return;
     }
     const [minutes, src] = best(kind === 'simmer' ? 30 : ACTIVE_GUESS);
     if (kind === 'simmer' && minutes >= LONG && !STRAIGHT.test(low)) add({ id: `${id}a`, step: i, kind: STOVE.test(low) ? 'stove' : 'active', minutes: ACTIVE_GUESS, src: 'guess' });
     add({ id, step: i, kind, minutes, src });
-    if (RUNS.includes(kind)) { spent = kind === run ? spent + minutes : minutes; run = kind; } else if (minutes >= LONG) run = undefined;
+    if (RUNS.includes(kind)) { spent = goesOn(kind) ? spent + minutes : minutes; run = kind; } else if (minutes >= LONG) run = undefined;
   });
   // времената на рецептата (печене, почивка) са общи за всички такива стъпки: не се дават на всяка поотделно
   spread(out, (t) => t.kind === 'oven', r.cook);
