@@ -9,7 +9,9 @@ const P = () => t.page;
 const home = () => P().locator('.season-home');
 const title = async () => (await home().locator('[data-season-for]:not([hidden]) h2').textContent()).trim();
 const shownPanels = () => home().locator('[data-season-for]:visible').count();
-const axe = async (name, sel = 'main') => { await P().evaluate(AXE); eq(await P().evaluate(async (s) => (await axe.run(s, { resultTypes: ['violations'] })).violations.map((v) => `${v.id}: ${v.nodes.slice(0, 2).map((n) => n.target).join(' | ')}`), sel), [], `axe ${name}`); };
+// часовникът е подменен, затова се чака отвън: контрастът не се мери по средата на смяната на темата
+const settled = async () => { for (let i = 0; i < 40 && await P().evaluate(() => document.getAnimations().some((x) => x.playState === 'running' && x.effect?.getComputedTiming().iterations !== Infinity)); i++) await P().waitForTimeout(100); };
+const axe = async (name, sel = 'main') => { await settled(); await P().evaluate(AXE); eq(await P().evaluate(async (s) => (await axe.run(s, { resultTypes: ['violations'] })).violations.map((v) => `${v.id}: ${v.nodes.slice(0, 2).map((n) => n.target).join(' | ')}`), sel), [], `axe ${name}`); };
 const at = async (iso, url) => { await P().clock.setSystemTime(new Date(iso)); await t.go(url); };
 const noOverflow = async (w) => ok((await P().evaluate(() => document.documentElement.scrollWidth - innerWidth)) <= 0, `хоризонтално превъртане при ${w}px`);
 

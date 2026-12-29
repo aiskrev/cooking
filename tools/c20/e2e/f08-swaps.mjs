@@ -13,7 +13,7 @@ const total = async (l = 'bg') => { await t.go(l === 'bg' ? '/bg/spisak/' : '/en
 const addList = async (n) => { await L('[data-add-list]').click(); await P().waitForFunction(() => /добавени|вече е в списъка/i.test(document.querySelector('[data-tools-status]').textContent)); eq((await store('shopping-list')).length, n); };
 
 await t.go(bg(M)); await clear(); await t.go(bg(M));
-const writes = []; t.context.on('request', (r) => { if (r.method() !== 'GET') writes.push(`${r.method()} ${new URL(r.url()).pathname}`); });
+const writes = []; t.context.on('request', (r) => { if (!['GET', 'HEAD'].includes(r.method())) writes.push(`${r.method()} ${new URL(r.url()).pathname}`); });
 const html = {}, urls = [bg(M), en(M), bg(K), '/mobile/v1/manifest.json', '/bg/kitchen.json', `/kitchen/${M}.json`]; for (const u of urls) html[u] = await raw(u);
 await t.step('страницата: „Замени“ само където има с какво; оригиналът е непроменен; без JavaScript няма празни бутони', async () => {
   eq(await ing(3), '7 г суха мая'); ok(await li(3).locator('.swap-btn').first().isVisible()); eq(await li(5).locator('.swap-btn').count(), 0, 'сол'); ok(await L('[data-swap-open]').isVisible()); ok(!(await L('[data-swap-mine]').isVisible()));
