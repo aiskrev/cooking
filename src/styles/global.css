@@ -789,7 +789,8 @@ html.lb-open { overflow: hidden; }
 .ck-recipe { margin: 0; font-family: var(--font-head); font-weight: 400; }
 .ck-progress { margin: 0; color: var(--muted); font-size: 0.95rem; }
 .ck-top-btns { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.5rem; }
-@media (max-width: 420px) { .ck-top { gap: 0.5rem; padding-inline: 0.75rem; } .ck-top > div:first-child { min-width: 0; overflow-wrap: anywhere; } .ck-top-btns .ck-btn { padding: 0 0.7rem; font-size: 0.95rem; } }
+/* На телефон: името и стъпката на един ред, под тях бутоните – иначе четирите бутона се пренасят и чупят името */
+@media (max-width: 480px) { .ck-top { flex-wrap: wrap; gap: 0.4rem; padding: 0.5rem 0.75rem; } .ck-top > div:first-child { display: flex; flex: 1 0 100%; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 0.75rem; min-width: 0; overflow-wrap: anywhere; } .ck-top-btns { flex: 1 0 100%; gap: 0.35rem; } .ck-top-btns .ck-btn { flex: 1 1 auto; padding: 0 0.35rem; font-size: 0.95rem; } }
 .ck-btn { min-height: 48px; padding: 0 1.2rem; border-radius: var(--radius-sm); border: 1px solid var(--accent); background: transparent; color: var(--accent); font: inherit; font-weight: 400; font-size: 1.05rem; cursor: pointer; transition: background-color var(--dur-fast) var(--ease-out), color var(--dur-fast) var(--ease-out); }
 .ck-btn:hover { background: var(--accent-soft); }
 .ck-btn.primary { background: var(--accent); color: var(--accent-text); }

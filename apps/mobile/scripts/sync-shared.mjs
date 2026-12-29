@@ -6,7 +6,7 @@ const out = path.resolve(import.meta.dirname, '../src/shared');
 const read = (f) => fs.readFileSync(path.join(root, f), 'utf8').replace(/\r\n/g, '\n');
 const head = (f) => `// ГЕНЕРИРАН ФАЙЛ от ${f} – не се редактира тук. Обновяване: npm run shared\n`;
 const cut = (src, start, end) => { const a = src.indexOf(start); const b = src.indexOf(end, a); if (a < 0 || b < 0) throw new Error(`Липсва „${start}“`); return src.slice(a, b + end.length); };
-const i18n = read('src/i18n/index.ts');
+const i18n = read('src/i18n/amounts.ts');
 const ing = read('src/i18n/ingredients.ts');
 /** От начало до мястото преди края, без самия край */
 const upTo = (src, start, end) => { const x = cut(src, start, end); return x.slice(0, -end.length); };
@@ -14,7 +14,7 @@ const core = read('src/lib/sync/core.ts'), merge = read('src/lib/shopping/merge.
 const files = {
   'hero-rotation.ts': head('src/lib/hero-rotation.ts') + read('src/lib/hero-rotation.ts'),
   'featured-rotation.ts': head('src/lib/featured-rotation.ts') + read('src/lib/featured-rotation.ts'),
-  'quantities.ts': head('src/i18n/index.ts и src/i18n/ingredients.ts') + "export type Locale = 'bg' | 'en';\n\n"
+  'quantities.ts': head('src/i18n/amounts.ts и src/i18n/ingredients.ts') + "export type Locale = 'bg' | 'en';\n\n"
     + cut(i18n, 'export function formatAmount', '\n}\n') + '\n' + cut(i18n, 'const PLURAL_UNITS', '};\n') + cut(i18n, 'export function unitLabel', '\n}\n')
     + '\n' + ing.slice(ing.indexOf('/** Съкратен запис на съставка')),
   // Синхронизацията (F19): същите правила за чакащи промени, конфликти и сливане на списъка като в сайта; без менюто, което приложението няма.

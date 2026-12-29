@@ -1,6 +1,6 @@
 // Как се изписва заменен ред: „зехтин (вместо 40 г масло)“. Старото количество се смята от оригинала, затова 4 → 6 → 4 порции връща същото.
-import { ingredientLine, type Ing } from '../../i18n/ingredients';
-import { tSwap } from '../../i18n/features/swap';
+import { ingredientLine, type Ing } from '../../i18n/ingredients.ts';
+import { tSwap } from '../../i18n/features/swap.ts';
 import type { Lang, Names } from './index';
 
 export interface Shown { to: Names; base: number; a?: number; u?: string; eu?: string; rest?: number }

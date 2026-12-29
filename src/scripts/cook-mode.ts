@@ -6,6 +6,7 @@ import { fit, isRunning, mergeTabs, moveTo, newTimer, parseSession, pauseTimer, 
 import { getMe, hasSessionHint } from './account';
 import { keepDel, keepGet, keepSet, onKeepChange } from './keep';
 import { still } from './motion-pref';
+import { loadWhenOpened } from './panel-load';
 import { base, getChecks, getServings, setChecks, setServings } from './recipe-state';
 
 interface Step { n: number; title: string; text: string; why: string; cue: string; avoid: string; time: number; photo?: string }
@@ -18,6 +19,8 @@ const say = (s: string) => { const el = document.querySelector('[data-actions-st
 
 /** За гласовото управление и други помощници: действията на отворения режим „готвене“ */
 export interface CookControls {
+  /** Стъпката, до която е стигнало започнатото готвене; null – няма започнато */
+  readonly at: number | null;
   readonly open: boolean; readonly step: number; readonly steps: readonly Step[]; readonly dialog: HTMLDialogElement | null;
   start(): void; close(): void; next(): void; prev(): void; go(i: number): void; ingredients(show?: boolean): void;
   timer(action: 'start' | 'pause' | 'reset', minutes?: number): boolean;
@@ -29,6 +32,7 @@ export interface CookControls {
 export let cook: CookControls | null = null;
 
 if (dataEl && openBtns.length && typeof HTMLDialogElement !== 'undefined') cook = setup(JSON.parse(dataEl.textContent || '{}') as CookData);
+loadWhenOpened(document.querySelector('[data-assist]'), () => import('./assist').then((m) => m.ready));
 
 function setup(data: CookData): CookControls {
   const total = data.steps.length;
@@ -233,7 +237,7 @@ function setup(data: CookData): CookControls {
     dlg.setAttribute('aria-label', tc('cook.label', { title: data.title }));
     dlg.innerHTML = `
       <div class="ck-top"><div><p class="ck-recipe"></p><p class="ck-progress" aria-live="polite"></p><p class="ck-alert sr-only" role="status"></p></div>
-        <div class="ck-top-btns"><button type="button" class="ck-btn ck-running" hidden></button><button type="button" class="ck-btn ck-voice" aria-expanded="false" aria-controls="ck-voice-panel"></button><button type="button" class="ck-btn ck-ing-toggle" aria-expanded="false"></button><button type="button" class="ck-btn ck-close"></button></div></div>
+        <div class="ck-top-btns"><button type="button" class="ck-btn ck-running" hidden></button><button type="button" class="ck-btn ck-voice" aria-expanded="false" aria-controls="ck-voice-panel"></button><button type="button" class="ck-btn ck-assist" aria-expanded="false" aria-controls="ck-assist-panel"></button><button type="button" class="ck-btn ck-ing-toggle" aria-expanded="false"></button><button type="button" class="ck-btn ck-close"></button></div></div>
       <div class="ck-bar"><div class="ck-bar-fill"></div></div>
       <div class="ck-main" tabindex="0"><div class="ck-page"><div class="ck-step"><h2 class="ck-title"></h2><p class="ck-text"></p><div class="ck-notes"></div>
         <div class="ck-timer" hidden><span class="ck-clock" role="timer"></span><button type="button" class="ck-btn ck-start"></button><button type="button" class="ck-btn ck-reset"></button><span class="ck-done" role="status"></span></div></div>
@@ -249,6 +253,9 @@ function setup(data: CookData): CookControls {
       const button = e.currentTarget as HTMLElement;
       void import('./cook-voice').then((m) => m.toggleVoice(api, button)).catch(() => { $('.ck-ask').textContent = tCook(locale, 'voice.fail'); });
     });
+    // помощ по правила (F07): същият разговор като в страницата
+    const help = $('.ck-assist'); help.textContent = tCook(locale, 'assist.open'); help.hidden = !document.getElementById('assist-data');
+    help.addEventListener('click', () => void import('./assist').then((m) => m.toggleAssist(api, help)).catch(() => { $('.ck-ask').textContent = tCook(locale, 'assist.fail'); }));
     $('.ck-close').textContent = tc('cook.close');
     $('.ck-reset').textContent = tc('cook.reset');
     $('.ck-prev').textContent = tc('cook.prev');
@@ -389,6 +396,7 @@ function setup(data: CookData): CookControls {
   adopt();
 
   const api: CookControls = {
+    get at() { return !session ? null : live ? idx : fit(session, data).step; },
     get open() { return !!dlg?.open; }, get step() { return idx; }, steps: data.steps, get dialog() { return dlg; },
     start: () => resume(), close: () => dlg?.close(), next: () => { if (idx < total - 1) show(idx + 1); }, prev: () => show(idx - 1), go: show,
     ingredients: (v) => { if (dlg?.open) panel(v); },

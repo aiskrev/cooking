@@ -1,0 +1,40 @@
+/* „Въпрос за рецептата“ (F07) – тегли се заедно с src/scripts/assist.ts. Същият блок стои и в режима „готвене“. */
+.as p, .as ul { margin: 0; }
+.as { display: grid; gap: 0.8rem; font-size: 1rem; }
+.as-quick { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.as .as-chip { min-height: 44px; padding: 0.35rem 0.9rem; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: transparent; color: var(--text); font: inherit; font-weight: 400; text-align: left; cursor: pointer; }
+.as .as-chip:hover { border-color: var(--text); background: var(--bg); }
+.as :is(button, a, input):focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.as-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.3rem 0.5rem; align-items: end; }
+.as-form label, .as-form .as-hint, .as-form .as-error { grid-column: 1 / -1; }
+.as-form input { width: 100%; min-width: 0; min-height: 48px; padding: 0 0.8rem; font: inherit; font-size: 1rem; color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); border-radius: var(--radius-sm); }
+.as-hint, .as-about, .as-note, .as-tag { color: var(--muted); font-size: var(--fs-sm); }
+.as-error { color: var(--accent); }
+.as :empty:is(.as-error) { display: none; }
+.as-log { display: grid; gap: 0.8rem; }
+.as-log:empty, .as-clear[hidden] { display: none; }
+.as-item { display: grid; gap: 0.55rem; padding-top: 0.8rem; border-top: 1px solid var(--line-strong); }
+.as .as-item h3 { margin: 0; padding: 0; border: 0; color: var(--text); font-family: var(--font-head); font-size: 1.15rem; font-weight: 400; letter-spacing: 0; text-transform: none; overflow-wrap: anywhere; }
+.as-item h4 { margin: 0 0 0.2rem; color: var(--copper); font: inherit; font-size: var(--fs-sm); font-weight: 400; }
+.as-item ul { padding: 0; list-style: none; }
+.as-item li { padding: 0.3rem 0; }
+.as-item li + li { border-top: 1px solid var(--line); }
+.as-item li a, .as-item li button { display: inline-flex; align-items: center; min-height: 44px; margin-inline-end: 0.5rem; }
+.as-warn { padding-left: 0.7rem; border-left: 2px solid var(--copper); }
+.as-beyond { padding: 0.7rem 0.8rem; border: 1px dashed var(--line-strong); border-radius: var(--radius-sm); }
+.as-old { padding: 0.5rem 0.8rem; border: 1px solid var(--copper); border-radius: var(--radius-sm); }
+.as-old[hidden] { display: none; }
+.as-item.is-old > :not(.as-old, h3) { opacity: 0.72; }
+.as [data-cooking] { display: none; }
+.as.in-cook [data-cooking] { display: inline; color: var(--muted); }
+.as.in-cook a[data-page] { display: none; }
+.ck-assist-panel { padding: 1rem 1.25rem; border-top: 2px solid var(--honey); background: var(--surface); }
+.ck-assist-panel[hidden] { display: none; }
+.ck-assist-panel > h3 { margin: 0 0 0.6rem; }
+.ck-assist-panel .as { max-width: 46rem; font-size: 1.1rem; }
+:is([data-ing], [data-step], .allergens, .recipe-lead):target { outline: 2px solid var(--copper); outline-offset: 6px; border-radius: 2px; }
+[id^='produkt-'], #alergeni, #uvod { scroll-margin-top: calc(var(--header-h) + 4rem); }
+@media print { .assist { display: none; } }
+.as-ai { display: grid; gap: 0.5rem; justify-items: start; padding-top: 0.6rem; border-top: 1px solid var(--line); }
+.as-ai-out { display: grid; gap: 0.5rem; width: 100%; }
+.as-ai-out:empty, .as-ai [hidden] { display: none; }

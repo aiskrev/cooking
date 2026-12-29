@@ -292,6 +292,8 @@ export function needIn(need: Pick<Need, 'g' | 'ml' | 'pcs' | 'perMl' | 'perPc'>,
 
 /** Кой продукт е това: общ ключ за двата езика (по българското име). „x:“ – няма правило и ключът е изчистеното име. null – вода, лед, празен ред. */
 export interface Product { key: string; bg: string; en: string; pantry: boolean }
+/** Познат ли е ключът („olive-oil“) – за въпроси на английски, където имената в правилата са български */
+export const isProductKey = (k: string): boolean => RULES.some((r) => r.k === k);
 export function productOf(name: string, en?: string): Product | null {
   const low = ` ${name.toLowerCase()} `, clean = cleanName(name);
   if (!clean || /^ *за .*: *$/.test(low) || (SKIP.test(` ${clean} `) && !NOT_WATER.test(low) && clean.split(' ').length <= 2)) return null;

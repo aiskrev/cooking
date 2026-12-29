@@ -121,7 +121,7 @@ export function startBuild(ctx, userId, { note = '' } = {}) {
   (async () => {
     fs.mkdirSync(ctx.config.releasesDir, { recursive: true });
     const logFd = fs.openSync(logPath, 'a');
-    const env = { ASTRO_OUT_DIR: tmp, SITE_URL: ctx.config.siteUrl, INDEXABLE: ctx.config.indexable ? '1' : '', MEDIA_PROTECTION_FILE: path.join(ctx.config.contentDir, '_media-protection.json') };
+    const env = { ASTRO_OUT_DIR: tmp, SITE_URL: ctx.config.siteUrl, INDEXABLE: ctx.config.indexable ? '1' : '', ENABLE_ASSIST: ctx.config.assist.enabled ? '1' : '', MEDIA_PROTECTION_FILE: path.join(ctx.config.contentDir, '_media-protection.json') };
     const bin = (n) => path.join(ctx.config.appDir, 'node_modules/.bin', n);
     const stages = ctx.buildStages ? ctx.buildStages({ tmp, env, bin }) : [
       ['проверка на рецептите', 'node', ['scripts/validate-recipes.mjs', ctx.config.contentDir]],

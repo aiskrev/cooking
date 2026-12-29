@@ -1,5 +1,6 @@
 // Настройки на администрацията (от променливите на средата; без тайни в кода).
 import path from 'node:path';
+import { assistConfig } from './assist/config.mjs';
 
 const env = process.env;
 const appDir = env.APP_DIR || process.cwd();
@@ -51,6 +52,7 @@ export const config = {
   comments: { maxBody: 2000, minBody: 3, maxName: 40, maxDepth: 3, memberMaxDepth: 1 },
   // Количка в eBag от списъка за пазаруване. Изключена, докато не е зададено ENABLE_EBAG_SYNC=1; виж docs/EBAG-INTEGRATION.md
   ebag: ebagConfig(env),
+  assist: assistConfig(env), // външният помощник в рецептата (F07): изключен без пълна настройка
   releasesKept: Math.max(1, Number(env.RELEASES_KEPT) || 3), // колко публикувани версии се пазят (по ~1,5 GB всяка)
   // Профили на посетителите (отделни от администратора в /admin)
   members: {

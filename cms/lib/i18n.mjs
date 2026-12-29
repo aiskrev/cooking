@@ -131,6 +131,17 @@ const EXACT = {
   'Невалиден идентификатор.': 'Invalid identifier.',
   'Ключът вече е ползван за друга операция.': 'This key has already been used for another operation.',
   'Твърде много операции в една заявка.': 'Too many operations in one request.',
+  // Помощник в рецептата (F07)
+  'Рецептата е променена. Презаредете страницата и попитайте пак.': 'The recipe has changed. Reload the page and ask again.',
+  'Въпросът е твърде дълъг.': 'The question is too long.',
+  'Заявката трябва да е JSON.': 'The request must be JSON.',
+  'По въпроси за безопасност и здраве показваме само написаното в рецептата.': 'For questions about safety and health we show only what the recipe says.',
+  'Зададохте много въпроси за кратко време. Опитайте отново след малко.': 'You have asked many questions in a short time. Please try again in a while.',
+  'Помощникът е зает в момента. Опитайте отново след малко.': 'The assistant is busy right now. Please try again shortly.',
+  'Лимитът на помощника за момента е изчерпан.': 'The assistant has reached its limit for now.',
+  'Помощникът не отговори навреме.': 'The assistant did not answer in time.',
+  'Помощникът не е достъпен в момента.': 'The assistant is not available right now.',
+  'Отговорът не премина проверката и не се показва.': 'The answer did not pass our checks and is not shown.',
 };
 
 // Съобщения с числа
