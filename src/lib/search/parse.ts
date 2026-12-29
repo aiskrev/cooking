@@ -262,16 +262,39 @@ export function parse(input: string, opts: ParseOptions): Parsed {
   const FROM: ReadonlyArray<[RegExp, string]> = [[/^фъстъч/, 'peanuts'], [/^бадемов/, 'almonds'], [/^лешников/, 'hazelnuts'], [/^орехов/, 'walnuts'], [/^сусамов/, 'sesame'], [/^соев/, 'soy']];
   const PLANT = /^(?:овес|кокос|ориз|растител|веган|слънчоглед|маслин|царевич|рапич|тиквен|какаов|ленен|кашу|oat|coconut|rice|plant|vegan|cashew|cocoa|shea)/, HEAD = /^(?:butter|milk|stock|broth|oil|flour|sauce|powder|cream|paste|juice|cheese|bread|yogh?urt)$/;
   const adjective = (w: string) => (CYR.test(w) ? /(?:[аоияе]|[нвк])$/.test(w) && !/не$/.test(w) : true);
-  function excluded(i: number, loose: boolean): { term: Term; end: number; ask?: Ask } | undefined {
+  /** Определения, които сами не са продукт, макар да се срещат в съставките: „едър лук“, „стар кашкавал“, „full fat milk“ */
+  const MOD = /^(?:(?:ед|ост|мок|доб|бист)(?:ър|р[аои])|стар[аои]?|прясн[аои]|пресен|прясно|ситно|едро|дребно|фино|тънко|прекалено|много|твърде|изцеден[аои]?|full|low|reduced|half|whole|skim(?:med)?|semi|fat|sugar(?=-)|freshly|squeezed|too|much|very|extra)$/;
+  /** „мляко от бадеми“, „сос от соя“: забранено е това, от което е направено */
+  const MADE = /^(?:мляко|млека|масло|масла|сос|сосове|кайма|паста|пюре|сок|бульон|супа|крем|чипс|олио|milk|butter|oil|sauce|paste|juice|soup|stock|broth|cream|puree|mince)$/, NUTTY = new Set(['almonds', 'peanuts', 'hazelnuts', 'walnuts', 'sesame', 'soy', 'coconut', 'oats', 'rice', 'cashews', 'nuts', 'sunflower']);
+  type Out = { term: Term; end: number; ask?: Ask; also?: Term };
+  function excluded(i: number, loose: boolean): Out | undefined {
+    // „without a lot of sugar“
+    let from = i; if (/^(?:lots?|bit|kind|type|amount|pieces?)$/.test(word(i) ?? '') && word(i + 1) === 'of') from = i + 2;
+    const p = plain(from, loose), end = p?.end ?? (word(from) !== undefined && !control(word(from)!) ? from + 1 : undefined); if (end === undefined) return p;
+    const head = word(end - 1) ?? '', of = word(end);
+    if ((of === 'от' || of === 'of' || of === 'from') && (p || MADE.test(head))) {
+      let k = end + 1; while (k < end + 4 && word(k) !== undefined && !look(W.PRODUCTS, k) && !control(word(k)!) && (MOD.test(word(k)!) || adjective(word(k)!))) k++;
+      const m = look(W.PRODUCTS, k);
+      if (m) {
+        const term = termOf(m.v), dairy = /^(?:мляко|млека|масло|масла|крем|milk|butter|cream)$/.test(head), only = MADE.test(head) && (!dairy || NUTTY.has(m.v));
+        return { term, end: m.end, ask: { kind: 'broader', word: raw(range(from, m.end)), to: term.label }, ...(only || !p || p.term.id === term.id ? {} : { also: p.term }) };
+      }
+    }
+    // „milk chocolate“, „pork sausage“: два продукта един до друг на английски – изключват се и двата
+    if (p && !CYR.test(head) && !/s$/.test(head) && !HEAD.test(of ?? '')) { const b = look(W.PRODUCTS, end); if (b && b.v !== p.term.id) return { ...p, end: b.end, also: termOf(b.v), ask: { kind: 'broader', word: raw(range(from, b.end)), to: `${p.term.label}, ${termOf(b.v).label}` } }; }
+    return p;
+  }
+  function plain(i: number, loose: boolean): Out | undefined {
     const p = product(i, loose, true), at = (k: number) => look(W.PRODUCTS, k) ?? (vocab && word(k) !== undefined && !control(word(k)!) && vocab.product(word(k)!) ? { v: undefined, end: k + 1 } : undefined);
     if (p && p.end - i > 1) return p;
     const w = word(i); if (w === undefined || (control(w) && !W.NOT_METHODS.has(w))) return p;
     const label = (end: number) => raw(range(i, end));
     if (look(W.PRODUCTS, i)) return p && !CYR.test(w) && !/s$/.test(w) && HEAD.test(word(p.end) ?? '') ? { term: p.term, end: p.end + 1, ask: { kind: 'broader', word: label(p.end + 1), to: p.term.label } } : p; // „peanut butter“
     const seed = FROM.find(([re]) => re.test(w));
-    if (seed && word(i + 1) !== undefined && !control(word(i + 1)!)) return { term: termOf(seed[1]), end: i + 2, ask: { kind: 'broader', word: label(i + 2), to: termOf(seed[1]).label } };
-    if (vocab?.product(w) || (vocab?.head(w) && !W.NOT_METHODS.has(w))) return p; // „без каперси“
-    let k = i; while (k < i + 3 && word(k) !== undefined && !at(k) && (!control(word(k)!) || W.NOT_METHODS.has(word(k)!)) && adjective(word(k)!) && (!vocab?.head(word(k)!) || W.NOT_METHODS.has(word(k)!))) k++;
+    if (seed && (look(W.DISHES, i + 1) || word(i + 1) === undefined)) return { term: termOf(seed[1]), end: i + 1 }; // „без лешников десерт“: десертът остава
+    if (seed && !control(word(i + 1)!)) return { term: termOf(seed[1]), end: i + 2, ask: { kind: 'broader', word: label(i + 2), to: termOf(seed[1]).label } };
+    if (!MOD.test(w) && (vocab?.product(w) || (vocab?.head(w) && !W.NOT_METHODS.has(w)))) return p; // „без каперси“
+    let k = i; while (k < i + 4 && word(k) !== undefined && !look(W.PRODUCTS, k) && (MOD.test(word(k)!) || (!at(k) && (!control(word(k)!) || W.NOT_METHODS.has(word(k)!)) && adjective(word(k)!) && (!vocab?.head(word(k)!) || W.NOT_METHODS.has(word(k)!))))) k++;
     if (k === i || !at(k)) return p;
     const t = product(k, false, true); if (!t) return p;
     if (range(i, k).some((x) => PLANT.test(word(x)!))) { const s = range(i, t.end).map((x) => word(x)!).join(' '); return { term: { id: `w:${s}`, label: s }, end: t.end, ask: { kind: 'nophrase', word: label(t.end) } }; }
@@ -307,7 +330,7 @@ export function parse(input: string, opts: ParseOptions): Parsed {
       const m = look(W.NOT_METHODS, j), hard = word(j) === 'hard' && /^(?:cheese|cheeses|boiled)$/.test(word(j + 1) ?? ''), diff = hard ? undefined : look(W.DIFFICULTY, j), p = m && !/(?:ен|ена|ено|ени|ed)$/.test(word(m.end - 1) ?? '') ? product(j, neg.v === 'hard', true) : excluded(j, neg.v === 'hard');
       if (m && (!p || m.end >= p.end)) { const tok = use(start, m.end); list.items.push({ key: m.v.is ? method(m.v.is, tok) : notMethod(m.v.not!, tok), tok, sep }); sure = true; j = m.end; }
       else if (diff && !p && !list.items.length) { const v = (['easy', 'medium', 'hard'] as Difficulty[]).filter((x) => !diff.v.includes(x)); out.difficulty = v; const tok = use(start, diff.end); list.items.push({ key: chip({ key: 'difficulty', kind: 'difficulty', ids: v, tok }).key, tok, sep }); sure = true; j = diff.end; }
-      else if (p) { const more = (p as { ask?: Ask }).ask; if (more) ask(more); const tok = use(start, p.end); terms.push({ term: p.term, tok }); list.items.push({ key: exclude(p.term, tok), tok, sep }); j = p.end;
+      else if (p) { const more = (p as Out).ask, also = (p as Out).also; if (more) ask(more); const tok = use(start, p.end); terms.push({ term: p.term, tok }); list.items.push({ key: exclude(p.term, tok), tok, sep }); if (also) exclude(also, tok); j = p.end;
         // „без телешки кокал и лук“: непознатото съществително остава при продукта си, за да не стане лукът „с“
         if (word(j) !== undefined && !control(word(j)!) && !look(W.PRODUCTS, j) && !look(W.DISHES, j) && !look(cuisines, j) && !look(W.METHODS, j) && !look(W.DIFFICULTY, j) && !look(W.QUICK, j) && !look(W.DIETS, j) && !vocab?.product(word(j)!) && AND1(j + 1) && excluded(j + 2, false)) tok.push(...use(j, ++j)); }
       else if (neg.v === 'hard' && !list.items.length && word(j) !== undefined && !control(word(j)!)) { // непозната дума след „без“ никога не се подминава
