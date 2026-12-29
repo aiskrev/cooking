@@ -84,7 +84,7 @@ test('разширения: нова проверка и покритие се �
   assert.equal(before.coverage.find((c) => c.id === 'features-prices').status, 'skipped');
   // всяка непокрита рецепта е точно един ред; покрити + непокрити = публикувани
   for (const id of ['nutrition', 'sources', 'substitutions']) {
-    const c = before.metrics.coverage[id], open = before.issues.filter((i) => i.code === `${id}-coverage`); console.log(id, JSON.stringify(c), open.map((i) => i.evidence).join(' | '));
+    const c = before.metrics.coverage[id], open = before.issues.filter((i) => i.code === `${id}-coverage`);
     assert.equal(c.all, 2); assert.equal(open.length, c.all - c.ok, id); assert.equal(new Set(open.map((i) => i.key)).size, open.length);
   }
   assert.throws(() => makeIssue('x', { module: 'seo', code: 'x', severity: 'error', certainty: 'proven', cause: 'а', evidence: '', expected: 'в', actual: 'г' }), /липсва evidence/);

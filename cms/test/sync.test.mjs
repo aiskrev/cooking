@@ -17,7 +17,7 @@ const { openDb, migrate } = await import('../lib/db.mjs');
 const { purgeMembers, setUserRoleStatus } = await import('../lib/members.mjs');
 const { createBackup, restoreDatabase } = await import('../lib/backup.mjs');
 const { DEVICE } = await import('../lib/devices.mjs');
-const { KINDS } = await import('../lib/sync.mjs');
+const { KINDS, SYNC } = await import('../lib/sync.mjs');
 const app = createApp(ctx);
 test.after(cleanup);
 
@@ -365,3 +365,18 @@ test('миграция 011 върху база с данни; заявките �
 });
 
 test('видовете в договора са точно тези', () => { assert.deepEqual([...KINDS].sort(), ['collection', 'collection_item', 'copy', 'diary', 'favorite', 'last', 'list', 'menu', 'note', 'photo']); });
+
+test('изпълнените операции имат таван за профил: махат се най-старите, чуждите не се пипат, повторението на последната пак важи', async () => {
+  const x = await signup('sync-cap@example.invalid'), y = await signup('sync-cap2@example.invalid'), was = SYNC.opsKeep;
+  const n = (u) => ctx.db.get('SELECT COUNT(*) AS n FROM sync_ops WHERE user_id = ?', u.id).n;
+  await y.ops(...[1, 2, 3, 4, 5].map((d) => ({ kind: 'menu', id: `2099-03-0${d}.lunch`, data: slot('testova-supa') })));
+  SYNC.opsKeep = 3;
+  try {
+    const key = uuid(), op = { key, kind: 'menu', id: '2099-03-06.lunch', at: Date.now(), data: slot('testova-supa') };
+    await x.ops(...[1, 2, 3, 4].map((d) => ({ kind: 'menu', id: `2099-03-0${d}.lunch`, data: slot('testova-supa') })));
+    const first = await x.one(op); assert.equal(first.status, 'ok');
+    assert.equal(n(x), 3); assert.equal(n(y), 5);
+    const again = await x.one(op); assert.equal(again.repeat, true); assert.equal(again.ver, first.ver);
+    assert.equal((await x.pull('?kinds=menu')).changes.length, 5); // самите записи остават
+  } finally { SYNC.opsKeep = was; }
+});

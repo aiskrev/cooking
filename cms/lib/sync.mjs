@@ -10,7 +10,7 @@ import { listDevices, purgeDevices } from './devices.mjs';
 const DAY = 86400e3;
 export const VERSION = 1;
 export const KINDS = ['favorite', 'collection', 'collection_item', 'list', 'menu', 'diary', 'note', 'photo', 'last', 'copy'];
-export const SYNC = { ops: 50, page: 200, pageMax: 500, opsKeepMs: 30 * DAY, goneKeepMs: 180 * DAY, menuKeepDays: 150, lastKeepMs: 30 * DAY,
+export const SYNC = { ops: 50, page: 200, pageMax: 500, opsKeepMs: 30 * DAY, opsKeep: 20000, goneKeepMs: 180 * DAY, menuKeepDays: 150, lastKeepMs: 30 * DAY,
   max: { favorite: 1000, collection: 100, collection_item: 5000, menu: 1000, last: 30, copy: 100 } };
 // Видове с естествен ключ (рецепта, ден и хранене): един и същ запис може честно да бъде добавен пак, затова решава времето на промяната.
 const NATURAL = new Set(['favorite', 'collection_item', 'menu', 'last']);
@@ -246,6 +246,8 @@ export function applyOps(ctx, userId, ops, from = '') {
   if (ops.length > SYNC.ops) return { status: 413, code: 'too_many', error: 'Твърде много операции в една заявка.' };
   state(ctx, userId);
   const results = ops.map((op) => runOne(ctx, userId, op, line(from, 60)));
+  // таван за профил: 30-дневният срок сам не спира клиент, който праща без край
+  ctx.db.run('DELETE FROM sync_ops WHERE user_id = ? AND rowid IN (SELECT rowid FROM sync_ops WHERE user_id = ? ORDER BY created_at DESC, rowid DESC LIMIT -1 OFFSET ?)', userId, userId, SYNC.opsKeep);
   return { ok: true, v: VERSION, user: userId, now: Date.now(), seq: state(ctx, userId).seq, results };
 }
 export const photoGone = (ctx, userId, id) => !!rowOf(ctx, userId, 'photo', id)?.deleted;
