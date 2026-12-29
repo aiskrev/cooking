@@ -112,4 +112,9 @@ await t.step('телефон 390 px: лентата и прозорецът не
   await P().setViewportSize({ width: 390, height: 844 }); await P().locator('.ck-close').click(); await t.shot('phone');
   ok(await P().evaluate(() => document.documentElement.scrollWidth <= innerWidth)); for (const b of await P().locator('[data-cook-resume] button').all()) if (await b.isVisible()) ok((await b.boundingBox()).height >= 44);
 });
+await t.step('смяна на езика пази порциите; адресът остава чист', async () => {
+  await P().evaluate(() => localStorage.clear()); await P().setViewportSize({ width: 1280, height: 900 }); await t.go(BG); const base = Number(await txt('[data-servings]')); for (let i = base; i < 24; i++) await P().locator('[data-plus]').click();
+  await P().locator('[data-lang-switch] a[data-lang="en"]').first().click(); await P().waitForURL(`**${EN}`); await P().waitForFunction(() => document.querySelector('[data-servings]').textContent === '24'); eq(new URL(P().url()).search, '');
+  while (Number(await txt('[data-servings]')) > base) await P().locator('[data-minus]').click(); await P().locator('[data-lang-switch] a[data-lang="bg"]').first().click(); await P().waitForURL(`**${BG}`); eq(Number(await txt('[data-servings]')), base);
+});
 await t.end();

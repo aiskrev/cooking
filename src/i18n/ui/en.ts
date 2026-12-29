@@ -339,8 +339,8 @@ export const en: Record<UiKey, string> = {
 
   // ---- Shopping list ----
   'shopping.title': 'Shopping list',
-  'shopping.description': 'Your shopping list with ingredients from the selected recipes – saved only in your browser.',
-  'shopping.lead': 'Ingredients you add from recipes are kept only in your browser – no account and no server.',
+  'shopping.description': 'Your shopping list with ingredients from the selected recipes – kept in your browser, no account needed.',
+  'shopping.lead': 'Ingredients you add from recipes are kept in this browser, no account needed. Only if you sign in and turn on sync for the list does a copy go to your account.',
   'shopping.copyAll': 'Copy the whole list',
   'shopping.print': 'Print',
   'shopping.clear': 'Clear the list',

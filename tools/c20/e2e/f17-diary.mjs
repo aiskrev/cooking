@@ -104,6 +104,29 @@ await t.step('клавиатура: редакция с Enter, отказ с Esc
   await open(); const b = P().locator(`[data-diary-entry="${firstId}"]`).getByRole('button', { name: /^Редактирай/ }); await b.focus(); await P().keyboard.press('Enter');
   eq(await P().evaluate(() => document.activeElement.name), 'date'); await P().keyboard.press('Escape'); ok(/Редактирай/.test(await P().evaluate(() => document.activeElement.textContent)));
 });
+await t.step('един запис в два раздела: двете промени остават, изтритият другаде не се връща сам', async () => {
+  const other = await t.context.newPage(), btn = (p, id, n) => p.locator(`[data-diary-entry="${id}"]`).getByRole('button', { name: n });
+  const mark = async (p, id) => { await p.waitForTimeout(550); await btn(p, id, /^Редактирай/).click(); };
+  await open(); await other.goto(BASE + BG); await btn(other, firstId, /^Редактирай/).waitFor(); const before = (await diary()).entries.find((e) => e.id === firstId);
+  await mark(P(), firstId); await mark(other, firstId);
+  await other.locator('.diary-form [name=note]').fill('Писано в другия раздел'); await other.locator('.diary-form button[type=submit]').click(); await other.waitForFunction(() => /Записано/.test(document.querySelector('[data-diary-status]').textContent));
+  await P().locator('.diary-form [name=changes]').fill('Промяна от първия'); await P().locator('.diary-form button[type=submit]').click(); await status(/събрахме двете промени/);
+  let e = (await diary()).entries.find((x) => x.id === firstId); eq([e.note, e.changes, e.photos], ['Писано в другия раздел', 'Промяна от първия', before.photos]);
+  await mark(P(), firstId); await P().locator('.diary-form [name=note]').fill(before.note); await P().locator('.diary-form [name=changes]').fill(before.changes); await P().locator('.diary-form button[type=submit]').click(); await status(/^Записано\.$/);
+  // нов запис, отворен тук и изтрит в другия раздел
+  await P().waitForTimeout(550); await btn(P(), firstId, /^(Сготвих отново|Отново|Пак|Готвих)/).or(P().locator(`[data-diary-entry="${firstId}"] .actions button`).nth(1)).first().click(); await status(/Нов запис/);
+  const extra = (await diary()).entries.at(-1).id; await other.reload(); await btn(other, extra, /^Изтрий/).waitFor(); await mark(P(), extra); await P().locator('.diary-form [name=note]').fill('Не искам да се загуби');
+  await other.waitForTimeout(550); await btn(other, extra, /^Изтрий/).click(); await other.waitForFunction(() => /изтрит/.test(document.querySelector('[data-diary-status]').textContent));
+  await P().locator('.diary-form button[type=submit]').click(); await status(/изтрит на друго място/); eq((await diary()).entries.some((x) => x.id === extra), false); eq(await P().locator('.diary-form [name=note]').inputValue(), 'Не искам да се загуби');
+  await P().locator('.diary-form button[type=submit]').click(); await status(/Записано/); eq((await diary()).entries.find((x) => x.id === extra).note, 'Не искам да се загуби');
+  await P().waitForTimeout(550); await btn(P(), extra, /^Изтрий/).click(); await status(/изтрит/); await other.close();
+});
+await t.step('внос: негодна снимка се казва, а не се подминава', async () => {
+  const d = (await diary()).entries.find((x) => x.id === firstId), id = '00000000-0000-4000-8000-0000000000aa';
+  const file = { app: 'moderna-kuhnya-diary', v: 1, exported: new Date().toISOString(), entries: [{ ...d, id: '00000000-0000-4000-8000-0000000000ab', photos: [id] }], photos: [{ id, type: 'image/svg+xml', data: Buffer.from('<svg/>').toString('base64') }] };
+  await open(); await P().locator('[data-diary-import]').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(file)) }); await status(/Снимки, които не можаха да се внесат: 1/);
+  await P().waitForTimeout(550); await P().locator('[data-diary-entry="00000000-0000-4000-8000-0000000000ab"]').getByRole('button', { name: /^Изтрий/ }).click(); await status(/изтрит/);
+});
 await t.step('достъпност (axe) – списък и форма; без удебелен текст', async () => {
   const axe = fs.readFileSync(createRequire(import.meta.url).resolve('axe-core/axe.min.js'), 'utf8');
   for (const form of [false, true]) {

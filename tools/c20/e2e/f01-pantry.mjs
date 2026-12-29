@@ -86,4 +86,8 @@ await t.step('ширини 320–1440, размер на бутоните, шр�
   await axe('светла'); await P().setViewportSize({ width: 1280, height: 900 }); await t.shot('desktop', { fullPage: true });
   await P().evaluate(() => { document.documentElement.dataset.theme = 'dark'; }); await P().waitForTimeout(400); await axe('тъмна'); await t.shot('dark');
 });
+await t.step('без връзка: причината остава и след добавяне на продукт', async () => {
+  await P().route('**/kitchen.json', (r) => r.abort()); await wipe(); await t.go(L); await P().waitForFunction(() => /не се заредиха/.test(document.querySelector('[data-status]').textContent)); await type('яйца'); ok(/Добавено: яйца.*не се заредиха/.test(await status())); ok(await vis('[data-retry]'));
+  await P().unroute('**/kitchen.json'); await loc('[data-retry]').click(); await loc('[data-pantry][data-ready]').waitFor(); ok(!/не се заредиха/.test(await status())); t.errors.length = 0;
+});
 await t.end();

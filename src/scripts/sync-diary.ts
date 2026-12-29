@@ -2,7 +2,7 @@
 // промяната влиза в опашката и се праща, когато може. Страницата (diary-page.ts) не знае за разликата – това е същият DiaryStore.
 import { locale } from '../i18n/client';
 import { tSync } from '../i18n/features/sync';
-import { cleanEntry, MAX, type Entry } from '../lib/diary/model';
+import { cleanEntry, DiaryConflict, MAX, sameEntry, type Entry } from '../lib/diary/model';
 import { change, keyOf, view, type Data } from '../lib/sync/core';
 import { ApiError, api } from './account';
 import { photoDelete, photoGet, photoPut } from './diary-photos';
@@ -37,7 +37,12 @@ export function syncStore(userId: number): DiaryStore {
       shown = new Map(entries.map((e) => [e.id, e]));
       return { entries, damaged: 0 };
     },
-    async save(e) {
+    async save(e, base) {
+      if (base) { // друг раздел на същия браузър; промените от други устройства се събират при синхронизацията
+        const full = syncOn('notes') ? null : (await direct.load().catch(() => null))?.entries.find((x) => x.id === e.id), now = mirror().find((x) => x.id === e.id), seen = shown.get(e.id);
+        const cur = now && (syncOn('notes') ? now : { ...now, note: full?.note ?? seen?.note ?? '', changes: full?.changes ?? seen?.changes ?? '' });
+        if (!cur || !sameEntry(cur, base)) { if (cur) shown.set(e.id, cur); throw new DiaryConflict(cur ?? null); }
+      }
       const was = shown.get(e.id), noted = (was?.note ?? '') !== e.note || (was?.changes ?? '') !== e.changes, restore = gone.delete(e.id);
       if (noted && !syncOn('notes')) await direct.save(e); // без избраните „Бележки“ бележката не остава в браузъра: нужна е връзка
       let kept = queue('diary', e.id, diaryData(e), restore);

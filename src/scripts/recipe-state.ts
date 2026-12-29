@@ -15,6 +15,15 @@ export function setServings(n: number): void {
   servings = next;
   document.dispatchEvent(new CustomEvent('recipe:scaled', { detail: servings }));
 }
+// Смяната на езика пази порциите: връзката носи ?portions=24, а страницата го прилага и го маха от адреса
+const asked = Number(new URLSearchParams(location.search).get('portions'));
+if (root && Number.isInteger(asked) && asked > 0) {
+  const u = new URL(location.href); u.searchParams.delete('portions'); history.replaceState(history.state, '', u);
+  document.addEventListener('DOMContentLoaded', () => setServings(asked), { once: true });
+}
+if (root) document.addEventListener('recipe:scaled', () => document.querySelectorAll<HTMLAnchorElement>('[data-lang-switch] a:not([aria-current])').forEach((a) => {
+  const u = new URL(a.href); if (servings === base) u.searchParams.delete('portions'); else u.searchParams.set('portions', String(servings)); a.href = u.href;
+}));
 export const getChecks = (): number[] => boxes().flatMap((b, i) => (b.checked ? [i] : []));
 export function setChecks(list: readonly number[]): void {
   const on = new Set(list);

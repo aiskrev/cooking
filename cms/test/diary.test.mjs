@@ -171,6 +171,19 @@ test('изтриване: запис с белег и файлове; повто
   assert.ok(!fs.existsSync(orphan));
 });
 
+test('редакция от стара версия: 409 вместо тихо презаписване; изтрит запис не се връща сам; белегът изтича след 180 дни', async () => {
+  const url = `/api/account/diary/${ID(41)}`, get = async () => (await a.req('GET', '/api/account/diary')).data.entries.find((e) => e.id === ID(41));
+  await a.req('PUT', url, entry(a, { updated: 1000 })); const base = (await get()).updated;
+  assert.equal((await a.req('PUT', url, entry(a, { note: 'От А', updated: 2000, base }))).status, 200);
+  const late = await a.req('PUT', url, entry(a, { note: 'От Б', updated: 3000, base })); assert.deepEqual([late.status, late.data.code], [409, 'changed']); assert.equal((await get()).note, 'От А');
+  assert.equal((await a.req('PUT', url, entry(a, { note: 'От Б', updated: 3000, base: (await get()).updated }))).status, 200);
+  await a.req('DELETE', url);
+  const gone = await a.req('PUT', url, entry(a, { note: 'От А', base: 3000 })); assert.deepEqual([gone.status, gone.data.code], [409, 'gone']); assert.equal(await get(), undefined);
+  const mark = () => ctx.db.get('SELECT 1 AS x FROM diary_deleted WHERE user_id = ? AND uid = ?', a.user.id, ID(41));
+  const age = (days) => { ctx.db.run('UPDATE diary_deleted SET deleted_at = ? WHERE uid = ?', Date.now() - days * 86400e3, ID(41)); purgeMembers(ctx); };
+  age(179); assert.ok(mark()); age(181); assert.ok(!mark());
+});
+
 test('изтриване на профил маха записите и снимките', async () => {
   const src = (await picture()).toString('base64');
   await a.req('PUT', `/api/account/diary/${ID(1)}/photos/${ID(30)}`, { owner: a.user.id, data: src });

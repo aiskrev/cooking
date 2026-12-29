@@ -34,12 +34,14 @@ export interface Vocab {
   phrase(words: readonly string[]): boolean;
   /** сама по себе си е име на продукт („тиква“), а не прилагателно („зеленчуков“) */
   product(word: string): boolean;
+  /** поне веднъж е последната дума от името на съставка („каперси, отцедени“), т.е. съществително, а не определение („краве“) */
+  head(word: string): boolean;
   /** среща се някъде в съставки, етикети, заглавия */
   knows(word: string): boolean;
   words: readonly string[];
 }
 export function makeVocab(idx: Pick<SearchIndex, 'l' | 't'>, products: readonly string[], titles: readonly string[]): Vocab {
-  const lines = idx.l.map((x) => stemsOf(x[0])), known = new Set<string>(), words = new Set<string>(), single = new Set<string>();
+  const lines = idx.l.map((x) => stemsOf(x[0])), known = new Set<string>(), words = new Set<string>(), single = new Set<string>(), heads = new Set(idx.l.map((x) => stemsOf(x[0].split(/[,(]/)[0]).at(-1) ?? ''));
   for (const s of [...idx.l.map((x) => x[0]), ...idx.t.map((x) => x[0]), ...products, ...titles]) for (const w of wordsOf(s)) { words.add(w); known.add(stem(w)); }
   for (const p of products) { const w = stemsOf(p); if (w.length === 1) single.add(w[0]); }
   const seen = new Map<string, boolean>();
@@ -48,5 +50,5 @@ export function makeVocab(idx: Pick<SearchIndex, 'l' | 't'>, products: readonly 
     let v = seen.get(k); if (v === undefined) seen.set(k, (v = lines.some((l) => hasPhrase(l, p))));
     return v;
   };
-  return { phrase, product: (w) => single.has(stem(w)), knows: (w) => known.has(stem(w)), words: [...words] };
+  return { phrase, product: (w) => single.has(stem(w)), head: (w) => heads.has(stem(w)), knows: (w) => known.has(stem(w)), words: [...words] };
 }

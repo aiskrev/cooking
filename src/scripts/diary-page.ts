@@ -1,7 +1,7 @@
 // F17: страницата „Моят кулинарен дневник“. Само textContent – нищо от посетителя не минава през innerHTML.
 import { hrefc, intl, locale } from '../i18n/client';
 import { tDiary } from '../i18n/features/diary';
-import { cleanEntry, collectionsOf, dayOf, filterEntries, isDay, makeEntry, makeFile, MAX, newId, parseFile, planImport, retag, collectionList, type Entry, type PhotoData } from '../lib/diary/model';
+import { cleanEntry, collectionsOf, dayOf, DiaryConflict, mergeEdit, sameEntry, filterEntries, isDay, makeEntry, makeFile, MAX, newId, parseFile, planImport, retag, collectionList, type Entry, type PhotoData } from '../lib/diary/model';
 import { getMe, hasSessionHint, type Me } from './account';
 import { DiaryError, fromBase64, preparePhoto, toBase64 } from './diary-photos';
 import { accountStore, guestStore, onGuestChange, type DiaryStore } from './diary-store';
@@ -52,6 +52,22 @@ async function act(fn: () => Promise<void>): Promise<void> {
 }
 async function save(e: Entry): Promise<void> {
   if (!(await store.save(e))) warn(tx('memory'));
+}
+
+/** Записва промяна на отворен запис. Ако междувременно е променен другаде, събира двете промени; връща записаното и дали е събирано */
+class Stop extends Error {}
+async function commit(mine: Entry, base: Entry): Promise<{ entry: Entry; merged: boolean }> {
+  let merged = false;
+  for (let i = 0; i < 4; i++) {
+    try { if (!(await store.save(mine, base))) warn(tx('memory')); return { entry: mine, merged }; } catch (err) {
+      if (!(err instanceof DiaryConflict)) throw err;
+      if (!err.current) throw err;
+      const next = mergeEdit(base, err.current, mine);
+      if (!next) throw err;
+      merged ||= !sameEntry(err.current, base); mine = next; base = err.current;
+    }
+  }
+  throw new Error(tx('err.storage'));
 }
 
 async function photoUrl(id: string): Promise<string | null> {
@@ -125,18 +141,29 @@ function form(e: Entry): HTMLElement {
   const family = el('input', { type: 'checkbox', className: 'ing-check', name: 'family', checked: e.family });
   const file = el('input', { type: 'file', accept: 'image/jpeg,image/png,image/webp', name: 'photo' });
   const photoStatus = el('p', { className: 'small' }); photoStatus.setAttribute('role', 'status');
+  let base: Entry | null = e; // версията, върху която се пише; null – изтрита е другаде и „Запази“ я създава отново
   const current = () => entries.find((x) => x.id === e.id) ?? e;
   /** Написаното, но още незаписано, оцелява при добавяне на снимка */
   const typed = (): Entry => cleanEntry({ ...current(), date: isDay(date.value) ? date.value : current().date, servings: servings.value ? Number(servings.value) : null, rating: rating.value ? Number(rating.value) : null, note: note.value, changes: changes.value, collections: collectionList(cols.value), family: family.checked, updated: Date.now() })!;
+  /** true – записано; при сблъсък, който не може да се събере, написаното остава във формата */
+  const keepTyped = async (): Promise<{ entry: Entry; merged: boolean } | null> => {
+    const mine = typed();
+    if (!base) { const again = { ...mine, photos: [] }; await save(again); base = again; return { entry: again, merged: false }; }
+    try { const r = await commit(mine, base); base = r.entry; return r; } catch (err) {
+      if (!(err instanceof DiaryConflict)) throw err;
+      if (!err.current) { base = null; say(tx('clash.gone')); } else { base = err.current; say(tx('clash.long', { text: [err.current.note, err.current.changes].filter(Boolean).join(' · ') })); }
+      return null;
+    }
+  };
   file.addEventListener('change', () => void act(async () => {
     const f = file.files?.[0]; if (!f) return;
     photoStatus.textContent = tx('photo.busy');
     try {
       if (current().photos.length >= MAX.photos) { photoStatus.textContent = tx('photo.max'); return; }
       const blob = await preparePhoto(f);
-      const draft = typed(); await save(draft);
-      replace(await store.addPhoto(draft, newId(), blob));
-      say(tx('photo.added')); render(); focusIn(e.id, 'input[type=file]');
+      const draft = await keepTyped(); if (!draft) { photoStatus.textContent = ''; return; }
+      replace(await store.addPhoto(draft.entry, newId(), blob));
+      say(tx(draft.merged ? 'clash.merged' : 'photo.added')); render(); focusIn(e.id, 'input[type=file]');
     } catch (err) { photoStatus.textContent = why(err); } finally { file.value = ''; }
   }));
   const f = el('form', { className: 'diary-form', noValidate: true },
@@ -150,7 +177,7 @@ function form(e: Entry): HTMLElement {
   f.addEventListener('submit', (ev) => {
     ev.preventDefault();
     if (!isDay(date.value)) { say(tx('date.bad')); date.focus(); return; }
-    void act(async () => { const next = typed(); await save(next); replace(next); editing = null; say(tx('saved')); render(); focusIn(e.id, 'button'); });
+    void act(async () => { const r = await keepTyped(); if (!r) return; replace(r.entry); editing = null; say(tx(r.merged ? 'clash.merged' : 'saved')); render(); focusIn(e.id, 'button'); });
   });
   f.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { ev.preventDefault(); editing = null; render(); focusIn(e.id, 'button'); } });
   return f;
@@ -180,7 +207,8 @@ filters.addEventListener('submit', (e) => e.preventDefault());
 filters.addEventListener('reset', () => setTimeout(() => { editing = null; render(); }, 0));
 const changeCollection = (to: string) => act(async () => {
   const from = field('collection').value; if (!from) return;
-  for (const e of retag(entries, from, to, Date.now())) { await save(e); replace(e); }
+  const before = new Map(entries.map((e) => [e.id, e]));
+  for (const e of retag(entries, from, to, Date.now())) try { replace((await commit(e, before.get(e.id)!)).entry); } catch (err) { if (!(err instanceof DiaryConflict)) throw err; if (!err.current) entries = entries.filter((x) => x.id !== e.id); }
   render(); field('collection').value = collectionList(to)[0] ?? ''; say(tx('col.done')); render();
 });
 $('[data-diary-col-save]').addEventListener('click', () => void changeCollection($<HTMLInputElement>('[data-diary-col-name]').value));
@@ -226,8 +254,9 @@ $<HTMLInputElement>('[data-diary-import]').addEventListener('change', (ev) => {
     if (!data) { say(tx('import.bad')); return; }
     say(tx('busy'));
     try {
-      const r = await takeIn(data.entries, async (id) => { const p = data.photos.get(id); return p ? preparePhoto(fromBase64(p.data, p.type)).catch((e) => { if (e instanceof DiaryError && (e.code === 'full' || e.code === 'storage')) throw e; return null; }) : null; });
-      editing = null; render(); say(tx('import.done', r) + (data.skipped ? ` ${tx('import.skipped', { n: data.skipped })}` : ''));
+      let lost = 0; // снимка, която липсва във файла или не е снимка, не се подминава мълчаливо
+      const r = await takeIn(data.entries, async (id) => { const p = data.photos.get(id); if (!p) lost++; return p ? preparePhoto(fromBase64(p.data, p.type)).catch((e) => { if (e instanceof DiaryError && (e.code === 'full' || e.code === 'storage')) throw e; lost++; return null; }) : null; });
+      editing = null; render(); say(tx('import.done', r) + (data.skipped ? ` ${tx('import.skipped', { n: data.skipped })}` : '') + (lost ? ` ${tx('import.photos', { n: lost })}` : ''));
     } catch (err) { render(); say(tx('import.part', { why: why(err) })); }
   });
 });

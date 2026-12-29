@@ -1,15 +1,15 @@
 // F17: едно и също действие за гост (този браузър) и за профил (частен API). Данните на профила не се пазят в браузъра,
 // затова след изход или друг профил от тях не остава нищо.
-import { emptyDiary, parseDiary, put, remove, type Entry } from '../lib/diary/model';
-import { api } from './account';
+import { DiaryConflict, emptyDiary, parseDiary, put, remove, sameEntry, type Entry } from '../lib/diary/model';
+import { ApiError, api } from './account';
 import { keepGet, keepRaw, keepSet, onKeepChange } from './keep';
 import { fromBase64, photoDelete, photoGet, photoPut, photoSweep, toBase64 } from './diary-photos';
 
 export interface DiaryStore {
   owner: 'guest' | number;
   load(): Promise<{ entries: Entry[]; damaged: number }>;
-  /** false – записано е само докато страницата е отворена */
-  save(e: Entry): Promise<boolean>;
+  /** false – записано е само докато страницата е отворена. base – версията, отворена за редакция: ако другаде е променена или изтрита, хвърля DiaryConflict */
+  save(e: Entry, base?: Entry): Promise<boolean>;
   remove(id: string): Promise<void>;
   addPhoto(e: Entry, photoId: string, blob: Blob): Promise<Entry>;
   photo(photoId: string): Promise<Blob | null>;
@@ -34,7 +34,11 @@ export const guestStore: DiaryStore = {
     if (!damaged) void photoSweep(new Set(diary.entries.flatMap((e) => e.photos))).catch(() => {});
     return { entries: diary.entries, damaged };
   },
-  async save(e) { return change((d) => put(d, e)); },
+  async save(e, base) {
+    const now = base && read().diary.entries.find((x) => x.id === e.id);
+    if (base && (!now || !sameEntry(now, base))) throw new DiaryConflict(now ?? null);
+    return change((d) => put(d, now ? { ...e, photos: now.photos } : e));
+  },
   async remove(id) {
     const photos = read().diary.entries.find((e) => e.id === id)?.photos ?? [];
     change((d) => remove(d, id, Date.now()));
@@ -42,13 +46,13 @@ export const guestStore: DiaryStore = {
   },
   async addPhoto(e, photoId, blob) {
     await photoPut(photoId, blob); // първо снимката: при провал записът остава какъвто беше
-    const next = { ...e, photos: [...e.photos.filter((p) => p !== photoId), photoId], updated: Date.now() };
+    const now = read().diary.entries.find((x) => x.id === e.id) ?? e, next = { ...now, photos: [...now.photos.filter((p) => p !== photoId), photoId], updated: Date.now() };
     change((d) => put(d, next));
     return next;
   },
   photo: photoGet,
   async deletePhoto(e, photoId) {
-    const next = { ...e, photos: e.photos.filter((p) => p !== photoId), updated: Date.now() };
+    const now = read().diary.entries.find((x) => x.id === e.id) ?? e, next = { ...now, photos: now.photos.filter((p) => p !== photoId), updated: Date.now() };
     change((d) => put(d, next));
     await photoDelete(photoId).catch(() => {});
     return next;
@@ -61,7 +65,13 @@ export function accountStore(userId: number): DiaryStore {
   return {
     owner: userId,
     async load() { return { entries: (await api<{ entries: Entry[] }>(base)).entries, damaged: 0 }; },
-    async save(e) { await api(`${base}/${e.id}`, 'PUT', { ...e, owner: userId }); return true; },
+    async save(e, from) {
+      try { await api(`${base}/${e.id}`, 'PUT', { ...e, owner: userId, ...(from ? { base: from.updated } : {}) }); } catch (err) {
+        if (!(err instanceof ApiError) || !['changed', 'gone'].includes(err.code ?? '')) throw err;
+        throw new DiaryConflict(err.code === 'gone' ? null : ((await this.load()).entries.find((x) => x.id === e.id) ?? null));
+      }
+      return true;
+    },
     async remove(id) { await api(`${base}/${id}`, 'DELETE'); },
     async addPhoto(e, photoId, blob) {
       await api(`${base}/${e.id}/photos/${photoId}`, 'PUT', { data: await toBase64(blob), owner: userId });

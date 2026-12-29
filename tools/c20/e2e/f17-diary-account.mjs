@@ -48,6 +48,14 @@ await t.step('повторен внос на износа не удвоява; �
   await click(P().locator(`[data-diary-entry="${entryId}"]`).getByRole('button', { name: /^Изтрий/ })); await status(/изтрит/); eq((await server()).length, 2);
   await click(P().locator('[data-diary-undo]')); await status(/възстановен/); eq((await server()).find((e) => e.id === entryId).photos, [photoId]);
 });
+await t.step('два раздела на един профил: по-късният запис не затрива бележката от другия', async () => {
+  await open(); const other = await t.context.newPage(); await open(BG, other); const edit = (p) => p.locator(`[data-diary-entry="${entryId}"]`).getByRole('button', { name: /^Редактирай/ });
+  await click(edit(P())); await other.waitForTimeout(550); await edit(other).click();
+  await other.locator('.diary-form [name=changes]').fill('Повече ванилия'); await other.locator('.diary-form button[type=submit]').click(); await status(/Записано/, other);
+  await P().locator('.diary-form [name=rating]').selectOption('4'); await P().locator('.diary-form button[type=submit]').click(); await status(/събрахме двете промени/);
+  const e = (await server()).find((x) => x.id === entryId); eq([e.note, e.changes, e.rating, e.photos], ['Тайната на Първи', 'Повече ванилия', 4, [photoId]]); await other.close();
+  t.errors.length = 0; // очакваният отказ (409) се отбелязва в конзолата
+});
 await t.step('раздел на първия, останал отворен, не записва в профила на втория', async () => {
   await click(P().locator(`[data-diary-entry="${entryId}"]`).getByRole('button', { name: /^Редактирай/ })); await P().locator('.diary-form [name=note]').fill('Писано от стар раздел');
   const other = await t.context.newPage(); await other.goto(BASE + '/bg/recepti/'); await logout(other); await login('vtori@example.invalid', other);

@@ -5,6 +5,9 @@
 .seg button:hover { background: var(--surface-2); }
 .seg button[aria-pressed='true'] { background: var(--accent); color: var(--accent-text); }
 .seg button:focus-visible { outline-offset: -3px; }
+/* дума без интервали (име от чужд запис) се пренася, вместо да излезе от екрана */
+.shop-area { overflow-wrap: anywhere; }
+.shop-area :is(label, .ing-text, h2, h3) { min-width: 0; }
 .shop-status { display: flex; flex-wrap: wrap; align-items: center; gap: 0 0.9rem; min-height: 44px; }
 .shop-status p { margin: 0; }
 .shop-add { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; max-width: 44rem; margin: 0.5rem 0 0; }

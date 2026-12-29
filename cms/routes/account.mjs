@@ -21,7 +21,7 @@ import { revokeDevices } from '../lib/devices.mjs';
 
 export function registerAccount(app, ctx) {
   const small = bodyLimit({ maxSize: 16 * 1024, onError: (c) => c.json({ error: 'Заявката е твърде голяма.' }, 413) });
-  const fail = (c, r) => c.json({ error: r.error }, r.status ?? 400);
+  const fail = (c, r) => c.json({ error: r.error, ...(r.code ? { code: r.code } : {}) }, r.status ?? 400);
 
   /** JSON тяло от същия произход */
   const readJson = async (c) => {

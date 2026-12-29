@@ -99,5 +99,10 @@ await t.step('без хранилище: рецептата казва, че н�
   await p.goto(`${BASE}/bg/recepti/${T}/`); await p.locator('[data-add-list]').click(); await p.waitForFunction(() => /не може да бъде запазен/.test(document.querySelector('[data-tools-status]').textContent)); eq(await p.locator('.list-actions .confirm-mark').count(), 0);
   await p.goto(BASE + L); await p.locator('#shop-new').fill('Пробен ред'); await p.keyboard.press('Enter'); ok(/Пробен ред/.test(await p.locator('.shop-area').innerText())); ok(/не позволява запис/.test(await p.locator('[data-status]').innerText())); await p.close();
 });
+await t.step('дълга дума без интервали не излиза от екрана на 320 px; текстът не обещава „без сървър“', async () => {
+  await P().setViewportSize({ width: 320, height: 800 }); await set({ 'shopping-list': [{ slug: T, title: 'Щ'.repeat(40), servings: 4, items: ['200 г масло', `1 ${'Ж'.repeat(40)}`] }] }); await t.go(L);
+  for (const v of ['recipes', 'total']) { await view(v); eq(await P().evaluate(() => document.documentElement.scrollWidth - innerWidth), 0, v); }
+  ok(/синхронизация/.test(await txt('.page-head'))); ok(!/без сървър/.test(await txt('.page-head'))); await P().setViewportSize({ width: 1280, height: 900 });
+});
 await t.step('без връзка: страницата на рецептата казва, че списъкът не е променен', async () => { await set({}); await t.go(`/bg/recepti/${T}/`); await t.context.setOffline(true); await P().locator('[data-add-list]').click(); await P().waitForFunction(() => document.querySelector('[data-tools-status]').textContent.trim()); const m = await txt('[data-tools-status]'), n = (await get('shopping-list'))?.length ?? 0; await t.context.setOffline(false); ok(n ? /добавени/.test(m) : /Няма връзка/.test(m), m); });
 await t.end();

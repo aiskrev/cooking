@@ -70,7 +70,10 @@ export function saveEntry(ctx, userId, uid, body) {
   const e = v.value;
   return ctx.db.tx(() => {
     ensureIds(ctx, userId);
-    const have = ctx.db.get('SELECT id, cooked_at, cooked_on FROM cook_events WHERE user_id = ? AND uid = ?', userId, uid);
+    const have = ctx.db.get('SELECT id, cooked_at, cooked_on, updated_at FROM cook_events WHERE user_id = ? AND uid = ?', userId, uid);
+    // редакция (base – кога е променена отворената версия): чужда промяна или изтриване не се презаписва мълчаливо
+    if (body.base !== undefined && !have) return { ...bad('Записът е изтрит на друго място.', 409), code: 'gone' };
+    if (body.base !== undefined && (have.updated_at ?? null) !== body.base) return { ...bad('Записът е променен на друго място.', 409), code: 'changed' };
     ctx.db.run('DELETE FROM diary_deleted WHERE user_id = ? AND uid = ?', userId, uid);
     if (have) {
       // непроменена дата пази часа на отметката
@@ -158,8 +161,11 @@ export function deletePhoto(ctx, userId, id) {
 /** За износа на личните данни: записите със снимките им */
 export const exportDiary = (ctx, userId) => listDiary(ctx, userId).map((e) => ({ ...e, photos: e.photos.map((id) => ({ id, type: 'image/webp', data: readPhoto(ctx, userId, id)?.toString('base64') ?? '' })) }));
 export const removeUserFiles = (ctx, userId) => fs.rmSync(userDir(ctx, userId), { recursive: true, force: true });
+/** Белегът за изтрит запис се пази 180 дни, както е обещано в „Поверителност“ */
+export const GONE_KEEP_MS = 180 * 86400e3;
 /** Файлове без запис (прекъсване между записа на файла и на реда) */
 export function purgeDiary(ctx) {
+  ctx.db.run('DELETE FROM diary_deleted WHERE deleted_at < ?', Date.now() - GONE_KEEP_MS);
   if (!fs.existsSync(ctx.paths.diary)) return;
   for (const user of fs.readdirSync(ctx.paths.diary)) for (const f of fs.readdirSync(path.join(ctx.paths.diary, user))) {
     const full = path.join(ctx.paths.diary, user, f), id = f.replace(/\.webp(\.tmp)?$/, '');

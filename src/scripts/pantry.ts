@@ -41,7 +41,8 @@ function save(): boolean { return !remember.checked || keepSet('pantry', undefin
 // ---------- продукти ----------
 function change(next: string[], text: string, canUndo = false): void {
   undo = canUndo ? items : null; undoBtn.hidden = !undo; items = next; shown = PAGE;
-  say(save() ? text : `${text} ${x('remember.fail')}`); paintChips(); paintResults();
+  say([text, save() ? '' : x('remember.fail'), retry.hidden ? '' : x('fail')].filter(Boolean).join(' ')); // при отказ на мрежата причината остава до „Опитай пак“
+  paintChips(); paintResults();
 }
 function setEditing(i: number): void {
   editing = i; submit.textContent = x(i < 0 ? 'add' : 'save');
@@ -164,7 +165,7 @@ document.addEventListener('recipe:swapped', () => { if (raw) { ix = withSwaps(ra
 async function load(): Promise<void> {
   retry.hidden = true; paintResults();
   try { [raw] = await Promise.all([loadKitchen(), swapsReady]); ix = withSwaps(raw, locale, activeSwaps); pool = suggestions(ix); } catch { retry.hidden = false; message.hidden = true; say(x('fail')); return; }
-  if (status.textContent === x('fail')) say('');
+  if (status.textContent!.includes(x('fail'))) say('');
   // запазеното на другия език се превежда по самите рецепти; без връзка остава, както е написано
   if (saved && saved.l !== locale && items.length) { try { const from = await fetch(`/${saved.l}/kitchen.json`).then((r) => (r.ok ? (r.json() as Promise<KitchenIndex>) : Promise.reject(new Error(String(r.status))))); items = translateItems(items, from, ix); save(); paintChips(); } catch { /* */ } }
   root.dataset.ready = ''; paintResults(); if (document.activeElement === input && input.value) openList();

@@ -84,6 +84,10 @@ await t.step('намалено движение без анимация; ина�
   await P().emulateMedia({ reducedMotion: 'reduce', colorScheme: 'dark' }); await P().setViewportSize({ width: 390, height: 844 }); await open(); eq(await anims(), []); await extra('без гъби'); await axe('тъмна'); await loc('.surprise').evaluate((d) => { d.scrollTop = 0; }); await t.shot('f14-telefon');
   await P().emulateMedia({ reducedMotion: 'no-preference', colorScheme: 'light' }); await P().setViewportSize({ width: 1280, height: 900 }); await open(); const a = await anims(); ok(a.length === 1 && a[0] <= 250, String(a)); await mood('traditional'); await P().waitForTimeout(300); await axe('светла'); await t.shot('f14-kompyutar');
 });
+const MILK = /(?<!кокосово |бадемово |овесено |соево )мляко|сметана|сирене|кашкавал|краве масло|(?<!coconut |almond |oat |soy )milk|cream|cheese|butter/i, YOLK = /яйц|жълтъ|белтъ|\beggs?\b|yolk/i;
+await t.step('„без краве мляко“ в полето: нито едно предложение не е с мляко', async () => {
+  await wipe(); await open(); await extra('без краве мляко'); const seen = await tour(10); ok(seen.length > 1); for (const i of seen) { const bad = bg.get(i).lines.filter((s) => MILK.test(typeof s === 'string' ? s : s[0])); eq(bad, [], i); }
+});
 await t.step('без localStorage пак предлага и не повтаря', async () => {
   await t.context.addInitScript(() => { for (const f of ['getItem', 'setItem']) Storage.prototype[f] = () => { throw new DOMException('no', 'SecurityError'); }; }); const n = t.errors.length; await open(); const s = await tour(4); eq(new Set(s).size, s.length); await loc('[data-save]').click(); ok(/Не успяхме/.test(await status())); t.errors.splice(n);
 });

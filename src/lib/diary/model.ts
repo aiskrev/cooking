@@ -100,8 +100,28 @@ export function put(diary: Diary, entry: Entry): Diary {
   const gone = { ...diary.gone }; delete gone[entry.id];
   return { v: 1, entries: i < 0 ? [...diary.entries, entry] : diary.entries.map((e, k) => (k === i ? entry : e)), gone };
 }
+/** Белегът за изтрито се пази 180 дни – колкото е обещано в „Поверителност“ и за профила */
+export const GONE_KEEP_MS = 180 * 86400e3;
 export function remove(diary: Diary, id: string, now: number): Diary {
-  return { v: 1, entries: diary.entries.filter((e) => e.id !== id), gone: { ...diary.gone, [id]: now } };
+  return { v: 1, entries: diary.entries.filter((e) => e.id !== id), gone: { ...Object.fromEntries(Object.entries(diary.gone).filter(([, at]) => now - at < GONE_KEEP_MS)), [id]: now } };
+}
+
+// ---------- Един запис, отворен на две места ----------
+/** Записът е променен (current) или изтрит (null) другаде, след като е отворен за редакция */
+export class DiaryConflict extends Error { current: Entry | null; constructor(current: Entry | null) { super('diary: conflict'); this.current = current; } }
+const FIELDS = ['date', 'servings', 'rating', 'note', 'changes', 'collections', 'family'] as const;
+export const sameEntry = (a: Entry, b: Entry): boolean => FIELDS.every((k) => JSON.stringify(a[k]) === JSON.stringify(b[k]));
+/** Събира двете промени спрямо отворената версия. Текст, писан и на двете места, се пази целият; null – не се побира и човекът решава. */
+export function mergeEdit(base: Entry, theirs: Entry, mine: Entry): Entry | null {
+  const same = (k: (typeof FIELDS)[number], a: Entry, b: Entry) => JSON.stringify(a[k]) === JSON.stringify(b[k]);
+  const out: Entry = { ...mine, photos: theirs.photos };
+  for (const k of FIELDS) {
+    if (same(k, theirs, base) || same(k, theirs, mine)) continue;
+    if (same(k, mine, base)) { Object.assign(out, { [k]: theirs[k] }); continue; }
+    if (k === 'note' || k === 'changes') out[k] = mine[k].includes(theirs[k]) ? mine[k] : theirs[k].includes(mine[k]) ? theirs[k] : `${theirs[k]}\n\n${mine[k]}`;
+    else if (k === 'collections') out.collections = collectionList([...theirs.collections, ...mine.collections]);
+  }
+  return out.note.length > MAX.note || out.changes.length > MAX.changes ? null : out;
 }
 
 export interface Filter { q?: string; collection?: string; rating?: number; family?: boolean; year?: string }
@@ -126,7 +146,7 @@ export interface PhotoData { id: string; type: string; data: string } // base64
 export interface DiaryFile { app: typeof EXPORT_APP; v: 1; exported: string; entries: Entry[]; photos: PhotoData[] }
 export const makeFile = (entries: Entry[], photos: PhotoData[], now: number): DiaryFile => ({ app: EXPORT_APP, v: 1, exported: new Date(now).toISOString(), entries, photos });
 
-export function parseFile(raw: string): { entries: Entry[]; photos: Map<string, PhotoData>; skipped: number } | null {
+export function parseFile(raw: string, now = Date.now()): { entries: Entry[]; photos: Map<string, PhotoData>; skipped: number } | null {
   let v: any;
   try { v = JSON.parse(raw); } catch { return null; }
   if (!v || v.app !== EXPORT_APP || v.v !== 1 || !Array.isArray(v.entries)) return null;
@@ -135,6 +155,8 @@ export function parseFile(raw: string): { entries: Entry[]; photos: Map<string, 
   for (const x of v.entries.slice(0, MAX.entries)) {
     const e = cleanEntry(x);
     if (!e) { skipped++; continue; }
+    // време от бъдещето (грешен часовник или пипнат файл) би побеждавало всяка следваща промяна
+    const latest = now + 86400e3; if (e.created > latest) e.created = Date.parse(`${e.date}T12:00:00Z`); if (e.created > latest) e.created = now; if (e.updated > latest) e.updated = e.created;
     const old = entries.get(e.id);
     if (!old || e.updated > old.updated) entries.set(e.id, e);
   }

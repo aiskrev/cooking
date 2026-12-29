@@ -73,6 +73,19 @@ test('режими: точно думите и само условия', () => {
   const s = P('bg', 'супа с гъби', { mode: 'smart' }); assert.equal(s.plain, false); assert.deepEqual([s.dish, s.include.flat().map((t) => t.id)], [['soups'], ['mushrooms']]);
   assert.equal(P('bg', 'с пиле и ориз').plain, false); assert.equal(P('bg', 'италиански десерт').plain, false); assert.equal(P('bg', 'мусака', { mode: 'smart' }).plain, true);
 });
+test('„без“ + определение + продукт: продуктът никога не става „с“; изключва се целият и това се казва', () => {
+  const ex = (l, q) => { const p = P(l, q); return [p.exclude.map((t) => t.id), p.include.flat().map((t) => t.id), p.uncertain.map((a) => a.kind)]; };
+  for (const [l, q, id] of [['bg', 'без сурови яйца', 'eggs'], ['bg', 'десерт без варени яйца', 'eggs'], ['bg', 'без топено сирене', 'cheese'], ['bg', 'без топено краве сирене', 'cheese'], ['bg', 'супа без краве мляко', 'dairy'], ['en', "without cow's milk", 'dairy'], ['en', 'without raw eggs', 'eggs'], ['en', 'no hard cheese', 'cheese'], ['en', 'without boiled eggs', 'eggs'], ['en', 'without peanut butter', 'peanuts']])
+    assert.deepEqual(ex(l, q), [[id], [], ['broader']], q);
+  assert.deepEqual(ex('bg', 'без лук и сурови яйца').slice(0, 2), [['onion', 'eggs'], []]);
+  for (const [q, id] of [['без бадемово мляко', 'almonds'], ['без фъстъчено масло', 'peanuts'], ['без варени картофи', 'potato'], ['без пържени картофи', 'potato']]) assert.deepEqual(ex('bg', q), [[id], [], ['broader']], q);
+  assert.deepEqual(ex('bg', 'без слънчогледово масло'), [['w:слънчогледово масло'], [], ['nophrase']], 'растителното масло не е краве масло');
+  assert.deepEqual(ex('bg', 'без телешки кокал и лук').slice(0, 2), [['beef', 'onion'], []]);
+  // и обратното: съществителното след „без“ не поглъща следващия продукт
+  assert.deepEqual(ex('bg', 'без каперси пиле'), [['w:каперси'], ['chicken'], []]); assert.deepEqual(ex('bg', 'без гъби пиле'), [['mushrooms'], ['chicken'], []]);
+  assert.deepEqual(P('bg', 'пиле без пържене').notMethod, ['parzhene']); assert.deepEqual(P('en', 'no hard recipes').difficulty, ['easy', 'medium']);
+});
+
 test('гранични: празно, само знаци, много дълго, числа без смисъл, HTML', () => {
   for (const q of ['', '   ', '???', '- - -', '„“', 'без', 'за', 'до', '30', '0 минути', 'за 0 души']) { const p = P('bg', q); assert.deepEqual(p.exclude, [], q); assert.equal(p.servings, undefined, q); assert.equal(p.maxMinutes, undefined, q); }
   assert.ok(P('bg', 'гъби '.repeat(500)).q.length <= MAX_QUERY);

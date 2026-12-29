@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { cleanEntry, collectionsOf, dayOf, emptyDiary, filterEntries, fit, makeEntry, makeFile, newId, parseDiary, parseFile, planImport, put, recentSame, remove, retag, sniffImage, MAX } from '../src/lib/diary/model.ts';
+import { cleanEntry, collectionsOf, dayOf, emptyDiary, filterEntries, fit, makeEntry, makeFile, newId, parseDiary, parseFile, planImport, put, recentSame, remove, retag, sniffImage, MAX, mergeEdit, GONE_KEEP_MS } from '../src/lib/diary/model.ts';
 
 const now = new Date(2026, 11, 26, 18, 30).getTime();
 const make = (x = {}, at = now) => makeEntry({ recipe: 'kozunak', titles: { bg: 'Козунак', en: 'Easter bread' }, ...x }, at);
@@ -99,4 +99,20 @@ test('тип на снимка по подписа, не по името; ора
   assert.deepEqual(fit(4000, 3000), [1600, 1200]);
   assert.deepEqual(fit(800, 600), [800, 600]);
   assert.equal(dayOf(now), '2026-12-26');
+});
+
+test('един запис, отворен на две места: двете промени се събират, нищо не изчезва мълчаливо', () => {
+  const base = { ...makeEntry({ recipe: 'kozunak', titles: { bg: 'Козунак' }, collections: ['Великден'] }, now), note: 'Стара' };
+  const a = { ...base, note: 'Стара. От А', rating: 5, photos: [newId()], updated: 2000 }, b = { ...base, changes: 'По-малко захар', collections: ['Великден', 'Любими'], updated: 3000 };
+  const m = mergeEdit(base, a, b);
+  assert.deepEqual([m.note, m.changes, m.rating, m.collections, m.photos], ['Стара. От А', 'По-малко захар', 5, ['Великден', 'Любими'], a.photos]);
+  assert.equal(mergeEdit(base, { ...base, note: 'Едно' }, { ...base, note: 'Друго' }).note, 'Едно\n\nДруго');
+  assert.equal(mergeEdit(base, { ...base, note: '' }, { ...base, rating: 3 }).note, '', 'изтритият другаде текст не се връща, ако не е пипан тук');
+  assert.equal(mergeEdit(base, { ...base, note: 'а'.repeat(400) }, { ...base, note: 'б'.repeat(400) }), null, 'не се побира: решава човекът');
+});
+test('белезите за изтрито изтичат след 180 дни; внос с време от бъдещето не побеждава', () => {
+  const now = 1_800_000_000_000, e = makeEntry({ recipe: 'kozunak', titles: {} }, now), old = newId();
+  assert.deepEqual(Object.keys(remove({ v: 1, entries: [e], gone: { [old]: now - GONE_KEEP_MS - 1 } }, e.id, now).gone), [e.id]);
+  const file = JSON.stringify(makeFile([{ ...e, updated: now + 400 * 86400e3 }], [], now)), p = parseFile(file, now).entries[0];
+  assert.equal(p.updated, e.created); assert.equal(planImport([e], [p]).same, 1);
 });
