@@ -93,7 +93,7 @@ await t.step('заявката не напуска браузъра', async () =
 for (const [w, h] of [[320, 640], [390, 844], [768, 1024], [1024, 768], [1440, 900]]) await t.step(`${w} px: нищо не излиза встрани, етикетите са поне 44 px`, async () => {
   await P().setViewportSize({ width: w, height: h }); for (const q of ['свинско до 60 минути без сметана, гъби и целина за 2 души', 'пиле до 30 минути без гъби']) { await at(BG, q); ok(await P().evaluate(() => document.documentElement.scrollWidth <= innerWidth), q); ok((await loc('[data-chip], #search-zero button').evaluateAll((l) => l.every((x) => x.getBoundingClientRect().height >= 43.5))), q); }
 });
-const MILK = /(?<!кокосово |бадемово |овесено |соево )мляко|сметана|сирене|кашкавал|краве масло|(?<!coconut |almond |oat |soy )milk|cream|cheese|butter/i, YOLK = /яйц|жълтъ|белтъ|\beggs?\b|yolk/i;
+const MILK = /(?<!кокосово |бадемово |овесено |соево )мляко|сметана|сирене|кашкавал|краве масло|(?<!coconut |almond |oat |soy )milk|cream(?! of tartar)|cheese|(?<!peanut |almond |cocoa )butter(?!nut)/i, YOLK = /яйц|жълтъ|белтъ|\beggs?\b|yolk/i;
 await t.step('„без краве мляко“ и „без сурови яйца“: продуктът не става „с“, казва се какво е скрито и нито един резултат не го съдържа', async () => {
   for (const [u, l, q, re, say] of [[BG, 'bg', 'без краве мляко', MILK, /„краве мляко“/], [BG, 'bg', 'без сурови яйца', YOLK, /„сурови яйца“/], [EN, 'en', "without cow's milk", MILK, /cow's milk/], [EN, 'en', 'without raw eggs', YOLK, /raw eggs/]]) {
     await at(u, q); const c = await chips(); eq(c.length, 1, q); ok(/^(без|no) /i.test(c[0]), `${q}: ${c}`); ok(say.test(await loc('main').innerText()), q);
