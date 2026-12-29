@@ -1,0 +1,63 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Профил 1: гостът работи без вход и без заявка към профила; грешен вход и вход без връзка не променят нищо"
+tags: [account]
+---
+- setAirplaneMode: disabled
+- evalScript: ${http.get('http://localhost:8099/__mode/base')}
+- evalScript: ${http.get('http://localhost:8099/__api/ok')}
+- evalScript: ${http.get('http://localhost:8099/__stats')}
+- launchApp: { clearState: true, permissions: { notifications: deny } }
+- extendedWaitUntil: { visible: { id: home }, timeout: 60000 }
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- tapOn: { id: favorite }
+- scrollUntilVisible: { element: { id: collections }, direction: DOWN, timeout: 40000 }
+- tapOn: { id: collections }
+- tapOn: { id: name-input }
+- inputText: "Winter"
+- extendedWaitUntil: { visible: { id: name-save, enabled: true }, timeout: 10000 }
+- tapOn: { id: name-save }
+- waitForAnimationToEnd: { timeout: 2000 }
+- tapOn: { id: collections }
+- extendedWaitUntil: { visible: "Winter.*", timeout: 10000 }
+- tapOn: "Winter.*"
+- tapOn: { id: sheet-close, optional: true }
+- tapOn: { id: add-list }
+- extendedWaitUntil: { visible: "Добавено.*", timeout: 5000 }
+# едно сготвено и едно започнато до стъпка 3
+- openLink: modernkitchenpreview:///cook/tikvenik
+- extendedWaitUntil: { visible: { id: cook }, timeout: 15000 }
+- repeat: { while: { notVisible: { id: cooked-yes } }, times: 8, commands: [{ tapOn: { id: cook-next } }] }
+- tapOn: { id: cooked-yes }
+- waitForAnimationToEnd: { timeout: 3000 }
+- openLink: modernkitchenpreview:///cook/tikvenik
+- extendedWaitUntil: { visible: { id: cook-step, text: "Стъпка 1 от.*" }, timeout: 15000 }
+- tapOn: { id: cook-next }
+- tapOn: { id: cook-next }
+- extendedWaitUntil: { visible: { id: cook-step, text: "Стъпка 3 от.*" }, timeout: 10000 }
+- tapOn: { id: cook-close }
+- openLink: modernkitchenpreview:///list
+- extendedWaitUntil: { visible: { id: list }, timeout: 15000 }
+- tapOn: { id: list-input }
+- inputText: "Salt"
+- tapOn: { id: list-add }
+- hideKeyboard
+- assertVisible: { id: item-Salt }
+- openLink: modernkitchenpreview:///kitchen
+- tapOn: "Сготвени"
+- extendedWaitUntil: { visible: { id: row-tikvenik }, timeout: 10000 }
+- assertNotVisible: { id: notes }
+- openLink: modernkitchenpreview:///settings
+- extendedWaitUntil: { visible: { id: profile-short, text: "Без вход." }, timeout: 15000 }
+- assertTrue: ${!http.get('http://localhost:8099/__stats').body.includes('/api/')}
+- takeScreenshot: evidence/20-settings-guest
+# грешна парола и вход без връзка
+- runFlow: { file: helpers/login.yaml, env: { EMAIL: "purvi@example.invalid", SECRET: "greshna-parola-1" } }
+- extendedWaitUntil: { visible: { id: profile-problem, text: "Грешен имейл или парола." }, timeout: 20000 }
+- takeScreenshot: evidence/20-login-wrong
+- evalScript: ${http.get('http://localhost:8099/__api/down')}
+- runFlow: { file: helpers/login.yaml, env: { EMAIL: "purvi@example.invalid", SECRET: "greshna-parola-1" } }
+- extendedWaitUntil: { visible: { id: profile-problem, text: "Няма връзка със сайта.*" }, timeout: 40000 }
+- evalScript: ${http.get('http://localhost:8099/__api/ok')}
+- openLink: modernkitchenpreview:///list
+- extendedWaitUntil: { visible: { id: item-Salt }, timeout: 10000 }

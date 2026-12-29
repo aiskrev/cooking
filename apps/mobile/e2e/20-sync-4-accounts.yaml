@@ -1,0 +1,87 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Профил 4: изход с непратено, друг профил на същия телефон, връщане, отменен код"
+tags: [account]
+---
+- setAirplaneMode: enabled
+- openLink: modernkitchenpreview:///recipe/mekitsi
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- tapOn: { id: favorite }
+- openLink: modernkitchenpreview:///profile
+- extendedWaitUntil: { visible: { id: profile-waiting }, timeout: 20000 }
+- setAirplaneMode: disabled
+- evalScript: ${http.get('http://localhost:8099/__api/down')}
+- scrollUntilVisible: { element: { id: profile-logout }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: profile-logout }
+- extendedWaitUntil: { visible: { id: logout-waiting }, timeout: 10000 }
+- takeScreenshot: evidence/20-logout
+- evalScript: ${http.get('http://localhost:8099/__api/ok')}
+- tapOn: { id: logout-later }
+- extendedWaitUntil: { visible: { id: profile-email }, timeout: 20000 }
+- runFlow: { file: helpers/web.yaml, env: { STEP: kept-unsent } }
+# следващият човек не вижда нищо от предишния
+- openLink: modernkitchenpreview:///list
+- extendedWaitUntil: { visible: "Списъкът е празен.*", timeout: 15000 }
+- openLink: modernkitchenpreview:///kitchen
+- tapOn: "Любими"
+- extendedWaitUntil: { visible: "Докосни сърцето.*", timeout: 10000 }
+- tapOn: "Сготвени"
+- extendedWaitUntil: { visible: "Тук са рецептите.*", timeout: 10000 }
+- runFlow: { file: helpers/web.yaml, env: { STEP: second } }
+- openLink: modernkitchenpreview:///recipe/tikvenik
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- tapOn: { id: favorite }
+- runFlow: { file: helpers/login.yaml, env: { EMAIL: "vtori@example.invalid", SECRET: "${PW}" } }
+- extendedWaitUntil: { visible: "Профил: Пробен Втори", timeout: 30000 }
+- scrollUntilVisible: { element: { id: profile-look }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: profile-look }
+- extendedWaitUntil: { visible: { id: profile-review }, timeout: 30000 }
+- assertVisible: { id: review-favorites, text: "на телефона 1, в профила 0" }
+- assertVisible: { id: review-list, text: "на телефона 0, в профила 0" }
+- assertVisible: { id: review-diary, text: "на телефона 0, в профила 0" }
+- scrollUntilVisible: { element: { id: profile-join }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: profile-join }
+- extendedWaitUntil: { visible: { id: profile-status, text: "Синхронизирано в.*" }, timeout: 40000 }
+- runFlow: { file: helpers/web.yaml, env: { STEP: second-own } }
+- scrollUntilVisible: { element: { id: profile-logout }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: profile-logout }
+- tapOn: { id: logout-yes }
+- extendedWaitUntil: { visible: { id: profile-email }, timeout: 20000 }
+# първият се връща: непратеното преди изхода стига до профила му
+- runFlow: { file: helpers/login.yaml, env: { EMAIL: "purvi@example.invalid", SECRET: "${PW}" } }
+- extendedWaitUntil: { visible: "Профил: Пробен Първи", timeout: 30000 }
+- scrollUntilVisible: { element: { id: profile-look }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: profile-look }
+- extendedWaitUntil: { visible: { id: profile-review }, timeout: 30000 }
+- assertVisible: "Промените, останали непратени.*"
+- scrollUntilVisible: { element: { id: profile-join }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: profile-join }
+- extendedWaitUntil: { visible: { id: profile-status, text: "Синхронизирано в.*" }, timeout: 40000 }
+- runFlow: { file: helpers/web.yaml, env: { STEP: returned } }
+- openLink: modernkitchenpreview:///list
+- extendedWaitUntil: { visible: { id: "item-Салфетки" }, timeout: 15000 }
+# кодът е отменен от сайта: записите остават, промяната чака нов вход
+- runFlow: { file: helpers/web.yaml, env: { STEP: revoke } }
+- openLink: modernkitchenpreview:///recipe/mish-mash
+- extendedWaitUntil: { visible: { id: recipe }, timeout: 15000 }
+- tapOn: { id: favorite }
+- openLink: modernkitchenpreview:///profile
+- extendedWaitUntil: { visible: "Входът е изтекъл или е отменен. Записите са на телефона.*", timeout: 40000 }
+- takeScreenshot: evidence/20-revoked
+- openLink: modernkitchenpreview:///list
+- extendedWaitUntil: { visible: { id: "item-Салфетки" }, timeout: 15000 }
+- runFlow: { file: helpers/login.yaml, env: { EMAIL: "purvi@example.invalid", SECRET: "${PW}" } }
+- extendedWaitUntil: { visible: { id: profile-status, text: "Синхронизирано в.*" }, timeout: 40000 }
+- runFlow: { file: helpers/web.yaml, env: { STEP: resumed } }
+# английски, после изход: телефонът е празен, сайтът знае
+- openLink: modernkitchenpreview:///settings
+- extendedWaitUntil: { visible: { id: settings-screen }, timeout: 10000 }
+- tapOn: "English"
+- openLink: modernkitchenpreview:///profile
+- extendedWaitUntil: { visible: "Account: .*", timeout: 10000 }
+- takeScreenshot: evidence/20-on-en
+- scrollUntilVisible: { element: { id: profile-logout }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: profile-logout }
+- tapOn: { id: logout-yes }
+- extendedWaitUntil: { visible: { id: profile-email }, timeout: 20000 }
+- takeScreenshot: evidence/20-login-en
+- runFlow: { file: helpers/web.yaml, env: { STEP: out } }

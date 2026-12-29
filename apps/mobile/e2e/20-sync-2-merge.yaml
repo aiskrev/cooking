@@ -1,0 +1,38 @@
+appId: com.aicommercestudio.recipes.preview
+name: "Профил 2: вход, избор, преглед без промяна и първо обединяване със записаното от сайта"
+tags: [account]
+---
+- runFlow: { file: helpers/web.yaml, env: { STEP: start } }
+- runFlow: { file: helpers/login.yaml, env: { EMAIL: "purvi@example.invalid", SECRET: "${PW}" } }
+- extendedWaitUntil: { visible: { id: sync-favorites, checked: true }, timeout: 30000 }
+- assertVisible: "Профил: Пробен Първи"
+- takeScreenshot: evidence/20-choose
+- scrollUntilVisible: { element: { id: profile-look }, direction: DOWN, timeout: 20000 }
+- assertVisible: "Седмичното меню и снимките в дневника са само в сайта.*"
+- tapOn: { id: profile-look }
+- extendedWaitUntil: { visible: { id: profile-review }, timeout: 30000 }
+- assertVisible: { id: review-favorites, text: "на телефона 1, в профила 0" }
+- assertVisible: { id: review-list, text: "на телефона 2, в профила 2" }
+- assertVisible: { id: review-diary, text: "на телефона 1, в профила 1" }
+- takeScreenshot: evidence/20-review
+- scrollUntilVisible: { element: { id: profile-as-is }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: profile-as-is }
+- runFlow: { file: helpers/web.yaml, env: { STEP: untouched } }
+- scrollUntilVisible: { element: { id: profile-look }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: profile-look }
+- extendedWaitUntil: { visible: { id: profile-review }, timeout: 30000 }
+- scrollUntilVisible: { element: { id: profile-join }, direction: DOWN, timeout: 20000 }
+- tapOn: { id: profile-join }
+- extendedWaitUntil: { visible: { id: profile-status, text: "Синхронизирано в.*" }, timeout: 40000 }
+- assertNotVisible: { id: profile-waiting }
+- takeScreenshot: evidence/20-on
+- openLink: modernkitchenpreview:///list
+- extendedWaitUntil: { visible: { id: "item-Кафе" }, timeout: 15000 }
+- scrollUntilVisible: { element: { id: batch-remove-kozunak }, direction: DOWN, timeout: 30000 }
+- takeScreenshot: evidence/20-list
+- openLink: modernkitchenpreview:///notes
+- extendedWaitUntil: { visible: { id: note-text, text: "Общо начало" }, timeout: 15000 }
+- assertVisible: "Миш-маш"
+- assertVisible: "Тиквеник.*"
+- takeScreenshot: evidence/20-notes
+- runFlow: { file: helpers/web.yaml, env: { STEP: merged } }
