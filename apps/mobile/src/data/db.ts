@@ -1,28 +1,10 @@
 // Локалната база. Екраните четат синхронно и се обновяват, когато се промени темата, от която зависят.
 import { openDatabaseSync, type SQLiteBindValue, type SQLiteDatabase } from 'expo-sqlite';
 import { useCallback, useMemo, useSyncExternalStore } from 'react';
+import { MIGRATIONS } from '../core/schema';
 
 /** Отваря се в migrate(): грешка тук се показва на човека (app/_layout.tsx), вместо приложението да спре на празен екран. */
 export let db: SQLiteDatabase;
-
-const MIGRATIONS: string[] = [
-  `CREATE TABLE meta (k TEXT PRIMARY KEY, v TEXT NOT NULL) WITHOUT ROWID;
-   CREATE TABLE recipe (locale TEXT NOT NULL, id TEXT NOT NULL, pos INTEGER NOT NULL, body TEXT NOT NULL, PRIMARY KEY (locale, id));
-   CREATE TABLE detail (locale TEXT NOT NULL, id TEXT NOT NULL, sha TEXT NOT NULL, body TEXT NOT NULL, PRIMARY KEY (locale, id));
-   CREATE VIRTUAL TABLE search USING fts5(locale UNINDEXED, id UNINDEXED, title, rest, extra, tokenize = "unicode61 remove_diacritics 0");
-   CREATE TABLE favorite (id TEXT PRIMARY KEY, at INTEGER NOT NULL);
-   CREATE TABLE cooked (id TEXT PRIMARY KEY, at INTEGER NOT NULL, times INTEGER NOT NULL);
-   CREATE TABLE viewed (id TEXT PRIMARY KEY, at INTEGER NOT NULL);
-   CREATE TABLE collection (id TEXT PRIMARY KEY, name TEXT NOT NULL, at INTEGER NOT NULL);
-   CREATE TABLE collection_item (collection TEXT NOT NULL REFERENCES collection(id) ON DELETE CASCADE, id TEXT NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (collection, id));
-   CREATE TABLE batch (id TEXT PRIMARY KEY, recipe TEXT NOT NULL, body TEXT NOT NULL, at INTEGER NOT NULL);
-   CREATE TABLE manual (id TEXT PRIMARY KEY, text TEXT NOT NULL, at INTEGER NOT NULL);
-   CREATE TABLE edit (k TEXT PRIMARY KEY, body TEXT NOT NULL);
-   CREATE TABLE checked (k TEXT PRIMARY KEY);
-   CREATE TABLE session (recipe TEXT PRIMARY KEY, body TEXT NOT NULL, at INTEGER NOT NULL);
-   CREATE TABLE timer (id TEXT PRIMARY KEY, body TEXT NOT NULL, at INTEGER NOT NULL);
-   CREATE TABLE offline (id TEXT PRIMARY KEY, files TEXT NOT NULL, bytes INTEGER NOT NULL, at INTEGER NOT NULL);`,
-];
 
 export function migrate(): void {
   // При повторен опит връзката към повредения файл се затваря; самият файл никога не се трие.
@@ -33,7 +15,7 @@ export function migrate(): void {
   for (let v = at; v < MIGRATIONS.length; v++) db.withTransactionSync(() => { db.execSync(MIGRATIONS[v]); db.execSync(`PRAGMA user_version = ${v + 1}`); });
 }
 
-export type Topic = 'catalog' | 'settings' | 'library' | 'shopping' | 'session' | 'timers' | 'offline' | 'sync';
+export type Topic = 'catalog' | 'settings' | 'library' | 'shopping' | 'session' | 'timers' | 'offline' | 'sync' | 'profile';
 const versions = new Map<Topic, number>();
 const listeners = new Set<() => void>();
 export function touch(...topics: Topic[]): void {
