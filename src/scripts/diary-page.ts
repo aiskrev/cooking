@@ -7,6 +7,7 @@ import { DiaryError, fromBase64, preparePhoto, toBase64 } from './diary-photos';
 import { accountStore, guestStore, onGuestChange, type DiaryStore } from './diary-store';
 import { goneTitle } from './gone';
 import { byId, loadKitchen, type KitchenRecipe } from './kitchen-data';
+import { syncOn } from './sync-flag';
 
 const root = document.querySelector<HTMLElement>('[data-diary]')!;
 const $ = <T extends HTMLElement = HTMLElement>(sel: string) => root.querySelector<T>(sel)!;
@@ -257,7 +258,10 @@ async function open(): Promise<void> {
   $('[data-diary-move]').hidden = true; warn(''); say(tx('loading'));
   const user = hasSessionHint() ? (await getMe()).user : null;
   if (turn !== draw) return;
-  me = user; store = user ? accountStore(user.id) : guestStore;
+  sync = user && syncOn('diary') ? await import('./sync-diary') : null; // F19: само при включена синхронизация
+  if (turn !== draw) return;
+  me = user; store = user ? (sync ? sync.syncStore(user.id) : accountStore(user.id)) : guestStore;
+  syncLine();
   $('[data-diary-where]').textContent = tx(user ? 'where.account' : 'where.guest');
   try {
     const [got, k] = await Promise.all([store.load(), loadKitchen().catch(() => null)]);
@@ -272,6 +276,24 @@ async function open(): Promise<void> {
     await offerMove();
   } catch { if (turn === draw) { say(tx('fail')); retryBtn.hidden = false; } }
 }
+
+// ---------- F19: копие в браузъра, чакащи промени и бележки с две версии ----------
+let sync: typeof import('./sync-diary') | null = null;
+function syncLine(): void {
+  const box = $('[data-snc-diary]'); box.hidden = !sync || !me; if (!sync || !me) return;
+  const line = $('[data-snc-line]'), text = sync.statusText(); if (line.textContent !== text) line.textContent = text;
+  if (ready) sync.drawCopies($('[data-snc-copies]'), me.id, (slug, id) => { const e = entries.find((v) => v.id === id); return e ? title(e) : recipes.get(slug)?.n ?? slug; }, () => void redraw());
+}
+async function redraw(): Promise<void> {
+  if (!sync || !ready || editing || busy) { syncLine(); return; }
+  const from = store, got = await from.load();
+  if (from !== store || editing || busy) return;
+  const before = JSON.stringify(entries.map(({ updated: _, ...e }) => e)); entries = got.entries;
+  if (before !== JSON.stringify(entries.map(({ updated: _, ...e }) => e))) render();
+  syncLine();
+}
+document.addEventListener('profile-sync:status', syncLine);
+document.addEventListener('profile-sync:changed', () => void redraw());
 
 document.addEventListener('account:change', () => void open());
 onGuestChange(() => { if (store === guestStore && !editing && !busy) void guestStore.load().then((g) => { entries = g.entries; render(); }); else if (me) void offerMove(); });

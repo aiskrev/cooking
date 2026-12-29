@@ -19,16 +19,19 @@ function writeMerged(entries: Entry[], extra: Extra) {
   saveExtra(extra);
 }
 
-interface Remote { rev: number; entries: Entry[]; extra?: Extra }
+export interface Remote { rev: number; entries: Entry[]; extra?: Extra }
+/** Откъде идва списъкът на профила: маршрутът на магазина или общата синхронизация (F19, sync-run.ts). put хвърля ApiError с код „stale“ при по-нова версия. */
+export interface Transport { get(): Promise<Remote>; put(r: Remote): Promise<Remote> }
+const direct: Transport = { get: () => api<Remote>('/api/account/shopping'), put: (r) => api<Remote>('/api/account/shopping', 'PUT', r) };
 const same = (a: Entry[], b: Entry[]) => a.length === b.length && a.every((e, i) => idOf(e) === idOf(b[i]) && (e.at ?? 0) === (b[i].at ?? 0));
 
 /** Слива с профила. 'off' – няма вход или функцията е изключена; иначе changed казва дали списъкът в браузъра е друг. */
-async function syncOnce(): Promise<'off' | { changed: boolean }> {
+async function syncOnce(by: Transport): Promise<'off' | { changed: boolean }> {
   if (!hasSessionHint()) return 'off';
   const me = (await getMe()).user;
   if (!me) return 'off';
   let remote: Remote;
-  try { remote = await api<Remote>('/api/account/shopping'); } catch (e) { if (e instanceof ApiError && [401, 404].includes(e.status)) return 'off'; throw e; }
+  try { remote = await by.get(); } catch (e) { if (e instanceof ApiError && [401, 404].includes(e.status)) return 'off'; throw e; }
   const state = read<{ u: number; base: Base; at?: number } | null>(SYNC, null);
   let base: Base = state?.u === me.id ? state.base ?? {} : {};
   const first = snapshot();
@@ -41,8 +44,8 @@ async function syncOnce(): Promise<'off' | { changed: boolean }> {
     let theirs = readExtra(remote.extra ?? emptyExtra(), Date.now());
     const extra = mergeExtra(mineExtra, theirs);
     if (!same(merged, remote.entries) || !sameExtra(extra, theirs)) {
-      try { remote = await api<Remote>('/api/account/shopping', 'PUT', { rev: remote.rev, entries: merged, extra }); theirs = remote.extra ? readExtra(remote.extra, Date.now()) : extra; } catch (e) {
-        if (e instanceof ApiError && e.code === 'stale') { remote = await api<Remote>('/api/account/shopping'); continue; }
+      try { remote = await by.put({ rev: remote.rev, entries: merged, extra }); theirs = remote.extra ? readExtra(remote.extra, Date.now()) : extra; } catch (e) {
+        if (e instanceof ApiError && e.code === 'stale') { remote = await by.get(); continue; }
         throw e;
       }
     }
@@ -59,7 +62,23 @@ async function syncOnce(): Promise<'off' | { changed: boolean }> {
 }
 
 let running: ReturnType<typeof syncOnce> | null = null;
-export const syncShopping = () => (running ??= syncOnce().finally(() => { running = null; }));
+export const syncShopping = (by: Transport = direct) => (running ??= syncOnce(by).finally(() => { running = null; }));
+
+/** При изход с включена синхронизация: списъкът остава при профила. Непратеното се връща, за да се пази отделно, без да се вижда. */
+export function takeList(userId: number): { entries: Entry[]; extra: Extra; base: Base; at: number } | null {
+  const state = read<{ u: number; base: Base; at?: number } | null>(SYNC, null), mine = state?.u === userId ? state : null;
+  const all = withChecked(), extra = loadExtra(), base = mine?.base ?? {}, at = mine?.at ?? 0;
+  const ids = new Set(all.map(idOf)), late = extraSince(extra, at);
+  const dirty = notYetSaved(all, base).length > 0 || Object.keys(base).some((id) => !ids.has(id)) || Object.keys(late.m).length + Object.keys(late.e).length > 0;
+  writeMerged([], emptyExtra());
+  try { localStorage.removeItem('shopping-sync'); } catch { /* */ }
+  return dirty ? { entries: all, extra, base, at } : null;
+}
+export function giveList(userId: number, l: { entries: Entry[]; extra: Extra; base: Base; at: number }): void {
+  writeMerged(l.entries, readExtra(l.extra, Date.now()));
+  try { localStorage.setItem('shopping-sync', JSON.stringify({ u: userId, base: l.base, at: l.at })); } catch { /* */ }
+}
+export const localList = withChecked;
 
 let timer: number | undefined;
 /** След промяна: изчаква малко, за да събере няколко отметки в една заявка */

@@ -2,6 +2,8 @@
 // Без собствена криптография: Argon2id (@node-rs/argon2) за паролите, node:crypto за случайните кодове и хешовете.
 // Отговорите не разкриват дали даден имейл е регистриран (регистрация, забравена парола, вход).
 import { exportDiary, purgeDiary, removeUserFiles } from './diary.mjs';
+import { revokeDevices } from './devices.mjs';
+import { exportSync, purgeSync } from './sync.mjs';
 import { hashPassword, verifyPassword, validatePassword, lockedUntil, recordFailure, clearFailures } from './auth.mjs';
 import { sha256, randomToken } from './crypto.mjs';
 import { allow } from './community.mjs';
@@ -155,6 +157,7 @@ export const sessionCount = (ctx, userId) => ctx.db.get('SELECT COUNT(*) AS n FR
 
 export function purgeMembers(ctx) {
   purgeDiary(ctx);
+  purgeSync(ctx);
   const t = Date.now();
   ctx.db.run('DELETE FROM ebag_oauth_states WHERE expires_at < ?', t);
   ctx.db.run('DELETE FROM ebag_applies WHERE created_at < ?', t - 86400e3);
@@ -194,6 +197,7 @@ export async function resetPassword(ctx, { token, password, ip }) {
     // писмото доказва, че адресът е на потребителя – имейлът се смята за потвърден
     ctx.db.run('UPDATE users SET password_hash = ?, password_changed_at = ?, updated_at = ?, email_verified_at = COALESCE(email_verified_at, ?) WHERE id = ?', hash, t, t, t, user.id);
     ctx.db.run('DELETE FROM user_sessions WHERE user_id = ?', user.id); // всички отворени сесии спират да важат
+    revokeDevices(ctx, user.id); // и кодовете на телефоните
   });
   ctx.audit('user:' + user.id, 'user.password_reset', String(user.id), null, ip);
   return { ok: true, user };
@@ -212,6 +216,7 @@ export async function changePassword(ctx, user, { current, next }) {
   const t = Date.now();
   ctx.db.run('UPDATE users SET password_hash = ?, password_changed_at = ?, updated_at = ? WHERE id = ?', await hashPassword(next), t, t, u.id);
   ctx.db.run('DELETE FROM user_sessions WHERE user_id = ?', u.id); // и текущата: маршрутът издава нова (ротация)
+  revokeDevices(ctx, u.id);
   ctx.audit('user:' + u.id, 'user.password_changed', String(u.id));
   return { ok: true, user: u };
 }
@@ -273,6 +278,7 @@ export function exportData(ctx, user) {
       connectedAt: ctx.db.get('SELECT connected_at AS t FROM ebag_links WHERE user_id = ?', u.id)?.t ?? null,
       choices: ctx.db.all('SELECT need_key AS ingredient, product_id AS product, updated_at AS updatedAt FROM ebag_choices WHERE user_id = ? ORDER BY need_key', u.id),
     },
+    sync: exportSync(ctx, u.id), // менюто, колекциите, последните стъпки, вторите версии на бележки и устройствата (без кодовете им)
     sessions: ctx.db.all('SELECT created_at AS createdAt, last_seen_at AS lastSeenAt, expires_at AS expiresAt, user_agent AS userAgent FROM user_sessions WHERE user_id = ?', u.id),
   };
 }
@@ -302,11 +308,11 @@ export function setUserRoleStatus(ctx, actor, targetId, { role, status, reason }
     }
     if (status !== undefined && status !== target.status) {
       ctx.db.run('UPDATE users SET status = ?, updated_at = ? WHERE id = ?', status, t, target.id);
-      if (status === 'suspended') ctx.db.run('DELETE FROM user_sessions WHERE user_id = ?', target.id);
+      if (status === 'suspended') { ctx.db.run('DELETE FROM user_sessions WHERE user_id = ?', target.id); revokeDevices(ctx, target.id); }
       ctx.audit('user:' + actor.id, 'user.status', String(target.id), { from: target.status, to: status, reason: note });
     }
     // промяна на ролята → нов вход (правата в отворените сесии не остават „стари“)
-    if (role !== undefined && role !== target.role) ctx.db.run('DELETE FROM user_sessions WHERE user_id = ?', target.id);
+    if (role !== undefined && role !== target.role) { ctx.db.run('DELETE FROM user_sessions WHERE user_id = ?', target.id); revokeDevices(ctx, target.id); }
   });
   return { ok: true };
 }

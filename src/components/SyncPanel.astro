@@ -1,0 +1,50 @@
+---
+// F19: изборът какво да се синхронизира, прегледът преди първото включване, състоянието и устройствата с приложението (в „Настройки“ на профила).
+import { href, type Locale } from '../i18n';
+import { tSync } from '../i18n/features/sync';
+import { CATEGORIES } from '../lib/sync/core';
+import '../styles/sync.css';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const x = (k: Parameters<typeof tSync>[1]) => tSync(locale, k);
+---
+<div class="settings-form snc" id="sinhronizatsiya" data-snc>
+  <h3>{x('title')}</h3>
+  <p>{x('lead')}</p>
+  <p role="status" aria-live="polite" data-snc-status></p>
+  <form data-snc-form novalidate>
+    <fieldset>
+      <legend>{x('what')}</legend>
+      {CATEGORIES.map((c) => (
+        <label class="snc-tick"><input type="checkbox" class="ing-check" name="cat" value={c} aria-describedby={`snc-h-${c}`} /><span>{x(`cat.${c}`)}</span><span class="muted small" id={`snc-h-${c}`}>{x(`cat.${c}.hint`)}</span></label>
+      ))}
+    </fieldset>
+    <p class="muted small">{x('timers')}</p>
+    <div class="actions"><button type="submit" class="btn small" data-snc-look>{x('look')}</button>
+      <button type="button" class="btn small secondary" data-snc-now hidden>{x('now')}</button>
+      <button type="button" class="btn small secondary" data-snc-off hidden>{x('off')}</button></div>
+  </form>
+  <div class="snc-review" data-snc-review tabindex="-1" hidden>
+    <h4>{x('review')}</h4>
+    <div class="snc-scroll" tabindex="0" role="region" aria-label={x('review')}>
+      <table><thead><tr><th scope="col">{x('col.what')}</th><th scope="col">{x('col.here')}</th><th scope="col">{x('col.there')}</th><th scope="col">{x('col.differ')}</th></tr></thead><tbody data-snc-rows></tbody></table>
+    </div>
+    <p data-snc-note></p>
+    <fieldset data-snc-prefer hidden>
+      <legend>{x('prefer')}</legend>
+      <label class="snc-tick"><input type="radio" name="snc-prefer" value="profile" checked /><span>{x('prefer.profile')}</span></label>
+      <label class="snc-tick"><input type="radio" name="snc-prefer" value="browser" /><span>{x('prefer.browser')}</span></label>
+    </fieldset>
+    <div class="actions"><button type="button" class="btn small" data-snc-merge>{x('merge')}</button><button type="button" class="btn small secondary" data-snc-leave>{x('leave')}</button></div>
+  </div>
+  <div class="snc-review" data-snc-stop tabindex="-1" hidden>
+    <p>{x('stop.lead')}</p><p data-snc-stop-left hidden></p>
+    <div class="actions"><button type="button" class="btn small" data-snc-stop-yes>{x('stop.yes')}</button><button type="button" class="btn small secondary" data-snc-stop-wipe>{x('stop.wipe')}</button><button type="button" class="btn small secondary" data-snc-stop-no>{x('stop.no')}</button></div>
+  </div>
+  <p data-snc-copies-link hidden><a href={href(locale, 'diary')}>{x('copies')}</a></p>
+  <div data-snc-cols hidden><h4>{x('cols')}</h4><ul></ul></div>
+  <h4>{x('devices')}</h4>
+  <p class="muted" data-snc-nodev hidden>{x('devices.none')}</p>
+  <ul class="plist" data-snc-devices></ul>
+  <p class="small" role="status" aria-live="polite" data-snc-devout></p>
+</div>

@@ -5,6 +5,8 @@
 //   • повредена стойност се чете като липсваща – страницата не спира.
 const memory = new Map<string, string>();
 const full = (name: string, sub?: string) => (sub === undefined ? name : `${name}:${sub}`);
+/** За кода, който следи промените в същия раздел (синхронизацията); събитието „storage“ стига само до другите */
+const told = (name: string) => { if (typeof document !== 'undefined') document.dispatchEvent(new CustomEvent('keep:change', { detail: name })); };
 
 export function keepGet<T = unknown>(name: string, sub?: string): T | undefined {
   const k = full(name, sub);
@@ -25,13 +27,14 @@ export function keepRaw(name: string): string | undefined {
 /** true – записано е в браузъра; false – само до затваряне на страницата */
 export function keepSet(name: string, sub: string | undefined, value: unknown): boolean {
   const k = full(name, sub), raw = JSON.stringify(value);
-  try { localStorage.setItem(k, raw); memory.delete(k); return true; } catch { memory.set(k, raw); return false; }
+  try { localStorage.setItem(k, raw); memory.delete(k); told(name); return true; } catch { memory.set(k, raw); told(name); return false; }
 }
 
 export function keepDel(name: string, sub?: string): void {
   const k = full(name, sub);
   memory.delete(k);
   try { localStorage.removeItem(k); } catch { /* без съхранение */ }
+  told(name);
 }
 
 /** Всички записи с това име: [подключ, стойност]. За имена от вида „cook-session:<профил>:<рецепта>“. */

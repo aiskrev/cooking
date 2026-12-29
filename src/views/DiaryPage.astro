@@ -12,6 +12,7 @@ const x = (k: Parameters<typeof tDiary>[1], p?: Record<string, number>) => tDiar
     <div class="page-head"><h1>{x('title')}</h1><p>{x('lead')}</p></div>
     <noscript><p>{x('noscript')}</p></noscript>
     <p class="muted small" data-diary-where></p>
+    <div data-snc-diary hidden><p class="muted small" role="status" data-snc-line></p><div data-snc-copies hidden></div></div>
     <p class="notice" data-diary-warn hidden></p>
     <div class="notice" data-diary-move hidden>
       <p data-diary-move-q></p>

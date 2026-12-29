@@ -19,19 +19,25 @@ const day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Sofia', year: '
 const json = (s, fallback) => { try { return JSON.parse(s) ?? fallback; } catch { return fallback; } };
 
 /** Отметки, записани от по-стара версия след миграцията (връщане назад и пак напред), получават идентификатор */
-function ensureIds(ctx, userId) {
+export function ensureIds(ctx, userId) {
   for (const r of ctx.db.all('SELECT id FROM cook_events WHERE user_id = ? AND uid IS NULL', userId)) ctx.db.run('UPDATE cook_events SET uid = ? WHERE id = ?', randomUUID(), r.id);
 }
 
+const entryOf = (r, photos) => ({
+  id: r.uid, recipe: r.recipe_slug, titles: json(r.titles, {}), date: r.cooked_on ?? day.format(r.cooked_at),
+  servings: r.servings, rating: r.rating, note: r.note ?? '', changes: r.changes ?? '',
+  collections: json(r.collections, []), family: !!r.family, photos, created: r.created_at, updated: r.updated_at,
+});
+/** Един запис на собственика (за синхронизацията, F19) или null */
+export function getEntry(ctx, userId, uid) {
+  const r = ctx.db.get('SELECT * FROM cook_events WHERE user_id = ? AND uid = ?', userId, uid);
+  return r && entryOf(r, ctx.db.all('SELECT id FROM diary_photos WHERE event_id = ? ORDER BY created_at, id', r.id).map((p) => p.id));
+}
 export function listDiary(ctx, userId) {
   ensureIds(ctx, userId);
   const photos = new Map();
   for (const p of ctx.db.all('SELECT id, event_id AS event FROM diary_photos WHERE user_id = ? ORDER BY created_at, id', userId)) (photos.get(p.event) ?? photos.set(p.event, []).get(p.event)).push(p.id);
-  return ctx.db.all('SELECT * FROM cook_events WHERE user_id = ? ORDER BY cooked_at DESC, id DESC LIMIT ?', userId, LIMITS.entries).map((r) => ({
-    id: r.uid, recipe: r.recipe_slug, titles: json(r.titles, {}), date: r.cooked_on ?? day.format(r.cooked_at),
-    servings: r.servings, rating: r.rating, note: r.note ?? '', changes: r.changes ?? '',
-    collections: json(r.collections, []), family: !!r.family, photos: photos.get(r.id) ?? [], created: r.created_at, updated: r.updated_at,
-  }));
+  return ctx.db.all('SELECT * FROM cook_events WHERE user_id = ? ORDER BY cooked_at DESC, id DESC LIMIT ?', userId, LIMITS.entries).map((r) => entryOf(r, photos.get(r.id) ?? []));
 }
 
 const text = (v, max) => (v === undefined || v === null ? '' : typeof v === 'string' && v.trim().length <= max ? v.replace(/\r\n?/g, '\n').trim() : null);

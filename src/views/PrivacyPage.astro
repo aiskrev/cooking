@@ -10,7 +10,7 @@ import { appRelease } from '../lib/app-release';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const bg = locale === 'bg';
-const updated = formatDate(locale, new Date(appRelease && appRelease.date > '2026-12-27' ? appRelease.date : '2026-12-27'));
+const updated = formatDate(locale, new Date(appRelease && appRelease.date > '2026-12-29' ? appRelease.date : '2026-12-29'));
 ---
 <Base locale={locale} title={t(locale, 'privacy.title')} description={t(locale, 'privacy.description')} alt={{ bg: href('bg', 'privacy'), en: href('en', 'privacy') }}>
   <article class="wrap narrow prose-page">
@@ -23,7 +23,7 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
         <ControllerInfo locale={locale} />
 
         <h2>Без профил</h2>
-        <p>Можете да четете, търсите и филтрирате рецепти, да ползвате режим „готвене“, любими и списък за пазаруване без регистрация. Тогава любимите, списъкът за пазаруване и темата се пазят само в браузъра ви (localStorage) и не се изпращат на сървъра. Същото важи за личния кулинарен дневник: записите (дата, порции, лична оценка, бележки, колекции) са в localStorage, а снимките към тях – в IndexedDB на браузъра. Изтривате ги от самата страница на дневника или с данните на браузъра; оттам можете и да свалите копие. Към профил се прехвърлят само ако сами изберете това. Сайтът не използва бисквитки за проследяване, рекламни мрежи или външни услуги за статистика.</p>
+        <p>Можете да четете, търсите и филтрирате рецепти, да ползвате режим „готвене“, любими и списък за пазаруване без регистрация. Тогава любимите, списъкът за пазаруване и темата се пазят само в браузъра ви (localStorage) и не се изпращат на сървъра. Същото важи за личния кулинарен дневник: записите (дата, порции, лична оценка, бележки, колекции) са в localStorage, а снимките към тях – в IndexedDB на браузъра. Изтривате ги от самата страница на дневника или с данните на браузъра; оттам можете и да свалите копие. Към профил се прехвърлят само ако сами изберете това. Седмичното меню и започнатото готвене също са само в браузъра, освен ако включите синхронизацията с профила си. Сайтът не използва бисквитки за проследяване, рекламни мрежи или външни услуги за статистика.</p>
         <p>В режим „Готвене“ можете сами да включите четене на глас и гласови команди. Микрофонът е изключен, докато не го включите. Разпознаването на гласа го прави Вашият браузър: при повечето браузъри звукът се изпраща към услуга на доставчика на браузъра и може да напусне устройството Ви, а някои браузъри могат да разпознават на самото устройство. За тази обработка важат правилата на доставчика на браузъра. Сайтът не получава и не записва звук, а разпознатите думи не се изпращат към нас и не се пазят. Ако браузърът чете с глас от услуга на доставчика си, текстът на стъпката се изпраща там.</p>
 
         <h2>Журнал на сървъра</h2>
@@ -41,6 +41,10 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
           <li><strong>Сигнали</strong> за коментари, които сте изпратили.</li>
           <li><strong>Писма:</strong> изпращаме само писма за потвърждаване на имейла и за нова парола. Връзките в тях са еднократни; на сървъра се пази само хешът им, който се изтрива 7 дни след използване или изтичане.</li>
         </ul>
+        <h3 id="sinhronizatsiya">Синхронизация по избор</h3>
+        <p>Синхронизацията е изключена, докато не я включите от „Моят профил → Настройки“. Там избирате какво да се пази и в профила: любими, колекции, списък за пазаруване, седмично меню, дневник, бележки към него и докъде сте стигнали в „Готвене“. Снимките са отделен избор. Преди включването виждате колко записа има в браузъра и в профила. Пуснатите таймери не се изпращат.</p>
+        <p>Докато е включена, браузърът пази копие на избраното и промените, които чакат връзка. При изход копието се маха; ако има неизпратени промени, само те остават в браузъра, без да се показват, до следващия Ви вход. Ако ползвате чужд компютър, излезте от профила си.</p>
+        <p>Меню отпреди повече от 150 дни и последна стъпка отпреди 30 дни се изтриват сами. За изтрит запис пазим до 180 дни само вида, номера и датата му, за да не се върне от устройство, което дълго не е било свързано. За свързан телефон пазим името, което сте му дали, вида му, датите на свързване и последно ползване и хеш на кода му за достъп; кодът изтича след 90 дни без ползване и най-късно след 180 дни. Премахвате телефон от същата страница.</p>
         <p>Не искаме и не пазим телефон, адрес, дата на раждане или други данни, които не са нужни за профила.</p>
         <p>Данните получаваме от вас. Не сте длъжни да ги давате, но без имейл, име и парола не можем да създадем профил.</p>
 
@@ -93,7 +97,7 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
         <h2 id="prava">Вашите права</h2>
         <p>Имате право на достъп до данните си, на поправка, на изтриване, на преносимост, на ограничаване на обработването и на възражение. Повечето от тях можете да упражните сами: в „Моят профил → Настройки“ можете да промените името и езика, да смените паролата, да излезете от другите устройства, да изтеглите всичките си данни (JSON файл) и да изтриете профила. За останалото пишете на адреса в началото на страницата; отговаряме до един месец.</p>
         <p>Имате право и на жалба до Комисията за защита на личните данни (<a href="https://www.cpdp.bg/" rel="noopener">www.cpdp.bg</a>).</p>
-        <p>При изтриване на профила се изтриват профилът, любимите, историята на сготвеното и дневникът със снимките, оценките, сесиите и кодовете от писмата. Одобрените ви коментари остават, но без връзка с вас – авторът се показва като „Изтрит профил“. Всички други ваши коментари се изтриват по съдържание.</p>
+        <p>При изтриване на профила се изтриват профилът, любимите, историята на сготвеното и дневникът със снимките, синхронизираните записи и свързаните телефони, оценките, сесиите и кодовете от писмата. Одобрените ви коментари остават, но без връзка с вас – авторът се показва като „Изтрит профил“. Всички други ваши коментари се изтриват по съдържание.</p>
 
         <h2 id="pravila">Правила за коментарите</h2>
         <ul>
@@ -112,7 +116,7 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
         <ControllerInfo locale={locale} />
 
         <h2>Without an account</h2>
-        <p>You can read, search and filter recipes, use cooking mode, favourites and the shopping list without signing up. Your favourites, shopping list and theme are then kept only in your browser (localStorage) and are not sent to the server. The same applies to your cooking diary: entries (date, servings, your own rating, notes, collections) are in localStorage and their photos in the browser’s IndexedDB. You delete them on the diary page itself or by clearing the browser data, and you can download a copy there. They are moved to an account only if you choose so. The site does not use tracking cookies, advertising networks or third-party analytics.</p>
+        <p>You can read, search and filter recipes, use cooking mode, favourites and the shopping list without signing up. Your favourites, shopping list and theme are then kept only in your browser (localStorage) and are not sent to the server. The same applies to your cooking diary: entries (date, servings, your own rating, notes, collections) are in localStorage and their photos in the browser’s IndexedDB. You delete them on the diary page itself or by clearing the browser data, and you can download a copy there. They are moved to an account only if you choose so. The weekly menu and cooking in progress also stay only in the browser unless you turn on sync with your account. The site does not use tracking cookies, advertising networks or third-party analytics.</p>
         <p>In cooking mode you can choose to turn on reading aloud and voice commands. The microphone is off until you turn it on. Your browser does the speech recognition: in most browsers the audio is sent to a service run by the browser’s maker and may leave your device, and some browsers can recognise speech on the device itself. That processing is covered by the browser maker’s own terms. The site does not receive or record audio, and the recognised words are not sent to us or kept. If your browser reads aloud with a voice from its maker’s service, the text of the step is sent there.</p>
 
         <h2>Server log</h2>
@@ -130,6 +134,10 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
           <li><strong>Reports</strong> about comments that you have sent.</li>
           <li><strong>Emails:</strong> we only send emails to confirm your address and to set a new password. Their links are single-use; the server keeps only a hash, deleted 7 days after use or expiry.</li>
         </ul>
+        <h3 id="sinhronizatsiya">Optional sync</h3>
+        <p>Sync is off until you turn it on in “My account → Settings”. There you choose what is also kept in your account: favourites, collections, the shopping list, the weekly menu, the diary, its notes and how far you got in cooking mode. Photos are a separate choice. Before you turn it on, you see how many records there are in the browser and in your account. Running timers are not sent.</p>
+        <p>While sync is on, the browser keeps a copy of what you chose and the changes waiting for a connection. When you sign out, the copy is removed; if some changes have not been sent, only those stay in the browser, without being shown, until you sign in again. On a computer that is not yours, sign out of your account.</p>
+        <p>Menus older than 150 days and last steps older than 30 days are deleted automatically. For a deleted record we keep only its type, number and date for up to 180 days, so that it does not come back from a device that has not been connected for a long time. For a connected phone we keep the name you gave it, its type, the dates it was connected and last used, and a hash of its access code; the code expires after 90 days without use and after 180 days at the latest. You remove a phone on the same page.</p>
         <p>We do not ask for or keep your phone number, address, date of birth or any other data that the account does not need.</p>
         <p>We receive the data from you. You are not obliged to provide it, but without an email address, a name and a password we cannot create an account.</p>
 
@@ -182,7 +190,7 @@ const updated = formatDate(locale, new Date(appRelease && appRelease.date > '202
         <h2 id="prava">Your rights</h2>
         <p>You have the right of access, rectification, erasure, data portability, restriction of processing and objection. You can exercise most of them yourself: in “My account → Settings” you can change your name and language, change your password, sign out on other devices, download all your data (a JSON file) and delete your account. For anything else, write to the address at the top of this page; we reply within one month.</p>
         <p>You also have the right to lodge a complaint with the Bulgarian Commission for Personal Data Protection (<a href="https://www.cpdp.bg/en/" rel="noopener">www.cpdp.bg</a>).</p>
-        <p>Deleting your account deletes the account, favourites, cooking history and diary with its photos, ratings, sessions and email codes. Your approved comments stay, but are no longer linked to you – the author is shown as “Deleted account”. All your other comments are deleted.</p>
+        <p>Deleting your account deletes the account, favourites, cooking history and diary with its photos, synced records and connected phones, ratings, sessions and email codes. Your approved comments stay, but are no longer linked to you – the author is shown as “Deleted account”. All your other comments are deleted.</p>
 
         <h2 id="pravila">Comment rules</h2>
         <ul>

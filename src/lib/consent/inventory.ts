@@ -55,9 +55,21 @@ export const inventory: StorageItem[] = [
   },
   {
     name: 'cook-session:*', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
-    purpose: { bg: 'Помни докъде сте стигнали в режим „готвене“: стъпка, порции, отметнати продукти и таймери. Отделен запис за всяка рецепта; ако сте влезли в профил, името съдържа номера му.', en: 'Remembers where you are in cooking mode: step, servings, ticked ingredients and timers. One entry per recipe; if you are signed in, the name contains your account number.' },
+    purpose: { bg: 'Помни докъде сте стигнали в режим „готвене“: стъпка, порции, отметнати продукти и таймери. Към профила се изпраща само ако включите синхронизацията, и то без таймерите. Отделен запис за всяка рецепта; ако сте влезли в профил, името съдържа номера му.', en: 'Remembers where you are in cooking mode: step, servings, ticked ingredients and timers. It is sent to your account only if you turn on sync, and without the timers. One entry per recipe; if you are signed in, the name contains your account number.' },
     duration: { bg: 'До „Завърши“, най-много 30 дни от последната промяна', en: 'Until you select “Finish”, at most 30 days after the last change' },
     when: { bg: 'Когато отворите режим „готвене“ в рецепта', en: 'When you open cooking mode in a recipe' },
+  },
+  {
+    name: 'profile-sync', kind: 'localStorage', category: n, scope: 'account', provider: own, sent: false,
+    purpose: { bg: 'Помни, че сте включили синхронизацията с профила в този браузър, и какво сте избрали. Съдържа номера на профила.', en: 'Remembers that you turned on sync with your account in this browser and what you chose. Contains the account number.' },
+    duration: { bg: 'Докато спрете синхронизацията или изтриете профила', en: 'Until you turn sync off or delete the account' },
+    when: { bg: 'Когато включите синхронизацията в настройките на профила', en: 'When you turn on sync in your account settings' },
+  },
+  {
+    name: 'profile-sync-data:*', kind: 'localStorage', category: n, scope: 'account', provider: own, sent: false,
+    purpose: { bg: 'Копие на избраното от профила (меню, дневник, бележки, последни стъпки, любими) и промените, които чакат връзка. Името завършва с номера на профила. Чакащите промени се изпращат само до Вашия профил на този сайт.', en: 'A copy of what you chose from your account (menu, diary, notes, last steps, favourites) and the changes waiting for a connection. The name ends with the account number. Waiting changes are sent only to your account on this site.' },
+    duration: { bg: 'До изход или спиране на синхронизацията. Ако при изход има неизпратени промени, само те остават до следващия Ви вход.', en: 'Until you sign out or turn sync off. If some changes have not been sent when you sign out, only those stay until you sign in again.' },
+    when: { bg: 'Докато синхронизацията е включена', en: 'While sync is on' },
   },
   {
     name: 'cooking-diary', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
@@ -73,13 +85,13 @@ export const inventory: StorageItem[] = [
   },
   {
     name: 'cooking-diary', kind: 'indexedDB', category: n, scope: 'public', provider: own, sent: false,
-    purpose: { bg: 'Вашите снимки към записите в дневника (намалени и без данни за мястото и апарата). Изпращат се към профил само ако сами изберете.', en: 'Your photos attached to diary entries (resized, without location or camera data). They are sent to an account only if you choose so.' },
+    purpose: { bg: 'Вашите снимки към записите в дневника (намалени и без данни за мястото и апарата). Изпращат се към профил само ако сами изберете. При включена синхронизация на снимки тук чакат и добавените без връзка.', en: 'Your photos attached to diary entries (resized, without location or camera data). They are sent to an account only if you choose so. With photo sync turned on, photos added offline also wait here.' },
     duration: untilCleared,
     when: { bg: 'Когато добавите снимка в дневника без профил', en: 'When you add a photo to the diary without an account' },
   },
   {
     name: 'week-menu', kind: 'localStorage', category: n, scope: 'public', provider: own, sent: false,
-    purpose: { bg: 'Вашето седмично меню: кои рецепти, за кой ден и хранене и за колко души.', en: 'Your weekly menu: which recipes, for which day and meal, and for how many people.' },
+    purpose: { bg: 'Вашето седмично меню: кои рецепти, за кой ден и хранене и за колко души. Изпраща се към профила Ви само ако включите синхронизацията.', en: 'Your weekly menu: which recipes, for which day and meal, and for how many people. It is sent to your account only if you turn on sync.' },
     duration: { bg: 'Дните, по-стари от 120 дни, се махат; иначе докато изтриете данните в браузъра', en: 'Days older than 120 days are removed; otherwise until you clear the browser data' },
     when: { bg: 'Когато добавите или промените нещо в менюто', en: 'When you add or change something in the menu' },
   },
@@ -139,10 +151,10 @@ export const inventory: StorageItem[] = [
     when: { bg: 'При вход, ако имате любими в браузъра', en: 'When you sign in with favourites saved in the browser' },
   },
   {
-    name: 'shopping-sync', kind: 'localStorage', category: n, scope: 'account', provider: own, sent: false, feature: 'ebag',
+    name: 'shopping-sync', kind: 'localStorage', category: n, scope: 'account', provider: own, sent: false,
     purpose: { bg: 'Помни кои рецепти от списъка за пазаруване вече са в профила ви, за да не се връщат премахнатите. Съдържа номера на профила.', en: 'Remembers which recipes on the shopping list are already in your account, so that removed ones do not come back. Contains the account number.' },
     duration: { bg: 'До изтриване на профила от този браузър или на данните в браузъра', en: 'Until you delete the account in this browser or clear the browser data' },
-    when: { bg: 'Когато влезете и отворите списъка за пазаруване', en: 'When you are signed in and open the shopping list' },
+    when: { bg: 'Когато сте влезли и списъкът се синхронизира с профила', en: 'When you are signed in and the shopping list syncs with your account' },
   },
   {
     name: 'flash', kind: 'sessionStorage', category: n, scope: 'account', provider: own, sent: false,
