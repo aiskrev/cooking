@@ -4360,12 +4360,12 @@
    "status": "PARTIAL",
    "publish": "NOT_DEPLOYED",
    "before": "Любимите, дневникът и (само при включен eBag) списъкът се пазеха в профила през отделни маршрути без версии, белези за изтрито и опашка. Менюто, последната стъпка и колекциите от приложението бяха само на устройството; приложението няма вход.",
-   "promise": "Влезлият избира по категории какво да се пази и в профила, вижда преглед преди първото включване и работи без връзка; промените от две устройства се събират, без да се губи бележка и без да възкръсва изтрито. Клиентът в приложението е част 2.",
+   "promise": "Влезлият избира по категории какво да се пази и в профила, вижда преглед преди първото включване и работи без връзка – в браузъра и в приложението; промените от две устройства се събират, без да се губи бележка и без да възкръсва изтрито. Менюто и снимките от дневника са само в сайта: приложението няма екран за тях.",
    "surfaces": {
     "web-bg": "PASS",
     "web-en": "PASS",
     "cms": "PASS",
-    "android": "NOT_RUN",
+    "android": "PASS",
     "ios": "NOT_RUN",
     "production": "NOT_RUN"
    },
@@ -4399,7 +4399,27 @@
     "src/views/PrivacyPage.astro",
     "src/i18n/features/sync.ts",
     "src/styles/sync.css",
-    "src/lib/consent/inventory.ts"
+    "src/lib/consent/inventory.ts",
+    "apps/mobile/src/core/schema.ts",
+    "apps/mobile/src/core/sync-map.ts",
+    "apps/mobile/src/core/sync-store.ts",
+    "apps/mobile/src/core/sync-engine.ts",
+    "apps/mobile/src/core/personal.ts",
+    "apps/mobile/src/core/shopping.ts",
+    "apps/mobile/src/data/db.ts",
+    "apps/mobile/src/data/profile.ts",
+    "apps/mobile/src/data/library.ts",
+    "apps/mobile/src/features/profile-status.ts",
+    "apps/mobile/src/ui/strings.ts",
+    "apps/mobile/app/profile.tsx",
+    "apps/mobile/app/notes.tsx",
+    "apps/mobile/app/settings.tsx",
+    "apps/mobile/app/_layout.tsx",
+    "apps/mobile/app/(tabs)/kitchen.tsx",
+    "apps/mobile/app/cook/[id].tsx",
+    "apps/mobile/app.config.ts",
+    "apps/mobile/package.json",
+    "apps/mobile/scripts/sync-shared.mjs"
    ],
    "criteria": [
     {
@@ -4409,7 +4429,9 @@
       "F19-unit",
       "F19-e2e-chromium",
       "F19-e2e-firefox",
-      "F19-e2e-webkit"
+      "F19-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
      ]
     },
     {
@@ -4424,7 +4446,8 @@
      "tests": [
       "F19-e2e-chromium",
       "F19-e2e-firefox",
-      "F19-e2e-webkit"
+      "F19-e2e-webkit",
+      "T07-app"
      ]
     },
     {
@@ -4442,9 +4465,10 @@
       "F19-cms",
       "F19-e2e-chromium",
       "F19-e2e-firefox",
-      "F19-e2e-webkit"
-     ],
-     "why": "Частният API и уеб клиентът са готови; клиентът за Expo липсва (част 2)."
+      "F19-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
+     ]
     },
     {
      "id": "F19.06",
@@ -4453,9 +4477,11 @@
       "F19-cms",
       "F19-e2e-chromium",
       "F19-e2e-firefox",
-      "F19-e2e-webkit"
+      "F19-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
      ],
-     "why": "Сървър и уеб: сесия и CSRF, код на устройство само като хеш, със срок и отмяна. Защитеното хранилище на телефона е за част 2."
+     "why": "Сървър и уеб: сесия и CSRF, код на устройство само като хеш, със срок и отмяна. Приложение: кодът е само в expo-secure-store (Keystore/Keychain); проверено е, че го няма в базата, файловете и дневника на емулатора."
     },
     {
      "id": "F19.07",
@@ -4467,7 +4493,9 @@
       "F19-e2e-webkit",
       "T07-e2e-chromium",
       "T07-e2e-firefox",
-      "T07-e2e-webkit"
+      "T07-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
      ]
     },
     {
@@ -4477,8 +4505,11 @@
       "F19-unit",
       "F19-e2e-chromium",
       "F19-e2e-firefox",
-      "F19-e2e-webkit"
-     ]
+      "F19-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
+     ],
+     "why": "Приложението предлага любими, колекции, списък, сготвени, бележки и последна стъпка; менюто е само в сайта, защото приложението няма екран за него."
     },
     {
      "id": "F19.09",
@@ -4489,7 +4520,8 @@
       "F19-e2e-chromium",
       "F19-e2e-firefox",
       "F19-e2e-webkit"
-     ]
+     ],
+     "why": "В сайта снимките са отделен избор; приложението не показва и не предлага снимки от дневника."
     },
     {
      "id": "F19.10",
@@ -4498,7 +4530,9 @@
       "F19-unit",
       "F19-e2e-chromium",
       "F19-e2e-firefox",
-      "F19-e2e-webkit"
+      "F19-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
      ]
     },
     {
@@ -4512,7 +4546,9 @@
       "F19-e2e-webkit",
       "T07-e2e-chromium",
       "T07-e2e-firefox",
-      "T07-e2e-webkit"
+      "T07-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
      ]
     },
     {
@@ -4523,7 +4559,9 @@
       "F19-cms",
       "T07-e2e-chromium",
       "T07-e2e-firefox",
-      "T07-e2e-webkit"
+      "T07-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
      ]
     },
     {
@@ -4534,9 +4572,11 @@
       "F19-cms",
       "F19-e2e-chromium",
       "F19-e2e-firefox",
-      "F19-e2e-webkit"
+      "F19-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
      ],
-     "why": "Проверено между два браузъра и на сървъра; два телефона – след част 2."
+     "why": "Таймерите и алармите не се пращат: проверено в логиката на приложението (два телефона срещу истинския сървър), на сървъра и между два браузъра. С два физически телефона не е пробвано."
     },
     {
      "id": "F19.14",
@@ -4547,7 +4587,9 @@
       "F19-e2e-webkit",
       "T07-e2e-chromium",
       "T07-e2e-firefox",
-      "T07-e2e-webkit"
+      "T07-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
      ]
     },
     {
@@ -4555,7 +4597,8 @@
      "text": "Подготви миграция, резервно копие, rollback и съвместимост със старата локална версия.",
      "tests": [
       "F19-cms",
-      "F19-unit"
+      "F19-unit",
+      "F19-app-unit"
      ]
     },
     {
@@ -4567,7 +4610,9 @@
       "F19-e2e-webkit",
       "T07-e2e-chromium",
       "T07-e2e-firefox",
-      "T07-e2e-webkit"
+      "T07-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
      ]
     },
     {
@@ -4579,9 +4624,11 @@
       "F19-e2e-webkit",
       "T07-e2e-chromium",
       "T07-e2e-firefox",
-      "T07-e2e-webkit"
+      "T07-e2e-webkit",
+      "F19-app-unit",
+      "T07-app"
      ],
-     "why": "Едновременна промяна без връзка, изтриване, изтекла сесия, прекъсната заявка и чужд профил са проверени уеб ↔ уеб. Уеб → Android, Android → уеб и iOS не са: клиентът в приложението липсва."
+     "why": "Уеб → Android и Android → уеб са проверени на емулатор: едновременна промяна без връзка, изтриване, отменен код, прекъсната заявка и друг профил. iOS не е проверен: няма Mac и iPhone."
     },
     {
      "id": "F19.18",
@@ -4598,7 +4645,7 @@
      "id": "F19.19",
      "text": "Не заявявай завършена междуплатформена синхронизация само с API тестове.",
      "tests": [],
-     "why": "Не се заявява: статусът е PARTIAL, android и ios са NOT_RUN."
+     "why": "Android е проверен от край до край на емулатор, не само с API; за iOS не се заявява нищо и статусът остава PARTIAL."
     }
    ],
    "tests": [
@@ -4724,17 +4771,56 @@
       "tools/c20/f17-proxy.mjs"
      ],
      "required": true
+    },
+    {
+     "id": "F19-app-unit",
+     "title": "Приложението: миграция на стара база, опашка, обединяване, конфликти, 410, изход и друг профил – логиката му срещу истинския сървър, без емулатор",
+     "kind": "unit",
+     "cmd": "bash tools/c20/unit.sh tests/mobile-sync.test.mjs apps/mobile/tests/sync.test.ts",
+     "expected": "всички тестове минават, код 0",
+     "inputs": [
+      "apps/mobile/tests/phone.ts",
+      "apps/mobile/tests/sync.test.ts",
+      "tests/mobile-sync.test.mjs",
+      "cms/test/helpers.mjs"
+     ],
+     "required": true
+    },
+    {
+     "id": "T07-app",
+     "title": "T07 сайт ↔ приложение: гост, вход и обединяване, промени без връзка от двете страни, изгубен отговор, конфликт, изтриване, друг профил, отменен код (емулатор, браузър, истинската администрация)",
+     "kind": "mobile",
+     "cmd": "bash tools/c20/f19-mobile.sh",
+     "expected": "4 сценария в приложението и всички стъпки в сайта, код 0",
+     "inputs": [
+      "tools/c20/f19-mobile.sh",
+      "tools/c20/e2e/t07-app.mjs",
+      "tools/c20/e2e/f19-lib.mjs",
+      "tools/c20/e2e/lib.mjs",
+      "tools/c20/f17-seed.mjs",
+      "tools/c20/f17-proxy.mjs",
+      "apps/mobile/e2e/fixture-server.mjs",
+      "apps/mobile/e2e/20-sync-1-guest.yaml",
+      "apps/mobile/e2e/20-sync-2-merge.yaml",
+      "apps/mobile/e2e/20-sync-3-offline.yaml",
+      "apps/mobile/e2e/20-sync-4-accounts.yaml",
+      "apps/mobile/e2e/helpers/login.yaml",
+      "apps/mobile/e2e/helpers/sync-now.yaml",
+      "apps/mobile/e2e/helpers/web.yaml",
+      "apps/mobile/e2e/helpers/no-secrets.sh"
+     ],
+     "required": true
     }
    ],
-   "blocker": "Клиентът в приложението (Expo) не е направен: без него няма уеб ↔ Android и iOS. За защитено пазене на кода е нужна библиотека (expo-secure-store) – решение на част 2.",
-   "next": "Част 2: клиент в apps/mobile по SYNC_BG.md, раздел 10; после T07 уеб ↔ Android. Собственикът преглежда текста в политиката и проекта за store декларациите.",
+   "blocker": "iOS не може да се провери тук: няма Mac и iPhone. На физически Android телефон и срещу живия сайт не е пробвано.",
+   "next": "Проверка на iPhone или симулатор и на истински Android телефон с подписано издание. Издаването (номер на версията, подпис, качване) е отделно решение. Собственикът преглежда текста в политиката и проекта за store декларациите.",
    "verified": null,
    "surfaceNotes": {
     "web-bg": "проверено уеб ↔ уеб в две отделни браузърни среди",
     "web-en": "разделът в профила и текстовете; логиката е същата",
     "cms": "миграция 011 и частен API /api/account/sync/v1; без нов административен екран",
-    "android": "клиентът в Expo е част 2 – договорът е в SYNC_BG.md, раздел 10; входът с код на устройство е проверен само откъм сървъра",
-    "ios": "както Android; няма физически iPhone",
+    "android": "проверено на емулатор (Android 16, x86_64) с локално сглобено издание, истинската администрация и браузър в една мрежа; без физически телефон и без жив сайт",
+    "ios": "не е проверено: няма Mac и iPhone; кодът е общ, а съдържанието на защитеното хранилище и декларацията за поверителност са само прегледани",
     "production": "качване само с отделно разрешение; миграция 011 се прилага при старт – преди това резервно копие"
    }
   },
@@ -5258,11 +5344,12 @@
    "id": "T07",
    "text": "Два тестови клиента сменят списък и бележка без интернет. Върни връзката в обратен ред, повтори заявките и провери за загуба, дубликат, възстановен изтрит запис и видимост за чужд профил.",
    "status": "PASS",
-   "reason": "Проверено само уеб ↔ уеб: две отделни браузърни среди и истинският сървър. Без загуба и дубликат; двете бележки са запазени; изтритият запис не се връща; чуждият профил не вижда нищо. С приложението (уеб ↔ Android, iOS) не е изпълнено – клиентът му е част 2 на F19.",
+   "reason": "Проверено уеб ↔ уеб в три браузъра и сайт ↔ приложение на Android емулатор, с истинската администрация. Без загуба и дубликат; повторената заявка е със същите ключове; двете бележки са запазени; изтритият запис не се връща; чуждият профил не вижда нищо. iOS и физически телефон не са проверени.",
    "tests": [
     "T07-e2e-chromium",
     "T07-e2e-firefox",
-    "T07-e2e-webkit"
+    "T07-e2e-webkit",
+    "T07-app"
    ]
   },
   {
