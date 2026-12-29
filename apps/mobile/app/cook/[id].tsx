@@ -13,6 +13,7 @@ import { useDetail } from '../../src/features/use-detail';
 import { cachedDetail, summary } from '../../src/data/catalog';
 import { endSession, markCooked, saveSession, useSession, type Session } from '../../src/data/library';
 import { useSettings } from '../../src/data/settings';
+import { setCooking } from '../../src/data/profile';
 import { clearTimers, useTimers } from '../../src/data/timers';
 import { afterSheet, Btn, Empty, IconBtn, Notice, Photo, Sheet, Txt, useSides } from '../../src/ui/kit';
 import { minutes } from '../../src/ui/strings';
@@ -66,6 +67,8 @@ function Cook({ s }: { s: Session }) {
   const timers = useTimers().length, had = useRef(timers);
   useEffect(() => { const more = timers > had.current; had.current = timers; if (!more) return; const x = setTimeout(() => scroll.current?.scrollToEnd({ animated: !reduceMotion }), 400); return () => clearTimeout(x); }, [timers, reduceMotion]);
 
+  useEffect(() => { setCooking(s.recipeId); return () => setCooking(null); }, [s.recipeId]);
+
   // Екранът стои буден само докато готвенето е отпред; във фонов режим и при излизане се освобождава.
   useEffect(() => {
     if (!awake) return;
@@ -82,7 +85,7 @@ function Cook({ s }: { s: Session }) {
   const now = summary(s.locale, s.recipeId);
   const otherSteps = locale !== s.locale ? cachedDetail(locale, s.recipeId)?.steps.length : undefined;
   const label = `${d.title}: ${t('recipe.step', { n: step.n })}${step.title ? `, ${step.title}` : ''}`;
-  const end = (cooked: boolean) => { setFinish(false); if (cooked) markCooked(s.recipeId); leave(); endSession(s.recipeId); clearTimers(s.recipeId).catch(() => {}); };
+  const end = (cooked: boolean) => { setFinish(false); if (cooked) markCooked(s.recipeId, s.servings); leave(); endSession(s.recipeId); clearTimers(s.recipeId).catch(() => {}); };
   const image = photo ? <Photo src={photo.src} width={1120} alt={photo.alt} style={land ? { flex: 1, borderRadius: radius, margin: 12 } : { width: '100%', aspectRatio: 4 / 3, maxHeight: height * 0.45 }} /> : null;
   return (
     <View testID="cook" style={{ flex: 1, paddingTop: inset.top, paddingLeft: inset.left, paddingRight: inset.right }}>

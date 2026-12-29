@@ -259,7 +259,7 @@ test('чие остава при разлика: профилът или тел�
     const rows = await b.join(b.user, ALL, prefer); assert.deepEqual(rows.filter((r) => r.differ).map((r) => r.category), ['list', 'notes', 'last']);
     await settle(a, b); const s = equal([a, b], prefer), mine = prefer === 'phone';
     assert.deepEqual([s.steps, s.batches], mine ? [['supa|2|4|'], ['supa|8|1']] : [['supa|1|4|'], ['supa|4|1']]);
-    const all = s.cookings.join() + JSON.stringify(St.copies(a.q)); if (!mine) assert.ok(all.includes('от профила') && all.includes('от телефона')); else assert.match(s.cookings[0], /от телефона/);
+    const all = s.cookings.join() + JSON.stringify(St.copies(a.q)); assert.ok(all.includes('от профила') && all.includes('от телефона'));
   }
 });
 

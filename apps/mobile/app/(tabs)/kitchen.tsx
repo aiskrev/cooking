@@ -6,7 +6,7 @@ import type { Summary } from '../../src/core/contract';
 import { NameSheet } from '../../src/features/name-sheet';
 import { catalog } from '../../src/data/catalog';
 import { useLive } from '../../src/data/db';
-import { saveCollection, useCollections, useIds } from '../../src/data/library';
+import { saveCollection, useCollections, useIds, useShowsNotes } from '../../src/data/library';
 import { useOfflineIds } from '../../src/data/offline';
 import { Row } from '../../src/ui/cards';
 import { Btn, Chip, Empty, Icon, IconBtn, Txt } from '../../src/ui/kit';
@@ -21,7 +21,7 @@ export default function Kitchen() {
   const [naming, setNaming] = useState(false);
   const cat = useLive(['catalog', 'settings'], () => catalog(locale), [locale]);
   const lists = { favorites: useIds('favorite'), offline: useOfflineIds(), recent: useIds('viewed'), cooked: useIds('cooked') };
-  const collections = useCollections();
+  const collections = useCollections(), notes = useShowsNotes();
   const ids = tab === 'collections' ? [] : lists[tab];
   const items = ids.map((id) => cat.byId.get(id)).filter((r): r is Summary => !!r);
   const hidden = ids.length - items.length;
@@ -30,6 +30,7 @@ export default function Kitchen() {
       <View style={{ flexDirection: 'row', alignItems: 'center', paddingLeft: space.m }}><Txt v="h1" style={{ flex: 1 }}>{t('tab.kitchen')}</Txt><IconBtn icon="gear" label={t('settings.title')} onPress={() => router.push('/settings')} testID="settings" /></View>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8, paddingHorizontal: space.m }}>{TABS.map((k) => <Chip key={k} label={t(`kitchen.${k}`)} on={tab === k} onPress={() => setTab(k)} />)}</View>
       {tab === 'offline' ? <Txt v="small" color={c.muted} style={{ paddingHorizontal: space.m }}>{t('kitchen.offlineNote')}</Txt> : null}
+      {tab === 'cooked' && notes ? <Btn testID="notes" kind="plain" icon="book" label={t('notes.title')} style={{ alignSelf: 'flex-start' }} onPress={() => router.push('/notes')} /> : null}
       {hidden ? <Txt v="small" color={c.muted} style={{ paddingHorizontal: space.m }}>{count(t, 'kitchen.hidden', hidden)}</Txt> : null}
     </View>
   );

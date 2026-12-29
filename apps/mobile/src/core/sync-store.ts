@@ -253,8 +253,8 @@ export function enable(q: Sql, on: readonly Category[], r: Remote, prefer: 'prof
     if (s.mine[k]) continue;
     if (!there) s = { ...s, mine: { ...s.mine, [k]: { data: d, at: now, base: 0 } } };
     else if (same(bareOf(kind, d), bareOf(kind, there))) continue;
+    else if (kind === 'note') s = { ...s, mine: { ...s.mine, [k]: { data: d, at: now, base: 0 } } }; // пазят се и двете: в профила остава неговата, а тази става втора версия
     else if (prefer === 'phone') s = change(s, kind, id, d, now);
-    else if (kind === 'note') s = { ...s, mine: { ...s.mine, [k]: { data: d, at: now, base: 0 } } }; // профилът пази неговата, а тази става втора версия
   }
   const was: State = { ...old, objs: Object.fromEntries(Object.entries(old.objs).filter(([k]) => kinds.includes(cutKey(k)[0]))) };
   // таблиците първо: така в състоянието не влиза нищо, което още не е на телефона

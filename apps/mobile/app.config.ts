@@ -36,7 +36,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     bundleIdentifier: id, buildNumber: '3', supportsTablet: false, associatedDomains: personalTeam ? [] : [`applinks:${HOST}`],
     infoPlist: { NSAppTransportSecurity: { NSAllowsArbitraryLoads: false, NSAllowsLocalNetworking: variant === 'development' }, ITSAppUsesNonExemptEncryption: false, CFBundleDevelopmentRegion: 'bg', CFBundleLocalizations: ['bg', 'en'], UISupportedInterfaceOrientations: ['UIInterfaceOrientationPortrait', 'UIInterfaceOrientationLandscapeLeft', 'UIInterfaceOrientationLandscapeRight'] },
     privacyManifests: {
-      NSPrivacyTracking: false, NSPrivacyTrackingDomains: [], NSPrivacyCollectedDataTypes: [],
+      NSPrivacyTracking: false, NSPrivacyTrackingDomains: [],
+      // Само при вход в профила: имейлът, номерът на профила и записите, които човекът е избрал да синхронизира.
+      NSPrivacyCollectedDataTypes: ['EmailAddress', 'UserID', 'OtherUserContent'].map((x) => ({ NSPrivacyCollectedDataType: `NSPrivacyCollectedDataType${x}`, NSPrivacyCollectedDataTypeLinked: true, NSPrivacyCollectedDataTypeTracking: false, NSPrivacyCollectedDataTypePurposes: ['NSPrivacyCollectedDataTypePurposeAppFunctionality'] })),
       NSPrivacyAccessedAPITypes: [
         { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategoryFileTimestamp', NSPrivacyAccessedAPITypeReasons: ['C617.1'] },
         { NSPrivacyAccessedAPIType: 'NSPrivacyAccessedAPICategoryDiskSpace', NSPrivacyAccessedAPITypeReasons: ['E174.1'] },
@@ -58,6 +60,8 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     withoutPush as never, // първи в списъка = изпълнява се последен
     withAccent as never,
     'expo-router', 'expo-localization', 'expo-image', 'expo-status-bar', ['expo-sqlite', { enableFTS: true }],
+    // Кодът за вход в профила: без биометрия (затова и без въпрос за Face ID) и извън резервните копия на Android.
+    ['expo-secure-store', { faceIDPermission: false, configureAndroidBackup: true }],
     ['expo-splash-screen', { image: './assets/splash.png', imageWidth: 180, backgroundColor: '#f6f1e7', dark: { image: './assets/splash.png', backgroundColor: '#171614' } }],
     ['expo-notifications', { icon: './assets/icon-notification.png', color: '#772e38', enableBackgroundRemoteNotifications: false }],
     ['expo-build-properties', { android: { usesCleartextTraffic: local, enableMinifyInReleaseBuilds: false } }],
