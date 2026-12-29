@@ -8,7 +8,7 @@ export const KEYS = ['kcal', 'protein', 'carbs', 'fat', 'fibre', 'sodium'] as co
 export type Key = (typeof KEYS)[number];
 export type Per100 = (number | null)[];
 export type Why = 'noamount' | 'nofood' | 'nounit' | 'swap';
-export type Flag = 'frying' | 'brine' | 'marinade' | 'stock' | 'bones' | 'alcohol' | 'serve';
+export type Flag = 'frying' | 'brine' | 'marinade' | 'stock' | 'broth' | 'bones' | 'alcohol' | 'serve';
 export interface Line {
   i: number; n: string;
   g: number | null; // грамове за порциите в рецептата – само когато редът е съпоставен
@@ -17,6 +17,7 @@ export interface Line {
   est?: number; // за несметнат ред: приблизително тегло по самия ред (за преценка дали е съществен)
   minor?: 1; // подправка или билка: в малки количества не променя оценката
   salt?: 1; // редът е сол
+  nosodium?: 1; // солта на продукта не е известна (бульон): сборът за сол и натрий е „няма данни“
   flags?: Flag[];
 }
 export interface Missing { n: string; why: Why; key: boolean } // key – съществен: заради него няма числа
@@ -59,7 +60,7 @@ export function compute(lines: readonly Line[], foods: Readonly<Record<string, P
   if (status === 'ok') {
     KEYS.forEach((key, k) => {
       const counted = used.filter((x) => !(key === 'sodium' && x.salt && x.flags?.includes('brine')));
-      if (counted.some((x) => foods[x.f!][k] === null && !x.minor)) return; // „няма данни“, не нула
+      if (counted.some((x) => (foods[x.f!][k] === null || (key === 'sodium' && x.nosodium)) && !x.minor)) return; // „няма данни“, не нула
       total[key] = counted.reduce((s, x) => s + ((foods[x.f!][k] ?? 0) * x.g!) / 100, 0) * factor;
       portion[key] = total[key]! / portions;
     });

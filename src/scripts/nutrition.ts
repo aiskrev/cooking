@@ -39,7 +39,7 @@ function setup(box: HTMLDetailsElement, body: HTMLElement, data: PageNutrition):
       const head = el('th', { scope: 'col', textContent: x('col.total') }); head.setAttribute('aria-label', x('col.total.label'));
       out.push(el('p', { textContent: `${x('lead')} ${tNutri.n(locale, 'portions', n)}` }),
         el('table', {}, el('thead', {}, el('tr', {}, el('th', { scope: 'col', textContent: x('col.what') }), head, el('th', { scope: 'col', textContent: x('col.portion') }))), el('tbody', {}, ...rows)),
-        el('p', { className: 'small muted', textContent: x(r.salt.state === 'brine' ? 'salt.brine' : r.salt.state === 'taste' ? 'salt.taste' : 'salt.note') }));
+        (r.salt.state === 'brine' || r.salt.total !== null) && el('p', { className: 'small muted', textContent: x(r.salt.state === 'brine' ? 'salt.brine' : r.salt.state === 'taste' ? 'salt.taste' : 'salt.note') }));
     } else {
       out.push(el('p', { className: 'panel-warn', textContent: x(r.status === 'none' ? 'empty' : 'unreliable') }), r.status === 'unreliable' && el('p', { textContent: x('unreliable.why') }));
     }
