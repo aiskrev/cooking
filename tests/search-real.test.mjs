@@ -58,11 +58,15 @@ else for (const l of ['bg', 'en']) {
   const P2 = (q, o = {}) => parse(q, { locale: l, cuisines: index.cuisines, vocab, ...o });
   // „без“ + определение или „направено от“: забраненото никога не става търсено
   const NEG = {
-    bg: [['без мляко от бадеми', ['almonds']], ['без масло от фъстъци', ['peanuts']], ['без сос от соя', ['soy']], ['без кайма от свинско', ['pork']], ['без паста от домати', ['tomato']], ['без едър лук', ['onion']], ['без стар кашкавал', ['кашкавал']], ['без прясно изцеден лимон', ['лимон']], ['без сок от лимон', ['лимон']]],
-    en: [['without full fat milk', ['dairy']], ['without low fat milk', ['dairy']], ['without milk chocolate', ['dairy', 'chocolate']], ['without butter beans', ['butter', 'beans']], ['without pork sausage', ['pork', 'sausage']], ['without a lot of sugar', ['sugar']], ['without juice of lemon', ['lemon']]],
+    bg: [['без мляко от бадеми', ['almonds']], ['без масло от фъстъци', ['peanuts']], ['без сос от соя', ['soy']], ['без кайма от свинско', ['pork']], ['без паста от домати', ['tomato']], ['без едър лук', ['onion']], ['без стар кашкавал', ['кашкавал']], ['без прясно изцеден лимон', ['лимон']], ['без сок от лимон', ['лимон']], ['без брашно от пшеница', ['пшеница']], ['без брашно от елда', ['елда']], ['без твърд кашкавал', ['кашкавал']], ['без чист шоколад', ['chocolate']], ['без бърз ориз', ['rice']]],
+    en: [['without full fat milk', ['dairy']], ['without low fat milk', ['dairy']], ['without milk chocolate', ['dairy', 'chocolate']], ['without butter beans', ['butter', 'beans']], ['without pork sausage', ['pork', 'sausage']], ['without a lot of sugar', ['sugar']], ['without juice of lemon', ['lemon']], ['without milk from almonds', ['almonds']], ['without milk made from almonds', ['almonds']], ['without flour made from almonds', ['almonds']], ['without sauce made of soy', ['soy']]],
   };
   test(`${l}: „без“ с определение или „от“ изключва продукта и не търси нищо от него`, () => {
     for (const [q, ids] of NEG[l]) { const p = P2(q, { mode: 'smart' }); assert.deepEqual(p.exclude.map((t) => (t.id.startsWith('w:') ? t.label : t.id)), ids, q); assert.deepEqual(p.include, [], q); assert.equal(p.text, '', q); }
+    // второто не е от какво е направено първото: то остава отделно условие, а не изключено
+    for (const [q, out, kept] of l === 'bg' ? [['кюфтета без яйца от телешко', 'eggs', 'beef'], ['крем супа без мляко от гъби', 'dairy', 'mushrooms'], ['торта без брашно от бадеми', 'flour', 'almonds'], ['вечеря без ориз от пиле', 'rice', 'chicken'], ['салата без сирене от домати', 'cheese', 'tomato']]
+      : [['soup without cream from mushrooms', 'cream', 'mushrooms'], ['no meat pasta', 'meat', 'pasta'], ['no egg pasta with chicken', 'eggs', 'pasta'], ['no chicken pasta', 'chicken', 'pasta']]) {
+      const p = P2(q, { mode: 'smart' }); assert.deepEqual(p.exclude.map((t) => t.id), [out], q); assert.ok(p.include.flat().some((t) => t.id === kept), q); }
     if (l === 'bg') { const p = P2('без лешников десерт'); assert.deepEqual([p.exclude.map((t) => t.id), p.dish], [['hazelnuts'], ['desserts']]); assert.ok(P2('торта без мляко от бисквити').exclude.some((t) => t.id === 'dairy')); }
     else { const p = P2('not spicy chicken'); assert.deepEqual([p.exclude.map((t) => t.id), p.include.flat().map((t) => t.id)], [['chili'], ['chicken']]); }
   });

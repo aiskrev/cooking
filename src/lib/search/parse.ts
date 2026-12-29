@@ -120,6 +120,7 @@ export function parse(input: string, opts: ParseOptions): Parsed {
   if (!toks.length || mode === 'words') return out;
 
   // ---- Правопис и шльокавица ----
+  const MARK = /^(?:made|направен[оаи]?)$/;
   const known = new Set([...KEYWORDS, ...[...cuisines.keys()].flatMap((k) => k.split(' '))]);
   const isKnown = (w: string) => known.has(w) || !!vocab?.knows(w);
   const toCyr = (w: string): string | undefined => {
@@ -249,7 +250,7 @@ export function parse(input: string, opts: ParseOptions): Parsed {
     let g: { term: Term; end: number } | undefined;
     if (vocab) {
       const ws: string[] = []; let j = i;
-      while (j < i + 4 && word(j) !== undefined && !control(word(j)!)) ws.push(word(j++)!);
+      while (j < i + 4 && word(j) !== undefined && !control(word(j)!) && !MARK.test(word(j)!) && word(j) !== 'from') ws.push(word(j++)!);
       for (let n = ws.length; n >= 1 && !g; n--) if (n > 1 ? vocab.phrase(ws.slice(0, n)) : loose ? vocab.phrase([ws[0]]) : vocab.product(ws[0])) g = { term: { id: `w:${ws.slice(0, n).join(' ')}`, label: ws.slice(0, n).join(' ') }, end: i + n };
     }
     if (c && (!g || g.end <= c.end || !phraseFirst)) return { term: termOf(c.v), end: c.end };
@@ -263,26 +264,29 @@ export function parse(input: string, opts: ParseOptions): Parsed {
   const PLANT = /^(?:овес|кокос|ориз|растител|веган|слънчоглед|маслин|царевич|рапич|тиквен|какаов|ленен|кашу|oat|coconut|rice|plant|vegan|cashew|cocoa|shea)/, HEAD = /^(?:butter|milk|stock|broth|oil|flour|sauce|powder|cream|paste|juice|cheese|bread|yogh?urt)$/;
   const adjective = (w: string) => (CYR.test(w) ? /(?:[аоияе]|[нвк])$/.test(w) && !/не$/.test(w) : true);
   /** Определения, които сами не са продукт, макар да се срещат в съставките: „едър лук“, „стар кашкавал“, „full fat milk“ */
-  const MOD = /^(?:(?:ед|ост|мок|доб|бист)(?:ър|р[аои])|стар[аои]?|прясн[аои]|пресен|прясно|ситно|едро|дребно|фино|тънко|прекалено|много|твърде|изцеден[аои]?|full|low|reduced|half|whole|skim(?:med)?|semi|fat|sugar(?=-)|freshly|squeezed|too|much|very|extra)$/;
+  const MOD = /^(?:(?:ед|ост|мок|доб|бист)(?:ър|р[аои])|стар[аои]?|прясн[аои]|пресен|прясно|ситно|едро|дребно|фино|тънко|прекалено|много|твърде|твърд[аои]?|чист[аои]?|бърз[аои]?|изцеден[аои]?|full|low|reduced|half|whole|skim(?:med)?|semi|fat|sugar(?=-)|freshly|squeezed|too|much|very|extra)$/;
+  const GRAIN = /^(?:пшениц|елд|ръж|ориз|овес|царевиц|лимец|ечемик|wheat|rye|oat|rice|corn|buckwheat|spelt|barley)/;
   /** „мляко от бадеми“, „сос от соя“: забранено е това, от което е направено */
   const MADE = /^(?:мляко|млека|масло|масла|сос|сосове|кайма|паста|пюре|сок|бульон|супа|крем|чипс|олио|milk|butter|oil|sauce|paste|juice|soup|stock|broth|cream|puree|mince)$/, NUTTY = new Set(['almonds', 'peanuts', 'hazelnuts', 'walnuts', 'sesame', 'soy', 'coconut', 'oats', 'rice', 'cashews', 'nuts', 'sunflower']);
   const at = (k: number): { v?: string; end: number } | undefined => look(W.PRODUCTS, k) ?? (vocab && word(k) !== undefined && !control(word(k)!) && vocab.product(word(k)!) ? { end: k + 1 } : undefined);
   type Out = { term: Term; end: number; ask?: Ask; also?: { term: Term; at: number; sep: number[] } };
   /** Второто съществително в английско словосъчетание, което само е продукт: „milk chocolate“, „pork sausage“; „not spicy chicken“ не е такова */
-  const PAIR = /^(?:chocolate|sausages?|bacon|ham|mince|beans?|cheese|cheeses|pasta|noodles?|rice|bread|peppers?|broth|yogh?urt)$/;
+  const PAIR = /^(?:chocolate|sausages?|bacon|ham|mince|beans?|cheese|cheeses|broth|yogh?urt)$/;
   function excluded(i: number, loose: boolean): Out | undefined {
     // „without a lot of sugar“
     let from = i; if (/^(?:lots?|bit|kind|type|amount|pieces?)$/.test(word(i) ?? '') && word(i + 1) === 'of') from = i + 2;
     const p = plain(from, loose), end = p?.end ?? (word(from) !== undefined && !control(word(from)!) ? from + 1 : undefined); if (end === undefined) return p;
-    const head = word(end - 1) ?? '', of = word(end);
-    if ((of === 'от' || of === 'of' || of === 'from') && (p || MADE.test(head))) {
+    const head = word(end - 1) ?? '', marked = MARK.test(word(end) ?? '') && /^(?:от|of|from)$/.test(word(end + 1) ?? ''), of = word(marked ? end + 1 : end), flour = /^(?:брашно|хляб|flour|bread)$/.test(head);
+    // само каквото наистина се прави от нещо: „яйца от телешко“, „ориз от пиле“ са продукт и отделно с какво е ястието
+    if ((of === 'от' || of === 'of' || of === 'from') && (marked || flour || MADE.test(head))) {
       // „сок от лимон“: при „направено от“ стига и продукт, познат само от рецептите
-      const from2 = (k: number) => (MADE.test(head) ? at(k) : look(W.PRODUCTS, k));
-      let k = end + 1; while (k < end + 4 && word(k) !== undefined && !control(word(k)!) && (MOD.test(word(k)!) || (!from2(k) && adjective(word(k)!)))) k++;
+      const from2 = (k: number): { v?: string; end: number } | undefined => (MADE.test(head) || marked || flour ? at(k) ?? (flour && GRAIN.test(word(k) ?? '') ? { end: k + 1 } : undefined) : look(W.PRODUCTS, k));
+      const start = end + (marked ? 2 : 1); let k = start; while (k < start + 3 && word(k) !== undefined && !control(word(k)!) && (MOD.test(word(k)!) || (!from2(k) && adjective(word(k)!)))) k++;
       const m = from2(k);
       if (m) {
-        const term: Term = m.v ? termOf(m.v) : { id: `w:${word(k)}`, label: word(k)! }, dairy = /^(?:мляко|млека|масло|масла|крем|milk|butter|cream)$/.test(head), only = MADE.test(head) && (!dairy || NUTTY.has(m.v ?? ''));
-        return { term, end: m.end, ask: { kind: 'broader', word: raw(range(from, m.end)), to: term.label }, ...(only || !p || p.term.id === term.id ? {} : { also: { term, at: end + 1, sep: [end] }, term: p.term }) };
+        const term: Term = m.v ? termOf(m.v) : { id: `w:${word(k)}`, label: word(k)! }, dairy = /^(?:мляко|млека|масло|масла|крем|milk|butter|cream)$/.test(head); // „мляко от гъби“ и „брашно от бадеми“ не са направени оттам: тогава второто си остава отделно условие
+        const made = marked || (dairy ? NUTTY.has(m.v ?? '') : flour ? GRAIN.test(word(k) ?? '') : true);
+        if (made) return { term, end: m.end, ask: { kind: 'broader', word: raw(range(from, m.end)), to: term.label } };
       }
     }
     // „milk chocolate“, „pork sausage“: два продукта един до друг на английски – изключват се и двата
