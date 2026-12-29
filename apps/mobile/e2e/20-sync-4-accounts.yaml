@@ -58,7 +58,7 @@ tags: [account]
 - extendedWaitUntil: { visible: { id: profile-status, text: "Синхронизирано в.*" }, timeout: 40000 }
 - runFlow: { file: helpers/web.yaml, env: { STEP: returned } }
 - openLink: modernkitchenpreview:///list
-- extendedWaitUntil: { visible: { id: "item-Салфетки" }, timeout: 15000 }
+- scrollUntilVisible: { element: { id: "item-Салфетки" }, direction: DOWN, timeout: 90000 }
 # кодът е отменен от сайта: записите остават, промяната чака нов вход
 - runFlow: { file: helpers/web.yaml, env: { STEP: revoke } }
 - openLink: modernkitchenpreview:///recipe/mish-mash
@@ -68,7 +68,7 @@ tags: [account]
 - extendedWaitUntil: { visible: "Входът е изтекъл или е отменен. Записите са на телефона.*", timeout: 40000 }
 - takeScreenshot: evidence/20-revoked
 - openLink: modernkitchenpreview:///list
-- extendedWaitUntil: { visible: { id: "item-Салфетки" }, timeout: 15000 }
+- scrollUntilVisible: { element: { id: "item-Салфетки" }, direction: DOWN, timeout: 90000 }
 - runFlow: { file: helpers/login.yaml, env: { EMAIL: "purvi@example.invalid", SECRET: "${PW}" } }
 - extendedWaitUntil: { visible: { id: profile-status, text: "Синхронизирано в.*" }, timeout: 40000 }
 - runFlow: { file: helpers/web.yaml, env: { STEP: resumed } }

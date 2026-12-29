@@ -61,7 +61,7 @@ const nativeConfig = (v) => (t) => {
   must(plist.NSAppTransportSecurity?.NSAllowsArbitraryLoads === false && !!plist.NSAppTransportSecurity.NSAllowsLocalNetworking === (v === 'development'), 'ATS');
   must(!plist.UIBackgroundModes?.length, 'фонови режими'); must(!plist.NSCameraUsageDescription && !plist.NSLocationWhenInUseUsageDescription, 'излишно право');
   must(c.ios.privacyManifests?.NSPrivacyTracking === false && c.ios.privacyManifests.NSPrivacyAccessedAPITypes.length === 4, 'privacy manifest');
-  must(!perms.some((p) => /CAMERA|LOCATION|RECORD_AUDIO|READ_MEDIA|AD_ID/.test(p)), 'излишно право в Android');
+  must(!perms.some((p) => /CAMERA|LOCATION|RECORD_AUDIO|READ_MEDIA|AD_ID|BIOMETRIC|FINGERPRINT/.test(p)), 'излишно право в Android');
   return 'без отдалечени известия, ATS без изключения, applinks само за сайта';
 };
 /** Наследяването в eas.json: preview-simulator трябва да е вариант preview, а не подразбиращият се development. */

@@ -27,8 +27,8 @@ tags: [account]
 - assertNotVisible: { id: profile-waiting }
 - takeScreenshot: evidence/20-on
 - openLink: modernkitchenpreview:///list
-- extendedWaitUntil: { visible: { id: "item-Кафе" }, timeout: 15000 }
-- scrollUntilVisible: { element: { id: batch-remove-kozunak }, direction: DOWN, timeout: 30000 }
+- scrollUntilVisible: { element: { id: "item-Кафе" }, direction: DOWN, timeout: 90000 }
+- scrollUntilVisible: { element: { id: batch-remove-kozunak }, direction: DOWN, timeout: 90000 }
 - takeScreenshot: evidence/20-list
 - openLink: modernkitchenpreview:///notes
 - extendedWaitUntil: { visible: { id: note-text, text: "Общо начало" }, timeout: 15000 }

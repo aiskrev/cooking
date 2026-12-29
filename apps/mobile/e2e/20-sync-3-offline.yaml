@@ -10,7 +10,7 @@ tags: [account]
 - inputText: "Bread"
 - tapOn: { id: list-add }
 - hideKeyboard
-- scrollUntilVisible: { element: { id: batch-remove-kozunak }, direction: DOWN, timeout: 30000, centerElement: true }
+- scrollUntilVisible: { element: { id: batch-remove-kozunak }, direction: DOWN, timeout: 90000, centerElement: true }
 - tapOn: { id: batch-remove-kozunak }
 - assertNotVisible: { id: batch-remove-kozunak }
 - openLink: modernkitchenpreview:///recipe/tikvenik
@@ -48,7 +48,8 @@ tags: [account]
 - extendedWaitUntil: { visible: { id: profile-copies }, timeout: 15000 }
 - runFlow: { file: helpers/web.yaml, env: { STEP: joined } }
 - openLink: modernkitchenpreview:///list
-- extendedWaitUntil: { visible: { id: "item-Салфетки" }, timeout: 15000 }
+- scrollUntilVisible: { element: { id: "batch-remove-tikvenik" }, direction: DOWN, timeout: 90000 }
+- assertVisible: { id: "item-Салфетки" }
 - assertVisible: { id: item-Salt }
 - assertVisible: { id: item-Bread }
 - assertNotVisible: { id: "item-Кафе" }

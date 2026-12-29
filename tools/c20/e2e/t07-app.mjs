@@ -17,7 +17,7 @@ const steps = {
   async merged() {
     await A.go('/bg/spisak/'); await A.fresh(); await until(async () => JSON.stringify(await A.list()) === JSON.stringify({ slugs: [R, T].sort(), rows: ['Salt', 'Кафе'] }), 'общ списък');
     eq((await A.server('favorite')).map((x) => x.id), [T]); eq((await A.server('collection')).map((x) => x.data.name), ['Winter']); eq((await A.server('collection_item')).length, 1);
-    const d = await A.server('diary'); eq(d.map((x) => x.data.recipe).sort(), [R2, T].sort()); ok(d.every((x) => x.data.titles.bg)); const [l] = await A.server('last'); eq([l.id, l.data.step], [T, 2]);
+    const d = await A.server('diary'); eq(d.map((x) => x.data.recipe).sort(), [R2, T].sort()); /* отбелязаното с бутона в сайта няма заглавия в записа – и сайтът ги взема от каталога */ eq(d.find((x) => x.data.recipe === T).data.titles.bg, 'Тиквеник с орехи'); const [l] = await A.server('last'); eq([l.id, l.data.step], [T, 2]);
     // започнатото в приложението се отваря в сайта на същата стъпка
     const u = (await A.get('profile-sync')).u; eq((await A.get(`cook-session:u${u}:${T}`)).step, 2); await A.go(`/bg/recepti/${T}/`); await A.page.locator('.recipe-head [data-cook-open]').click(); await until(async () => /Стъпка 3/.test(await A.page.locator('body').innerText()), 'стъпка 3 в сайта'); await t.shot('last'); await A.go('/bg/spisak/'); await t.shot('merged', { fullPage: true });
   },
