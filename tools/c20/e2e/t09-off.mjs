@@ -40,6 +40,14 @@ await t.step('eBag: няма страница, връзка, копче или �
   for (const u of [REC, EN, '/bg/spisak/', '/bg/kakvo-imam/', '/bg/sedmichno-menyu/', '/bg/profil/', '/bg/poveritelnost/', '/bg/biskvitki/']) { const r = await P().request.get(BASE + u); eq(r.status(), 200, u); ok(!/ebag/i.test((await r.text()).replace(/<script[\s\S]*?<\/script>/g, '')), `eBag в ${u}`); }
   await t.go('/bg/spisak/'); ok(!/ebag/i.test(await L('body').innerText())); eq(sent.filter((r) => /ebag/i.test(r.u.href) && r.u.pathname.startsWith('/api')).length, 0);
 });
+await t.step('AI: въпросът получава отговор по правила, нарочен така; в блока не пише AI, няма копче и заявка за външен помощник', async () => {
+  for (const [u, q, tag] of [[REC, 'колко време се пече', /^(Помощ по правила|Търсене в рецептата)$/], [EN, 'how long does it bake', /^(Rule-based help|Recipe search)$/]]) {
+    await t.go(u); await L('[data-assist] > summary').click(); await L('[data-assist-body] .as-form input').fill(q); await L('[data-assist-body] .as-form [type=submit]').click(); await L('.as-item').first().waitFor();
+    ok(tag.test(await txt('.as-item .as-tag')), await txt('.as-item .as-tag')); ok(/Въпросите не се изпращат|questions are not sent/.test(await txt('.as-about'))); eq(await L('.as-ai').count(), 0);
+    ok(!/(?<!\p{L})(AI|ИИ|изкуствен интелект|artificial intelligence|Anthropic|Claude)(?!\p{L})/u.test(await L('[data-assist]').innerText()), 'споменат AI в блока при изключен помощник');
+  }
+  await P().waitForTimeout(300); eq(sent.filter((r) => /assist\/v1|assist-ai/.test(r.u.pathname)).length, 0);
+});
 await t.step('микрофон и глас: точно съобщение за всяко; стъпките и таймерът работят с бутони', async () => {
   await t.go(REC); await L('.recipe-head [data-cook-open]').click(); await L('dialog.cook[open]').waitFor(); await L('.ck-voice').click(); await L('.cv-read').waitFor();
   await L('.cv-mic').click(); await has('.cv-msg', /не поддържа гласови команди/); ok(!(await L('.cv-state').isVisible()), 'свети „Слушам“'); ok(!(await L('.cv-ask').isVisible()));

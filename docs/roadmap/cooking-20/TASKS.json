@@ -1898,6 +1898,63 @@
       "tools/c20/e2e/lib.mjs"
      ],
      "required": true
+    },
+    {
+     "id": "T09-e2e-chromium",
+     "title": "T09: изключени AI, eBag, микрофон, цени, синхронизация и без сървър в chromium",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/t09-off.mjs chromium",
+     "expected": "всички стъпки минават, код 0",
+     "inputs": [
+      "tools/c20/e2e/t09-off.mjs",
+      "src/scripts/community.ts",
+      "src/scripts/assist.ts",
+      "src/components/Assist.astro",
+      "src/scripts/cook-voice.ts",
+      "src/scripts/cost.ts",
+      "src/scripts/menu-page.ts",
+      "src/scripts/sync-flag.ts",
+      "src/lib/features.ts"
+     ],
+     "required": true
+    },
+    {
+     "id": "T09-e2e-firefox",
+     "title": "T09: изключени AI, eBag, микрофон, цени, синхронизация и без сървър в firefox",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/t09-off.mjs firefox",
+     "expected": "всички стъпки минават, код 0",
+     "inputs": [
+      "tools/c20/e2e/t09-off.mjs",
+      "src/scripts/community.ts",
+      "src/scripts/assist.ts",
+      "src/components/Assist.astro",
+      "src/scripts/cook-voice.ts",
+      "src/scripts/cost.ts",
+      "src/scripts/menu-page.ts",
+      "src/scripts/sync-flag.ts",
+      "src/lib/features.ts"
+     ],
+     "required": true
+    },
+    {
+     "id": "T09-e2e-webkit",
+     "title": "T09: изключени AI, eBag, микрофон, цени, синхронизация и без сървър в webkit",
+     "kind": "e2e",
+     "cmd": "bash tools/c20/e2e.sh tools/c20/e2e/t09-off.mjs webkit",
+     "expected": "всички стъпки минават, код 0",
+     "inputs": [
+      "tools/c20/e2e/t09-off.mjs",
+      "src/scripts/community.ts",
+      "src/scripts/assist.ts",
+      "src/components/Assist.astro",
+      "src/scripts/cook-voice.ts",
+      "src/scripts/cost.ts",
+      "src/scripts/menu-page.ts",
+      "src/scripts/sync-flag.ts",
+      "src/lib/features.ts"
+     ],
+     "required": true
     }
    ],
    "blocker": "Собственикът избира доставчик, създава ключ и определя месечен таван в долари. Без тях истинска AI заявка не е правена и качеството на отговорите не е проверено.",
@@ -5620,9 +5677,13 @@
   {
    "id": "T09",
    "text": "Изключи AI, eBag, микрофона, цените и синхронизацията. Увери се, че основният сайт остава работещ, показва точни ограничения и не предлага фалшиво успешни действия.",
-   "status": "NOT_RUN",
-   "reason": "още не е изпълнен",
-   "tests": []
+   "status": "PASS",
+   "reason": "Без външен помощник, eBag, разпознаване и четене на глас, цени, синхронизация и с неотговарящ сървър (502): търсене, рецепта, порции, списък, дневник, стъпки и таймер работят; всяка липса е казана; няма записи към сървъра. Поправено по пътя: „Още няма оценки. Бъдете първи!“ при неизвестни оценки.",
+   "tests": [
+    "T09-e2e-chromium",
+    "T09-e2e-firefox",
+    "T09-e2e-webkit"
+   ]
   },
   {
    "id": "T10",
