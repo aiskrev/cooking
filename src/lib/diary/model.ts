@@ -124,6 +124,10 @@ export function mergeEdit(base: Entry, theirs: Entry, mine: Entry): Entry | null
   return out.note.length > MAX.note || out.changes.length > MAX.changes ? null : out;
 }
 
+/** Полета с една стойност, сменени и на двете места по различен начин: при събирането остава моята, а другата се заменя */
+export const replaced = (base: Entry, theirs: Entry, mine: Entry): ('date' | 'servings' | 'rating' | 'family')[] =>
+  (['date', 'servings', 'rating', 'family'] as const).filter((k) => theirs[k] !== base[k] && theirs[k] !== mine[k] && mine[k] !== base[k]);
+
 export interface Filter { q?: string; collection?: string; rating?: number; family?: boolean; year?: string }
 export function filterEntries(entries: Entry[], f: Filter, title: (e: Entry) => string): Entry[] {
   const q = (f.q ?? '').trim().toLocaleLowerCase('bg');

@@ -1,7 +1,7 @@
 // F17: страницата „Моят кулинарен дневник“. Само textContent – нищо от посетителя не минава през innerHTML.
 import { hrefc, intl, locale } from '../i18n/client';
 import { tDiary } from '../i18n/features/diary';
-import { cleanEntry, collectionsOf, dayOf, DiaryConflict, mergeEdit, sameEntry, filterEntries, isDay, makeEntry, makeFile, MAX, newId, parseFile, planImport, retag, collectionList, type Entry, type PhotoData } from '../lib/diary/model';
+import { cleanEntry, collectionsOf, dayOf, DiaryConflict, mergeEdit, replaced, sameEntry, filterEntries, isDay, makeEntry, makeFile, MAX, newId, parseFile, planImport, retag, collectionList, type Entry, type PhotoData } from '../lib/diary/model';
 import { getMe, hasSessionHint, type Me } from './account';
 import { DiaryError, fromBase64, preparePhoto, toBase64 } from './diary-photos';
 import { accountStore, guestStore, onGuestChange, type DiaryStore } from './diary-store';
@@ -55,20 +55,23 @@ async function save(e: Entry): Promise<void> {
 }
 
 /** Записва промяна на отворен запис. Ако междувременно е променен другаде, събира двете промени; връща записаното и дали е събирано */
-class Stop extends Error {}
-async function commit(mine: Entry, base: Entry): Promise<{ entry: Entry; merged: boolean }> {
+type Kept = { entry: Entry; merged: boolean; lost: ReturnType<typeof replaced> };
+async function commit(mine: Entry, base: Entry): Promise<Kept> {
   let merged = false;
+  const lost = new Set<Kept['lost'][number]>();
   for (let i = 0; i < 4; i++) {
-    try { if (!(await store.save(mine, base))) warn(tx('memory')); return { entry: mine, merged }; } catch (err) {
+    try { if (!(await store.save(mine, base))) warn(tx('memory')); return { entry: mine, merged, lost: [...lost] }; } catch (err) {
       if (!(err instanceof DiaryConflict)) throw err;
       if (!err.current) throw err;
       const next = mergeEdit(base, err.current, mine);
       if (!next) throw err;
-      merged ||= !sameEntry(err.current, base); mine = next; base = err.current;
+      merged ||= !sameEntry(err.current, base); replaced(base, err.current, mine).forEach((k) => lost.add(k)); mine = next; base = err.current;
     }
   }
   throw new Error(tx('err.storage'));
 }
+/** Какво да се каже след запис: при заменена оценка, порции или дата не се твърди, че всичко е събрано */
+const told = (r: Kept, plain: 'saved' | 'photo.added') => (r.lost.length ? tx('clash.replaced', { fields: r.lost.map((k) => tx(k === 'family' ? 'family.badge' : k).toLocaleLowerCase(intl)).join(', ') }) : tx(r.merged ? 'clash.merged' : plain));
 
 async function photoUrl(id: string): Promise<string | null> {
   const key = `${store.owner}:${id}`;
@@ -122,10 +125,13 @@ async function removeEntry(e: Entry): Promise<void> {
   entries = entries.filter((x) => x.id !== e.id);
   say(tx('deleted'), async () => {
     if (from !== store) return;
-    let back: Entry = { ...e, photos: [], updated: Date.now() };
-    await save(back); replace(back);
-    for (const [id, blob] of photos) { back = await from.addPhoto(back, id, blob); replace(back); }
-    say(tx('restored')); render(); focusIn(e.id, 'button');
+    // ако междувременно записът е записан отново на друго място, той остава какъвто е: връщат се само снимките
+    const now = (await from.load()).entries.find((x) => x.id === e.id);
+    let back: Entry = now ?? { ...e, photos: [], updated: Date.now() };
+    if (!now) await save(back);
+    replace(back);
+    for (const [id, blob] of photos) if (!back.photos.includes(id) && back.photos.length < MAX.photos) { back = await from.addPhoto(back, id, blob); replace(back); }
+    say(tx(now ? 'restored.kept' : 'restored')); render(); focusIn(e.id, 'button');
   });
   render(); undoBtn.focus();
 }
@@ -146,9 +152,9 @@ function form(e: Entry): HTMLElement {
   /** Написаното, но още незаписано, оцелява при добавяне на снимка */
   const typed = (): Entry => cleanEntry({ ...current(), date: isDay(date.value) ? date.value : current().date, servings: servings.value ? Number(servings.value) : null, rating: rating.value ? Number(rating.value) : null, note: note.value, changes: changes.value, collections: collectionList(cols.value), family: family.checked, updated: Date.now() })!;
   /** true – записано; при сблъсък, който не може да се събере, написаното остава във формата */
-  const keepTyped = async (): Promise<{ entry: Entry; merged: boolean } | null> => {
+  const keepTyped = async (): Promise<Kept | null> => {
     const mine = typed();
-    if (!base) { const again = { ...mine, photos: [] }; await save(again); base = again; return { entry: again, merged: false }; }
+    if (!base) { const again = { ...mine, photos: [] }; await save(again); base = again; return { entry: again, merged: false, lost: [] }; }
     try { const r = await commit(mine, base); base = r.entry; return r; } catch (err) {
       if (!(err instanceof DiaryConflict)) throw err;
       if (!err.current) { base = null; say(tx('clash.gone')); } else { base = err.current; say(tx('clash.long', { text: [err.current.note, err.current.changes].filter(Boolean).join(' · ') })); }
@@ -163,7 +169,7 @@ function form(e: Entry): HTMLElement {
       const blob = await preparePhoto(f);
       const draft = await keepTyped(); if (!draft) { photoStatus.textContent = ''; return; }
       replace(await store.addPhoto(draft.entry, newId(), blob));
-      say(tx(draft.merged ? 'clash.merged' : 'photo.added')); render(); focusIn(e.id, 'input[type=file]');
+      say(told(draft, 'photo.added')); render(); focusIn(e.id, 'input[type=file]');
     } catch (err) { photoStatus.textContent = why(err); } finally { file.value = ''; }
   }));
   const f = el('form', { className: 'diary-form', noValidate: true },
@@ -177,7 +183,7 @@ function form(e: Entry): HTMLElement {
   f.addEventListener('submit', (ev) => {
     ev.preventDefault();
     if (!isDay(date.value)) { say(tx('date.bad')); date.focus(); return; }
-    void act(async () => { const r = await keepTyped(); if (!r) return; replace(r.entry); editing = null; say(tx(r.merged ? 'clash.merged' : 'saved')); render(); focusIn(e.id, 'button'); });
+    void act(async () => { const r = await keepTyped(); if (!r) return; replace(r.entry); editing = null; say(told(r, 'saved')); render(); focusIn(e.id, 'button'); });
   });
   f.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') { ev.preventDefault(); editing = null; render(); focusIn(e.id, 'button'); } });
   return f;

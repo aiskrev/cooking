@@ -121,6 +121,24 @@ await t.step('един запис в два раздела: двете пром�
   await P().locator('.diary-form button[type=submit]').click(); await status(/Записано/); eq((await diary()).entries.find((x) => x.id === extra).note, 'Не искам да се загуби');
   await P().waitForTimeout(550); await btn(P(), extra, /^Изтрий/).click(); await status(/изтрит/); await other.close();
 });
+await t.step('отмяна на изтриване не презаписва писаното другаде; заменената оценка се казва', async () => {
+  const other = await t.context.newPage(), btn = (p, id, n) => p.locator(`[data-diary-entry="${id}"]`).getByRole('button', { name: n });
+  const mark = async (p, id) => { await p.waitForTimeout(550); await btn(p, id, /^Редактирай/).click(); };
+  const note = async () => (await diary()).entries.find((x) => x.id === firstId);
+  await open(); await other.goto(BASE + BG); await btn(other, firstId, /^Редактирай/).waitFor(); const before = await note();
+  await mark(other, firstId); await other.locator('.diary-form [name=note]').fill('Писано, докато е изтрит');
+  await P().waitForTimeout(550); await btn(P(), firstId, /^Изтрий/).click(); await status(/изтрит/);
+  await other.locator('.diary-form button[type=submit]').click(); await other.waitForFunction(() => /изтрит на друго място/.test(document.querySelector('[data-diary-status]').textContent));
+  await other.locator('.diary-form button[type=submit]').click(); await other.waitForFunction(() => /Записано/.test(document.querySelector('[data-diary-status]').textContent));
+  await P().locator('[data-diary-undo]').click(); await status(/вече беше записан отново/);
+  eq([(await note()).note, (await note()).photos.length], ['Писано, докато е изтрит', before.photos.length]);
+  await open(); await other.reload(); await btn(other, firstId, /^Редактирай/).waitFor(); await mark(P(), firstId); await mark(other, firstId);
+  const [a, b] = ['2', '4'].filter((v) => v !== String(before.rating)).concat('3');
+  await other.locator('.diary-form [name=rating]').selectOption(a); await other.locator('.diary-form button[type=submit]').click(); await other.waitForFunction(() => /Записано/.test(document.querySelector('[data-diary-status]').textContent));
+  await P().locator('.diary-form [name=rating]').selectOption(b); await P().locator('.diary-form button[type=submit]').click(); await status(/за „моя оценка“ остана Вашата стойност/);
+  eq((await note()).rating, Number(b)); await other.close();
+  await mark(P(), firstId); await P().locator('.diary-form [name=note]').fill(before.note); await P().locator('.diary-form [name=rating]').selectOption(before.rating ? String(before.rating) : ''); await P().locator('.diary-form button[type=submit]').click(); await status(/^Записано\.$/);
+});
 await t.step('внос: негодна снимка се казва, а не се подминава', async () => {
   const d = (await diary()).entries.find((x) => x.id === firstId), id = '00000000-0000-4000-8000-0000000000aa';
   const file = { app: 'moderna-kuhnya-diary', v: 1, exported: new Date().toISOString(), entries: [{ ...d, id: '00000000-0000-4000-8000-0000000000ab', photos: [id] }], photos: [{ id, type: 'image/svg+xml', data: Buffer.from('<svg/>').toString('base64') }] };

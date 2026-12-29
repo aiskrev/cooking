@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { cleanEntry, collectionsOf, dayOf, emptyDiary, filterEntries, fit, makeEntry, makeFile, newId, parseDiary, parseFile, planImport, put, recentSame, remove, retag, sniffImage, MAX, mergeEdit, GONE_KEEP_MS } from '../src/lib/diary/model.ts';
+import { cleanEntry, collectionsOf, dayOf, emptyDiary, filterEntries, fit, makeEntry, makeFile, newId, parseDiary, parseFile, planImport, put, recentSame, remove, retag, sniffImage, MAX, mergeEdit, replaced, GONE_KEEP_MS } from '../src/lib/diary/model.ts';
 
 const now = new Date(2026, 11, 26, 18, 30).getTime();
 const make = (x = {}, at = now) => makeEntry({ recipe: 'kozunak', titles: { bg: 'Козунак', en: 'Easter bread' }, ...x }, at);
@@ -109,6 +109,13 @@ test('един запис, отворен на две места: двете п�
   assert.equal(mergeEdit(base, { ...base, note: 'Едно' }, { ...base, note: 'Друго' }).note, 'Едно\n\nДруго');
   assert.equal(mergeEdit(base, { ...base, note: '' }, { ...base, rating: 3 }).note, '', 'изтритият другаде текст не се връща, ако не е пипан тук');
   assert.equal(mergeEdit(base, { ...base, note: 'а'.repeat(400) }, { ...base, note: 'б'.repeat(400) }), null, 'не се побира: решава човекът');
+});
+test('заменена стойност се отчита: оценка и порции, сменени различно на двете места', () => {
+  const base = makeEntry({ recipe: 'x', titles: {}, servings: 4 }, Date.parse('2026-01-05T10:00:00Z'));
+  assert.deepEqual(replaced(base, { ...base, rating: 2, servings: 6 }, { ...base, rating: 4, servings: 8 }), ['servings', 'rating']);
+  assert.deepEqual(replaced(base, { ...base, rating: 2 }, { ...base, servings: 8 }), [], 'различни полета – нищо не се заменя');
+  assert.deepEqual(replaced(base, { ...base, rating: 3 }, { ...base, rating: 3 }), []);
+  assert.deepEqual(replaced(base, { ...base, note: 'а' }, { ...base, note: 'б' }), [], 'текстовете се пазят и двата');
 });
 test('белезите за изтрито изтичат след 180 дни; внос с време от бъдещето не побеждава', () => {
   const now = 1_800_000_000_000, e = makeEntry({ recipe: 'kozunak', titles: {} }, now), old = newId();
