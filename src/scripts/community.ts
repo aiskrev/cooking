@@ -234,7 +234,8 @@ async function load() {
     renderRating(state.rating, countVisible(state.comments)); renderComments(state.comments); renderCooked(state.cooked); paintFav();
     if (root) $('[data-community-error]')!.hidden = true;
   } catch {
-    if (root) { $('[data-community-error]')!.hidden = false; root.querySelectorAll('button, input, textarea').forEach((e) => ((e as HTMLButtonElement).disabled = true)); }
+    // без отговор от сървъра не се знае има ли оценки – „Още няма оценки. Бъдете първи!“ не бива да остава
+    if (root) { $('[data-community-error]')!.hidden = false; if (!state) $('[data-rating-empty]')!.hidden = true; root.querySelectorAll('button, input, textarea').forEach((e) => ((e as HTMLButtonElement).disabled = true)); }
   }
 }
 
